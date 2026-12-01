@@ -1,0 +1,356 @@
+[
+  {
+    "line": "Mars is a cold, red, dusty planet.",
+    "candidates": [
+      {
+        "file": "OSIRIS Mars true color.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/OSIRIS_Mars_true_color.jpg/960px-OSIRIS_Mars_true_color.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 2205,
+        "height": 2205,
+        "description": "True color image of Mars taken by the OSIRIS instrument on the ESA Rosetta spacecraft during its February 2007 flyby of the planet. The image was generated usin",
+        "license": "CC BY-SA 3.0 igo",
+        "query": "Mars planet"
+      },
+      {
+        "file": "OSIRIS Mars in true color.png",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/OSIRIS_Mars_in_true_color.png/960px-OSIRIS_Mars_in_true_color.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1280,
+        "height": 1280,
+        "description": "This image was taken by the OSIRIS instrument on the ESA Rosetta spacecraft during its February 2007 flyby of the planet. The image was generated using the OSIR",
+        "license": "Public domain",
+        "query": "Mars true color"
+      },
+      {
+        "file": "TerraformedMarsGlobeRealistic.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/TerraformedMarsGlobeRealistic.jpg/960px-TerraformedMarsGlobeRealistic.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 4450,
+        "height": 4450,
+        "description": "An artist's impression of a terraformed Mars centered over Valles Marineris. The Tharsis region can be seen of the left side of the globe.",
+        "license": "CC BY-SA 3.0",
+        "query": "Mars globe"
+      },
+      {
+        "file": "Mars - August 30 2021 - Flickr - Kevin M. Gill.png",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Mars_-_August_30_2021_-_Flickr_-_Kevin_M._Gill.png/960px-Mars_-_August_30_2021_-_Flickr_-_Kevin_M._Gill.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1558,
+        "height": 1558,
+        "description": "Filters: f635, f546, f437 CU/LASP EMM/EXI ITF/Kevin M. Gill",
+        "license": "CC BY 2.0",
+        "query": "Mars planet"
+      },
+      {
+        "file": "Solar System true color (captions).jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Solar_System_true_color_%28captions%29.jpg/960px-Solar_System_true_color_%28captions%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 3840,
+        "height": 2160,
+        "description": "Finally... the true color of the Solar System! Dwarf planets are sorted by radius ascending from top down, with four main classifications from right to left: As",
+        "license": "CC BY-SA 4.0",
+        "query": "Mars true color"
+      },
+      {
+        "file": "Globenmuseum Vienna 20091010 425.JPG",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Globenmuseum_Vienna_20091010_425.JPG/960px-Globenmuseum_Vienna_20091010_425.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 2848,
+        "height": 4272,
+        "description": "",
+        "license": "CC BY-SA 3.0",
+        "query": "Mars globe"
+      }
+    ]
+  },
+  {
+    "line": "People sent robots with wheels, called rovers, to explore it.",
+    "candidates": [
+      {
+        "file": "NASA Mars Rover.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/NASA_Mars_Rover.jpg/960px-NASA_Mars_Rover.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 3000,
+        "height": 2400,
+        "description": "An artist's concept portrays a NASA Mars Exploration Rover on the surface of Mars. Rovers Opportunity and Spirit were launched a few weeks apart in 2003 and lan",
+        "license": "Public domain",
+        "query": "Mars Exploration Rover"
+      },
+      {
+        "file": "Opportunity PIA03240.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Opportunity_PIA03240.jpg/960px-Opportunity_PIA03240.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 2400,
+        "height": 1350,
+        "description": "This synthetic image of NASA's Opportunity Mars Exploration Rover inside Endurance Crater was produced using \"Virtual Presence in Space\" technology. Developed a",
+        "license": "Public domain",
+        "query": "Opportunity rover illustration"
+      },
+      {
+        "file": "KSC-03PD-0786.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/KSC-03PD-0786.jpg/960px-KSC-03PD-0786.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 3000,
+        "height": 1955,
+        "description": "KENNEDY SPACE CENTER, Fla. - In the Payload Hazardous Servicing Facility, the Mars Exploration Rover-2 (MER-2) is tested for mobility and maneuverability. Set t",
+        "license": "Public domain",
+        "query": "Spirit rover"
+      },
+      {
+        "file": "MarsSunset.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/MarsSunset.jpg/960px-MarsSunset.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 2486,
+        "height": 1914,
+        "description": "On May 19th, 2005, NASA's Mars Exploration Rover Spirit captured this stunning view as the Sun sank below the rim of Gusev crater on Mars. This Panoramic Camera",
+        "license": "Public domain",
+        "query": "Mars Exploration Rover"
+      },
+      {
+        "file": "Opportunity in Endurance Crater (cropped).jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Opportunity_in_Endurance_Crater_%28cropped%29.jpg/960px-Opportunity_in_Endurance_Crater_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 2806,
+        "height": 1930,
+        "description": "",
+        "license": "Public domain",
+        "query": "Opportunity rover illustration"
+      },
+      {
+        "file": "Spirit Rover Cleaned.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Spirit_Rover_Cleaned.jpg/960px-Spirit_Rover_Cleaned.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 4000,
+        "height": 3000,
+        "description": "Overhead view of the Martian rover Spirit.",
+        "license": "Public domain",
+        "query": "Spirit rover"
+      }
+    ]
+  },
+  {
+    "line": "One rover, Opportunity, was meant to last 90 days. It kept going for 14 years!",
+    "candidates": [
+      {
+        "file": "PIA22928-MarsOpportunityRover-BackTrackView-20100804.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/PIA22928-MarsOpportunityRover-BackTrackView-20100804.jpg/960px-PIA22928-MarsOpportunityRover-BackTrackView-20100804.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1024,
+        "height": 1024,
+        "description": "PIA22928: Looking Back on a Golden Opportunity https://photojournal.jpl.nasa.gov/catalog/PIA22928 In this navigation camera raw image, NASA's Opportunity Rover ",
+        "license": "",
+        "query": "Opportunity rover tracks Mars"
+      },
+      {
+        "file": "PIA02696-Mars Rover Opportunity-Payson Panorama.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/PIA02696-Mars_Rover_Opportunity-Payson_Panorama.jpg/960px-PIA02696-Mars_Rover_Opportunity-Payson_Panorama.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 5019,
+        "height": 1489,
+        "description": "The panoramic camera aboard NASA's Mars Exploration Rover Opportunity acquired this panorama of the \"Payson\" outcrop on the western edge of \"Erebus\" Crater duri",
+        "license": "Public domain",
+        "query": "Opportunity Mars panorama"
+      },
+      {
+        "file": "MarsSunset.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/MarsSunset.jpg/960px-MarsSunset.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 2486,
+        "height": 1914,
+        "description": "On May 19th, 2005, NASA's Mars Exploration Rover Spirit captured this stunning view as the Sun sank below the rim of Gusev crater on Mars. This Panoramic Camera",
+        "license": "Public domain",
+        "query": "Mars rover tracks"
+      },
+      {
+        "file": "3D model of the trench excavated by the Mars Exploration Rover.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/3D_model_of_the_trench_excavated_by_the_Mars_Exploration_Rover.jpg/960px-3D_model_of_the_trench_excavated_by_the_Mars_Exploration_Rover.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1431,
+        "height": 953,
+        "description": "This is a 3-D model of the trench excavated by the Mars Exploration Rover Opportunity on the 23rd day, or sol, of its mission. An oblique view of the trench fro",
+        "license": "Public domain",
+        "query": "Opportunity rover tracks Mars"
+      },
+      {
+        "file": "Payson Ridge, Erebus Crater, Mars Opportunity Rover.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Payson_Ridge%2C_Erebus_Crater%2C_Mars_Opportunity_Rover.jpg/960px-Payson_Ridge%2C_Erebus_Crater%2C_Mars_Opportunity_Rover.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 5044,
+        "height": 1513,
+        "description": "The panoramic camera aboard NASA's Mars Exploration Rover Opportunity acquired this panorama of the \"Payson\" outcrop on the western edge of \"Erebus\" Crater duri",
+        "license": "Public domain",
+        "query": "Opportunity Mars panorama"
+      },
+      {
+        "file": "PIA16239 High-Resolution Self-Portrait by Curiosity Rover Arm Camera.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/PIA16239_High-Resolution_Self-Portrait_by_Curiosity_Rover_Arm_Camera.jpg/960px-PIA16239_High-Resolution_Self-Portrait_by_Curiosity_Rover_Arm_Camera.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 5247,
+        "height": 7295,
+        "description": "On Sol 84 (Oct. 31, 2012), NASA's Curiosity rover used the Mars Hand Lens Imager (MAHLI) to capture this set of 55 high-resolution images, which were stitched t",
+        "license": "Public domain",
+        "query": "Mars rover tracks"
+      }
+    ]
+  },
+  {
+    "line": "It found rocks that showed Mars once had water.",
+    "candidates": [
+      {
+        "file": "Martian spherules, \"blueberries\".jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Martian_spherules%2C_%22blueberries%22.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 886,
+        "height": 886,
+        "description": "Martian spherules, commonly called blueberries, discovered during the Opportunity mission to Mars.",
+        "license": "GFDL",
+        "query": "Mars blueberries hematite"
+      },
+      {
+        "file": "1M208968375EFF748BP2957M2M1.small.blueberries.sol.910.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/1M208968375EFF748BP2957M2M1.small.blueberries.sol.910.jpg/960px-1M208968375EFF748BP2957M2M1.small.blueberries.sol.910.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1024,
+        "height": 1024,
+        "description": "Sol 910. Small, loose hematite spherules on soils about 500 m northwest of Victoria Crater. In this image most spherules have 1 - 2 mm diameters, a few have dia",
+        "license": "Public domain",
+        "query": "Opportunity blueberries"
+      },
+      {
+        "file": "Victoria Crater, Cape Verde-Mars.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Victoria_Crater%2C_Cape_Verde-Mars.jpg/960px-Victoria_Crater%2C_Cape_Verde-Mars.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 12200,
+        "height": 1920,
+        "description": "Victoria Crater from Cape Verde. Original caption from NASA: \"This image taken by the panoramic camera on the Mars Exploration Rover Opportunity shows the view ",
+        "license": "Public domain",
+        "query": "Mars rocks Opportunity"
+      },
+      {
+        "file": "Blueberries eagle.gif",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Blueberries_eagle.gif?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 600,
+        "height": 521,
+        "description": "\"Blueberries\" (Hematite Spheres) at Eagle Crater on Mars. Microscopic Imager Non-linearized Full frame EDR acquired on Sol 46 of Opportunity's mission to Meridi",
+        "license": "Public domain",
+        "query": "Mars blueberries hematite"
+      },
+      {
+        "file": "1M365124236EFFBKN5P2996M2M1.large.blueberries.sol.2669.close.to.Endeavour.rim.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/1M365124236EFFBKN5P2996M2M1.large.blueberries.sol.2669.close.to.Endeavour.rim.jpg/960px-1M365124236EFFBKN5P2996M2M1.large.blueberries.sol.2669.close.to.Endeavour.rim.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1024,
+        "height": 1024,
+        "description": "Sol 2669. A few loose hematite spherules on an outcrop of sediments about 200 m from Endeavour Crater. The largest spherule has a diameter of 8.3 mm - this is o",
+        "license": "Public domain",
+        "query": "Opportunity blueberries"
+      },
+      {
+        "file": "Payson Ridge, Erebus Crater, Mars Opportunity Rover.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Payson_Ridge%2C_Erebus_Crater%2C_Mars_Opportunity_Rover.jpg/960px-Payson_Ridge%2C_Erebus_Crater%2C_Mars_Opportunity_Rover.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 5044,
+        "height": 1513,
+        "description": "The panoramic camera aboard NASA's Mars Exploration Rover Opportunity acquired this panorama of the \"Payson\" outcrop on the western edge of \"Erebus\" Crater duri",
+        "license": "Public domain",
+        "query": "Mars rocks Opportunity"
+      }
+    ]
+  },
+  {
+    "line": "A newer rover brought a tiny helicopter called Ingenuity.",
+    "candidates": [
+      {
+        "file": "Mars 2020 selfie containing both perseverance rover and ingenuity.gif",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Mars_2020_selfie_containing_both_perseverance_rover_and_ingenuity.gif/960px-Mars_2020_selfie_containing_both_perseverance_rover_and_ingenuity.gif?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1200,
+        "height": 675,
+        "description": "Mars 2020 selfie containing both perseverance rover and ingenuity",
+        "license": "Public domain",
+        "query": "Perseverance rover selfie"
+      },
+      {
+        "file": "NASA's Ingenuity helicopter on Mars by Perseverance Mastcam-Z, Sol 768 (53475637956).jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/NASA%27s_Ingenuity_helicopter_on_Mars_by_Perseverance_Mastcam-Z%2C_Sol_768_%2853475637956%29.jpg/960px-NASA%27s_Ingenuity_helicopter_on_Mars_by_Perseverance_Mastcam-Z%2C_Sol_768_%2853475637956%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 3026,
+        "height": 2253,
+        "description": "This image of NASA's Ingenuity Mars helicopter was taken by the Mastcam-Z instrument aboard Perseverance on April 18, 2023, the 768th Martian day, or sol, of th",
+        "license": "CC BY 2.0",
+        "query": "Perseverance rover Ingenuity"
+      },
+      {
+        "file": "PIA23882-MarsHelicopterIngenuity-20200429 (trsp).png",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/PIA23882-MarsHelicopterIngenuity-20200429_%28trsp%29.png/960px-PIA23882-MarsHelicopterIngenuity-20200429_%28trsp%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 6768,
+        "height": 4347,
+        "description": "PIA23882: NASA's Ingenuity Mars Helicopter https://photojournal.jpl.nasa.gov/catalog/PIA23882 This image shows the flight model of NASA's Ingenuity Mars Helicop",
+        "license": "Public domain",
+        "query": "Ingenuity helicopter"
+      },
+      {
+        "file": "Perseverance Stuns in New Selfie.png",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Perseverance_Stuns_in_New_Selfie.png/960px-Perseverance_Stuns_in_New_Selfie.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 2500,
+        "height": 2123,
+        "description": "NASA’s Perseverance rover recently took a self-portrait against a sweeping backdrop of ancient Martian terrain at a location the science team calls “Lac de Char",
+        "license": "Public domain",
+        "query": "Perseverance rover selfie"
+      },
+      {
+        "file": "Mars 2020 Perseverance Rover Traverse Path And Ingenuity Helicopter Flight Path.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Mars_2020_Perseverance_Rover_Traverse_Path_And_Ingenuity_Helicopter_Flight_Path.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 728,
+        "height": 1223,
+        "description": "Ingenuity Helicopter Flight Path And Perseverance Traverse Path showing their current locations.Live link at: https://mars.nasa.gov/mars2020/mission/where-is-th",
+        "license": "Public domain",
+        "query": "Perseverance rover Ingenuity"
+      },
+      {
+        "file": "Mastcam-Z Gives Ingenuity a Close-up.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Mastcam-Z_Gives_Ingenuity_a_Close-up.jpg/960px-Mastcam-Z_Gives_Ingenuity_a_Close-up.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1604,
+        "height": 1196,
+        "description": "NASA’s Ingenuity Mars helicopter is seen here in a close-up taken by Mastcam-Z, a pair of zoomable cameras aboard the Perseverance rover. This image was taken o",
+        "license": "Public domain",
+        "query": "Ingenuity helicopter"
+      }
+    ]
+  },
+  {
+    "line": "Ingenuity was the first helicopter to fly on another planet!",
+    "candidates": [
+      {
+        "file": "NASA's Ingenuity helicopter on Mars by Perseverance Mastcam-Z, Sol 768 (53475637956).jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/NASA%27s_Ingenuity_helicopter_on_Mars_by_Perseverance_Mastcam-Z%2C_Sol_768_%2853475637956%29.jpg/960px-NASA%27s_Ingenuity_helicopter_on_Mars_by_Perseverance_Mastcam-Z%2C_Sol_768_%2853475637956%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 3026,
+        "height": 2253,
+        "description": "This image of NASA's Ingenuity Mars helicopter was taken by the Mastcam-Z instrument aboard Perseverance on April 18, 2023, the 768th Martian day, or sol, of th",
+        "license": "CC BY 2.0",
+        "query": "Ingenuity helicopter Mars"
+      },
+      {
+        "file": "Ingenuity Helicopter's 1st Flight GifCam.gif",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Ingenuity_Helicopter%27s_1st_Flight_GifCam.gif?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 787,
+        "height": 439,
+        "description": "First flight Ingenuity on Mars. The file was lightened thanks to the free software GifCam, by temporization of the still images and use of the green screen.",
+        "license": "Public domain",
+        "query": "Ingenuity first flight"
+      },
+      {
+        "file": "PIA23882-MarsHelicopterIngenuity-20200429 (trsp).png",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/PIA23882-MarsHelicopterIngenuity-20200429_%28trsp%29.png/960px-PIA23882-MarsHelicopterIngenuity-20200429_%28trsp%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 6768,
+        "height": 4347,
+        "description": "PIA23882: NASA's Ingenuity Mars Helicopter https://photojournal.jpl.nasa.gov/catalog/PIA23882 This image shows the flight model of NASA's Ingenuity Mars Helicop",
+        "license": "Public domain",
+        "query": "Ingenuity helicopter Mars"
+      },
+      {
+        "file": "PIA25080-Ingenuity Flights to the Delta.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/PIA25080-Ingenuity_Flights_to_the_Delta.jpg/960px-PIA25080-Ingenuity_Flights_to_the_Delta.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1493,
+        "height": 750,
+        "description": "This annotated overhead image from NASA's Mars Reconnaissance Orbiter (MRO) depicts the multiple flights – and two different routes – the agency's Ingenuity Mar",
+        "license": "Public domain",
+        "query": "Ingenuity first flight"
+      },
+      {
+        "file": "Mars Helicopter Ingenuity (transparent background).png",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Mars_Helicopter_Ingenuity_%28transparent_background%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 750,
+        "height": 380,
+        "description": "Flight model of NASA's Ingenuity Mars Helicopter with a transparent background",
+        "license": "Public domain",
+        "query": "Ingenuity helicopter Mars"
+      },
+      {
+        "file": "Ingenuity's First Black-and-White Image From the Air.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Ingenuity%27s_First_Black-and-White_Image_From_the_Air.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 640,
+        "height": 480,
+        "description": "NASA’s Ingenuity Mars Helicopter took this shot while hovering over the Martian surface on April 19, 2021, during the first instance of powered, controlled flig",
+        "license": "Public domain",
+        "query": "Ingenuity first flight"
+      }
+    ]
+  }
+]
