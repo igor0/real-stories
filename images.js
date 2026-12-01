@@ -2780,6 +2780,80 @@ window.PAGE_IMAGES = {
       "width": 450
     }
   ],
+  "calendar-and-missing-days-1582": [
+    {
+      "article": "File:Seasons-is.jpg",
+      "credit": "Swift",
+      "description": "The Earth at the start of the 4 (astronomical) seasons as seen from the north and ignoring the atmosphere (no clouds, no twilight).",
+      "file": "Seasons-is.jpg",
+      "height": 1100,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Seasons-is.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Seasons-is.jpg/960px-Seasons-is.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/89/Seasons-is.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2000
+    },
+    {
+      "article": "File:March Calendar Page (cropped).jpg",
+      "credit": "The J. Paul Getty Museum",
+      "description": "March Calendar page from the Spinola Hours",
+      "file": "March Calendar Page (cropped).jpg",
+      "height": 218,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:March_Calendar_Page_(cropped).jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/3/35/March_Calendar_Page_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/35/March_Calendar_Page_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 437
+    },
+    {
+      "article": "File:Leap Day 2.png",
+      "credit": "Sanu N",
+      "description": "February 29 Leap day",
+      "file": "Leap Day 2.png",
+      "height": 299,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Leap_Day_2.png",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/5/51/Leap_Day_2.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/51/Leap_Day_2.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 400
+    },
+    {
+      "article": "File:Spring Flowers, by Claude Monet, Cleveland Museum of Art, 1953.155.jpg",
+      "credit": "Claude Monet",
+      "description": "This early work reveals Monet's fascination with capturing the transitory effects that became the primary focus of his later innovations. Painted with almost scientific accuracy, this still life has a",
+      "file": "Spring Flowers, by Claude Monet, Cleveland Museum of Art, 1953.155.jpg",
+      "height": 14845,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Spring_Flowers,_by_Claude_Monet,_Cleveland_Museum_of_Art,_1953.155.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Spring_Flowers%2C_by_Claude_Monet%2C_Cleveland_Museum_of_Art%2C_1953.155.jpg/960px-Spring_Flowers%2C_by_Claude_Monet%2C_Cleveland_Museum_of_Art%2C_1953.155.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/11/Spring_Flowers%2C_by_Claude_Monet%2C_Cleveland_Museum_of_Art%2C_1953.155.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 11304
+    },
+    {
+      "article": "File:Inter gravissimas.jpg",
+      "credit": "Gregorius XIII",
+      "description": "A Gergely-naptárt kihirdető bulla kezdőlapja",
+      "file": "Inter gravissimas.jpg",
+      "height": 800,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Inter_gravissimas.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/d/de/Inter_gravissimas.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/de/Inter_gravissimas.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 925
+    },
+    {
+      "article": "File:Copper Beech Fagus sylvatica f. purpurea Autumn Leaves Closeup 3008px.jpg",
+      "credit": "Photo (c)2007 Derek Ramsey (Ram-Man)",
+      "description": "Closeup Photograph of the leaves of the Copper Beechen (Fagus sylvatica en 'Purpurea') in Autumn. Photo taken at the Tyler Arboretum where it was identified.",
+      "file": "Copper Beech Fagus sylvatica f. purpurea Autumn Leaves Closeup 3008px.jpg",
+      "height": 2000,
+      "license": "GFDL 1.2",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Copper_Beech_Fagus_sylvatica_f._purpurea_Autumn_Leaves_Closeup_3008px.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Copper_Beech_Fagus_sylvatica_f._purpurea_Autumn_Leaves_Closeup_3008px.jpg/960px-Copper_Beech_Fagus_sylvatica_f._purpurea_Autumn_Leaves_Closeup_3008px.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/20/Copper_Beech_Fagus_sylvatica_f._purpurea_Autumn_Leaves_Closeup_3008px.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3008
+    }
+  ],
   "chicxulub-impact-iridium-crater": [
     {
       "article": "File:Naturalis-Trix-Trex-1.jpg",
@@ -2852,6 +2926,80 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Erithacus_rubecula_with_cocked_head.jpg/960px-Erithacus_rubecula_with_cocked_head.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "url": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Erithacus_rubecula_with_cocked_head.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 2574
+    }
+  ],
+  "chocolate-cacao-to-chocolate-bar": [
+    {
+      "article": "File:Cacao pods.jpg",
+      "credit": "FranHogan",
+      "description": "Cacao pods on a tree in Panama",
+      "file": "Cacao pods.jpg",
+      "height": 3264,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cacao_pods.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Cacao_pods.jpg/960px-Cacao_pods.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/21/Cacao_pods.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2448
+    },
+    {
+      "article": "File:Vase with two seated monkeys and a cacao tree, Mexico or Guatemala, Central Maya area, 600-900 AD, earthenware and pigment - De Young Museum - DSC00652.JPG",
+      "credit": "Daderot",
+      "description": "Exhibit in the De Young Museum, San Francisco, California, USA. This artwork is in the public domain because the artist died more than 70 years ago. Photography was permitted in the museum without res",
+      "file": "Vase with two seated monkeys and a cacao tree, Mexico or Guatemala, Central Maya area, 600-900 AD, earthenware and pigment - De Young Museum - DSC00652.JPG",
+      "height": 4818,
+      "license": "CC0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vase_with_two_seated_monkeys_and_a_cacao_tree,_Mexico_or_Guatemala,_Central_Maya_area,_600-900_AD,_earthenware_and_pigment_-_De_Young_Museum_-_DSC00652.JPG",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Vase_with_two_seated_monkeys_and_a_cacao_tree%2C_Mexico_or_Guatemala%2C_Central_Maya_area%2C_600-900_AD%2C_earthenware_and_pigment_-_De_Young_Museum_-_DSC00652.JPG/960px-Vase_with_two_seated_monkeys_and_a_cacao_tree%2C_Mexico_or_Guatemala%2C_Central_Maya_area%2C_600-900_AD%2C_earthenware_and_pigment_-_De_Young_Museum_-_DSC00652.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/56/Vase_with_two_seated_monkeys_and_a_cacao_tree%2C_Mexico_or_Guatemala%2C_Central_Maya_area%2C_600-900_AD%2C_earthenware_and_pigment_-_De_Young_Museum_-_DSC00652.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3498
+    },
+    {
+      "article": "File:Theobroma cacao MHNT.BOT.2004.0.204.jpg",
+      "credit": "Roger Culos",
+      "description": "Theobroma cacao, cacao tree, fruits and seeds",
+      "file": "Theobroma cacao MHNT.BOT.2004.0.204.jpg",
+      "height": 3078,
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Theobroma_cacao_MHNT.BOT.2004.0.204.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Theobroma_cacao_MHNT.BOT.2004.0.204.jpg/960px-Theobroma_cacao_MHNT.BOT.2004.0.204.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/df/Theobroma_cacao_MHNT.BOT.2004.0.204.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 4176
+    },
+    {
+      "article": "File:Jean-Etienne Liotard - The Chocolate Girl - Google Art Project.jpg",
+      "credit": "Jean-Étienne Liotard",
+      "description": "",
+      "file": "Jean-Etienne Liotard - The Chocolate Girl - Google Art Project.jpg",
+      "height": 3873,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jean-Etienne_Liotard_-_The_Chocolate_Girl_-_Google_Art_Project.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Jean-Etienne_Liotard_-_The_Chocolate_Girl_-_Google_Art_Project.jpg/960px-Jean-Etienne_Liotard_-_The_Chocolate_Girl_-_Google_Art_Project.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Jean-Etienne_Liotard_-_The_Chocolate_Girl_-_Google_Art_Project.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2395
+    },
+    {
+      "article": "File:2023 Baton kokosowy Knoppers (2).jpg",
+      "credit": "Jacek Halicki",
+      "description": "Knoppers coconut bar",
+      "file": "2023 Baton kokosowy Knoppers (2).jpg",
+      "height": 2512,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2023_Baton_kokosowy_Knoppers_(2).jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/2023_Baton_kokosowy_Knoppers_%282%29.jpg/960px-2023_Baton_kokosowy_Knoppers_%282%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/34/2023_Baton_kokosowy_Knoppers_%282%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 4389
+    },
+    {
+      "article": "File:Rocky Mountain chocolates.jpg",
+      "credit": "Wilfredor",
+      "description": "American chocolates from Rocky Mountain Chocolate Factory, sold in Canada.",
+      "file": "Rocky Mountain chocolates.jpg",
+      "height": 5235,
+      "license": "CC0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rocky_Mountain_chocolates.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Rocky_Mountain_chocolates.jpg/960px-Rocky_Mountain_chocolates.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/33/Rocky_Mountain_chocolates.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 5549
     }
   ],
   "columbus-size-of-the-world-1492": [
@@ -3988,6 +4136,80 @@ window.PAGE_IMAGES = {
       "width": 1655
     }
   ],
+  "food-in-cans-appert-and-can-opener": [
+    {
+      "article": "File:Fish dried in salt Animal organic remains - Museo Egizio, Turin S 8354 p02.jpg",
+      "credit": "",
+      "description": "",
+      "file": "Fish dried in salt Animal organic remains - Museo Egizio, Turin S 8354 p02.jpg",
+      "height": 5464,
+      "license": "CC0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fish_dried_in_salt_Animal_organic_remains_-_Museo_Egizio,_Turin_S_8354_p02.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Fish_dried_in_salt_Animal_organic_remains_-_Museo_Egizio%2C_Turin_S_8354_p02.jpg/960px-Fish_dried_in_salt_Animal_organic_remains_-_Museo_Egizio%2C_Turin_S_8354_p02.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/43/Fish_dried_in_salt_Animal_organic_remains_-_Museo_Egizio%2C_Turin_S_8354_p02.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 5776
+    },
+    {
+      "article": "File:137 Nicolas Appert.jpg",
+      "credit": "Moreau.henri",
+      "description": "Première page du livre de Nicolas Appert : L'art de conserver, pendant plusieurs années, toutes les substances animales et végétales (1810).",
+      "file": "137 Nicolas Appert.jpg",
+      "height": 2368,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:137_Nicolas_Appert.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/137_Nicolas_Appert.jpg/960px-137_Nicolas_Appert.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/8c/137_Nicolas_Appert.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1534
+    },
+    {
+      "article": "File:Lowering filled jam jars into boiling water bath canner.jpg",
+      "credit": "Nutrition, Food Safety & Health",
+      "description": "Making jams and jellies",
+      "file": "Lowering filled jam jars into boiling water bath canner.jpg",
+      "height": 4032,
+      "license": "CC0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lowering_filled_jam_jars_into_boiling_water_bath_canner.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Lowering_filled_jam_jars_into_boiling_water_bath_canner.jpg/960px-Lowering_filled_jam_jars_into_boiling_water_bath_canner.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Lowering_filled_jam_jars_into_boiling_water_bath_canner.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3024
+    },
+    {
+      "article": "File:Konservendose-1.jpg",
+      "credit": "No machine-readable author provided. Rainer Zenz assumed (based on copyright…",
+      "description": "Konservendose. Eigene Aufnahme",
+      "file": "Konservendose-1.jpg",
+      "height": 1986,
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Konservendose-1.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Konservendose-1.jpg/960px-Konservendose-1.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/11/Konservendose-1.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1836
+    },
+    {
+      "article": "File:The hammer and Chisel.jpg",
+      "credit": "Jayaseerlourdhuraj",
+      "description": "This media file was uploaded as a part of the TamilWiki Media Contest.",
+      "file": "The hammer and Chisel.jpg",
+      "height": 3320,
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_hammer_and_Chisel.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/The_hammer_and_Chisel.jpg/960px-The_hammer_and_Chisel.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/The_hammer_and_Chisel.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3168
+    },
+    {
+      "article": "File:GuLong canned food on the shelf.jpg",
+      "credit": "HualinXMN",
+      "description": "GuLong® canned food on the shelf",
+      "file": "GuLong canned food on the shelf.jpg",
+      "height": 2312,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:GuLong_canned_food_on_the_shelf.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/GuLong_canned_food_on_the_shelf.jpg/960px-GuLong_canned_food_on_the_shelf.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/06/GuLong_canned_food_on_the_shelf.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 4624
+    }
+  ],
   "franklin-kite-and-lightning-rod": [
     {
       "article": "File:Lightning striking the Eiffel Tower - NOAA.jpg",
@@ -4430,6 +4652,80 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Olkhon_Island%2C_GPS_navigation%2C_Smartphone%2C_Lake_Baikal%2C_Russia.jpg/960px-Olkhon_Island%2C_GPS_navigation%2C_Smartphone%2C_Lake_Baikal%2C_Russia.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "url": "https://upload.wikimedia.org/wikipedia/commons/7/74/Olkhon_Island%2C_GPS_navigation%2C_Smartphone%2C_Lake_Baikal%2C_Russia.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 4912
+    }
+  ],
+  "great-stink-london-sewers-1858": [
+    {
+      "article": "File:Pool of the Thames engraving by William Miller after Sir A W Calcott.jpg",
+      "credit": "William Miller",
+      "description": "Pool of the Thames, engraving by William Miller after Sir A W Calcott, published in The Art Union Monthly Journal of The Arts 1848 (Volume X). Chapman & Hall, London, 1848",
+      "file": "Pool of the Thames engraving by William Miller after Sir A W Calcott.jpg",
+      "height": 2818,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pool_of_the_Thames_engraving_by_William_Miller_after_Sir_A_W_Calcott.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Pool_of_the_Thames_engraving_by_William_Miller_after_Sir_A_W_Calcott.jpg/960px-Pool_of_the_Thames_engraving_by_William_Miller_after_Sir_A_W_Calcott.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/33/Pool_of_the_Thames_engraving_by_William_Miller_after_Sir_A_W_Calcott.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3620
+    },
+    {
+      "article": "File:FaradayFatherThames.jpg",
+      "credit": "John Leech",
+      "description": "Caricature published in Punch on 21 July 1855 (page 27) in response to Michael Faraday's letter \"Observations on the Filth of the Thames\", published on 7 July in The Times and commenting on the deplor",
+      "file": "FaradayFatherThames.jpg",
+      "height": 1296,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:FaradayFatherThames.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b9/FaradayFatherThames.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/FaradayFatherThames.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 956
+    },
+    {
+      "article": "File:Palace of Westminster and Elizabeth Tower 20250522.jpg",
+      "credit": "Domob",
+      "description": "Panoramic view of the Palace of Westminster, Elizabeth Tower and Westminster Bridge from across the River Thames. This is a panorama stitched from 5 individual frames in cylindrical projection.",
+      "file": "Palace of Westminster and Elizabeth Tower 20250522.jpg",
+      "height": 4381,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Palace_of_Westminster_and_Elizabeth_Tower_20250522.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Palace_of_Westminster_and_Elizabeth_Tower_20250522.jpg/960px-Palace_of_Westminster_and_Elizabeth_Tower_20250522.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/99/Palace_of_Westminster_and_Elizabeth_Tower_20250522.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 9717
+    },
+    {
+      "article": "File:Brightons Victorian sewage tunnel.jpg",
+      "credit": "Les Chatfield from Brighton, England",
+      "description": "Egg-section sewer in the Victorian sewer system of Brighton, East Sussex. In the narrow part of the tunnel the flow speed increases thus preventing sediment.",
+      "file": "Brightons Victorian sewage tunnel.jpg",
+      "height": 1600,
+      "license": "CC BY 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Brightons_Victorian_sewage_tunnel.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Brightons_Victorian_sewage_tunnel.jpg/960px-Brightons_Victorian_sewage_tunnel.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/87/Brightons_Victorian_sewage_tunnel.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1066
+    },
+    {
+      "article": "File:Beam engines at Crossness - geograph.org.uk - 6134485.jpg",
+      "credit": "Marathon",
+      "description": "Beam engines at Crossness",
+      "file": "Beam engines at Crossness - geograph.org.uk - 6134485.jpg",
+      "height": 3000,
+      "license": "CC BY-SA 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Beam_engines_at_Crossness_-_geograph.org.uk_-_6134485.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Beam_engines_at_Crossness_-_geograph.org.uk_-_6134485.jpg/960px-Beam_engines_at_Crossness_-_geograph.org.uk_-_6134485.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/91/Beam_engines_at_Crossness_-_geograph.org.uk_-_6134485.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 4000
+    },
+    {
+      "article": "File:Thames Panorama, London - June 2009.jpg",
+      "credit": "Diliff",
+      "description": "Thames Panorama, London: A 2 x 5 segment panorama taken with a Canon 5D and 70-200mm f/2.8L lens at 70mm and f/8, 1/320sec and ISO 100. London Eye and its pier to the left, PS Tattershall Castle to th",
+      "file": "Thames Panorama, London - June 2009.jpg",
+      "height": 4324,
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Thames_Panorama,_London_-_June_2009.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Thames_Panorama%2C_London_-_June_2009.jpg/960px-Thames_Panorama%2C_London_-_June_2009.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Thames_Panorama%2C_London_-_June_2009.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 10110
     }
   ],
   "gutenberg-movable-type-and-jikji": [
@@ -5984,6 +6280,80 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Monarch_butterflies_cluster_in_SC_3.jpg/960px-Monarch_butterflies_cluster_in_SC_3.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "url": "https://upload.wikimedia.org/wikipedia/commons/1/13/Monarch_butterflies_cluster_in_SC_3.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 2400
+    }
+  ],
+  "money-coins-and-paper-currency": [
+    {
+      "article": "File:Great Fish market - Jan Brueghel (I).jpg",
+      "credit": "GoldenArtists",
+      "description": "Great Fish market - Jan Brueghel (I)",
+      "file": "Great Fish market - Jan Brueghel (I).jpg",
+      "height": 5846,
+      "license": "CC BY 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Great_Fish_market_-_Jan_Brueghel_(I).jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Great_Fish_market_-_Jan_Brueghel_%28I%29.jpg/960px-Great_Fish_market_-_Jan_Brueghel_%28I%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/68/Great_Fish_market_-_Jan_Brueghel_%28I%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 8312
+    },
+    {
+      "article": "File:Cowrie shell.jpg",
+      "credit": "MARkarani",
+      "description": "This is an image with the theme \"Rites and Rituals\" from:",
+      "file": "Cowrie shell.jpg",
+      "height": 543,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cowrie_shell.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/4/43/Cowrie_shell.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/43/Cowrie_shell.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 720
+    },
+    {
+      "article": "File:Lydian stater with lion facing bull.jpg",
+      "credit": "Eric Polk",
+      "description": "Lydian Stater with lion facing bull c. 554-546 BCE, gold coin On display at The Museum of Fine Arts, Houston",
+      "file": "Lydian stater with lion facing bull.jpg",
+      "height": 343,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lydian_stater_with_lion_facing_bull.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Lydian_stater_with_lion_facing_bull.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Lydian_stater_with_lion_facing_bull.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 478
+    },
+    {
+      "article": "File:A collection of Ancient Greek silver coins.jpg",
+      "credit": "Arkaio Nomisma",
+      "description": "Different silver denominations (drachm, nomos, stater, didrachm, tetradrachm) from different ancient Greek city-states.",
+      "file": "A collection of Ancient Greek silver coins.jpg",
+      "height": 2135,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_collection_of_Ancient_Greek_silver_coins.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/A_collection_of_Ancient_Greek_silver_coins.jpg/960px-A_collection_of_Ancient_Greek_silver_coins.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/3c/A_collection_of_Ancient_Greek_silver_coins.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2768
+    },
+    {
+      "article": "File:Yuan dynasty banknote with its printing plate 1287.jpg",
+      "credit": "PHGCOM",
+      "description": "Yuan dynasty banknote with its printing wood plate 1287. An upper line reads: 「至元通行寳鈔」 zhì yuán tōng háng bǎo chā (Pinyin left line: 'Phags-pa script) reads: zhì yuán bǎo chāo : to say 「至元寳鈔」. The sma",
+      "file": "Yuan dynasty banknote with its printing plate 1287.jpg",
+      "height": 1918,
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Yuan_dynasty_banknote_with_its_printing_plate_1287.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Yuan_dynasty_banknote_with_its_printing_plate_1287.jpg/960px-Yuan_dynasty_banknote_with_its_printing_plate_1287.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/de/Yuan_dynasty_banknote_with_its_printing_plate_1287.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2631
+    },
+    {
+      "article": "File:Euro coins and banknotes (cropped).jpg",
+      "credit": "Avij (talk · contribs)",
+      "description": "A picture of some Euro banknotes and various Euro coins.",
+      "file": "Euro coins and banknotes (cropped).jpg",
+      "height": 1515,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Euro_coins_and_banknotes_(cropped).jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Euro_coins_and_banknotes_%28cropped%29.jpg/960px-Euro_coins_and_banknotes_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/20/Euro_coins_and_banknotes_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2272
     }
   ],
   "montgolfier-balloon-flights-1783": [
@@ -7824,6 +8194,154 @@ window.PAGE_IMAGES = {
       "width": 6000
     }
   ],
+  "the-alphabet-phoenician-to-roman": [
+    {
+      "article": "File:Hieroglyphs from the tomb of Seti I.jpg",
+      "credit": "unknown Egyptian scribe",
+      "description": "Fragment of a wall with hieroglyphs from the tomb of Seti I (reign c.1294 or 1290 - 1279 BC)",
+      "file": "Hieroglyphs from the tomb of Seti I.jpg",
+      "height": 379,
+      "license": "Copyrighted free use",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hieroglyphs_from_the_tomb_of_Seti_I.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Hieroglyphs_from_the_tomb_of_Seti_I.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Hieroglyphs_from_the_tomb_of_Seti_I.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 589
+    },
+    {
+      "article": "File:Proto-sinaitic-phoenician-latin-alphabet.jpg",
+      "credit": "Rozemarijn vanL",
+      "description": "proto sinaitic, phoenician and latin script, alphabet - development, table",
+      "file": "Proto-sinaitic-phoenician-latin-alphabet.jpg",
+      "height": 220,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Proto-sinaitic-phoenician-latin-alphabet.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Proto-sinaitic-phoenician-latin-alphabet.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Proto-sinaitic-phoenician-latin-alphabet.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 353
+    },
+    {
+      "article": "File:Haifa-maritime-museum-Phoenician-merchant-ship-1.jpg",
+      "credit": "Bukvoed",
+      "description": "National Maritime Museum, Haifa, Israel.",
+      "file": "Haifa-maritime-museum-Phoenician-merchant-ship-1.jpg",
+      "height": 1266,
+      "license": "CC BY 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Haifa-maritime-museum-Phoenician-merchant-ship-1.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Haifa-maritime-museum-Phoenician-merchant-ship-1.jpg/960px-Haifa-maritime-museum-Phoenician-merchant-ship-1.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/86/Haifa-maritime-museum-Phoenician-merchant-ship-1.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1666
+    },
+    {
+      "article": "File:Greek inscription on a stone slab, Roman Age, AM Apeiranthos, 176949.jpg",
+      "credit": "Zde",
+      "description": "Greek inscription on a stone slab. From Naxos of Roman period and late antiquity. Archaeological museum of Apeiranthos on Naxos.",
+      "file": "Greek inscription on a stone slab, Roman Age, AM Apeiranthos, 176949.jpg",
+      "height": 1824,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Greek_inscription_on_a_stone_slab,_Roman_Age,_AM_Apeiranthos,_176949.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Greek_inscription_on_a_stone_slab%2C_Roman_Age%2C_AM_Apeiranthos%2C_176949.jpg/960px-Greek_inscription_on_a_stone_slab%2C_Roman_Age%2C_AM_Apeiranthos%2C_176949.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Greek_inscription_on_a_stone_slab%2C_Roman_Age%2C_AM_Apeiranthos%2C_176949.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2736
+    },
+    {
+      "article": "File:Trajan (2959610060).jpg",
+      "credit": "Jeremy Keith from Brighton & Hove, United Kingdom",
+      "description": "Trajan",
+      "file": "Trajan (2959610060).jpg",
+      "height": 2272,
+      "license": "CC BY 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Trajan_(2959610060).jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Trajan_%282959610060%29.jpg/960px-Trajan_%282959610060%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Trajan_%282959610060%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1704
+    },
+    {
+      "article": "File:Ox head in Baths of Diocletian.JPG",
+      "credit": "Livioandronico2013",
+      "description": "Ox head in Baths of Diocletian",
+      "file": "Ox head in Baths of Diocletian.JPG",
+      "height": 3760,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ox_head_in_Baths_of_Diocletian.JPG",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Ox_head_in_Baths_of_Diocletian.JPG/960px-Ox_head_in_Baths_of_Diocletian.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Ox_head_in_Baths_of_Diocletian.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3620
+    }
+  ],
+  "the-bicycle-karl-drais-1817": [
+    {
+      "article": "File:Mount Tambora Volcano, Sumbawa Island, Indonesia.jpg",
+      "credit": "This image was taken by the NASA Expedition 20 crew.",
+      "description": "This detailed astronaut photograph depicts the summit caldera of the volcano. The huge caldera—6 kilometers in diameter and 1,100 meters deep—formed when Tambora’s estimated 4,000-meter-high peak was ",
+      "file": "Mount Tambora Volcano, Sumbawa Island, Indonesia.jpg",
+      "height": 2828,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mount_Tambora_Volcano,_Sumbawa_Island,_Indonesia.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Mount_Tambora_Volcano%2C_Sumbawa_Island%2C_Indonesia.jpg/960px-Mount_Tambora_Volcano%2C_Sumbawa_Island%2C_Indonesia.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/78/Mount_Tambora_Volcano%2C_Sumbawa_Island%2C_Indonesia.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 4256
+    },
+    {
+      "article": "File:Fernando Fader - Caballos - Google Art Project.jpg",
+      "credit": "Fernando FADER (Francia, Burdeos, 1882 - Argentina, Loza Corral, 1935) –…",
+      "description": "",
+      "file": "Fernando Fader - Caballos - Google Art Project.jpg",
+      "height": 2623,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fernando_Fader_-_Caballos_-_Google_Art_Project.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Fernando_Fader_-_Caballos_-_Google_Art_Project.jpg/960px-Fernando_Fader_-_Caballos_-_Google_Art_Project.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/38/Fernando_Fader_-_Caballos_-_Google_Art_Project.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3763
+    },
+    {
+      "article": "File:Laufmaschine des Karl Drais, 1817 - Deutsches Museum Verkehrszentrum.JPG",
+      "credit": "Mattes",
+      "description": "1817 dandy horse developed by Karl Drais",
+      "file": "Laufmaschine des Karl Drais, 1817 - Deutsches Museum Verkehrszentrum.JPG",
+      "height": 2304,
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Laufmaschine_des_Karl_Drais,_1817_-_Deutsches_Museum_Verkehrszentrum.JPG",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Laufmaschine_des_Karl_Drais%2C_1817_-_Deutsches_Museum_Verkehrszentrum.JPG/960px-Laufmaschine_des_Karl_Drais%2C_1817_-_Deutsches_Museum_Verkehrszentrum.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/72/Laufmaschine_des_Karl_Drais%2C_1817_-_Deutsches_Museum_Verkehrszentrum.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3072
+    },
+    {
+      "article": "File:A match between a race horse, and a hobby horse. - engd. by Gebolidus Crackfardi. MD. L.L.D. & F.R.S.A. LCCN2014649017.tif",
+      "credit": "Johnston, David Claypoole, 1799-1865, engraver",
+      "description": "Title: A match between a race horse, and a hobby horse. / engd. by Gebolidus Crackfardi. MD. L.L.D. & F.R.S.A. Abstract/medium: 1 print : etching ; plate 19.3 x 27.5 cm, on sheet 25.3 x 31.5 cm.",
+      "file": "A match between a race horse, and a hobby horse. - engd. by Gebolidus Crackfardi. MD. L.L.D. & F.R.S.A. LCCN2014649017.tif",
+      "height": 4240,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_match_between_a_race_horse,_and_a_hobby_horse._-_engd._by_Gebolidus_Crackfardi._MD._L.L.D._%26_F.R.S.A._LCCN2014649017.tif",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/A_match_between_a_race_horse%2C_and_a_hobby_horse._-_engd._by_Gebolidus_Crackfardi._MD._L.L.D._%26_F.R.S.A._LCCN2014649017.tif/lossy-page1-960px-A_match_between_a_race_horse%2C_and_a_hobby_horse._-_engd._by_Gebolidus_Crackfardi._MD._L.L.D._%26_F.R.S.A._LCCN2014649017.tif.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d7/A_match_between_a_race_horse%2C_and_a_hobby_horse._-_engd._by_Gebolidus_Crackfardi._MD._L.L.D._%26_F.R.S.A._LCCN2014649017.tif?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 5248
+    },
+    {
+      "article": "File:Michaux boneshaker.jpg",
+      "credit": "Piero at Dutch Wikipedia (Original text: Yesterdays Antique Motorcycles)",
+      "description": "Michaux velocipede 1870",
+      "file": "Michaux boneshaker.jpg",
+      "height": 480,
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Michaux_boneshaker.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/3/31/Michaux_boneshaker.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/31/Michaux_boneshaker.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 640
+    },
+    {
+      "article": "File:Abgestelltes Kinder-Laufrad (nah).jpg",
+      "credit": "August Geyler",
+      "description": "Children's balance bike parked in Herbartstraße. It was secured with a bicycle lock on a bicycle handle next to the newly built gymnasium of the »Ernst-Pinkert« Primary School in 2023.",
+      "file": "Abgestelltes Kinder-Laufrad (nah).jpg",
+      "height": 3732,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Abgestelltes_Kinder-Laufrad_(nah).jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Abgestelltes_Kinder-Laufrad_%28nah%29.jpg/960px-Abgestelltes_Kinder-Laufrad_%28nah%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Abgestelltes_Kinder-Laufrad_%28nah%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 5581
+    }
+  ],
   "the-bone-wars-cope-and-marsh": [
     {
       "article": "File:Washakie Badlands, Wyoming - NARA - 519556.jpg",
@@ -7896,6 +8414,302 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Peabody_Museum_of_Natural_History_-_Triceratops_and_Friends.jpg/960px-Peabody_Museum_of_Natural_History_-_Triceratops_and_Friends.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "url": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Peabody_Museum_of_Natural_History_-_Triceratops_and_Friends.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 6240
+    }
+  ],
+  "the-metre-french-revolution-measurement": [
+    {
+      "article": "File:Älterer Gliedermassstab.jpg",
+      "credit": "ThomasLendt",
+      "description": "Älterer Gliedermassstab; gut für weitere 60 jahre",
+      "file": "Älterer Gliedermassstab.jpg",
+      "height": 4125,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%C3%84lterer_Gliedermassstab.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/%C3%84lterer_Gliedermassstab.jpg/960px-%C3%84lterer_Gliedermassstab.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/ac/%C3%84lterer_Gliedermassstab.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 6191
+    },
+    {
+      "article": "File:11-french revolution 1789.jpg",
+      "credit": "Unknown authorUnknown author",
+      "description": "French Revolution, 1789 Painting; French Revolution, 1789 Art Print for sale",
+      "file": "11-french revolution 1789.jpg",
+      "height": 700,
+      "license": "CC BY-SA 2.5",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:11-french_revolution_1789.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d9/11-french_revolution_1789.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d9/11-french_revolution_1789.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 960
+    },
+    {
+      "article": "File:Obs-Paris-meridienne.jpg",
+      "credit": "FredA",
+      "description": "Salle Méridienne (dite salle Cassini), Observatoire de Paris, XIVe arrondissement",
+      "file": "Obs-Paris-meridienne.jpg",
+      "height": 1290,
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Obs-Paris-meridienne.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Obs-Paris-meridienne.jpg/960px-Obs-Paris-meridienne.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Obs-Paris-meridienne.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 973
+    },
+    {
+      "article": "File:Repeating circle belonging to Dumont d'Urville-MnM 11 NA 25-IMG 5946.JPG",
+      "credit": "Rama",
+      "description": "",
+      "file": "Repeating circle belonging to Dumont d'Urville-MnM 11 NA 25-IMG 5946.JPG",
+      "height": 2910,
+      "license": "CC BY-SA 3.0 fr",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Repeating_circle_belonging_to_Dumont_d%27Urville-MnM_11_NA_25-IMG_5946.JPG",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Repeating_circle_belonging_to_Dumont_d%27Urville-MnM_11_NA_25-IMG_5946.JPG/960px-Repeating_circle_belonging_to_Dumont_d%27Urville-MnM_11_NA_25-IMG_5946.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Repeating_circle_belonging_to_Dumont_d%27Urville-MnM_11_NA_25-IMG_5946.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 4365
+    },
+    {
+      "article": "File:Mètre-étalon Paris.JPG",
+      "credit": "LPLT",
+      "description": "One of the historical (18th century), standard-meter (mètre-étalon) by Chalgrin located at 36, rue de Vaugirard in Paris",
+      "file": "Mètre-étalon Paris.JPG",
+      "height": 2304,
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:M%C3%A8tre-%C3%A9talon_Paris.JPG",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/M%C3%A8tre-%C3%A9talon_Paris.JPG/960px-M%C3%A8tre-%C3%A9talon_Paris.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/22/M%C3%A8tre-%C3%A9talon_Paris.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3072
+    },
+    {
+      "article": "File:Gliedermaßstäbe.jpg",
+      "credit": "Fst76",
+      "description": "v.l.n.r.: 1-m-Kunststoff-Stab, 2-m-Kunststoff-Stab mit zusätzlicher, rückwärts laufender Skala, 2-m-Holz-Stab mit Scharnieren klassischer Bauform, 2-m-Holz-Stab mit verdeckten Scharnieren",
+      "file": "Gliedermaßstäbe.jpg",
+      "height": 1671,
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gliederma%C3%9Fst%C3%A4be.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Gliederma%C3%9Fst%C3%A4be.jpg/960px-Gliederma%C3%9Fst%C3%A4be.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/be/Gliederma%C3%9Fst%C3%A4be.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2313
+    }
+  ],
+  "the-postage-stamp-rowland-hill-1840": [
+    {
+      "article": "File:Frances (Appleton) Longfellow to Emmeline (Austin) Wadsworth, 1837 (822ad329-47bc-4854-8fc1-0a9a61106c34).jpg",
+      "credit": "Fanny (Appleton) Longfellow (1817-1861)",
+      "description": "Manuscript letter Archives Number: 1011/002.001-007#001 [p. 3?] th. I cannot let my envelope go most sweet Bruin without enuchong) I with such a discussion of my visit to Court as 3 minutes & a half-s",
+      "file": "Frances (Appleton) Longfellow to Emmeline (Austin) Wadsworth, 1837 (822ad329-47bc-4854-8fc1-0a9a61106c34).jpg",
+      "height": 2543,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Frances_(Appleton)_Longfellow_to_Emmeline_(Austin)_Wadsworth,_1837_(822ad329-47bc-4854-8fc1-0a9a61106c34).jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Frances_%28Appleton%29_Longfellow_to_Emmeline_%28Austin%29_Wadsworth%2C_1837_%28822ad329-47bc-4854-8fc1-0a9a61106c34%29.jpg/960px-Frances_%28Appleton%29_Longfellow_to_Emmeline_%28Austin%29_Wadsworth%2C_1837_%28822ad329-47bc-4854-8fc1-0a9a61106c34%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/48/Frances_%28Appleton%29_Longfellow_to_Emmeline_%28Austin%29_Wadsworth%2C_1837_%28822ad329-47bc-4854-8fc1-0a9a61106c34%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3503
+    },
+    {
+      "article": "File:Royal Mail Coach c1820.jpg",
+      "credit": "Martinvl",
+      "description": "A three-quarter rear view of a Royal Mail Coach on exhibition at the Science Museum, London. A note alongside the exhibit states that this coach is believed to have been built in about 1820. However t",
+      "file": "Royal Mail Coach c1820.jpg",
+      "height": 3220,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Royal_Mail_Coach_c1820.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Royal_Mail_Coach_c1820.jpg/960px-Royal_Mail_Coach_c1820.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Royal_Mail_Coach_c1820.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 4215
+    },
+    {
+      "article": "File:Rowland Hill statue, London.JPG",
+      "credit": "Eluveitie",
+      "description": "Statue of Sir Rowland Hill outside King Edward Building, City of London",
+      "file": "Rowland Hill statue, London.JPG",
+      "height": 1790,
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rowland_Hill_statue,_London.JPG",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Rowland_Hill_statue%2C_London.JPG/960px-Rowland_Hill_statue%2C_London.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Rowland_Hill_statue%2C_London.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1188
+    },
+    {
+      "article": "File:Penny black.jpg",
+      "credit": "General Post Office of the United Kingdom of Great Britain and Ireland",
+      "description": "First world postal stamp ever issued : the Penny Black, Great Britain, 1840.",
+      "file": "Penny black.jpg",
+      "height": 570,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Penny_black.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/3/36/Penny_black.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/36/Penny_black.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 490
+    },
+    {
+      "article": "File:Penny Black sheet.jpg",
+      "credit": "UK Post Office",
+      "description": "UK Postage stamps, sheet of Penny Black",
+      "file": "Penny Black sheet.jpg",
+      "height": 524,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Penny_Black_sheet.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Penny_Black_sheet.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Penny_Black_sheet.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 699
+    },
+    {
+      "article": "File:Music collection, Postage stamps, Rostov-on-Don, Russia.jpg",
+      "credit": "Vyacheslav Argenberg",
+      "description": "Music collection and postage stamps. Rostov-on-Don, Russia.",
+      "file": "Music collection, Postage stamps, Rostov-on-Don, Russia.jpg",
+      "height": 3264,
+      "license": "CC BY 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Music_collection,_Postage_stamps,_Rostov-on-Don,_Russia.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Music_collection%2C_Postage_stamps%2C_Rostov-on-Don%2C_Russia.jpg/960px-Music_collection%2C_Postage_stamps%2C_Rostov-on-Don%2C_Russia.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Music_collection%2C_Postage_stamps%2C_Rostov-on-Don%2C_Russia.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 4912
+    }
+  ],
+  "the-potato-andes-to-europe-and-ireland": [
+    {
+      "article": "File:Peru terrace farming.JPG",
+      "credit": "J. Thompson (talk) 21:23, 2 November 2008 (UTC)",
+      "description": "In the South American country of w:Peru, terraced farming has for centuries been a popular method to maximize potential agricultural land on the steep Andean slopes. Such methods are also utilized wid",
+      "file": "Peru terrace farming.JPG",
+      "height": 1704,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Peru_terrace_farming.JPG",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Peru_terrace_farming.JPG/960px-Peru_terrace_farming.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Peru_terrace_farming.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2272
+    },
+    {
+      "article": "File:Types of Potatoes in Peru.jpg",
+      "credit": "Cathetovar",
+      "description": "This media was uploaded as part of Wiki Loves Folklore 2026 international photographic contest.",
+      "file": "Types of Potatoes in Peru.jpg",
+      "height": 1848,
+      "license": "CC BY 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Types_of_Potatoes_in_Peru.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Types_of_Potatoes_in_Peru.jpg/960px-Types_of_Potatoes_in_Peru.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Types_of_Potatoes_in_Peru.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 4000
+    },
+    {
+      "article": "File:Potato flowers 2016 G1.jpg",
+      "credit": "George Chernilevsky",
+      "description": "Potato flowers. Ukraine, Vinnytsia district, Vinnytsia region",
+      "file": "Potato flowers 2016 G1.jpg",
+      "height": 3700,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Potato_flowers_2016_G1.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Potato_flowers_2016_G1.jpg/960px-Potato_flowers_2016_G1.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/99/Potato_flowers_2016_G1.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 5200
+    },
+    {
+      "article": "File:The Potato Eaters - Vincent van Gogh - .jpg",
+      "credit": "Vincent van Gogh",
+      "description": "Van Gogh: The Potato Eaters, April 1885, Study",
+      "file": "The Potato Eaters - Vincent van Gogh - .jpg",
+      "height": 501,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Potato_Eaters_-_Vincent_van_Gogh_-_.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5c/The_Potato_Eaters_-_Vincent_van_Gogh_-_.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/5c/The_Potato_Eaters_-_Vincent_van_Gogh_-_.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 700
+    },
+    {
+      "article": "File:Late blight on potato leaf 2.jpg",
+      "credit": "Howard F. Schwartz, Colorado State University, United States",
+      "description": "A potato leaflet showing late blight infection caused by Phytophthora infestans on a potato field at Peckham.",
+      "file": "Late blight on potato leaf 2.jpg",
+      "height": 1928,
+      "license": "CC BY 3.0 us",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Late_blight_on_potato_leaf_2.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Late_blight_on_potato_leaf_2.jpg/960px-Late_blight_on_potato_leaf_2.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Late_blight_on_potato_leaf_2.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3072
+    },
+    {
+      "article": "File:Variety of exotic potatoes.jpg",
+      "credit": "flickr4jazz",
+      "description": "A variety of exotic potatoes, Union Square Greenmarket, New York City",
+      "file": "Variety of exotic potatoes.jpg",
+      "height": 932,
+      "license": "CC BY 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Variety_of_exotic_potatoes.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Variety_of_exotic_potatoes.jpg/960px-Variety_of_exotic_potatoes.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Variety_of_exotic_potatoes.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1400
+    }
+  ],
+  "the-teddy-bear-1902": [
+    {
+      "article": "File:Mississipi Cypress Swamp 2 (8728783145).jpg",
+      "credit": "Nick Shields",
+      "description": "Mississipi Cypress Swamp 2",
+      "file": "Mississipi Cypress Swamp 2 (8728783145).jpg",
+      "height": 3672,
+      "license": "CC BY 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mississipi_Cypress_Swamp_2_(8728783145).jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Mississipi_Cypress_Swamp_2_%288728783145%29.jpg/960px-Mississipi_Cypress_Swamp_2_%288728783145%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/72/Mississipi_Cypress_Swamp_2_%288728783145%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 4896
+    },
+    {
+      "article": "File:Black Bear - Pat Bayle State Forest - Grand Marais - Minnesota wildlife (34931197556).jpg",
+      "credit": "Andy Witchger",
+      "description": "Black Bear - Pat Bayle State Forest - Grand Marais - Minnesota wildlife",
+      "file": "Black Bear - Pat Bayle State Forest - Grand Marais - Minnesota wildlife (34931197556).jpg",
+      "height": 3245,
+      "license": "CC BY 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Black_Bear_-_Pat_Bayle_State_Forest_-_Grand_Marais_-_Minnesota_wildlife_(34931197556).jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Black_Bear_-_Pat_Bayle_State_Forest_-_Grand_Marais_-_Minnesota_wildlife_%2834931197556%29.jpg/960px-Black_Bear_-_Pat_Bayle_State_Forest_-_Grand_Marais_-_Minnesota_wildlife_%2834931197556%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Black_Bear_-_Pat_Bayle_State_Forest_-_Grand_Marais_-_Minnesota_wildlife_%2834931197556%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2279
+    },
+    {
+      "article": "File:Drawing the line in Mississipi.jpg",
+      "credit": "Clifford K. Berryman",
+      "description": "Cartoon in th Washington Post.",
+      "file": "Drawing the line in Mississipi.jpg",
+      "height": 1551,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Drawing_the_line_in_Mississipi.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Drawing_the_line_in_Mississipi.jpg/960px-Drawing_the_line_in_Mississipi.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Drawing_the_line_in_Mississipi.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1175
+    },
+    {
+      "article": "File:“To the Woods!” Cartoon Featuring President Theodore Roosevelt and the Teddy Bear Character (3678707841).jpg",
+      "credit": "Clifford K. Berryman",
+      "description": "U.S. National Archives' Local Identifier: NWL-46-BERRYMAN-A030 From: Series: Berryman Political Cartoon Collection, compiled 1896 – 1949 (Record Group 46) Created by: U.S. Senate. Office of Senate Cur",
+      "file": "“To the Woods!” Cartoon Featuring President Theodore Roosevelt and the Teddy Bear Character (3678707841).jpg",
+      "height": 787,
+      "license": "No restrictions",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E2%80%9CTo_the_Woods!%E2%80%9D_Cartoon_Featuring_President_Theodore_Roosevelt_and_the_Teddy_Bear_Character_(3678707841).jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/e/eb/%E2%80%9CTo_the_Woods%21%E2%80%9D_Cartoon_Featuring_President_Theodore_Roosevelt_and_the_Teddy_Bear_Character_%283678707841%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/eb/%E2%80%9CTo_the_Woods%21%E2%80%9D_Cartoon_Featuring_President_Theodore_Roosevelt_and_the_Teddy_Bear_Character_%283678707841%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 734
+    },
+    {
+      "article": "File:Steiff Original Teddy um 1950.jpg",
+      "credit": "Oberlehrer Erbsenzähler",
+      "description": "Steiff Original Teddy, produced 1950",
+      "file": "Steiff Original Teddy um 1950.jpg",
+      "height": 933,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Steiff_Original_Teddy_um_1950.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/d/db/Steiff_Original_Teddy_um_1950.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/db/Steiff_Original_Teddy_um_1950.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 600
+    },
+    {
+      "article": "File:2023 Pluszowy miś.jpg",
+      "credit": "Jacek Halicki",
+      "description": "Teddy bear",
+      "file": "2023 Pluszowy miś.jpg",
+      "height": 3444,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2023_Pluszowy_mi%C5%9B.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/2023_Pluszowy_mi%C5%9B.jpg/960px-2023_Pluszowy_mi%C5%9B.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/60/2023_Pluszowy_mi%C5%9B.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3295
     }
   ],
   "the-telephone-sound-to-wire-1876": [
@@ -8044,6 +8858,80 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Fins_to_hands.png/960px-Fins_to_hands.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "url": "https://upload.wikimedia.org/wikipedia/commons/3/35/Fins_to_hands.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 2576
+    }
+  ],
+  "time-zones-1883-railroads": [
+    {
+      "article": "File:Sundial on the porch of St. Giles Church, Chesterton.jpg",
+      "credit": "DeFacto",
+      "description": "Sundial on the porch of St. Giles Church, Chesterton, Warwickshire.",
+      "file": "Sundial on the porch of St. Giles Church, Chesterton.jpg",
+      "height": 3098,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sundial_on_the_porch_of_St._Giles_Church,_Chesterton.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Sundial_on_the_porch_of_St._Giles_Church%2C_Chesterton.jpg/960px-Sundial_on_the_porch_of_St._Giles_Church%2C_Chesterton.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/58/Sundial_on_the_porch_of_St._Giles_Church%2C_Chesterton.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 4398
+    },
+    {
+      "article": "File:Pendulum clock by Jacob Kock, antique furniture photography, IMG 0931 edit.jpg",
+      "credit": "Christoph Braun",
+      "description": "A gilded Gustavian style pendulum clock by Jacob Kock, Stockholm (Swedish watchmaker, 1737–1805).",
+      "file": "Pendulum clock by Jacob Kock, antique furniture photography, IMG 0931 edit.jpg",
+      "height": 4622,
+      "license": "CC0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pendulum_clock_by_Jacob_Kock,_antique_furniture_photography,_IMG_0931_edit.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Pendulum_clock_by_Jacob_Kock%2C_antique_furniture_photography%2C_IMG_0931_edit.jpg/960px-Pendulum_clock_by_Jacob_Kock%2C_antique_furniture_photography%2C_IMG_0931_edit.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Pendulum_clock_by_Jacob_Kock%2C_antique_furniture_photography%2C_IMG_0931_edit.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3378
+    },
+    {
+      "article": "File:January 1883 Eastern Railroad timetable for Salem - inside.jpg",
+      "credit": "Eastern Railroad",
+      "description": "Inside of an 1883 Eastern Railroad schedule showing service to Salem",
+      "file": "January 1883 Eastern Railroad timetable for Salem - inside.jpg",
+      "height": 2196,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:January_1883_Eastern_Railroad_timetable_for_Salem_-_inside.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/January_1883_Eastern_Railroad_timetable_for_Salem_-_inside.jpg/960px-January_1883_Eastern_Railroad_timetable_for_Salem_-_inside.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/January_1883_Eastern_Railroad_timetable_for_Salem_-_inside.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2694
+    },
+    {
+      "article": "File:North American Time Zones 2026.png",
+      "credit": "CIA World Factbook",
+      "description": "English (en): Map showing the Standard Time Zones of the North America UTC-9 UTC-8 UTC-7 UTC-6 UTC-5 UTC-4 Outside of North America",
+      "file": "North American Time Zones 2026.png",
+      "height": 1113,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:North_American_Time_Zones_2026.png",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/North_American_Time_Zones_2026.png/960px-North_American_Time_Zones_2026.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/de/North_American_Time_Zones_2026.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1337
+    },
+    {
+      "article": "File:Clock by the railroad station of Cartagena.jpg",
+      "credit": "Øyvind Holmstad",
+      "description": "Clock by the railroad station of Cartagena.",
+      "file": "Clock by the railroad station of Cartagena.jpg",
+      "height": 3648,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Clock_by_the_railroad_station_of_Cartagena.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Clock_by_the_railroad_station_of_Cartagena.jpg/960px-Clock_by_the_railroad_station_of_Cartagena.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/66/Clock_by_the_railroad_station_of_Cartagena.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 5472
+    },
+    {
+      "article": "File:World Time Zones Map(1).png",
+      "credit": "UnaitxuGV, Heitordp and others",
+      "description": "Map of current de facto time zones.",
+      "file": "World Time Zones Map(1).png",
+      "height": 2157,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:World_Time_Zones_Map(1).png",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/World_Time_Zones_Map%281%29.png/960px-World_Time_Zones_Map%281%29.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/95/World_Time_Zones_Map%281%29.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 4000
     }
   ],
   "transatlantic-telegraph-cable-1858-1866": [
@@ -8342,6 +9230,80 @@ window.PAGE_IMAGES = {
       "width": 3839
     }
   ],
+  "velcro-george-de-mestral-1941": [
+    {
+      "article": "File:Jura landscape.jpg",
+      "credit": "Peter Sabol",
+      "description": "Landscape in Jura near La Cure. Above 1000 m altitude, Jura's meadows offer a picturesque scenery.",
+      "file": "Jura landscape.jpg",
+      "height": 2592,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jura_landscape.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Jura_landscape.jpg/960px-Jura_landscape.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Jura_landscape.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 4608
+    },
+    {
+      "article": "File:Burdock burrs - geograph.org.uk - 6577169.jpg",
+      "credit": "M J Richardson",
+      "description": "Burdock burrs",
+      "file": "Burdock burrs - geograph.org.uk - 6577169.jpg",
+      "height": 2881,
+      "license": "CC BY-SA 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Burdock_burrs_-_geograph.org.uk_-_6577169.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Burdock_burrs_-_geograph.org.uk_-_6577169.jpg/960px-Burdock_burrs_-_geograph.org.uk_-_6577169.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/58/Burdock_burrs_-_geograph.org.uk_-_6577169.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2884
+    },
+    {
+      "article": "File:Burdock Hooks.jpg",
+      "credit": "Prosthetic Head",
+      "description": "Macro photograph of burdock burs with hooks clearly visible.",
+      "file": "Burdock Hooks.jpg",
+      "height": 2667,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Burdock_Hooks.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Burdock_Hooks.jpg/960px-Burdock_Hooks.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Burdock_Hooks.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 4000
+    },
+    {
+      "article": "File:Micrograph of hook and loop fastener,(Velcro like).jpg",
+      "credit": "Natural Philo",
+      "description": "Velcro-like hook-and-loop fastener photographed using a low power microscope, (under coloured lighting).",
+      "file": "Micrograph of hook and loop fastener,(Velcro like).jpg",
+      "height": 256,
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Micrograph_of_hook_and_loop_fastener,(Velcro_like).jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Micrograph_of_hook_and_loop_fastener%2C%28Velcro_like%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Micrograph_of_hook_and_loop_fastener%2C%28Velcro_like%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 384
+    },
+    {
+      "article": "File:Hook and loop fastener collage.png",
+      "credit": "Taylor 49 (talk)",
+      "description": "Hook and loop fastener",
+      "file": "Hook and loop fastener collage.png",
+      "height": 760,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hook_and_loop_fastener_collage.png",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Hook_and_loop_fastener_collage.png/960px-Hook_and_loop_fastener_collage.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Hook_and_loop_fastener_collage.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1200
+    },
+    {
+      "article": "File:Stride rite sneakers 10101.jpeg",
+      "credit": "Zoe1013",
+      "description": "A pair of Stride rite sneakers",
+      "file": "Stride rite sneakers 10101.jpeg",
+      "height": 3024,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Stride_rite_sneakers_10101.jpeg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Stride_rite_sneakers_10101.jpeg/960px-Stride_rite_sneakers_10101.jpeg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/60/Stride_rite_sneakers_10101.jpeg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 4032
+    }
+  ],
   "voyager-missions-grand-tour": [
     {
       "article": "File:Quartet of Ringed Giants - Jupiter, Saturn, Uranus and Neptune - NASA-ESA JWST Webb Space Telescope (53100897700).png",
@@ -8414,6 +9376,80 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/The_Sounds_of_Earth_Record_Cover_-_GPN-2000-001978.jpg/960px-The_Sounds_of_Earth_Record_Cover_-_GPN-2000-001978.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "url": "https://upload.wikimedia.org/wikipedia/commons/5/56/The_Sounds_of_Earth_Record_Cover_-_GPN-2000-001978.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 2215
+    }
+  ],
+  "why-english-has-two-words-cow-beef-pig-pork": [
+    {
+      "article": "File:Grazing cows near Ales Stenar.jpg",
+      "credit": "OleNeitzel",
+      "description": "Cattle grazing near Ales Stenar in Skåne, Sweden. The Baltic Sea in the background.",
+      "file": "Grazing cows near Ales Stenar.jpg",
+      "height": 3930,
+      "license": "CC BY 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Grazing_cows_near_Ales_Stenar.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Grazing_cows_near_Ales_Stenar.jpg/960px-Grazing_cows_near_Ales_Stenar.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Grazing_cows_near_Ales_Stenar.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 5895
+    },
+    {
+      "article": "File:Bayeux Tapestry Scene 34 (cropped).png",
+      "credit": "Université de Caen Normandie · CNRS · ENSICAEN d'après la campagne…",
+      "description": "Scène de la Tapisserie de Bayeux, aussi connue sous le nom de Tapisserie de la reine Mathilde, et plus anciennement « Telle du Conquest » (pour « toile de la Conquête ») est une broderie du XIe siècle",
+      "file": "Bayeux Tapestry Scene 34 (cropped).png",
+      "height": 3708,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bayeux_Tapestry_Scene_34_(cropped).png",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Bayeux_Tapestry_Scene_34_%28cropped%29.png/960px-Bayeux_Tapestry_Scene_34_%28cropped%29.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Bayeux_Tapestry_Scene_34_%28cropped%29.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 8866
+    },
+    {
+      "article": "File:Rochester Castle Keep and Bailey 0038stcp.JPG",
+      "credit": "Clem Rutter, Rochester, Kent",
+      "description": "Rochester Castle (Perspective fixed and cropped.) This is a photo of listed building number 1336100.",
+      "file": "Rochester Castle Keep and Bailey 0038stcp.JPG",
+      "height": 2003,
+      "license": "CC BY 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rochester_Castle_Keep_and_Bailey_0038stcp.JPG",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Rochester_Castle_Keep_and_Bailey_0038stcp.JPG/960px-Rochester_Castle_Keep_and_Bailey_0038stcp.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/13/Rochester_Castle_Keep_and_Bailey_0038stcp.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3476
+    },
+    {
+      "article": "File:Pigs on a farm in Rust, Burgenland, Austria, 20220425 1354 5124.jpg",
+      "credit": "Jakub Hałun",
+      "description": "Pigs on a farm in Rust, Burgenland, Austria",
+      "file": "Pigs on a farm in Rust, Burgenland, Austria, 20220425 1354 5124.jpg",
+      "height": 2940,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pigs_on_a_farm_in_Rust,_Burgenland,_Austria,_20220425_1354_5124.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Pigs_on_a_farm_in_Rust%2C_Burgenland%2C_Austria%2C_20220425_1354_5124.jpg/960px-Pigs_on_a_farm_in_Rust%2C_Burgenland%2C_Austria%2C_20220425_1354_5124.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Pigs_on_a_farm_in_Rust%2C_Burgenland%2C_Austria%2C_20220425_1354_5124.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 4404
+    },
+    {
+      "article": "File:15th century French banqueting.jpg",
+      "credit": "Attributed to Loyset Liédet",
+      "description": "Enluminure extraite d’Histoire d'Olivier de Castille et d'Artus d'Algarbe, folio 181v. La table d'honneur est isolée sous un dais, tandis que le gros des convives se répartit le long d'une table, dont",
+      "file": "15th century French banqueting.jpg",
+      "height": 595,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:15th_century_French_banqueting.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a8/15th_century_French_banqueting.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/15th_century_French_banqueting.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 600
+    },
+    {
+      "article": "File:Roast topside of beef.jpg",
+      "credit": "Acabashi",
+      "description": "Roast beef topside pre-marinaded with salt, cracked black pepper, paprika and cumin, in cornflower oil.Camera: Canon EOS 6D with Canon EF 24-105mm F4L IS USM lens.Software: RAW file lens-corrected, op",
+      "file": "Roast topside of beef.jpg",
+      "height": 3084,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Roast_topside_of_beef.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Roast_topside_of_beef.jpg/960px-Roast_topside_of_beef.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Roast_topside_of_beef.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3084
     }
   ],
   "wolves-return-to-yellowstone-1995": [
@@ -8636,6 +9672,80 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/%D0%9A%D0%B0%D0%BF%D1%81%D1%83%D0%BB%D0%B0_%D0%B2_%D0%BC%D0%B5%D0%BC%D0%BE%D1%80%D0%B8%D0%B0%D0%BB%D0%B5_%D0%BD%D0%B0_%D0%BC%D0%B5%D1%81%D1%82%D0%B5_%D0%BF%D1%80%D0%B8%D0%B7%D0%B5%D0%BC%D0%BB%D0%B5%D0%BD%D0%B8%D1%8F_%D0%BF%D0%B5%D1%80%D0%B2%D0%BE%D0%B3%D0%BE_%D0%B2_%D0%BC%D0%B8%D1%80%D0%B5_%D0%BA%D0%BE%D1%81%D0%BC%D0%BE%D0%BD%D0%B0%D0%B2%D1%82%D0%B0_%D0%93%D0%B0%D0%B3%D0%B0%D1%80%D0%B8%D0%BD%D0%B0_%D0%AE._%D0%90.JPG/960px-%D0%9A%D0%B0%D0%BF%D1%81%D1%83%D0%BB%D0%B0_%D0%B2_%D0%BC%D0%B5%D0%BC%D0%BE%D1%80%D0%B8%D0%B0%D0%BB%D0%B5_%D0%BD%D0%B0_%D0%BC%D0%B5%D1%81%D1%82%D0%B5_%D0%BF%D1%80%D0%B8%D0%B7%D0%B5%D0%BC%D0%BB%D0%B5%D0%BD%D0%B8%D1%8F_%D0%BF%D0%B5%D1%80%D0%B2%D0%BE%D0%B3%D0%BE_%D0%B2_%D0%BC%D0%B8%D1%80%D0%B5_%D0%BA%D0%BE%D1%81%D0%BC%D0%BE%D0%BD%D0%B0%D0%B2%D1%82%D0%B0_%D0%93%D0%B0%D0%B3%D0%B0%D1%80%D0%B8%D0%BD%D0%B0_%D0%AE._%D0%90.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "url": "https://upload.wikimedia.org/wikipedia/commons/2/2d/%D0%9A%D0%B0%D0%BF%D1%81%D1%83%D0%BB%D0%B0_%D0%B2_%D0%BC%D0%B5%D0%BC%D0%BE%D1%80%D0%B8%D0%B0%D0%BB%D0%B5_%D0%BD%D0%B0_%D0%BC%D0%B5%D1%81%D1%82%D0%B5_%D0%BF%D1%80%D0%B8%D0%B7%D0%B5%D0%BC%D0%BB%D0%B5%D0%BD%D0%B8%D1%8F_%D0%BF%D0%B5%D1%80%D0%B2%D0%BE%D0%B3%D0%BE_%D0%B2_%D0%BC%D0%B8%D1%80%D0%B5_%D0%BA%D0%BE%D1%81%D0%BC%D0%BE%D0%BD%D0%B0%D0%B2%D1%82%D0%B0_%D0%93%D0%B0%D0%B3%D0%B0%D1%80%D0%B8%D0%BD%D0%B0_%D0%AE._%D0%90.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 5184
+    }
+  ],
+  "zero-and-our-numbers": [
+    {
+      "article": "File:Colosseum-Entrance LIII.jpg",
+      "credit": "This image was produced by me, David Castor (user:dcastor). The pictures I…",
+      "description": "Number above entrance 53 to the Colosseum.",
+      "file": "Colosseum-Entrance LIII.jpg",
+      "height": 2592,
+      "license": "CC0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Colosseum-Entrance_LIII.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Colosseum-Entrance_LIII.jpg/960px-Colosseum-Entrance_LIII.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/74/Colosseum-Entrance_LIII.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2592
+    },
+    {
+      "article": "File:Counting board with calculi.jpg",
+      "credit": "Jacobolus",
+      "description": "The exact form and use of ancient Greek, Roman, Egyptian, and other ancient counting boards (abacuses) is unknown. Few physical artifacts remain, because most counting boards were made of perishable m",
+      "file": "Counting board with calculi.jpg",
+      "height": 2342,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Counting_board_with_calculi.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Counting_board_with_calculi.jpg/960px-Counting_board_with_calculi.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/93/Counting_board_with_calculi.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2130
+    },
+    {
+      "article": "File:Bakhshali numerals 1.jpg",
+      "credit": "Augustus Hoernle (1841-1918)",
+      "description": "The usual form of the numeral figures used in the w:Bakhshali manuscript",
+      "file": "Bakhshali numerals 1.jpg",
+      "height": 295,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bakhshali_numerals_1.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Bakhshali_numerals_1.jpg/960px-Bakhshali_numerals_1.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/64/Bakhshali_numerals_1.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1955
+    },
+    {
+      "article": "File:Bakhshali manuscript zero detail.jpg",
+      "credit": "National Geographic",
+      "description": "Bakhshali manuscript zero detail",
+      "file": "Bakhshali manuscript zero detail.jpg",
+      "height": 202,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bakhshali_manuscript_zero_detail.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/8/83/Bakhshali_manuscript_zero_detail.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/83/Bakhshali_manuscript_zero_detail.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 498
+    },
+    {
+      "article": "File:Liber abbaci magliab f124r.jpg",
+      "credit": "",
+      "description": "",
+      "file": "Liber abbaci magliab f124r.jpg",
+      "height": 1137,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Liber_abbaci_magliab_f124r.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/0/04/Liber_abbaci_magliab_f124r.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/04/Liber_abbaci_magliab_f124r.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 744
+    },
+    {
+      "article": "File:Citizen SLD-100NR calculator.jpg",
+      "credit": "LoMit",
+      "description": "Citizen SLD-100NR pocket electronic calculator powered by solar cells and battery",
+      "file": "Citizen SLD-100NR calculator.jpg",
+      "height": 3078,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Citizen_SLD-100NR_calculator.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Citizen_SLD-100NR_calculator.jpg/960px-Citizen_SLD-100NR_calculator.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Citizen_SLD-100NR_calculator.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2517
     }
   ]
 };
