@@ -2275,7 +2275,18 @@ window.PAGE_IMAGES = {
       "url": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Sucre_blanc_cassonade_complet_rapadura.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 1149
     },
-    null,
+    {
+      "article": "Toronto",
+      "credit": "Dillan Payne",
+      "description": "View of the Toronto Skyline from Snake Island",
+      "file": "Toronto_Skyline_from_Snake_Island,_September_11_2026_(01).jpg",
+      "height": 4042,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toronto_Skyline_from_Snake_Island,_September_11_2026_(01).jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Toronto_Skyline_from_Snake_Island%2C_September_11_2026_%2801%29.jpg/960px-Toronto_Skyline_from_Snake_Island%2C_September_11_2026_%2801%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Toronto_Skyline_from_Snake_Island%2C_September_11_2026_%2801%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 6736
+    },
     {
       "article": "Toronto General Hospital",
       "credit": "Wladyslaw",
@@ -2303,28 +2314,28 @@ window.PAGE_IMAGES = {
   ],
   "ether-day-1846": [
     {
-      "article": "Massachusetts General Hospital",
+      "article": "Bulfinch Building",
       "credit": "Kenneth C. Zirkel",
-      "description": "Massachusetts General Hospital: Lunder Building at left; main entrance at center; Wang Building at right. Boston, Massachusetts",
-      "file": "Massachusetts_General_Hospital_main_entrance.jpg",
-      "height": 1970,
+      "description": "Bulfinch Building at Massachusetts General Hospital, taken 2024",
+      "file": "Bulfinch_Building_at_Massachusetts_General_Hospital,_2024.jpg",
+      "height": 1367,
       "license": "CC BY 4.0",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Massachusetts_General_Hospital_main_entrance.jpg",
-      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Massachusetts_General_Hospital_main_entrance.jpg/960px-Massachusetts_General_Hospital_main_entrance.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Massachusetts_General_Hospital_main_entrance.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bulfinch_Building_at_Massachusetts_General_Hospital,_2024.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Bulfinch_Building_at_Massachusetts_General_Hospital%2C_2024.jpg/960px-Bulfinch_Building_at_Massachusetts_General_Hospital%2C_2024.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Bulfinch_Building_at_Massachusetts_General_Hospital%2C_2024.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 3600
     },
     {
-      "article": "Diethyl ether",
-      "credit": "Benjah-bmm27",
-      "description": "3D structure of diethyl ether",
-      "file": "Diethyl-ether-3D-balls.png",
-      "height": 537,
+      "article": "Dentist",
+      "credit": "U.S. Navy photo by Chief Photographer’s Mate Eric A. Clement.",
+      "description": "At sea aboard USS Theodore Roosevelt (CVN 71) Jan. 24, 2003 -- Navy Dentist Lt. Benjamin Anderson (seated left) from Farmville, Va., and Dental Technician Lennard Henry from Ashland, Ky., perform a ro",
+      "file": "US_Navy_030124-N-1328C-510_Navy_dentist_treats_patients_aboard_ship.jpg",
+      "height": 1368,
       "license": "Public domain",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Diethyl-ether-3D-balls.png",
-      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Diethyl-ether-3D-balls.png/960px-Diethyl-ether-3D-balls.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Diethyl-ether-3D-balls.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-      "width": 1100
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:US_Navy_030124-N-1328C-510_Navy_dentist_treats_patients_aboard_ship.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/US_Navy_030124-N-1328C-510_Navy_dentist_treats_patients_aboard_ship.jpg/960px-US_Navy_030124-N-1328C-510_Navy_dentist_treats_patients_aboard_ship.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/17/US_Navy_030124-N-1328C-510_Navy_dentist_treats_patients_aboard_ship.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2100
     },
     {
       "article": "Ether Dome",
@@ -2351,16 +2362,16 @@ window.PAGE_IMAGES = {
       "width": 777
     },
     {
-      "article": "Anesthesia",
-      "credit": "William Campbell",
-      "description": "Mike Jimenez and Ed Bangs examining a gray wolf in Yellowstone National Park",
-      "file": "A_gray_wolf_being_radio-collared.jpg",
-      "height": 1056,
-      "license": "CC0",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_gray_wolf_being_radio-collared.jpg",
-      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/A_gray_wolf_being_radio-collared.jpg/960px-A_gray_wolf_being_radio-collared.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/1/13/A_gray_wolf_being_radio-collared.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-      "width": 1620
+      "article": "Operating theater",
+      "credit": "Chainwit.",
+      "description": "Panyananthaphikkhu Chonprathan Medical Centre's operating room",
+      "file": "Thailand_Nonthaburi_ศูนย์การแพทย์ปัญญานันทภิกขุ_ชลประทาน_(ธันวาคม_2022)_operating_room.jpg",
+      "height": 3024,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Thailand_Nonthaburi_%E0%B8%A8%E0%B8%B9%E0%B8%99%E0%B8%A2%E0%B9%8C%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B9%81%E0%B8%9E%E0%B8%97%E0%B8%A2%E0%B9%8C%E0%B8%9B%E0%B8%B1%E0%B8%8D%E0%B8%8D%E0%B8%B2%E0%B8%99%E0%B8%B1%E0%B8%99%E0%B8%97%E0%B8%A0%E0%B8%B4%E0%B8%81%E0%B8%82%E0%B8%B8_%E0%B8%8A%E0%B8%A5%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%97%E0%B8%B2%E0%B8%99_(%E0%B8%98%E0%B8%B1%E0%B8%99%E0%B8%A7%E0%B8%B2%E0%B8%84%E0%B8%A1_2022)_operating_room.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Thailand_Nonthaburi_%E0%B8%A8%E0%B8%B9%E0%B8%99%E0%B8%A2%E0%B9%8C%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B9%81%E0%B8%9E%E0%B8%97%E0%B8%A2%E0%B9%8C%E0%B8%9B%E0%B8%B1%E0%B8%8D%E0%B8%8D%E0%B8%B2%E0%B8%99%E0%B8%B1%E0%B8%99%E0%B8%97%E0%B8%A0%E0%B8%B4%E0%B8%81%E0%B8%82%E0%B8%B8_%E0%B8%8A%E0%B8%A5%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%97%E0%B8%B2%E0%B8%99_%28%E0%B8%98%E0%B8%B1%E0%B8%99%E0%B8%A7%E0%B8%B2%E0%B8%84%E0%B8%A1_2022%29_operating_room.jpg/960px-thumbnail.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Thailand_Nonthaburi_%E0%B8%A8%E0%B8%B9%E0%B8%99%E0%B8%A2%E0%B9%8C%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B9%81%E0%B8%9E%E0%B8%97%E0%B8%A2%E0%B9%8C%E0%B8%9B%E0%B8%B1%E0%B8%8D%E0%B8%8D%E0%B8%B2%E0%B8%99%E0%B8%B1%E0%B8%99%E0%B8%97%E0%B8%A0%E0%B8%B4%E0%B8%81%E0%B8%82%E0%B8%B8_%E0%B8%8A%E0%B8%A5%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%97%E0%B8%B2%E0%B8%99_%28%E0%B8%98%E0%B8%B1%E0%B8%99%E0%B8%A7%E0%B8%B2%E0%B8%84%E0%B8%A1_2022%29_operating_room.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 4032
     }
   ],
   "florence-nightingale-hospital-reform": [
@@ -2771,28 +2782,28 @@ window.PAGE_IMAGES = {
       "width": 4256
     },
     {
-      "article": "University of Oxford",
-      "credit": "",
-      "description": "",
-      "file": "Arms_of_University_of_Oxford.svg",
-      "height": 602,
-      "license": "Public domain",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Arms_of_University_of_Oxford.svg",
-      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Arms_of_University_of_Oxford.svg/960px-Arms_of_University_of_Oxford.svg.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Arms_of_University_of_Oxford.svg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-      "width": 500
+      "article": "Radcliffe Camera",
+      "credit": "Diliff",
+      "description": "The Radcliffe Camera in Oxford, England as viewed from the tower of the Church of St Mary the Virgin. This is a 10 (2x5) segment panorama taken by myself with a Canon 5D and 70-200mm f/2.8L at 70mm. T",
+      "file": "Radcliffe_Camera,_Oxford_-_Oct_2006.jpg",
+      "height": 4524,
+      "license": "CC BY 2.5",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Radcliffe_Camera,_Oxford_-_Oct_2006.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Radcliffe_Camera%2C_Oxford_-_Oct_2006.jpg/960px-Radcliffe_Camera%2C_Oxford_-_Oct_2006.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Radcliffe_Camera%2C_Oxford_-_Oct_2006.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3077
     },
     {
-      "article": "Penicillin",
-      "credit": "User:Innerstream",
-      "description": "Chemical diagram showing a generic penicillina ntibiotic",
-      "file": "Penicillin_Core_v2.svg",
-      "height": 350,
-      "license": "Public domain",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Penicillin_Core_v2.svg",
-      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Penicillin_Core_v2.svg/960px-Penicillin_Core_v2.svg.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Penicillin_Core_v2.svg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-      "width": 495
+      "article": "Tablet (pharmacy)",
+      "credit": "David Richfield",
+      "description": "Round, biconvex white tablets that appear to be vitamin D-3.",
+      "file": "FlattenedRoundPills.jpg",
+      "height": 1536,
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:FlattenedRoundPills.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/FlattenedRoundPills.jpg/960px-FlattenedRoundPills.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/00/FlattenedRoundPills.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2048
     }
   ],
   "polio-vaccine-salk-1954": [
@@ -2845,16 +2856,16 @@ window.PAGE_IMAGES = {
       "width": 1600
     },
     {
-      "article": "Newspaper",
-      "credit": "Charles Ransom Miller",
-      "description": "Armistice Day page from the New York Times",
-      "file": "NYTimes-Page1-11-11-1918.jpg",
-      "height": 3806,
+      "article": "Church bell",
+      "credit": "William Henry Stone",
+      "description": "Cutaway drawing of a church bell, showing construction. Alterations: none",
+      "file": "Church_bell_cutaway.png",
+      "height": 633,
       "license": "Public domain",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:NYTimes-Page1-11-11-1918.jpg",
-      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/NYTimes-Page1-11-11-1918.jpg/960px-NYTimes-Page1-11-11-1918.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/7/75/NYTimes-Page1-11-11-1918.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-      "width": 3000
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Church_bell_cutaway.png",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Church_bell_cutaway.png/960px-Church_bell_cutaway.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Church_bell_cutaway.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1186
     },
     {
       "article": "Global Polio Eradication Initiative",
