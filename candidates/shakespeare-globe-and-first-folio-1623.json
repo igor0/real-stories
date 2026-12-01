@@ -1,0 +1,356 @@
+[
+  {
+    "line": "William Shakespeare wrote famous plays, long ago in England.",
+    "candidates": [
+      {
+        "file": "Birthplace of Shakespeare.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Birthplace_of_Shakespeare.jpg/960px-Birthplace_of_Shakespeare.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 4998,
+        "height": 3129,
+        "description": "Birthplace of William Shakespeare (23 April 1564), Henley Street, Stratford-upon-Avon. The house itself, a half-timbered building, mostly dates from the late 15",
+        "license": "CC BY-SA 4.0",
+        "query": "Shakespeare birthplace Stratford"
+      },
+      {
+        "file": "Shakespeare.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Shakespeare.jpg/960px-Shakespeare.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 2400,
+        "height": 3059,
+        "description": "This was long thought to be the only portrait of William Shakespeare that had any claim to have been painted from life, until another possible life portrait, th",
+        "license": "Public domain",
+        "query": "Shakespeare Chandos portrait"
+      },
+      {
+        "file": "Shakespeare's birthplace - geograph.org.uk - 1712034.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/a/af/Shakespeare%27s_birthplace_-_geograph.org.uk_-_1712034.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 640,
+        "height": 480,
+        "description": "Shakespeare's birthplace On quiet, pedestrianised Henley Street.",
+        "license": "CC BY-SA 2.0",
+        "query": "Shakespeare's Birthplace"
+      },
+      {
+        "file": "Shakespeare's birthplace, Henley Street, Stratford-upon-Avon - DSC08940.JPG",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Shakespeare%27s_birthplace%2C_Henley_Street%2C_Stratford-upon-Avon_-_DSC08940.JPG/960px-Shakespeare%27s_birthplace%2C_Henley_Street%2C_Stratford-upon-Avon_-_DSC08940.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 3648,
+        "height": 2736,
+        "description": "The birthplace of William Shakespeare on Henley Street, Stratford-upon-Avon, England.",
+        "license": "CC BY-SA 3.0",
+        "query": "Shakespeare birthplace Stratford"
+      },
+      {
+        "file": "William Shakespeare by John Taylor, edited.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/William_Shakespeare_by_John_Taylor%2C_edited.jpg/960px-William_Shakespeare_by_John_Taylor%2C_edited.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 2400,
+        "height": 3059,
+        "description": "",
+        "license": "Public domain",
+        "query": "Shakespeare Chandos portrait"
+      },
+      {
+        "file": "Shakespeare's Birthplace, Stratford.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Shakespeare%27s_Birthplace%2C_Stratford.jpg/960px-Shakespeare%27s_Birthplace%2C_Stratford.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 2560,
+        "height": 1920,
+        "description": "Shakespeare's Birthplace, Stratford",
+        "license": "CC BY-SA 2.0",
+        "query": "Shakespeare's Birthplace"
+      }
+    ]
+  },
+  {
+    "line": "They were performed in a round theater called the Globe.",
+    "candidates": [
+      {
+        "file": "Restaurante The Swan, Londres, Inglaterra, 2014-08-11, DD 113.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Restaurante_The_Swan%2C_Londres%2C_Inglaterra%2C_2014-08-11%2C_DD_113.jpg/960px-Restaurante_The_Swan%2C_Londres%2C_Inglaterra%2C_2014-08-11%2C_DD_113.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 4073,
+        "height": 3212,
+        "description": "Shakespeare's Globe, London, England",
+        "license": "CC BY-SA 4.0",
+        "query": "Shakespeare's Globe"
+      },
+      {
+        "file": "The Globe Theatre, in London, in 2011.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/The_Globe_Theatre%2C_in_London%2C_in_2011.jpg/960px-The_Globe_Theatre%2C_in_London%2C_in_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 4000,
+        "height": 3000,
+        "description": "The Globe Theatre, in London, in 2011",
+        "license": "CC BY 2.0",
+        "query": "Globe Theatre London"
+      },
+      {
+        "file": "Inside the Globe Theatre - geograph.org.uk - 4967055.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/6/64/Inside_the_Globe_Theatre_-_geograph.org.uk_-_4967055.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 640,
+        "height": 480,
+        "description": "Inside the Globe Theatre",
+        "license": "CC BY-SA 2.0",
+        "query": "Globe theatre interior"
+      },
+      {
+        "file": "Shakespeare's Globe - geograph.org.uk - 3825746.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Shakespeare%27s_Globe_-_geograph.org.uk_-_3825746.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 640,
+        "height": 480,
+        "description": "Shakespeare's Globe",
+        "license": "CC BY-SA 2.0",
+        "query": "Shakespeare's Globe"
+      },
+      {
+        "file": "Hollar Globe.gif",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Hollar_Globe.gif?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 244,
+        "height": 168,
+        "description": "Sketch for inclusion in Wenceslas Hollar's \"Long view of London\", 1644, showing second Globe Theatre",
+        "license": "Public domain",
+        "query": "Globe Theatre London"
+      },
+      {
+        "file": "Inside The Globe Theatre - geograph.org.uk - 3960452.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Inside_The_Globe_Theatre_-_geograph.org.uk_-_3960452.jpg/960px-Inside_The_Globe_Theatre_-_geograph.org.uk_-_3960452.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 3264,
+        "height": 2448,
+        "description": "Inside The Globe Theatre",
+        "license": "CC BY-SA 2.0",
+        "query": "Globe theatre interior"
+      }
+    ]
+  },
+  {
+    "line": "One day, a stage cannon set the roof on fire, and it burned down!",
+    "candidates": [
+      {
+        "file": "Window and unfinished thatch roof Normandy.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Window_and_unfinished_thatch_roof_Normandy.jpg/960px-Window_and_unfinished_thatch_roof_Normandy.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 6064,
+        "height": 4000,
+        "description": "Window and chimney, thatched roof, Normandy, France.",
+        "license": "CC0",
+        "query": "thatched roof"
+      },
+      {
+        "file": "UK - 34 - Globe Theatre - roof catching the evening sun (2997021285).jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/UK_-_34_-_Globe_Theatre_-_roof_catching_the_evening_sun_%282997021285%29.jpg/960px-UK_-_34_-_Globe_Theatre_-_roof_catching_the_evening_sun_%282997021285%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 3264,
+        "height": 2448,
+        "description": "Inside the open-air Globe Theatre. The roof was reed thatch and the modern Globe had to get special permission and install a custom fire suppression sprinkler s",
+        "license": "CC BY 2.0",
+        "query": "Globe Theatre thatched roof"
+      },
+      {
+        "file": ".00 2833 Gebäude mit Reetdach - Fischland-Darß-Zings.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/.00_2833_Geb%C3%A4ude_mit_Reetdach_-_Fischland-Dar%C3%9F-Zings.jpg/960px-.00_2833_Geb%C3%A4ude_mit_Reetdach_-_Fischland-Dar%C3%9F-Zings.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 4800,
+        "height": 3200,
+        "description": "Traditional building with a thatched roof on the Fischland-Darß-Zingst peninsula. Dried reeds are usually used for roofing.",
+        "license": "CC BY-SA 4.0",
+        "query": "thatch roof"
+      },
+      {
+        "file": "Thatched-roof villa in the Maldive Islands.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Thatched-roof_villa_in_the_Maldive_Islands.jpg/960px-Thatched-roof_villa_in_the_Maldive_Islands.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 4264,
+        "height": 2791,
+        "description": "Thatched roof houses. Part of a resort on Landaa Giraavaru, Maldives.",
+        "license": "CC BY-SA 4.0",
+        "query": "thatched roof"
+      },
+      {
+        "file": "UK - 28 - Globe Theatre (2996961141).jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/UK_-_28_-_Globe_Theatre_%282996961141%29.jpg/960px-UK_-_28_-_Globe_Theatre_%282996961141%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 3264,
+        "height": 2448,
+        "description": "Inside the open-air Globe Theatre. The roof was reed thatch and the modern Globe had to get special permission and install a custom fire suppression sprinkler s",
+        "license": "CC BY 2.0",
+        "query": "Globe Theatre thatched roof"
+      },
+      {
+        "file": "Thatched roof in open area.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Thatched_roof_in_open_area.jpg/960px-Thatched_roof_in_open_area.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1600,
+        "height": 1200,
+        "description": "Thatched roof in open area",
+        "license": "CC BY-SA 4.0",
+        "query": "thatch roof"
+      }
+    ]
+  },
+  {
+    "line": "Many of his plays had never been printed in a book.",
+    "candidates": [
+      {
+        "file": "A recumbent winged allegorical figure holding a long quill, laurel wreath and an open manuscript, seated amongst clouds accompanied by winged putti, School of Muhammad Zaman, Safavid Persia, late 17th Century.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/1/12/A_recumbent_winged_allegorical_figure_holding_a_long_quill%2C_laurel_wreath_and_an_open_manuscript%2C_seated_amongst_clouds_accompanied_by_winged_putti%2C_School_of_Muhammad_Zaman%2C_Safavid_Persia%2C_late_17th_Century.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 960,
+        "height": 720,
+        "description": "A recumbent winged allegorical figure holding a long quill, laurel wreath and an open manuscript, seated amongst clouds accompanied by winged putti School of Mu",
+        "license": "Public domain",
+        "query": "old manuscript quill"
+      },
+      {
+        "file": "Unknown artist - Mr Baskerville of Canterbury Catch Club Holding a Scroll, with a Quill Pen in an Ink Stand - CANCM-11378 - Canterbury Museums and Galleries.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Unknown_artist_-_Mr_Baskerville_of_Canterbury_Catch_Club_Holding_a_Scroll%2C_with_a_Quill_Pen_in_an_Ink_Stand_-_CANCM-11378_-_Canterbury_Museums_and_Galleries.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 927,
+        "height": 1200,
+        "description": "",
+        "license": "Public domain",
+        "query": "quill pen ink"
+      },
+      {
+        "file": "Da Vinci Studies of Embryos Luc Viatour.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Da_Vinci_Studies_of_Embryos_Luc_Viatour.jpg/960px-Da_Vinci_Studies_of_Embryos_Luc_Viatour.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1443,
+        "height": 2121,
+        "description": "Studies of Embryos by Leonardo da Vinci (Pen over red chalk 1510-1513)",
+        "license": "Public domain",
+        "query": "old book pages"
+      },
+      {
+        "file": "Банкнота Национального банка Республики Беларусь образца 2009 г. 50 рублей back.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/%D0%91%D0%B0%D0%BD%D0%BA%D0%BD%D0%BE%D1%82%D0%B0_%D0%9D%D0%B0%D1%86%D0%B8%D0%BE%D0%BD%D0%B0%D0%BB%D1%8C%D0%BD%D0%BE%D0%B3%D0%BE_%D0%B1%D0%B0%D0%BD%D0%BA%D0%B0_%D0%A0%D0%B5%D1%81%D0%BF%D1%83%D0%B1%D0%BB%D0%B8%D0%BA%D0%B8_%D0%91%D0%B5%D0%BB%D0%B0%D1%80%D1%83%D1%81%D1%8C_%D0%BE%D0%B1%D1%80%D0%B0%D0%B7%D1%86%D0%B0_2009_%D0%B3._50_%D1%80%D1%83%D0%B1%D0%BB%D0%B5%D0%B9_back.jpg/960px-%D0%91%D0%B0%D0%BD%D0%BA%D0%BD%D0%BE%D1%82%D0%B0_%D0%9D%D0%B0%D1%86%D0%B8%D0%BE%D0%BD%D0%B0%D0%BB%D1%8C%D0%BD%D0%BE%D0%B3%D0%BE_%D0%B1%D0%B0%D0%BD%D0%BA%D0%B0_%D0%A0%D0%B5%D1%81%D0%BF%D1%83%D0%B1%D0%BB%D0%B8%D0%BA%D0%B8_%D0%91%D0%B5%D0%BB%D0%B0%D1%80%D1%83%D1%81%D1%8C_%D0%BE%D0%B1%D1%80%D0%B0%D0%B7%D1%86%D0%B0_2009_%D0%B3._50_%D1%80%D1%83%D0%B1%D0%BB%D0%B5%D0%B9_back.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 3000,
+        "height": 1490,
+        "description": "Specimen 50-ruble banknote of the National Bank of the Republic of Belarus. Printed on watermarked banknote paper; 147 × 72 mm. Series and number HA0000000; mus",
+        "license": "Public domain",
+        "query": "old manuscript quill"
+      },
+      {
+        "file": "Bird Feather Feather Paper pen Bird feather made into dipping pen, inkwell, paper, handwritten letter, inkblots, etc. 2505306 Edited 2020.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Bird_Feather_Feather_Paper_pen_Bird_feather_made_into_dipping_pen%2C_inkwell%2C_paper%2C_handwritten_letter%2C_inkblots%2C_etc._2505306_Edited_2020.jpg/960px-Bird_Feather_Feather_Paper_pen_Bird_feather_made_into_dipping_pen%2C_inkwell%2C_paper%2C_handwritten_letter%2C_inkblots%2C_etc._2505306_Edited_2020.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 6000,
+        "height": 4000,
+        "description": "Bird feather made into dipping pen, inkwell, paper, handwritten letter, inkblots, etc. Feel free to use this image but please give credit with a link to www.mec",
+        "license": "CC BY 2.0",
+        "query": "quill pen ink"
+      },
+      {
+        "file": "Felicien Rops - l'homme et l'artiste 1908 (144064786).jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Felicien_Rops_-_l%27homme_et_l%27artiste_1908_%28144064786%29.jpg/960px-Felicien_Rops_-_l%27homme_et_l%27artiste_1908_%28144064786%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 3129,
+        "height": 4170,
+        "description": "Adres wydawniczy: Paris : H. Floury, 1908Opis fizyczny: [4], 233, [1] s., [25] k. tabl. : il. ; 26 cm",
+        "license": "Public domain",
+        "query": "old book pages"
+      }
+    ]
+  },
+  {
+    "line": "After he died, his friends collected his plays into one big book.",
+    "candidates": [
+      {
+        "file": "William Shakespeare - First Folio 1623.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/c/c4/William_Shakespeare_-_First_Folio_1623.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 900,
+        "height": 1450,
+        "description": "The title page of the w:First Folio of William Shakespeare's plays",
+        "license": "Public domain",
+        "query": "First Folio"
+      },
+      {
+        "file": "Shakespeare Droeshout 1623.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Shakespeare_Droeshout_1623.jpg/960px-Shakespeare_Droeshout_1623.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 2640,
+        "height": 2640,
+        "description": "The Droeshout portrait of William Shakespeare",
+        "license": "Public domain",
+        "query": "Shakespeare First Folio"
+      },
+      {
+        "file": "First Folio- Title Page, p. 2 (22596299370).jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/First_Folio-_Title_Page%2C_p._2_%2822596299370%29.jpg/960px-First_Folio-_Title_Page%2C_p._2_%2822596299370%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 2641,
+        "height": 4000,
+        "description": "Written by William Shakespeare, published in 1623. View all four folios at http://digital.lib.MiamiOH.edu/folios.",
+        "license": "No restrictions",
+        "query": "First Folio title page"
+      },
+      {
+        "file": "First Folio - Folger Shakespeare Library - DSC09660.JPG",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/First_Folio_-_Folger_Shakespeare_Library_-_DSC09660.JPG/960px-First_Folio_-_Folger_Shakespeare_Library_-_DSC09660.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 4320,
+        "height": 3240,
+        "description": "First Folio in the Folger Shakespeare Library, Washington, DC, USA.",
+        "license": "CC0",
+        "query": "First Folio"
+      },
+      {
+        "file": "Title Page - Shakespeare First Folio (1623), title page - BL.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Title_Page_-_Shakespeare_First_Folio_%281623%29%2C_title_page_-_BL.jpg/960px-Title_Page_-_Shakespeare_First_Folio_%281623%29%2C_title_page_-_BL.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1042,
+        "height": 1679,
+        "description": "William Shakespeare William Shakespeare (1564 - 1616). English playwright, poet and actor.Portrait.",
+        "license": "CC0",
+        "query": "Shakespeare First Folio"
+      },
+      {
+        "file": "First Folio- Title Page, p. 1 (22163127103).jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/First_Folio-_Title_Page%2C_p._1_%2822163127103%29.jpg/960px-First_Folio-_Title_Page%2C_p._1_%2822163127103%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 2501,
+        "height": 4000,
+        "description": "Written by William Shakespeare, published in 1623. View all four folios at http://digital.lib.MiamiOH.edu/folios.",
+        "license": "No restrictions",
+        "query": "First Folio title page"
+      }
+    ]
+  },
+  {
+    "line": "Thanks to them, we can still read and watch his plays today!",
+    "candidates": [
+      {
+        "file": "Restaurante The Swan, Londres, Inglaterra, 2014-08-11, DD 113.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Restaurante_The_Swan%2C_Londres%2C_Inglaterra%2C_2014-08-11%2C_DD_113.jpg/960px-Restaurante_The_Swan%2C_Londres%2C_Inglaterra%2C_2014-08-11%2C_DD_113.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 4073,
+        "height": 3212,
+        "description": "Shakespeare's Globe, London, England",
+        "license": "CC BY-SA 4.0",
+        "query": "Shakespeare's Globe stage"
+      },
+      {
+        "file": "Actresses on the stage of the Globe Theatre in Rome.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Actresses_on_the_stage_of_the_Globe_Theatre_in_Rome.jpg/960px-Actresses_on_the_stage_of_the_Globe_Theatre_in_Rome.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 2008,
+        "height": 1508,
+        "description": "Attrici sul palco del Silvano Toti Globe Theatre durante una rappresentazione ispirata a 'La bisbetica domata'",
+        "license": "CC BY-SA 4.0",
+        "query": "Globe theatre performance"
+      },
+      {
+        "file": "The building of Shakespeare's Globe - geograph.org.uk - 3259973.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/c/c4/The_building_of_Shakespeare%27s_Globe_-_geograph.org.uk_-_3259973.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 539,
+        "height": 800,
+        "description": "The building of Shakespeare's Globe",
+        "license": "CC BY-SA 2.0",
+        "query": "Shakespeare's Globe interior"
+      },
+      {
+        "file": "The stage of Shakespeare's Globe Theatre, Southwark - geograph.org.uk - 267646.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/7/70/The_stage_of_Shakespeare%27s_Globe_Theatre%2C_Southwark_-_geograph.org.uk_-_267646.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 640,
+        "height": 480,
+        "description": "The stage of Shakespeare's Globe Theatre, Southwark",
+        "license": "CC BY-SA 2.0",
+        "query": "Shakespeare's Globe stage"
+      },
+      {
+        "file": "David Scott (1806-1849) - Queen Elizabeth (1533–1603), Viewing the Performance of 'The Merry Wives of Windsor' at the Globe Theatre - S.511-1985 - Victoria and Albert Museum.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/e/e9/David_Scott_%281806-1849%29_-_Queen_Elizabeth_%281533%E2%80%931603%29%2C_Viewing_the_Performance_of_%27The_Merry_Wives_of_Windsor%27_at_the_Globe_Theatre_-_S.511-1985_-_Victoria_and_Albert_Museum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 800,
+        "height": 535,
+        "description": "",
+        "license": "Public domain",
+        "query": "Globe theatre performance"
+      },
+      {
+        "file": "Shakespeare's Globe Theatre construction - geograph.org.uk - 3329459.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Shakespeare%27s_Globe_Theatre_construction_-_geograph.org.uk_-_3329459.jpg/960px-Shakespeare%27s_Globe_Theatre_construction_-_geograph.org.uk_-_3329459.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 3392,
+        "height": 5017,
+        "description": "Shakespeare's Globe Theatre construction",
+        "license": "CC BY-SA 2.0",
+        "query": "Shakespeare's Globe interior"
+      }
+    ]
+  }
+]

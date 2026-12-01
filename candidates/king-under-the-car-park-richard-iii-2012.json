@@ -1,0 +1,356 @@
+[
+  {
+    "line": "Long ago, a king named Richard was killed in a battle.",
+    "candidates": [
+      {
+        "file": "Portrait of Richard III (4671872).jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Portrait_of_Richard_III_%284671872%29.jpg/960px-Portrait_of_Richard_III_%284671872%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1200,
+        "height": 1643,
+        "description": "A portrait from the Welsh Portrait Collection at the National Library of Wales. Depicted person: Richard III of England – king of England from 1483 to 1485",
+        "license": "Public domain",
+        "query": "Richard III portrait"
+      },
+      {
+        "file": "British - Richard III - Google Art Project.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/British_-_Richard_III_-_Google_Art_Project.jpg/960px-British_-_Richard_III_-_Google_Art_Project.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 2135,
+        "height": 2849,
+        "description": "",
+        "license": "Public domain",
+        "query": "Richard III painting"
+      },
+      {
+        "file": "Bosworth Battlefield - geograph.org.uk - 132686.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/9/91/Bosworth_Battlefield_-_geograph.org.uk_-_132686.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 640,
+        "height": 480,
+        "description": "Bosworth Battlefield. from top of path at visitor centre car park",
+        "license": "CC BY-SA 2.0",
+        "query": "Bosworth battlefield"
+      },
+      {
+        "file": "Portrait of Richard III (4673825).jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Portrait_of_Richard_III_%284673825%29.jpg/960px-Portrait_of_Richard_III_%284673825%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1200,
+        "height": 1928,
+        "description": "A portrait from the Welsh Portrait Collection at the National Library of Wales. Depicted person: Richard III of England – king of England from 1483 to 1485",
+        "license": "Public domain",
+        "query": "Richard III portrait"
+      },
+      {
+        "file": "Nicolai Abildgaard - Richard III - Google Art Project.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Nicolai_Abildgaard_-_Richard_III_-_Google_Art_Project.jpg/960px-Nicolai_Abildgaard_-_Richard_III_-_Google_Art_Project.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 5392,
+        "height": 7179,
+        "description": "",
+        "license": "Public domain",
+        "query": "Richard III painting"
+      },
+      {
+        "file": "Bosworth Battlefield - geograph.org.uk - 7934.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/9/94/Bosworth_Battlefield_-_geograph.org.uk_-_7934.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 640,
+        "height": 460,
+        "description": "Bosworth Battlefield. Visitor centre.",
+        "license": "CC BY-SA 2.0",
+        "query": "Bosworth battlefield"
+      }
+    ]
+  },
+  {
+    "line": "He was buried in a church, but later the church was knocked down.",
+    "candidates": [
+      {
+        "file": "Base of the tower at Greyfriars, Leicester.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Base_of_the_tower_at_Greyfriars%2C_Leicester.jpg/960px-Base_of_the_tower_at_Greyfriars%2C_Leicester.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 4000,
+        "height": 3000,
+        "description": "Rubble of the base of the tower of Greyfriars, Leicester that came within 90mm of the skeleton of King Richard III",
+        "license": "CC BY-SA 4.0",
+        "query": "Greyfriars Leicester"
+      },
+      {
+        "file": "Nichols Cypress Pavement and Map of Leicester Old Town.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Nichols_Cypress_Pavement_and_Map_of_Leicester_Old_Town.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 730,
+        "height": 1275,
+        "description": "Plate VI of Nichols 1795 History and Antiquities of Leicestershire",
+        "license": "Public domain",
+        "query": "Leicester old map"
+      },
+      {
+        "file": "The ruins of a medieval Franciscan Friary - geograph.org.uk - 7392902.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/The_ruins_of_a_medieval_Franciscan_Friary_-_geograph.org.uk_-_7392902.jpg/960px-The_ruins_of_a_medieval_Franciscan_Friary_-_geograph.org.uk_-_7392902.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1024,
+        "height": 750,
+        "description": "The ruins of a medieval Franciscan Friary",
+        "license": "CC BY-SA 2.0",
+        "query": "medieval friary ruins"
+      },
+      {
+        "file": "Floor of the choir at Greyfriars, Leicester.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Floor_of_the_choir_at_Greyfriars%2C_Leicester.jpg/960px-Floor_of_the_choir_at_Greyfriars%2C_Leicester.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 3960,
+        "height": 1924,
+        "description": "Excavated (2012-13) remains of the 13th century (c.1230) floor of the choir ar Greyfriars, Leicester. Situated close and adjacent to the grave of Richard III (2",
+        "license": "CC BY-SA 4.0",
+        "query": "Greyfriars Leicester"
+      },
+      {
+        "file": "Thurcaston Old Bridge in Leicester - geograph.org.uk - 5971470.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Thurcaston_Old_Bridge_in_Leicester_-_geograph.org.uk_-_5971470.jpg/960px-Thurcaston_Old_Bridge_in_Leicester_-_geograph.org.uk_-_5971470.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1280,
+        "height": 822,
+        "description": "Thurcaston Old Bridge in Leicester",
+        "license": "CC BY-SA 2.0",
+        "query": "Leicester old map"
+      },
+      {
+        "file": "A DONKEY AND A COB IN A FIELD ON THE BANK OF THE RIVER BOYNE - CHRISTMAS MORNING 2014-276066 (55620581074).jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/A_DONKEY_AND_A_COB_IN_A_FIELD_ON_THE_BANK_OF_THE_RIVER_BOYNE_-_CHRISTMAS_MORNING_2014-276066_%2855620581074%29.jpg/960px-A_DONKEY_AND_A_COB_IN_A_FIELD_ON_THE_BANK_OF_THE_RIVER_BOYNE_-_CHRISTMAS_MORNING_2014-276066_%2855620581074%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 3840,
+        "height": 2560,
+        "description": "Early on a crisp, frosty Christmas morning in 2014, I came across this striking pair sharing a winter pasture near the banks of the River Boyne in Trim, County ",
+        "license": "CC BY-SA 4.0",
+        "query": "medieval friary ruins"
+      }
+    ]
+  },
+  {
+    "line": "Over time, everyone forgot where he was buried.",
+    "candidates": [
+      {
+        "file": "Leicester Athena.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Leicester_Athena.jpg/960px-Leicester_Athena.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 2068,
+        "height": 2387,
+        "description": "Leicester Athena, the former Odeon Cinema in Leicester, England.",
+        "license": "CC BY-SA 3.0",
+        "query": "Leicester"
+      },
+      {
+        "file": "Common foxes in the snow.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Common_foxes_in_the_snow.jpg/960px-Common_foxes_in_the_snow.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 2000,
+        "height": 1316,
+        "description": "Common foxes in the snow.",
+        "license": "Public domain",
+        "query": "Leicester city"
+      },
+      {
+        "file": "Leicester Street WC2 - geograph.org.uk - 1282728.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Leicester_Street_WC2_-_geograph.org.uk_-_1282728.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 392,
+        "height": 557,
+        "description": "Leicester Street WC2 From the junction with Leicester Square WC2. Looking towards Lisle Street WC2",
+        "license": "CC BY-SA 2.0",
+        "query": "Leicester street"
+      },
+      {
+        "file": "Leicester Cathedral south facade.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Leicester_Cathedral_south_facade.jpg/960px-Leicester_Cathedral_south_facade.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 2643,
+        "height": 2643,
+        "description": "Leicester Cathedral, Leicester, England - viewed from the south across the Cathedral Gardens. This building (also known as St Martin's Cathedral) is a grade II*",
+        "license": "CC BY-SA 4.0",
+        "query": "Leicester"
+      },
+      {
+        "file": "Just before kick off - Peterborough United v Leicester City - geograph.org.uk - 5665443.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Just_before_kick_off_-_Peterborough_United_v_Leicester_City_-_geograph.org.uk_-_5665443.jpg/960px-Just_before_kick_off_-_Peterborough_United_v_Leicester_City_-_geograph.org.uk_-_5665443.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 4032,
+        "height": 3024,
+        "description": "Just before kick off - Peterborough United v Leicester City",
+        "license": "CC BY-SA 2.0",
+        "query": "Leicester city"
+      },
+      {
+        "file": "Leicester Street WC2 - geograph.org.uk - 6379652.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Leicester_Street_WC2_-_geograph.org.uk_-_6379652.jpg/960px-Leicester_Street_WC2_-_geograph.org.uk_-_6379652.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1024,
+        "height": 768,
+        "description": "Leicester Street WC2",
+        "license": "CC BY-SA 2.0",
+        "query": "Leicester street"
+      }
+    ]
+  },
+  {
+    "line": "In 2012, people dug in a parking lot to look for him.",
+    "candidates": [
+      {
+        "file": "Leicester Cathedral 2.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Leicester_Cathedral_2.jpg/960px-Leicester_Cathedral_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 3264,
+        "height": 1836,
+        "description": "Leicester Cathedral. Location of the tomb of King Richard III",
+        "license": "CC BY-SA 3.0",
+        "query": "Leicester car park Richard III"
+      },
+      {
+        "file": "Greyfriars Car Park, Cardiff - geograph.org.uk - 5503383.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Greyfriars_Car_Park%2C_Cardiff_-_geograph.org.uk_-_5503383.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 800,
+        "height": 600,
+        "description": "Greyfriars Car Park, Cardiff",
+        "license": "CC BY-SA 2.0",
+        "query": "Greyfriars car park"
+      },
+      {
+        "file": "Parking lot, Gross-Gerau (P1090665).jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Parking_lot%2C_Gross-Gerau_%28P1090665%29.jpg/960px-Parking_lot%2C_Gross-Gerau_%28P1090665%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 2304,
+        "height": 1444,
+        "description": "Aerial photograph of a parking lot in Groß-Gerau",
+        "license": "CC BY-SA 4.0",
+        "query": "parking lot"
+      },
+      {
+        "file": "The King In The Car Park - Page 15 - Figure 12.png",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/The_King_In_The_Car_Park_-_Page_15_-_Figure_12.png/960px-The_King_In_The_Car_Park_-_Page_15_-_Figure_12.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1063,
+        "height": 708,
+        "description": "\"King Richard III, an oblique view looking west.\" From ‘The king in the car park’: new light on the death and burial of Richard III in the Grey Friars church, L",
+        "license": "CC BY 4.0",
+        "query": "Leicester car park Richard III"
+      },
+      {
+        "file": "Welcome to Greyfriars Car Park, Cardiff - geograph.org.uk - 3893343.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Welcome_to_Greyfriars_Car_Park%2C_Cardiff_-_geograph.org.uk_-_3893343.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 797,
+        "height": 800,
+        "description": "Welcome to Greyfriars Car Park, Cardiff",
+        "license": "CC BY-SA 2.0",
+        "query": "Greyfriars car park"
+      },
+      {
+        "file": "Patio del Belvedere, Ciudad del Vaticano, 2022-09-14, DD 73-75 HDR.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Patio_del_Belvedere%2C_Ciudad_del_Vaticano%2C_2022-09-14%2C_DD_73-75_HDR.jpg/960px-Patio_del_Belvedere%2C_Ciudad_del_Vaticano%2C_2022-09-14%2C_DD_73-75_HDR.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 7643,
+        "height": 5402,
+        "description": "Courtyard of Belvedere, Vatican City",
+        "license": "CC BY-SA 4.0",
+        "query": "parking lot"
+      }
+    ]
+  },
+  {
+    "line": "They found his bones! Scientists checked his DNA to be sure.",
+    "candidates": [
+      {
+        "file": "DNA double helix horizontal.png",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/c/c4/DNA_double_helix_horizontal.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 495,
+        "height": 408,
+        "description": "DNA double helix horizontal",
+        "license": "Public domain",
+        "query": "DNA double helix"
+      },
+      {
+        "file": "DNA orbit animated.gif",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/1/16/DNA_orbit_animated.gif?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 290,
+        "height": 477,
+        "description": "Animation of the structure of a section of DNA. The bases lie horizontally between the two spiraling strands. Nitrogen: blue, Oxygen: red, carbon: green, hydrog",
+        "license": "CC BY-SA 3.0",
+        "query": "DNA model"
+      },
+      {
+        "file": "Mitochondrial DNA lg.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/1/17/Mitochondrial_DNA_lg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 800,
+        "height": 894,
+        "description": "Mitochondrial DNA is the small circular chromosome found inside mitochondria. The mitochondria are organelles found in cells that are the sites of energy produc",
+        "license": "Public domain",
+        "query": "DNA"
+      },
+      {
+        "file": "DNA double helix vertikal.PNG",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/4/40/DNA_double_helix_vertikal.PNG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 197,
+        "height": 435,
+        "description": "Image of DNA in it's double helix structure",
+        "license": "Public domain",
+        "query": "DNA double helix"
+      },
+      {
+        "file": "DNA Structure+Key+Labelled.pn NoBB.png",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/DNA_Structure%2BKey%2BLabelled.pn_NoBB.png/960px-DNA_Structure%2BKey%2BLabelled.pn_NoBB.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 3024,
+        "height": 3000,
+        "description": "The structure of DNA showing with detail the structure of the four bases, adenine, cytosine, guanine and thymine, and the location of the major and minor groove",
+        "license": "CC BY-SA 3.0",
+        "query": "DNA model"
+      },
+      {
+        "file": "DNA Polymerase DNA Replication.png",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/DNA_Polymerase_DNA_Replication.png/960px-DNA_Polymerase_DNA_Replication.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1416,
+        "height": 672,
+        "description": "Step 2 of DNA Replication: Creation of new strand with DNA polymerase",
+        "license": "CC BY-SA 4.0",
+        "query": "DNA"
+      }
+    ]
+  },
+  {
+    "line": "Now he is buried in a grand church, with a proper funeral.",
+    "candidates": [
+      {
+        "file": "Tomb of Richard III inside Leicester Cathedral - geograph.org.uk - 7767454.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Tomb_of_Richard_III_inside_Leicester_Cathedral_-_geograph.org.uk_-_7767454.jpg/960px-Tomb_of_Richard_III_inside_Leicester_Cathedral_-_geograph.org.uk_-_7767454.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1526,
+        "height": 1600,
+        "description": "Tomb of Richard III inside Leicester Cathedral",
+        "license": "CC BY-SA 2.0",
+        "query": "Richard III tomb Leicester Cathedral"
+      },
+      {
+        "file": "Leicester Cathedral south facade.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Leicester_Cathedral_south_facade.jpg/960px-Leicester_Cathedral_south_facade.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 2643,
+        "height": 2643,
+        "description": "Leicester Cathedral, Leicester, England - viewed from the south across the Cathedral Gardens. This building (also known as St Martin's Cathedral) is a grade II*",
+        "license": "CC BY-SA 4.0",
+        "query": "Leicester Cathedral"
+      },
+      {
+        "file": "Tomb of Richard III (2).jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Tomb_of_Richard_III_%282%29.jpg/960px-Tomb_of_Richard_III_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 3888,
+        "height": 5184,
+        "description": "Tomb of Richard III",
+        "license": "CC0",
+        "query": "Richard III tomb"
+      },
+      {
+        "file": "Tomb of Richard III inside Leicester Cathedral - geograph.org.uk - 7767452.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Tomb_of_Richard_III_inside_Leicester_Cathedral_-_geograph.org.uk_-_7767452.jpg/960px-Tomb_of_Richard_III_inside_Leicester_Cathedral_-_geograph.org.uk_-_7767452.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1378,
+        "height": 1600,
+        "description": "Tomb of Richard III inside Leicester Cathedral",
+        "license": "CC BY-SA 2.0",
+        "query": "Richard III tomb Leicester Cathedral"
+      },
+      {
+        "file": "Leicester Cathedral panorama.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Leicester_Cathedral_panorama.jpg/960px-Leicester_Cathedral_panorama.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 2413,
+        "height": 3346,
+        "description": "Leicester Cathedral, in Leicester",
+        "license": "CC BY-SA 3.0",
+        "query": "Leicester Cathedral"
+      },
+      {
+        "file": "Tomb of Richard III (1).jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Tomb_of_Richard_III_%281%29.jpg/960px-Tomb_of_Richard_III_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 3888,
+        "height": 5184,
+        "description": "Tomb of Richard III",
+        "license": "CC0",
+        "query": "Richard III tomb"
+      }
+    ]
+  }
+]
