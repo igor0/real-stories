@@ -10,7 +10,10 @@ window.COVERS = {
     'Inventions': ['wright-brothers-first-powered-flights-1903', 5],
     'Computers': ['vacuum-tubes-to-silicon-chip', 2],
     'Space Travel': ['apollo-8-and-earthrise-1968', 5],
-    'Everyday Things': ['the-postage-stamp-rowland-hill-1840', 4]
+    'Everyday Things': ['the-postage-stamp-rowland-hill-1840', 4],
+    'Explorers': ['race-to-the-south-pole-amundsen-scott', 3],
+    'Disasters and Rescues': ['shackleton-endurance-expedition-1914', 1],
+    'Ancient World': ['building-great-pyramid-merer-logbook', 1]
   },
   stories: {
     // Medicine
@@ -121,6 +124,43 @@ window.COVERS = {
     'great-stink-london-sewers-1858': 2,
     'time-zones-1883-railroads': 6,
     'the-teddy-bear-1902': 5,
-    'velcro-george-de-mestral-1941': 2
+    'velcro-george-de-mestral-1941': 2,
+    // Explorers
+    'vikings-in-america-lanse-aux-meadows': 1,
+    'ibn-battuta-thirty-year-journeys': 2,
+    'zheng-he-treasure-fleets-1400s': 5,
+    'magellan-voyage-1519': 1,
+    'captain-cook-transit-of-venus-and-tupaia': 3,
+    'lewis-and-clark-and-sacagawea': 5,
+    'search-for-franklin-expedition-erebus-terror': 1,
+    'nellie-bly-72-day-race-1889': 2,
+    'race-to-the-south-pole-amundsen-scott': 3,
+    'everest-1953-hillary-and-tenzing': 1,
+    'deepest-place-in-the-ocean-trieste-1960': 3,
+    'polynesian-navigators-and-hokulea': 3,
+    // Disasters and Rescues
+    'eruption-of-vesuvius-ad-79-pliny': 6,
+    'sinking-and-recovery-of-the-vasa': 1,
+    'great-fire-of-london-1666': 3,
+    'krakatoa-eruption-1883': 2,
+    'san-francisco-earthquake-1906': 4,
+    'titanic-and-its-sisters': 3,
+    'shackleton-endurance-expedition-1914': 1,
+    'mount-st-helens-eruption-1980': 3,
+    'tilly-smith-2004-tsunami': 5,
+    'miracle-on-the-hudson-2009': 4,
+    'chilean-mine-rescue-2010': 5,
+    'tham-luang-cave-rescue-2018': 4,
+    // Ancient World
+    'building-great-pyramid-merer-logbook': 1,
+    'deir-el-medina-workers-strike': 3,
+    'siddhartha-gautama-turning-point': 5,
+    'battle-of-marathon-490-bc': 5,
+    'thermopylae-and-salamis-480-bc': 5,
+    'alexander-the-great-conquests': 1,
+    'ashoka-kalinga-and-rock-edicts': 6,
+    'first-emperor-of-china': 6,
+    'hannibal-war-elephants-alps-218-bc': 3,
+    'assassination-of-julius-caesar-44-bc': 4
   }
 };

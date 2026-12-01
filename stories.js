@@ -5093,10 +5093,21 @@ window.STORIES = [
     "chapter": "Explorers",
     "year": 1000,
     "when": "About 1000",
-    "kids": [],
+    "kids": [
+      "Long ago, Viking sailors crossed the ocean in wooden ships.",
+      "They settled icy Greenland.",
+      "A Viking named Leif Erikson sailed even farther west.",
+      "He found a land with forests and meadows. He called it Vinland.",
+      "Old stories said so, but was it true?",
+      "In 1960, explorers found the Vikings’ houses in Canada!"
+    ],
     "story": [
-      "Icelandic sagas written down centuries later told stories of Norse sailors—including Leif Erikson—sailing west from Greenland around the year 1000 to lands with timber, meadows, and wild grapes they called Vinland.",
-      "Many historians wondered how much was myth until explorers Helge and Anne Stine Ingstad followed coastal clues to northern Newfoundland in the 1960s. Excavations at L'Anse aux Meadows uncovered Norse-style sod buildings, workshop remains, and artifacts proving Vikings had crossed to North America nearly five hundred years before Columbus."
+      "More than a thousand years ago, the Norse people of Scandinavia, often called Vikings, were great sailors. In their long wooden ships they sailed west across the North Atlantic, settling Iceland, and then, around the year 985, a man called Erik the Red led settlers to Greenland.",
+      "Old stories from Iceland, called sagas, written down about two hundred years later, tell what happened next. A sailor blown off course saw a strange, wooded coast further west but didn’t land. Erik’s son, Leif Erikson, decided to go and see. Around the year 1000, he sailed west and found three lands. He called the first Helluland, \"flat-stone land\"; the second Markland, \"forest land\"; and the third Vinland, \"wine land\", because, the saga says, they found wild grapes there.",
+      "The sagas say that other Norse sailors followed and tried to settle in Vinland, bringing cattle and building houses, and that a baby boy named Snorri was born there. But they quarreled with the people who already lived there, whom they called Skrælings, and after a few years they gave up and went home.",
+      "For centuries, many people thought the Vinland stories were just legends. Then, in 1960, a Norwegian explorer, Helge Ingstad, and his wife, archaeologist Anne Stine Ingstad, searched the coasts of North America for a place that matched the sagas. At the northern tip of Newfoundland, in Canada, a local man named George Decker led them to some grassy bumps near the shore that people called \"the old Indian camp.\"",
+      "When the Ingstads dug there, they found the remains of eight Norse buildings, with walls made of blocks of turf, like the houses in Iceland and Greenland. They found iron nails from boats, a bronze cloak pin and a stone spindle whorl for spinning wool, the kind used by Norse women. Scientists later found that some wood there had been cut with metal tools, which the local people didn’t have, in exactly the year 1021.",
+      "L’Anse aux Meadows, as the place is called, is the only Norse settlement ever found in the Americas. It proves that Norse sailors reached North America almost five hundred years before Columbus, though they didn’t stay."
     ],
     "connectsTo": [
       "columbus-size-of-the-world-1492"
@@ -5113,6 +5124,26 @@ window.STORIES = [
     ],
     "imageArticles": [
       "L'Anse aux Meadows"
+    ],
+    "kidPictures": [
+      [
+        "File:Osebergskipet 2016.jpg"
+      ],
+      [
+        "File:Greenland southwest coast - 6.jpg"
+      ],
+      [
+        "File:Christian Krohg - Leiv Eirikson discovering America - Google Art Project.jpg"
+      ],
+      [
+        "File:L'Anse Aux Meadows, Newfoundland (ASTER).jpg"
+      ],
+      [
+        "File:Flateyjarbok Olaf Tryggvason.jpg"
+      ],
+      [
+        "File:L'Anse aux Meadows, entrance to long house.jpg"
+      ]
     ]
   },
   {
@@ -5121,10 +5152,21 @@ window.STORIES = [
     "chapter": "Explorers",
     "year": 1325,
     "when": "1325",
-    "kids": [],
+    "kids": [
+      "A young man named Ibn Battuta set out on a long journey.",
+      "He crossed deserts with camel caravans.",
+      "He sailed on trading ships to Africa and India.",
+      "He saw great cities, mosques, and markets.",
+      "He traveled for almost thirty years!",
+      "He wrote a book about everything he saw."
+    ],
     "story": [
-      "In 1325, a 21-year-old legal scholar named Ibn Battuta set out from Tangier in Morocco on what he expected would be a pilgrimage to Mecca.",
-      "Once on the road, he kept going—traveling roughly 75,000 miles over nearly three decades across much of the Islamic world and beyond, from Mali and East Africa to India and China. Recorded later in the Rihla, his travels show how caravan trails, sea lanes, and traveler networks linked distant regions long before modern travel."
+      "In June 1325, a young man named Ibn Battuta set out from his home city of Tangier, in Morocco, alone on a donkey. He was twenty-one and had studied religious law. Like many Muslims, he wanted to make the pilgrimage to Mecca, in Arabia. He thought he would be gone for a year or two. He didn’t come home for twenty-four years.",
+      "He traveled across North Africa to Egypt, where he saw Cairo and the great river Nile, then on to Syria and Mecca. After his pilgrimage, he kept going. He had made a promise, he said, never to travel the same road twice.",
+      "Over the next decades he went almost everywhere in the Muslim world and beyond: to Iraq and Persia; down the east coast of Africa on trading ships to Mombasa and Kilwa; across the grasslands of Central Asia, where he traveled with the court of a Mongol khan; and to Constantinople. In India, the sultan of Delhi made him a judge, and he stayed for years. Then he set out on a mission to China, through storms, shipwrecks and attacks by robbers, stopping in the Maldives, Sri Lanka and Southeast Asia.",
+      "Because he was a scholar, he was welcomed in cities everywhere, where people often spoke Arabic and followed the same laws. He wrote about everything: the food, the clothes, the ships, the rulers, the markets and the strange animals.",
+      "He came home to Morocco in 1349, but he still wasn’t finished. He crossed to Spain, then traveled across the Sahara Desert by camel caravan to the empire of Mali, in West Africa, and the city of Timbuktu.",
+      "Finally, the sultan of Morocco asked him to tell his story. A young writer wrote it down as he spoke, in a book called the Rihla, which means \"The Journey\". Ibn Battuta had traveled about 117,000 kilometers, farther than any other known traveler before the age of steam. Historians think some parts of the book may be borrowed from other writers or misremembered, but most of it gives a remarkable picture of the world seven hundred years ago."
     ],
     "connectsTo": [
       "mansa-musa-pilgrimage-to-mecca-1324",
@@ -5138,6 +5180,26 @@ window.STORIES = [
     ],
     "imageArticles": [
       "Ibn Battuta"
+    ],
+    "kidPictures": [
+      [
+        "File:Tangier Medina 4.JPG"
+      ],
+      [
+        "File:Caravan in the desert.jpg"
+      ],
+      [
+        "File:Dhow znz.jpg"
+      ],
+      [
+        "File:Great Mosque of Djenné 1.jpg"
+      ],
+      [
+        "File:1375 Atlas Catalan Abraham Cresques.jpg"
+      ],
+      [
+        "File:Manuscript Leaves from an Arabic Manuscript MET sf21-148-7s3.jpg"
+      ]
     ]
   },
   {
@@ -5146,10 +5208,21 @@ window.STORIES = [
     "chapter": "Explorers",
     "year": 1400,
     "when": "1400",
-    "kids": [],
+    "kids": [
+      "Long ago, an emperor of China sent out a giant fleet of ships.",
+      "It was led by an admiral named Zheng He.",
+      "His biggest ships were huge, much bigger than other ships of the time.",
+      "They sailed all the way to India, Arabia, and Africa.",
+      "They brought back amazing animals, like a giraffe!",
+      "People had never seen anything like it!"
+    ],
     "story": [
-      "In the early 1400s, Ming China sent out huge maritime expeditions commanded by Zheng He, featuring large multi-decked ships and crews numbering in the tens of thousands across the series of voyages.",
-      "Their routes reached Southeast Asia, India, the Persian Gulf, and East Africa, trading porcelain, silk, and goods while bringing back foreign envoys and curious animals—including a giraffe sent from East Africa that amazed onlookers at the imperial court before court priorities shifted away from ocean voyages."
+      "Six hundred years ago, China, ruled by the Ming emperors, was one of the richest and most powerful countries on Earth. In 1405, the emperor Yongle sent out a fleet like no other the world had ever seen.",
+      "It was commanded by an admiral named Zheng He. He had been born into a Muslim family in the far southwest of China. As a boy he was captured by the emperor’s army and became a servant of a prince. When that prince became emperor, Zheng He became one of his most trusted officials.",
+      "The first fleet had more than 300 ships and nearly 28,000 sailors, soldiers, doctors, translators and craftsmen. The biggest, called treasure ships, had nine masts and were said to be more than a hundred meters long, several times bigger than any European ship of the time, though historians still argue about how large they really were. There were ships to carry horses, ships to carry water and ships for soldiers.",
+      "Between 1405 and 1433, Zheng He led seven great voyages. The fleet sailed to Southeast Asia, India and Sri Lanka, Arabia, and the east coast of Africa. Its purpose was not to conquer land, but to show the power and wealth of China. Zheng He brought silk, porcelain and gifts, and invited rulers to send presents and messengers to the emperor.",
+      "They came back with spices, jewels, medicines and amazing animals: ostriches, zebras, lions and, in 1414, a giraffe. The people in the capital had never seen one. Some thought it was a qilin, a magical animal from Chinese legends that appeared only in times of a wise ruler, and the emperor was delighted.",
+      "After Yongle died, the new rulers decided the voyages cost too much, and China turned its attention inward. Zheng He died around 1433, probably at sea. Many of the records of the voyages were later lost. Less than a century afterwards, small Portuguese ships arrived in the same waters, and European ships came to rule the oceans instead."
     ],
     "connectsTo": [
       "columbus-size-of-the-world-1492",
@@ -5167,6 +5240,26 @@ window.STORIES = [
     ],
     "imageArticles": [
       "Ming treasure voyages"
+    ],
+    "kidPictures": [
+      [
+        "File:IMMH Chinese treasure ship model.jpg"
+      ],
+      [
+        "File:2016 Malakka, Stadhuys (09).jpg"
+      ],
+      [
+        "File:Zheng He Treasure Ship Model (15829289311).jpg"
+      ],
+      [
+        "File:Voyages of Zheng He.png"
+      ],
+      [
+        "File:Tribute Giraffe with Attendant cropped.jpg"
+      ],
+      [
+        "File:Three giraffes 01.jpg"
+      ]
     ]
   },
   {
@@ -5236,13 +5329,21 @@ window.STORIES = [
     "chapter": "Explorers",
     "year": 1519,
     "when": "1519",
-    "kids": [],
+    "kids": [
+      "In 1519, five ships set out to sail around the world.",
+      "They looked for a way through South America, in icy waters.",
+      "They found a narrow passage, and came out in a huge, calm ocean.",
+      "The ocean was so big, they ran out of food!",
+      "Only one ship, the Victoria, made it all the way around.",
+      "They were the first people to sail around the whole world!"
+    ],
     "story": [
-      "Once Europeans realized the Americas were a massive barrier blocking the way to Asia, explorers searched for a passage around them.",
-      "In 1519, Portuguese navigator Ferdinand Magellan, sailing for the King of Spain, set out with five ships and about 270 men. He found a stormy, winding strait near the icy southern tip of South America—today called the Strait of Magellan—and emerged into an ocean so calm he named it the Pacific.",
-      "Magellan expected Asia to lie just a few days or weeks across that water. Instead, the Pacific proved unimaginably vast. For more than three months the crew saw almost no land, running out of fresh food until they ate wormy biscuits and boiled leather.",
-      "After reaching the Philippines, Magellan was killed in a local battle. Command of the last seaworthy ship, the Victoria, fell to Juan Sebastián Elcano, who steered west across the Indian Ocean and around Africa.",
-      "In September 1522, three years after leaving, the battered Victoria limped back into Spain with just 18 starving survivors—the first people to sail all the way around Earth. When they checked the date ashore, they got one final surprise: their carefully kept ship's logbook was one full day behind Spain's calendar, because sailing west around the globe had cost them one sunrise."
+      "After Columbus reached the Americas, Europeans realized two huge continents stood between them and the riches of Asia. A Portuguese sailor named Ferdinand Magellan believed there must be a passage through them, and that Asia lay just beyond. The King of Spain agreed to pay for the voyage.",
+      "In September 1519, Magellan set out with five ships and about 270 men. They sailed down the coast of South America, searching every bay for a way through, into colder and colder waters. Some of the captains, who didn’t trust him, tried a mutiny, and Magellan crushed it. One ship was wrecked, and another turned around and sailed back to Spain.",
+      "Near the icy southern tip of South America, they finally found a narrow, twisting channel. It took them more than a month to thread through it, with snowy mountains on both sides and fires of the local people glowing on the shore at night. Today it is called the Strait of Magellan. When they came out into a calm, wide ocean, Magellan named it the Pacific, the \"peaceful\" sea.",
+      "Magellan expected to reach Asia in a few days. Instead, the Pacific turned out to be enormous. For more than three months they saw almost no land. Their food rotted. They ate crumbs of biscuit full of worms, sawdust, and the leather from the ships’ ropes, softened in seawater. Many men died of scurvy.",
+      "At last they reached Guam and then the Philippines. There, Magellan took sides in a fight between local rulers, and he was killed in a battle on the island of Mactan, by warriors led by a chief named Lapulapu, who is remembered as a hero in the Philippines today.",
+      "With too few men left, the survivors burned one ship and sailed on with two. Only one, the Victoria, captained by Juan Sebastián Elcano, made it home, sailing west across the Indian Ocean and around Africa. In September 1522, three years after leaving, it limped into Spain with just eighteen exhausted men aboard. They were the first people to sail all the way around the world. When they landed, they found they had lost a day: by their careful logbook it was Wednesday, but on land it was Thursday. Sailing west, following the Sun around the globe, they had seen one sunrise fewer than the people at home."
     ],
     "connectsTo": [
       "james-lind-scurvy-1747",
@@ -5259,6 +5360,26 @@ window.STORIES = [
     ],
     "imageArticles": [
       "Magellan expedition"
+    ],
+    "kidPictures": [
+      [
+        "File:Nao Victoria.jpg"
+      ],
+      [
+        "File:StraitOfMagellan.jpg"
+      ],
+      [
+        "File:Calm blue Pacific Ocean at the little arch, islands, South Mazatlan, Sinaloa, Mexico (4671242178).jpg"
+      ],
+      [
+        "File:Ludolf Backhuysen - A States Yacht and other ships on the sea in stormy weather, l22033.jpg"
+      ],
+      [
+        "File:Detail from a map of Ortelius - Magellan's ship Victoria.png"
+      ],
+      [
+        "File:Magellan's voyage HE.png"
+      ]
     ]
   },
   {
@@ -5267,10 +5388,21 @@ window.STORIES = [
     "chapter": "Explorers",
     "year": 1769,
     "when": "1769",
-    "kids": [],
+    "kids": [
+      "Sometimes, the planet Venus passes right in front of the Sun.",
+      "It looks like a little black dot crossing the Sun.",
+      "In 1769, Captain Cook sailed to Tahiti to watch it.",
+      "By measuring it, people learned how far away the Sun is.",
+      "A Tahitian navigator named Tupaia sailed with him.",
+      "Tupaia drew a map of dozens of islands, from memory!"
+    ],
     "story": [
-      "In 1769, astronomers around the world watched a rare 'transit of Venus'—when Venus passes directly across the face of the Sun—hoping combined measurements from different places would help calculate the distance from Earth to the Sun.",
-      "Lieutenant James Cook sailed to Tahiti on HMS Endeavour for the observation, and there met Tupaia, a knowledgeable Polynesian navigator who came aboard. Working with Cook and others, Tupaia sketched a remarkable map of islands across a huge stretch of the Pacific, showing traditional geographic knowledge that surprised European officers."
+      "In the 1700s, astronomers knew the planets’ distances compared to each other, but not how far away they really were. If they could measure the distance from the Earth to the Sun, they would know the size of the whole solar system.",
+      "There was a way. Every hundred years or so, the planet Venus passes exactly between the Earth and the Sun, and looks like a small black dot crossing the Sun’s face. This is called a transit of Venus. If people in different places far apart timed exactly when the dot started and finished crossing, they could use geometry to work out the distance to the Sun. The next transit would be on June 3, 1769, and countries sent astronomers all over the world to watch it.",
+      "Britain sent a ship, the Endeavour, commanded by a skilled sailor and mapmaker named James Cook, to the island of Tahiti in the middle of the Pacific Ocean. On the day of the transit, the sky was clear. But there was a problem: as Venus touched the edge of the Sun, the dot seemed to stretch and blur, like a drop of ink, so the times were hard to measure exactly. Combining measurements from around the world, astronomers worked out a distance of about 150 million kilometers, close to the true answer.",
+      "In Tahiti, Cook met Tupaia, a high priest and expert navigator from the nearby island of Raiatea. Polynesian navigators like him crossed huge distances of open ocean without instruments, guided by the stars, the swells and the birds. Tupaia agreed to sail with Cook. He drew a remarkable map showing about seventy islands spread across thousands of kilometers of the Pacific, from his own knowledge and the knowledge of his people.",
+      "Cook also had secret orders: to search for a great southern continent that many Europeans imagined. He sailed to New Zealand, where Tupaia could talk with the Māori people, whose language was related to his own, and then mapped the east coast of Australia.",
+      "Sadly, Tupaia fell ill and died on the voyage home, in 1770. Cook made two more great voyages, and his maps were used for a century. And on Tahiti, the spot where the astronomers set up their telescopes is still called Point Venus."
     ],
     "connectsTo": [
       "james-lind-scurvy-1747",
@@ -5293,6 +5425,26 @@ window.STORIES = [
     ],
     "imageArticles": [
       "First voyage of James Cook"
+    ],
+    "kidPictures": [
+      [
+        "File:SDO's Ultra-high Definition View of 2012 Venus Transit (304 Angstrom Full Disc 02).jpg"
+      ],
+      [
+        "File:2012 Transit of Venus.jpg"
+      ],
+      [
+        "File:HMS Endeavour off the coast of New Holland, by Samuel Atkins c.1794.jpg"
+      ],
+      [
+        "File:Point Venus lighthouse, Tahiti, 2017.jpg"
+      ],
+      [
+        "File:Tahitian sailing canoes, painting by Henry Byam Martin.jpg"
+      ],
+      [
+        "File:Tupaia's map, c. 1769.jpg"
+      ]
     ]
   },
   {
@@ -5301,10 +5453,21 @@ window.STORIES = [
     "chapter": "Explorers",
     "year": 1804,
     "when": "1804",
-    "kids": [],
+    "kids": [
+      "Two explorers set out to cross America, all the way to the Pacific Ocean.",
+      "They paddled boats up a long river.",
+      "A Shoshone woman named Sacagawea helped them, with her baby on her back.",
+      "She found her brother, who gave them horses to cross the mountains.",
+      "At last, they saw the Pacific Ocean!",
+      "They drew maps and wrote about hundreds of plants and animals."
+    ],
     "story": [
-      "In 1804, Meriwether Lewis and William Clark set out up the Missouri River with the Corps of Discovery to map the newly expanded western lands of the United States and find a practical water route to the Pacific.",
-      "Crossing prairies, the Bitterroot Mountains, and the Columbia River took more than two years of hard work, cold camps, and careful note-taking. Along the way, Sacagawea—a Shoshone woman traveling with her baby—helped with translation and local knowledge, and recognizing Shoshone people helped secure horses needed to cross the mountains."
+      "In 1803, the United States bought a huge piece of land from France, the Louisiana Purchase, stretching west from the Mississippi River to the Rocky Mountains. It doubled the size of the country, but most Americans knew almost nothing about it, though many Native nations had lived there for thousands of years. President Thomas Jefferson asked his secretary, Meriwether Lewis, to lead an expedition to explore it, find a water route to the Pacific Ocean, and record the plants, animals and peoples they met.",
+      "Lewis chose his friend William Clark to share command. In May 1804, their group of about forty men, called the Corps of Discovery, set off from near St. Louis up the Missouri River in a big keelboat and canoes, rowing and pulling against the current. With them was York, a man enslaved by Clark, who did the same hard work as everyone else.",
+      "They spent their first winter among the Mandan people, in what is now North Dakota. There they hired a French-Canadian trader, Toussaint Charbonneau, and his young Shoshone wife, Sacagawea, who had been kidnapped from her people as a girl. In February 1805, she gave birth to a baby boy, Jean Baptiste, and she carried him on her back for the rest of the journey. A woman with a baby showed the peoples they met that the group came in peace.",
+      "In the Rocky Mountains, they needed horses to cross. Amazingly, the chief of the Shoshone band they met turned out to be Sacagawea’s own brother, Cameahwait, whom she had not seen for years. He gave them horses. Crossing the snowy Bitterroot Mountains, they nearly starved, until the Nez Perce people fed them and helped them build canoes.",
+      "They paddled down the Columbia River, and in November 1805 Clark wrote in his journal: \"Ocean in view! O! the joy.\" When they had to choose where to spend the winter, everyone voted, including York and Sacagawea, at a time when enslaved people and women couldn’t vote in the United States.",
+      "They returned to St. Louis in September 1806, after more than two years and about eight thousand miles. They brought back maps and descriptions of more than two hundred plants and animals new to science. Their journey also opened the way for American settlers moving west, which would bring great hardship to the Native nations who had helped them."
     ],
     "connectsTo": [
       "search-for-franklin-expedition-erebus-terror"
@@ -5321,6 +5484,26 @@ window.STORIES = [
     ],
     "imageArticles": [
       "Lewis and Clark Expedition"
+    ],
+    "kidPictures": [
+      [
+        "File:Little Missouri in Theodore Roosevelt NP ND1.jpg"
+      ],
+      [
+        "File:Keelboat Replica Sides P7280445.JPG"
+      ],
+      [
+        "File:Sakakawea-statue-inscription-bismarck-nd-2004.jpg"
+      ],
+      [
+        "File:Lemhi Pass.jpg"
+      ],
+      [
+        "File:Cape Disappointment and Cape Disappointment Light.jpg"
+      ],
+      [
+        "File:Map of Lewis and Clark's Track, Across the Western Portion of North America, published 1814.jpg"
+      ]
     ]
   },
   {
@@ -5329,10 +5512,21 @@ window.STORIES = [
     "chapter": "Explorers",
     "year": 1845,
     "when": "1845",
-    "kids": [],
+    "kids": [
+      "In 1845, two ships sailed into the icy Arctic.",
+      "They were looking for a way through the ice to the Pacific Ocean.",
+      "The ships got stuck in the ice, and never came home.",
+      "For many years, people searched for them.",
+      "Inuit people remembered stories about the ships.",
+      "Using their clues, divers finally found the ships under the sea!"
+    ],
     "story": [
-      "In May 1845, British explorer Sir John Franklin set off with two reinforced ships, HMS Erebus and HMS Terror, to find a navigable Northwest Passage linking the Atlantic and Pacific through Arctic ice.",
-      "When the ships didn't return, dozens of search expeditions scoured the Arctic—and Inuit oral histories passed down over generations preserved crucial details about men walking south, camps, and wrecked ships. Modern sonar searches using those clues found the wreck of Erebus in 2014 and Terror in 2016."
+      "For hundreds of years, sailors searched for the Northwest Passage, a sea route across the top of North America, through the frozen Arctic, from the Atlantic to the Pacific. In May 1845, the British Navy sent its best-equipped expedition yet to find it, led by Sir John Franklin, an experienced explorer.",
+      "He had two strong ships, HMS Erebus and HMS Terror, with iron plates on their bows to push through ice, steam engines taken from railway locomotives, and food in tins for three years. There were 129 men. In July 1845, whalers saw the two ships waiting for the ice to clear in Baffin Bay. Then they sailed into the maze of icy channels and were never seen by Europeans again.",
+      "When years passed with no news, Franklin’s wife, Lady Jane Franklin, pushed the Navy to search, and paid for searches herself. Dozens of ships went looking. In 1854, an explorer named John Rae talked to Inuit people, who told him that many years before they had seen a group of white men walking south, dragging boats, who were starving, and later found their bodies.",
+      "In 1859, searchers found a note in a pile of stones on King William Island. It said the ships had been trapped in the ice for nearly two years, that Franklin had died in June 1847, and that the survivors had left the ships to walk south to find help. None of them survived.",
+      "But where were the ships? For more than 150 years, nobody knew. Inuit people kept the memories in their stories, passed down through generations, of ships in the ice and of a ship that sank near an island. An Inuit historian, Louie Kamookak, spent his life gathering these stories.",
+      "Using those clues, Canadian searchers with sonar found the wreck of Erebus on the seabed in 2014. Two years later, an Inuk man named Sammy Kogvik remembered seeing a ship’s mast sticking out of the ice years before, in a place called Terror Bay. The searchers went there and found HMS Terror, sitting upright and remarkably whole, with its windows still in place. Divers are still exploring both ships today."
     ],
     "connectsTo": [
       "lewis-and-clark-and-sacagawea",
@@ -5346,6 +5540,26 @@ window.STORIES = [
     ],
     "imageArticles": [
       "HMS Erebus (1826)"
+    ],
+    "kidPictures": [
+      [
+        "File:HMS Erebus and Terror - ILN 1845.jpg"
+      ],
+      [
+        "File:Northwest passage.jpg"
+      ],
+      [
+        "File:Ship Trapped in Pack Ice by William C. Bradford, c. 1871, oil on canvas, Saint Louis Art Museum.jpg"
+      ],
+      [
+        "File:François Musin - The Search for Sir John Franklin in the Arctic.jpeg"
+      ],
+      [
+        "File:Inuit Kayak frame (41307062230).jpg"
+      ],
+      [
+        "File:Ship's bell recovered from the HMS Erebus from Frankin's lost expedition, Nattilik Heritage Centre, Gjoa Haven, September 2019.jpg"
+      ]
     ]
   },
   {
@@ -5354,10 +5568,21 @@ window.STORIES = [
     "chapter": "Explorers",
     "year": 1889,
     "when": "1889",
-    "kids": [],
+    "kids": [
+      "A famous book told about a trip around the world in 80 days.",
+      "A reporter named Nellie Bly said: I can do it faster!",
+      "She set off in 1889 with just one small bag.",
+      "She traveled by ship and train, all the way around the world.",
+      "She even bought a monkey on the way!",
+      "She made it in just 72 days!"
+    ],
     "story": [
-      "In Jules Verne's adventure novel Around the World in Eighty Days, the fictional traveler Phileas Fogg pulls off a globe-trotting trip in eighty days—a feat many readers thought was pure fiction.",
-      "In November 1889, newspaper reporter Nellie Bly set out from New Jersey and New York on a real-world race to beat eighty days, traveling light with one small bag and catching steamers, trains, and ferries across oceans and continents. She stopped to visit Jules Verne in France and made it back in just over 72 days."
+      "In 1873, the French writer Jules Verne published a famous adventure novel, Around the World in Eighty Days, about an English gentleman who bets he can travel around the whole world in just eighty days, by steamship and train.",
+      "Sixteen years later, a young American newspaper reporter named Nellie Bly decided to try to beat it, for real. Her real name was Elizabeth Cochrane. She was already famous for daring reporting: she had once pretended to be ill to get inside a hospital, so she could write about how badly patients were treated.",
+      "At first her editor at the New York World said a woman couldn’t do it alone; she would need a man to protect her and would bring too much luggage. Bly replied that if they sent a man, she would start the same day for another newspaper and beat him. On November 14, 1889, she set off from New Jersey by steamship, carrying just one small bag, wearing one dress and a sturdy coat.",
+      "She crossed the Atlantic to England, then took a train to France. There, she made a detour to the town of Amiens to visit Jules Verne himself, who wished her good luck. She traveled by train and ship across Italy, through the Suez Canal, to Sri Lanka, Singapore, where she bought a pet monkey, Hong Kong and Japan. Along the way she faced storms and delays.",
+      "What she didn’t know at first was that another magazine had sent a different reporter, Elizabeth Bisland, around the world in the opposite direction, starting the very same day, to race her.",
+      "Bly crossed the Pacific to San Francisco, and the newspaper hired a special train to rush her across America. Crowds cheered at every station. She arrived back in New Jersey on January 25, 1890, after 72 days, 6 hours and 11 minutes, a world record. Bisland arrived four and a half days later. Nellie Bly became one of the most famous women in the world."
     ],
     "connectsTo": [
       "magellan-voyage-1519"
@@ -5370,6 +5595,26 @@ window.STORIES = [
     ],
     "imageArticles": [
       "Around the World in Eighty Days"
+    ],
+    "kidPictures": [
+      [
+        "File:Verne Tour du Monde.jpg"
+      ],
+      [
+        "File:Around the World in Seventy-Two Days board game.jpg"
+      ],
+      [
+        "File:Gladstone Bag.jpg"
+      ],
+      [
+        "File:Antonio Nicolo Gasparo Jacobsen - Het ss. Oranje Nassau van de Koninklijke West Indische Maildienst - A.1652(03) - Het Scheepvaartmuseum.jpg"
+      ],
+      [
+        "File:Macaque India 3.jpg"
+      ],
+      [
+        "File:Round the World Nellie Bly board game box.jpg"
+      ]
     ]
   },
   {
@@ -5378,10 +5623,21 @@ window.STORIES = [
     "chapter": "Explorers",
     "year": 1911,
     "when": "1911",
-    "kids": [],
+    "kids": [
+      "Two teams raced to be first to reach the South Pole.",
+      "The South Pole is in the middle of icy Antarctica.",
+      "The Norwegian team used skis and sled dogs.",
+      "They got there first, and put up a tent with their flag.",
+      "The British team arrived a month later.",
+      "Today, scientists live and work at the South Pole."
+    ],
     "story": [
-      "In 1911, two expeditions set out from opposite sides of Antarctica's Ross Ice Shelf in a tense race to reach the South Pole.",
-      "Norwegian explorer Roald Amundsen relied on light sledges, skilled skiers, and sled dogs, laying food depots ahead of time and reaching the pole on December 14, 1911 before returning safely. Britain's Robert Falcon Scott reached the pole on January 17, 1912—only to find Amundsen's flag—and faced brutal blizzards, frostbite, and dwindling rations on the long walk back."
+      "By 1910, explorers had reached almost every corner of the Earth, but nobody had yet stood at the South Pole, in the middle of the frozen continent of Antarctica. Two expeditions set out to be first.",
+      "The British team was led by Robert Falcon Scott, a navy officer who had explored Antarctica before. The Norwegian team was led by Roald Amundsen, an expert polar explorer who had learned from Arctic peoples how to survive the cold: wearing loose fur clothing, traveling on skis, and using sled dogs. Amundsen had told everyone he was going to the North Pole. Only after he set sail did he send Scott a telegram: \"Beg to inform you Fram proceeding Antarctic.\" The race was on.",
+      "The two teams camped on opposite sides of a vast sheet of floating ice, the Ross Ice Shelf. Through the dark winter they prepared. In the spring, they laid out stores of food along their routes. Amundsen planned everything carefully, around his dogs and skis. Scott took motor sledges, which soon broke down, and ponies, which suffered in the cold, and in the end his men pulled their heavy sledges themselves.",
+      "Amundsen and four companions reached the South Pole on December 14, 1911. They put up a small tent with a Norwegian flag, left a letter inside, and headed home. They traveled fast and returned safely to their base in January.",
+      "Scott and four companions reached the Pole more than a month later, on January 17, 1912, exhausted, only to see the Norwegian flag flapping in the wind. \"Great God! This is an awful place,\" Scott wrote in his diary.",
+      "Their journey back was a terrible struggle against cold, hunger and storms. Sadly, none of the five survived. Searchers found Scott’s tent, his diaries and his letters the next spring, only eleven miles from a big store of food. Today, a research station at the South Pole is named after both men, the Amundsen–Scott South Pole Station, and scientists live there all year round."
     ],
     "connectsTo": [
       "nome-serum-run-1925",
@@ -5401,6 +5657,26 @@ window.STORIES = [
     ],
     "imageArticles": [
       "South Pole"
+    ],
+    "kidPictures": [
+      [
+        "File:Antarctica 6400px from Blue Marble.jpg"
+      ],
+      [
+        "File:Antarctica 1912 edit.jpg"
+      ],
+      [
+        "File:Greenland 467 (35130903436).jpg"
+      ],
+      [
+        "File:Aan de Zuidpool - p1913-160.jpg"
+      ],
+      [
+        "File:Terra Nova Expedition a week after landing.jpg"
+      ],
+      [
+        "File:Amundsen–Scott South Pole Station 01.jpg"
+      ]
     ]
   },
   {
@@ -5409,10 +5685,21 @@ window.STORIES = [
     "chapter": "Explorers",
     "year": 1953,
     "when": "1953",
-    "kids": [],
+    "kids": [
+      "Mount Everest is the highest mountain in the world.",
+      "At the top, the air is thin and freezing cold.",
+      "In 1953, a big team set out to climb it.",
+      "They crossed giant cracks in the ice on ladders.",
+      "Two climbers, Edmund Hillary and Tenzing Norgay, kept going.",
+      "They were the first to reach the top of the world!"
+    ],
     "story": [
-      "For decades, climbers tried to reach the top of Mount Everest—the highest point on Earth above 29,000 feet—only to be turned back by thin air, subzero winds, steep icefalls, and exhaustion.",
-      "In spring 1953, a large team led by John Hunt worked step by step up the treacherous Khumbu Icefall and high ridges, setting up camps and oxygen bottles. On May 29, 1953, Edmund Hillary and Tenzing Norgay climbed from the final high camp to stand together on the summit."
+      "Mount Everest, in the Himalaya mountains between Nepal and Tibet, is the highest mountain on Earth, 8,849 meters tall. Near the top, the air has only a third as much oxygen as at sea level, the wind can blow at hurricane speed, and the cold can freeze skin in minutes. Climbers call it the \"death zone.\"",
+      "Starting in the 1920s, teams tried to climb it, and failed. In 1924, two British climbers, George Mallory and Andrew Irvine, were last seen high on the mountain, climbing toward the top, before clouds hid them. They never returned, and nobody knows if they reached the summit.",
+      "In 1953, a large British expedition led by John Hunt set out from Nepal, with hundreds of porters carrying supplies and a team of Sherpa climbers, people from the Everest region who were expert mountaineers. Among them was Tenzing Norgay, who had already been on six Everest expeditions. They worked their way up through the Khumbu Icefall, a maze of giant blocks of ice that shift and crack, crossing deep crevasses on aluminum ladders, and set up camps higher and higher.",
+      "The first pair chosen to try for the top, Tom Bourdillon and Charles Evans, got within about a hundred meters, but their oxygen equipment failed and they had to turn back. Then it was the turn of Edmund Hillary, a beekeeper from New Zealand, and Tenzing.",
+      "They spent the night in a tiny tent at about 8,500 meters. In the morning, Hillary’s boots were frozen solid, and he had to thaw them over a stove. They climbed along a narrow, snowy ridge, with steep drops on both sides, and up a rock step, now called the Hillary Step. At about 11:30 in the morning on May 29, 1953, they stood on the top of the world. They shook hands, then hugged. Tenzing left some sweets and biscuits in the snow as an offering, and Hillary took photographs, including a famous one of Tenzing holding up an ice axe with flags.",
+      "They stayed only about fifteen minutes before heading down. The news reached London on the morning of Queen Elizabeth II’s coronation. Hillary spent much of the rest of his life building schools and hospitals for the Sherpa people of Nepal."
     ],
     "connectsTo": [
       "deepest-place-in-the-ocean-trieste-1960",
@@ -5426,6 +5713,26 @@ window.STORIES = [
     ],
     "imageArticles": [
       "Mount Everest"
+    ],
+    "kidPictures": [
+      [
+        "File:Everest, Himalayas.jpg"
+      ],
+      [
+        "File:Mount Everest as seen from Drukair2 PLW edit.jpg"
+      ],
+      [
+        "File:Climbers' tents at Mt. Everest Base Camp, Tibet.jpg"
+      ],
+      [
+        "File:Crossing a crevasse on a ladder bridge on Island Peak's glacier in the Himalayas.jpg"
+      ],
+      [
+        "File:Hillary Step near Everest top.jpg"
+      ],
+      [
+        "File:Sunset view of Everest.jpg"
+      ]
     ]
   },
   {
@@ -5434,10 +5741,21 @@ window.STORIES = [
     "chapter": "Explorers",
     "year": 1960,
     "when": "1960",
-    "kids": [],
+    "kids": [
+      "The deepest place in the ocean is almost seven miles down!",
+      "The water there presses down super hard.",
+      "In 1960, two men climbed into a strong steel ball called Trieste.",
+      "They sank down, down, down, into the dark.",
+      "They reached the very bottom!",
+      "Even down there, scientists have found tiny creatures."
+    ],
     "story": [
-      "At the bottom of the Mariana Trench in the Pacific lies Challenger Deep—nearly seven miles down, where crushing water pressure presses with thousands of pounds per square inch.",
-      "On January 23, 1960, Jacques Piccard and U.S. Navy Lieutenant Don Walsh rode inside the small spherical cabin of the bathyscaphe Trieste, suspended below a giant float filled with gasoline that resisted compression. Hearing a sharp crack in an outer acrylic window near 30,000 feet gave them a scare, yet they reached the ocean floor and came back up safely."
+      "The deepest place in all the oceans is called Challenger Deep, at the bottom of the Mariana Trench in the Pacific Ocean. It is almost eleven kilometers down. If you put Mount Everest there, its top would still be more than two kilometers underwater. The water pressure at the bottom is more than a thousand times greater than at the surface, like having the weight of an elephant pressing on every postage stamp of your skin.",
+      "To go there, a Swiss scientist named Auguste Piccard and his son Jacques designed a special diving machine called a bathyscaphe, named the Trieste. It worked like an underwater balloon. On top was a big float filled with gasoline, which is lighter than water and doesn’t squash under pressure. Hanging underneath was a small, thick steel ball, just big enough for two people, with a tiny window. To sink, it carried tons of iron pellets; to come back up, it dropped them.",
+      "On January 23, 1960, Jacques Piccard and a U.S. Navy officer, Don Walsh, squeezed into the steel ball and began sinking. The light faded from blue to black. It was cold and damp inside. They went down for almost five hours.",
+      "At about nine thousand meters, there was a loud crack, and the whole craft shook. They checked everything and decided to keep going. Later they found that one of the outer windows, not the one holding back the sea from their cabin, had cracked.",
+      "At last they settled gently onto the soft bottom, about 10,900 meters down, raising a cloud of fine mud. Piccard said he saw a flat fish on the bottom, though scientists still debate what it really was. They stayed only twenty minutes, then dropped their iron weights and rose back to the surface.",
+      "Nobody went back for more than fifty years. In 2012, the filmmaker James Cameron dived there alone in his own submarine, and since 2019 a few more crews have visited. Explorers have found tiny animals living even at the very bottom, in the dark and the cold."
     ],
     "connectsTo": [
       "everest-1953-hillary-and-tenzing",
@@ -5455,6 +5773,26 @@ window.STORIES = [
     ],
     "imageArticles": [
       "Trieste (bathyscaphe)"
+    ],
+    "kidPictures": [
+      [
+        "File:Cross section of mariana trench.jpg"
+      ],
+      [
+        "File:Deep blue Red Sea reefs.jpg"
+      ],
+      [
+        "File:Bathyscaphe Trieste.jpg"
+      ],
+      [
+        "File:USN 1044871 Bathyscaphe Trieste.jpg"
+      ],
+      [
+        "File:Challenger Deep Dive 071222 by V Vescovo in DSV Limiting Factor - Southern Wall of Western Pool.jpg"
+      ],
+      [
+        "File:Snailfish and cusk eels.jpg"
+      ]
     ]
   },
   {
@@ -5463,10 +5801,21 @@ window.STORIES = [
     "chapter": "Explorers",
     "year": 1976,
     "when": "1976",
-    "kids": [],
+    "kids": [
+      "The Pacific Ocean has thousands of tiny islands, very far apart.",
+      "Long ago, people sailed canoes to find them all.",
+      "In 1976, people built a big canoe called Hōkūleʻa.",
+      "A master navigator guided it, with no map or compass.",
+      "He read the stars, the waves, and the birds.",
+      "After 34 days, they reached Tahiti!"
+    ],
     "story": [
-      "Across the huge expanse of the Pacific Ocean, tiny islands are separated by hundreds or thousands of miles of open water—yet ancestors of Polynesians found and settled them long before magnetic compasses or modern instruments.",
-      "Wayfinders memorized star paths rising and setting on the horizon, felt subtle swells reflected off unseen islands, and watched bird flight paths at dawn and dusk. In 1976, master navigator Mau Piailug guided the voyaging canoe Hōkūleʻa from Hawaii to Tahiti without instruments, helping spark a cultural revival of traditional navigation."
+      "The Pacific Ocean covers almost a third of the Earth. Scattered across it are thousands of small islands, often hundreds or thousands of kilometers apart. Yet by about eight hundred years ago, people had found and settled almost all of them, from Hawaii in the north to New Zealand in the south and Rapa Nui, Easter Island, in the east. They sailed in large double-hulled canoes, carrying families, plants and animals, long before Europeans had compasses or charts of the Pacific.",
+      "How did they do it? Some European scholars in the 1950s argued that Polynesians couldn’t have navigated on purpose, and must have drifted to the islands by accident. Many Pacific islanders were insulted. In Hawaii, a group of people decided to prove it could be done.",
+      "They formed the Polynesian Voyaging Society and built a voyaging canoe in the old style, named Hōkūleʻa, which means \"Star of Gladness\". It was about nineteen meters long, with two hulls joined by a deck and two sails shaped like crab claws. But by then, no one in Hawaii still knew the old art of navigating without instruments. So they asked Mau Piailug, a master navigator from the small island of Satawal in Micronesia, one of the last people who did.",
+      "On May 1, 1976, Hōkūleʻa left Hawaii for Tahiti, about four thousand kilometers away, without a compass, map or any instrument. Mau guided it using the stars, which rise and set at particular points on the horizon. In the daytime he used the Sun, the direction of the ocean swells, which he could feel through the hull, the color of the water and the clouds, and seabirds, which fly out to sea to fish in the morning and back to land at night.",
+      "After 34 days, Hōkūleʻa arrived in Tahiti. About seventeen thousand people, around half the island’s population, came to the beach to welcome it, singing and dancing.",
+      "Mau then taught a young Hawaiian, Nainoa Thompson, who became a master navigator himself and taught many others. The old knowledge is alive again. From 2014 to 2017, Hōkūleʻa sailed all the way around the world, guided by the stars."
     ],
     "connectsTo": [
       "captain-cook-transit-of-venus-and-tupaia"
@@ -5483,6 +5832,26 @@ window.STORIES = [
     ],
     "imageArticles": [
       "Hōkūleʻa"
+    ],
+    "kidPictures": [
+      [
+        "File:Triangular atoll in the western Pacific - NOAA - line0112.jpg"
+      ],
+      [
+        "File:Polynesian double-hulled and outrigger canoes.jpg"
+      ],
+      [
+        "File:Hokule'aSailing2009.jpg"
+      ],
+      [
+        "File:Ocean of Stars.jpg"
+      ],
+      [
+        "File:Male greater frigate bird displaying.jpg"
+      ],
+      [
+        "File:Tahiti ISS007 14626.jpg"
+      ]
     ]
   },
   {
@@ -5807,10 +6176,21 @@ window.STORIES = [
     "chapter": "Ancient World",
     "year": -2560,
     "when": "About 2560 BC",
-    "kids": [],
+    "kids": [
+      "Long ago in Egypt, people built a giant pyramid for their king.",
+      "It has more than two million huge stone blocks!",
+      "Workers lived in a town nearby, and ate bread and drank beer.",
+      "A man named Merer wrote a diary on papyrus, about bringing stones on boats.",
+      "They floated the stones down the river Nile.",
+      "The Great Pyramid still stands today, after 4,500 years!"
+    ],
     "story": [
-      "The Great Pyramid of Khufu at Giza has stood for around 4,500 years, built from more than two million stone blocks without modern cranes or trucks.",
-      "In 2013, archaeologists excavating near the Red Sea at Wadi al-Jarf discovered papyrus sheets from the logbook of a boat captain named Merer, dating to Khufu's reign. The logs record his team transporting white limestone blocks by boat and tracking grain and food rations for the workers, offering a rare firsthand glimpse into how ancient building projects were organized."
+      "The Great Pyramid at Giza, in Egypt, was built about 4,500 years ago as a tomb for a king, or pharaoh, named Khufu. It was 146 meters tall, and for nearly four thousand years it was the tallest building in the world. It is made of more than two million blocks of stone, many of them weighing as much as a car, and it was built without iron tools, wheels for heavy loads, or cranes.",
+      "For a long time, people imagined it was built by armies of slaves. But archaeologists digging near the pyramids found a whole town where the workers lived, with bakeries, breweries and fish stores. The workers were mostly paid laborers, working in teams with names like \"Friends of Khufu\", and they were fed bread, beer and meat. Some were buried in tombs near the pyramid, an honor for those who had built it.",
+      "In 2013, archaeologists digging at an ancient harbor on the Red Sea, at a place called Wadi al-Jarf, found something amazing: papyrus scrolls, the oldest ever found with writing on them. They turned out to be the diary of a man named Merer, an inspector in charge of a team of about forty men, written during the building of the Great Pyramid.",
+      "Merer’s diary tells us exactly what his team did. They collected blocks of fine white limestone from quarries at Tura, across the Nile River, loaded them on boats, and sailed them down the river and along canals to Giza, where the pyramid was being built. Each round trip took a few days. The diary also mentions that the work was overseen by Ankhhaf, the king’s half-brother. It is like finding a page from a builder’s logbook from 4,500 years ago.",
+      "Those white limestone blocks were used for the outside of the pyramid, polished smooth so it gleamed in the sunshine. Much later, most of that casing was taken away to build other buildings, which is why the pyramid looks stepped and rough today.",
+      "Exactly how the blocks were raised so high is still debated; most experts think the workers dragged them up long ramps on wooden sledges, pouring water on the sand in front to make it slide more easily. The Great Pyramid is the only one of the Seven Wonders of the Ancient World that still stands today."
     ],
     "connectsTo": [
       "deir-el-medina-workers-strike"
@@ -5827,6 +6207,26 @@ window.STORIES = [
     ],
     "imageArticles": [
       "Great Pyramid of Giza"
+    ],
+    "kidPictures": [
+      [
+        "File:Great Pyramid of Giza - Pyramid of Khufu.jpg"
+      ],
+      [
+        "File:Pyramid of Cheops - side.jpg"
+      ],
+      [
+        "File:Model of Brewers, Bakers, and Butchers MET 11.150.12 view 2.jpg"
+      ],
+      [
+        "File:Papyrus of Ani, plate 31 - Basti.jpg"
+      ],
+      [
+        "File:Nile River, Felucca boats, Aswan, Egypt.jpg"
+      ],
+      [
+        "File:All Gizah Pyramids.jpg"
+      ]
     ]
   },
   {
@@ -5835,10 +6235,21 @@ window.STORIES = [
     "chapter": "Ancient World",
     "year": -1157,
     "when": "About 1157 BC",
-    "kids": [],
+    "kids": [
+      "Kings of Egypt were buried in tombs in a desert valley.",
+      "The workers who painted the tombs lived in a little village.",
+      "They wrote notes on pieces of broken pottery and stone.",
+      "One man missed work because he was \"brewing beer\"!",
+      "They were paid with bread and food. One year, the food didn’t come.",
+      "So they stopped work, until they got their food!"
+    ],
     "story": [
-      "High-ranking pharaohs left grand temples and monuments, while the skilled craftsmen who carved and painted royal tombs lived in a tucked-away desert village called Deir el-Medina.",
-      "Because workers scribbled notes, lists, and receipts on broken limestone chips and papyrus, we know remarkable details about their lives—including one of the earliest documented strikes in history, when delayed grain rations led workers to walk off the job and stage a sit-in until supplies were delivered."
+      "The pharaohs of ancient Egypt were buried in secret tombs dug deep into the rock of a desert valley, the Valley of the Kings. The craftsmen who dug, carved and painted those tombs lived nearby, in a little walled village now called Deir el-Medina. About seventy families lived there for hundreds of years, from about 1500 to 1100 BC.",
+      "Unusually for that time, many of the villagers could read and write. Paper made from papyrus was expensive, so they scribbled notes on pieces of broken pottery and flat chips of limestone, called ostraca. Archaeologists have found thousands of them. They are like a village’s old shopping lists, letters, homework and diaries.",
+      "They tell us about ordinary life. There are laundry lists, receipts for buying a donkey, love poems, prayers, and children’s writing practice. There is a register of workers who missed work, with reasons: one man was \"brewing beer,\" another was stung by a scorpion, another had eye trouble, another was busy embalming his brother.",
+      "The workers were paid not in money but in food: wheat for bread, barley for beer, fish, vegetables and oil, delivered every month by the government. Around 1157 BC, during the reign of the pharaoh Ramesses III, the deliveries came late, again and again. The workers were hungry.",
+      "So they did something remarkable: they stopped working and marched out of their village. They sat down behind a temple and refused to go back to work. \"We are hungry,\" they said, according to the records, and they had no clothes, no oil, no fish and no vegetables. \"Send to the pharaoh, our good lord, about it.\" A scribe named Amennakht wrote it all down. It is one of the earliest strikes in history that we know about.",
+      "The officials listened, and the workers were given their rations. When there were more delays, they went on strike again. Thanks to the notes those craftsmen left behind, we know more about the daily lives of these ordinary people than about almost anyone else in the ancient world."
     ],
     "connectsTo": [
       "building-great-pyramid-merer-logbook",
@@ -5852,6 +6263,26 @@ window.STORIES = [
     ],
     "imageArticles": [
       "Deir el-Medina"
+    ],
+    "kidPictures": [
+      [
+        "File:Luxor Valley of the Kings R01.jpg"
+      ],
+      [
+        "File:Deir el-Medina ruins (2009a).jpg"
+      ],
+      [
+        "File:Hieratic Ostracon with accounts MET LC-26 3 167 EGDP027779.jpg"
+      ],
+      [
+        "File:Beer jar, baked clay - Museo Egizio, Turin S 14967 p01.jpg"
+      ],
+      [
+        "File:Egyptian harvest.jpg"
+      ],
+      [
+        "File:Arbre sennedjem tombe.jpg"
+      ]
     ]
   },
   {
@@ -5860,10 +6291,21 @@ window.STORIES = [
     "chapter": "Ancient World",
     "year": -500,
     "when": "About 500 BC",
-    "kids": [],
+    "kids": [
+      "Long ago, a prince named Siddhartha lived in a beautiful palace.",
+      "One day, he went outside and saw that people grow old and sick.",
+      "He left the palace to find out why people are sad, and how to help.",
+      "He sat under a tree and thought for a long, long time.",
+      "He became known as the Buddha, \"the one who woke up.\"",
+      "He taught people to be kind and calm."
+    ],
     "story": [
-      "According to Buddhist tradition, Siddhartha Gautama grew up inside comfortable palace walls in northern India, shielded from hardships so he wouldn't turn away from a royal future.",
-      "When he went out beyond the palace gates and saw old age, sickness, and death firsthand, the reality of human suffering stayed with him. He gave up his princely life to search for an answer, eventually developing teachings on reducing suffering through ethical action, mental discipline, and insight that spread across Asia."
+      "About 2,500 years ago, in the foothills of the Himalayas, in what is now Nepal and northern India, a boy named Siddhartha Gautama was born into a royal family. According to Buddhist tradition, a wise man predicted he would become either a great king or a great spiritual teacher. His father wanted him to be king, so he kept Siddhartha inside the palace, surrounded by beautiful gardens and every comfort, and made sure he never saw anything sad or ugly.",
+      "Siddhartha grew up, married, and had a son. But the story says that one day, when he was about twenty-nine, he went out of the palace and saw four things he had never seen before: a very old man, a sick man, a dead man being carried to be cremated, and a calm, wandering holy man who owned nothing.",
+      "Siddhartha was deeply troubled. Everyone, even a prince, would grow old, get sick and die. He wanted to understand why people suffer, and whether there was a way to be free of it. So one night he left the palace, gave away his fine clothes, cut off his long hair, and became a wandering seeker.",
+      "For years he studied with teachers and tried living with almost nothing, eating so little that he became as thin as a skeleton. But that didn’t bring him the answer either. A young woman named Sujata offered him a bowl of rice cooked in milk, and he ate it. He decided that the right path was a \"Middle Way\", neither too much comfort nor too much hardship.",
+      "He sat down under a fig tree in a place now called Bodh Gaya, and he promised not to get up until he understood. After a long night of meditation, Buddhists believe, he reached enlightenment, a deep understanding of life and suffering. From then on he was called the Buddha, which means \"the awakened one.\"",
+      "He spent the next forty-five years walking across northern India, teaching anyone who would listen, rich or poor: to be kind, to not harm living things, to be honest, and to calm and understand their own minds. Today, hundreds of millions of people around the world follow his teachings. A descendant of the tree he sat under still grows at Bodh Gaya."
     ],
     "connectsTo": [
       "ashoka-kalinga-and-rock-edicts"
@@ -5876,6 +6318,26 @@ window.STORIES = [
     ],
     "imageArticles": [
       "The Buddha"
+    ],
+    "kidPictures": [
+      [
+        "File:Siddardha Ragodayam.jpg"
+      ],
+      [
+        "File:Four Heavenly Messengers.jpg"
+      ],
+      [
+        "File:The Great Departure of the Buddha, Gandhara School of Art, circa 100-200 CE, Schist, housed in the V&A Museum , London.jpg"
+      ],
+      [
+        "File:Bodhi Tree Maha Bodhi Temple Bodh Gaya India - panoramio.jpg"
+      ],
+      [
+        "File:Afghanistan, Gandhara, Hadda, late Kushan Period - Seated Buddha - 1967.39 - Cleveland Museum of Art.jpg"
+      ],
+      [
+        "File:Buddhist monks walking in front of the temple Haw Pha Bang in Luang Prabang.jpg"
+      ]
     ]
   },
   {
@@ -5884,10 +6346,21 @@ window.STORIES = [
     "chapter": "Ancient World",
     "year": -490,
     "when": "490 BC",
-    "kids": [],
+    "kids": [
+      "Long ago, a huge army sailed across the sea to attack the Greek city of Athens.",
+      "They landed at a beach called Marathon.",
+      "The Athenians were outnumbered, but they were brave and clever.",
+      "They won, and saved their city!",
+      "A story says a runner raced all the way to Athens to tell the news.",
+      "That’s why a long race today is called a marathon!"
+    ],
     "story": [
-      "In 490 BC, a Persian expedition sailed across the Aegean Sea and came ashore at the bay of Marathon, about twenty-five miles from Athens.",
-      "Outnumbered and with only a small contingent of allies from Plataea, Athens chose to fight rather than wait behind city walls. By thinning the center of their line and strengthening the flanks, Greek hoplites closed the distance quickly and drove the Persian force back to their ships—giving rise to the legend of a runner carrying word to Athens and the 26.2-mile marathon race."
+      "In 490 BC, the Persian Empire was the largest empire the world had ever seen, stretching from Egypt to India. Its king, Darius, was angry with Athens, a small Greek city that had helped a rebellion against him. He sent a great fleet across the Aegean Sea. It landed on a beach at Marathon, about forty kilometers from Athens.",
+      "Athens was in danger. Its army hurried to Marathon and camped in the hills above the beach. They also sent a runner, a messenger named Pheidippides, to the city of Sparta to ask for help. According to the historian Herodotus, he ran about 240 kilometers in two days. But the Spartans said they were in the middle of a religious festival and couldn’t march until the full moon.",
+      "The Athenians, with a small group from the town of Plataea, were outnumbered. For several days the two armies watched each other. Then the Athenian generals, led by Miltiades, decided to attack. They made the middle of their line thin and the two ends strong. Wearing heavy bronze armor and carrying big round shields, they ran across the plain toward the Persians.",
+      "The Persians pushed back the thin center, but the strong Greek wings beat the Persians on either side, then turned inward. The Persians ran back to their ships and sailed away. The Athenians had won.",
+      "But the Persian fleet was sailing around the coast toward Athens itself, which was now unguarded. So the tired Athenian army marched straight back home, about forty kilometers, and arrived in time. When the Persians saw them waiting, they gave up and sailed home.",
+      "A famous story, written down hundreds of years later, says a messenger ran all the way from Marathon to Athens to announce the victory, shouted \"We have won!\", and then collapsed. Historians aren’t sure it really happened. But when the modern Olympic Games began in Athens in 1896, organizers created a long-distance race from Marathon to Athens to remember the story. A Greek water carrier, Spyridon Louis, won it. Ever since, a long running race has been called a marathon."
     ],
     "connectsTo": [
       "thermopylae-and-salamis-480-bc",
@@ -5902,6 +6375,26 @@ window.STORIES = [
     ],
     "imageArticles": [
       "Battle of Marathon"
+    ],
+    "kidPictures": [
+      [
+        "File:The trireme Olympias on 23 February 2019.jpg"
+      ],
+      [
+        "File:Marathon, Greece (1).jpg"
+      ],
+      [
+        "File:Corinthian helmet 15153 NAMAthens.jpg"
+      ],
+      [
+        "File:Tumulus (tomb) in Marathon.jpg"
+      ],
+      [
+        "File:Statue of Pheidippides along the Marathon Road.jpg"
+      ],
+      [
+        "File:Athens Marathon 1980-01.jpg"
+      ]
     ]
   },
   {
@@ -5910,10 +6403,21 @@ window.STORIES = [
     "chapter": "Ancient World",
     "year": -480,
     "when": "480 BC",
-    "kids": [],
+    "kids": [
+      "Ten years later, an even bigger army came to conquer Greece.",
+      "A few Greeks blocked a narrow pass between the mountains and the sea.",
+      "A king named Leonidas and 300 Spartans fought bravely.",
+      "Then the Greeks fought at sea, in a narrow strait.",
+      "Their fast ships, called triremes, won the battle!",
+      "Greece was saved, and Athens built the Parthenon."
+    ],
     "story": [
-      "When Persia returned to Greece in 480 BC under King Xerxes with a huge army and fleet, Greek city-states faced a tough choice of where to make a stand.",
-      "At the narrow pass of Thermopylae, a small force including Spartans under King Leonidas held off the advancing army for days until a mountain path let Persians get behind them. Weeks later, at the strait of Salamis, Greek warships drew the bigger Persian fleet into tight waters where their numbers couldn't maneuver cleanly, turning the tide of the invasion."
+      "Ten years after Marathon, the Persians came back, with a much bigger army and fleet. Their new king, Xerxes, was Darius’s son. His engineers built a bridge of boats across the sea between Asia and Europe and dug a canal across a peninsula so his ships could avoid a dangerous cape. The Greek cities, which often quarreled with each other, had to decide whether to fight together.",
+      "Some of them did. They decided to block the Persian army at Thermopylae, a narrow pass between steep mountains and the sea, where a huge army couldn’t spread out. A few thousand Greeks were sent there, led by Leonidas, one of the two kings of Sparta, with his bodyguard of 300 Spartans.",
+      "For two days, the Greeks held the pass against wave after wave of Persian soldiers. Herodotus tells that a Greek was warned that the Persian arrows would be so many they would block out the Sun. \"Good,\" said a Spartan named Dienekes, \"then we shall fight in the shade.\"",
+      "But a local man showed the Persians a secret path over the mountains, so they could come up behind the Greeks. When Leonidas learned of it, he sent most of the Greeks away to fight another day, and stayed behind with his Spartans and some other soldiers to hold the pass as long as they could. They were all killed, but their stand became one of the most famous in history.",
+      "The Persian army marched on and burned Athens. But the Athenians had left their city and taken their families to safety on the island of Salamis. Their leader, Themistocles, had convinced them that their best defense was their fleet of fast warships, called triremes, each rowed by 170 oarsmen. He even sent a secret message to Xerxes, pretending to be on his side, to tempt the Persian fleet into the narrow strait next to Salamis.",
+      "Xerxes set up a golden throne on a hillside to watch his fleet win. Instead, in the cramped strait, the big Persian fleet couldn’t move freely, and the Greek ships rammed and broke them. The Persians lost, and Xerxes went home. A year later the Greeks won again on land. Free from the Persian threat, Athens went on to a golden age, building the Parthenon and producing great plays, philosophy and science."
     ],
     "connectsTo": [
       "battle-of-marathon-490-bc",
@@ -5931,6 +6435,26 @@ window.STORIES = [
     ],
     "imageArticles": [
       "Battle of Salamis"
+    ],
+    "kidPictures": [
+      [
+        "File:Persepolis The Persian Soldiers-edit1.jpg"
+      ],
+      [
+        "File:Thermopylae ancient coastline large.jpg"
+      ],
+      [
+        "File:Leonidas Statue 01.jpg"
+      ],
+      [
+        "File:Strait of Salamis.jpg"
+      ],
+      [
+        "File:Olympias.1.JPG"
+      ],
+      [
+        "File:Parthenon from west.jpg"
+      ]
     ]
   },
   {
@@ -5939,10 +6463,21 @@ window.STORIES = [
     "chapter": "Ancient World",
     "year": -336,
     "when": "336 BC",
-    "kids": [],
+    "kids": [
+      "A boy named Alexander tamed a wild horse no one else could ride.",
+      "He grew up to be king, when he was only twenty.",
+      "He led his army across mountains and deserts, all the way to India.",
+      "In Egypt, he started a great city named after himself: Alexandria.",
+      "His tired soldiers wanted to go home, so he turned back.",
+      "He built the biggest empire the world had ever seen."
+    ],
     "story": [
-      "At age twenty in 336 BC, Alexander became king of Macedon after his father Philip II was assassinated, taking command of a battle-tested army.",
-      "Over roughly ten years of campaigns, Alexander crossed into Asia, defeated Persian armies, took Egypt—where he founded Alexandria near the Nile delta—and pushed all the way to the edge of India. He died of a fever in Babylon in 323 BC at thirty-two, leaving an empire that quickly split among his generals while spreading Greek culture across a vast region."
+      "Alexander was born in 356 BC in Macedonia, a kingdom just north of Greece. A famous story says that when he was a boy, his father, King Philip, was offered a magnificent black horse named Bucephalus that no one could ride. Alexander noticed that the horse was afraid of its own shadow. He turned its head toward the Sun, so the shadow fell behind it, calmed it, and rode it. Bucephalus carried him for the rest of the horse’s life.",
+      "His teacher was the great Greek thinker Aristotle, who taught him about science, medicine, poetry and philosophy. Alexander loved Homer’s stories of heroes and is said to have slept with a copy of the Iliad under his pillow.",
+      "When Alexander was twenty, his father was killed, and he became king. Two years later, he crossed into Asia with an army to attack the Persian Empire, the old enemy of the Greeks. According to legend, in the town of Gordium there was a rope tied in a knot so complicated that no one could untie it, and it was said that whoever did would rule Asia. Alexander drew his sword and sliced it in two.",
+      "He won battle after battle against the Persian king, Darius III. In Egypt, the people welcomed him as a pharaoh, and near the mouth of the Nile he founded a new city named after himself: Alexandria. It became one of the greatest cities of the ancient world, with a famous lighthouse and library.",
+      "He kept going, east across Persia, over mountains and deserts, until he reached India, more than five thousand kilometers from home. There, after years away, his tired soldiers refused to go any farther, and Alexander had to turn back.",
+      "In 323 BC, in the city of Babylon, he fell ill and died, at just thirty-two years old. His empire, the largest in the world at that time, split apart among his generals. But the cities he founded, at least a dozen of them named Alexandria, spread the Greek language, art and ideas across a huge part of the world, from Egypt to Afghanistan."
     ],
     "connectsTo": [
       "thermopylae-and-salamis-480-bc",
@@ -5956,6 +6491,26 @@ window.STORIES = [
     ],
     "imageArticles": [
       "Alexander the Great"
+    ],
+    "kidPictures": [
+      [
+        "File:Alexander & Bucephalus by John Steell.JPG"
+      ],
+      [
+        "File:Alexander the Great mosaic.jpg"
+      ],
+      [
+        "File:Hindu Kush mountains (30357238428).jpg"
+      ],
+      [
+        "File:Lighthouse - Thiersch.png"
+      ],
+      [
+        "File:Alexander Sarcophagus, Istanbul Archaeological Museums 2020.jpg"
+      ],
+      [
+        "File:Map-alexander-empire.png"
+      ]
     ]
   },
   {
@@ -5964,10 +6519,21 @@ window.STORIES = [
     "chapter": "Ancient World",
     "year": -261,
     "when": "About 261 BC",
-    "kids": [],
+    "kids": [
+      "Long ago, an emperor of India named Ashoka fought a big war.",
+      "When he saw how much sadness it caused, he was very sorry.",
+      "He decided never to make war again, and to rule with kindness.",
+      "He carved messages on rocks and pillars, telling people to be kind.",
+      "He built hospitals for people and even for animals.",
+      "Today, his lions and wheel are on India’s flag and money."
+    ],
     "story": [
-      "Early in his reign over much of the Indian subcontinent in the 3rd century BC, Mauryan emperor Ashoka fought a fierce war to conquer the region of Kalinga, bringing huge bloodshed and suffering.",
-      "In a famous turn, Ashoka expressed deep sorrow over the devastation and shifted toward ruling through moral conduct, religious tolerance, and care for subjects and animals. He had his messages carved onto durable rocks and tall stone pillars across his empire so people could read them."
+      "About 2,300 years ago, most of India was ruled by the Maurya Empire. Around 268 BC, a prince named Ashoka became emperor. In his early years, he was known as a fierce and ambitious ruler who wanted to make his empire even bigger.",
+      "About eight years into his reign, Ashoka invaded Kalinga, a kingdom on the east coast of India, along the Bay of Bengal. The war was terrible. Ashoka himself later wrote that about a hundred thousand people were killed, and many more were taken from their homes or died afterward.",
+      "Ashoka had won. But when he saw what the war had done, he was filled with sorrow. He wrote that he deeply regretted the suffering, and that even a tiny part of it now made him sad. He decided he would never again conquer with war. Instead, he would rule by \"dhamma\", meaning goodness and right living, and he became a follower of the Buddha’s teachings.",
+      "He wanted all his people to know what he had learned. So he had messages carved into great rocks and on tall, polished stone pillars across his empire, in the languages and scripts that local people used. They told people to be kind to their parents, to treat servants and the poor well, to tell the truth, to respect people of other religions, and not to harm animals. Ashoka wrote that he had ordered hospitals built for people and for animals, wells dug, and shade trees planted along roads for travelers.",
+      "He also sent teachers far and wide, including his own son and daughter to Sri Lanka, which helped spread Buddhism across Asia. After he died, his empire broke apart, and over centuries people forgot how to read the old writing on the pillars. In 1837, a British scholar named James Prinsep finally deciphered it, and the world rediscovered Ashoka’s words.",
+      "Today, the top of one of Ashoka’s pillars, four lions sitting back to back, is the national emblem of India. And the wheel carved below them, the Ashoka Chakra, is in the middle of India’s flag."
     ],
     "connectsTo": [
       "siddhartha-gautama-turning-point"
@@ -5984,6 +6550,26 @@ window.STORIES = [
     ],
     "imageArticles": [
       "Edicts of Ashoka"
+    ],
+    "kidPictures": [
+      [
+        "File:Ashoka Maurya Empire 250 BCE.jpg"
+      ],
+      [
+        "File:Dhauli Peace Pagoda.jpg"
+      ],
+      [
+        "File:The Eastern Gateway of the Sanchi Stupa No. 1.jpg"
+      ],
+      [
+        "File:Ashoka pillar at Vaishali, Bihar, India.jpg"
+      ],
+      [
+        "File:Ashoka Rock Edict at Junagadh.jpg"
+      ],
+      [
+        "File:Lion Capital of Ashoka.jpg"
+      ]
     ]
   },
   {
@@ -5992,13 +6578,21 @@ window.STORIES = [
     "chapter": "Ancient World",
     "year": -221,
     "when": "221 BC",
-    "kids": [],
+    "kids": [
+      "Long ago, China was split into kingdoms that fought each other.",
+      "A king named Qin Shi Huang joined them all together.",
+      "He made everyone use the same writing and the same coins.",
+      "He built roads, and long walls to protect his land.",
+      "He wanted to live forever, and searched for a magic potion.",
+      "He was buried with an army of clay soldiers!"
+    ],
     "story": [
-      "For hundreds of years, different regions of China were ruled by rival lords who fought constant wars against one another. Each region often used different coins, different weights for measuring grain, and even slightly different written characters.",
-      "In 221 BC, the ruler of the Qin state defeated the last of his rivals and united the lands under one rule. He declared himself Qin Shi Huang—meaning First Sovereign Emperor.",
-      "Conquering the land was only half the job; keeping it together was another. His officials standardized the writing system across the empire, issued a single bronze coin, set uniform weights and measures, and even made cart axles the same width so wheels fit ruts on the roads.",
-      "He also ordered armies and workers to link and strengthen defensive walls along the northern border against nomadic raiders.",
-      "At the same time, hundreds of thousands of laborers worked on a giant underground tomb complex inside a man-made hill—complete with palaces, rivers of mercury described in ancient records, and a hidden army waiting below."
+      "For hundreds of years, the land of China was divided into rival kingdoms that fought constant wars. This time is called the Warring States period. Each kingdom had its own coins, its own weights for measuring grain, even its own ways of writing some words.",
+      "One kingdom, Qin, in the west, grew very strong. In 246 BC, a boy named Ying Zheng became its king at the age of thirteen. When he grew up, his armies conquered the other kingdoms one by one. In 221 BC, he defeated the last of them, and declared himself the First Emperor: Qin Shi Huang. China may even take its name from his kingdom, Qin.",
+      "He wanted to hold his huge empire together, so he made everything the same. Everyone had to write characters the same way, so people across the empire could read the same documents. There was one kind of coin, round with a square hole. He set the same weights and measures, and even the same distance between cart wheels, so carts could use the same ruts in the roads. He built thousands of kilometers of roads and canals, and joined up walls along the northern border to keep out raiders, an early part of what became the Great Wall.",
+      "He was also harsh. He forced hundreds of thousands of people to work on his projects. According to later historians, he ordered books that disagreed with his rule to be burned and punished scholars who criticized him.",
+      "The First Emperor was afraid of dying. He sent expeditions across the sea to search for a potion that would let him live forever, and he may have taken pills containing mercury, a poisonous metal, believing they would help. He died in 210 BC, while traveling across his empire.",
+      "He was buried in an enormous tomb under a man-made hill. An ancient historian wrote that it contained a model of his empire, with rivers of flowing mercury. The tomb has never been opened, and scientists have found high levels of mercury in the soil of the hill. In 1974, farmers digging a well nearby found something amazing: an army of life-sized soldiers made of clay, guarding the emperor in the afterlife."
     ],
     "connectsTo": [
       "terracotta-army-1974",
@@ -6013,6 +6607,26 @@ window.STORIES = [
     ],
     "imageArticles": [
       "Qin Shi Huang"
+    ],
+    "kidPictures": [
+      [
+        "File:Warring States Bronze Map of Palace.jpg"
+      ],
+      [
+        "File:Qin Shi Huang statue.jpg"
+      ],
+      [
+        "File:Banliang Coins of Qin and Han Dynasties 03.jpg"
+      ],
+      [
+        "File:Great Wall of China July 2006.JPG"
+      ],
+      [
+        "File:Park at the Mausoleum of the First Qin Emperor (93324).jpg"
+      ],
+      [
+        "File:51714-Terracota-Army.jpg"
+      ]
     ]
   },
   {
@@ -6021,10 +6635,21 @@ window.STORIES = [
     "chapter": "Ancient World",
     "year": -218,
     "when": "218 BC",
-    "kids": [],
+    "kids": [
+      "Long ago, Carthage and Rome were enemies.",
+      "A general named Hannibal had a surprising plan.",
+      "He led an army, with elephants, toward Italy.",
+      "They crossed the snowy Alps mountains!",
+      "It was very hard, and many animals didn’t make it.",
+      "People still talk about Hannibal’s march over the Alps."
+    ],
     "story": [
-      "When war broke out again between Rome and Carthage in 218 BC, Carthaginian commander Hannibal did something bold: instead of relying only on ships, he marched a large army—including dozens of war elephants—from Spain across southern France and high over the Alps into Italy.",
-      "Crossing snow, steep rock ledges, and hostile mountain tribes in autumn cost many pack animals, elephants, and soldiers. Still, Hannibal made it down into northern Italy and caught Rome off guard with a series of sharp victories."
+      "More than two thousand years ago, two powers fought to control the Mediterranean Sea: Rome, in Italy, and Carthage, a rich trading city in North Africa, in what is now Tunisia. They fought three long wars. Hannibal was a general of Carthage. The Roman historian Livy wrote that when Hannibal was nine years old, his father made him swear never to be a friend of Rome.",
+      "In 218 BC, a new war began. The Romans expected Hannibal to attack by sea, or to fight in Spain, where Carthage had lands. Instead, he did something nobody expected. He marched his army, tens of thousands of soldiers, thousands of horses and thirty-seven war elephants, from Spain over the Pyrenees mountains, across southern France, and over the Alps, to attack Rome from the north.",
+      "Getting elephants across the wide Rhône River was a problem: they were afraid of the water. Hannibal’s engineers built huge rafts and covered them with earth so they looked like solid ground, and floated the elephants across.",
+      "They reached the Alps in the autumn, as the first snow fell. The paths were narrow and icy, with steep drops below. Mountain tribes attacked them, and landslides swept away men and animals. At one point, the story goes, a giant rock blocked the way, and the soldiers heated it with fire and poured sour wine on it to crack it. After about fifteen days, Hannibal’s army came down into northern Italy. He had lost about half of his soldiers, and most of the elephants died soon after in the cold winter.",
+      "Still, Hannibal shocked Rome. For fifteen years he marched around Italy, winning famous battles, but he never captured the city of Rome itself. Rome kept raising new armies.",
+      "Finally, a Roman general named Scipio invaded Africa and attacked Carthage itself, and Hannibal had to sail home to defend it. In 202 BC, at Zama, Scipio defeated him. Rome won the war, and went on to rule the whole Mediterranean. But Hannibal’s march over the Alps with elephants is still remembered as one of the boldest journeys in history."
     ],
     "connectsTo": [
       "assassination-of-julius-caesar-44-bc"
@@ -6037,6 +6662,26 @@ window.STORIES = [
     ],
     "imageArticles": [
       "Hannibal's crossing of the Alps"
+    ],
+    "kidPictures": [
+      [
+        "File:Punic Ruins, Carthage.jpg"
+      ],
+      [
+        "File:Hannibal Barca bust from Capua photo.jpg"
+      ],
+      [
+        "File:Hannibal traversant les Alpes à dos d'éléphant - Nicolas Poussin.jpg"
+      ],
+      [
+        "File:Julian Alps from Vrsic Pass (3).jpg"
+      ],
+      [
+        "File:Col de la Traversette @ Lancebranlette 01.jpg"
+      ],
+      [
+        "File:African bush elephants (Loxodonta africana) female with six-week-old baby.jpg"
+      ]
     ]
   },
   {
@@ -6045,10 +6690,21 @@ window.STORIES = [
     "chapter": "Ancient World",
     "year": -44,
     "when": "44 BC",
-    "kids": [],
+    "kids": [
+      "Long ago, Rome had no king. The Senate helped rule.",
+      "Julius Caesar was a famous general, and very powerful.",
+      "Some senators were afraid he wanted to be king.",
+      "A fortune-teller warned him: beware the Ides of March!",
+      "On March 15, the senators turned against him.",
+      "Soon after, Rome got its first emperor."
+    ],
     "story": [
-      "Julius Caesar was a brilliant general and popular leader in Rome, but as he marched his army into Italy, won civil war, and took the title dictator for life, many senators felt the old Roman Republic's shared power was gone.",
-      "A plot formed among senators—including Marcus Junius Brutus and Gaius Cassius—who convinced themselves that removing Caesar would bring back republican freedom. On March 15, 44 BC, they attacked and killed Caesar at a Senate meeting, only to discover that his death sparked new power struggles and civil wars that ended the Republic anyway."
+      "For about five hundred years, Rome was a republic. It had no king. Instead, two leaders called consuls were chosen every year, and a council of important men, the Senate, helped govern. Romans hated the idea of a king.",
+      "Julius Caesar was a brilliant general and speaker, and very popular with ordinary Romans. He conquered Gaul, what is now France, and wrote books about his wars. But the Senate feared he was becoming too powerful and ordered him to give up his army. In 49 BC, Caesar led his army across the Rubicon, a small river that marked the border of Italy, which was against the law. He is said to have declared, \"The die is cast,\" meaning there was no going back. He won the civil war that followed.",
+      "Caesar made many changes. He gave land to poor soldiers and fixed the calendar, creating the leap year. But in early 44 BC he was named dictator for life. To many senators, that sounded like a king.",
+      "A group of about sixty senators made a secret plan to kill him, led by Gaius Cassius and Marcus Brutus. Brutus was a man Caesar had forgiven after the civil war, and even treated like a friend. They believed they were saving the Republic.",
+      "There were warnings, according to ancient writers. A fortune-teller had told Caesar to beware of danger until the Ides of March, the Roman name for March 15. The night before, his wife Calpurnia had a frightening dream and begged him to stay home. But on March 15, 44 BC, Caesar went to the Senate meeting. The plotters surrounded him there and stabbed him, and he died. In Shakespeare’s play, he says \"Et tu, Brute?\", \"You too, Brutus?\", but those words were made up by Shakespeare.",
+      "The plotters hoped to bring back the Republic, but it led to more civil wars instead. In the end, Caesar’s adopted son Octavian won, and became Augustus, the first Roman emperor. Rome never had a republic again. The month of July is still named after Julius Caesar."
     ],
     "connectsTo": [
       "hannibal-war-elephants-alps-218-bc",
@@ -6063,6 +6719,26 @@ window.STORIES = [
     "imageArticles": [
       "Curia Julia",
       "Roman Forum"
+    ],
+    "kidPictures": [
+      [
+        "File:Forum romanum 6k (5760x2097).jpg"
+      ],
+      [
+        "File:The \"Tusculum portrait\", a rare bust of Julius Caesar in his lifetime, 45 - 43 BC, Moi, Auguste, Empereur de Rome exhibition, Grand Palais, Paris - 14628246546.jpg"
+      ],
+      [
+        "File:Roman relief, Forum Romanum, Decennalia Base, Rome (2005).jpg"
+      ],
+      [
+        "File:Ides of march coin.jpg"
+      ],
+      [
+        "File:Largo di Torre Argentina 4.jpg"
+      ],
+      [
+        "File:Statue-Augustus.jpg"
+      ]
     ]
   },
   {
