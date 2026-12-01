@@ -118,7 +118,7 @@ def main():
     wanted = [s for s in stories if not s.get("images") and s.get("imageArticles")]
     paged = [s for s in stories if s.get("kidPictures")]
     titles = [t for s in wanted for t in s["imageArticles"]]
-    titles += [t for s in paged for options in s["kidPictures"] for t in options]
+    titles += [t for s in paged for options in s["kidPictures"] for t in options if not t.startswith("File:")]
     print(f"Looking up pictures for {len(wanted)} stories and {sum(len(s['kidPictures']) for s in paged)} "
           f"children's pages ({len(set(titles))} articles)")
 
@@ -139,7 +139,8 @@ def main():
         for options in s["kidPictures"]:
             pick = None
             for t in options:
-                f = leads.get(t)
+                # "File:Name.jpg" names a hand-picked Commons file; anything else is a Wikipedia article.
+                f = t[5:] if t.startswith("File:") else leads.get(t)
                 if f and f not in used:
                     pick = (t, f)
                     used.add(f)

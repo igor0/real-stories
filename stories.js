@@ -30,29 +30,30 @@ window.STORIES = [
     "when": "1747",
     "kids": [
       "Long ago, sailors spent months and months at sea.",
-      "Many of them got a sickness called scurvy.",
-      "A ship’s doctor tried giving sick sailors different foods.",
+      "There was no fresh food, only hard, dry biscuits.",
+      "Many sailors got sick with a sickness called scurvy.",
+      "A ship’s doctor named James Lind tried giving them different foods.",
       "The sailors who ate oranges and lemons got better fast!",
-      "Today we know fruit has vitamin C, which keeps us healthy."
+      "Fruit has vitamin C, which keeps us healthy."
     ],
     "kidPictures": [
       [
-        "Ship of the line",
-        "Sailing ship"
+        "File:Lady Penrhyn (sailing ship).jpg"
       ],
       [
-        "Hardtack"
+        "File:SU-1 Hardtack 9048.jpg"
       ],
       [
-        "James Lind"
+        "File:James Lind-conqueror of scurvy.jpg"
       ],
       [
-        "Orange (fruit)",
-        "Lemon"
+        "File:James Lind by Chalmers.jpg"
       ],
       [
-        "Fruit",
-        "Citrus"
+        "File:Citrus fruits.jpg"
+      ],
+      [
+        "File:20241117 Fruit Platter anagoria.jpg"
       ]
     ],
     "story": [
@@ -86,37 +87,31 @@ window.STORIES = [
     "year": 1796,
     "when": "1796–1977",
     "kids": [
-      "Smallpox was a terrible sickness that spread all over the world.",
-      "People noticed that milkmaids who caught cowpox did not get smallpox.",
-      "Doctor Edward Jenner tried cowpox on a boy named James.",
-      "James did not get smallpox. It was the first vaccine!",
-      "Health workers carried the vaccine to every country.",
-      "In 1977, the last person caught smallpox. Now it is gone."
+      "Long ago, a sickness called smallpox spread all over the world.",
+      "Milkmaids who caught cowpox from their cows didn’t seem to get smallpox.",
+      "Doctor Jenner gave cowpox to a boy named James.",
+      "James never got smallpox. It was the first vaccine!",
+      "Health workers took the vaccine to every country.",
+      "In 1977, the last person caught it. Smallpox was gone!"
     ],
     "kidPictures": [
       [
-        "Variola virus",
-        "Smallpox virus"
+        "File:1794 Samuel Dunn Wall Map of the World in Hemispheres - Geographicus - World2-dunn-1794.jpg"
       ],
       [
-        "The Milkmaid (Vermeer)",
-        "Milkmaid",
-        "Dairy cattle"
+        "File:George Morland (1763-1804) - Cowherd and Milkmaid - N02640 - National Gallery.jpg"
       ],
       [
-        "James Phipps",
-        "Edward Jenner"
+        "File:Edward Jenner vaccinating a boy. Oil painting by E.-E. Hille Wellcome L0029094 (cropped).jpg"
       ],
       [
-        "Edward Jenner"
+        "File:Statue of Edward Jenner - geograph.org.uk - 1452436.jpg"
       ],
       [
-        "Bifurcated needle",
-        "Smallpox vaccine"
+        "File:Fighting smallpox in Niger, 1969.jpg"
       ],
       [
-        "Merca",
-        "Somalia"
+        "File:United Nations 1978 Postage Stamp - Global Smallpox Eradication.png"
       ]
     ],
     "story": [
@@ -151,30 +146,27 @@ window.STORIES = [
     "year": 1846,
     "when": "1846",
     "kids": [
-      "Long ago, people were awake during operations. It hurt a lot.",
-      "A dentist named William Morton tried a gas called ether.",
-      "A patient breathed it in from a glass jar.",
-      "The patient fell into a deep sleep.",
-      "The doctor did the operation, and the patient felt nothing!"
+      "Long ago, people were wide awake during operations. Ouch!",
+      "A dentist named William Morton made a glass jar for a gas called ether.",
+      "A patient breathed in the ether and fell into a deep sleep.",
+      "The doctors operated, and he didn’t feel a thing!",
+      "The room where it happened is still there today."
     ],
     "kidPictures": [
       [
-        "Bulfinch Building",
-        "Massachusetts General Hospital"
+        "File:BLW 19th Century Operating Table.jpg"
       ],
       [
-        "Dentist",
-        "Dentistry"
+        "File:Copy of Morton's inhaler, England, 1870-1920 Wellcome L0058159.jpg"
       ],
       [
-        "Ether Dome"
+        "File:Morton Ether 1846.jpg"
       ],
       [
-        "Sleep"
+        "File:Ether Day, or The First Operation with Ether by Robert C. Hinckley.jpg"
       ],
       [
-        "Operating theater",
-        "Surgery"
+        "File:Inside the Ether Dome at Massachusetts General Hospital.jpg"
       ]
     ],
     "story": [
@@ -207,32 +199,31 @@ window.STORIES = [
     "year": 1847,
     "when": "1847",
     "kids": [
-      "In a big hospital, many new mothers got very sick.",
+      "In a big hospital in Vienna, many new mothers got sick.",
       "In one room, far more mothers got sick than in the other.",
       "Doctor Semmelweis wanted to find out why.",
-      "He noticed the doctors did not wash their hands between patients.",
-      "He made all the doctors wash their hands.",
+      "Germs were travelling on the doctors’ hands.",
+      "So he made every doctor wash their hands.",
       "After that, far fewer mothers got sick."
     ],
     "kidPictures": [
       [
-        "Vienna General Hospital"
+        "File:Wiener AKH zur Zeit der Eroffnung im Jahre 1784.jpg"
       ],
       [
-        "Midwife"
+        "File:Hedon Road Maternity Hospital in Kingston upon Hull.jpg"
       ],
       [
-        "Magnifying glass"
+        "File:Monument à la gloire de Semmelweis à BUDAPEST.jpg"
       ],
       [
-        "Bacteria"
+        "File:Methicillin-Resistant Staphylococcus Aureus (MRSA) Bacteria colorized scanning electron micrograph - 11.jpg"
       ],
       [
-        "Hand washing"
+        "File:Washing hands with soap (1).jpg"
       ],
       [
-        "Infant",
-        "Mother"
+        "File:Wilhelm Alexander Meyerheim Mother and baby in an interior.jpg"
       ]
     ],
     "story": [
@@ -266,29 +257,29 @@ window.STORIES = [
     "kids": [
       "One summer in London, many people suddenly got very sick.",
       "Most doctors thought bad smells made people sick.",
-      "Doctor John Snow thought it was the water.",
-      "He found the sick families all drank from one street pump.",
+      "Doctor John Snow thought the water from the street pumps was to blame.",
+      "Almost all the sick families drank from one pump on Broad Street.",
       "The town took the handle off the pump.",
-      "Doctor Snow was right. It was the water!"
+      "Doctor Snow was right. Today, cities keep their water clean."
     ],
     "kidPictures": [
       [
-        "Soho"
+        "File:Rookery St Giles.jpg"
       ],
       [
-        "Odor"
+        "File:111418-25-History-Poverty-Victorian-England-London-768x989.jpg"
       ],
       [
-        "Drinking water"
+        "File:Victorian Water Pump - Queen Square, WC1 - geograph.org.uk - 2356566.jpg"
       ],
       [
-        "1854 Broad Street cholera outbreak"
+        "File:Snow-cholera-map-1.jpg"
       ],
       [
-        "Hand pump"
+        "File:John Snow memorial and pub.jpg"
       ],
       [
-        "Tap water"
+        "File:Providing clean, safe water (7179618715).jpg"
       ]
     ],
     "story": [
@@ -333,31 +324,30 @@ window.STORIES = [
     "when": "1854",
     "kids": [
       "Soldiers were fighting in a war far from home.",
-      "Their hospital was dirty and crowded, and full of rats.",
+      "Their hospital was dirty and crowded.",
       "A nurse named Florence Nightingale came to help.",
       "She walked the wards at night carrying a lamp.",
-      "She drew pictures with numbers to show that dirt was the real danger.",
+      "She drew pictures with numbers to show the real danger was dirt.",
       "Hospitals everywhere began to keep clean."
     ],
     "kidPictures": [
       [
-        "Black Sea"
+        "File:The Crimean War 1854-1856 Q69792.jpg"
       ],
       [
-        "Scutari",
-        "Selimiye Barracks"
+        "File:'One of the wards in the hospital at Scutari'. Wellcome M0007724 - restoration, cropped.jpg"
       ],
       [
-        "Nursing"
+        "File:Florence Nightingale attending the wounded at Scutari. Wellcome M0003255.jpg"
       ],
       [
-        "Lantern"
+        "File:Florence Nightingale. Coloured lithograph. Wellcome V0006579.jpg"
       ],
       [
-        "Pie chart"
+        "File:Nightingale-mortality.jpg"
       ],
       [
-        "Hospital"
+        "File:\"Florence Nightingale\" ward, St. Thomas's Hospital Wellcome L0014151.jpg"
       ]
     ],
     "story": [
@@ -387,31 +377,30 @@ window.STORIES = [
     "when": "1885",
     "kids": [
       "A boy named Joseph was bitten by a sick dog.",
-      "The dog had rabies, a sickness that almost no one survived.",
-      "Louis Pasteur had a new medicine he had tested on dogs.",
-      "He had never tried it on a person.",
-      "Joseph got many small shots over ten days.",
-      "He never got sick, and he grew up healthy."
+      "The dog had rabies, a very dangerous sickness.",
+      "Louis Pasteur had a medicine he had tested on dogs.",
+      "He had never tried it on a person before.",
+      "Joseph got thirteen small shots in ten days.",
+      "Joseph never got rabies. When he grew up, he worked right here!"
     ],
     "kidPictures": [
       [
-        "Dog"
+        "File:India, Company School, 19th century - Dog - 2005.74 - Cleveland Museum of Art.jpg"
       ],
       [
-        "Rabies virus",
-        "Rabies lyssavirus"
+        "File:Colorized transmission electron micrograph of rabies virus particles (green) image captured at the NIAID Integrated Research Facility in Fort Detrick, Maryland - 2.jpg"
       ],
       [
-        "Laboratory"
+        "File:Albert Edelfelt - Louis Pasteur - 1885.jpg"
       ],
       [
-        "Microscope"
+        "File:Louis Pasteur and his rabies patients. Wood engraving, 1886. Wellcome V0016522.jpg"
       ],
       [
-        "Syringe"
+        "File:Alexander Wood's Hypodermic syringe, 19th century Wellcome S0004181.jpg"
       ],
       [
-        "Pasteur Institute"
+        "File:Institut Pasteur, Paris 28 November 2016.jpg"
       ]
     ],
     "story": [
@@ -449,27 +438,26 @@ window.STORIES = [
     "when": "1921–1922",
     "kids": [
       "Some children had a sickness called diabetes.",
-      "Their bodies could not use the sugar in their food.",
-      "Doctors in Toronto found a way to make a medicine called insulin.",
-      "A boy named Leonard got the very first shot.",
-      "He got stronger, and children with diabetes could grow up."
+      "Their bodies couldn’t use the sugar in their food.",
+      "Doctors in Toronto learned to make a medicine called insulin.",
+      "In this hospital, a boy named Leonard got the very first shot.",
+      "He grew stronger. Children with diabetes could grow up!"
     ],
     "kidPictures": [
       [
-        "Blood glucose monitoring",
-        "Glucose meter"
+        "File:Blausen 0301 Diabetes GlucoseMonitoring.png"
       ],
       [
-        "Sugar"
+        "File:Würfelzucker -- 2018 -- 3582.jpg"
       ],
       [
-        "Toronto"
+        "File:InsulinMultimediaExhibit.jpg"
       ],
       [
-        "Toronto General Hospital"
+        "File:Toronto General Hospital circa 1909.jpg"
       ],
       [
-        "Insulin (medication)"
+        "File:Inzulínová pera.jpg"
       ]
     ],
     "story": [
@@ -502,32 +490,31 @@ window.STORIES = [
     "year": 1925,
     "when": "1925",
     "kids": [
-      "In a snowy town in Alaska, children were getting very sick.",
-      "The medicine was far away, and planes could not fly in the storm.",
-      "Twenty mushers and their dog teams carried it in a relay.",
-      "A dog named Togo led the longest and hardest part.",
+      "In a snowy town in Alaska, children were getting sick.",
+      "The medicine was far away, and planes couldn’t fly in the storm.",
+      "So twenty dog sled teams raced it across the snow.",
+      "A dog named Togo ran the longest, hardest part.",
       "A dog named Balto led the last team into town.",
-      "The medicine arrived in time!"
+      "The medicine arrived in time, and Balto got a statue!"
     ],
     "kidPictures": [
       [
-        "Nome, Alaska"
+        "File:Front St in winter, Nome, Alaska, ca 1901 (HEGG 478).jpeg"
       ],
       [
-        "Blizzard"
+        "File:Streets of Nome after winter storm, Nome, Alaska, circa 1909 (AL+CA 5824).jpg"
       ],
       [
-        "Sled dog",
-        "Dog sled"
+        "File:Dog sled team in the snow, Alaska, between 1914 and 1924 (AL+CA 2661).jpg"
       ],
       [
-        "Togo (dog)"
+        "File:20130606-Leonhard-Seppala-Statyn - Leonhard-&-Constance.jpg"
       ],
       [
-        "Balto"
+        "File:Balto 1925.jpg"
       ],
       [
-        "Iditarod Trail Sled Dog Race"
+        "File:Balto (4688256007).jpg"
       ]
     ],
     "story": [
@@ -558,32 +545,30 @@ window.STORIES = [
     "when": "1928",
     "kids": [
       "Alexander Fleming came back from holiday to a messy lab.",
-      "Mould had grown on one of his dishes of germs.",
+      "Fuzzy mould had grown on one of his dishes.",
       "Around the mould, the germs had disappeared!",
-      "The mould made a germ-killer he called penicillin.",
-      "Years later, scientists in Oxford learned to make lots of it.",
+      "The mould made a germ-killer called penicillin.",
+      "Years later, factories learned to make lots of it.",
       "Penicillin has saved millions of lives."
     ],
     "kidPictures": [
       [
-        "Petri dish"
+        "File:YPD petri dishes.jpg"
       ],
       [
-        "Penicillium"
+        "File:Penicillium sp. Bytom.jpg"
       ],
       [
-        "Antibiotic"
+        "File:Growth inhibition zone of Aspergillus.jpg"
       ],
       [
-        "History of penicillin"
+        "File:Penicillin Past, Present and Future- the Development and Production of Penicillin, England, 1943 D16959.jpg"
       ],
       [
-        "Radcliffe Camera",
-        "University of Oxford"
+        "File:A Penicillin Factory, Girls filling bottles (1945) (Art.IWM ART LD 5020).jpg"
       ],
       [
-        "Tablet (pharmacy)",
-        "Medication"
+        "File:Penicillin poster 5.40.tif"
       ]
     ],
     "story": [
@@ -614,32 +599,26 @@ window.STORIES = [
     "when": "1954",
     "kids": [
       "Every summer, parents worried about a sickness called polio.",
-      "Polio could make children unable to walk.",
-      "A scientist named Jonas Salk made a vaccine to stop it.",
-      "More than a million children helped test it. They were called Polio Pioneers.",
+      "Polio could make it hard for children to walk, or even breathe.",
+      "Jonas Salk made a vaccine, and children lined up to test it.",
       "In 1955, the news came: the vaccine worked!",
       "Today, polio is almost gone from the world."
     ],
     "kidPictures": [
       [
-        "Swimming pool"
+        "File:Ahvenisto open air swimming pool 1955 (JOKAUAS6C-83).tif"
       ],
       [
-        "Iron lung"
+        "File:Iron Lung (PSF).png"
       ],
       [
-        "Polio vaccine"
+        "File:NFB Photostory 003 - Canada Will Start Trials of Polio Vaccine April 18.jpg"
       ],
       [
-        "Classroom"
+        "File:Salk headlines.jpg"
       ],
       [
-        "Church bell",
-        "Bell"
-      ],
-      [
-        "Global Polio Eradication Initiative",
-        "Polio eradication"
+        "File:Polio Vaccination Campaign - Pakistan (16435085363).jpg"
       ]
     ],
     "story": [
@@ -2856,29 +2835,33 @@ window.STORIES = [
     "kids": [
       "Long ago, people already knew the Earth was round.",
       "But nobody knew how big it was.",
-      "Columbus thought the Earth was small.",
-      "He thought he could sail west to reach Asia.",
+      "A sailor named Columbus thought the Earth was small.",
+      "He thought Asia was just across the ocean.",
+      "In 1492, he sailed west with three small ships.",
       "After five weeks at sea, his sailors saw land!",
-      "But it was not Asia. It was a land Europe did not know: America."
+      "It wasn’t Asia. It was America!"
     ],
     "kidPictures": [
       [
-        "Earth"
+        "File:Behaims Erdapfel.jpg"
       ],
       [
-        "Globe"
+        "File:The Earth seen from Apollo 17.jpg"
       ],
       [
-        "Christopher Columbus"
+        "File:Portrait of a Man, Said to be Christopher Columbus.jpg"
       ],
       [
-        "Santa María (ship)"
+        "File:Atlantic Ocean, Toscanelli, 1474.jpg"
       ],
       [
-        "San Salvador Island"
+        "File:Santa Maria, Nina, and Pinta (replicas), Toledo, Ohio, 1913 - DPLA - d55abee1c8d88be84218982b3c66902a.jpg"
       ],
       [
-        "Americas"
+        "File:Landing of Columbus (2).jpg"
+      ],
+      [
+        "File:Waldseemuller map 2.jpg"
       ]
     ],
     "story": [
