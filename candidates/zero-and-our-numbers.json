@@ -1,0 +1,356 @@
+[
+  {
+    "line": "Romans wrote numbers with letters, like X for ten.",
+    "candidates": [
+      {
+        "file": "Bonn, Beethoven-Denkmal -- 2020 -- 6513.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Bonn%2C_Beethoven-Denkmal_--_2020_--_6513.jpg/960px-Bonn%2C_Beethoven-Denkmal_--_2020_--_6513.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 4001,
+        "height": 6121,
+        "description": "Beethoven monument at Münster square in Bonn, North Rhine-Westphalia, Germany",
+        "license": "CC BY-SA 4.0",
+        "query": "Roman numerals"
+      },
+      {
+        "file": "Old milestone with Roman numerals - geograph.org.uk - 748911.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Old_milestone_with_Roman_numerals_-_geograph.org.uk_-_748911.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 383,
+        "height": 640,
+        "description": "Old milestone with Roman numerals Inscription reads - To Monmouth VI miles, although the initial M is chipped away.",
+        "license": "CC BY-SA 2.0",
+        "query": "Roman numerals inscription"
+      },
+      {
+        "file": "Colosseum-Entrance LIII.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Colosseum-Entrance_LIII.jpg/960px-Colosseum-Entrance_LIII.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 2592,
+        "height": 2592,
+        "description": "Number above entrance 53 to the Colosseum.",
+        "license": "CC0",
+        "query": "Colosseum entrance numerals"
+      },
+      {
+        "file": "Roman numerals in Cyrillic typewriting.png",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Roman_numerals_in_Cyrillic_typewriting.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 368,
+        "height": 751,
+        "description": "Roman numerals I, II, III, IV,... in Cyrillic typewriting presented as І, П, Ш, ІУ,...",
+        "license": "Public domain",
+        "query": "Roman numerals"
+      },
+      {
+        "file": "Luxembourg Cathédrale Notre-Dame Latin inscription 1613.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Luxembourg_Cath%C3%A9drale_Notre-Dame_Latin_inscription_1613.jpg/960px-Luxembourg_Cath%C3%A9drale_Notre-Dame_Latin_inscription_1613.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 5440,
+        "height": 3266,
+        "description": "Latin-language inscription dated from 9 May 1613 (An[nus] Dom[ini] MDCXIII nonis ma[ius], along with other Roman numerals), engraved on a stone of the western w",
+        "license": "CC BY-SA 3.0",
+        "query": "Roman numerals inscription"
+      },
+      {
+        "file": "Colosseum-Entrance LII.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Colosseum-Entrance_LII.jpg/960px-Colosseum-Entrance_LII.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1024,
+        "height": 768,
+        "description": "Image of Entrance LII of the Colosseum, Rome",
+        "license": "CC BY-SA 3.0",
+        "query": "Colosseum entrance numerals"
+      }
+    ]
+  },
+  {
+    "line": "That made sums very hard!",
+    "candidates": [
+      {
+        "file": "EB9 Fig 5 Roman Abacus.png",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/c/c5/EB9_Fig_5_Roman_Abacus.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 805,
+        "height": 635,
+        "description": "Roman Abacus",
+        "license": "Public domain",
+        "query": "Roman abacus"
+      },
+      {
+        "file": "Counting board with calculi.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Counting_board_with_calculi.jpg/960px-Counting_board_with_calculi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 2130,
+        "height": 2342,
+        "description": "The exact form and use of ancient Greek, Roman, Egyptian, and other ancient counting boards (abacuses) is unknown. Few physical artifacts remain, because most c",
+        "license": "CC BY-SA 4.0",
+        "query": "counting board abacus"
+      },
+      {
+        "file": "Cuxa Cloister MET DP132222.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Cuxa_Cloister_MET_DP132222.jpg/960px-Cuxa_Cloister_MET_DP132222.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 3791,
+        "height": 3792,
+        "description": "Catalan; Cloister; Sculpture-Architectural-Stone",
+        "license": "CC0",
+        "query": "abacus"
+      },
+      {
+        "file": "EB1911 Abacus - Fig. 1.—Roman Abacus.png",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/2/2e/EB1911_Abacus_-_Fig._1.%E2%80%94Roman_Abacus.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 324,
+        "height": 258,
+        "description": "EB1911 Abacus - Fig. 1.—Roman Abacus. Taken from the 1911 Encyclopedia Britannica, which is in the public domain.",
+        "license": "Public domain",
+        "query": "Roman abacus"
+      },
+      {
+        "file": "A counting board.png",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/e/e3/A_counting_board.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 474,
+        "height": 304,
+        "description": "Illustration of an abacus from \"Five Little Strangers and How They Came to Live in America.\" (https://archive.org/details/five-little-strangers)",
+        "license": "Public domain",
+        "query": "counting board abacus"
+      },
+      {
+        "file": "Abacus - architecture (PSF).png",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Abacus_-_architecture_%28PSF%29.png/960px-Abacus_-_architecture_%28PSF%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 2742,
+        "height": 2658,
+        "description": "Line art drawing of an abacus, the flat slab forming the uppermost member or division of the capital of a column above the bell.",
+        "license": "Public domain",
+        "query": "abacus"
+      }
+    ]
+  },
+  {
+    "line": "In India, people used just ten signs, including zero.",
+    "candidates": [
+      {
+        "file": "Copy of a map attached to Govr. Colden's History of the Five Indian Natio(ns) - printed in London, A.D. MDCCXLVII. NYPL433945.tiff",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Copy_of_a_map_attached_to_Govr._Colden%27s_History_of_the_Five_Indian_Natio%28ns%29_-_printed_in_London%2C_A.D._MDCCXLVII._NYPL433945.tiff/lossy-page1-960px-Copy_of_a_map_attached_to_Govr._Colden%27s_History_of_the_Five_Indian_Natio%28ns%29_-_printed_in_London%2C_A.D._MDCCXLVII._NYPL433945.tiff.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 3630,
+        "height": 3235,
+        "description": "Copy of a map attached to Govr. Colden's History of the Five Indian Natio[ns] : printed in London, A.D. MDCCXLVII. This copy is from Memoir, prepared at the req",
+        "license": "CC0",
+        "query": "Indian numerals history"
+      },
+      {
+        "file": "Bakhshali numerals 1.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Bakhshali_numerals_1.jpg/960px-Bakhshali_numerals_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1955,
+        "height": 295,
+        "description": "The usual form of the numeral figures used in the w:Bakhshali manuscript",
+        "license": "Public domain",
+        "query": "Bakhshali manuscript"
+      },
+      {
+        "file": "0121521 Chaturbhuj Temple, Gwalior Fort, Madhya Pradesh 37 (where is zero in this Hindu inscription).jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/0121521_Chaturbhuj_Temple%2C_Gwalior_Fort%2C_Madhya_Pradesh_37_%28where_is_zero_in_this_Hindu_inscription%29.jpg/960px-0121521_Chaturbhuj_Temple%2C_Gwalior_Fort%2C_Madhya_Pradesh_37_%28where_is_zero_in_this_Hindu_inscription%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 5016,
+        "height": 3000,
+        "description": "The Chaturbhuj Temple of Gwalior is a Hindu temple dedicated to Vishnu excavated in a rock face in the Gwalior Fort, Madhya Pradesh, India. The temple is famous",
+        "license": "CC0",
+        "query": "Gwalior zero inscription"
+      },
+      {
+        "file": "General guide to the exhibition halls of the American Museum of Natural History (1945) (14593458208).jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/General_guide_to_the_exhibition_halls_of_the_American_Museum_of_Natural_History_%281945%29_%2814593458208%29.jpg/960px-General_guide_to_the_exhibition_halls_of_the_American_Museum_of_Natural_History_%281945%29_%2814593458208%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 2060,
+        "height": 1946,
+        "description": "Identifier: generalguide45amer (find matches) Title: General guide to the exhibition halls of the American Museum of Natural History Year: 1911 (1910s) [This da",
+        "license": "Public domain",
+        "query": "Indian numerals history"
+      },
+      {
+        "file": "Bakhshali manuscript zero detail.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/8/83/Bakhshali_manuscript_zero_detail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 498,
+        "height": 202,
+        "description": "Bakhshali manuscript zero detail",
+        "license": "Public domain",
+        "query": "Bakhshali manuscript"
+      },
+      {
+        "file": "876 CE monolithic rock Chaturbhuj Hindu Temple Gwalior Fort, Zero Inscription 2.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/876_CE_monolithic_rock_Chaturbhuj_Hindu_Temple_Gwalior_Fort%2C_Zero_Inscription_2.jpg/960px-876_CE_monolithic_rock_Chaturbhuj_Hindu_Temple_Gwalior_Fort%2C_Zero_Inscription_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1536,
+        "height": 2048,
+        "description": "Gwalior Fort, Madhya Pradesh India",
+        "license": "CC BY 2.0",
+        "query": "Gwalior zero inscription"
+      }
+    ]
+  },
+  {
+    "line": "Zero means \"nothing here.\" It made math much easier!",
+    "candidates": [
+      {
+        "file": "Finnair Airbus A319-112 OH-LVL snowfall.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Finnair_Airbus_A319-112_OH-LVL_snowfall.jpg/960px-Finnair_Airbus_A319-112_OH-LVL_snowfall.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 3040,
+        "height": 2280,
+        "description": "Finnair Airbus A319-112 OH-LVL landing at Helsinki-Vantaa Airport in snowfall conditions on 24 February 2017.",
+        "license": "CC BY-SA 4.0",
+        "query": "zero number"
+      },
+      {
+        "file": "0121521 Chaturbhuj Temple, Gwalior Fort, Madhya Pradesh 37 (where is zero in this Hindu inscription).jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/0121521_Chaturbhuj_Temple%2C_Gwalior_Fort%2C_Madhya_Pradesh_37_%28where_is_zero_in_this_Hindu_inscription%29.jpg/960px-0121521_Chaturbhuj_Temple%2C_Gwalior_Fort%2C_Madhya_Pradesh_37_%28where_is_zero_in_this_Hindu_inscription%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 5016,
+        "height": 3000,
+        "description": "The Chaturbhuj Temple of Gwalior is a Hindu temple dedicated to Vishnu excavated in a rock face in the Gwalior Fort, Madhya Pradesh, India. The temple is famous",
+        "license": "CC0",
+        "query": "Gwalior zero"
+      },
+      {
+        "file": "Muscovy duck portrait.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Muscovy_duck_portrait.jpg/960px-Muscovy_duck_portrait.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 4450,
+        "height": 2967,
+        "description": "Muscovy duck, Cairina moschata, Martin Mere, UK",
+        "license": "CC BY-SA 4.0",
+        "query": "zero number"
+      },
+      {
+        "file": "Chaturbhuj Temple at Gwalior Fort 2011-08-14.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Chaturbhuj_Temple_at_Gwalior_Fort_2011-08-14.jpg/960px-Chaturbhuj_Temple_at_Gwalior_Fort_2011-08-14.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1200,
+        "height": 1600,
+        "description": "This is a photo of ASI monument number",
+        "license": "CC BY-SA 3.0",
+        "query": "Gwalior zero"
+      },
+      {
+        "file": "Love padlocks on the Butchers' Bridge (Ljubljana).jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Love_padlocks_on_the_Butchers%27_Bridge_%28Ljubljana%29.jpg/960px-Love_padlocks_on_the_Butchers%27_Bridge_%28Ljubljana%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 4529,
+        "height": 3041,
+        "description": "Love padlocks on the Butchers' Bridge in Ljubljana, Slovenia.",
+        "license": "CC BY-SA 4.0",
+        "query": "zero number"
+      },
+      {
+        "file": "876 CE monolithic rock Chaturbhuj Hindu Temple Gwalior Fort, Zero Inscription.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/876_CE_monolithic_rock_Chaturbhuj_Hindu_Temple_Gwalior_Fort%2C_Zero_Inscription.jpg/960px-876_CE_monolithic_rock_Chaturbhuj_Hindu_Temple_Gwalior_Fort%2C_Zero_Inscription.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1536,
+        "height": 2048,
+        "description": "Gwalior Fort, Madhya Pradesh India",
+        "license": "CC BY 2.0",
+        "query": "Gwalior zero"
+      }
+    ]
+  },
+  {
+    "line": "Traders and scholars carried these numbers to Europe.",
+    "candidates": [
+      {
+        "file": "Liber abbaci magliab f124r.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/0/04/Liber_abbaci_magliab_f124r.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 744,
+        "height": 1137,
+        "description": "",
+        "license": "Public domain",
+        "query": "Liber Abaci"
+      },
+      {
+        "file": "Bodleian MS. Huntington 214 roll332 frame36.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Bodleian_MS._Huntington_214_roll332_frame36.jpg/960px-Bodleian_MS._Huntington_214_roll332_frame36.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1000,
+        "height": 722,
+        "description": "Text pages from Algebra manuscript with geometrical solutions to two quadratic equations.",
+        "license": "Public domain",
+        "query": "al-Khwarizmi algebra manuscript"
+      },
+      {
+        "file": "Fibonacci numerals.png",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Fibonacci_numerals.png/960px-Fibonacci_numerals.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 2064,
+        "height": 222,
+        "description": "Leonardo Fibonacci compared the Roman and hindu-arabic numerals in his work \"Liber Abbaci compositus a Lionardo filio Bonaccii Pisano in anno MCCII\", page 11 (h",
+        "license": "Public domain",
+        "query": "Liber Abaci"
+      },
+      {
+        "file": "Conradi Gesneri medici Tigurini Historiae animalium liber IV (15565898401).jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Conradi_Gesneri_medici_Tigurini_Historiae_animalium_liber_IV_%2815565898401%29.jpg/960px-Conradi_Gesneri_medici_Tigurini_Historiae_animalium_liber_IV_%2815565898401%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1522,
+        "height": 2581,
+        "description": "24$ De Aquatilibus. DE EADEM, BELLONIVS, QVI NAVTILVM ALTE rttmnommatttti quodreprchendtt %ondeletiut. SecundamNautiliconch^fpeciemab Ariftotele traditamefle ha",
+        "license": "Public domain",
+        "query": "Liber Abaci"
+      },
+      {
+        "file": "Time plaque on Millennium milepost - geograph.org.uk - 847338.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Time_plaque_on_Millennium_milepost_-_geograph.org.uk_-_847338.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 640,
+        "height": 638,
+        "description": "Time plaque on Millennium milepost. This is the plaque on 847296. It represents the 13th century, hence the Magna Carta (1215) under the magnifying class. The r",
+        "license": "CC BY-SA 2.0",
+        "query": "Liber Abaci"
+      },
+      {
+        "file": "M. Vitrvvivs per Iocvndvm solito castigatior factvs cvm figvris et tabvla vt iam legi et intelligi possit (1511) (14592096317).jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/M._Vitrvvivs_per_Iocvndvm_solito_castigatior_factvs_cvm_figvris_et_tabvla_vt_iam_legi_et_intelligi_possit_%281511%29_%2814592096317%29.jpg/960px-M._Vitrvvivs_per_Iocvndvm_solito_castigatior_factvs_cvm_figvris_et_tabvla_vt_iam_legi_et_intelligi_possit_%281511%29_%2814592096317%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1772,
+        "height": 2192,
+        "description": "Identifier: mvitrvvivsperioc00vitr (find matches) Title: M. Vitrvvivs per Iocvndvm solito castigatior factvs cvm figvris et tabvla vt iam legi et intelligi poss",
+        "license": "No restrictions",
+        "query": "Liber Abaci"
+      }
+    ]
+  },
+  {
+    "line": "Today, everyone uses them, even computers!",
+    "candidates": [
+      {
+        "file": "Polydactyly 01 Lhand AP.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Polydactyly_01_Lhand_AP.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 891,
+        "height": 1077,
+        "description": "Conversion of a DICOM-format X-ray from a patient of en:User:Drgnu23, a ten year old male. This is the patient's left hand, posterior-anterior projection. Ident",
+        "license": "CC BY-SA 3.0",
+        "query": "digits 0-9"
+      },
+      {
+        "file": "Citizen SLD-100NR calculator.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Citizen_SLD-100NR_calculator.jpg/960px-Citizen_SLD-100NR_calculator.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 2517,
+        "height": 3078,
+        "description": "Citizen SLD-100NR pocket electronic calculator powered by solar cells and battery",
+        "license": "CC BY-SA 4.0",
+        "query": "calculator"
+      },
+      {
+        "file": "Camera zoom burst on a Microsoft computer keyboard in Tuntorp 8.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Camera_zoom_burst_on_a_Microsoft_computer_keyboard_in_Tuntorp_8.jpg/960px-Camera_zoom_burst_on_a_Microsoft_computer_keyboard_in_Tuntorp_8.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 5067,
+        "height": 3377,
+        "description": "Camera zoom burst, centering on the letter \"U\", on a black Microsoft Wired 600 computer keyboard with Swedish language characters. This is one photo, not a doub",
+        "license": "CC BY-SA 4.0",
+        "query": "numbers keyboard"
+      },
+      {
+        "file": "Garay digits.png",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/8/82/Garay_digits.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 483,
+        "height": 367,
+        "description": "Garay digits",
+        "license": "CC0",
+        "query": "digits 0-9"
+      },
+      {
+        "file": "Sharp Scientific Calculator.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Sharp_Scientific_Calculator.jpg/960px-Sharp_Scientific_Calculator.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1282,
+        "height": 1823,
+        "description": "The Sharp EL-546R is a scientific-calculator, used in schools.",
+        "license": "CC BY-SA 2.0",
+        "query": "calculator"
+      },
+      {
+        "file": "Razer Arctosa keyboard-top-ar 16to9 PNr°0325.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Razer_Arctosa_keyboard-top-ar_16to9_PNr%C2%B00325.jpg/960px-Razer_Arctosa_keyboard-top-ar_16to9_PNr%C2%B00325.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 3306,
+        "height": 1859,
+        "description": "A Razer Arctosa Keyboard",
+        "license": "CC BY-SA 3.0 at",
+        "query": "numbers keyboard"
+      }
+    ]
+  }
+]

@@ -1,0 +1,356 @@
+[
+  {
+    "line": "A year is how long the Earth takes to go around the Sun.",
+    "candidates": [
+      {
+        "file": "Sun-synchronous Polar Orbit Diagram.png",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Sun-synchronous_Polar_Orbit_Diagram.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 883,
+        "height": 781,
+        "description": "Sun-synchronous polar orbit illustration showing key satellite parameters: 705 km nominal altitude, 98.2° inclination, 98.9-minute orbital period, and 9:45 A.M.",
+        "license": "Public domain",
+        "query": "Earth orbit Sun diagram"
+      },
+      {
+        "file": "Seasons-is.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Seasons-is.jpg/960px-Seasons-is.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 2000,
+        "height": 1100,
+        "description": "The Earth at the start of the 4 (astronomical) seasons as seen from the north and ignoring the atmosphere (no clouds, no twilight).",
+        "license": "CC BY-SA 4.0",
+        "query": "seasons diagram"
+      },
+      {
+        "file": "North America from low orbiting satellite Suomi NPP.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/North_America_from_low_orbiting_satellite_Suomi_NPP.jpg/960px-North_America_from_low_orbiting_satellite_Suomi_NPP.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 8000,
+        "height": 8000,
+        "description": "A view of most of North America taken from a low orbit of about 826 km altitude. The whole hemisphere is not visible owing to the low orbit, and the horizon is ",
+        "license": "Public domain",
+        "query": "Earth orbit"
+      },
+      {
+        "file": "Orbit Globe Diagram.png",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Orbit_Globe_Diagram.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 600,
+        "height": 431,
+        "description": "Diagram showing Landsat's sun-synchronous orbit around a globe with latitude and longitude grid lines. The satellite is depicted at two positions: at the North ",
+        "license": "Public domain",
+        "query": "Earth orbit Sun diagram"
+      },
+      {
+        "file": "North Seasons pt.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/North_Seasons_pt.jpg/960px-North_Seasons_pt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 2000,
+        "height": 1100,
+        "description": "The Earth at the start of the 4 (astronomical) seasons as seen from the north and ignoring the atmosphere (no clouds, no twilight).",
+        "license": "CC0",
+        "query": "seasons diagram"
+      },
+      {
+        "file": "Animation of IRNSS orbit around Earth - Polar view.gif",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/5/54/Animation_of_IRNSS_orbit_around_Earth_-_Polar_view.gif?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 560,
+        "height": 420,
+        "description": "Animation of IRNSS orbit around Earth- Polar view.mw-parser-output .legend{page-break-inside:avoid;break-inside:avoid-column}.mw-parser-output .legend-color{dis",
+        "license": "CC BY-SA 4.0",
+        "query": "Earth orbit"
+      }
+    ]
+  },
+  {
+    "line": "It takes 365 days, plus almost a quarter of a day.",
+    "candidates": [
+      {
+        "file": "March Calendar Page (cropped).jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/3/35/March_Calendar_Page_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 437,
+        "height": 218,
+        "description": "March Calendar page from the Spinola Hours",
+        "license": "CC BY-SA 4.0",
+        "query": "calendar page"
+      },
+      {
+        "file": "Einstellbarer Wandkalender mit Werbung für Fewa BW 2026-07-14 16-54-04 N.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Einstellbarer_Wandkalender_mit_Werbung_f%C3%BCr_Fewa_BW_2026-07-14_16-54-04_N.jpg/960px-Einstellbarer_Wandkalender_mit_Werbung_f%C3%BCr_Fewa_BW_2026-07-14_16-54-04_N.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 3831,
+        "height": 5762,
+        "description": "Adjustable wall calendar featuring an advert for Fewa (short for ‘Feinwaschmittel’), probably from the 1950s, manufactured in the GDR (East Germany)",
+        "license": "CC BY-SA 4.0",
+        "query": "calendar"
+      },
+      {
+        "file": "WallCalendar.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/WallCalendar.jpg/960px-WallCalendar.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 2816,
+        "height": 2112,
+        "description": "wall calendar",
+        "license": "Public domain",
+        "query": "wall calendar"
+      },
+      {
+        "file": "One Page Calendar 2021.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/4/48/One_Page_Calendar_2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 960,
+        "height": 648,
+        "description": "One Page Calendar for 2021 CE",
+        "license": "Public domain",
+        "query": "calendar page"
+      },
+      {
+        "file": "Dieu-est-Mon'plaisir Calendar - March(16).jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/8/88/Dieu-est-Mon%27plaisir_Calendar_-_March%2816%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 684,
+        "height": 1024,
+        "description": "Dieu-est-Mon'plaisir Calendar",
+        "license": "CC BY-SA 4.0",
+        "query": "calendar"
+      },
+      {
+        "file": "Triner's Bitter Wine.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Triner%27s_Bitter_Wine.jpg/960px-Triner%27s_Bitter_Wine.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1979,
+        "height": 2754,
+        "description": "Original caption: Triner's Wall Calendar for 1924",
+        "license": "Public domain",
+        "query": "wall calendar"
+      }
+    ]
+  },
+  {
+    "line": "So we add an extra day every four years: February 29!",
+    "candidates": [
+      {
+        "file": "Leap Day-ml 2.png",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Leap_Day-ml_2.png/960px-Leap_Day-ml_2.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1200,
+        "height": 900,
+        "description": "February 29 Leap day",
+        "license": "CC BY-SA 4.0",
+        "query": "leap year February 29"
+      },
+      {
+        "file": "29 February 2020 calendar.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/29_February_2020_calendar.jpg/960px-29_February_2020_calendar.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 5984,
+        "height": 3376,
+        "description": "Календар за февруари 2020 с отбелязана датата 29 февруари",
+        "license": "CC BY-SA 4.0",
+        "query": "February 29 calendar"
+      },
+      {
+        "file": "1904 A Leap Year Valentine.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/1904_A_Leap_Year_Valentine.jpg/960px-1904_A_Leap_Year_Valentine.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 3857,
+        "height": 2309,
+        "description": "\"1904, a leap year valentine\": postcard showing a man, woman, and Cupid and the year 1904 written in gold numbers.",
+        "license": "Public domain",
+        "query": "leap day"
+      },
+      {
+        "file": "Leap Day 2.png",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/5/51/Leap_Day_2.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 400,
+        "height": 299,
+        "description": "February 29 Leap day",
+        "license": "CC BY-SA 4.0",
+        "query": "leap year February 29"
+      },
+      {
+        "file": "Calendar-leapyeardate.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Calendar-leapyeardate.jpg/960px-Calendar-leapyeardate.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 3600,
+        "height": 2400,
+        "description": "A calendar showing the leap year day.",
+        "license": "CC BY-SA 3.0",
+        "query": "February 29 calendar"
+      },
+      {
+        "file": "Leap Year Algorithm.png",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Leap_Year_Algorithm.png/960px-Leap_Year_Algorithm.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 2733,
+        "height": 4420,
+        "description": "The Algorithm determines whether a year is a leap year or a common year in the Gregorian calendar.",
+        "license": "CC BY-SA 4.0",
+        "query": "leap day"
+      }
+    ]
+  },
+  {
+    "line": "But the old calendar still slowly drifted, until it was ten days off.",
+    "candidates": [
+      {
+        "file": "Faberge4.JPG",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/3/33/Faberge4.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 900,
+        "height": 1200,
+        "description": "Modern replica of the Fabergé Spring Flowers Egg by the manufactory",
+        "license": "Public domain",
+        "query": "spring flowers"
+      },
+      {
+        "file": "Before the Concert - Spring Equinox at Bayou St. John, New Orleans 2021.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Before_the_Concert_-_Spring_Equinox_at_Bayou_St._John%2C_New_Orleans_2021.jpg/960px-Before_the_Concert_-_Spring_Equinox_at_Bayou_St._John%2C_New_Orleans_2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 2632,
+        "height": 3567,
+        "description": "Half Pagan gets ready to rock for the 2021 spring equinox.",
+        "license": "CC BY 2.0",
+        "query": "spring equinox"
+      },
+      {
+        "file": "1914-julian-gregorian-calendar-Greek-French.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/1914-julian-gregorian-calendar-Greek-French.jpg/960px-1914-julian-gregorian-calendar-Greek-French.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1920,
+        "height": 1384,
+        "description": "Two pages of a Greek-French Julian-Gregorian calendar, Sept. 1914.",
+        "license": "Public domain",
+        "query": "Julian calendar"
+      },
+      {
+        "file": "Spring Flowers, by Claude Monet, Cleveland Museum of Art, 1953.155.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Spring_Flowers%2C_by_Claude_Monet%2C_Cleveland_Museum_of_Art%2C_1953.155.jpg/960px-Spring_Flowers%2C_by_Claude_Monet%2C_Cleveland_Museum_of_Art%2C_1953.155.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 11304,
+        "height": 14845,
+        "description": "This early work reveals Monet's fascination with capturing the transitory effects that became the primary focus of his later innovations. Painted with almost sc",
+        "license": "Public domain",
+        "query": "spring flowers"
+      },
+      {
+        "file": "Flowers in Her Hair - Spring Equinox at Bayou St. John, New Orleans 2021.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Flowers_in_Her_Hair_-_Spring_Equinox_at_Bayou_St._John%2C_New_Orleans_2021.jpg/960px-Flowers_in_Her_Hair_-_Spring_Equinox_at_Bayou_St._John%2C_New_Orleans_2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 4032,
+        "height": 3024,
+        "description": "Flowers in Her Hair - Spring Equinox at Bayou St. John, New Orleans 2021",
+        "license": "CC BY 2.0",
+        "query": "spring equinox"
+      },
+      {
+        "file": "Table of equivalent dates in the Julian and Gregorian calendars.JPG",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Table_of_equivalent_dates_in_the_Julian_and_Gregorian_calendars.JPG/960px-Table_of_equivalent_dates_in_the_Julian_and_Gregorian_calendars.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 2736,
+        "height": 3648,
+        "description": "This table allows the reader to convert between Julian and Gregorian calendar between the years -500 to 2100.",
+        "license": "Public domain",
+        "query": "Julian calendar"
+      }
+    ]
+  },
+  {
+    "line": "In 1582, ten days were skipped. The day after October 4 was October 15!",
+    "candidates": [
+      {
+        "file": "Scipio-Turaminus Gregorian calendar 1582.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Scipio-Turaminus_Gregorian_calendar_1582.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 590,
+        "height": 418,
+        "description": "scipio turaminus crescentii filuis cu fuerit magistratus bicchernae camerarius tempore quo gregorius pontifex maximus anno reformaver in perpetuam hulus rei mem",
+        "license": "Public domain",
+        "query": "Gregorian calendar 1582"
+      },
+      {
+        "file": "Inter-grav.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/1/17/Inter-grav.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 596,
+        "height": 914,
+        "description": "The first page of the papal bull \"Inter Gravissimas\" by which Pope Gregory XIII introduced his calendar.",
+        "license": "Public domain",
+        "query": "Inter gravissimas"
+      },
+      {
+        "file": "Pope Gregory XIII (Ugo Buoncompagni, 1502–1585, pope 1572), Promulger of the Gregorian Calendar MET 13987.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Pope_Gregory_XIII_%28Ugo_Buoncompagni%2C_1502%E2%80%931585%2C_pope_1572%29%2C_Promulger_of_the_Gregorian_Calendar_MET_13987.jpg/960px-Pope_Gregory_XIII_%28Ugo_Buoncompagni%2C_1502%E2%80%931585%2C_pope_1572%29%2C_Promulger_of_the_Gregorian_Calendar_MET_13987.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 3842,
+        "height": 2564,
+        "description": "Italian, Rome; Medal; Medals and Plaquettes",
+        "license": "CC0",
+        "query": "Pope Gregory XIII calendar"
+      },
+      {
+        "file": "Ewiger Kalender gregorianisch.png",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Ewiger_Kalender_gregorianisch.png/960px-Ewiger_Kalender_gregorianisch.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 2145,
+        "height": 1428,
+        "description": "Kalender ab 15.Oktober 1582",
+        "license": "CC BY-SA 3.0",
+        "query": "Gregorian calendar 1582"
+      },
+      {
+        "file": "Inter gravissimas.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/d/de/Inter_gravissimas.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 925,
+        "height": 800,
+        "description": "A Gergely-naptárt kihirdető bulla kezdőlapja",
+        "license": "Public domain",
+        "query": "Inter gravissimas"
+      },
+      {
+        "file": "Biccherna Tablet - Commission for the Reform of the Calendar (Pope Gregory XIII Presiding).jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Biccherna_Tablet_-_Commission_for_the_Reform_of_the_Calendar_%28Pope_Gregory_XIII_Presiding%29.jpg/960px-Biccherna_Tablet_-_Commission_for_the_Reform_of_the_Calendar_%28Pope_Gregory_XIII_Presiding%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 980,
+        "height": 691,
+        "description": "Archivio di Stato di Siena, Biccherna Tablet 72: Commission for the Reform of the Calendar (Pope Gregory XIII Presiding). The weapons of ten families are depict",
+        "license": "Public domain",
+        "query": "Pope Gregory XIII calendar"
+      }
+    ]
+  },
+  {
+    "line": "Now our calendar stays in step with the seasons.",
+    "candidates": [
+      {
+        "file": "Toronto - ON - Four Seasons Centre.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Toronto_-_ON_-_Four_Seasons_Centre.jpg/960px-Toronto_-_ON_-_Four_Seasons_Centre.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 3664,
+        "height": 2360,
+        "description": "Toronto: Four Seasons Centre (concert hall and opera house)",
+        "license": "FAL",
+        "query": "four seasons"
+      },
+      {
+        "file": "Flooded Albizia Saman (rain tree) in the Mekong.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Flooded_Albizia_Saman_%28rain_tree%29_in_the_Mekong.jpg/960px-Flooded_Albizia_Saman_%28rain_tree%29_in_the_Mekong.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 6720,
+        "height": 4480,
+        "description": "Submerged Samanea saman (Albizia saman or rain tree) in the Mekong, near the island of Don Loppadi, Laos, during the dry season (when the river is low), in the ",
+        "license": "CC BY-SA 4.0",
+        "query": "seasons tree"
+      },
+      {
+        "file": "Copper Beech Fagus sylvatica f. purpurea Autumn Leaves Closeup 3008px.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Copper_Beech_Fagus_sylvatica_f._purpurea_Autumn_Leaves_Closeup_3008px.jpg/960px-Copper_Beech_Fagus_sylvatica_f._purpurea_Autumn_Leaves_Closeup_3008px.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 3008,
+        "height": 2000,
+        "description": "Closeup Photograph of the leaves of the Copper Beechen (Fagus sylvatica en 'Purpurea') in Autumn. Photo taken at the Tyler Arboretum where it was identified.",
+        "license": "GFDL 1.2",
+        "query": "autumn leaves"
+      },
+      {
+        "file": "Four Seasons Total Landscaping in Philadelphia PA.jpeg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Four_Seasons_Total_Landscaping_in_Philadelphia_PA.jpeg/960px-Four_Seasons_Total_Landscaping_in_Philadelphia_PA.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 4032,
+        "height": 3024,
+        "description": "Four Seasons Total Landscaping in Philadelphia, Pennsylvania",
+        "license": "CC BY-SA 4.0",
+        "query": "four seasons"
+      },
+      {
+        "file": "Northfield Station - All Seasons Tree - Northfield Interchange (31497308033).jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Northfield_Station_-_All_Seasons_Tree_-_Northfield_Interchange_%2831497308033%29.jpg/960px-Northfield_Station_-_All_Seasons_Tree_-_Northfield_Interchange_%2831497308033%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 3456,
+        "height": 4608,
+        "description": "Another visit to Northfield Station. All Seasons Tree - the Northfield Interchange sculpture by Rosemary Terry.",
+        "license": "CC BY-SA 2.0",
+        "query": "seasons tree"
+      },
+      {
+        "file": "Red Maple Leaves in Yahiko.JPG",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Red_Maple_Leaves_in_Yahiko.JPG/960px-Red_Maple_Leaves_in_Yahiko.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 2048,
+        "height": 1536,
+        "description": "Maple leaves",
+        "license": "CC BY-SA 3.0",
+        "query": "autumn leaves"
+      }
+    ]
+  }
+]

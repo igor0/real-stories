@@ -1,0 +1,356 @@
+[
+  {
+    "line": "A president named Teddy went hunting for bears.",
+    "candidates": [
+      {
+        "file": "Forest Mississippi City Hall 2015.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Forest_Mississippi_City_Hall_2015.jpg/960px-Forest_Mississippi_City_Hall_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 2411,
+        "height": 1356,
+        "description": "City Hall of Forest, Mississippi, United States.",
+        "license": "CC BY 4.0",
+        "query": "Mississippi forest"
+      },
+      {
+        "file": "Wolf-River-swamp-North-Mississippi.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Wolf-River-swamp-North-Mississippi.jpg/960px-Wolf-River-swamp-North-Mississippi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 2981,
+        "height": 1157,
+        "description": "Bottomland hardwood swamp at the confluence of Tubby Creek and the Wolf River in the Holly Springs National Forest near Ashland, Mississippi. The red ribbons [v",
+        "license": "CC BY-SA 3.0",
+        "query": "Mississippi swamp forest"
+      },
+      {
+        "file": "Armand Bayou Nature Center -- Entrance Sculpture.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Armand_Bayou_Nature_Center_--_Entrance_Sculpture.jpg/960px-Armand_Bayou_Nature_Center_--_Entrance_Sculpture.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 3201,
+        "height": 3447,
+        "description": "Armand Bayou Nature Center is the largest urban wilderness preserve in the United States. It contains 2500 acres of the natural wetlands forest, prairie and mar",
+        "license": "CC BY-SA 4.0",
+        "query": "bayou forest"
+      },
+      {
+        "file": "Court-House, Forest, Miss..jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Court-House%2C_Forest%2C_Miss..jpg/960px-Court-House%2C_Forest%2C_Miss..jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 3273,
+        "height": 2116,
+        "description": "Collection: Cooper Postcard Collection Call number: PI/1992.0001 System ID: 89923. Catalog link: 89923 Court-House, Forest, Miss. Please see our profile page fo",
+        "license": "No restrictions",
+        "query": "Mississippi forest"
+      },
+      {
+        "file": "Mississipi Cypress Swamp 2 (8728783145).jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Mississipi_Cypress_Swamp_2_%288728783145%29.jpg/960px-Mississipi_Cypress_Swamp_2_%288728783145%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 4896,
+        "height": 3672,
+        "description": "Mississipi Cypress Swamp 2",
+        "license": "CC BY 2.0",
+        "query": "Mississippi swamp forest"
+      },
+      {
+        "file": "Saline Bayou Goldonna Boat Launch - Kisatchie National Forest - 002 (51717803136).jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Saline_Bayou_Goldonna_Boat_Launch_-_Kisatchie_National_Forest_-_002_%2851717803136%29.jpg/960px-Saline_Bayou_Goldonna_Boat_Launch_-_Kisatchie_National_Forest_-_002_%2851717803136%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 6000,
+        "height": 4000,
+        "description": "Goldonna Boat Launch, Saline Bayou, Winn Ranger District. USDA Forest Service photo by Stacy Blomquist.",
+        "license": "Public domain",
+        "query": "bayou forest"
+      }
+    ]
+  },
+  {
+    "line": "The hunters found an old bear, and tied it to a tree.",
+    "candidates": [
+      {
+        "file": "Vancouver Island black bear (Ursus americanus vancouveri) cub Tofino.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Vancouver_Island_black_bear_%28Ursus_americanus_vancouveri%29_cub_Tofino.jpg/960px-Vancouver_Island_black_bear_%28Ursus_americanus_vancouveri%29_cub_Tofino.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 4868,
+        "height": 3245,
+        "description": "Vancouver Island black bear (Ursus americanus vancouveri) cub, Tofino, Vancouver Island, BC, Canada",
+        "license": "CC BY-SA 4.0",
+        "query": "American black bear"
+      },
+      {
+        "file": "Cinnamon black bear (Ursus americanus cinnamomum) Yoho.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Cinnamon_black_bear_%28Ursus_americanus_cinnamomum%29_Yoho.jpg/960px-Cinnamon_black_bear_%28Ursus_americanus_cinnamomum%29_Yoho.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 6708,
+        "height": 4472,
+        "description": "Cinnamon black bear (Ursus americanus cinnamomum) Yoho National park, BC, Canada",
+        "license": "CC BY-SA 4.0",
+        "query": "black bear"
+      },
+      {
+        "file": "American black bear crossing a beaver dam in summer forest habitat.png",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/American_black_bear_crossing_a_beaver_dam_in_summer_forest_habitat.png/960px-American_black_bear_crossing_a_beaver_dam_in_summer_forest_habitat.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1465,
+        "height": 908,
+        "description": "American black bear (Ursus americanus) crossing a beaver dam in a summer forest habitat. Likely in Bridger-Teton National Forest or a similar region.",
+        "license": "Public domain",
+        "query": "black bear forest"
+      },
+      {
+        "file": "Black bear tracks.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Black_bear_tracks.jpg/960px-Black_bear_tracks.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1245,
+        "height": 3072,
+        "description": "Tracks of Ursus americanus, the American black bear, as seen in Brooks Peninsula Provincial Park in British Columbia, Canada.",
+        "license": "CC BY-SA 3.0",
+        "query": "American black bear"
+      },
+      {
+        "file": "Black Bear - Pat Bayle State Forest - Grand Marais - Minnesota wildlife (34931197556).jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Black_Bear_-_Pat_Bayle_State_Forest_-_Grand_Marais_-_Minnesota_wildlife_%2834931197556%29.jpg/960px-Black_Bear_-_Pat_Bayle_State_Forest_-_Grand_Marais_-_Minnesota_wildlife_%2834931197556%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 2279,
+        "height": 3245,
+        "description": "Black Bear - Pat Bayle State Forest - Grand Marais - Minnesota wildlife",
+        "license": "CC BY 2.0",
+        "query": "black bear forest"
+      },
+      {
+        "file": "Vancouver Island black bear (Ursus americanus vancouveri) Tofino.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Vancouver_Island_black_bear_%28Ursus_americanus_vancouveri%29_Tofino.jpg/960px-Vancouver_Island_black_bear_%28Ursus_americanus_vancouveri%29_Tofino.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 10440,
+        "height": 6960,
+        "description": "Vancouver Island black bear (Ursus americanus vancouveri), Tofino, Vancouver Island, BC, Canada",
+        "license": "CC BY-SA 4.0",
+        "query": "American black bear"
+      }
+    ]
+  },
+  {
+    "line": "But the president said no. It wasn’t fair to the bear.",
+    "candidates": [
+      {
+        "file": "Drawing the line in Mississippi LCCN2008678324.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Drawing_the_line_in_Mississippi_LCCN2008678324.jpg/960px-Drawing_the_line_in_Mississippi_LCCN2008678324.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1536,
+        "height": 1297,
+        "description": "Title: Drawing the line in Mississippi Abstract/medium: 1 photographic print.",
+        "license": "Public domain",
+        "query": "Berryman Drawing the Line in Mississippi"
+      },
+      {
+        "file": "Mississippi state line near Corinth, April 1862 LCCN2017646918.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Mississippi_state_line_near_Corinth%2C_April_1862_LCCN2017646918.jpg/960px-Mississippi_state_line_near_Corinth%2C_April_1862_LCCN2017646918.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 5196,
+        "height": 4188,
+        "description": "Title: Mississippi state line near Corinth, April 1862 Abstract/medium: 1 drawing : graphite ; sheet 12 x 15 cm.",
+        "license": "Public domain",
+        "query": "Drawing the Line in Mississippi"
+      },
+      {
+        "file": "“To the Woods!” Cartoon Featuring President Theodore Roosevelt and the Teddy Bear Character (3678707841).jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/e/eb/%E2%80%9CTo_the_Woods%21%E2%80%9D_Cartoon_Featuring_President_Theodore_Roosevelt_and_the_Teddy_Bear_Character_%283678707841%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 734,
+        "height": 787,
+        "description": "U.S. National Archives' Local Identifier: NWL-46-BERRYMAN-A030 From: Series: Berryman Political Cartoon Collection, compiled 1896 – 1949 (Record Group 46) Creat",
+        "license": "No restrictions",
+        "query": "Berryman cartoon bear"
+      },
+      {
+        "file": "Drawing the line in Mississipi.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Drawing_the_line_in_Mississipi.jpg/960px-Drawing_the_line_in_Mississipi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1175,
+        "height": 1551,
+        "description": "Cartoon in th Washington Post.",
+        "license": "Public domain",
+        "query": "Berryman Drawing the Line in Mississippi"
+      },
+      {
+        "file": "Mississippi class - Brassey's Naval Annual 1906.png",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Mississippi_class_-_Brassey%27s_Naval_Annual_1906.png/960px-Mississippi_class_-_Brassey%27s_Naval_Annual_1906.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 3117,
+        "height": 2053,
+        "description": "These drawings of the United States battleships of the Mississippi class were displayed on Plate 68 in Brassey's Naval Annual of 1906.",
+        "license": "Public domain",
+        "query": "Drawing the Line in Mississippi"
+      },
+      {
+        "file": "Awake the Russian Bear - DPLA - 73b6dc4694a80999735f66fafac65ab1.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Awake_the_Russian_Bear_-_DPLA_-_73b6dc4694a80999735f66fafac65ab1.jpg/960px-Awake_the_Russian_Bear_-_DPLA_-_73b6dc4694a80999735f66fafac65ab1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 2488,
+        "height": 2178,
+        "description": "",
+        "license": "Public domain",
+        "query": "Berryman cartoon bear"
+      }
+    ]
+  },
+  {
+    "line": "A cartoonist drew a picture of it, with a cute little bear.",
+    "candidates": [
+      {
+        "file": "“To the Woods!” Cartoon Featuring President Theodore Roosevelt and the Teddy Bear Character (3678707841).jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/e/eb/%E2%80%9CTo_the_Woods%21%E2%80%9D_Cartoon_Featuring_President_Theodore_Roosevelt_and_the_Teddy_Bear_Character_%283678707841%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 734,
+        "height": 787,
+        "description": "U.S. National Archives' Local Identifier: NWL-46-BERRYMAN-A030 From: Series: Berryman Political Cartoon Collection, compiled 1896 – 1949 (Record Group 46) Creat",
+        "license": "No restrictions",
+        "query": "Berryman bear cartoon"
+      },
+      {
+        "file": "Teddy bear produced in 1903 face detail, from- Teddy bear early 1900s - Smithsonian Museum of Natural History (cropped).jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/4/48/Teddy_bear_produced_in_1903_face_detail%2C_from-_Teddy_bear_early_1900s_-_Smithsonian_Museum_of_Natural_History_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 463,
+        "height": 326,
+        "description": "Teddy bear early 1900s - Smithsonian Museum of Natural History - 2012-05-15 An original \"Teddy Bear\" from 1903, manufactured by Benjamin Michton, son of the fou",
+        "license": "CC BY-SA 2.0",
+        "query": "Clifford Berryman Teddy bear"
+      },
+      {
+        "file": "Political Cartoon by Jim Berryman, \"Down by the Station\".jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/9/97/Political_Cartoon_by_Jim_Berryman%2C_%22Down_by_the_Station%22.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 636,
+        "height": 800,
+        "description": "This is a photograph of a political cartoon by Jim Berryman showing President Harry S. Truman and Governor Thomas E. Dewey on their respective campaign trains, ",
+        "license": "Public domain",
+        "query": "Berryman cartoon"
+      },
+      {
+        "file": "Awake the Russian Bear - DPLA - 73b6dc4694a80999735f66fafac65ab1.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Awake_the_Russian_Bear_-_DPLA_-_73b6dc4694a80999735f66fafac65ab1.jpg/960px-Awake_the_Russian_Bear_-_DPLA_-_73b6dc4694a80999735f66fafac65ab1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 2488,
+        "height": 2178,
+        "description": "",
+        "license": "Public domain",
+        "query": "Berryman bear cartoon"
+      },
+      {
+        "file": "Teddy bear produced in 1903 detail, from- Teddy bear early 1900s - Smithsonian Museum of Natural History (cropped).jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Teddy_bear_produced_in_1903_detail%2C_from-_Teddy_bear_early_1900s_-_Smithsonian_Museum_of_Natural_History_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 463,
+        "height": 576,
+        "description": "Teddy bear early 1900s - Smithsonian Museum of Natural History - 2012-05-15 An original \"Teddy Bear\" from 1903, manufactured by Benjamin Michton, son of the fou",
+        "license": "CC BY-SA 2.0",
+        "query": "Clifford Berryman Teddy bear"
+      },
+      {
+        "file": "Evening Star Cartoon by Clifford K. Berryman Nov 8 1919.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Evening_Star_Cartoon_by_Clifford_K._Berryman_Nov_8_1919.jpg/960px-Evening_Star_Cartoon_by_Clifford_K._Berryman_Nov_8_1919.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 2084,
+        "height": 1867,
+        "description": "\"The Red Round-Up\". Cartoon depicts Uncle Sam holding a large net full of scruffy men, saying \"Now to put 'em where they cant do anymore harm\".",
+        "license": "Public domain",
+        "query": "Berryman cartoon"
+      }
+    ]
+  },
+  {
+    "line": "Toy makers made soft bears and called them \"Teddy’s bears.\"",
+    "candidates": [
+      {
+        "file": "Antique Steiff Teddy bear Steiger Munich 2.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Antique_Steiff_Teddy_bear_Steiger_Munich_2.jpg/960px-Antique_Steiff_Teddy_bear_Steiger_Munich_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 2000,
+        "height": 2958,
+        "description": "Steiff Teddybär Spielzeugmuseum München",
+        "license": "CC BY-SA 4.0",
+        "query": "antique teddy bear"
+      },
+      {
+        "file": "Steiff Original Teddy um 1950.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/d/db/Steiff_Original_Teddy_um_1950.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 600,
+        "height": 933,
+        "description": "Steiff Original Teddy, produced 1950",
+        "license": "CC BY-SA 4.0",
+        "query": "Steiff teddy bear"
+      },
+      {
+        "file": "Teddy bear produced in 1903 face detail, from- Teddy bear early 1900s - Smithsonian Museum of Natural History (cropped).jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/4/48/Teddy_bear_produced_in_1903_face_detail%2C_from-_Teddy_bear_early_1900s_-_Smithsonian_Museum_of_Natural_History_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 463,
+        "height": 326,
+        "description": "Teddy bear early 1900s - Smithsonian Museum of Natural History - 2012-05-15 An original \"Teddy Bear\" from 1903, manufactured by Benjamin Michton, son of the fou",
+        "license": "CC BY-SA 2.0",
+        "query": "early teddy bear"
+      },
+      {
+        "file": "Antique Steiff Teddy bear Steiger Munich 3.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Antique_Steiff_Teddy_bear_Steiger_Munich_3.jpg/960px-Antique_Steiff_Teddy_bear_Steiger_Munich_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1900,
+        "height": 1678,
+        "description": "Steiff Teddybär Spielzeugmuseum München",
+        "license": "CC BY-SA 4.0",
+        "query": "antique teddy bear"
+      },
+      {
+        "file": "Steiff Teddy Bear - DPLA - a719f31a8e90ddeea821508f9500099c (page 4).jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Steiff_Teddy_Bear_-_DPLA_-_a719f31a8e90ddeea821508f9500099c_%28page_4%29.jpg/960px-Steiff_Teddy_Bear_-_DPLA_-_a719f31a8e90ddeea821508f9500099c_%28page_4%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 5792,
+        "height": 8688,
+        "description": "Teddy bear of \"beige\" mohair, shoe button eyes, and stitched yarn nose. The bear is believed to have been made by the Steiff company, an early maker of the tedd",
+        "license": "Public domain",
+        "query": "Steiff teddy bear"
+      },
+      {
+        "file": "Teddy bear produced in 1903 detail, from- Teddy bear early 1900s - Smithsonian Museum of Natural History (cropped).jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Teddy_bear_produced_in_1903_detail%2C_from-_Teddy_bear_early_1900s_-_Smithsonian_Museum_of_Natural_History_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 463,
+        "height": 576,
+        "description": "Teddy bear early 1900s - Smithsonian Museum of Natural History - 2012-05-15 An original \"Teddy Bear\" from 1903, manufactured by Benjamin Michton, son of the fou",
+        "license": "CC BY-SA 2.0",
+        "query": "early teddy bear"
+      }
+    ]
+  },
+  {
+    "line": "Now teddy bears are loved all over the world!",
+    "candidates": [
+      {
+        "file": "2023 Pluszowy miś.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/2023_Pluszowy_mi%C5%9B.jpg/960px-2023_Pluszowy_mi%C5%9B.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 3295,
+        "height": 3444,
+        "description": "Teddy bear",
+        "license": "CC BY-SA 4.0",
+        "query": "teddy bear"
+      },
+      {
+        "file": "Shimokitazawa Teddy bears-20091016-RM-191205.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Shimokitazawa_Teddy_bears-20091016-RM-191205.jpg/960px-Shimokitazawa_Teddy_bears-20091016-RM-191205.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 4000,
+        "height": 2835,
+        "description": "Soft toys in a vending machine with a gripper arm in Shimokitazawa, Tokyo",
+        "license": "CC BY-SA 4.0",
+        "query": "teddy bears"
+      },
+      {
+        "file": "Teddy bear on the window sill 01.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Teddy_bear_on_the_window_sill_01.jpg/960px-Teddy_bear_on_the_window_sill_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1366,
+        "height": 2048,
+        "description": "Toys in Israel - Teddy bear on the window sill",
+        "license": "CC BY-SA 4.0",
+        "query": "teddy bear toy"
+      },
+      {
+        "file": "Teddy-Express.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Teddy-Express.jpg/960px-Teddy-Express.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 4461,
+        "height": 1256,
+        "description": "Teddy-Express with Model of E 94-036, Dampflokfreunde Karlsruhe e.V., Karlsruhe, Germany.The original E 94-036 (later on 194-036-0) with the serial number 15805",
+        "license": "CC BY-SA 3.0",
+        "query": "teddy bear"
+      },
+      {
+        "file": "Teddy bear on the window sill 02.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Teddy_bear_on_the_window_sill_02.jpg/960px-Teddy_bear_on_the_window_sill_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1366,
+        "height": 913,
+        "description": "Toys in Israel - Teddy bear on the window sill",
+        "license": "CC BY-SA 4.0",
+        "query": "teddy bear toy"
+      },
+      {
+        "file": "Comercio de peluches en Lima, Perú, 2015-07-28, DD 47.JPG",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Comercio_de_peluches_en_Lima%2C_Per%C3%BA%2C_2015-07-28%2C_DD_47.JPG/960px-Comercio_de_peluches_en_Lima%2C_Per%C3%BA%2C_2015-07-28%2C_DD_47.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 7961,
+        "height": 4123,
+        "description": "Teddy bears shop in Lima, Peru",
+        "license": "CC BY-SA 4.0",
+        "query": "teddy bear"
+      }
+    ]
+  }
+]
