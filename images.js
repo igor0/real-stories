@@ -97,6 +97,18 @@ window.STORY_IMAGES = {
     "url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/NASA-Apollo8-Dec24-Earthrise.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
     "width": 2400
   },
+  "archimedes-crown-buoyancy": {
+    "article": "Archimedes",
+    "credit": "Domenico Fetti",
+    "description": "",
+    "file": "Domenico-Fetti_Archimedes_1620.jpg",
+    "height": 1818,
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Domenico-Fetti_Archimedes_1620.jpg",
+    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Domenico-Fetti_Archimedes_1620.jpg/960px-Domenico-Fetti_Archimedes_1620.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Domenico-Fetti_Archimedes_1620.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 1364
+  },
   "ashoka-kalinga-and-rock-edicts": {
     "article": "Edicts of Ashoka",
     "credit": "Sachin kumar tiwary",
@@ -110,16 +122,16 @@ window.STORY_IMAGES = {
     "width": 937
   },
   "assassination-of-julius-caesar-44-bc": {
-    "article": "Assassination of Julius Caesar",
-    "credit": "Vincenzo Camuccini",
-    "description": "http://www.teeuwisse.de/catalogues/selected-drawings-ii/the-assassination-of-julius-caesar.html",
-    "file": "Vincenzo_Camuccini_-_La_morte_di_Cesare_(cropped_3-2).jpg",
-    "height": 808,
+    "article": "Curia Julia",
+    "credit": "Jensens",
+    "description": "Curia Iulia, Forum Romanum.",
+    "file": "Curia_Iulia_front.jpg",
+    "height": 2397,
     "license": "Public domain",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vincenzo_Camuccini_-_La_morte_di_Cesare_(cropped_3-2).jpg",
-    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Vincenzo_Camuccini_-_La_morte_di_Cesare_%28cropped_3-2%29.jpg/960px-Vincenzo_Camuccini_-_La_morte_di_Cesare_%28cropped_3-2%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/1/14/Vincenzo_Camuccini_-_La_morte_di_Cesare_%28cropped_3-2%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-    "width": 1213
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Curia_Iulia_front.jpg",
+    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Curia_Iulia_front.jpg/960px-Curia_Iulia_front.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/00/Curia_Iulia_front.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 2700
   },
   "battle-of-marathon-490-bc": {
     "article": "Battle of Marathon",
@@ -192,6 +204,18 @@ window.STORY_IMAGES = {
     "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Great_Pyramid_of_Giza_-_Pyramid_of_Khufu.jpg/960px-Great_Pyramid_of_Giza_-_Pyramid_of_Khufu.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "url": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Great_Pyramid_of_Giza_-_Pyramid_of_Khufu.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
     "width": 2000
+  },
+  "calendar-and-missing-days-1582": {
+    "article": "Inter gravissimas",
+    "credit": "Gregory XIII",
+    "description": "The first page of the papal bull \"Inter Gravissimas\" by which Pope Gregory XIII introduced his calendar.",
+    "file": "Inter-grav.jpg",
+    "height": 914,
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Inter-grav.jpg",
+    "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/1/17/Inter-grav.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/17/Inter-grav.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 596
   },
   "captain-cook-transit-of-venus-and-tupaia": {
     "article": "First voyage of James Cook",
@@ -290,16 +314,16 @@ window.STORY_IMAGES = {
     "width": 575
   },
   "d-day-weather-forecast-and-inflatable-army-1944": {
-    "article": "Operation Fortitude",
-    "credit": "ErrantX",
-    "description": "A map of the subordinate plans of Operation Bodyguard, the 1944 deception in support of the Allied invasion of Normandy (D-Day).",
-    "file": "Map_of_Operation_Bodyguard_subordinate_plans.png",
-    "height": 721,
-    "license": "CC BY-SA 3.0",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Map_of_Operation_Bodyguard_subordinate_plans.png",
-    "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Map_of_Operation_Bodyguard_subordinate_plans.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Map_of_Operation_Bodyguard_subordinate_plans.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-    "width": 711
+    "article": "Ghost Army",
+    "credit": "US Dept of Defense - Dept of the Army",
+    "description": "23rd Headquarters Special Troops - US Army: \"Ghost Army\" United States Army tactical deception unit during World War II",
+    "file": "Ghostarmypatch.jpg",
+    "height": 233,
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ghostarmypatch.jpg",
+    "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/7/75/Ghostarmypatch.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/75/Ghostarmypatch.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 200
   },
   "darwin-wallace-natural-selection": {
     "article": "HMS Beagle",
@@ -312,6 +336,18 @@ window.STORY_IMAGES = {
     "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/PSM_V57_D097_Hms_beagle_in_the_straits_of_magellan.png/960px-PSM_V57_D097_Hms_beagle_in_the_straits_of_magellan.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "url": "https://upload.wikimedia.org/wikipedia/commons/9/94/PSM_V57_D097_Hms_beagle_in_the_straits_of_magellan.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
     "width": 2484
+  },
+  "dead-sea-scrolls-1947": {
+    "article": "Qumran Caves",
+    "credit": "Effi Schweizer",
+    "description": "Qumran in the West Bank, Palestine. In this cave the Dead Sea Scrolls were found.",
+    "file": "Qumran.jpeg",
+    "height": 1200,
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Qumran.jpeg",
+    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Qumran.jpeg/960px-Qumran.jpeg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Qumran.jpeg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 1600
   },
   "deepest-place-in-the-ocean-trieste-1960": {
     "article": "Trieste (bathyscaphe)",
@@ -338,16 +374,16 @@ window.STORY_IMAGES = {
     "width": 7599
   },
   "democracy-in-athens-and-ostracism": {
-    "article": "Ostracism",
-    "credit": "Louis Stanislas d'Arcy Delarochette",
-    "description": "Greece, Archipelago and part of Anadoli. Published for Willm. Faden, Geographer to the King. W. Palmer sculp. . Scale: 1,350,000",
-    "file": "Map_of_Greece,_Archipelago_and_part_of_Anadoli;_Louis_Stanislas_d'Arcy_Delarochette_1791.jpg",
-    "height": 6605,
-    "license": "Public domain",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Map_of_Greece,_Archipelago_and_part_of_Anadoli;_Louis_Stanislas_d%27Arcy_Delarochette_1791.jpg",
-    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Map_of_Greece%2C_Archipelago_and_part_of_Anadoli%3B_Louis_Stanislas_d%27Arcy_Delarochette_1791.jpg/960px-Map_of_Greece%2C_Archipelago_and_part_of_Anadoli%3B_Louis_Stanislas_d%27Arcy_Delarochette_1791.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Map_of_Greece%2C_Archipelago_and_part_of_Anadoli%3B_Louis_Stanislas_d%27Arcy_Delarochette_1791.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-    "width": 9411
+    "article": "Ostracon",
+    "credit": "Marsyas",
+    "description": "Ostracon bearing the name of Cimon, 486 or 461 BC. Ancient Agora Museum in Athens.",
+    "file": "AGMA_Ostrakon_Cimon.jpg",
+    "height": 506,
+    "license": "CC BY-SA 2.5",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:AGMA_Ostrakon_Cimon.jpg",
+    "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a5/AGMA_Ostrakon_Cimon.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/AGMA_Ostrakon_Cimon.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 800
   },
   "discovery-of-insulin-1921-1922": {
     "article": "Insulin (medication)",
@@ -374,28 +410,28 @@ window.STORY_IMAGES = {
     "width": 1200
   },
   "discovery-of-radioactivity-becquerel-curies": {
-    "article": "Radioactive decay",
-    "credit": "Kjerish",
-    "description": "Part of CNO cycle diagram, made just to be illustrative for nuclear reactions in general.",
-    "file": "NuclearReaction.svg",
-    "height": 350,
-    "license": "CC BY-SA 4.0",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:NuclearReaction.svg",
-    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/NuclearReaction.svg/960px-NuclearReaction.svg.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4b/NuclearReaction.svg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-    "width": 550
+    "article": "Uraninite",
+    "credit": "Geomartin",
+    "description": "Pitchblende from Niederschlema-Alberoda deposit, Saxony, Germany.",
+    "file": "Pitchblende_schlema-alberoda.JPG",
+    "height": 1947,
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pitchblende_schlema-alberoda.JPG",
+    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Pitchblende_schlema-alberoda.JPG/960px-Pitchblende_schlema-alberoda.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Pitchblende_schlema-alberoda.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 2617
   },
   "discovery-of-x-rays-rontgen-1895": {
-    "article": "X-ray",
-    "credit": "NickSpiker",
-    "description": "A natural color photogram of a cheese wheel, loaf of bread, vase with a rose, corkscrew, wine glass, grapes, wine bottle and candlestick holder with candle. The colors in this photogram are completely",
-    "file": "Color_X-ray_photogram.jpg",
-    "height": 3160,
-    "license": "CC BY-SA 4.0",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Color_X-ray_photogram.jpg",
-    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Color_X-ray_photogram.jpg/960px-Color_X-ray_photogram.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Color_X-ray_photogram.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-    "width": 4839
+    "article": "Radiography",
+    "credit": "Thomas Bjørkan",
+    "description": "Radiography of knee in modern x-ray-machine at Sandnessjøen Hospital, Norway. The patients knee is examined to check for possible bone fractures after an injury.",
+    "file": "Xraymachine.JPG",
+    "height": 3504,
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Xraymachine.JPG",
+    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Xraymachine.JPG/960px-Xraymachine.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Xraymachine.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 2336
   },
   "eddington-1919-eclipse-einstein": {
     "article": "Eddington experiment",
@@ -410,16 +446,16 @@ window.STORY_IMAGES = {
     "width": 23800
   },
   "edisons-phonograph-1877": {
-    "article": "Phonograph",
-    "credit": "Levin C. Handy (per http://hdl.loc.gov/loc.pnp/cwpbh.04326)",
-    "description": "Thomas Edison and his early phonograph. Cropped from Library of Congress copy.",
-    "file": "Edison_and_phonograph_edit1.jpg",
-    "height": 3327,
-    "license": "Public domain",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Edison_and_phonograph_edit1.jpg",
-    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Edison_and_phonograph_edit1.jpg/960px-Edison_and_phonograph_edit1.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/0/03/Edison_and_phonograph_edit1.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-    "width": 2640
+    "article": "Phonograph cylinder",
+    "credit": "M. Dupres",
+    "description": "Cilindro de fonógrafo",
+    "file": "Cilindrodefonografo.jpg",
+    "height": 500,
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cilindrodefonografo.jpg",
+    "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Cilindrodefonografo.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Cilindrodefonografo.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 479
   },
   "eiffel-tower-1889-survival": {
     "article": "Eiffel Tower",
@@ -554,16 +590,16 @@ window.STORY_IMAGES = {
     "width": 2188
   },
   "first-spacewalk-alexei-leonov-1965": {
-    "article": "Voskhod 2",
-    "credit": "Soviet Space Program, traced to SVG by C records",
-    "description": "Official emblem used in Soviet space missions: Voskhod-2, Soyuz-4, Soyuz-5, and Soyuz-11.",
-    "file": "Zvezda_Rocket_Patch.svg",
-    "height": 1200,
-    "license": "Public domain",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Zvezda_Rocket_Patch.svg",
-    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Zvezda_Rocket_Patch.svg/960px-Zvezda_Rocket_Patch.svg.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/1/19/Zvezda_Rocket_Patch.svg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-    "width": 712
+    "article": "Voskhod (spacecraft)",
+    "credit": "Original artwork by Reubenbarton. Vectorized by Balu Ertl.",
+    "description": "Voskhod 1 and 2 spacecraft diagrams",
+    "file": "Voskhod_1_and_2.svg",
+    "height": 665,
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Voskhod_1_and_2.svg",
+    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Voskhod_1_and_2.svg/960px-Voskhod_1_and_2.svg.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Voskhod_1_and_2.svg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 512
   },
   "florence-nightingale-hospital-reform": {
     "article": "Selimiye Barracks",
@@ -710,16 +746,16 @@ window.STORY_IMAGES = {
     "width": 5477
   },
   "great-stink-london-sewers-1858": {
-    "article": "Great Stink",
-    "credit": "Punch Magazine",
-    "description": "The silent highwayman : Death rows on the Thames, claiming the lives of victims who have not paid to have the river cleaned up, during the Great Stink.",
-    "file": "The_silent_highwayman.jpg",
-    "height": 745,
-    "license": "Public domain",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_silent_highwayman.jpg",
-    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/The_silent_highwayman.jpg/960px-The_silent_highwayman.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/The_silent_highwayman.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-    "width": 975
+    "article": "Crossness Pumping Station",
+    "credit": "Ethan Doyle White",
+    "description": "Exterior of Crossness Pumping Station, near to Thamesmead in south-east London. This image includes the western side of the building, with the Beam Engine House in the centre, the Triple Expansion Eng",
+    "file": "Exterior_of_Crossness_Pumping_Station.JPG",
+    "height": 2976,
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Exterior_of_Crossness_Pumping_Station.JPG",
+    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Exterior_of_Crossness_Pumping_Station.JPG/960px-Exterior_of_Crossness_Pumping_Station.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Exterior_of_Crossness_Pumping_Station.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 3968
   },
   "gutenberg-movable-type-and-jikji": {
     "article": "Gutenberg Bible",
@@ -734,16 +770,16 @@ window.STORY_IMAGES = {
     "width": 1920
   },
   "haitian-revolution-1791-1804": {
-    "article": "Haitian Revolution",
-    "credit": "Aaron Martinet / Alphonse-Charles Masson",
-    "description": "Burning of the Plaine du Cap. Massacre of whites by the blacks. On August 22 1791, slaves revolted against their white masters, set fire to plantations and torched cities.",
-    "file": "Incendie_de_la_Plaine_du_Cap._Massacre_des_Blancs_par_les_esclaves_noirs_révoltés._France_militaire._Martinet_et_Masson.jpg",
-    "height": 941,
-    "license": "Public domain",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Incendie_de_la_Plaine_du_Cap._Massacre_des_Blancs_par_les_esclaves_noirs_r%C3%A9volt%C3%A9s._France_militaire._Martinet_et_Masson.jpg",
-    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Incendie_de_la_Plaine_du_Cap._Massacre_des_Blancs_par_les_esclaves_noirs_r%C3%A9volt%C3%A9s._France_militaire._Martinet_et_Masson.jpg/960px-Incendie_de_la_Plaine_du_Cap._Massacre_des_Blancs_par_les_esclaves_noirs_r%C3%A9volt%C3%A9s._France_militaire._Martinet_et_Masson.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/4/44/Incendie_de_la_Plaine_du_Cap._Massacre_des_Blancs_par_les_esclaves_noirs_r%C3%A9volt%C3%A9s._France_militaire._Martinet_et_Masson.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-    "width": 1388
+    "article": "Citadelle Laferrière",
+    "credit": "Rémi Kaupp",
+    "description": "The Citadelle Laferrière, near Milot in Haiti, seen from the access path.",
+    "file": "Citadelle_Laferrière.jpg",
+    "height": 1944,
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Citadelle_Laferri%C3%A8re.jpg",
+    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Citadelle_Laferri%C3%A8re.jpg/960px-Citadelle_Laferri%C3%A8re.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/76/Citadelle_Laferri%C3%A8re.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 2592
   },
   "halleys-comet-prediction": {
     "article": "Halley's Comet",
@@ -770,16 +806,16 @@ window.STORY_IMAGES = {
     "width": 8915
   },
   "harriet-tubman-lincoln-and-end-of-slavery": {
-    "article": "Thirteenth Amendment to the United States Constitution",
-    "credit": "Ssolbergj",
-    "description": "The greater coat of arms of the United States of America, as depicted on passports, embassies and the Great Seal.",
-    "file": "Greater_coat_of_arms_of_the_United_States.svg",
-    "height": 476,
+    "article": "Underground Railroad",
+    "credit": "https://lccn.loc.gov/68003375 Siebert, Wilbur Henry, 1866-1961. The…",
+    "description": "\"Routes of the Underground Railroad.\" Whole map of the underground railroad. The Underground Railroad was not an actual railroad, but a network of secret routes and safe houses used by black slaves in",
+    "file": "Undergroundrailroadsmall2.jpg",
+    "height": 4128,
     "license": "Public domain",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Greater_coat_of_arms_of_the_United_States.svg",
-    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Greater_coat_of_arms_of_the_United_States.svg/960px-Greater_coat_of_arms_of_the_United_States.svg.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Greater_coat_of_arms_of_the_United_States.svg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-    "width": 451
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Undergroundrailroadsmall2.jpg",
+    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Undergroundrailroadsmall2.jpg/960px-Undergroundrailroadsmall2.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/51/Undergroundrailroadsmall2.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 8345
   },
   "hidden-city-of-angkor-lidar": {
     "article": "Angkor Wat",
@@ -806,16 +842,16 @@ window.STORY_IMAGES = {
     "width": 1137
   },
   "how-first-world-war-began-1914": {
-    "article": "Assassination of Archduke Franz Ferdinand",
-    "credit": "Achille Beltrame",
-    "description": "The first page of the edition of the Domenica del Corriere, an Italian paper, with a drawing by Achille Beltrame depicting Gavrilo Princip killing Archduke Franz Ferdinand of Austria in Sarajevo.",
-    "file": "DC-1914-27-d-Sarajevo-cropped.jpg",
-    "height": 1606,
-    "license": "Public domain",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:DC-1914-27-d-Sarajevo-cropped.jpg",
-    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/DC-1914-27-d-Sarajevo-cropped.jpg/960px-DC-1914-27-d-Sarajevo-cropped.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/DC-1914-27-d-Sarajevo-cropped.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-    "width": 1326
+    "article": "Latin Bridge",
+    "credit": "sundeviljeff",
+    "description": "Latin Bridge 02",
+    "file": "Latin_Bridge_02_(22757259615).jpg",
+    "height": 1676,
+    "license": "CC BY 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Latin_Bridge_02_(22757259615).jpg",
+    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Latin_Bridge_02_%2822757259615%29.jpg/960px-Latin_Bridge_02_%2822757259615%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Latin_Bridge_02_%2822757259615%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 2400
   },
   "hubble-space-telescope-repair-1993": {
     "article": "Hubble Space Telescope",
@@ -914,16 +950,16 @@ window.STORY_IMAGES = {
     "width": 1600
   },
   "katherine-johnson-and-john-glenn-1962": {
-    "article": "Friendship 7",
+    "article": "Mercury spacecraft",
     "credit": "NASA",
-    "description": "A camera aboard the \"Friendship 7\" Mercury spacecraft photographs Astronaut John H. Glenn Jr. during the Mercury-Atlas 6 spaceflight (00302-3); Photographs Glenn as he uses a photometer to view the su",
-    "file": "Glenn62.jpg",
-    "height": 3425,
+    "description": "The NASA insignia. Element RGB color values as defined on NASA's website on the NASA Brand Guidelines page.",
+    "file": "NASA_logo_(2023_colors).svg",
+    "height": 92,
     "license": "Public domain",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Glenn62.jpg",
-    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Glenn62.jpg/960px-Glenn62.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/2/24/Glenn62.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-    "width": 4524
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:NASA_logo_(2023_colors).svg",
+    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/NASA_logo_%282023_colors%29.svg/960px-NASA_logo_%282023_colors%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/46/NASA_logo_%282023_colors%29.svg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 110
   },
   "king-under-the-car-park-richard-iii-2012": {
     "article": "Richard III of England",
@@ -1094,16 +1130,16 @@ window.STORY_IMAGES = {
     "width": 1856
   },
   "marconi-radio-and-titanic": {
-    "article": "Wireless telegraphy",
-    "credit": "Photograph was taken by the U.S. Army Signal Corps, photo number: GHQ SWPA…",
-    "description": "New Guinea. Radio Operator, Cpl. John Robbins of Louisville, Nebraska, 41st Signal, 41st Inf. Div., operating his SCR 188 radio in a sandbagged hut at Station NYU. Dobodura, New Guinea. He is transmit",
-    "file": "SCR188.jpg",
-    "height": 2217,
-    "license": "Public domain",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:SCR188.jpg",
-    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/SCR188.jpg/960px-SCR188.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/3/34/SCR188.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-    "width": 2787
+    "article": "Cabot Tower (St. John's)",
+    "credit": "Shhewitt",
+    "description": "Cabot tower atop Signal Hill, North facing side.",
+    "file": "Cabot_Tower,_north_face,_Signal_Hill,_St._John's,_Newfoundland.jpg",
+    "height": 5764,
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cabot_Tower,_north_face,_Signal_Hill,_St._John%27s,_Newfoundland.jpg",
+    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Cabot_Tower%2C_north_face%2C_Signal_Hill%2C_St._John%27s%2C_Newfoundland.jpg/960px-Cabot_Tower%2C_north_face%2C_Signal_Hill%2C_St._John%27s%2C_Newfoundland.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Cabot_Tower%2C_north_face%2C_Signal_Hill%2C_St._John%27s%2C_Newfoundland.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 3843
   },
   "mars-rovers-and-ingenuity-helicopter": {
     "article": "Ingenuity (helicopter)",
@@ -1200,6 +1236,18 @@ window.STORY_IMAGES = {
     "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Monarch_butterfly_US_migration.png/960px-Monarch_butterfly_US_migration.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Monarch_butterfly_US_migration.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
     "width": 1132
+  },
+  "money-coins-and-paper-currency": {
+    "article": "Electrum",
+    "credit": "James St. John",
+    "description": "Electrum wires on quartz from the Tertiary of Colorado, USA. (CSHS # 5610, Colorado State Historical Society specimen, on display at the Colorado School of Mines Geology Museum, Golden, Colorado, USA)",
+    "file": "Electrum_on_quartz_Telluride_(cropped).jpg",
+    "height": 1465,
+    "license": "CC BY 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Electrum_on_quartz_Telluride_(cropped).jpg",
+    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Electrum_on_quartz_Telluride_%28cropped%29.jpg/960px-Electrum_on_quartz_Telluride_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Electrum_on_quartz_Telluride_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 1266
   },
   "montgolfier-balloon-flights-1783": {
     "article": "Montgolfier brothers",
@@ -1298,16 +1346,16 @@ window.STORY_IMAGES = {
     "width": 7125
   },
   "nome-serum-run-1925": {
-    "article": "1925 serum run to Nome",
-    "credit": "U.S. Bureau of Land Management",
-    "description": "Map of the historical Iditarod Trail and the current Iditarod National Historic Trail in Alaska, USA",
-    "file": "Iditarod_Trail_BLM_map.jpg",
-    "height": 576,
+    "article": "Balto",
+    "credit": "Unknown authorUnknown author",
+    "description": "Balto posing for a camera, 1925.",
+    "file": "Balto_1925_(cropped).jpg",
+    "height": 350,
     "license": "Public domain",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Iditarod_Trail_BLM_map.jpg",
-    "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/9/91/Iditarod_Trail_BLM_map.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/9/91/Iditarod_Trail_BLM_map.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-    "width": 759
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Balto_1925_(cropped).jpg",
+    "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/7/79/Balto_1925_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/79/Balto_1925_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 225
   },
   "olympic-games-ancient-and-modern": {
     "article": "Ancient Olympic Games",
@@ -1358,16 +1406,16 @@ window.STORY_IMAGES = {
     "width": 400
   },
   "pasteur-rabies-joseph-meister-1885": {
-    "article": "Rabies vaccine",
-    "credit": "Whispyhistory",
-    "description": "Rabipur Powder and solvent for solution for injection in pre-filled syringe. Rabies vaccine (inactivated). https://www.medicines.org.uk/emc/product/2502#gref",
-    "file": "Rabies_vaccine.png",
-    "height": 2113,
-    "license": "CC BY-SA 4.0",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rabies_vaccine.png",
-    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Rabies_vaccine.png/960px-Rabies_vaccine.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Rabies_vaccine.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-    "width": 2847
+    "article": "Pasteur Institute",
+    "credit": "Edal Anton Lefterov",
+    "description": "Medical center of the Pasteur Institute",
+    "file": "Centre-medical-de-l'institute-pasteur.jpg",
+    "height": 1331,
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Centre-medical-de-l%27institute-pasteur.jpg",
+    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Centre-medical-de-l%27institute-pasteur.jpg/960px-Centre-medical-de-l%27institute-pasteur.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Centre-medical-de-l%27institute-pasteur.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 2000
   },
   "penicillin-fleming-and-oxford": {
     "article": "History of penicillin",
@@ -1490,16 +1538,16 @@ window.STORY_IMAGES = {
     "width": 3780
   },
   "rockets-that-land-booster-recovery": {
-    "article": "Falcon 9",
-    "credit": "Philip Terry Graham",
-    "description": "Logo of SpaceX's Falcon 9 launch vehicle, as featured on the fuselage of the vehicle itself. The logo depicts the outline of the top of a Falcon's head, using two red stream-like shapes implying a tra",
-    "file": "Falcon_9_logo.svg",
-    "height": 162,
-    "license": "Public domain",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Falcon_9_logo.svg",
-    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Falcon_9_logo.svg/960px-Falcon_9_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Falcon_9_logo.svg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-    "width": 230
+    "article": "Falcon 9 booster B1019",
+    "credit": "Avialuh (based on work of Lucabon)",
+    "description": "F9 Rocket family png",
+    "file": "F9_and_Heavy_visu.png",
+    "height": 1071,
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:F9_and_Heavy_visu.png",
+    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/F9_and_Heavy_visu.png/960px-F9_and_Heavy_visu.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/72/F9_and_Heavy_visu.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 2202
   },
   "rosetta-and-philae-comet-landing-2014": {
     "article": "Philae (spacecraft)",
@@ -1524,6 +1572,18 @@ window.STORY_IMAGES = {
     "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Rosetta_Stone.JPG/960px-Rosetta_Stone.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "url": "https://upload.wikimedia.org/wikipedia/commons/2/23/Rosetta_Stone.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
     "width": 3665
+  },
+  "rutherford-gold-foil-nucleus-1909": {
+    "article": "Atomic nucleus",
+    "credit": "Marekich",
+    "description": "Schematic representation of a nucleus as an ensemble of neutrons and protons (the protons are red and the neutrons are blue)",
+    "file": "Nucleus_drawing.svg",
+    "height": 370,
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nucleus_drawing.svg",
+    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Nucleus_drawing.svg/960px-Nucleus_drawing.svg.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Nucleus_drawing.svg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 370
   },
   "san-francisco-earthquake-1906": {
     "article": "1906 San Francisco earthquake",
@@ -1620,6 +1680,18 @@ window.STORY_IMAGES = {
     "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Wenceslaus-Hollar-The-second-Globe-playhouse-detail.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "url": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Wenceslaus-Hollar-The-second-Globe-playhouse-detail.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
     "width": 670
+  },
+  "shannon-binary-logic-1s-and-0s": {
+    "article": "Relay",
+    "credit": "Raimond Spekking",
+    "description": "Delta Electronics DPS-350FB A - board 1 - OEG SDT-SS-112M - case removed",
+    "file": "Delta_Electronics_DPS-350FB_A_-_board_1_-_OEG_SDT-SS-112M_-_case_removed-3045.jpg",
+    "height": 3834,
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Delta_Electronics_DPS-350FB_A_-_board_1_-_OEG_SDT-SS-112M_-_case_removed-3045.jpg",
+    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Delta_Electronics_DPS-350FB_A_-_board_1_-_OEG_SDT-SS-112M_-_case_removed-3045.jpg/960px-Delta_Electronics_DPS-350FB_A_-_board_1_-_OEG_SDT-SS-112M_-_case_removed-3045.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/38/Delta_Electronics_DPS-350FB_A_-_board_1_-_OEG_SDT-SS-112M_-_case_removed-3045.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 3834
   },
   "siddhartha-gautama-turning-point": {
     "article": "The Buddha",
@@ -1777,6 +1849,18 @@ window.STORY_IMAGES = {
     "url": "https://upload.wikimedia.org/wikipedia/commons/b/be/Rescue_equipment_in_Tham_Luang_entrance_chamber_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
     "width": 1024
   },
+  "the-alphabet-phoenician-to-roman": {
+    "article": "Alphabet",
+    "credit": "Luca.",
+    "description": "The Phoenician alphabet. Note that ’ and ‘ were originally full consonants in the Phoenician language (glottal stop ʔ and voiced pharyngeal ʕ respectively). Several of the letters were ambiguous (i.e.",
+    "file": "Phoenician_alphabet.svg",
+    "height": 825,
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Phoenician_alphabet.svg",
+    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Phoenician_alphabet.svg/960px-Phoenician_alphabet.svg.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/24/Phoenician_alphabet.svg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 918
+  },
   "the-bicycle-karl-drais-1817": {
     "article": "Dandy horse",
     "credit": "Gun Powder Ma",
@@ -1850,16 +1934,16 @@ window.STORY_IMAGES = {
     "width": 777
   },
   "the-telephone-sound-to-wire-1876": {
-    "article": "Invention of the telephone",
-    "credit": "Meucci Antonio (inventore), Officine Galileo (costruttore)",
-    "description": "È costituito da un cilindro e un padiglione circolare (cavità acustica) entrambi realizzati in legno. All'interno del cilindro è inserito un magnete rettilineo. Sul polo di questo magnete è inserito u",
-    "file": "Telefono_di_Meucci_-_Museo_scienza_tecnologia_Milano_02148-02147_dia.jpg",
-    "height": 488,
-    "license": "CC BY-SA 4.0",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Telefono_di_Meucci_-_Museo_scienza_tecnologia_Milano_02148-02147_dia.jpg",
-    "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Telefono_di_Meucci_-_Museo_scienza_tecnologia_Milano_02148-02147_dia.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Telefono_di_Meucci_-_Museo_scienza_tecnologia_Milano_02148-02147_dia.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-    "width": 764
+    "article": "Telephone",
+    "credit": "Berthold Werner",
+    "description": "Rotary dial telephone, from Belgium. The circuit diagram inside is in Dutch and French [1]. Bell Company model number AP41750, with circuit model number AP209751.",
+    "file": "Telefon_BW_2012-02-18_13-44-32.JPG",
+    "height": 2434,
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Telefon_BW_2012-02-18_13-44-32.JPG",
+    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Telefon_BW_2012-02-18_13-44-32.JPG/960px-Telefon_BW_2012-02-18_13-44-32.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Telefon_BW_2012-02-18_13-44-32.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 3087
   },
   "theft-of-the-mona-lisa-1911": {
     "article": "Mona Lisa",
@@ -2054,16 +2138,16 @@ window.STORY_IMAGES = {
     "width": 6603
   },
   "yuri-gagarin-vostok-1-1961": {
-    "article": "Vostok 1",
-    "credit": "ТАСС",
-    "description": "Советский космонавт Юрий Гагарин.",
-    "file": "Космонавт_Юрий_Гагарин_(cropped).jpg",
-    "height": 1597,
-    "license": "CC BY 4.0",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%9A%D0%BE%D1%81%D0%BC%D0%BE%D0%BD%D0%B0%D0%B2%D1%82_%D0%AE%D1%80%D0%B8%D0%B9_%D0%93%D0%B0%D0%B3%D0%B0%D1%80%D0%B8%D0%BD_(cropped).jpg",
-    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/%D0%9A%D0%BE%D1%81%D0%BC%D0%BE%D0%BD%D0%B0%D0%B2%D1%82_%D0%AE%D1%80%D0%B8%D0%B9_%D0%93%D0%B0%D0%B3%D0%B0%D1%80%D0%B8%D0%BD_%28cropped%29.jpg/960px-%D0%9A%D0%BE%D1%81%D0%BC%D0%BE%D0%BD%D0%B0%D0%B2%D1%82_%D0%AE%D1%80%D0%B8%D0%B9_%D0%93%D0%B0%D0%B3%D0%B0%D1%80%D0%B8%D0%BD_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/0/09/%D0%9A%D0%BE%D1%81%D0%BC%D0%BE%D0%BD%D0%B0%D0%B2%D1%82_%D0%AE%D1%80%D0%B8%D0%B9_%D0%93%D0%B0%D0%B3%D0%B0%D1%80%D0%B8%D0%BD_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-    "width": 1306
+    "article": "Vostok (spacecraft)",
+    "credit": "The original uploader was HPH at German Wikipedia.",
+    "description": "Model of Vostok spacecraft, photo taken and edited by de:Benutzer:HPH on \"Russia in Space\" exhibition (Airport of Frankfurt, Germany, 2002)",
+    "file": "Vostok_spacecraft.jpg",
+    "height": 942,
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vostok_spacecraft.jpg",
+    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Vostok_spacecraft.jpg/960px-Vostok_spacecraft.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/df/Vostok_spacecraft.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+    "width": 1304
   },
   "zero-and-our-numbers": {
     "article": "Hindu–Arabic numeral system",
