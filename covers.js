@@ -8,7 +8,8 @@ window.COVERS = {
     'Physics and Chemistry': ['magdeburg-hemispheres-1650s', 5],
     'Living Things': ['monarch-butterfly-migration-urquhart', 5],
     'Inventions': ['wright-brothers-first-powered-flights-1903', 5],
-    'Computers': ['vacuum-tubes-to-silicon-chip', 2]
+    'Computers': ['vacuum-tubes-to-silicon-chip', 2],
+    'Space Travel': ['apollo-8-and-earthrise-1968', 5]
   },
   stories: {
     // Medicine
@@ -87,6 +88,22 @@ window.COVERS = {
     'a-computer-in-every-home': 4,
     'gps-and-einsteins-clocks': 3,
     'undersea-fiber-optic-cables': 4,
-    'how-ai-learns-pretraining-posttraining': 4
+    'how-ai-learns-pretraining-posttraining': 4,
+    // Space Travel
+    'goddard-rocket-cabbage-field-1926': 3,
+    'sputnik-1957': 2,
+    'first-animals-in-orbit-laika-and-enos': 4,
+    'yuri-gagarin-vostok-1-1961': 2,
+    'katherine-johnson-and-john-glenn-1962': 5,
+    'first-spacewalk-alexei-leonov-1965': 2,
+    'apollo-8-and-earthrise-1968': 5,
+    'apollo-11-first-moon-landing-1969': 5,
+    'apollo-13-1970': 6,
+    'voyager-missions-grand-tour': 4,
+    'hubble-space-telescope-repair-1993': 6,
+    'mars-rovers-and-ingenuity-helicopter': 6,
+    'rosetta-and-philae-comet-landing-2014': 3,
+    'rockets-that-land-booster-recovery': 6,
+    'james-webb-space-telescope-unfolding': 6
   }
 };

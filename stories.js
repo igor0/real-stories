@@ -4220,10 +4220,21 @@ window.STORIES = [
     "chapter": "Space Travel",
     "year": 1926,
     "when": "1926",
-    "kids": [],
+    "kids": [
+      "A boy named Robert Goddard dreamed of flying to Mars.",
+      "He grew up and built rockets that burned liquid fuel.",
+      "In 1926, on a snowy farm, he lit his rocket.",
+      "It flew for just two seconds, and landed in a cabbage field!",
+      "People laughed at his ideas.",
+      "But rockets like his later took people to the Moon!"
+    ],
     "story": [
-      "Before space rockets existed, most rockets used solid gunpowder-like fuel that burned fast once lit and couldn't easily be turned down or shut off.",
-      "Physicist Robert Goddard worked out the math of rockets in space and on March 16, 1926, launched the world's first liquid-fueled rocket—burning gasoline and liquid oxygen—from his aunt's farm in Auburn, Massachusetts. It flew for about two and a half seconds and climbed 41 feet, laying groundwork for later spaceflight even after critics mocked the idea at the time."
+      "When Robert Goddard was seventeen, in 1899, he climbed a cherry tree in his backyard in Massachusetts and daydreamed about a machine that could fly to Mars. He said later that when he climbed down, he was a different boy. He spent the rest of his life working on rockets.",
+      "Rockets had existed for hundreds of years as fireworks and weapons, burning solid powder. Once lit, they couldn’t be controlled. Goddard worked out that a rocket burning liquid fuel, gasoline mixed with very cold liquid oxygen, could be much more powerful and could be throttled and steered. He also showed that a rocket could work in empty space, because it pushes itself forward by throwing gas out the back, with no air needed.",
+      "In 1920, he wrote a paper saying that a rocket could one day reach the Moon. A New York newspaper mocked him in an editorial, saying that he seemed to lack the knowledge taught in high school, because a rocket would have nothing to push against in space. Goddard, who was shy, mostly stopped talking about his ideas in public and kept working.",
+      "On a snowy day, March 16, 1926, on his aunt’s farm in Auburn, Massachusetts, he set up a strange-looking rocket inside a metal frame. It was taller than a person, with the engine at the top and the fuel tanks below. An assistant lit it with a blowtorch on a long pole. For a moment nothing happened. Then it whooshed up, flew for two and a half seconds, rose about 41 feet, and crashed into a cabbage field 184 feet away.",
+      "It doesn’t sound like much, but it was the first flight of a liquid-fueled rocket, the kind that would later carry people to the Moon. Goddard went on to build bigger rockets in the deserts of New Mexico, with fins, steering vanes and gyroscopes. Over his life he received more than two hundred patents.",
+      "Goddard died in 1945. On July 17, 1969, the day after Apollo 11 lifted off for the Moon, the same newspaper printed a correction to its 1920 editorial, saying it regretted the error."
     ],
     "connectsTo": [
       "wright-brothers-first-powered-flights-1903",
@@ -4238,6 +4249,26 @@ window.STORIES = [
     ],
     "imageArticles": [
       "Liquid-propellant rocket"
+    ],
+    "kidPictures": [
+      [
+        "File:OSIRIS Mars true color.jpg"
+      ],
+      [
+        "File:Goddard Rocket Apparatus Patent.png"
+      ],
+      [
+        "File:First Flight of a Liquid Propellant Rocket (GSFC 20171208 Archive e002224).jpg"
+      ],
+      [
+        "File:Brassica oleracea 2011 G1.jpg"
+      ],
+      [
+        "File:Dr. Goddard Transports Rocket - GPN-2000-001693.jpg"
+      ],
+      [
+        "File:Apollo 11 Launch - GPN-2000-000628.jpg"
+      ]
     ]
   },
   {
@@ -4246,10 +4277,21 @@ window.STORIES = [
     "chapter": "Space Travel",
     "year": 1957,
     "when": "1957",
-    "kids": [],
+    "kids": [
+      "In 1957, a rocket blasted off with a shiny ball on top.",
+      "The ball was called Sputnik. It had four long antennas.",
+      "It flew around and around the Earth!",
+      "It went \"beep, beep, beep\" on the radio.",
+      "People looked up at night to see it go by.",
+      "Today, thousands of satellites circle the Earth."
+    ],
     "story": [
-      "On October 4, 1957, a rocket lifted a shiny metal sphere about the size of a beach ball—with four long antennas—into orbit around Earth.",
-      "Sputnik 1 was the first artificial satellite, and as it circled the globe roughly every ninety-six minutes, its radio transmitter sent out steady 'beep-beep-beep' pulses. Amateur radio operators tuned in around the world and skywatchers scanned the dusk and dawn sky for a moving point of light, marking the start of the Space Age."
+      "For thousands of years, people looked up at the Moon going around the Earth. Isaac Newton had imagined that if you threw something fast enough, it would fall around the Earth forever, just like the Moon. In the 1950s, rockets finally became powerful enough to try.",
+      "On October 4, 1957, the Soviet Union launched a rocket from the steppes of Kazakhstan. On top was a shiny metal ball, about the size of a beach ball, with four long antennas sticking out like whiskers. It was called Sputnik, which means \"fellow traveler\" in Russian.",
+      "Sputnik reached orbit and began circling the Earth, about once every hour and a half, more than 200 kilometers up. Inside, a small radio sent out a simple signal: beep, beep, beep. Radio amateurs all over the world tuned in and heard it. People went out at dawn and dusk to watch for a tiny moving star. Most of what they saw was actually the big empty rocket stage, which was flying around the Earth too, but Sputnik was up there, just ahead of it.",
+      "Sputnik’s batteries ran out after three weeks, and it went silent. A few months later it fell back into the air, and burned up like a shooting star.",
+      "In the United States, people were amazed and worried. The Soviet Union and the United States were rivals, and they started a race into space. The United States started a new space agency, NASA, in 1958, and schools put new effort into teaching science and mathematics.",
+      "Today, thousands of satellites circle the Earth. They help us forecast the weather, watch over forests and oceans, find our way with GPS, and send phone calls and television around the world. It all started with one little beeping ball."
     ],
     "connectsTo": [
       "gps-and-einsteins-clocks",
@@ -4264,6 +4306,26 @@ window.STORIES = [
     ],
     "imageArticles": [
       "Sputnik 1"
+    ],
+    "kidPictures": [
+      [
+        "File:Sputnik rocket.jpg"
+      ],
+      [
+        "File:Sputnik-1 full scale model.jpg"
+      ],
+      [
+        "File:The Earth seen from Apollo 17.jpg"
+      ],
+      [
+        "File:Radio amateurs 1950 (262; JOKAVN4A1A49-1).tif"
+      ],
+      [
+        "File:Satellite tracks over Germany 2018 (ann19035b).jpg"
+      ],
+      [
+        "File:STS-134 International Space Station after undocking.jpg"
+      ]
     ]
   },
   {
@@ -4272,10 +4334,21 @@ window.STORIES = [
     "chapter": "Space Travel",
     "year": 1957,
     "when": "1957–1961",
-    "kids": [],
+    "kids": [
+      "Before people went to space, animals went first.",
+      "The first were tiny fruit flies!",
+      "A dog named Laika was the first animal to go around the Earth.",
+      "Two dogs, Belka and Strelka, flew around the Earth and came home safely.",
+      "A chimpanzee named Ham flew into space too, and pulled levers on command.",
+      "Animals showed that it was safe for people to go to space."
+    ],
     "story": [
-      "Before sending people into orbit, engineers needed to see how living bodies handled rocket acceleration, weightlessness, and life-support cabins.",
-      "In November 1957, the Soviet Union launched the dog Laika aboard Sputnik 2 into orbit; unlike later flights, the mission had no way to bring her back and she died within hours from cabin overheating and stress. Four years later, in November 1961, the chimpanzee Enos completed two orbits aboard a U.S. Mercury capsule and splashed down safely in the Atlantic."
+      "Before anyone went to space, nobody knew what it would do to a living body. Could you survive the huge push of a rocket launch? Could you breathe, eat and swallow while floating weightless? So the first space travelers were animals.",
+      "In 1947, American scientists sent fruit flies up on a rocket, along with some seeds, to see how they handled the radiation high above the atmosphere. The flies came back down by parachute, alive. They were the first animals in space.",
+      "In November 1957, a month after Sputnik, the Soviet Union launched a dog named Laika on Sputnik 2. She had been a stray on the streets of Moscow; scientists chose street dogs because they were used to cold and hunger. Laika became the first animal to orbit the Earth. But Sputnik 2 had been built in a rush, and there was no way to bring it back. Laika died after a few hours, when the cabin got too hot. Many people, including some of the scientists who had trained her, felt very sad about it.",
+      "In August 1960, two more dogs, Belka and Strelka, flew around the Earth seventeen times, with mice, rats and plants, and came home safely by parachute. They became famous. Later, Strelka had puppies, and one of them, named Pushinka, was given as a present to the daughter of the American president.",
+      "The Americans trained chimpanzees. In January 1961 a chimp named Ham flew up into space and back down on a short flight, pulling levers when lights flashed, to show that a pilot could still do tasks in space. In November 1961 another chimp, Enos, orbited the Earth twice and splashed down safely in the ocean.",
+      "These flights showed that living things could survive launch, floating and coming home. Just a few months after Belka and Strelka, the first person flew into space. Today there is a statue of Laika in Moscow, standing on top of a rocket."
     ],
     "connectsTo": [
       "sputnik-1957",
@@ -4293,6 +4366,26 @@ window.STORIES = [
     ],
     "imageArticles": [
       "Sputnik 2"
+    ],
+    "kidPictures": [
+      [
+        "File:Space Shuttle Columbia launching.jpg"
+      ],
+      [
+        "File:Drosophila melanogaster 53362116.jpg"
+      ],
+      [
+        "File:Albania-stamp-shqiperia-laika-dog.jpg"
+      ],
+      [
+        "File:Belka and Strelka 2020 stamp of Transnistria.jpg"
+      ],
+      [
+        "File:Chimpanzee Ham in Biopack Couch - cropped.jpg"
+      ],
+      [
+        "File:Vostok 6 capsule on display, 2016.jpg"
+      ]
     ]
   },
   {
@@ -4301,10 +4394,21 @@ window.STORIES = [
     "chapter": "Space Travel",
     "year": 1961,
     "when": "1961",
-    "kids": [],
+    "kids": [
+      "A pilot named Yuri Gagarin trained very hard to go to space.",
+      "In 1961, he climbed into a little round spaceship on top of a rocket.",
+      "\"Let’s go!\" he called, as the rocket lifted off.",
+      "He was the first person ever to go to space!",
+      "He flew all the way around the Earth.",
+      "He landed by parachute in a field."
+    ],
     "story": [
-      "On April 12, 1961, 27-year-old cosmonaut Yuri Gagarin strapped into the spherical Vostok 1 spacecraft and became the first human to travel into space and orbit Earth.",
-      "For about 108 minutes he floated in weightlessness and looked down at Earth's curve and oceans—a flight mostly controlled automatically from the ground. Near the end of the descent, Gagarin ejected from the cabin as designed for that spacecraft and landed safely by parachute near the Volga River."
+      "Yuri Gagarin grew up in a small village in the Soviet Union. When he was a boy, during the Second World War, he saw fighter planes land near his home and decided he wanted to fly. He became a jet pilot, and in 1960 he was chosen, with nineteen other pilots, to train as one of the first cosmonauts, the Russian word for space travelers.",
+      "The training was hard: spinning in machines, sitting in silent rooms for days, parachute jumps. Gagarin was short, which helped, because the capsule was small, and he was cheerful and calm. He was chosen to go first.",
+      "On the morning of April 12, 1961, he climbed into Vostok 1, a ball-shaped capsule on top of a giant rocket. As it lifted off, he called out, \"Poyekhali!\", which means \"Let’s go!\" Minutes later he was in orbit, the first person in space, floating weightless and looking down at the Earth. He described the blue haze around its edge and the clouds casting shadows on the ground.",
+      "He went once around the whole Earth in about 108 minutes. Most of the flight was controlled automatically from the ground, but he had a sealed envelope with a secret code that would let him take over if he needed to.",
+      "Coming back was the most dangerous part. The capsule spun as it fell, and its outside glowed with heat. Then, as planned, Gagarin was thrown out of the capsule by an ejection seat a few miles up and came down by his own parachute in a field. A farmer’s wife and her granddaughter saw a man in an orange suit and a white helmet walking toward them. He told them not to be afraid: \"I’m one of you, a Soviet. I’ve come from space!\"",
+      "Gagarin became one of the most famous people in the world. Every year on April 12, people around the world celebrate \"Yuri’s Night\" to remember the first human journey into space."
     ],
     "connectsTo": [
       "first-animals-in-orbit-laika-and-enos",
@@ -4319,6 +4423,26 @@ window.STORIES = [
     ],
     "imageArticles": [
       "Vostok (spacecraft)"
+    ],
+    "kidPictures": [
+      [
+        "File:Cosmonaut training at Star City.jpg"
+      ],
+      [
+        "File:Vostok spacecraft replica2.jpg"
+      ],
+      [
+        "File:Vostok 8K72K in VDNKh (1).jpg"
+      ],
+      [
+        "File:Top of Atmosphere.jpg"
+      ],
+      [
+        "File:Vostok 1 orbit english.png"
+      ],
+      [
+        "File:Капсула в мемориале на месте приземления первого в мире космонавта Гагарина Ю. А.JPG"
+      ]
     ]
   },
   {
@@ -4327,10 +4451,21 @@ window.STORIES = [
     "chapter": "Space Travel",
     "year": 1962,
     "when": "1962",
-    "kids": [],
+    "kids": [
+      "Katherine Johnson loved numbers, and counted everything.",
+      "She did math for flights into space, by hand.",
+      "Getting a spaceship around the Earth takes very careful math.",
+      "An astronaut said: \"Have her check the computer’s numbers.\"",
+      "She checked them, and they were right!",
+      "The spaceship went around the Earth three times, and came home safely."
+    ],
     "story": [
-      "Putting a spacecraft into orbit and bringing it down in the right spot takes exact orbital math—calculating paths, speeds, and reentry angles.",
-      "At NASA, mathematician Katherine Johnson worked on orbital trajectory calculations, earning a reputation for careful, reliable numbers. Before astronaut John Glenn launched aboard Friendship 7 in February 1962 to become the first American to orbit Earth, he asked that Johnson personally verify the electronic computer's orbital coordinates—and he didn't want to lift off until she gave the go-ahead."
+      "Katherine Johnson loved numbers. Growing up in West Virginia, she counted everything: steps, dishes, stars. She was so quick that she skipped several grades and started college at fifteen.",
+      "In 1953 she got a job at the government’s aeronautics lab in Hampton, Virginia, which later became part of NASA. In those days, a \"computer\" was a person who did calculations by hand. Johnson was one of a group of Black women mathematicians called the West Area Computers. It was a time of segregation, when Black people were kept apart from white people, and at first they had to work, eat and use the bathroom separately from their white colleagues. But her work was so careful and so good that engineers kept asking for her.",
+      "Sending a spacecraft into orbit and bringing it back down to a ship waiting in the ocean takes very exact math: how fast, in what direction, and when to fire the rockets to come home. Johnson calculated the flight paths for the first American flights into space.",
+      "By 1962, NASA had started using big electronic computers, made by IBM, to do these calculations. But the machines were new, and people weren’t sure they could trust them. Before astronaut John Glenn flew on Friendship 7, the first American flight to orbit the Earth, he asked the engineers to have Katherine Johnson check the computer’s numbers by hand. If she said they were good, he said, he was ready to go.",
+      "She spent about a day and a half checking. The numbers were right. On February 20, 1962, Glenn circled the Earth three times and splashed down safely in the Atlantic Ocean.",
+      "Katherine Johnson went on to work on the flights to the Moon and the space shuttle. Her story was little known for decades, until a book and a movie called Hidden Figures told it. In 2015, at the age of ninety-seven, she was given the Presidential Medal of Freedom, one of the highest honors in the United States. She lived to be 101."
     ],
     "connectsTo": [
       "vacuum-tubes-to-silicon-chip",
@@ -4348,6 +4483,26 @@ window.STORIES = [
     ],
     "imageArticles": [
       "Mercury spacecraft"
+    ],
+    "kidPictures": [
+      [
+        "File:Math01.jpg"
+      ],
+      [
+        "File:2023 Suwak logarytmiczny (1).jpg"
+      ],
+      [
+        "File:Mercury Control Center during Mercury-Atlas 6 mission 1962.jpg"
+      ],
+      [
+        "File:IBM 7090 computer.jpg"
+      ],
+      [
+        "File:Launch of Friendship 7 - GPN-2000-000686.jpg"
+      ],
+      [
+        "File:MERCURY CAPSULE - WATER EGRESS TRAINING (s61-03256).jpg"
+      ]
     ]
   },
   {
@@ -4356,10 +4511,21 @@ window.STORIES = [
     "chapter": "Space Travel",
     "year": 1965,
     "when": "1965",
-    "kids": [],
+    "kids": [
+      "Alexei Leonov wanted to do something no one had ever done.",
+      "In 1965, he floated out of his spaceship, into space!",
+      "He was the first person ever to take a spacewalk.",
+      "But his spacesuit puffed up like a balloon, and he couldn’t get back in!",
+      "He let some air out of his suit, and squeezed back inside.",
+      "Today, astronauts take spacewalks to fix the space station."
+    ],
     "story": [
-      "Going outside a spacecraft in the vacuum of space—an extravehicular activity, or spacewalk—tested whether a person in a spacesuit could move and get back inside safely.",
-      "On March 18, 1965, Alexei Leonov floated outside Voskhod 2 tethered to the ship for about twelve minutes. When it was time to return through the narrow hatch, his suit had puffed up and stiffened in the vacuum; he had to release some air pressure inside his suit to make it flexible enough to squeeze back through."
+      "Alexei Leonov was a Soviet pilot who also loved to paint. In 1965 he was chosen for a daring new task: to be the first person ever to step outside a spaceship, into open space.",
+      "On March 18, 1965, Leonov and his crewmate Pavel Belyayev flew into orbit in a spacecraft called Voskhod 2. It had a special inflatable tunnel on its side, called an airlock. Leonov climbed into it, the air was let out, and the outer hatch opened.",
+      "He pushed off and floated out, tied to the ship by a cord about five meters long. Below him the Earth was turning; he could see the Black Sea and the Mediterranean. It was completely silent, except for his own breathing and heartbeat. He floated, spinning slowly, for about twelve minutes, the first human being outside a spacecraft.",
+      "Then came the scary part. In the vacuum of space, his spacesuit had puffed up like a balloon. It was so stiff that his hands slid out of his gloves and his feet out of his boots, and he couldn’t fit back into the narrow airlock. Without telling the ground, he let some of the air out of his suit, which was dangerous, so it became soft enough to bend. He squeezed in head first, then had to curl around inside the tight tunnel to close the hatch. By the time he got back, he was soaked in sweat.",
+      "Their troubles weren’t over. The automatic landing system failed, so they had to steer back to Earth by hand, and they landed far off course, deep in a snowy forest in the Ural Mountains. They spent two freezing nights in the woods before rescuers on skis reached them.",
+      "Leonov took colored pencils into space with him and made the first drawing in space, of a sunrise over the Earth. Today, astronauts make spacewalks regularly, to build and repair the International Space Station, in suits designed with the lessons learned on that first walk."
     ],
     "connectsTo": [
       "magdeburg-hemispheres-1650s",
@@ -4373,6 +4539,26 @@ window.STORIES = [
     ],
     "imageArticles": [
       "Voskhod (spacecraft)"
+    ],
+    "kidPictures": [
+      [
+        "File:1980 CPA 5064.jpg"
+      ],
+      [
+        "File:Soviet Union-1965-Stamp-0.10. Voskhod-2. First Spacewalk.jpg"
+      ],
+      [
+        "File:Bruce McCandless II during EVA in 1984.jpg"
+      ],
+      [
+        "File:Leonov suit.jpg"
+      ],
+      [
+        "File:Voskhod-2 airlock and spacesuit.jpg"
+      ],
+      [
+        "File:Sellers translating along truss during EVA-3 on STS-121.jpg"
+      ]
     ]
   },
   {
@@ -4381,10 +4567,21 @@ window.STORIES = [
     "chapter": "Space Travel",
     "year": 1968,
     "when": "1968",
-    "kids": [],
+    "kids": [
+      "In 1968, three astronauts flew to the Moon for the first time.",
+      "They were the first people to see the whole Earth, round like a ball.",
+      "They flew around and around the Moon.",
+      "Then they saw the Earth rising over the Moon!",
+      "One of them took a picture. It’s one of the most famous pictures ever.",
+      "It showed how small and beautiful our Earth is."
+    ],
     "story": [
-      "At the end of 1968, astronauts Frank Borman, Jim Lovell, and Bill Anders flew aboard Apollo 8—taking people beyond Earth orbit for the first time all the way to the Moon.",
-      "Ten times they looped around the Moon, dipping out of radio contact behind the lunar far side before coming back into view. As the capsule swung around the horizon, astronaut Bill Anders snapped the iconic 'Earthrise' photo showing our colorful Earth rising above the stark, cratered gray surface of the Moon."
+      "By 1968, astronauts had flown around the Earth many times, but no one had ever left it behind. In December 1968, three American astronauts, Frank Borman, Jim Lovell and Bill Anders, set out to be the first people to fly all the way to the Moon.",
+      "On December 21, the giant Saturn V rocket lifted them off. For three days they coasted through space. They were the first people to see the whole Earth as a round ball, small enough to cover with a thumb held at arm’s length.",
+      "On December 24, they fired their engine to slow down and went into orbit around the Moon. When they went behind it, they lost radio contact with Earth, and everyone in Mission Control waited anxiously until their signal came back. They were the first people to see the far side of the Moon with their own eyes. They circled the Moon ten times, photographing its gray, crater-covered surface to help plan the landings to come.",
+      "On their fourth orbit, as they came around the Moon, Bill Anders suddenly saw something over the gray horizon: the Earth, blue and white, rising over the Moon. \"Oh my God! Look at that picture over there!\" He grabbed a camera loaded with color film and took a photograph.",
+      "That photo, called Earthrise, became one of the most famous pictures ever taken. It showed the Earth as small, beautiful and alone in the blackness of space. On Christmas Eve, the crew sent a television broadcast from Moon orbit that was watched by millions of people around the world.",
+      "They splashed down safely in the Pacific Ocean on December 27. Anders later said: \"We came all this way to explore the Moon, and the most important thing is that we discovered the Earth.\" Many people say Earthrise helped people around the world see the need to take care of our planet."
     ],
     "connectsTo": [
       "apollo-11-first-moon-landing-1969"
@@ -4401,6 +4598,26 @@ window.STORIES = [
     ],
     "imageArticles": [
       "Earthrise"
+    ],
+    "kidPictures": [
+      [
+        "File:Apollo 8 liftoff.jpg"
+      ],
+      [
+        "File:AS08-16-2593 remastered.jpg"
+      ],
+      [
+        "File:High altitude oblique view of lunar surface taken from Apollo 8 spacecraft (as08-12-2209).jpg"
+      ],
+      [
+        "File:AS08-13-2329.jpg"
+      ],
+      [
+        "File:Earthrise - Apollo 8 (39292646471).png"
+      ],
+      [
+        "File:The Earth seen from Apollo 17.jpg"
+      ]
     ]
   },
   {
@@ -4409,10 +4626,21 @@ window.STORIES = [
     "chapter": "Space Travel",
     "year": 1969,
     "when": "1969",
-    "kids": [],
+    "kids": [
+      "In 1969, a giant rocket blasted off for the Moon.",
+      "Two astronauts flew down to the Moon in a little lander called Eagle.",
+      "There were big rocks, so they had to find a flat place to land.",
+      "\"The Eagle has landed!\"",
+      "Then they took the first steps on the Moon!",
+      "Their footprints are still there today."
+    ],
     "story": [
-      "On July 20, 1969, astronauts Neil Armstrong and Buzz Aldrin undocked the lunar module Eagle from the command ship where Michael Collins stayed in orbit and began descending toward the Moon.",
-      "As Eagle neared the surface, guidance computer alarms sounded and Armstrong saw a rocky crater field with large boulders right where the autopilot was heading. He switched to manual control, flying horizontally to find a flatter patch while mission controllers called out low fuel remaining—touching down safely with little margin to spare before walking on the Moon."
+      "In 1961, the American president, John F. Kennedy, set a goal: to land a person on the Moon and bring them safely back before the end of the decade. Hundreds of thousands of people worked on it for eight years.",
+      "On July 16, 1969, the giant Saturn V rocket, as tall as a 36-story building, lifted off with three astronauts: Neil Armstrong, Buzz Aldrin and Michael Collins. Four days later, they were orbiting the Moon. Collins stayed in the command ship, Columbia, while Armstrong and Aldrin climbed into the small lunar lander, named Eagle, and headed down.",
+      "The landing nearly went wrong. Alarms kept going off on Eagle’s computer, because it was overloaded. Engineers in Houston quickly worked out it was safe to keep going. Then Armstrong saw that the computer was taking them toward a crater full of boulders as big as cars. He took over the controls and flew Eagle low over the surface, looking for a flat place, while the fuel ran lower and lower. With less than a minute of fuel left, he set it down gently. \"Houston, Tranquility Base here. The Eagle has landed.\"",
+      "A few hours later, Armstrong climbed down the ladder and stepped onto the Moon. \"That’s one small step for man, one giant leap for mankind,\" he said. About 600 million people watched on television. Aldrin followed him. They found that they could bounce in the Moon’s low gravity, where everything weighs one-sixth as much as on Earth.",
+      "They spent about two and a half hours outside. They planted a flag, set up experiments, and collected rocks and soil to bring home. They left behind a plaque that says: \"We came in peace for all mankind.\"",
+      "Then they flew back up, joined Collins, and returned to Earth, splashing down in the Pacific Ocean on July 24. Twelve people walked on the Moon between 1969 and 1972. Because there is no wind or rain on the Moon, their footprints are probably still there."
     ],
     "connectsTo": [
       "galileo-falling-objects-apollo-15",
@@ -4427,6 +4655,26 @@ window.STORIES = [
     ],
     "imageArticles": [
       "Apollo Lunar Module"
+    ],
+    "kidPictures": [
+      [
+        "File:Apollo 11 Launch2.jpg"
+      ],
+      [
+        "File:Eagle In Lunar Orbit - GPN-2000-001210.jpg"
+      ],
+      [
+        "File:Apollo 17 Harrison H. Schmitt and Tracy's Rock - AS17-140-21493+AS17-140-21497 2025.jpg"
+      ],
+      [
+        "File:Apollo 11 Lunar Lander - 5927 NASA.jpg"
+      ],
+      [
+        "File:Apollo 11 bootprint 2.jpg"
+      ],
+      [
+        "File:Aldrin Apollo 11.jpg"
+      ]
     ]
   },
   {
@@ -4435,15 +4683,21 @@ window.STORIES = [
     "chapter": "Space Travel",
     "year": 1970,
     "when": "1970",
-    "kids": [],
+    "kids": [
+      "Three astronauts were flying to the Moon in Apollo 13.",
+      "Bang! An oxygen tank broke. \"Houston, we’ve had a problem.\"",
+      "They moved into the small Moon lander, and turned almost everything off.",
+      "The air was going bad, and the air filters didn’t fit!",
+      "Engineers made a fix with a bag, cardboard, and tape.",
+      "It worked, and they splashed down safely!"
+    ],
     "story": [
-      "In April 1970, three astronauts—Jim Lovell, Jack Swigert, and Fred Haise—were flying toward the Moon aboard Apollo 13. More than two hundred thousand miles from home, a loud bang shook the spacecraft and warning lights lit up: an oxygen tank had ruptured.",
-      "Without enough oxygen, power, or water in the main command ship, they couldn't land on the Moon. Their new mission was simply to get back to Earth alive.",
-      "They climbed into the smaller lunar lander—built for two astronauts for a short Moon visit, not three men for a long cold trip home—and shut down most systems to save power.",
-      "Then a quiet, deadly problem began rising: every breath the astronauts took added carbon dioxide to the cabin air. If too much built up, the air would become poisonous.",
-      "The lunar lander had lithium hydroxide canisters that scrub carbon dioxide out of the air, but its supply was running out—and the extra canisters on board were square, while the lander's socket was round.",
-      "Down in Mission Control in Houston, engineers dumped the exact same parts onto a table and raced against the clock. They designed a makeshift adapter using a plastic bag, a cut-up cover from a flight manual, a suit hose, and roll after roll of tape.",
-      "They read the instructions step by step up to the crew, who taped the contraption together in zero gravity. The air scrubbers worked, and days later Apollo 13 splashed down safely in the Pacific Ocean."
+      "In April 1970, three astronauts, Jim Lovell, Jack Swigert and Fred Haise, were flying toward the Moon on Apollo 13. It was supposed to be the third Moon landing. On the third day, more than two hundred thousand miles from home, there was a loud bang, the spacecraft shook, and warning lights lit up. Swigert radioed: \"Houston, we’ve had a problem.\" An oxygen tank had blown apart.",
+      "The main spaceship, Odyssey, was losing its oxygen, its electricity and its water. They couldn’t land on the Moon anymore. Their new mission was simply to get home alive. They couldn’t just turn around; they had to swing around the Moon and use its gravity to sling them back toward Earth.",
+      "They climbed into the small lunar lander, Aquarius, which was built to keep two astronauts alive for two days on the Moon, not three men for four days in space. To save power, they shut almost everything off. It became very cold, close to freezing, and water dripped down the walls.",
+      "Then a quiet, dangerous problem began. Every breath the astronauts breathed out added carbon dioxide to the air. Too much of it would poison them. The lander had canisters of a chemical that soaks up carbon dioxide, but it didn’t have enough. The main ship had plenty of spare canisters, but they were square, and the lander’s holes were round. A square peg in a round hole.",
+      "Down in Mission Control in Houston, engineers gathered every item the astronauts had on board and spread them on a table. They worked out a way to make an adapter using a plastic bag, the cardboard cover of a flight manual, a hose from a spacesuit, and lots of gray tape. They read the instructions up to the crew, step by step, and the astronauts built it. It worked, and the air became safe again.",
+      "There were more problems to solve, like how to restart the cold, powered-down main ship for the trip through the atmosphere, using very little electricity. On April 17, millions of people held their breath as the capsule fell silent behind its fiery reentry. Then the parachutes opened, and Apollo 13 splashed down safely in the Pacific Ocean. It’s been called a \"successful failure\": they never reached the Moon, but everyone came home."
     ],
     "connectsTo": [
       "magdeburg-hemispheres-1650s",
@@ -4463,6 +4717,26 @@ window.STORIES = [
     ],
     "imageArticles": [
       "Apollo 13"
+    ],
+    "kidPictures": [
+      [
+        "File:Apollo 13 liftoff-KSC-70PC-160HR.jpg"
+      ],
+      [
+        "File:Apollo 13 Service Module - AS13-59-8500.jpg"
+      ],
+      [
+        "File:Apollo 13 Lunar Module.jpg"
+      ],
+      [
+        "File:1970 Mission Control Apollo 13.jpg"
+      ],
+      [
+        "File:Apollo 13 LM with Mailbox.jpg"
+      ],
+      [
+        "File:Apollo 13 Recovery Area - GPN-2002-000052.jpg"
+      ]
     ]
   },
   {
@@ -4471,10 +4745,21 @@ window.STORIES = [
     "chapter": "Space Travel",
     "year": 1977,
     "when": "1977",
-    "kids": [],
+    "kids": [
+      "Once in a long, long time, the giant planets line up.",
+      "In 1977, two spacecraft called Voyager set off to visit them.",
+      "They saw Jupiter’s giant storm, and volcanoes on its moon!",
+      "They flew past Saturn and its rings.",
+      "Voyager 2 visited blue Uranus and Neptune too.",
+      "They carry a golden record with sounds and music from Earth."
+    ],
     "story": [
-      "Launched in 1977, the twin Voyager spacecraft took advantage of a once-every-176-years alignment of the giant outer planets that let a spacecraft swing past one world and use its gravity like a slingshot toward the next.",
-      "Voyager 1 visited Jupiter and Saturn (including a close look at Titan), while Voyager 2 visited all four giant planets—Jupiter, Saturn, Uranus, and Neptune—giving humanity our first close-up views of Uranus and Neptune before both probes headed into interstellar space."
+      "In the 1960s, a young scientist named Gary Flandro noticed something special. In the late 1970s, the four giant outer planets, Jupiter, Saturn, Uranus and Neptune, would line up on the same side of the Sun, which happens only about once every 176 years. A spacecraft could fly past Jupiter and use its gravity like a slingshot to throw it on to Saturn, and from Saturn to Uranus, and from Uranus to Neptune. This was called the Grand Tour.",
+      "NASA built two spacecraft, Voyager 1 and Voyager 2, each about the size of a small car, with a big dish antenna to talk to Earth. They were launched in 1977. Because the outer planets are so far from the Sun, they ran on electricity from a special nuclear battery instead of solar panels.",
+      "In 1979 the Voyagers flew past Jupiter. They saw its Great Red Spot, a storm bigger than the Earth, up close. They discovered that Jupiter’s moon Io has active volcanoes, the first ever found anywhere except Earth, shooting material high into space. Then they flew on to Saturn, with its icy rings, and sent back amazing pictures.",
+      "Voyager 1 then headed out of the solar system. Voyager 2 kept going on the Grand Tour. In 1986 it flew past Uranus, and in 1989 past Neptune, a deep blue world with the fastest winds in the solar system. It is still the only spacecraft ever to visit those two planets.",
+      "Each Voyager carries a golden record, like an old music album, in case anyone out there ever finds it. It holds greetings in 55 languages, music from around the world, and sounds of Earth, like rain, birds, a baby crying and a kiss. In 1990, from about six billion kilometers away, Voyager 1 turned its camera back and took a picture of the Earth: a tiny pale blue dot, smaller than a pixel, in a ray of sunlight.",
+      "Voyager 1 is now the farthest human-made object, more than 25 billion kilometers away. A radio message from Earth takes nearly a day to reach it. Both Voyagers have left the Sun’s neighborhood and are traveling between the stars, still sending faint signals home almost fifty years after they launched."
     ],
     "connectsTo": [
       "discovery-of-neptune-1846"
@@ -4487,6 +4772,26 @@ window.STORIES = [
     ],
     "imageArticles": [
       "Voyager program"
+    ],
+    "kidPictures": [
+      [
+        "File:Quartet of Ringed Giants - Jupiter, Saturn, Uranus and Neptune - NASA-ESA JWST Webb Space Telescope (53100897700).png"
+      ],
+      [
+        "File:Voyager spacecraft.jpg"
+      ],
+      [
+        "File:Great Red Spot From Voyager 1.jpg"
+      ],
+      [
+        "File:Saturn during Equinox.jpg"
+      ],
+      [
+        "File:Neptune Full.jpg"
+      ],
+      [
+        "File:The Sounds of Earth Record Cover - GPN-2000-001978.jpg"
+      ]
     ]
   },
   {
@@ -4495,10 +4800,21 @@ window.STORIES = [
     "chapter": "Space Travel",
     "year": 1993,
     "when": "1993",
-    "kids": [],
+    "kids": [
+      "Stars look blurry through the air, so people put a telescope in space.",
+      "But Hubble’s first pictures were blurry!",
+      "Its big mirror was the wrong shape, by a tiny bit.",
+      "Astronauts flew up to give it \"glasses.\"",
+      "They fixed it on long spacewalks.",
+      "Now Hubble takes amazing pictures of space!"
+    ],
     "story": [
-      "Putting a telescope above Earth's shimmering atmosphere promised crisp views of distant stars and galaxies—until the Hubble Space Telescope sent back blurry pictures after its 1990 launch.",
-      "Engineers traced the fuzziness to 'spherical aberration': the main mirror had been ground to the wrong curve by a tiny fraction—about one-fiftieth the thickness of a human hair. Rather than abandon the telescope in orbit, NASA sent shuttle astronauts on a challenging repair mission in December 1993 to install corrective optics, turning Hubble into a sharp-eyed observatory."
+      "When we look at the stars from the ground, we look through the air, which is always moving and shimmering. That’s why stars twinkle, and why even the biggest telescopes on Earth see them a little blurry. Astronomers dreamed of putting a telescope above the air, in space.",
+      "In April 1990, the space shuttle Discovery carried the Hubble Space Telescope into orbit. It was the size of a school bus, with a mirror 2.4 meters across, named after the astronomer Edwin Hubble, who discovered that there are other galaxies beyond our own. Everyone was excited. But when the first pictures came back, they were blurry.",
+      "The problem was the mirror. It had been ground to the wrong shape, too flat at the edges by about one-fiftieth of the thickness of a human hair. A tiny mistake in the measuring tool had caused it. Comedians made jokes about the billion-dollar telescope that couldn’t see.",
+      "Hubble had been designed so astronauts could visit and repair it. Engineers couldn’t fix the mirror, but they could give Hubble glasses: a set of small mirrors bent in exactly the opposite way, to cancel out the error.",
+      "In December 1993, seven astronauts flew up on the space shuttle Endeavour. They caught Hubble with the shuttle’s robot arm and held it in the cargo bay. Over five long spacewalks, working in bulky suits and gloves, they installed the corrective optics, a new camera and new solar panels. When the new pictures came back, they were sharp and beautiful. Scientists said it had been fixed beyond their wildest hopes.",
+      "Since then, Hubble has taken more than a million observations. It has photographed stars being born, planets around other stars and galaxies so far away that their light has been traveling for more than thirteen billion years. In 1995 it stared for ten days at a tiny, dark patch of sky, about as big as a tennis ball seen from a hundred meters away, and found it full of thousands of galaxies."
     ],
     "connectsTo": [
       "james-webb-space-telescope-unfolding"
@@ -4515,6 +4831,26 @@ window.STORIES = [
     ],
     "imageArticles": [
       "Hubble Space Telescope"
+    ],
+    "kidPictures": [
+      [
+        "File:SM2 Hubble in Free Orbit (44823156584).jpg"
+      ],
+      [
+        "File:Images of Spiral Galaxy M100 Before and After Hubble's First Servicing Mission (1995-49-376).jpg"
+      ],
+      [
+        "File:The Hubble Space Telescope Mirror (stmirror).tiff"
+      ],
+      [
+        "File:Hubble at the Close of Servicing Mission 1 (1993) (4539).jpg"
+      ],
+      [
+        "File:Astronauts Thornton and Akers during STS-61 Spacewalk (28051113551).jpg"
+      ],
+      [
+        "File:Pillars of creation 2014 HST WFC3-UVIS full-res denoised.jpg"
+      ]
     ]
   },
   {
@@ -4523,10 +4859,21 @@ window.STORIES = [
     "chapter": "Space Travel",
     "year": 2004,
     "when": "2004–2021",
-    "kids": [],
+    "kids": [
+      "Mars is a cold, red, dusty planet.",
+      "People sent robots with wheels, called rovers, to explore it.",
+      "One rover, Opportunity, was meant to last 90 days. It kept going for 14 years!",
+      "It found rocks that showed Mars once had water.",
+      "A newer rover brought a tiny helicopter called Ingenuity.",
+      "Ingenuity was the first helicopter to fly on another planet!"
+    ],
     "story": [
-      "Driving a robot across another planet means dealing with dust storms, freezing nights, and radio delays that can take many minutes each way.",
-      "The rover Opportunity was designed for a 90-day mission on Mars in 2004, yet kept rolling across plains and craters for over fourteen years. Years later, Perseverance arrived in 2021 with Ingenuity, a tiny helicopter that proved powered flight was possible in Mars's thin air—carrying a small piece of wing fabric from the Wright brothers' 1903 airplane."
+      "Mars is a cold, dusty desert planet, red because its soil is full of rust. Scientists wanted to know: did Mars ever have water, and could anything ever have lived there? To find out, NASA sent robots on wheels, called rovers.",
+      "In January 2004, two rovers named Spirit and Opportunity landed on opposite sides of Mars. Each was about the size of a golf cart and ran on solar panels. They landed inside giant airbags, bouncing across the ground like beach balls before rolling to a stop. They were designed to work for about ninety days.",
+      "Opportunity kept going for more than fourteen years. It found rocks and tiny round pebbles that could only have formed in water, proof that Mars once had lakes or wet ground. It drove more than 45 kilometers, longer than a marathon. Dust storms covered its solar panels, but sometimes the wind blew them clean again. In 2018, a huge dust storm covered the whole planet and blocked the sunlight. Opportunity fell silent, and never woke up again.",
+      "In 2012, a much bigger rover, Curiosity, as big as a car, was lowered to the ground on cables by a hovering \"sky crane\" with rockets. In February 2021, another rover, Perseverance, landed the same way. It is collecting rock samples in little tubes, which might one day be brought back to Earth.",
+      "Perseverance carried a passenger: a tiny helicopter called Ingenuity, weighing less than two kilograms. Flying on Mars is very hard because the air is so thin, about one percent as thick as on Earth, so the blades have to spin incredibly fast. On April 19, 2021, Ingenuity rose about three meters, hovered for 39 seconds and landed. It was the first powered flight on another planet.",
+      "Under its solar panel, Ingenuity carried a tiny piece of fabric from the wing of the Wright brothers’ first airplane, which flew in 1903. Ingenuity was supposed to fly five times. It flew 72 times before a damaged blade grounded it in 2024."
     ],
     "connectsTo": [
       "wright-brothers-first-powered-flights-1903"
@@ -4543,6 +4890,26 @@ window.STORIES = [
     ],
     "imageArticles": [
       "Ingenuity (helicopter)"
+    ],
+    "kidPictures": [
+      [
+        "File:OSIRIS Mars true color.jpg"
+      ],
+      [
+        "File:NASA Mars Rover.jpg"
+      ],
+      [
+        "File:PIA22928-MarsOpportunityRover-BackTrackView-20100804.jpg"
+      ],
+      [
+        "File:Blueberries eagle.gif"
+      ],
+      [
+        "File:Mars 2020 selfie containing both perseverance rover and ingenuity.gif"
+      ],
+      [
+        "File:Ingenuity's First Black-and-White Image From the Air.jpg"
+      ]
     ]
   },
   {
@@ -4551,10 +4918,21 @@ window.STORIES = [
     "chapter": "Space Travel",
     "year": 2014,
     "when": "2014",
-    "kids": [],
+    "kids": [
+      "Comets are big balls of ice and dust flying through space.",
+      "A spacecraft called Rosetta flew for ten years to reach one.",
+      "The comet was shaped like a giant rubber duck!",
+      "Rosetta dropped a little lander called Philae onto the comet.",
+      "Philae bounced, and landed in the shadow of a cliff.",
+      "It sent back pictures from the surface of a comet!"
+    ],
     "story": [
-      "Landing on a comet hurtling through space is like trying to dock with a fast-moving, bumpy iceberg only a few miles across, where gravity is so weak that a gentle push could send a lander floating off.",
-      "After a ten-year journey, the European Space Agency's Rosetta spacecraft reached Comet 67P in 2014 and released the Philae lander. When Philae's anchoring harpoons didn't fire on touchdown, it bounced twice and came to rest tilted in the shade of a cliff, giving scientists a tense race to gather data before its primary battery ran down."
+      "Comets are big lumps of ice and dust left over from when the planets formed, more than four and a half billion years ago. When a comet comes close to the Sun, its ice turns to gas and blows out into a glowing tail. Scientists wanted to study one up close, to learn what the early solar system was made of, and maybe where Earth’s water came from.",
+      "In 2004, the European Space Agency launched a spacecraft called Rosetta, named after the Rosetta Stone, which helped people read ancient Egyptian writing. Riding on its side was a small lander, about the size of a washing machine, called Philae. Their target was a comet called 67P. To catch it, Rosetta had to swing past Earth three times and Mars once, and travel for ten years. For part of the trip, it was so far from the Sun that it was put to sleep for more than two and a half years to save power.",
+      "In August 2014, Rosetta finally reached the comet and went into orbit around it. The comet turned out to be shaped like a giant rubber duck, about four kilometers long, with cliffs, boulders and pits.",
+      "On November 12, 2014, Rosetta released Philae, which drifted down for seven hours. The comet’s gravity is so weak that Philae weighed about as much as a sheet of paper there, so it had harpoons to anchor itself. But the harpoons didn’t fire. Philae touched down, bounced up almost a kilometer high, floated for two hours, bounced again, and finally came to rest on its side, in the shadow of a cliff.",
+      "In the shade, its solar panels couldn’t get enough sunlight. The team had about 60 hours of battery power, and they raced to run as many experiments as possible. Philae drilled, sniffed and measured, and sent back the first pictures from the surface of a comet. Then its battery ran out, and it went to sleep. In 2015 it woke briefly as the comet moved closer to the Sun, and in 2016 Rosetta finally spotted it in a photograph, wedged in a dark crack.",
+      "Rosetta studied the comet for two years. It found that the comet’s water is a bit different from Earth’s oceans, and discovered ingredients of life, like simple building blocks of proteins. In September 2016, Rosetta ended its mission by gently landing on the comet too."
     ],
     "connectsTo": [
       "halleys-comet-prediction",
@@ -4572,6 +4950,26 @@ window.STORIES = [
     ],
     "imageArticles": [
       "Philae (spacecraft)"
+    ],
+    "kidPictures": [
+      [
+        "File:Comet Hale-Bopp 1995O1.jpg"
+      ],
+      [
+        "File:Rosetta spacecraft (transparent bg, rotated).png"
+      ],
+      [
+        "File:Rosetta view of comet 67P-Churyumov–Gerasimenko (eso2001c).tiff"
+      ],
+      [
+        "File:Rosetta and Philae at comet (11206755953).jpg"
+      ],
+      [
+        "File:Philae’s primary landing site (15222687716).png"
+      ],
+      [
+        "File:Philae s first touchdown seen by Rosetta s NavCam.gif"
+      ]
     ]
   },
   {
@@ -4580,10 +4978,21 @@ window.STORIES = [
     "chapter": "Space Travel",
     "year": 2015,
     "when": "2015",
-    "kids": [],
+    "kids": [
+      "Rockets used to be thrown away after just one flight.",
+      "Engineers wondered: could a rocket land and fly again?",
+      "Landing a rocket is like balancing a giant broomstick!",
+      "The first tries ended in crashes.",
+      "In 2015, a rocket came down and landed standing up!",
+      "Now rockets land and fly again and again."
+    ],
     "story": [
-      "For almost the entire history of spaceflight, giant rocket boosters were one-use hardware—dropping away after pushing a payload toward orbit and getting used once.",
-      "Landing a tall booster upright back on Earth takes careful balance, grid fins, and relighting engines in midair without tipping over. After fiery test failures, a Falcon 9 first stage nailed an upright ground landing in December 2015, and reusable boosters soon became routine for orbital launches."
+      "For more than fifty years, rockets were used only once. After the big lower part, called the booster, burned its fuel and pushed the spaceship up, it dropped away and fell into the ocean, or burned up. Imagine building a new airplane for every flight and throwing it away afterwards. That’s one reason going to space was so expensive.",
+      "Engineers had long dreamed of rockets that could land and fly again. The space shuttle’s side boosters were fished out of the sea and reused, but cleaning and rebuilding them cost almost as much as building new ones.",
+      "In the 2000s, a few new companies set out to do it differently: bring the booster back down and land it upright, standing on its legs, ready to fly again. It is a bit like balancing a broomstick on your hand, but the broomstick is as tall as a 14-story building, falling at hundreds of miles an hour.",
+      "To land, the booster flips around in space, relights its engines to slow down, steers through the air with little metal fins shaped like waffles, unfolds four legs, and fires its engine one last time to touch down gently. The first tries ended in fiery crashes, tipping over or running out of fuel.",
+      "In November 2015, a small rocket called New Shepard flew to the edge of space and landed back upright. A month later, on December 21, 2015, the booster of a much bigger rocket, a Falcon 9 that had just sent satellites into orbit, came back down and landed standing up in Florida. In 2016, one even landed on a ship floating in the ocean.",
+      "Today, landing and reusing boosters is routine. Some boosters have flown more than twenty times. Like reusing an airplane instead of throwing it away, it has made launching satellites much cheaper."
     ],
     "connectsTo": [
       "goddard-rocket-cabbage-field-1926"
@@ -4601,6 +5010,26 @@ window.STORIES = [
     "imageArticles": [
       "Falcon 9 booster B1019",
       "Falcon 9 Full Thrust"
+    ],
+    "kidPictures": [
+      [
+        "File:CRS-9 mission (28348649546).jpg"
+      ],
+      [
+        "File:2016 Falcon 9 at Vandenberg Air Force Base.jpg"
+      ],
+      [
+        "File:Launch of Falcon 9 carrying CRS-6 Dragon (17170624642).jpg"
+      ],
+      [
+        "File:Falcon 9 first stage attempts landing on ASDS after CRS-6 (17170624412).jpg"
+      ],
+      [
+        "File:CRS-6 first stage booster landing attempt.jpg"
+      ],
+      [
+        "File:Falcon Heavy Side Boosters landing on LZ1 and LZ2 - 2018 (25254688767).jpg"
+      ]
     ]
   },
   {
@@ -4609,10 +5038,21 @@ window.STORIES = [
     "chapter": "Space Travel",
     "year": 2021,
     "when": "2021",
-    "kids": [],
+    "kids": [
+      "Scientists wanted a giant telescope to see the very first stars.",
+      "Its gold mirror was too big to fit in a rocket!",
+      "So it was folded up, like paper.",
+      "In space, it unfolded itself, one piece at a time.",
+      "Everything worked!",
+      "Now it takes amazing pictures of faraway space."
+    ],
     "story": [
-      "A bigger telescope mirror gathers more faint light from deep space, but a mirror 21 feet (6.5 meters) across won't fit wide open inside a rocket nosecone.",
-      "Engineers designed the James Webb Space Telescope to fold up neatly for launch in December 2021 and unfold itself on the way to an orbit about a million miles from Earth—far past where astronauts could ever go with a wrench. Tensioning a five-layer sunshield and locking eighteen hexagonal mirror segments into alignment made its deployment one of spaceflight's highest-stakes unfolding acts."
+      "The bigger a telescope’s mirror, the more faint light it can catch, and the farther it can see. After Hubble, astronomers wanted a telescope that could see the very first stars and galaxies, which formed soon after the universe began. Their light is so old and stretched that it has turned into infrared light, which is invisible to our eyes and is a kind of heat.",
+      "So engineers designed the James Webb Space Telescope, with a gold-coated mirror 6.5 meters across, almost three times as wide as Hubble’s. To see faint heat from far away, the telescope itself has to be extremely cold, about minus 230 degrees Celsius. So it needed a giant sunshield, as big as a tennis court, made of five layers of thin, shiny material, to keep off the heat of the Sun and Earth.",
+      "But no rocket is wide enough to carry a mirror and a sunshield that big. So the engineers designed the telescope to fold up, like origami, and unfold itself in space. The mirror was made of eighteen hexagon-shaped pieces that could fold in on two sides.",
+      "Webb was launched on Christmas Day 2021, on an Ariane 5 rocket from French Guiana in South America. It was going to a spot about 1.5 million kilometers from Earth, four times farther than the Moon, much too far for astronauts to visit and fix it. Everything had to work perfectly the first time. Engineers counted 344 steps that, if any one failed, could ruin the mission.",
+      "Over the next two weeks, the telescope unfolded itself, piece by piece. The sunshield unrolled and stretched tight, one layer at a time. The mirror swung open. Then, over months, tiny motors adjusted the eighteen mirror pieces until they worked together like one perfect mirror. Everything worked.",
+      "In July 2022, Webb’s first pictures were released, showing glittering clouds where stars are born and thousands of galaxies in a tiny patch of sky. Since then it has seen galaxies that formed only a few hundred million years after the universe began, and studied the air of planets around other stars."
     ],
     "connectsTo": [
       "hubble-space-telescope-repair-1993"
@@ -4625,6 +5065,26 @@ window.STORIES = [
     ],
     "imageArticles": [
       "James Webb Space Telescope"
+    ],
+    "kidPictures": [
+      [
+        "File:JWST spacecraft model 2.png"
+      ],
+      [
+        "File:James Webb Primary Mirror.jpg"
+      ],
+      [
+        "File:JWST's Golden Mirror Revealed (26629435941).jpg"
+      ],
+      [
+        "File:James Webb telescope sunshield.jpg"
+      ],
+      [
+        "File:James Webb Space Telescope (webb telescope-orig).jpg"
+      ],
+      [
+        "File:NASA’s Webb Reveals Cosmic Cliffs, Glittering Landscape of Star Birth - Flickr - James Webb Space Telescope (1).png"
+      ]
     ]
   },
   {
