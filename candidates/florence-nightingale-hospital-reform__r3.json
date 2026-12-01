@@ -1,0 +1,65 @@
+[
+  {
+    "line": "Under the hospital, the drains were broken and overflowing.",
+    "candidates": [
+      {
+        "file": "Istanbul Selimiye Barracks 1857 Blackwood.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Istanbul_Selimiye_Barracks_1857_Blackwood.jpg/960px-Istanbul_Selimiye_Barracks_1857_Blackwood.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 5615,
+        "height": 2195,
+        "description": "Historical Sketch published in 1857 by Blackwood, Lady Alicia",
+        "license": "Public domain",
+        "query": "Selimiye Barracks Istanbul"
+      },
+      {
+        "file": "Sketch of the Barrack Hospital, Scutari Wellcome L0017911.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Sketch_of_the_Barrack_Hospital%2C_Scutari_Wellcome_L0017911.jpg/960px-Sketch_of_the_Barrack_Hospital%2C_Scutari_Wellcome_L0017911.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1732,
+        "height": 1132,
+        "description": "The Barrack Hospital, Scutari; Istanbul General Collections Keywords: History of Nursing; Hospitals; Alicia Blackwood",
+        "license": "CC BY 4.0",
+        "query": "Barrack Hospital Scutari"
+      },
+      {
+        "file": "The Selimiye Barracks (8425276098).jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/The_Selimiye_Barracks_%288425276098%29.jpg/960px-The_Selimiye_Barracks_%288425276098%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 3581,
+        "height": 2387,
+        "description": "The Selimiye Barracks",
+        "license": "CC BY-SA 2.0",
+        "query": "Selimiye Barracks Istanbul"
+      },
+      {
+        "file": "New Barrack-Hospital at Scutari. Wellcome L0000970.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/New_Barrack-Hospital_at_Scutari._Wellcome_L0000970.jpg/960px-New_Barrack-Hospital_at_Scutari._Wellcome_L0000970.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1752,
+        "height": 1142,
+        "description": "New Barrack-Hospital at Scutari. Crimean War. Illustration for The Illustrated London News, 16 December 1854. General Collections Keywords: Institutions; Turkey",
+        "license": "CC BY 4.0",
+        "query": "Barrack Hospital Scutari"
+      },
+      {
+        "file": "Selimiye barracks DSCF4424.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Selimiye_barracks_DSCF4424.jpg/960px-Selimiye_barracks_DSCF4424.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 2592,
+        "height": 3456,
+        "description": "One of the towers of the Selimiye Barracks in Üsküdar, Istanbul",
+        "license": "CC BY-SA 4.0",
+        "query": "Selimiye Barracks Istanbul"
+      },
+      {
+        "file": "Crimean War, Turkey; Barrack Hospital kitchen, Scutari. Wood Wellcome V0015395.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Crimean_War%2C_Turkey%3B_Barrack_Hospital_kitchen%2C_Scutari._Wood_Wellcome_V0015395.jpg/960px-Crimean_War%2C_Turkey%3B_Barrack_Hospital_kitchen%2C_Scutari._Wood_Wellcome_V0015395.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 3354,
+        "height": 2084,
+        "description": "Crimean War, Turkey: Barrack Hospital kitchen, Scutari. Wood engraving by H.J. Hine and Daniel. Scutari Barracks, Turkey: Soyer's hospital kitchen Iconographic ",
+        "license": "CC BY 4.0",
+        "query": "Barrack Hospital Scutari"
+      }
+    ]
+  },
+  {
+    "line": "Workers cleaned out the drains and let in fresh air.",
+    "candidates": []
+  }
+]
