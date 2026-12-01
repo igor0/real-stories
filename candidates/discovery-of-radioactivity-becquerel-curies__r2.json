@@ -1,0 +1,65 @@
+[
+  {
+    "line": "Marie and Pierre Curie wanted to know more.",
+    "candidates": [
+      {
+        "file": "Sir Ernest Rutherfords laboratory, early 20th century. (9660575343).jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Sir_Ernest_Rutherfords_laboratory%2C_early_20th_century._%289660575343%29.jpg/960px-Sir_Ernest_Rutherfords_laboratory%2C_early_20th_century._%289660575343%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1250,
+        "height": 924,
+        "description": "The apparatus used by Ernest Rutherford in his atom-splitting experiments, set up on a small table in the centre of his Cambridge University research room – Cav",
+        "license": "CC BY-SA 2.0",
+        "query": "Curie laboratory apparatus museum"
+      },
+      {
+        "file": "Marie Curie's chemistry lab, Musée Curie.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Marie_Curie%27s_chemistry_lab%2C_Mus%C3%A9e_Curie.jpg/960px-Marie_Curie%27s_chemistry_lab%2C_Mus%C3%A9e_Curie.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 4080,
+        "height": 3072,
+        "description": "Marie Curie's chemistry lab, Musée Curie",
+        "license": "CC BY-SA 4.0",
+        "query": "Musée Curie laboratory"
+      },
+      {
+        "file": "Electrometer designed by Pierre Curie Wellcome L0004974.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Electrometer_designed_by_Pierre_Curie_Wellcome_L0004974.jpg/960px-Electrometer_designed_by_Pierre_Curie_Wellcome_L0004974.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1196,
+        "height": 1670,
+        "description": "Electrometer used for the measurement of radioactivity; designed, constructed and used by Pierre Curie Wellcome Images Keywords: Radiology; Pierre Curie",
+        "license": "CC BY 4.0",
+        "query": "Curie electrometer"
+      },
+      {
+        "file": "Marie Curie in her laboratory.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Marie_Curie_in_her_laboratory.jpg/960px-Marie_Curie_in_her_laboratory.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 2040,
+        "height": 1423,
+        "description": "The measurement of radioactivity requires great dexterity and inventive spirit. It was made possible with an experimental advice conceived by Pierre Curie, whic",
+        "license": "Public domain",
+        "query": "Musée Curie laboratory"
+      },
+      {
+        "file": "Quadrant electrometer built by Pierre Curie, 1880-1890. (9660571325).jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Quadrant_electrometer_built_by_Pierre_Curie%2C_1880-1890._%289660571325%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 797,
+        "height": 1250,
+        "description": "Pierre Curie (1859-1906) married Marie Curie (1867-1934) in 1895, when he was already an internationally recognised physicist. With his brother Jacques, in the ",
+        "license": "CC BY-SA 2.0",
+        "query": "Curie electrometer"
+      },
+      {
+        "file": "Suzanne Veil, at the Faculty of Sciences, General Chemistry Laboratory, May 5, 1911.webp",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Suzanne_Veil%2C_at_the_Faculty_of_Sciences%2C_General_Chemistry_Laboratory%2C_May_5%2C_1911.webp/960px-Suzanne_Veil%2C_at_the_Faculty_of_Sciences%2C_General_Chemistry_Laboratory%2C_May_5%2C_1911.webp?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1280,
+        "height": 928,
+        "description": "Suzanne Veil, at the Faculty of Sciences, General Chemistry Laboratory, May 5, 1911. Photo from the Curie Museum. Suzanne Zélie Pauline Veil (28 April 1886 – 24",
+        "license": "Public domain",
+        "query": "Musée Curie laboratory"
+      }
+    ]
+  },
+  {
+    "line": "They boiled and stirred tonnes of rock in an old shed.",
+    "candidates": []
+  }
+]
