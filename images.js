@@ -2336,6 +2336,154 @@ window.PAGE_IMAGES = {
       "width": 224
     }
   ],
+  "bertha-benz-road-trip-1888": [
+    {
+      "article": "File:Patent-Motorwagen Nr.1 Benz 2.jpg",
+      "credit": "DaimlerChrysler AG",
+      "description": "كارل بنز باتينت موتورڤاگن",
+      "file": "Patent-Motorwagen Nr.1 Benz 2.jpg",
+      "height": 1005,
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Patent-Motorwagen_Nr.1_Benz_2.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Patent-Motorwagen_Nr.1_Benz_2.jpg/960px-Patent-Motorwagen_Nr.1_Benz_2.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Patent-Motorwagen_Nr.1_Benz_2.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1491
+    },
+    {
+      "article": "File:Benz-Patent-Motorwagen - Illustrirte Zeitung 1888.jpg",
+      "credit": "G. Franz",
+      "description": "Zeichnung von G. Franz, Illustration zum Artikel: Patent-Motorwagen mit Gasbetrieb, in: Illustrirte Zeitung vom 1. Dezember 1888, S. 574 (Digitalisat)",
+      "file": "Benz-Patent-Motorwagen - Illustrirte Zeitung 1888.jpg",
+      "height": 1605,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Benz-Patent-Motorwagen_-_Illustrirte_Zeitung_1888.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Benz-Patent-Motorwagen_-_Illustrirte_Zeitung_1888.jpg/960px-Benz-Patent-Motorwagen_-_Illustrirte_Zeitung_1888.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/60/Benz-Patent-Motorwagen_-_Illustrirte_Zeitung_1888.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1947
+    },
+    {
+      "article": "File:Wiesloch Stadtapotheke Erste Tankstelle 20100620.jpg",
+      "credit": "Rudolf Stricker",
+      "description": "Stadtapotheke (City Pharmacy) in Wiesloch, Baden-Württemberg, Germany, the first filling station in the world. A Bertha Benz memorial is in the foreground.",
+      "file": "Wiesloch Stadtapotheke Erste Tankstelle 20100620.jpg",
+      "height": 2461,
+      "license": "Attribution",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wiesloch_Stadtapotheke_Erste_Tankstelle_20100620.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Wiesloch_Stadtapotheke_Erste_Tankstelle_20100620.jpg/960px-Wiesloch_Stadtapotheke_Erste_Tankstelle_20100620.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Wiesloch_Stadtapotheke_Erste_Tankstelle_20100620.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3505
+    },
+    {
+      "article": "File:Hatpin.jpg",
+      "credit": "David Ring",
+      "description": "The description of the concept in this drawing is: Long, straight pins with a large head, which is usually ornamented, intended to be worn on a hat as a fastening device or decoration. (AAT)",
+      "file": "Hatpin.jpg",
+      "height": 1026,
+      "license": "CC0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hatpin.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/1/16/Hatpin.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/16/Hatpin.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 734
+    },
+    {
+      "article": "File:Black Forest- Road (10561950824).jpg",
+      "credit": "Roman Boed from The Netherlands",
+      "description": "Black Forest: Road near Baiersbronn",
+      "file": "Black Forest- Road (10561950824).jpg",
+      "height": 3000,
+      "license": "CC BY 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Black_Forest-_Road_(10561950824).jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Black_Forest-_Road_%2810561950824%29.jpg/960px-Black_Forest-_Road_%2810561950824%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/17/Black_Forest-_Road_%2810561950824%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 4000
+    },
+    {
+      "article": "File:Bertha Benz Memorial Route in Nußloch.JPG",
+      "credit": "4028mdk09",
+      "description": "Hinweisschild auf die \"Bertha Benz Memorial Route\", fotografiert in Nußloch (Baden-Württemberg, Deutschland)",
+      "file": "Bertha Benz Memorial Route in Nußloch.JPG",
+      "height": 2736,
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bertha_Benz_Memorial_Route_in_Nu%C3%9Floch.JPG",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Bertha_Benz_Memorial_Route_in_Nu%C3%9Floch.JPG/960px-Bertha_Benz_Memorial_Route_in_Nu%C3%9Floch.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/49/Bertha_Benz_Memorial_Route_in_Nu%C3%9Floch.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3648
+    }
+  ],
+  "brooklyn-bridge-emily-warren-roebling": [
+    {
+      "article": "File:Southhampton (steam ferry 1869).jpg",
+      "credit": "James Bard",
+      "description": "Southampton, steam ferry built in 1869, served in New York harbor and on the East River. Oil on canvas by James Bard.",
+      "file": "Southhampton (steam ferry 1869).jpg",
+      "height": 786,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Southhampton_(steam_ferry_1869).jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Southhampton_%28steam_ferry_1869%29.jpg/960px-Southhampton_%28steam_ferry_1869%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Southhampton_%28steam_ferry_1869%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1110
+    },
+    {
+      "article": "File:Brooklynbridge-1874.png",
+      "credit": "",
+      "description": "en:Brooklyn Bridge, also known as the East River Bridge, seen from Manhattan, as drawn (and woodcut) in a Swedish monthly magazine. Featuring the Fulton Ferry House (to be made obsolete by the bridge)",
+      "file": "Brooklynbridge-1874.png",
+      "height": 3600,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Brooklynbridge-1874.png",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Brooklynbridge-1874.png/960px-Brooklynbridge-1874.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Brooklynbridge-1874.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2596
+    },
+    {
+      "article": "File:ExteriorViewOfBrooklynBridgeCaisson HarpersWeekly 1870.jpg",
+      "credit": "Harper's weekly",
+      "description": "Brooklyn Bridge. Above - Exterior View of Caisson. Below - Cross Section of Caisson",
+      "file": "ExteriorViewOfBrooklynBridgeCaisson HarpersWeekly 1870.jpg",
+      "height": 671,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:ExteriorViewOfBrooklynBridgeCaisson_HarpersWeekly_1870.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fe/ExteriorViewOfBrooklynBridgeCaisson_HarpersWeekly_1870.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/fe/ExteriorViewOfBrooklynBridgeCaisson_HarpersWeekly_1870.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 768
+    },
+    {
+      "article": "File:Brooklyn Museum - Portrait of Emily Warren Roebling - Charles-Émile-Auguste Carolus-Duran.jpg",
+      "credit": "Carolus-Duran",
+      "description": "",
+      "file": "Brooklyn Museum - Portrait of Emily Warren Roebling - Charles-Émile-Auguste Carolus-Duran.jpg",
+      "height": 1536,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_Portrait_of_Emily_Warren_Roebling_-_Charles-%C3%89mile-Auguste_Carolus-Duran.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/8/80/Brooklyn_Museum_-_Portrait_of_Emily_Warren_Roebling_-_Charles-%C3%89mile-Auguste_Carolus-Duran.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/80/Brooklyn_Museum_-_Portrait_of_Emily_Warren_Roebling_-_Charles-%C3%89mile-Auguste_Carolus-Duran.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 811
+    },
+    {
+      "article": "File:Brooklyn Museum - Bird's-Eye View of the Great New York and Brooklyn Bridge and Grand Display of Fire Works on Opening Night.jpg",
+      "credit": "Unknown authorUnknown author",
+      "description": "",
+      "file": "Brooklyn Museum - Bird's-Eye View of the Great New York and Brooklyn Bridge and Grand Display of Fire Works on Opening Night.jpg",
+      "height": 553,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_Bird%27s-Eye_View_of_the_Great_New_York_and_Brooklyn_Bridge_and_Grand_Display_of_Fire_Works_on_Opening_Night.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Brooklyn_Museum_-_Bird%27s-Eye_View_of_the_Great_New_York_and_Brooklyn_Bridge_and_Grand_Display_of_Fire_Works_on_Opening_Night.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Brooklyn_Museum_-_Bird%27s-Eye_View_of_the_Great_New_York_and_Brooklyn_Bridge_and_Grand_Display_of_Fire_Works_on_Opening_Night.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 768
+    },
+    {
+      "article": "File:Brooklyn bridge walkway Mar 2005.jpg",
+      "credit": "",
+      "description": "",
+      "file": "Brooklyn bridge walkway Mar 2005.jpg",
+      "height": 600,
+      "license": "CC BY-SA 2.5",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Brooklyn_bridge_walkway_Mar_2005.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Brooklyn_bridge_walkway_Mar_2005.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Brooklyn_bridge_walkway_Mar_2005.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 450
+    }
+  ],
   "chicxulub-impact-iridium-crater": [
     {
       "article": "File:Naturalis-Trix-Trex-1.jpg",
@@ -3026,6 +3174,154 @@ window.PAGE_IMAGES = {
       "width": 23800
     }
   ],
+  "eiffel-tower-1889-survival": [
+    {
+      "article": "File:Exposition Universelle de Paris 1889 - Universitäts- und Landesbibliothek Darmstadt.jpg",
+      "credit": "Unknown authorUnknown author",
+      "description": "Exposition Universelle de Paris 1889",
+      "file": "Exposition Universelle de Paris 1889 - Universitäts- und Landesbibliothek Darmstadt.jpg",
+      "height": 4432,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Exposition_Universelle_de_Paris_1889_-_Universit%C3%A4ts-_und_Landesbibliothek_Darmstadt.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Exposition_Universelle_de_Paris_1889_-_Universit%C3%A4ts-_und_Landesbibliothek_Darmstadt.jpg/960px-Exposition_Universelle_de_Paris_1889_-_Universit%C3%A4ts-_und_Landesbibliothek_Darmstadt.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/72/Exposition_Universelle_de_Paris_1889_-_Universit%C3%A4ts-_und_Landesbibliothek_Darmstadt.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 6288
+    },
+    {
+      "article": "File:Construction of the Eiffel Tower, Visitors 01 (ZDF Info).jpg",
+      "credit": "Unknown photographer",
+      "description": "Construction of the Eiffel Tower",
+      "file": "Construction of the Eiffel Tower, Visitors 01 (ZDF Info).jpg",
+      "height": 1080,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Construction_of_the_Eiffel_Tower,_Visitors_01_(ZDF_Info).jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Construction_of_the_Eiffel_Tower%2C_Visitors_01_%28ZDF_Info%29.jpg/960px-Construction_of_the_Eiffel_Tower%2C_Visitors_01_%28ZDF_Info%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/68/Construction_of_the_Eiffel_Tower%2C_Visitors_01_%28ZDF_Info%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1912
+    },
+    {
+      "article": "File:Rivets on the Eiffel Tower (2741687755).jpg",
+      "credit": "Michelle Kinsey Bruns",
+      "description": "I was only able to go up to the second level of the Tower, probably because of the lateness of the hour. Just as well, because I probably would have regretted my decision to walk all the way down, rat",
+      "file": "Rivets on the Eiffel Tower (2741687755).jpg",
+      "height": 900,
+      "license": "CC BY-SA 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rivets_on_the_Eiffel_Tower_(2741687755).jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Rivets_on_the_Eiffel_Tower_%282741687755%29.jpg/960px-Rivets_on_the_Eiffel_Tower_%282741687755%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Rivets_on_the_Eiffel_Tower_%282741687755%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1200
+    },
+    {
+      "article": "File:Eiffel Tower, full-view looking toward the Trocadero, Exposition Universal, 1900, Paris, France.jpg",
+      "credit": "Unknown authorUnknown author",
+      "description": "Eiffel Tower, full-view looking toward the Trocadero, Exposition Universal, 1900, Paris, France",
+      "file": "Eiffel Tower, full-view looking toward the Trocadero, Exposition Universal, 1900, Paris, France.jpg",
+      "height": 3301,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eiffel_Tower,_full-view_looking_toward_the_Trocadero,_Exposition_Universal,_1900,_Paris,_France.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Eiffel_Tower%2C_full-view_looking_toward_the_Trocadero%2C_Exposition_Universal%2C_1900%2C_Paris%2C_France.jpg/960px-Eiffel_Tower%2C_full-view_looking_toward_the_Trocadero%2C_Exposition_Universal%2C_1900%2C_Paris%2C_France.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/67/Eiffel_Tower%2C_full-view_looking_toward_the_Trocadero%2C_Exposition_Universal%2C_1900%2C_Paris%2C_France.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2334
+    },
+    {
+      "article": "File:Antenne tour Eiffel 1914.jpg",
+      "credit": "Unknown",
+      "description": "Eiffel Tower antenna, 1914",
+      "file": "Antenne tour Eiffel 1914.jpg",
+      "height": 1181,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Antenne_tour_Eiffel_1914.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Antenne_tour_Eiffel_1914.jpg/960px-Antenne_tour_Eiffel_1914.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/94/Antenne_tour_Eiffel_1914.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1162
+    },
+    {
+      "article": "File:Eiffel Tower and Pont Alexandre III at night.jpg",
+      "credit": "Getfunky Paris",
+      "description": "Eiffel Tower and Pont Alexandre III at night.",
+      "file": "Eiffel Tower and Pont Alexandre III at night.jpg",
+      "height": 2748,
+      "license": "CC BY 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eiffel_Tower_and_Pont_Alexandre_III_at_night.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Eiffel_Tower_and_Pont_Alexandre_III_at_night.jpg/960px-Eiffel_Tower_and_Pont_Alexandre_III_at_night.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/de/Eiffel_Tower_and_Pont_Alexandre_III_at_night.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 4288
+    }
+  ],
+  "elisha-otis-safety-elevator-1854": [
+    {
+      "article": "File:Broadway, looking north from Broome Street, Manhattan (circa 1853-1855).jpg",
+      "credit": "Silas A. Holmes",
+      "description": "Broadway, looking north from Broome Street, Manhattan.",
+      "file": "Broadway, looking north from Broome Street, Manhattan (circa 1853-1855).jpg",
+      "height": 2950,
+      "license": "No restrictions",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Broadway,_looking_north_from_Broome_Street,_Manhattan_(circa_1853-1855).jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Broadway%2C_looking_north_from_Broome_Street%2C_Manhattan_%28circa_1853-1855%29.jpg/960px-Broadway%2C_looking_north_from_Broome_Street%2C_Manhattan_%28circa_1853-1855%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/94/Broadway%2C_looking_north_from_Broome_Street%2C_Manhattan_%28circa_1853-1855%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 4112
+    },
+    {
+      "article": "File:Hydraulic, electric, steam and belt elevators. (1893) (14593034118).jpg",
+      "credit": "Otis Brothers & Co.",
+      "description": "Identifier: HydraulicElectricSteamAndBeltElevators (find matches) Title: Hydraulic, electric, steam and belt elevators. Year: 1893 (1890s) Authors: Otis Brothers & Co. Subjects: elevators -- catalogs.",
+      "file": "Hydraulic, electric, steam and belt elevators. (1893) (14593034118).jpg",
+      "height": 2967,
+      "license": "No restrictions",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hydraulic,_electric,_steam_and_belt_elevators._(1893)_(14593034118).jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Hydraulic%2C_electric%2C_steam_and_belt_elevators._%281893%29_%2814593034118%29.jpg/960px-Hydraulic%2C_electric%2C_steam_and_belt_elevators._%281893%29_%2814593034118%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/86/Hydraulic%2C_electric%2C_steam_and_belt_elevators._%281893%29_%2814593034118%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2412
+    },
+    {
+      "article": "File:Elisha Otis's Elevator Patent Drawing - NARA - 305889.jpg",
+      "credit": "Unknown authorUnknown author or not provided",
+      "description": "Scope and content: Elisha Otis's elevator was the first with a safety catch to guard against the breaking of the cable. The Otis Company would become the premier manufacturer of electric elevators.",
+      "file": "Elisha Otis's Elevator Patent Drawing - NARA - 305889.jpg",
+      "height": 2703,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Elisha_Otis%27s_Elevator_Patent_Drawing_-_NARA_-_305889.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Elisha_Otis%27s_Elevator_Patent_Drawing_-_NARA_-_305889.jpg/960px-Elisha_Otis%27s_Elevator_Patent_Drawing_-_NARA_-_305889.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Elisha_Otis%27s_Elevator_Patent_Drawing_-_NARA_-_305889.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 4000
+    },
+    {
+      "article": "File:A Beautiful Representation of the New York Crystal Palace (Gleason’s, Vol. IV, p. 9).jpg",
+      "credit": "S. Wallin and W. Wade, artists; J. W. Orr, engraver",
+      "description": "Engraving of the New York Crystal Palace published in 1853",
+      "file": "A Beautiful Representation of the New York Crystal Palace (Gleason’s, Vol. IV, p. 9).jpg",
+      "height": 2505,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_Beautiful_Representation_of_the_New_York_Crystal_Palace_(Gleason%E2%80%99s,_Vol._IV,_p._9).jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/A_Beautiful_Representation_of_the_New_York_Crystal_Palace_%28Gleason%E2%80%99s%2C_Vol._IV%2C_p._9%29.jpg/960px-A_Beautiful_Representation_of_the_New_York_Crystal_Palace_%28Gleason%E2%80%99s%2C_Vol._IV%2C_p._9%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/A_Beautiful_Representation_of_the_New_York_Crystal_Palace_%28Gleason%E2%80%99s%2C_Vol._IV%2C_p._9%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3456
+    },
+    {
+      "article": "File:Elisha OTIS 1854.jpg",
+      "credit": "Unknown authorUnknown author",
+      "description": "Elisha Otis demo of his free-fall prevention mechanism, New York Crystal Palace, 1854.",
+      "file": "Elisha OTIS 1854.jpg",
+      "height": 3514,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Elisha_OTIS_1854.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Elisha_OTIS_1854.jpg/960px-Elisha_OTIS_1854.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Elisha_OTIS_1854.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3567
+    },
+    {
+      "article": "File:New York City (New York, USA), Empire State Building -- 2012 -- 6440.jpg",
+      "credit": "Dietmar Rabich",
+      "description": "Lower Manhattan, New York City, New York, USA",
+      "file": "New York City (New York, USA), Empire State Building -- 2012 -- 6440.jpg",
+      "height": 3445,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:New_York_City_(New_York,_USA),_Empire_State_Building_--_2012_--_6440.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/New_York_City_%28New_York%2C_USA%29%2C_Empire_State_Building_--_2012_--_6440.jpg/960px-New_York_City_%28New_York%2C_USA%29%2C_Empire_State_Building_--_2012_--_6440.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/New_York_City_%28New_York%2C_USA%29%2C_Empire_State_Building_--_2012_--_6440.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 5163
+    }
+  ],
   "eratosthenes-measuring-earth": [
     {
       "article": "File:Illustration showing the coast at Alexandria Wellcome L0051909.jpg",
@@ -3544,6 +3840,80 @@ window.PAGE_IMAGES = {
       "width": 300
     }
   ],
+  "gutenberg-movable-type-and-jikji": [
+    {
+      "article": "File:The Scribe at Work.jpg",
+      "credit": "Jean Le Tavernier",
+      "description": "",
+      "file": "The Scribe at Work.jpg",
+      "height": 2160,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Scribe_at_Work.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/The_Scribe_at_Work.jpg/960px-The_Scribe_at_Work.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c9/The_Scribe_at_Work.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2658
+    },
+    {
+      "article": "File:Jikji movable type (replica), 1377 - Korean Culture Museum, Incheon Airport, Seoul, South Korea - DSC00787.JPG",
+      "credit": "Daderot",
+      "description": "Replica of historic item in the Korean Culture Museum in Incheon Airport, South Korea.",
+      "file": "Jikji movable type (replica), 1377 - Korean Culture Museum, Incheon Airport, Seoul, South Korea - DSC00787.JPG",
+      "height": 3240,
+      "license": "CC0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jikji_movable_type_(replica),_1377_-_Korean_Culture_Museum,_Incheon_Airport,_Seoul,_South_Korea_-_DSC00787.JPG",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Jikji_movable_type_%28replica%29%2C_1377_-_Korean_Culture_Museum%2C_Incheon_Airport%2C_Seoul%2C_South_Korea_-_DSC00787.JPG/960px-Jikji_movable_type_%28replica%29%2C_1377_-_Korean_Culture_Museum%2C_Incheon_Airport%2C_Seoul%2C_South_Korea_-_DSC00787.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/99/Jikji_movable_type_%28replica%29%2C_1377_-_Korean_Culture_Museum%2C_Incheon_Airport%2C_Seoul%2C_South_Korea_-_DSC00787.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 4320
+    },
+    {
+      "article": "File:Metal movable type.jpg",
+      "credit": "Willi Heidelbach",
+      "description": "Letter types in a type case. The plate says \"The quick brown fox jumps over the lazy dog and feels as if he were in the seventh heaven of typography together with Hermann Zapf, the most famous artist ",
+      "file": "Metal movable type.jpg",
+      "height": 1520,
+      "license": "CC BY 2.5",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Metal_movable_type.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Metal_movable_type.jpg/960px-Metal_movable_type.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Metal_movable_type.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2288
+    },
+    {
+      "article": "File:Prensa de Gutenberg. Réplica..png",
+      "credit": "Graferocommons",
+      "description": "Réplica de la Prensa de Gutenberg conservada en el Museo de la Imprenta de El Puig (Valencia-España).",
+      "file": "Prensa de Gutenberg. Réplica..png",
+      "height": 600,
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Prensa_de_Gutenberg._R%C3%A9plica..png",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/3/32/Prensa_de_Gutenberg._R%C3%A9plica..png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/32/Prensa_de_Gutenberg._R%C3%A9plica..png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 450
+    },
+    {
+      "article": "File:Gutenberg Bible, New York Public Library, USA. Pic 01.jpg",
+      "credit": "Joshua Keller",
+      "description": "Gutenberg Bible on display at the New York Public Library",
+      "file": "Gutenberg Bible, New York Public Library, USA. Pic 01.jpg",
+      "height": 2336,
+      "license": "CC BY 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gutenberg_Bible,_New_York_Public_Library,_USA._Pic_01.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Gutenberg_Bible%2C_New_York_Public_Library%2C_USA._Pic_01.jpg/960px-Gutenberg_Bible%2C_New_York_Public_Library%2C_USA._Pic_01.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Gutenberg_Bible%2C_New_York_Public_Library%2C_USA._Pic_01.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3504
+    },
+    {
+      "article": "File:Strahov knihovna Teolog 2.jpg",
+      "credit": "VitVit",
+      "description": "Strahovský klášter",
+      "file": "Strahov knihovna Teolog 2.jpg",
+      "height": 1369,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Strahov_knihovna_Teolog_2.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Strahov_knihovna_Teolog_2.jpg/960px-Strahov_knihovna_Teolog_2.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Strahov_knihovna_Teolog_2.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2048
+    }
+  ],
   "halleys-comet-prediction": [
     {
       "article": "File:Bayeux Tapestry 32-33 comet Halley Harold.jpg",
@@ -3766,6 +4136,80 @@ window.PAGE_IMAGES = {
       "width": 528
     }
   ],
+  "john-harrison-longitude-clocks": [
+    {
+      "article": "File:Willem van de Velde II (1633-1707) - Dismasted Ship in Rough Sea - 1500 - Government Art Collection.jpg",
+      "credit": "Willem van de Velde the Younger",
+      "description": "",
+      "file": "Willem van de Velde II (1633-1707) - Dismasted Ship in Rough Sea - 1500 - Government Art Collection.jpg",
+      "height": 1002,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Willem_van_de_Velde_II_(1633-1707)_-_Dismasted_Ship_in_Rough_Sea_-_1500_-_Government_Art_Collection.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Willem_van_de_Velde_II_%281633-1707%29_-_Dismasted_Ship_in_Rough_Sea_-_1500_-_Government_Art_Collection.jpg/960px-Willem_van_de_Velde_II_%281633-1707%29_-_Dismasted_Ship_in_Rough_Sea_-_1500_-_Government_Art_Collection.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Willem_van_de_Velde_II_%281633-1707%29_-_Dismasted_Ship_in_Rough_Sea_-_1500_-_Government_Art_Collection.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1200
+    },
+    {
+      "article": "File:Francis Danby - Shipwreck - Google Art Project.jpg",
+      "credit": "Francis Danby",
+      "description": "",
+      "file": "Francis Danby - Shipwreck - Google Art Project.jpg",
+      "height": 3921,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Francis_Danby_-_Shipwreck_-_Google_Art_Project.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Francis_Danby_-_Shipwreck_-_Google_Art_Project.jpg/960px-Francis_Danby_-_Shipwreck_-_Google_Art_Project.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Francis_Danby_-_Shipwreck_-_Google_Art_Project.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 5081
+    },
+    {
+      "article": "File:Frodsham chronometer mechanism.jpg",
+      "credit": "User:Ktr101",
+      "description": "Marine Chronometer #2299 made by Charles Frodsham of London, circa 1844 – 1860. It was later modified to include a telegraph break circuit by William Bond and Son of Boston. From the Ladd Observatory ",
+      "file": "Frodsham chronometer mechanism.jpg",
+      "height": 3456,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Frodsham_chronometer_mechanism.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Frodsham_chronometer_mechanism.jpg/960px-Frodsham_chronometer_mechanism.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Frodsham_chronometer_mechanism.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 5184
+    },
+    {
+      "article": "File:John Harrison Uhrmacher.jpg",
+      "credit": "Philippe Joseph Tassaert (1732-1803) After Thomas King († circa 1796date…",
+      "description": "Portrait of John Harrison (1693-1776), English clockmaker",
+      "file": "John Harrison Uhrmacher.jpg",
+      "height": 443,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:John_Harrison_Uhrmacher.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/1/12/John_Harrison_Uhrmacher.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/12/John_Harrison_Uhrmacher.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 355
+    },
+    {
+      "article": "File:Harrison H4 chronometer.jpg",
+      "credit": "Colonel Warden at en.wikipedia",
+      "description": "Harrison's chronometer on display at National Maritime Museum in Greenwich",
+      "file": "Harrison H4 chronometer.jpg",
+      "height": 1390,
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Harrison_H4_chronometer.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Harrison_H4_chronometer.jpg/960px-Harrison_H4_chronometer.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Harrison_H4_chronometer.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1102
+    },
+    {
+      "article": "File:Francis Holman - The Galley Frigate Jamaica off Dover.jpg",
+      "credit": "Francis Holman",
+      "description": "The Galley Frigate Jamaica off Dover. Signed and dated 1780 Provenance: Anonymous sale, Christie's, 23 March 1979 (52) Sale, Lyon & Turnbull. Auction 18-19 May 2022, Lot 176 August Paul Mellon Centre ",
+      "file": "Francis Holman - The Galley Frigate Jamaica off Dover.jpg",
+      "height": 969,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Francis_Holman_-_The_Galley_Frigate_Jamaica_off_Dover.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Francis_Holman_-_The_Galley_Frigate_Jamaica_off_Dover.jpg/960px-Francis_Holman_-_The_Galley_Frigate_Jamaica_off_Dover.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/08/Francis_Holman_-_The_Galley_Frigate_Jamaica_off_Dover.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2048
+    }
+  ],
   "leeuwenhoek-microorganisms": [
     {
       "article": "File:Réplica del microscopio de Leeuwenhoek.jpg",
@@ -3838,6 +4282,80 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Diatoms_through_the_microscope.jpg/960px-Diatoms_through_the_microscope.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "url": "https://upload.wikimedia.org/wikipedia/commons/3/31/Diatoms_through_the_microscope.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 1796
+    }
+  ],
+  "light-bulb-and-war-of-the-currents": [
+    {
+      "article": "File:Oil lamp 3.jpg",
+      "credit": "SarKaLay စာကလေး",
+      "description": "Oil lamp တန်ဆောင်မုန်းလပြည့် ၊ တန်ဆောင်တိုင်ည ဆီမီးထွန်းညှိ ပူဇော်",
+      "file": "Oil lamp 3.jpg",
+      "height": 2992,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Oil_lamp_3.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Oil_lamp_3.jpg/960px-Oil_lamp_3.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Oil_lamp_3.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 4000
+    },
+    {
+      "article": "File:Demonstration light bulb, stated to be the first light bulb ever lit in public, 1879, from Henry Ford collections - Museum of Science and Industry (Chicago) - DSC06446.JPG",
+      "credit": "Daderot",
+      "description": "Exhibit in the Museum of Science and Industry, Chicago, Illinois, USA. Photography was permitted in the museum without restriction.",
+      "file": "Demonstration light bulb, stated to be the first light bulb ever lit in public, 1879, from Henry Ford collections - Museum of Science and Industry (Chicago) - DSC06446.JPG",
+      "height": 5472,
+      "license": "CC0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Demonstration_light_bulb,_stated_to_be_the_first_light_bulb_ever_lit_in_public,_1879,_from_Henry_Ford_collections_-_Museum_of_Science_and_Industry_(Chicago)_-_DSC06446.JPG",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Demonstration_light_bulb%2C_stated_to_be_the_first_light_bulb_ever_lit_in_public%2C_1879%2C_from_Henry_Ford_collections_-_Museum_of_Science_and_Industry_%28Chicago%29_-_DSC06446.JPG/960px-thumbnail.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Demonstration_light_bulb%2C_stated_to_be_the_first_light_bulb_ever_lit_in_public%2C_1879%2C_from_Henry_Ford_collections_-_Museum_of_Science_and_Industry_%28Chicago%29_-_DSC06446.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3648
+    },
+    {
+      "article": "File:Incandescent Lamp Filament.jpg",
+      "credit": "Gauravggs",
+      "description": "Glowing filament of incandescent lamp.",
+      "file": "Incandescent Lamp Filament.jpg",
+      "height": 4096,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Incandescent_Lamp_Filament.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Incandescent_Lamp_Filament.jpg/960px-Incandescent_Lamp_Filament.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Incandescent_Lamp_Filament.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3072
+    },
+    {
+      "article": "File:PearlStreetStation.jpg",
+      "credit": "Earl Morter",
+      "description": "A sketch of the Pearl Street Station",
+      "file": "PearlStreetStation.jpg",
+      "height": 919,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:PearlStreetStation.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/5/58/PearlStreetStation.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/58/PearlStreetStation.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 600
+    },
+    {
+      "article": "File:Electrical building, World's Columbian Exposition, Chicago, 1892.jpg",
+      "credit": "Charles S. Graham (1852–1911). Printed by Winters Art Litho. Co.",
+      "description": "Electrical building — World Columbian Exposition, Chicago, Illinois",
+      "file": "Electrical building, World's Columbian Exposition, Chicago, 1892.jpg",
+      "height": 5157,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Electrical_building,_World%27s_Columbian_Exposition,_Chicago,_1892.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Electrical_building%2C_World%27s_Columbian_Exposition%2C_Chicago%2C_1892.jpg/960px-Electrical_building%2C_World%27s_Columbian_Exposition%2C_Chicago%2C_1892.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Electrical_building%2C_World%27s_Columbian_Exposition%2C_Chicago%2C_1892.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 8299
+    },
+    {
+      "article": "File:City Lights of the United States 2012.jpg",
+      "credit": "NASA Earth Observatory",
+      "description": "NASA image acquired April 18 - October 23, 2012 This image of the United States of America at night is a composite assembled from data acquired by the Suomi NPP satellite in April and October 2012. Th",
+      "file": "City Lights of the United States 2012.jpg",
+      "height": 4430,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:City_Lights_of_the_United_States_2012.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/City_Lights_of_the_United_States_2012.jpg/960px-City_Lights_of_the_United_States_2012.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/18/City_Lights_of_the_United_States_2012.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 6646
     }
   ],
   "london-cholera-1854": [
@@ -4060,6 +4578,80 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Magdeburg_hemispheres_small.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
       "url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Magdeburg_hemispheres_small.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 245
+    }
+  ],
+  "marconi-radio-and-titanic": [
+    {
+      "article": "File:Adelaide-Darwin Telegraph Line.jpg",
+      "credit": "Mart Moppel",
+      "description": "Telegraph poles near the Tennant Creek Telegraph Station",
+      "file": "Adelaide-Darwin Telegraph Line.jpg",
+      "height": 1280,
+      "license": "CC BY-SA 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Adelaide-Darwin_Telegraph_Line.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Adelaide-Darwin_Telegraph_Line.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Adelaide-Darwin_Telegraph_Line.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 853
+    },
+    {
+      "article": "File:Marconi spark transmitter on SS Minnetonka 1902.jpg",
+      "credit": "H. C. Marillier",
+      "description": "Photo of standard Marconi shipboard spark wireless transmitter in the radio room of the S.S. Minnetonka in 1902. Operating from batteries, it transmitted with a power of 100-200 watts on a frequency o",
+      "file": "Marconi spark transmitter on SS Minnetonka 1902.jpg",
+      "height": 591,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Marconi_spark_transmitter_on_SS_Minnetonka_1902.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/4/49/Marconi_spark_transmitter_on_SS_Minnetonka_1902.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/49/Marconi_spark_transmitter_on_SS_Minnetonka_1902.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 627
+    },
+    {
+      "article": "File:Marconi at newfoundland.jpg",
+      "credit": "James M. Vey",
+      "description": "Photograph of Guglielmo Marconi and associates raising the receiving antenna by kite at St. John's, Newfoundland in December, 1901 in preparation for his historic first transatlantic radio transmissio",
+      "file": "Marconi at newfoundland.jpg",
+      "height": 691,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Marconi_at_newfoundland.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Marconi_at_newfoundland.jpg/960px-Marconi_at_newfoundland.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/27/Marconi_at_newfoundland.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1280
+    },
+    {
+      "article": "File:Drawing of Marconi Poldhu wireless station 1901.png",
+      "credit": "Jonathan Adolf Wilhelm Zenneck",
+      "description": "Drawing of Guglielmo Marconi's wireless telegraphy transmitting station in Poldhu, Cornwall, erected in 1902 for transatlantic communication with an identical antenna on Cape Cod, Massachusetts. The a",
+      "file": "Drawing of Marconi Poldhu wireless station 1901.png",
+      "height": 623,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Drawing_of_Marconi_Poldhu_wireless_station_1901.png",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Drawing_of_Marconi_Poldhu_wireless_station_1901.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Drawing_of_Marconi_Poldhu_wireless_station_1901.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 771
+    },
+    {
+      "article": "File:Titanic Marconi Wireless Radio Room.jpg",
+      "credit": "Francis Browne",
+      "description": "The only picture of the Marconi radio room onboard the Titanic. Harold Bride is seated at the desk.",
+      "file": "Titanic Marconi Wireless Radio Room.jpg",
+      "height": 956,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Titanic_Marconi_Wireless_Radio_Room.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Titanic_Marconi_Wireless_Radio_Room.jpg/960px-Titanic_Marconi_Wireless_Radio_Room.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/37/Titanic_Marconi_Wireless_Radio_Room.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1280
+    },
+    {
+      "article": "File:RMS Carpathia.jpg",
+      "credit": "Unknown authorUnknown author",
+      "description": "Photo of RMS Carpathia",
+      "file": "RMS Carpathia.jpg",
+      "height": 1768,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:RMS_Carpathia.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/RMS_Carpathia.jpg/960px-RMS_Carpathia.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/96/RMS_Carpathia.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3241
     }
   ],
   "martha-last-passenger-pigeon": [
@@ -4432,6 +5024,154 @@ window.PAGE_IMAGES = {
       "width": 2400
     }
   ],
+  "montgolfier-balloon-flights-1783": [
+    {
+      "article": "File:Model Montgolfier balloon (Le Bourget).jpg",
+      "credit": "Aviator12",
+      "description": "Model of the Montgolfier brothers balloon in the Musée de l'air et de l'espace (Le Bourget, France). 1/6,3 scale. Working model.",
+      "file": "Model Montgolfier balloon (Le Bourget).jpg",
+      "height": 3872,
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Model_Montgolfier_balloon_(Le_Bourget).jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Model_Montgolfier_balloon_%28Le_Bourget%29.jpg/960px-Model_Montgolfier_balloon_%28Le_Bourget%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/92/Model_Montgolfier_balloon_%28Le_Bourget%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2592
+    },
+    {
+      "article": "File:Early flight 02562u (2).jpg",
+      "credit": "Created/published: Paris : Romanet & Cie., imp. edit.,",
+      "description": "N°. 2 – 1re expérience aérostatique à Annonay (1783) First test flight with an aerostat at Annonay · Erster Versuchsflug mit einem Aerostat in Annonay",
+      "file": "Early flight 02562u (2).jpg",
+      "height": 1422,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Early_flight_02562u_(2).jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Early_flight_02562u_%282%29.jpg/960px-Early_flight_02562u_%282%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Early_flight_02562u_%282%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 972
+    },
+    {
+      "article": "File:Experience Aérostatique faite à Versailles le dix-neuf Septembre 1783.png",
+      "credit": "Etat sans marque de graveur ni d'éditeur",
+      "description": "Envol de la première montgolfière habitée par 3 animaux, de la Place d'Armes de Versailles, le 19 septembre 1783. Texte de l'image : \"Experience Aérostatique faite à Versailles le dix-neuf Septembre 1",
+      "file": "Experience Aérostatique faite à Versailles le dix-neuf Septembre 1783.png",
+      "height": 4640,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Experience_A%C3%A9rostatique_faite_%C3%A0_Versailles_le_dix-neuf_Septembre_1783.png",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Experience_A%C3%A9rostatique_faite_%C3%A0_Versailles_le_dix-neuf_Septembre_1783.png/960px-Experience_A%C3%A9rostatique_faite_%C3%A0_Versailles_le_dix-neuf_Septembre_1783.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/55/Experience_A%C3%A9rostatique_faite_%C3%A0_Versailles_le_dix-neuf_Septembre_1783.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2844
+    },
+    {
+      "article": "File:Flock of sheep.jpg",
+      "credit": "Keith Weller",
+      "description": "These particular sheep belong to a research flock at the US Sheep Experiment Station near Dubois, Idaho, USA",
+      "file": "Flock of sheep.jpg",
+      "height": 2700,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flock_of_sheep.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Flock_of_sheep.jpg/960px-Flock_of_sheep.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Flock_of_sheep.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1776
+    },
+    {
+      "article": "File:Early flight 02562u (5).jpg",
+      "credit": "Created/published: Paris : Romanet & Cie., imp. edit.,",
+      "description": "N°. 5 – Premier voyage aérien par Charles et Robert (1783) First aerial voyage by Charles and Robert · Erste Flugreise mit Charles und Robert",
+      "file": "Early flight 02562u (5).jpg",
+      "height": 1422,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Early_flight_02562u_(5).jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Early_flight_02562u_%285%29.jpg/960px-Early_flight_02562u_%285%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Early_flight_02562u_%285%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 972
+    },
+    {
+      "article": "File:International hot air balloon festival in leon guanajuato mexico 2012.jpg",
+      "credit": "Tomascastelazo",
+      "description": "International hot air balloon festival in Leon Guanajuato, Mexico, 2012.",
+      "file": "International hot air balloon festival in leon guanajuato mexico 2012.jpg",
+      "height": 4792,
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:International_hot_air_balloon_festival_in_leon_guanajuato_mexico_2012.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/International_hot_air_balloon_festival_in_leon_guanajuato_mexico_2012.jpg/960px-International_hot_air_balloon_festival_in_leon_guanajuato_mexico_2012.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/International_hot_air_balloon_festival_in_leon_guanajuato_mexico_2012.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3332
+    }
+  ],
+  "muybridge-horse-in-motion-1878": [
+    {
+      "article": "File:Edvard Munch - Galloping Horse - Google Art Project.jpg",
+      "credit": "Edvard Munch",
+      "description": "",
+      "file": "Edvard Munch - Galloping Horse - Google Art Project.jpg",
+      "height": 4501,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Edvard_Munch_-_Galloping_Horse_-_Google_Art_Project.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Edvard_Munch_-_Galloping_Horse_-_Google_Art_Project.jpg/960px-Edvard_Munch_-_Galloping_Horse_-_Google_Art_Project.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Edvard_Munch_-_Galloping_Horse_-_Google_Art_Project.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3661
+    },
+    {
+      "article": "File:Le Derby de 1821 à Epsom - Théodore Géricault - Musée du Louvre Peintures MI 708 - photo 2.jpg",
+      "credit": "Théodore Géricault",
+      "description": "",
+      "file": "Le Derby de 1821 à Epsom - Théodore Géricault - Musée du Louvre Peintures MI 708 - photo 2.jpg",
+      "height": 8124,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Le_Derby_de_1821_%C3%A0_Epsom_-_Th%C3%A9odore_G%C3%A9ricault_-_Mus%C3%A9e_du_Louvre_Peintures_MI_708_-_photo_2.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Le_Derby_de_1821_%C3%A0_Epsom_-_Th%C3%A9odore_G%C3%A9ricault_-_Mus%C3%A9e_du_Louvre_Peintures_MI_708_-_photo_2.jpg/960px-Le_Derby_de_1821_%C3%A0_Epsom_-_Th%C3%A9odore_G%C3%A9ricault_-_Mus%C3%A9e_du_Louvre_Peintures_MI_708_-_photo_2.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/03/Le_Derby_de_1821_%C3%A0_Epsom_-_Th%C3%A9odore_G%C3%A9ricault_-_Mus%C3%A9e_du_Louvre_Peintures_MI_708_-_photo_2.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 11171
+    },
+    {
+      "article": "File:Muybridge – General view of experiment track, background and cameras (1881).png",
+      "credit": "Eadweard Muybridge",
+      "description": "General view of experiment track, background and cameras. Plate F, 1879, from The Attitudes of Animals in Motion, 1881",
+      "file": "Muybridge – General view of experiment track, background and cameras (1881).png",
+      "height": 1045,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Muybridge_%E2%80%93_General_view_of_experiment_track,_background_and_cameras_(1881).png",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Muybridge_%E2%80%93_General_view_of_experiment_track%2C_background_and_cameras_%281881%29.png/960px-Muybridge_%E2%80%93_General_view_of_experiment_track%2C_background_and_cameras_%281881%29.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Muybridge_%E2%80%93_General_view_of_experiment_track%2C_background_and_cameras_%281881%29.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1460
+    },
+    {
+      "article": "File:The Horse in Motion high res.tiff",
+      "credit": "Eadweard Muybridge",
+      "description": "The Horse in Motion by Eadweard Muybridge. Noted photographer, Eadweard Muybridge was hired, in 1872, by Leland Stanford a railroad baron and future university founder, to find out if there was moment",
+      "file": "The Horse in Motion high res.tiff",
+      "height": 3510,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Horse_in_Motion_high_res.tiff",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/The_Horse_in_Motion_high_res.tiff/lossy-page1-960px-The_Horse_in_Motion_high_res.tiff.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/60/The_Horse_in_Motion_high_res.tiff?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 5698
+    },
+    {
+      "article": "File:Muybridge race horse animated.gif",
+      "credit": "Eadweard Muybridge",
+      "description": "Animated sequence of a race horse galloping. Photos taken by Eadweard Muybridge (died 1904), first published in 1887 at Philadelphia (Animal Locomotion).",
+      "file": "Muybridge race horse animated.gif",
+      "height": 200,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Muybridge_race_horse_animated.gif",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Muybridge_race_horse_animated.gif?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Muybridge_race_horse_animated.gif?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 300
+    },
+    {
+      "article": "File:The zoopraxiscope-Horse galloping-Animated.gif",
+      "credit": "The Library of Congress",
+      "description": "Muybridge, Eadweard,, 1830-1904,, artist. The zoopraxiscope--Horse galloping c1893. 1 print : lithograph, color. Notes: Title from item. No. 42. Copyright by Eadweard Muybridge. Images on a disc which",
+      "file": "The zoopraxiscope-Horse galloping-Animated.gif",
+      "height": 969,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_zoopraxiscope-Horse_galloping-Animated.gif",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/The_zoopraxiscope-Horse_galloping-Animated.gif/960px-The_zoopraxiscope-Horse_galloping-Animated.gif?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/06/The_zoopraxiscope-Horse_galloping-Animated.gif?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 969
+    }
+  ],
   "newton-gravity-apple-and-moon": [
     {
       "article": "File:Woolsthorpe Manor - west facade.jpg",
@@ -4578,6 +5318,80 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Balto_%284688256007%29.jpg/960px-Balto_%284688256007%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "url": "https://upload.wikimedia.org/wikipedia/commons/4/40/Balto_%284688256007%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 2190
+    }
+  ],
+  "panama-canal-construction": [
+    {
+      "article": "File:James E. Buttersworth - Clipper Ship at Cape Horn.jpg",
+      "credit": "James E. Buttersworth",
+      "description": "Clipper Ship Feudding before a gale at Cape Horn",
+      "file": "James E. Buttersworth - Clipper Ship at Cape Horn.jpg",
+      "height": 1403,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:James_E._Buttersworth_-_Clipper_Ship_at_Cape_Horn.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/James_E._Buttersworth_-_Clipper_Ship_at_Cape_Horn.jpg/960px-James_E._Buttersworth_-_Clipper_Ship_at_Cape_Horn.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/84/James_E._Buttersworth_-_Clipper_Ship_at_Cape_Horn.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2100
+    },
+    {
+      "article": "File:1914 Panama Canal and Canal Zone map.jpg",
+      "credit": "Syndicate Publishing Company",
+      "description": "1914 Panama Canal and Canal Zone map From book: \"Panama and the canal in picture and prose : a complete story of Panama, as well as the history, purpose and promise of its world-famous canal--the most",
+      "file": "1914 Panama Canal and Canal Zone map.jpg",
+      "height": 1718,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:1914_Panama_Canal_and_Canal_Zone_map.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/1914_Panama_Canal_and_Canal_Zone_map.jpg/960px-1914_Panama_Canal_and_Canal_Zone_map.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/1914_Panama_Canal_and_Canal_Zone_map.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2203
+    },
+    {
+      "article": "File:Aedes aegypti.jpg",
+      "credit": "Muhammad Mahdi Karim",
+      "description": "Aedes aegypti in Dar es Salaam, Tanzania",
+      "file": "Aedes aegypti.jpg",
+      "height": 1200,
+      "license": "GFDL 1.2",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aedes_aegypti.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Aedes_aegypti.jpg/960px-Aedes_aegypti.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Aedes_aegypti.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1800
+    },
+    {
+      "article": "File:227a-Steam Shovel Loading Flat cars.jpg",
+      "credit": "Farnham Bishop",
+      "description": "The name of the illustration is the same as the caption in this book about Panama and it's History (c) 1916.",
+      "file": "227a-Steam Shovel Loading Flat cars.jpg",
+      "height": 861,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:227a-Steam_Shovel_Loading_Flat_cars.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/227a-Steam_Shovel_Loading_Flat_cars.jpg/960px-227a-Steam_Shovel_Loading_Flat_cars.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/227a-Steam_Shovel_Loading_Flat_cars.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1221
+    },
+    {
+      "article": "File:Panama Canal Gatun Locks opening.jpg",
+      "credit": "User:Stan Shebs",
+      "description": "Panama Canal's Gatun Locks gates opening. The ship in the foreground is the Holland-America cruise ship MS Ryndam.",
+      "file": "Panama Canal Gatun Locks opening.jpg",
+      "height": 1361,
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Panama_Canal_Gatun_Locks_opening.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Panama_Canal_Gatun_Locks_opening.jpg/960px-Panama_Canal_Gatun_Locks_opening.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/71/Panama_Canal_Gatun_Locks_opening.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1000
+    },
+    {
+      "article": "File:Opening of the Panama Canal SS Ancon approaching Gamboa Looking north Aug 15, 1914 - DPLA - 0c0baedc6b427a89406d5779c16b4205.jpg",
+      "credit": "Panama Canal Company. 7/1/1951-10/1/1979",
+      "description": "",
+      "file": "Opening of the Panama Canal SS Ancon approaching Gamboa Looking north Aug 15, 1914 - DPLA - 0c0baedc6b427a89406d5779c16b4205.jpg",
+      "height": 1240,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Opening_of_the_Panama_Canal_SS_Ancon_approaching_Gamboa_Looking_north_Aug_15,_1914_-_DPLA_-_0c0baedc6b427a89406d5779c16b4205.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Opening_of_the_Panama_Canal_SS_Ancon_approaching_Gamboa_Looking_north_Aug_15%2C_1914_-_DPLA_-_0c0baedc6b427a89406d5779c16b4205.jpg/960px-Opening_of_the_Panama_Canal_SS_Ancon_approaching_Gamboa_Looking_north_Aug_15%2C_1914_-_DPLA_-_0c0baedc6b427a89406d5779c16b4205.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Opening_of_the_Panama_Canal_SS_Ancon_approaching_Gamboa_Looking_north_Aug_15%2C_1914_-_DPLA_-_0c0baedc6b427a89406d5779c16b4205.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1524
     }
   ],
   "pasteur-rabies-joseph-meister-1885": [
@@ -5456,6 +6270,80 @@ window.PAGE_IMAGES = {
       "width": 4821
     }
   ],
+  "steam-engine-watt-and-rainhill-trials": [
+    {
+      "article": "File:Pumping engine house at Florence United Mine - geograph.org.uk - 2396445.jpg",
+      "credit": "Rod Allday",
+      "description": "Pumping engine house at Florence United Mine",
+      "file": "Pumping engine house at Florence United Mine - geograph.org.uk - 2396445.jpg",
+      "height": 640,
+      "license": "CC BY-SA 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pumping_engine_house_at_Florence_United_Mine_-_geograph.org.uk_-_2396445.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Pumping_engine_house_at_Florence_United_Mine_-_geograph.org.uk_-_2396445.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Pumping_engine_house_at_Florence_United_Mine_-_geograph.org.uk_-_2396445.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 427
+    },
+    {
+      "article": "File:Maquina vapor Watt ETSIIM.jpg",
+      "credit": "Nicolás Pérez",
+      "description": "A beam engine of the Watt type, built by D. Napier & Son (London) in 1832. It drove the coining presses of the Royal Spanish Mint from 1861 to 1891. In 1914 it was donated to the Higher Technical Scho",
+      "file": "Maquina vapor Watt ETSIIM.jpg",
+      "height": 760,
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Maquina_vapor_Watt_ETSIIM.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Maquina_vapor_Watt_ETSIIM.jpg/960px-Maquina_vapor_Watt_ETSIIM.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Maquina_vapor_Watt_ETSIIM.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1024
+    },
+    {
+      "article": "File:Locomotion No. 1 New Bridge.jpg",
+      "credit": "Kabelleger",
+      "description": "1975 replica of Locomotion No. 1 owned by the National Railway Museum running between New Bridge and Pickering on the North Yorkshire Moors Railway, UK.",
+      "file": "Locomotion No. 1 New Bridge.jpg",
+      "height": 3401,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Locomotion_No._1_New_Bridge.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Locomotion_No._1_New_Bridge.jpg/960px-Locomotion_No._1_New_Bridge.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Locomotion_No._1_New_Bridge.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 5510
+    },
+    {
+      "article": "File:Rainhill Trials in the Illustrated London News.jpg",
+      "credit": "Unknown authorUnknown author",
+      "description": "Rainhill Trials from the Illustrated London News. In the foreground is Rocket and in the background are Sans Pareil (right) and Novelty.",
+      "file": "Rainhill Trials in the Illustrated London News.jpg",
+      "height": 520,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rainhill_Trials_in_the_Illustrated_London_News.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/7/79/Rainhill_Trials_in_the_Illustrated_London_News.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/79/Rainhill_Trials_in_the_Illustrated_London_News.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 960
+    },
+    {
+      "article": "File:Rocket (locomotive) close up of the boiler lagging.jpg",
+      "credit": "Tony Hisgett from Birmingham, UK",
+      "description": "Close up of the boiler covered with wooden staves (lagging), on the steam locomotive, Rocket. This is from a replica of Stephenson's 1829 Rocket.",
+      "file": "Rocket (locomotive) close up of the boiler lagging.jpg",
+      "height": 948,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rocket_(locomotive)_close_up_of_the_boiler_lagging.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Rocket_%28locomotive%29_close_up_of_the_boiler_lagging.jpg/960px-Rocket_%28locomotive%29_close_up_of_the_boiler_lagging.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Rocket_%28locomotive%29_close_up_of_the_boiler_lagging.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1565
+    },
+    {
+      "article": "File:Opening Liverpool and Manchester Railway.jpg",
+      "credit": "A.B. Clayton",
+      "description": "",
+      "file": "Opening Liverpool and Manchester Railway.jpg",
+      "height": 599,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Opening_Liverpool_and_Manchester_Railway.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Opening_Liverpool_and_Manchester_Railway.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Opening_Liverpool_and_Manchester_Railway.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 741
+    }
+  ],
   "svalbard-global-seed-vault": [
     {
       "article": "File:Seed variety.jpg",
@@ -5604,6 +6492,80 @@ window.PAGE_IMAGES = {
       "width": 6240
     }
   ],
+  "the-telephone-sound-to-wire-1876": [
+    {
+      "article": "File:Morse Telegraph 1837 cropped.jpg",
+      "credit": "Zubro",
+      "description": "Morse telegraph 1837",
+      "file": "Morse Telegraph 1837 cropped.jpg",
+      "height": 693,
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Morse_Telegraph_1837_cropped.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Morse_Telegraph_1837_cropped.jpg/960px-Morse_Telegraph_1837_cropped.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Morse_Telegraph_1837_cropped.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1183
+    },
+    {
+      "article": "File:First Bell telephone 1875.png",
+      "credit": "Unknown authorUnknown author",
+      "description": "A model of the first telephone transmitter/receiver (microphone/speaker) invented by US scientist Alexander Graham Bell in 1875. It is now known as the \"Gallows\" instrument due to its shape. It was th",
+      "file": "First Bell telephone 1875.png",
+      "height": 348,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:First_Bell_telephone_1875.png",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9b/First_Bell_telephone_1875.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/First_Bell_telephone_1875.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 453
+    },
+    {
+      "article": "File:TimbroOnde.png",
+      "credit": "Mattruffoni",
+      "description": "Waves differente sound timbre",
+      "file": "TimbroOnde.png",
+      "height": 481,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:TimbroOnde.png",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/TimbroOnde.png/960px-TimbroOnde.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/61/TimbroOnde.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 979
+    },
+    {
+      "article": "File:Bell liquid telephone transmitter 1876.png",
+      "credit": "Floyd L. Darrow",
+      "description": "Liquid telephone transmitter (microphone) invented by US scientist Alexander Graham Bell around 1876. One of the earliest experimental microphones, Bell wired it to a battery and a crude earphone devi",
+      "file": "Bell liquid telephone transmitter 1876.png",
+      "height": 1290,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bell_liquid_telephone_transmitter_1876.png",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/0/02/Bell_liquid_telephone_transmitter_1876.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/02/Bell_liquid_telephone_transmitter_1876.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 843
+    },
+    {
+      "article": "File:Alexander-graham-bell-telephone-notebook.jpg",
+      "credit": "Alexander Graham Bell",
+      "description": "Page from Alexander Graham Bell's notebook.",
+      "file": "Alexander-graham-bell-telephone-notebook.jpg",
+      "height": 497,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Alexander-graham-bell-telephone-notebook.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Alexander-graham-bell-telephone-notebook.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Alexander-graham-bell-telephone-notebook.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 819
+    },
+    {
+      "article": "File:Telephone operators at Weiss Collection.jpg",
+      "credit": "Donated by Anamosa Library and Learning Center",
+      "description": "This photo was taken in 1915 in Anamosa, Iowa. It depicts phone operators at Weiss Collection using a switchboard.",
+      "file": "Telephone operators at Weiss Collection.jpg",
+      "height": 1000,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Telephone_operators_at_Weiss_Collection.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Telephone_operators_at_Weiss_Collection.jpg/960px-Telephone_operators_at_Weiss_Collection.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/16/Telephone_operators_at_Weiss_Collection.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1552
+    }
+  ],
   "tiktaalik-discovery-2004": [
     {
       "article": "File:Ichthyostega BW (flipped).jpg",
@@ -5678,6 +6640,80 @@ window.PAGE_IMAGES = {
       "width": 2576
     }
   ],
+  "transatlantic-telegraph-cable-1858-1866": [
+    {
+      "article": "File:Packet Ship \"Hibernia\" Nyhs 1936 662.jpeg",
+      "credit": "Samuel Ward Stanton",
+      "description": "",
+      "file": "Packet Ship \"Hibernia\" Nyhs 1936 662.jpeg",
+      "height": 506,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Packet_Ship_%22Hibernia%22_Nyhs_1936_662.jpeg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Packet_Ship_%22Hibernia%22_Nyhs_1936_662.jpeg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Packet_Ship_%22Hibernia%22_Nyhs_1936_662.jpeg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 750
+    },
+    {
+      "article": "File:Atlantic cable Map.jpg",
+      "credit": "Unknown authorUnknown author",
+      "description": "Map of the 1858 Atlantic Cable route (from http://atlantic-cable.com/Maps/index.htm).",
+      "file": "Atlantic cable Map.jpg",
+      "height": 600,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Atlantic_cable_Map.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Atlantic_cable_Map.jpg/960px-Atlantic_cable_Map.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Atlantic_cable_Map.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1493
+    },
+    {
+      "article": "File:HMS Agamemnon during cable laying operations on 21 June 1858, by Henry Clifford JCW.jpg",
+      "credit": "Henry Clifford",
+      "description": "HMS Agamemnon on 21 June 1858, by Henry Clifford Agamemnon heeled over to 45 degrees in either direction during the storm on 21 June 1858. The Illustrated London News Supplement printed woodcuts, usin",
+      "file": "HMS Agamemnon during cable laying operations on 21 June 1858, by Henry Clifford JCW.jpg",
+      "height": 728,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:HMS_Agamemnon_during_cable_laying_operations_on_21_June_1858,_by_Henry_Clifford_JCW.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/HMS_Agamemnon_during_cable_laying_operations_on_21_June_1858%2C_by_Henry_Clifford_JCW.jpg/960px-HMS_Agamemnon_during_cable_laying_operations_on_21_June_1858%2C_by_Henry_Clifford_JCW.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/95/HMS_Agamemnon_during_cable_laying_operations_on_21_June_1858%2C_by_Henry_Clifford_JCW.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1100
+    },
+    {
+      "article": "File:The steamship Great Eastern laying the first successful Atlantic cable RMG BHC3380.tiff",
+      "credit": "Henry Clifford",
+      "description": "The steamship Great Eastern laying the first successful Atlantic cable The 'Great Eastern', or Leviathan, launched in 1858, was much larger than any previous ship and was not equalled in size for anot",
+      "file": "The steamship Great Eastern laying the first successful Atlantic cable RMG BHC3380.tiff",
+      "height": 3597,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_steamship_Great_Eastern_laying_the_first_successful_Atlantic_cable_RMG_BHC3380.tiff",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/The_steamship_Great_Eastern_laying_the_first_successful_Atlantic_cable_RMG_BHC3380.tiff/lossy-page1-960px-The_steamship_Great_Eastern_laying_the_first_successful_Atlantic_cable_RMG_BHC3380.tiff.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e4/The_steamship_Great_Eastern_laying_the_first_successful_Atlantic_cable_RMG_BHC3380.tiff?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 5011
+    },
+    {
+      "article": "File:Heart's Content Cable Station.JPG",
+      "credit": "Robthepiper",
+      "description": "Heart's Content Cable Station, Heart's Content, Newfoundland and Labrador",
+      "file": "Heart's Content Cable Station.JPG",
+      "height": 3000,
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Heart%27s_Content_Cable_Station.JPG",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Heart%27s_Content_Cable_Station.JPG/960px-Heart%27s_Content_Cable_Station.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/19/Heart%27s_Content_Cable_Station.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 4000
+    },
+    {
+      "article": "File:African undersea cables.png",
+      "credit": "Steve Song",
+      "description": "African Undersea Cables in 2024",
+      "file": "African undersea cables.png",
+      "height": 2331,
+      "license": "CC BY 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:African_undersea_cables.png",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/African_undersea_cables.png/960px-African_undersea_cables.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/28/African_undersea_cables.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2465
+    }
+  ],
   "wolves-return-to-yellowstone-1995": [
     {
       "article": "File:Hayden Valley Yellowstone River 01.jpg",
@@ -5750,6 +6786,80 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Beaver%2C_Yellowstone_River_%2832977426504%29.jpg/960px-Beaver%2C_Yellowstone_River_%2832977426504%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "url": "https://upload.wikimedia.org/wikipedia/commons/9/93/Beaver%2C_Yellowstone_River_%2832977426504%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 5386
+    }
+  ],
+  "wright-brothers-first-powered-flights-1903": [
+    {
+      "article": "File:Wright Brothers Bicycle Shop - GPN-2003-00068.jpg",
+      "credit": "Unknown authorUnknown author",
+      "description": "After a brief stint in the printing business, Orville and Wilbur Wright decided to open a bicycle shop together. After initially only selling and repairing bicycles in Dayton, Ohio, the Wright brother",
+      "file": "Wright Brothers Bicycle Shop - GPN-2003-00068.jpg",
+      "height": 2501,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wright_Brothers_Bicycle_Shop_-_GPN-2003-00068.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Wright_Brothers_Bicycle_Shop_-_GPN-2003-00068.jpg/960px-Wright_Brothers_Bicycle_Shop_-_GPN-2003-00068.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Wright_Brothers_Bicycle_Shop_-_GPN-2003-00068.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3000
+    },
+    {
+      "article": "File:Seagull flying (4).jpg",
+      "credit": "Arnold Paul",
+      "description": "Flying Herring Gull (Larus argentatus) on the baltic sea (4)",
+      "file": "Seagull flying (4).jpg",
+      "height": 2448,
+      "license": "CC BY-SA 2.5",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Seagull_flying_(4).jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Seagull_flying_%284%29.jpg/960px-Seagull_flying_%284%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/69/Seagull_flying_%284%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3264
+    },
+    {
+      "article": "File:1902 Wright Brothers' Glider Tests - GPN-2002-000125.jpg",
+      "credit": "Unknown authorUnknown author",
+      "description": "Historic photo of the Wright brothers' third test glider being launched at Kill Devil Hills, North Carolina, on October 10, 1902. Wilbur Wright is at the controls, Orville Wright is at left, and Dan T",
+      "file": "1902 Wright Brothers' Glider Tests - GPN-2002-000125.jpg",
+      "height": 1670,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:1902_Wright_Brothers%27_Glider_Tests_-_GPN-2002-000125.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/1902_Wright_Brothers%27_Glider_Tests_-_GPN-2002-000125.jpg/960px-1902_Wright_Brothers%27_Glider_Tests_-_GPN-2002-000125.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b4/1902_Wright_Brothers%27_Glider_Tests_-_GPN-2002-000125.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2396
+    },
+    {
+      "article": "File:Wright Brothers Wind Tunnel Replica.jpg",
+      "credit": "MLWatts",
+      "description": "Replica of the wind tunnel employed by Wilbur and Orville Wright between October 1901 and 1903 to test model wing surfaces. Deutsches Museum, Munich.",
+      "file": "Wright Brothers Wind Tunnel Replica.jpg",
+      "height": 2340,
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wright_Brothers_Wind_Tunnel_Replica.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Wright_Brothers_Wind_Tunnel_Replica.jpg/960px-Wright_Brothers_Wind_Tunnel_Replica.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Wright_Brothers_Wind_Tunnel_Replica.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3804
+    },
+    {
+      "article": "File:First flight3.jpg",
+      "credit": "John T. Daniels",
+      "description": "First successful flight of the Wright Flyer, by the Wright brothers. The machine traveled 120 ft (36.6 m) in 12 seconds at 10:35 a.m. at Kitty Hawk, North Carolina. Orville Wright was at the controls ",
+      "file": "First flight3.jpg",
+      "height": 4280,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:First_flight3.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/First_flight3.jpg/960px-First_flight3.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/First_flight3.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 6603
+    },
+    {
+      "article": "File:Sky from United airliner (Orlando - NYC) May 2023.JPG",
+      "credit": "Benoît Prieur",
+      "description": "Sky from United airliner (Orlando - NYC) May 2023.",
+      "file": "Sky from United airliner (Orlando - NYC) May 2023.JPG",
+      "height": 3024,
+      "license": "CC0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sky_from_United_airliner_(Orlando_-_NYC)_May_2023.JPG",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Sky_from_United_airliner_%28Orlando_-_NYC%29_May_2023.JPG/960px-Sky_from_United_airliner_%28Orlando_-_NYC%29_May_2023.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/55/Sky_from_United_airliner_%28Orlando_-_NYC%29_May_2023.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 4032
     }
   ]
 };
