@@ -7,6 +7,7 @@
   var chapters = window.CHAPTERS || [];
   var storyPictures = window.STORY_IMAGES || {};
   var pagePictures = window.PAGE_IMAGES || {};
+  var covers = window.COVERS || { chapters: {}, stories: {} };
   var app = document.getElementById('app');
 
   var byId = {};
@@ -44,8 +45,13 @@
 
   // ---------- Pictures for tiles ----------
   function storyPicture(s) { return (s.images && s.images[0]) || storyPictures[s.id] || null; }
-  function coverPicture(s) { return (pagePictures[s.id] || [])[0] || storyPicture(s); }
+  function pagePicture(id, page) { return (pagePictures[id] || [])[page - 1] || null; }
+  function coverPicture(s) {
+    return pagePicture(s.id, covers.stories[s.id] || 1) || pagePicture(s.id, 1) || storyPicture(s);
+  }
   function chapterCover(c) {
+    var pick = covers.chapters[c.name];
+    if (pick && pagePicture(pick[0], pick[1])) return pagePicture(pick[0], pick[1]);
     for (var i = 0; i < c.stories.length; i++) { var p = coverPicture(c.stories[i]); if (p) return p; }
     return null;
   }
@@ -128,7 +134,10 @@
         '<section class="kid-book" aria-label="Story pages">' +
           '<div class="kid-controls">' +
             '<button type="button" class="kid-turn" id="kidPrev" aria-label="Previous page">‹</button>' +
-            '<span class="kid-count" id="kidCount"></span>' +
+            '<span class="kid-dots" id="kidDots" aria-hidden="true">' +
+              kids.map(function () { return '<span class="kid-dot"></span>'; }).join('') +
+              '<span class="kid-dot kid-dot-end" title="Next story"></span>' +
+            '</span>' +
             '<button type="button" class="kid-turn" id="kidNext" aria-label="Next page">›</button>' +
           '</div>' +
           '<div class="kid-pages" id="kidPages">' +
@@ -187,7 +196,7 @@
     var pages = pagesEl.querySelectorAll('.kid-page');
     var prev = document.getElementById('kidPrev');
     var next = document.getElementById('kidNext');
-    var counter = document.getElementById('kidCount');
+    var dots = document.getElementById('kidDots').children;
     var current = 0;
 
     var last = pages.length - 1; // the "next story" page after the story's own pages
@@ -195,9 +204,12 @@
     function go(i) {
       current = Math.max(0, Math.min(last, i));
       for (var n = 0; n < pages.length; n++) pages[n].hidden = n !== current;
-      counter.textContent = current < count ? (current + 1) + ' / ' + count : 'The end';
+      for (var d = 0; d < dots.length; d++) dots[d].classList.toggle('on', d === current);
       prev.disabled = current === 0;
       next.disabled = current === last;
+      // On the story's last page, the forward button invites you on to the next story.
+      next.classList.toggle('to-next-story', current === count - 1);
+      next.setAttribute('aria-label', current === count - 1 ? 'Next story' : 'Next page');
     }
 
     prev.addEventListener('click', function () { go(current - 1); });
