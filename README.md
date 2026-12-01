@@ -29,7 +29,7 @@ Pictures come from Wikipedia and Wikimedia Commons, under free licences, with cr
 
 ## Status
 
-The book is being rewritten one chapter at a time into the two-part format. Medicine, Stars and Planets, Planet Earth, Physics and Chemistry, and Living Things are done. The other chapters still have only the grown-up version for now.
+The book is being rewritten one chapter at a time into the two-part format. Medicine, Stars and Planets, Planet Earth, Physics and Chemistry, Living Things, and Inventions are done. The other chapters still have only the grown-up version for now.
 
 ## For the curious
 

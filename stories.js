@@ -2786,10 +2786,21 @@ window.STORIES = [
     "chapter": "Inventions",
     "year": 1450,
     "when": "About 1450",
-    "kids": [],
+    "kids": [
+      "Long ago, every book was copied by hand, one letter at a time.",
+      "In China and Korea, people made little letters they could use again and again.",
+      "In Germany, Johannes Gutenberg made thousands of metal letters.",
+      "He lined them up, inked them, and pressed them onto paper.",
+      "Now the same page could be printed again and again!",
+      "Books became cheaper, and many more people learned to read."
+    ],
     "story": [
-      "Long before Johannes Gutenberg's press in Mainz around 1450, craftspeople in East Asia had already invented movable type—from Bi Sheng's clay type in 11th-century China to metal movable type in Korea, where the surviving volume of Jikji was printed in 1377.",
-      "Gutenberg brought together durable metal alloy type, a hand mold that cast uniform letters quickly, thick ink, and an adapted screw press to print books in Europe—starting with Bibles and helping ideas spread much faster and cheaper than hand-copied manuscripts."
+      "Six hundred years ago in Europe, every book was written by hand. Scribes, often monks, copied each page letter by letter with a pen. Copying a whole Bible could take a scribe more than a year, so books were rare and very expensive. Most people never owned one.",
+      "People in East Asia had already found a faster way. Around 1040, a Chinese craftsman named Bi Sheng made separate little letters, or characters, out of baked clay. He could arrange them to print a page, then take them apart and use them again. This is called movable type. In Korea, printers later made movable type out of metal. The oldest book printed that way that still survives, called Jikji, was printed in Korea in 1377.",
+      "In the 1440s, in the German city of Mainz, a goldsmith named Johannes Gutenberg worked on the same idea in his own way. European writing uses only a couple of dozen letters, which makes movable type especially useful. Gutenberg invented a small hand mold that could quickly cast thousands of identical metal letters. He mixed a sticky, oily ink that clung to metal, and he adapted a screw press, like the ones used to squeeze grapes for wine, to press paper evenly onto the inked letters.",
+      "Workers lined up the letters backwards in a frame, word by word, to make a page. They inked it, laid on a sheet of paper, and pulled the press. Then they could print the same page again and again, hundreds of times.",
+      "Around 1455, Gutenberg’s workshop finished printing about 180 copies of the Bible, with two columns of beautiful black letters on each page. It had taken years and cost so much money that Gutenberg lost his workshop to the man who had lent it to him. But the idea spread quickly.",
+      "Within fifty years there were printing shops in more than two hundred European cities, and millions of books had been printed. Books became cheaper, more people learned to read, and new ideas, maps and discoveries could spread across a whole continent in months instead of centuries."
     ],
     "connectsTo": [
       "shakespeare-globe-and-first-folio-1623",
@@ -2809,6 +2820,26 @@ window.STORIES = [
     ],
     "imageArticles": [
       "Gutenberg Bible"
+    ],
+    "kidPictures": [
+      [
+        "File:The Scribe at Work.jpg"
+      ],
+      [
+        "File:Jikji movable type (replica), 1377 - Korean Culture Museum, Incheon Airport, Seoul, South Korea - DSC00787.JPG"
+      ],
+      [
+        "File:Metal movable type.jpg"
+      ],
+      [
+        "File:Prensa de Gutenberg. Réplica..png"
+      ],
+      [
+        "File:Gutenberg Bible, New York Public Library, USA. Pic 01.jpg"
+      ],
+      [
+        "File:Strahov knihovna Teolog 2.jpg"
+      ]
     ]
   },
   {
@@ -2817,10 +2848,21 @@ window.STORIES = [
     "chapter": "Inventions",
     "year": 1761,
     "when": "1761",
-    "kids": [],
+    "kids": [
+      "Long ago, sailors at sea often didn’t know exactly where they were.",
+      "Ships got lost, or crashed onto rocks.",
+      "A very good clock could help them find their way.",
+      "A carpenter named John Harrison spent forty years building clocks for ships.",
+      "His best one looked like a giant pocket watch.",
+      "On a long voyage, it was off by just a few seconds!"
+    ],
     "story": [
-      "Sailors crossing open ocean could tell how far north or south they were by measuring the height of the Sun or North Star, but figuring out east-west position—longitude—was much harder without an accurate clock.",
-      "If you know it's noon right over your ship and your clock says it's 3:00 PM in London, you're three hours (45 degrees) west of London—but swinging ships, salt air, and temperature shifts ruined ordinary clocks. Carpenter and clockmaker John Harrison spent decades building marine timekeepers, culminating in his pocket-watch-sized H4 that kept remarkably steady time across ocean voyages."
+      "Three hundred years ago, sailors on the open ocean could work out how far north or south they were by measuring how high the Sun rose at noon. But they had no good way to tell how far east or west they were. That distance is called longitude. Ships got lost, ran out of food and water, or crashed onto rocks they thought were far away. In 1707 several British warships wrecked on rocks off the coast of England because they didn’t know where they were.",
+      "There was a clever answer, if only you had a very good clock. The Earth turns all the way around once a day. So if it is noon where your ship is, but a clock that keeps your home port’s time says three o’clock, you know you are a quarter of the way around the world from home. But the clocks of the time used swinging pendulums, which went wrong on a rocking ship, and heat, cold and damp sea air made them run fast or slow.",
+      "In 1714 the British government offered a huge prize, enough to make someone rich for life, to anyone who could solve the problem. Many people thought the answer would come from astronomers watching the Moon and stars. But a carpenter named John Harrison, who had taught himself to make clocks out of wood, decided to build a clock that could keep perfect time at sea.",
+      "He spent more than forty years on it. His first sea clock, finished in 1735, was big and heavy, full of brass springs and balances that worked even when the ship rolled. He built a second, and a third. Then he had a new idea: a smaller, faster-ticking watch. His fourth timekeeper, called H4, looked like a big pocket watch, about the size of a saucer.",
+      "In 1761 his son William took H4 on a voyage from England to Jamaica. After more than two months at sea, it was off by only about five seconds. It worked! But the officials in charge of the prize kept asking for more tests and more proof. It wasn’t until John Harrison was eighty, with help from King George III himself, that he finally received most of the money.",
+      "Soon, copies of his watch, called marine chronometers, were going on ships all over the world. Captain James Cook took one on his voyage to the Pacific and called it his trusty friend. For almost two hundred years, until radio and satellites, sailors found their way across the oceans with clocks like Harrison’s."
     ],
     "connectsTo": [
       "captain-cook-transit-of-venus-and-tupaia",
@@ -2839,6 +2881,26 @@ window.STORIES = [
     ],
     "imageArticles": [
       "John Harrison"
+    ],
+    "kidPictures": [
+      [
+        "File:Willem van de Velde II (1633-1707) - Dismasted Ship in Rough Sea - 1500 - Government Art Collection.jpg"
+      ],
+      [
+        "File:Francis Danby - Shipwreck - Google Art Project.jpg"
+      ],
+      [
+        "File:Frodsham chronometer mechanism.jpg"
+      ],
+      [
+        "File:John Harrison Uhrmacher.jpg"
+      ],
+      [
+        "File:Harrison H4 chronometer.jpg"
+      ],
+      [
+        "File:Francis Holman - The Galley Frigate Jamaica off Dover.jpg"
+      ]
     ]
   },
   {
@@ -2847,10 +2909,21 @@ window.STORIES = [
     "chapter": "Inventions",
     "year": 1769,
     "when": "1769–1829",
-    "kids": [],
+    "kids": [
+      "Long ago, mines kept filling up with water.",
+      "Steam engines were built to pump the water out.",
+      "Then people put steam engines on wheels. Trains!",
+      "In 1829, steam trains had a race to win a prize.",
+      "A train called Rocket won!",
+      "Soon, trains carried people everywhere."
+    ],
     "story": [
-      "Steam engines began as heavy workhorses pumping water out of deep coal and tin mines so miners could dig deeper. James Watt improved the design in the late 1700s by adding a separate condenser so the main cylinder didn't have to cool and reheat every stroke, saving huge amounts of fuel.",
-      "As steam engines grew more compact and powerful, engineers put them on wheels to pull rail cars. At the Rainhill Trials in 1829, crowds watched locomotives compete on a stretch of track, with Robert Stephenson's Rocket winning the contest and showing steam railways could haul passengers and freight reliably."
+      "Three hundred years ago, mines in Britain had a big problem: water. The deeper the miners dug for coal and tin, the more water flooded in. In 1712 an ironmonger named Thomas Newcomen built a huge engine that used steam from boiling water to work a pump. It worked, but it wasted enormous amounts of coal, because it had to heat up and cool down its big metal cylinder with every stroke.",
+      "In 1765 a young Scottish instrument maker named James Watt was repairing a small model of a Newcomen engine. He realized how much heat it was wasting. The answer came to him, he said later, while he was out walking on a Sunday: cool the steam in a separate container, and keep the main cylinder hot all the time. Watt’s engines used far less coal, and soon they were powering mills, factories and pumps all over Britain.",
+      "Engineers began to wonder: could a steam engine move itself, on wheels, along a track? The first steam locomotives were slow, heavy and often broke. When a railway was being built between the cities of Liverpool and Manchester, its owners couldn’t decide whether to use locomotives or to pull the trains with ropes from engines standing beside the track.",
+      "So in October 1829 they held a contest, the Rainhill Trials, with a prize of five hundred pounds. Thousands of people came to watch. Each locomotive had to run up and down a stretch of track again and again, about thirty-five miles in all, the distance from Liverpool to Manchester, pulling a heavy load. One entry, called Cycloped, wasn’t really a steam engine at all: it was powered by a horse walking on a moving belt!",
+      "The favorite was a light, fast engine called Novelty, but it kept breaking down. The winner was Rocket, built by George Stephenson and his son Robert. Rocket had a clever boiler full of copper tubes that heated water quickly, and it was the only engine to finish the whole trial. It pulled its load at about twelve miles an hour and, running by itself, reached nearly thirty, faster than any person had traveled on land.",
+      "The Liverpool and Manchester Railway opened the next year, in 1830, with steam trains. It was the first railway to carry passengers between two cities on a timetable. Within twenty years, railways crisscrossed Britain, and soon the whole world."
     ],
     "connectsTo": [
       "time-zones-1883-railroads",
@@ -2868,6 +2941,26 @@ window.STORIES = [
     ],
     "imageArticles": [
       "Stephenson's Rocket"
+    ],
+    "kidPictures": [
+      [
+        "File:Pumping engine house at Florence United Mine - geograph.org.uk - 2396445.jpg"
+      ],
+      [
+        "File:Maquina vapor Watt ETSIIM.jpg"
+      ],
+      [
+        "File:Locomotion No. 1 New Bridge.jpg"
+      ],
+      [
+        "File:Rainhill Trials in the Illustrated London News.jpg"
+      ],
+      [
+        "File:Rocket (locomotive) close up of the boiler lagging.jpg"
+      ],
+      [
+        "File:Opening Liverpool and Manchester Railway.jpg"
+      ]
     ]
   },
   {
@@ -2876,10 +2969,21 @@ window.STORIES = [
     "chapter": "Inventions",
     "year": 1783,
     "when": "1783",
-    "kids": [],
+    "kids": [
+      "Two brothers saw that hot air rises.",
+      "They built a giant balloon out of cloth and paper.",
+      "First, a sheep, a duck, and a rooster went up!",
+      "They all came down safely.",
+      "Then two men flew over Paris. They were the first people to fly!",
+      "Today, people still float in hot-air balloons."
+    ],
     "story": [
-      "In 1783, paper-making brothers Joseph-Michel and Jacques-Étienne Montgolfier in France showed that a huge fabric-and-paper bag filled with hot air could lift into the sky because warm air inside is lighter than cooler air outside.",
-      "Before sending people up, they sent a sheep, a duck, and a rooster aloft in a basket at Versailles in September 1783—all three came down safely. Two months later, Pilâtre de Rozier and the Marquis d'Arlandes climbed into a Montgolfier balloon and drifted over Paris, launching human flight."
+      "For thousands of years, people dreamed of flying. In France in 1782, two brothers named Joseph and Étienne Montgolfier, whose family made paper, noticed that smoke and hot air rise. Joseph made a little bag of thin silk, held it over a fire, and watched it float up to the ceiling.",
+      "They built bigger and bigger balloons from cloth lined with paper. In June 1783, in their hometown, they sent a balloon as tall as a house up into the sky in front of a crowd. It rose more than a mile high and came down more than a mile away. The brothers thought smoke itself had a special lifting power. In fact it’s the heat: warm air is lighter than the cooler air around it, so it rises and carries the balloon with it.",
+      "But was it safe to go up? No one knew whether you could breathe so high in the sky. So in September 1783, at the royal palace of Versailles, they tried it with animals. In front of King Louis XVI and Queen Marie Antoinette, a beautiful blue and gold balloon carried a basket with a sheep, a duck and a rooster. They flew for about eight minutes and landed safely in a forest. The sheep was given a home in the royal zoo.",
+      "On November 21, 1783, two men climbed aboard: a young science teacher named Pilâtre de Rozier and a soldier, the Marquis d’Arlandes. They stood on a round gallery at the bottom of the balloon and fed straw into a fire in the middle to keep the air hot. They drifted over the rooftops of Paris for about twenty-five minutes. When sparks burned little holes in the balloon, they put them out with wet sponges.",
+      "They landed safely more than five miles away. They were the first people ever to fly. Just ten days later, another Frenchman, Jacques Charles, flew a balloon filled with hydrogen, a gas lighter than air.",
+      "The American inventor Benjamin Franklin was in Paris and watched. Someone asked him what use a balloon could possibly be. He is said to have answered: \"What is the use of a newborn baby?\" Today, hot-air balloons still float up the same way the Montgolfiers’ did."
     ],
     "connectsTo": [
       "magdeburg-hemispheres-1650s",
@@ -2894,6 +2998,26 @@ window.STORIES = [
     "imageArticles": [
       "Aerostat Réveillon",
       "Montgolfier brothers"
+    ],
+    "kidPictures": [
+      [
+        "File:Model Montgolfier balloon (Le Bourget).jpg"
+      ],
+      [
+        "File:Early flight 02562u (2).jpg"
+      ],
+      [
+        "File:Experience Aérostatique faite à Versailles le dix-neuf Septembre 1783.png"
+      ],
+      [
+        "File:Flock of sheep.jpg"
+      ],
+      [
+        "File:Early flight 02562u (5).jpg"
+      ],
+      [
+        "File:International hot air balloon festival in leon guanajuato mexico 2012.jpg"
+      ]
     ]
   },
   {
@@ -2902,10 +3026,21 @@ window.STORIES = [
     "chapter": "Inventions",
     "year": 1854,
     "when": "1854",
-    "kids": [],
+    "kids": [
+      "Long ago, buildings weren’t very tall. Nobody wanted to climb so many stairs!",
+      "Elevators hung on ropes. What if the rope broke?",
+      "Elisha Otis invented a brake that would catch it.",
+      "In front of a crowd, he had the rope cut.",
+      "The elevator stopped. \"All safe!\" he said.",
+      "Safe elevators made skyscrapers possible!"
+    ],
     "story": [
-      "Buildings couldn't easily climb five, ten, or twenty stories high if getting people and heavy loads to the top meant riding a platform that would crash down if the rope broke.",
-      "In 1854 at New York's Crystal Palace exhibition, inventor Elisha Graves Otis stood on an open elevator platform and ordered an assistant to chop the hoisting rope with an axe. Instead of falling, a clever safety brake caught onto side ratchets and held the platform steady, giving builders confidence to design taller buildings."
+      "Before the 1850s, most buildings were only four or five stories tall. People had to climb stairs, and nobody wanted to live or work at the top of ten flights. There were hoists, platforms pulled up by ropes, for lifting goods. But if the rope broke, the platform crashed to the bottom. People were afraid to ride them.",
+      "Elisha Otis was a mechanic working in a bed factory in New York State. In 1852 he had to move heavy equipment up to an upper floor, and he worried about the rope breaking. So he invented a safety brake. He fixed toothed iron strips, like the teeth of a comb, up both sides of the shaft. On top of the platform he put a strong steel spring attached to the rope. As long as the rope was pulling, the spring stayed bent. If the rope broke, the spring snapped straight, pushing hooks out into the teeth on each side, and the platform stopped.",
+      "At first, hardly anyone wanted to buy one. So in 1854, at a great exhibition in New York’s Crystal Palace, Otis put on a show. He rode an open platform high up above the crowd. Then he ordered the only rope holding it to be cut.",
+      "The crowd gasped. The platform dropped a few inches and stopped. Otis took off his hat and called out: \"All safe, gentlemen, all safe!\"",
+      "In 1857 the first passenger elevator with his safety brake was put into a store in New York. Now people could ride up safely, and builders could make buildings taller and taller.",
+      "Together with strong steel frames, safe elevators made skyscrapers possible. Today the tallest buildings in the world have more than a hundred floors, and elevators still have safety brakes that work much like the one Elisha Otis showed the crowd."
     ],
     "connectsTo": [
       "eiffel-tower-1889-survival",
@@ -2921,7 +3056,27 @@ window.STORIES = [
         "url": "https://en.wikipedia.org/wiki/Elevator"
       }
     ],
-    "imageArticles": []
+    "imageArticles": [],
+    "kidPictures": [
+      [
+        "File:Broadway, looking north from Broome Street, Manhattan (circa 1853-1855).jpg"
+      ],
+      [
+        "File:Hydraulic, electric, steam and belt elevators. (1893) (14593034118).jpg"
+      ],
+      [
+        "File:Elisha Otis's Elevator Patent Drawing - NARA - 305889.jpg"
+      ],
+      [
+        "File:A Beautiful Representation of the New York Crystal Palace (Gleason’s, Vol. IV, p. 9).jpg"
+      ],
+      [
+        "File:Elisha OTIS 1854.jpg"
+      ],
+      [
+        "File:New York City (New York, USA), Empire State Building -- 2012 -- 6440.jpg"
+      ]
+    ]
   },
   {
     "id": "transatlantic-telegraph-cable-1858-1866",
@@ -2929,10 +3084,21 @@ window.STORIES = [
     "chapter": "Inventions",
     "year": 1858,
     "when": "1858",
-    "kids": [],
+    "kids": [
+      "Long ago, news crossed the ocean by ship, and it took many days.",
+      "People wanted to lay a cable under the ocean, all the way across.",
+      "The cable broke again and again.",
+      "The biggest ship in the world carried a new cable.",
+      "In 1866, it worked! Messages crossed the ocean in minutes.",
+      "Today, cables under the sea carry the internet."
+    ],
     "story": [
-      "Once electric telegraphs let people send coded clicks across entire continents in minutes, linking North America and Europe across the Atlantic became a bold engineering goal.",
-      "A first cable laid in 1858 worked briefly—carrying a greeting between Britain's Queen Victoria and U.S. President James Buchanan—before insulation trouble cut it off. Engineers regrouped, and in 1866 the massive iron steamship SS Great Eastern laid a stronger cable across the seabed that established lasting transatlantic telegraph communication."
+      "In the 1850s, the electric telegraph could send messages along wires across a country in minutes, tapped out in a code of dots and dashes. But between Europe and America lay the Atlantic Ocean. News still crossed it by ship, which took ten days or more.",
+      "An American businessman named Cyrus Field decided to lay a telegraph cable across the bottom of the ocean, more than two thousand miles long. Nothing so long had ever been built. In 1857 ships set out from Ireland, unrolling the cable into the sea. After a few hundred miles, it snapped and sank.",
+      "They tried again in 1858. The cable broke again, and again. Finally, in August 1858, the two ends were joined. The first message from Queen Victoria to the American president, just ninety-eight words, took about sixteen hours to get through. Cities celebrated with fireworks and parades. But the signals grew weaker and weaker, and after three weeks the cable went silent. One of the engineers had used too much electricity, trying to push the signal through, and damaged it.",
+      "Many people said it was impossible. Field didn’t give up. After the American Civil War, he tried again with the biggest ship in the world, the Great Eastern, which was so huge it could carry the entire cable by itself. In 1865 the cable broke in the middle of the ocean, and the end sank more than two miles deep.",
+      "In July 1866, the Great Eastern laid a new, stronger cable, and this time it worked. Then the crew sailed back to where the 1865 cable had been lost. They lowered a grappling hook on a rope miles long, dragged it across the sea floor again and again, and after many tries, caught the lost cable and lifted it to the surface. They joined it to a new piece, and now there were two working cables.",
+      "From then on, news could cross the ocean in minutes instead of weeks. Today, cables under the sea, made of glass fibers carrying light, still carry almost all of the world’s internet."
     ],
     "connectsTo": [
       "undersea-fiber-optic-cables",
@@ -2947,6 +3113,26 @@ window.STORIES = [
     ],
     "imageArticles": [
       "Transatlantic telegraph cable"
+    ],
+    "kidPictures": [
+      [
+        "File:Packet Ship \"Hibernia\" Nyhs 1936 662.jpeg"
+      ],
+      [
+        "File:Atlantic cable Map.jpg"
+      ],
+      [
+        "File:HMS Agamemnon during cable laying operations on 21 June 1858, by Henry Clifford JCW.jpg"
+      ],
+      [
+        "File:The steamship Great Eastern laying the first successful Atlantic cable RMG BHC3380.tiff"
+      ],
+      [
+        "File:Heart's Content Cable Station.JPG"
+      ],
+      [
+        "File:African undersea cables.png"
+      ]
     ]
   },
   {
@@ -2955,10 +3141,21 @@ window.STORIES = [
     "chapter": "Inventions",
     "year": 1869,
     "when": "1869–1883",
-    "kids": [],
+    "kids": [
+      "Long ago, people crossed the river to New York by boat.",
+      "An engineer planned a giant bridge, hanging from huge cables.",
+      "Workers dug deep under the river to build the towers.",
+      "When the engineer got sick, his wife Emily took over the job.",
+      "When it opened, Emily was the first to ride across!",
+      "To show it was strong, twenty-one elephants walked across!"
+    ],
     "story": [
-      "Spanning the busy East River between Brooklyn and Manhattan with a long suspension bridge required sinking giant wooden caissons into the riverbed under compressed air and spinning thick steel wire cables high in the air.",
-      "After John A. Roebling died from a dockside accident in 1869, his son Washington Roebling took over and became severely disabled from caisson disease (the bends). Emily Warren Roebling became his vital link to the project—reading engineering plans, visiting the site, and coordinating work until the bridge opened in 1883."
+      "In the 1860s, the only way to travel between New York City and Brooklyn was by ferry boat across the East River. In winter, the river could fill with ice, and the ferries got stuck. An engineer named John Roebling designed a bridge to cross it: a suspension bridge, with the road hanging from giant cables strung between two tall stone towers. Its middle span would be longer than any bridge in the world.",
+      "Before building could even start, in 1869, John Roebling was badly hurt in an accident at the docks and died a few weeks later. His son, Washington Roebling, also an engineer, took over.",
+      "To build the towers, workers had to dig down to solid rock under the river. They worked inside caissons, giant wooden boxes with no bottoms, sunk into the riverbed and filled with pressed air to keep the water out. Many workers became sick with a mysterious illness when they came up too quickly. We now call it \"the bends.\" In 1872 Washington Roebling became so ill from it that he could hardly walk, and he couldn’t go to the bridge.",
+      "His wife, Emily Warren Roebling, stepped in. She studied engineering, mathematics and how cables are made. Every day she carried her husband’s instructions to the engineers at the bridge, and brought back their questions. She met with officials and answered their worries. For eleven years, Washington watched the bridge grow through a telescope from his window, and Emily became the link that held the project together.",
+      "The bridge opened on May 24, 1883. Its towers were the tallest structures in New York. The first person to ride across it was Emily Roebling, holding a rooster as a symbol of victory.",
+      "Some people still worried that the bridge wasn’t strong enough. So the next year, the showman P. T. Barnum led twenty-one elephants across it. The bridge didn’t budge. The Brooklyn Bridge still stands today, and people still walk across it every day."
     ],
     "connectsTo": [
       "panama-canal-construction",
@@ -2976,6 +3173,26 @@ window.STORIES = [
     ],
     "imageArticles": [
       "Brooklyn Bridge"
+    ],
+    "kidPictures": [
+      [
+        "File:Southhampton (steam ferry 1869).jpg"
+      ],
+      [
+        "File:Brooklynbridge-1874.png"
+      ],
+      [
+        "File:ExteriorViewOfBrooklynBridgeCaisson HarpersWeekly 1870.jpg"
+      ],
+      [
+        "File:Brooklyn Museum - Portrait of Emily Warren Roebling - Charles-Émile-Auguste Carolus-Duran.jpg"
+      ],
+      [
+        "File:Brooklyn Museum - Bird's-Eye View of the Great New York and Brooklyn Bridge and Grand Display of Fire Works on Opening Night.jpg"
+      ],
+      [
+        "File:Brooklyn bridge walkway Mar 2005.jpg"
+      ]
     ]
   },
   {
@@ -2984,10 +3201,21 @@ window.STORIES = [
     "chapter": "Inventions",
     "year": 1876,
     "when": "1876",
-    "kids": [],
+    "kids": [
+      "Long ago, the telegraph could only send clicks along a wire.",
+      "Alexander Graham Bell wanted to send voices instead.",
+      "Your voice makes the air shake, very fast.",
+      "He turned the shakes into electricity, and sent it down a wire.",
+      "\"Mr. Watson, come here!\" It worked!",
+      "Soon, telephones connected people everywhere."
+    ],
     "story": [
-      "Telegraphs were great for sending coded dots and dashes, while inventors raced to send actual spoken words—with all their changing pitch and loudness—along a wire.",
-      "In February 1876, Alexander Graham Bell and Elisha Gray both filed patent paperwork for telephone designs on the very same day. Soon after, Bell's apparatus carried clear speech to his assistant Thomas Watson, and within years telephone wires began lacing cities together."
+      "In the 1870s, the telegraph could send messages along a wire as clicks of code. But it couldn’t carry a voice. Many inventors were racing to change that.",
+      "One of them was Alexander Graham Bell, a teacher of deaf children in Boston. His mother and his wife were both deaf, and he spent his life studying how sound and speech work. He knew that when you speak, your voice makes the air shake back and forth, very fast. His idea was to turn those shakes into an electric current that changed in exactly the same way, send it along a wire, and turn it back into sound at the other end.",
+      "Bell worked with a young electrician named Thomas Watson. They tried for months and heard only faint twangs and hums. On February 14, 1876, Bell’s lawyer filed his invention at the patent office. On that very same day, another inventor, Elisha Gray, filed papers for a similar idea. People still argue about who should get the credit.",
+      "On March 10, 1876, in Bell’s workshop, he spoke into his new instrument: \"Mr. Watson, come here, I want to see you.\" In the next room, Watson heard the words through the wire and came running.",
+      "That summer, Bell showed his telephone at a great fair in Philadelphia, and visitors were amazed to hear voices come out of a wire. Within a few years, the first telephone exchanges were connecting people in cities, with operators plugging wires together by hand to put calls through.",
+      "Bell himself thought the telephone might be used to listen to concerts from far away. Instead, it changed how people talk to each other. Today billions of people carry a telephone in their pocket."
     ],
     "connectsTo": [
       "transatlantic-telegraph-cable-1858-1866",
@@ -3002,6 +3230,26 @@ window.STORIES = [
     "imageArticles": [
       "Elisha Gray and Alexander Bell telephone controversy",
       "Telephone"
+    ],
+    "kidPictures": [
+      [
+        "File:Morse Telegraph 1837 cropped.jpg"
+      ],
+      [
+        "File:First Bell telephone 1875.png"
+      ],
+      [
+        "File:TimbroOnde.png"
+      ],
+      [
+        "File:Bell liquid telephone transmitter 1876.png"
+      ],
+      [
+        "File:Alexander-graham-bell-telephone-notebook.jpg"
+      ],
+      [
+        "File:Telephone operators at Weiss Collection.jpg"
+      ]
     ]
   },
   {
@@ -3010,10 +3258,21 @@ window.STORIES = [
     "chapter": "Inventions",
     "year": 1878,
     "when": "1878",
-    "kids": [],
+    "kids": [
+      "A galloping horse moves its legs very, very fast.",
+      "People wondered: does a running horse ever fly, with all four feet in the air?",
+      "A photographer lined up twelve cameras beside a track.",
+      "The horse ran past and snapped each camera, one after another.",
+      "Yes! For a moment, all four feet were off the ground.",
+      "His pictures helped lead to movies!"
+    ],
     "story": [
-      "A galloping horse moves its legs so fast that human eyes blur the motion together, leaving a lively debate over whether all four hooves ever leave the ground at the same moment.",
-      "In 1878, photographer Eadweard Muybridge—working with horse-racing backer Leland Stanford near Palo Alto, California—lined up a battery of cameras along a track with trip threads that snapped shutters as the horse passed. The sequence of crisp photos settled the question and helped pave the way for moving pictures."
+      "When a horse gallops, its legs move too fast for our eyes to follow. For centuries, painters showed galloping horses with their front legs stretched forward and their back legs stretched back, like a rocking horse. But nobody really knew what the legs did. People argued: when a horse gallops, are all four hooves ever off the ground at once?",
+      "Leland Stanford, a rich railway owner in California who raced horses, wanted to know. A story says he made a big bet on it, but there’s no proof of that. In 1872 he hired a photographer named Eadweard Muybridge to find out.",
+      "It was very hard. Cameras of that time needed a long time to take a picture, and anything moving came out as a blur. Muybridge worked for years on faster shutters and quicker photographic plates.",
+      "In June 1878, at Stanford’s farm in Palo Alto, he was ready. He lined up twelve cameras in a row beside the racetrack, facing a white wall. Threads were stretched across the track. As the horse, a mare named Sallie Gardner, galloped past, she broke the threads one after another, and each one snapped a camera’s shutter.",
+      "The pictures showed the answer: yes! For a moment, all four hooves were off the ground. But not stretched out, like in the paintings. They were tucked up under the horse’s belly. The painters had been wrong for hundreds of years.",
+      "Muybridge then built a machine that spun his pictures around on a glass disc and shone them onto a wall, so the horse seemed to run. He went on to photograph people running and jumping, birds flying, and many animals moving. His work helped lead to the invention of movies."
     ],
     "connectsTo": [
       "edisons-phonograph-1877"
@@ -3026,6 +3285,26 @@ window.STORIES = [
     ],
     "imageArticles": [
       "The Horse in Motion"
+    ],
+    "kidPictures": [
+      [
+        "File:Edvard Munch - Galloping Horse - Google Art Project.jpg"
+      ],
+      [
+        "File:Le Derby de 1821 à Epsom - Théodore Géricault - Musée du Louvre Peintures MI 708 - photo 2.jpg"
+      ],
+      [
+        "File:Muybridge – General view of experiment track, background and cameras (1881).png"
+      ],
+      [
+        "File:The Horse in Motion high res.tiff"
+      ],
+      [
+        "File:Muybridge race horse animated.gif"
+      ],
+      [
+        "File:The zoopraxiscope-Horse galloping-Animated.gif"
+      ]
     ]
   },
   {
@@ -3034,10 +3313,21 @@ window.STORIES = [
     "chapter": "Inventions",
     "year": 1879,
     "when": "1879",
-    "kids": [],
+    "kids": [
+      "Long ago, people lit candles and oil lamps at night.",
+      "Inventors tried to make a light that glowed with electricity.",
+      "They tried thousands of threads, until one glowed for hours.",
+      "Then they ran electric wires to people’s homes.",
+      "Electricity that travels far, called AC, lit up a whole fair!",
+      "Today, electric lights glow all over the world!"
+    ],
     "story": [
-      "Making a glowing electric light is one thing; making a bulb that lasts hundreds of hours without burning out—and wiring whole neighborhoods to power it—is another.",
-      "Thomas Edison's Menlo Park team tested thousands of materials and built direct-current (DC) systems for city blocks, while George Westinghouse and Nikola Tesla backed alternating current (AC). Because transformers could easily boost AC voltage for long-distance lines and lower it safely near homes, AC became the standard for wide power grids."
+      "A hundred and fifty years ago, when it got dark, people lit candles, oil lamps or gas lamps. They were dim, smoky, and could start fires. Scientists knew that electricity could make a thin wire glow, but the glowing wire quickly burned up.",
+      "Several inventors were working on the problem, including Joseph Swan in England and Thomas Edison in America. Edison had a big laboratory in Menlo Park, New Jersey, with a team of helpers. They pumped the air out of glass bulbs, because without air a glowing thread can’t burn. Then they tested thousands of materials for the thread, called the filament. In October 1879, a thread of cotton, baked into carbon, glowed for more than thirteen hours. Later, a filament made of bamboo lasted more than a thousand hours.",
+      "But a light bulb is no use without electricity to run it. So Edison’s team built a whole system: generators, wires under the streets, switches, fuses and meters. In 1882 his power station on Pearl Street in New York began lighting buildings in the neighborhood.",
+      "Edison’s system used direct current, or DC, where electricity flows one way. But DC couldn’t travel more than about a mile before it got weak, so a city would need a power station every few blocks. An inventor named Nikola Tesla, who had once worked for Edison, and a businessman named George Westinghouse backed a different kind, alternating current, or AC, where electricity rapidly switches back and forth. With a device called a transformer, AC could be sent at very high voltage over long distances, then turned down to a safe level before it reached people’s homes.",
+      "The two sides fought fiercely, in newspapers and courtrooms. This was called the War of the Currents. Edison warned that AC was dangerous. In 1893, Westinghouse’s AC lit up the Chicago World’s Fair with a hundred thousand lights. A few years later, AC power from Niagara Falls was sent to the city of Buffalo, more than twenty miles away.",
+      "AC won. Today almost every home in the world gets alternating current, sent over long wires from distant power stations, just as Tesla and Westinghouse planned."
     ],
     "connectsTo": [
       "michael-faraday-electromagnetic-induction-1831",
@@ -3055,6 +3345,26 @@ window.STORIES = [
     ],
     "imageArticles": [
       "Incandescent light bulb"
+    ],
+    "kidPictures": [
+      [
+        "File:Oil lamp 3.jpg"
+      ],
+      [
+        "File:Demonstration light bulb, stated to be the first light bulb ever lit in public, 1879, from Henry Ford collections - Museum of Science and Industry (Chicago) - DSC06446.JPG"
+      ],
+      [
+        "File:Incandescent Lamp Filament.jpg"
+      ],
+      [
+        "File:PearlStreetStation.jpg"
+      ],
+      [
+        "File:Electrical building, World's Columbian Exposition, Chicago, 1892.jpg"
+      ],
+      [
+        "File:City Lights of the United States 2012.jpg"
+      ]
     ]
   },
   {
@@ -3063,10 +3373,21 @@ window.STORIES = [
     "chapter": "Inventions",
     "year": 1888,
     "when": "1888",
-    "kids": [],
+    "kids": [
+      "Karl Benz built one of the first cars, but few people wanted one.",
+      "One morning, his wife Bertha took the car on a long trip.",
+      "When the fuel ran out, she bought more at a pharmacy.",
+      "She fixed the car with a hatpin and a garter!",
+      "On steep hills, her sons got out and pushed.",
+      "She showed everyone that cars could really travel!"
+    ],
     "story": [
-      "In 1888, early motor cars were still rare, sputtery machines that many people doubted could handle real roads or hills.",
-      "Without telling her husband Karl Benz beforehand, Bertha Benz set off in August 1888 in their Patent-Motorwagen with her two teenage sons to visit her mother more than sixty miles away. When fuel ran low, she bought ligroin (a petroleum solvent) at a pharmacy; when a fuel pipe clogged, she cleared it with a hatpin; and when wooden brakes wore down, she asked a shoemaker to nail leather onto them—proving a car could make a real journey."
+      "In 1886, a German engineer named Karl Benz built one of the first real motor cars. It had three wheels, a small engine, and seats for two. But almost nobody wanted to buy one. People thought these noisy machines were toys that would never go far.",
+      "Karl’s wife, Bertha Benz, had helped pay for the invention with her own money, and she believed in it. Early one morning in August 1888, without telling Karl, she took the newest car and set off with her two teenage sons, Eugen and Richard, who were fifteen and fourteen. She left a note saying they were going to visit her mother, in the town of Pforzheim, about sixty-five miles away. No one had ever driven a car so far.",
+      "There were no gas stations and no road maps for cars. The car ran out of fuel, so Bertha stopped at a pharmacy in the town of Wiesloch and bought a cleaning liquid called ligroin, which would burn in the engine. That pharmacy is sometimes called the world’s first filling station.",
+      "When a fuel pipe got blocked, she cleared it with a long pin from her hat. When an electric wire wore through, she wrapped it with her garter. When the wooden brakes wore down, she stopped at a shoemaker’s and had him nail leather onto them. The car didn’t have enough power to climb steep hills, so the boys got out and pushed.",
+      "They arrived at her mother’s house after dark, and Bertha sent Karl a telegram to tell him they had made it. A few days later, they drove home again.",
+      "The trip made newspapers, and it showed that a car could really travel. It also gave Karl ideas: Bertha suggested a lower gear for climbing hills, and better brakes. Today there is a Bertha Benz Memorial Route that follows her road."
     ],
     "connectsTo": [
       "steam-engine-watt-and-rainhill-trials",
@@ -3084,6 +3405,26 @@ window.STORIES = [
     ],
     "imageArticles": [
       "Benz Patent-Motorwagen"
+    ],
+    "kidPictures": [
+      [
+        "File:Patent-Motorwagen Nr.1 Benz 2.jpg"
+      ],
+      [
+        "File:Benz-Patent-Motorwagen - Illustrirte Zeitung 1888.jpg"
+      ],
+      [
+        "File:Wiesloch Stadtapotheke Erste Tankstelle 20100620.jpg"
+      ],
+      [
+        "File:Hatpin.jpg"
+      ],
+      [
+        "File:Black Forest- Road (10561950824).jpg"
+      ],
+      [
+        "File:Bertha Benz Memorial Route in Nußloch.JPG"
+      ]
     ]
   },
   {
@@ -3092,10 +3433,21 @@ window.STORIES = [
     "chapter": "Inventions",
     "year": 1889,
     "when": "1889",
-    "kids": [],
+    "kids": [
+      "For a great fair in Paris, engineers built a giant iron tower.",
+      "Some people thought it was ugly!",
+      "It was built from thousands of iron pieces and millions of rivets.",
+      "It was the tallest building in the world!",
+      "It was supposed to come down after twenty years.",
+      "But it was useful for sending radio messages, so it stayed."
+    ],
     "story": [
-      "When Gustave Eiffel's 1,000-foot iron lattice tower rose for the 1889 World's Fair in Paris, it was the tallest structure in the world—and many Parisians complained it was an industrial eyesore meant to come down after twenty years.",
-      "To make the tower indispensable rather than a fairground relic, Eiffel backed science atop it, including weather instruments, pendulum experiments, and early radio transmission tests. When long-distance radio proved vital for military and civilian communication in the 20th century, the tower had earned a permanent place on the skyline."
+      "In 1889, Paris held a great World’s Fair to celebrate the hundredth anniversary of the French Revolution. For its entrance, an engineering company run by Gustave Eiffel built an iron tower 300 meters tall, about a thousand feet. It would be the tallest structure in the world.",
+      "Not everyone liked the idea. While it was being built, a group of famous artists and writers signed a letter calling it a useless and monstrous tower that would spoil the beauty of Paris.",
+      "Building it was a giant puzzle. The tower was made from about eighteen thousand iron pieces, each one designed and drawn exactly at Eiffel’s workshops, and joined together with two and a half million rivets, hot metal pins hammered tight. Workers climbed high in the wind to fit them together. It took just over two years, and it was finished in time for the fair.",
+      "Visitors loved it. Nearly two million people went up during the fair. But the tower was only supposed to stand for twenty years. After that, it could be taken down.",
+      "Gustave Eiffel wanted to save it. He knew it would last only if it was useful, so he turned it into a laboratory in the sky. Scientists did experiments on air and wind there, and weather instruments sat at the top. Most importantly, the tower was perfect for a new invention: radio. An antenna on top could send and receive messages over long distances.",
+      "In 1909, when the twenty years were up, the tower’s radio was too important to lose, and it was allowed to stay. During the First World War it picked up enemy radio messages. Today the Eiffel Tower is the symbol of Paris, and one of the most visited places in the world."
     ],
     "connectsTo": [
       "elisha-otis-safety-elevator-1854",
@@ -3110,6 +3462,26 @@ window.STORIES = [
     ],
     "imageArticles": [
       "Eiffel Tower"
+    ],
+    "kidPictures": [
+      [
+        "File:Exposition Universelle de Paris 1889 - Universitäts- und Landesbibliothek Darmstadt.jpg"
+      ],
+      [
+        "File:Construction of the Eiffel Tower, Visitors 01 (ZDF Info).jpg"
+      ],
+      [
+        "File:Rivets on the Eiffel Tower (2741687755).jpg"
+      ],
+      [
+        "File:Eiffel Tower, full-view looking toward the Trocadero, Exposition Universal, 1900, Paris, France.jpg"
+      ],
+      [
+        "File:Antenne tour Eiffel 1914.jpg"
+      ],
+      [
+        "File:Eiffel Tower and Pont Alexandre III at night.jpg"
+      ]
     ]
   },
   {
@@ -3118,10 +3490,21 @@ window.STORIES = [
     "chapter": "Inventions",
     "year": 1901,
     "when": "1901",
-    "kids": [],
+    "kids": [
+      "Long ago, messages needed wires to travel.",
+      "Guglielmo Marconi sent messages through the air, with no wires!",
+      "He flew a kite with a long wire, to catch signals from far away.",
+      "He heard three clicks, sent from across the ocean!",
+      "Later, a radio on the Titanic called for help.",
+      "A ship heard the call, and came to rescue people."
+    ],
     "story": [
-      "Long before voice broadcasts or car radios, 'wireless' meant sending Morse-code dots and dashes through the air using electromagnetic waves instead of stretching cables.",
-      "Guglielmo Marconi pushed wireless range farther and farther, and in December 1901 in St. John's, Newfoundland, he listened with a receiver for faint signals—the three dots of the letter S—sent from across the Atlantic. Eleven years later, shipboard wireless operators picked up distress calls from the sinking Titanic and brought rescue ships to survivors."
+      "In the 1880s, a German scientist named Heinrich Hertz showed that electric sparks send out invisible waves through the air. These radio waves travel at the speed of light. Hertz thought they were a curious bit of science with no real use.",
+      "A young Italian named Guglielmo Marconi had a different idea. If you switched the spark on and off, you could send the dots and dashes of Morse code through the air, with no wires at all. As a young man, working in his family’s attic, he made a bell ring across the room with no wire connecting it. Then he sent signals farther and farther: across his father’s estate, over a hill, across the English Channel.",
+      "Many scientists believed radio waves travel only in straight lines, so they couldn’t go around the curve of the Earth. Marconi wanted to prove them wrong by sending a signal across the whole Atlantic Ocean.",
+      "He built a huge station at Poldhu, in Cornwall, England. Then he sailed to St. John’s, in Newfoundland, Canada. On December 12, 1901, on a windy hill, he flew a kite carrying a long wire high into the air as an antenna. He held a telephone earpiece to his ear and listened. Through the crackle, he said, he heard three faint clicks: dot, dot, dot, the letter S, sent from England, more than two thousand miles away. Some scientists doubted he really heard it, but within a few years, messages were regularly crossing the ocean through the air.",
+      "Ships began carrying radios. In April 1912, when the great ship Titanic hit an iceberg, its radio operators sent out calls for help. Another ship, the Carpathia, heard them and raced through the night. It arrived after the Titanic had sunk, but rescued more than seven hundred people from the lifeboats.",
+      "Afterwards, new laws said that every big ship must have a radio, and someone listening at all times. Today radio waves carry music, phone calls, television and Wi-Fi all around us."
     ],
     "connectsTo": [
       "transatlantic-telegraph-cable-1858-1866",
@@ -3141,6 +3524,26 @@ window.STORIES = [
     "imageArticles": [
       "Cabot Tower (St. John's)",
       "Signal Hill, St. John's"
+    ],
+    "kidPictures": [
+      [
+        "File:Adelaide-Darwin Telegraph Line.jpg"
+      ],
+      [
+        "File:Marconi spark transmitter on SS Minnetonka 1902.jpg"
+      ],
+      [
+        "File:Marconi at newfoundland.jpg"
+      ],
+      [
+        "File:Drawing of Marconi Poldhu wireless station 1901.png"
+      ],
+      [
+        "File:Titanic Marconi Wireless Radio Room.jpg"
+      ],
+      [
+        "File:RMS Carpathia.jpg"
+      ]
     ]
   },
   {
@@ -3149,10 +3552,21 @@ window.STORIES = [
     "chapter": "Inventions",
     "year": 1903,
     "when": "1903",
-    "kids": [],
+    "kids": [
+      "Two brothers, Wilbur and Orville Wright, fixed bicycles.",
+      "They watched birds to learn how to balance in the air.",
+      "They tested gliders on windy sand dunes.",
+      "They built a little wind tunnel to test wing shapes.",
+      "In 1903, their airplane flew, with an engine, for twelve seconds!",
+      "Soon, airplanes flew all over the world."
+    ],
     "story": [
-      "Before the Wright brothers, plenty of inventors built gliders or tried attaching motors to frames, only to run into a stubborn hurdle: staying balanced and steering smoothly once airborne.",
-      "Wilbur and Orville Wright—bicycle makers in Dayton, Ohio—tested wing-warping and rudder control on gliders at Kitty Hawk and measured lift and drag inside a small wind tunnel they built themselves. On December 17, 1903, their engine-powered Wright Flyer I made its first controlled flights at Kill Devil Hills."
+      "Wilbur and Orville Wright ran a bicycle shop in Dayton, Ohio. They had loved flying things since their father gave them a toy helicopter made of cork, bamboo and paper, powered by a rubber band. In the 1890s, they read about a German glider pilot, Otto Lilienthal, who had made thousands of glides before he crashed. They decided to try to build a flying machine themselves.",
+      "Many inventors were trying to make engines powerful enough to fly. The Wrights thought the real problem was control: how do you keep a flying machine balanced and steer it, like a bird? Watching birds, they saw that birds twist the tips of their wings. So they built wings that could be twisted, with wires, to tip the machine left or right. They called it wing warping.",
+      "From 1900 to 1902, they tested gliders on the sand dunes at Kitty Hawk, in North Carolina, where strong, steady winds blew off the sea. Their gliders didn’t lift as well as the books said they should. So back in their shop, they built their own wind tunnel, a wooden box with a fan, and tested about two hundred little wing shapes made of metal. With their own measurements, they built a glider that flew beautifully.",
+      "Now they needed an engine. No company could make one light enough, so their mechanic, Charlie Taylor, built one in six weeks. The brothers designed their own propellers too.",
+      "On December 17, 1903, on a cold, windy morning at Kill Devil Hills near Kitty Hawk, Orville lay on the lower wing of their Flyer. The engine roared, the machine ran along a wooden rail, and it rose into the air. It flew for twelve seconds and landed 120 feet away. It was the first time a person had flown in a machine that took off under its own power and was controlled by its pilot. They took turns flying three more times that day. On the last flight, Wilbur stayed up for fifty-nine seconds and flew 852 feet.",
+      "Only five local men were there to see it, and one of them took the famous photograph. Newspapers barely noticed at first. But within a few years the Wrights were flying circles in front of amazed crowds in France and America. Sixty-six years after that first twelve-second flight, people walked on the Moon."
     ],
     "connectsTo": [
       "montgolfier-balloon-flights-1783",
@@ -3171,6 +3585,26 @@ window.STORIES = [
     ],
     "imageArticles": [
       "Wright Flyer"
+    ],
+    "kidPictures": [
+      [
+        "File:Wright Brothers Bicycle Shop - GPN-2003-00068.jpg"
+      ],
+      [
+        "File:Seagull flying (4).jpg"
+      ],
+      [
+        "File:1902 Wright Brothers' Glider Tests - GPN-2002-000125.jpg"
+      ],
+      [
+        "File:Wright Brothers Wind Tunnel Replica.jpg"
+      ],
+      [
+        "File:First flight3.jpg"
+      ],
+      [
+        "File:Sky from United airliner (Orlando - NYC) May 2023.JPG"
+      ]
     ]
   },
   {
@@ -3179,10 +3613,21 @@ window.STORIES = [
     "chapter": "Inventions",
     "year": 1904,
     "when": "1904–1914",
-    "kids": [],
+    "kids": [
+      "Ships used to sail all the way around South America.",
+      "People wanted to dig a waterway across Panama, between two oceans.",
+      "But diseases from mosquitoes made workers sick.",
+      "A doctor got rid of the mosquitoes, and the digging went on.",
+      "Giant water steps, called locks, lift ships up and down.",
+      "In 1914, the first ship sailed from one ocean to the other!"
+    ],
     "story": [
-      "Cutting a shortcut between the Atlantic and Pacific oceans through the narrow, mountainous, jungle-covered isthmus of Panama was one of the hardest engineering jobs ever attempted.",
-      "After a French sea-level canal effort collapsed in the 1880s—devastated by yellow fever, malaria, and mudslides—the United States took over in 1904. Chief sanitary officer William Gorgas fought mosquito-borne disease by draining swamps and screening quarters, while engineers built giant lock chambers to lift ships up to man-made Gatún Lake and lower them to the other ocean when the canal opened in 1914."
+      "A ship sailing from New York to San Francisco used to have to go all the way around the bottom of South America, a trip of about 13,000 miles through stormy seas. But at Panama, in Central America, only about fifty miles of land separate the Atlantic and Pacific Oceans. People dreamed of cutting a canal across it.",
+      "In 1881 a French company tried. It was led by Ferdinand de Lesseps, who had built the Suez Canal in Egypt through flat desert. Panama was different: thick jungle, a mountain ridge, a river that flooded in the rainy season, and mud that kept sliding back into the ditches. Worst of all were diseases called yellow fever and malaria. Many thousands of workers died. After eight years, the French company ran out of money and gave up.",
+      "In 1904 the United States took over. First they had to stop the diseases. A doctor named William Gorgas knew that both were spread by mosquitoes. His teams drained swamps, sprayed oil on puddles where mosquitoes laid eggs, put screens on windows and gave people clean water. By 1906, yellow fever was gone from the canal zone.",
+      "The engineers changed the plan, too. Instead of digging all the way down to sea level, they dammed the river to make a huge lake in the middle, Gatun Lake, then the largest man-made lake in the world. Ships would be lifted up to the lake and lowered back down to the sea by giant water staircases called locks. Each lock is a huge concrete chamber with gates. A ship goes in, the gates close, and water flows in to float it up, like a toy boat rising in a bathtub.",
+      "Through the mountains, workers dug the Culebra Cut with steam shovels and dynamite, while trains carried away the rock. Tens of thousands of workers came from all over the world, many of them from the islands of the Caribbean. The work was hard and dangerous, and thousands more lost their lives.",
+      "On August 15, 1914, the ship SS Ancon sailed through the canal, from one ocean to the other, in about nine hours. Today, more than ten thousand ships a year go through the Panama Canal, saving weeks at sea."
     ],
     "connectsTo": [
       "magellan-voyage-1519",
@@ -3196,6 +3641,26 @@ window.STORIES = [
     ],
     "imageArticles": [
       "Panama Canal"
+    ],
+    "kidPictures": [
+      [
+        "File:James E. Buttersworth - Clipper Ship at Cape Horn.jpg"
+      ],
+      [
+        "File:1914 Panama Canal and Canal Zone map.jpg"
+      ],
+      [
+        "File:Aedes aegypti.jpg"
+      ],
+      [
+        "File:227a-Steam Shovel Loading Flat cars.jpg"
+      ],
+      [
+        "File:Panama Canal Gatun Locks opening.jpg"
+      ],
+      [
+        "File:Opening of the Panama Canal SS Ancon approaching Gamboa Looking north Aug 15, 1914 - DPLA - 0c0baedc6b427a89406d5779c16b4205.jpg"
+      ]
     ]
   },
   {

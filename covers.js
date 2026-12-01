@@ -6,7 +6,8 @@ window.COVERS = {
     'Stars and Planets': ['halleys-comet-prediction', 6],
     'Planet Earth': ['chicxulub-impact-iridium-crater', 1],
     'Physics and Chemistry': ['magdeburg-hemispheres-1650s', 5],
-    'Living Things': ['monarch-butterfly-migration-urquhart', 5]
+    'Living Things': ['monarch-butterfly-migration-urquhart', 5],
+    'Inventions': ['wright-brothers-first-powered-flights-1903', 5]
   },
   stories: {
     // Medicine
@@ -59,6 +60,22 @@ window.COVERS = {
     'monarch-butterfly-migration-urquhart': 5,
     'wolves-return-to-yellowstone-1995': 4,
     'tiktaalik-discovery-2004': 5,
-    'svalbard-global-seed-vault': 3
+    'svalbard-global-seed-vault': 3,
+    // Inventions
+    'gutenberg-movable-type-and-jikji': 4,
+    'john-harrison-longitude-clocks': 5,
+    'steam-engine-watt-and-rainhill-trials': 5,
+    'montgolfier-balloon-flights-1783': 3,
+    'elisha-otis-safety-elevator-1854': 5,
+    'transatlantic-telegraph-cable-1858-1866': 4,
+    'brooklyn-bridge-emily-warren-roebling': 5,
+    'the-telephone-sound-to-wire-1876': 6,
+    'muybridge-horse-in-motion-1878': 4,
+    'light-bulb-and-war-of-the-currents': 3,
+    'bertha-benz-road-trip-1888': 2,
+    'eiffel-tower-1889-survival': 6,
+    'marconi-radio-and-titanic': 3,
+    'wright-brothers-first-powered-flights-1903': 5,
+    'panama-canal-construction': 5
   }
 };
