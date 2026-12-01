@@ -175,7 +175,7 @@ window.STORIES = [
       "A dentist named William Morton made a glass jar for a gas called ether.",
       "A patient breathed in the ether and fell into a deep sleep.",
       "The doctors operated, and he didn’t feel a thing!",
-      "The room where it happened is still there today."
+      "Today, people sleep through operations, and don’t feel any pain."
     ],
     "kidPictures": [
       [
@@ -198,7 +198,7 @@ window.STORIES = [
       "Imagine needing an operation and being wide awake for it. Before 1846, that is how surgery worked. Patients were held down, and the best surgeons were the fastest ones, because every second hurt. Many people chose to stay sick rather than face the knife.",
       "A Boston dentist named William Morton had been experimenting with ether, a liquid whose vapour could make people unconscious. He asked to show it in front of the doctors at Massachusetts General Hospital. On October 16, 1846, in a round operating room under a high dome, a young man named Edward Gilbert Abbott waited to have a lump removed from his neck. Morton arrived late, still fixing the glass flask he would use.",
       "Abbott breathed the ether vapour and drifted into a deep sleep. The surgeon, John Collins Warren, began to operate, and Abbott didn’t cry out or move. When he woke, he said he had felt hardly anything. Warren turned to the doctors packed into the seats and said, \"Gentlemen, this is no humbug,\" meaning it was no trick.",
-      "News spread across the Atlantic within weeks, and soon surgeons everywhere were putting patients to sleep before operating. The room where it happened is still at the hospital, and people call it the Ether Dome."
+      "News spread across the Atlantic within weeks, and soon surgeons everywhere were putting patients to sleep before operating. Today, anyone who needs an operation is given medicine so they sleep through it or feel nothing, and doctors who specialize in this are called anesthesiologists. The room where it happened is still at the hospital, and people call it the Ether Dome."
     ],
     "connectsTo": [
       "semmelweis-handwashing-childbed-fever"
@@ -1434,7 +1434,7 @@ window.STORIES = [
   },
   {
     "id": "newton-gravity-apple-and-moon",
-    "title": "Why Things Fall",
+    "title": "Gravity",
     "chapter": "Physics and Chemistry",
     "year": 1666,
     "when": "1666",
@@ -2732,7 +2732,7 @@ window.STORIES = [
     "year": 2008,
     "when": "2008–2015",
     "kids": [
-      "All the food we eat started as a seed.",
+      "Most of our food comes from plants that grow from seeds.",
       "People keep seeds in safe, cold places called seed banks.",
       "There is a backup seed vault deep inside a frozen mountain!",
       "When war came to Syria, a seed bank there had to close.",
@@ -2740,7 +2740,7 @@ window.STORIES = [
       "They planted them and grew new seeds, saving their crops!"
     ],
     "story": [
-      "Every food we eat started as a seed. Over thousands of years, farmers all over the world grew many different kinds of each crop: wheats that survive drought, rices that grow in floods, beans that resist disease. If one kind is lost, it can never be brought back. So countries keep collections of seeds, called seed banks, in cold storage.",
+      "Most of our food comes from plants grown from seeds, and so does the food for the animals that give us milk, eggs and meat. Over thousands of years, farmers all over the world grew many different kinds of each crop: wheats that survive drought, rices that grow in floods, beans that resist disease. If one kind is lost, it can never be brought back. So countries keep collections of seeds, called seed banks, in cold storage.",
       "But seed banks can be destroyed by floods, fires, power cuts or war. So in 2008, Norway opened a backup for all of them: the Svalbard Global Seed Vault. It is dug about 120 meters deep into a mountain on Svalbard, a group of icy islands far north of Norway, about 1,300 kilometers from the North Pole.",
       "Inside, the seeds are sealed in foil packets in boxes on shelves, kept at minus eighteen degrees Celsius. Even if the power failed, the frozen ground of the mountain would keep them cold. Countries and seed banks send copies of their seeds there, like keeping a spare key with a friend. They still own them, and only they can take them back. Today it holds more than a million seed samples from almost every country in the world.",
       "One of the important seed banks was in Aleppo, in Syria. It held seeds of wheat, barley, lentils and chickpeas that grow well in hot, dry places. When war came to Syria, the scientists had to leave, and they couldn’t look after the seeds.",
