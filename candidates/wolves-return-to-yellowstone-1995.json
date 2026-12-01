@@ -1,0 +1,356 @@
+[
+  {
+    "line": "Long ago, people got rid of all the wolves in Yellowstone Park.",
+    "candidates": [
+      {
+        "file": "Yellowstone National Park (WY, USA), Grand Prismatic Spring -- 2022 -- 2514.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Yellowstone_National_Park_%28WY%2C_USA%29%2C_Grand_Prismatic_Spring_--_2022_--_2514.jpg/960px-Yellowstone_National_Park_%28WY%2C_USA%29%2C_Grand_Prismatic_Spring_--_2022_--_2514.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 6639,
+        "height": 4350,
+        "description": "Grand Prismatic Spring, Yellowstone National Park, Wyoming, USAYellowstone National Park was founded on March 1, 1872, and is considered the world’s first natio",
+        "license": "CC BY-SA 4.0",
+        "query": "Yellowstone National Park landscape"
+      },
+      {
+        "file": "Lamar Valley bison YNP1.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Lamar_Valley_bison_YNP1.jpg/960px-Lamar_Valley_bison_YNP1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 3888,
+        "height": 2592,
+        "description": "Bison in the Lamar Valley of Yellowstone National Park, Wyoming, USA, with cumulonimbus in the background",
+        "license": "CC BY-SA 4.0",
+        "query": "Lamar Valley Yellowstone"
+      },
+      {
+        "file": "Hayden Valley Yellowstone River 01.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Hayden_Valley_Yellowstone_River_01.jpg/960px-Hayden_Valley_Yellowstone_River_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 5184,
+        "height": 3456,
+        "description": "Hayden Valley, Yellowstone River",
+        "license": "CC BY-SA 3.0",
+        "query": "Yellowstone river valley"
+      },
+      {
+        "file": "Yellowstone National Park (WY, USA), Grand Prismatic Spring -- 2022 -- 2519.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Yellowstone_National_Park_%28WY%2C_USA%29%2C_Grand_Prismatic_Spring_--_2022_--_2519.jpg/960px-Yellowstone_National_Park_%28WY%2C_USA%29%2C_Grand_Prismatic_Spring_--_2022_--_2519.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 6091,
+        "height": 4061,
+        "description": "Grand Prismatic Spring, Yellowstone National Park, Wyoming, USAYellowstone National Park was founded on March 1, 1872, and is considered the world’s first natio",
+        "license": "CC BY-SA 4.0",
+        "query": "Yellowstone National Park landscape"
+      },
+      {
+        "file": "Yellowstone flood event 2022 Swollen Lamar River and Lamar Valley (52166237466).jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Yellowstone_flood_event_2022_Swollen_Lamar_River_and_Lamar_Valley_%2852166237466%29.jpg/960px-Yellowstone_flood_event_2022_Swollen_Lamar_River_and_Lamar_Valley_%2852166237466%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 8079,
+        "height": 5389,
+        "description": "NPS / Jacob W. Frank",
+        "license": "Public domain",
+        "query": "Lamar Valley Yellowstone"
+      },
+      {
+        "file": "Yellowstone River Hayden Valley YNP1.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Yellowstone_River_Hayden_Valley_YNP1.jpg/960px-Yellowstone_River_Hayden_Valley_YNP1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 3837,
+        "height": 2286,
+        "description": "The Yellowstone River in Hayden Valley, Yellowstone National Park, Wyoming, USA",
+        "license": "CC BY-SA 4.0",
+        "query": "Yellowstone river valley"
+      }
+    ]
+  },
+  {
+    "line": "Without wolves, elk nibbled the young trees in the valleys.",
+    "candidates": [
+      {
+        "file": "Elk herd (7545398724).jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Elk_herd_%287545398724%29.jpg/960px-Elk_herd_%287545398724%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1999,
+        "height": 1326,
+        "description": "Elk herd near Mammoth; Jim Peaco; June 1999; Catalog #16096",
+        "license": "Public domain",
+        "query": "elk herd Yellowstone"
+      },
+      {
+        "file": "Grazing Elk in Yellowstone National Park.JPG",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Grazing_Elk_in_Yellowstone_National_Park.JPG/960px-Grazing_Elk_in_Yellowstone_National_Park.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 3072,
+        "height": 2304,
+        "description": "Pair of elk grazing in Yellowstone National Park",
+        "license": "CC BY-SA 3.0",
+        "query": "elk grazing Yellowstone"
+      },
+      {
+        "file": "Bull elk bugling, Mammoth Hot Springs (26095965298).jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Bull_elk_bugling%2C_Mammoth_Hot_Springs_%2826095965298%29.jpg/960px-Bull_elk_bugling%2C_Mammoth_Hot_Springs_%2826095965298%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 5760,
+        "height": 3840,
+        "description": "NPS / Neal Herbert",
+        "license": "Public domain",
+        "query": "elk Mammoth Hot Springs"
+      },
+      {
+        "file": "Termination dust on Mt. Everts with elk herd (34078616113).jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Termination_dust_on_Mt._Everts_with_elk_herd_%2834078616113%29.jpg/960px-Termination_dust_on_Mt._Everts_with_elk_herd_%2834078616113%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 8377,
+        "height": 5585,
+        "description": "NPS / Jacob W. Frank",
+        "license": "Public domain",
+        "query": "elk herd Yellowstone"
+      },
+      {
+        "file": "1980 Yellowstone Elk.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/1980_Yellowstone_Elk.jpg/960px-1980_Yellowstone_Elk.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1005,
+        "height": 612,
+        "description": "Elk (Cervus canadensis) in Hayden Valley",
+        "license": "CC BY-SA 4.0",
+        "query": "elk grazing Yellowstone"
+      },
+      {
+        "file": "Mammoth Hot Springs Elk - panoramio.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Mammoth_Hot_Springs_Elk_-_panoramio.jpg/960px-Mammoth_Hot_Springs_Elk_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1800,
+        "height": 1215,
+        "description": "Mammoth Hot Springs Elk",
+        "license": "CC BY 3.0",
+        "query": "elk Mammoth Hot Springs"
+      }
+    ]
+  },
+  {
+    "line": "In 1995, people brought wolves back to the park.",
+    "candidates": [
+      {
+        "file": "Reintroduced wolves being carried to acclimation pens, Yellowstone National Park, January, 1995.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Reintroduced_wolves_being_carried_to_acclimation_pens%2C_Yellowstone_National_Park%2C_January%2C_1995.jpg/960px-Reintroduced_wolves_being_carried_to_acclimation_pens%2C_Yellowstone_National_Park%2C_January%2C_1995.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1999,
+        "height": 1371,
+        "description": "",
+        "license": "Public domain",
+        "query": "wolf reintroduction Yellowstone 1995"
+      },
+      {
+        "file": "Wolf in Yellowstone National Park NPS15047.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Wolf_in_Yellowstone_National_Park_NPS15047.jpg/960px-Wolf_in_Yellowstone_National_Park_NPS15047.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1999,
+        "height": 1345,
+        "description": "Wolf Number 10 in Yellowstone",
+        "license": "Public domain",
+        "query": "wolf release Yellowstone"
+      },
+      {
+        "file": "Doug Smith and Pat Peralez carrying wolf crate (16054452609).jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Doug_Smith_and_Pat_Peralez_carrying_wolf_crate_%2816054452609%29.jpg/960px-Doug_Smith_and_Pat_Peralez_carrying_wolf_crate_%2816054452609%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1999,
+        "height": 1371,
+        "description": "Doug Smith and Pat Peralez carrying wolf crate; Jim Peaco; April 1996; Cat. #15313",
+        "license": "Public domain",
+        "query": "Yellowstone wolf crate"
+      },
+      {
+        "file": "Plans for Soft Release wolf pen (1995) (49395576397).jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Plans_for_Soft_Release_wolf_pen_%281995%29_%2849395576397%29.jpg/960px-Plans_for_Soft_Release_wolf_pen_%281995%29_%2849395576397%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1999,
+        "height": 1361,
+        "description": "NPS / Jim Peaco",
+        "license": "Public domain",
+        "query": "wolf release Yellowstone"
+      },
+      {
+        "file": "Doug Smith and Pat Peralez carrying wolf crate (f772b814-1dd8-b71b-0b09-3dfd8df477d1).jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Doug_Smith_and_Pat_Peralez_carrying_wolf_crate_%28f772b814-1dd8-b71b-0b09-3dfd8df477d1%29.jpg/960px-Doug_Smith_and_Pat_Peralez_carrying_wolf_crate_%28f772b814-1dd8-b71b-0b09-3dfd8df477d1%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1999,
+        "height": 1371,
+        "description": "Two men carrying a metal crate on a snow covered trail. Doug Smith and Pat Peralez carrying wolf crate; Jim Peaco; April 1996; Cat. #15313 Keywords: Yellowstone",
+        "license": "Public domain",
+        "query": "Yellowstone wolf crate"
+      },
+      {
+        "file": "Doug Smith and Mike Phillips preparing to release wolf -3 on Fishing Bridge service road (16053063748).jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Doug_Smith_and_Mike_Phillips_preparing_to_release_wolf_-3_on_Fishing_Bridge_service_road_%2816053063748%29.jpg/960px-Doug_Smith_and_Mike_Phillips_preparing_to_release_wolf_-3_on_Fishing_Bridge_service_road_%2816053063748%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1999,
+        "height": 1355,
+        "description": "Doug Smith and Mike Phillips preparing to release wolf #3 on Fishing Bridge service road; Jim Peaco; January 25, 1996; 15104",
+        "license": "Public domain",
+        "query": "wolf release Yellowstone"
+      }
+    ]
+  },
+  {
+    "line": "The wolves made families and raised pups.",
+    "candidates": [
+      {
+        "file": "A gray wolf being radio-collared.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/A_gray_wolf_being_radio-collared.jpg/960px-A_gray_wolf_being_radio-collared.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1620,
+        "height": 1056,
+        "description": "Mike Jimenez and Ed Bangs examining a gray wolf in Yellowstone National Park",
+        "license": "CC0",
+        "query": "gray wolf Yellowstone"
+      },
+      {
+        "file": "2011 Yellowstone National Park wolf pack territories.png",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/2/25/2011_Yellowstone_National_Park_wolf_pack_territories.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 556,
+        "height": 694,
+        "description": "Map of territories claimed in 2011 by the 10 packs of wolves that lived in Yellowstone National Park in the United States in that year.",
+        "license": "Public domain",
+        "query": "Yellowstone wolf pack"
+      },
+      {
+        "file": "Wolf 926F with pups Oct 2018.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/d/da/Wolf_926F_with_pups_Oct_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 920,
+        "height": 737,
+        "description": "Yellowstone alpha female Lamar Canyon Pack, Wolf 926F a/k/a Spitfire",
+        "license": "CC BY-SA 4.0",
+        "query": "wolf pups Yellowstone"
+      },
+      {
+        "file": "A gray wolf fitted with a radio collar is released into the wild.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/A_gray_wolf_fitted_with_a_radio_collar_is_released_into_the_wild.jpg/960px-A_gray_wolf_fitted_with_a_radio_collar_is_released_into_the_wild.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1742,
+        "height": 1165,
+        "description": "Image title: A gray wolf fitted with a radio collar is released into the wild Image from Public domain images website, http://www.public-domain-image.com/full-i",
+        "license": "Public domain",
+        "query": "gray wolf Yellowstone"
+      },
+      {
+        "file": "Yellowstone Delta Pack wolf (15273417887).jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Yellowstone_Delta_Pack_wolf_%2815273417887%29.jpg/960px-Yellowstone_Delta_Pack_wolf_%2815273417887%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 3651,
+        "height": 2632,
+        "description": "Yellowstone Delta Pack wolf; Dan Stahler; November 2013; Catalog #19660d",
+        "license": "Public domain",
+        "query": "Yellowstone wolf pack"
+      },
+      {
+        "file": "Chief Ranger Sam Woodring holding two of ten captured wolf pups sitting in front of the blacksmith shop; Photographer unknown; Approximately 1922 (49395576692).jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Chief_Ranger_Sam_Woodring_holding_two_of_ten_captured_wolf_pups_sitting_in_front_of_the_blacksmith_shop%3B_Photographer_unknown%3B_Approximately_1922_%2849395576692%29.jpg/960px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1925,
+        "height": 1134,
+        "description": "NPS Photo",
+        "license": "Public domain",
+        "query": "wolf pups Yellowstone"
+      }
+    ]
+  },
+  {
+    "line": "The elk moved around more, and some trees grew tall again.",
+    "candidates": [
+      {
+        "file": "Bison browsing on willows (11951088135).jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Bison_browsing_on_willows_%2811951088135%29.jpg/960px-Bison_browsing_on_willows_%2811951088135%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 4234,
+        "height": 2973,
+        "description": "Bull bison browsing on willows near Pebble Creek; Jim Peaco; March 2013; Catalog #19245d; Origiinal #IMG_7569",
+        "license": "Public domain",
+        "query": "willows Yellowstone stream"
+      },
+      {
+        "file": "Aspen stand in Custer Gallatin National Forest near Yellowstone (50425167697).jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Aspen_stand_in_Custer_Gallatin_National_Forest_near_Yellowstone_%2850425167697%29.jpg/960px-Aspen_stand_in_Custer_Gallatin_National_Forest_near_Yellowstone_%2850425167697%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 4712,
+        "height": 2703,
+        "description": "NPS/Diane Renkin",
+        "license": "Public domain",
+        "query": "aspen Yellowstone"
+      },
+      {
+        "file": "Fig. 1 -Riparian willow recovery (26485120926).jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Fig._1_-Riparian_willow_recovery_%2826485120926%29.jpg/960px-Fig._1_-Riparian_willow_recovery_%2826485120926%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 2400,
+        "height": 2603,
+        "description": "Between 2002 and 2015, willows have become more abundant and taller along Blacktail Deer Creek in Yellowstone’s northern range. (Photo courtesy of Robert Bescht",
+        "license": "CC BY-SA 2.0",
+        "query": "Yellowstone riparian willow"
+      },
+      {
+        "file": "Cow moose browsing on willows (15951276174).jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Cow_moose_browsing_on_willows_%2815951276174%29.jpg/960px-Cow_moose_browsing_on_willows_%2815951276174%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 4286,
+        "height": 2996,
+        "description": "Cow moose browsing on willows; Jim Peaco; December 2014; IMG_0370",
+        "license": "Public domain",
+        "query": "willows Yellowstone stream"
+      },
+      {
+        "file": "Two American kestrels perched in an aspen tree (47030231394).jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Two_American_kestrels_perched_in_an_aspen_tree_%2847030231394%29.jpg/960px-Two_American_kestrels_perched_in_an_aspen_tree_%2847030231394%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 6125,
+        "height": 4083,
+        "description": "NPS / Jacob W. Frank",
+        "license": "Public domain",
+        "query": "aspen Yellowstone"
+      },
+      {
+        "file": "Fig. 1 -Riparian willow recovery (26485120926) horiz.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Fig._1_-Riparian_willow_recovery_%2826485120926%29_horiz.jpg/960px-Fig._1_-Riparian_willow_recovery_%2826485120926%29_horiz.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 4795,
+        "height": 1215,
+        "description": "Between 2002 and 2015, willows have become more abundant and taller along Blacktail Deer Creek in Yellowstone’s northern range. (Photo courtesy of Robert Bescht",
+        "license": "CC BY-SA 2.5",
+        "query": "Yellowstone riparian willow"
+      }
+    ]
+  },
+  {
+    "line": "Beavers and birds came back too. Everything in nature is connected!",
+    "candidates": [
+      {
+        "file": "Bobrowa tama na Kamienicy w Lubomierzu, 20250913 0732 4476.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Bobrowa_tama_na_Kamienicy_w_Lubomierzu%2C_20250913_0732_4476.jpg/960px-Bobrowa_tama_na_Kamienicy_w_Lubomierzu%2C_20250913_0732_4476.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 5607,
+        "height": 3744,
+        "description": "Beaver dam on Kamienica River in Lubomierz",
+        "license": "CC BY 4.0",
+        "query": "beaver dam"
+      },
+      {
+        "file": "North American beaver (Castor canadensis) swimming Whistler.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/North_American_beaver_%28Castor_canadensis%29_swimming_Whistler.jpg/960px-North_American_beaver_%28Castor_canadensis%29_swimming_Whistler.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 5486,
+        "height": 3657,
+        "description": "North American beaver (Castor canadensis) swimming Whistler, BC, Canada",
+        "license": "CC BY-SA 4.0",
+        "query": "beaver swimming"
+      },
+      {
+        "file": "Beaver, Yellowstone River (32977426504).jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Beaver%2C_Yellowstone_River_%2832977426504%29.jpg/960px-Beaver%2C_Yellowstone_River_%2832977426504%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 5386,
+        "height": 3591,
+        "description": "NPS / Neal Herbert",
+        "license": "Public domain",
+        "query": "beaver Yellowstone"
+      },
+      {
+        "file": "Beaver Dam Family Center Ice Arena Beaver Dam, Wisconsin 4.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Beaver_Dam_Family_Center_Ice_Arena_Beaver_Dam%2C_Wisconsin_4.jpg/960px-Beaver_Dam_Family_Center_Ice_Arena_Beaver_Dam%2C_Wisconsin_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 3123,
+        "height": 2240,
+        "description": "Beaver Dam Ice Arena Entrance Sign",
+        "license": "CC BY-SA 4.0",
+        "query": "beaver dam"
+      },
+      {
+        "file": "Swimming Beaver.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Swimming_Beaver.jpg/960px-Swimming_Beaver.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 3723,
+        "height": 2485,
+        "description": "A beaver at Bombay Hook.",
+        "license": "CC BY 2.0",
+        "query": "beaver swimming"
+      },
+      {
+        "file": "Near Beaver Ponds, prepping Yellowstone Shortline Trail (52306021316).jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Near_Beaver_Ponds%2C_prepping_Yellowstone_Shortline_Trail_%2852306021316%29.jpg/960px-Near_Beaver_Ponds%2C_prepping_Yellowstone_Shortline_Trail_%2852306021316%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1024,
+        "height": 768,
+        "description": "Near Beaver Ponds, prepping Yellowstone Shortline Trail",
+        "license": "Public domain",
+        "query": "beaver Yellowstone"
+      }
+    ]
+  }
+]

@@ -1,0 +1,356 @@
+[
+  {
+    "line": "Jane Goodall went to an African forest to watch wild chimpanzees.",
+    "candidates": [
+      {
+        "file": "Gombe Stream NP Mutter und Kind.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Gombe_Stream_NP_Mutter_und_Kind.jpg/960px-Gombe_Stream_NP_Mutter_und_Kind.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 2357,
+        "height": 3299,
+        "description": "Adulte weibliche Common Chimpanzee (Pan troglodytes schweinfurthii), am Boden sitzend mit Jungtier, Gombe Stream National Park",
+        "license": "GFDL 1.2",
+        "query": "Gombe Stream National Park"
+      },
+      {
+        "file": "Lake Tanganyika shores.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Lake_Tanganyika_shores.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 750,
+        "height": 1000,
+        "description": "Shores of Lake Tanganyika",
+        "license": "CC BY-SA 4.0",
+        "query": "Lake Tanganyika shore"
+      },
+      {
+        "file": "Entrance to Gombe Stream National Park.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Entrance_to_Gombe_Stream_National_Park.jpg/960px-Entrance_to_Gombe_Stream_National_Park.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 3648,
+        "height": 2736,
+        "description": "Gombe Stream National Park, Lake Tanganyika, Tanzania",
+        "license": "CC BY 2.0",
+        "query": "Gombe Stream National Park"
+      },
+      {
+        "file": "Sunset on the shores of lake Tanganyika (20439983284).jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Sunset_on_the_shores_of_lake_Tanganyika_%2820439983284%29.jpg/960px-Sunset_on_the_shores_of_lake_Tanganyika_%2820439983284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 5760,
+        "height": 3840,
+        "description": "photo MONUSCO / Abel Kavanagh",
+        "license": "CC BY-SA 2.0",
+        "query": "Lake Tanganyika shore"
+      },
+      {
+        "file": "Significance of Gombe Stream National Park.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Significance_of_Gombe_Stream_National_Park.jpg/960px-Significance_of_Gombe_Stream_National_Park.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 3648,
+        "height": 2736,
+        "description": "Gombe Stream National Park, Lake Tanganyika, Tanzania",
+        "license": "CC BY 2.0",
+        "query": "Gombe Stream National Park"
+      },
+      {
+        "file": "Village on shores of lake Tanganyika - Katanga (20874641258).jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Village_on_shores_of_lake_Tanganyika_-_Katanga_%2820874641258%29.jpg/960px-Village_on_shores_of_lake_Tanganyika_-_Katanga_%2820874641258%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 5760,
+        "height": 3840,
+        "description": "photo MONUSCO / Abel Kavanagh",
+        "license": "CC BY-SA 2.0",
+        "query": "Lake Tanganyika shore"
+      }
+    ]
+  },
+  {
+    "line": "At first, the chimps ran away from her.",
+    "candidates": [
+      {
+        "file": "Chimpanzee Gombe Tanzania.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Chimpanzee_Gombe_Tanzania.jpg/960px-Chimpanzee_Gombe_Tanzania.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 3024,
+        "height": 4032,
+        "description": "Chimpanzee eating fruit on forest floor",
+        "license": "CC BY-SA 4.0",
+        "query": "chimpanzee forest Tanzania"
+      },
+      {
+        "file": "013 Alpha male chimpanzee at Kibale forest National Park Photo by Giles Laurent.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/013_Alpha_male_chimpanzee_at_Kibale_forest_National_Park_Photo_by_Giles_Laurent.jpg/960px-013_Alpha_male_chimpanzee_at_Kibale_forest_National_Park_Photo_by_Giles_Laurent.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 8640,
+        "height": 5760,
+        "description": "Alpha male chimpanzee at Kibale forest National Park",
+        "license": "CC BY-SA 4.0",
+        "query": "wild chimpanzee"
+      },
+      {
+        "file": "Chimpanzee Tree.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Chimpanzee_Tree.jpg/960px-Chimpanzee_Tree.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 6000,
+        "height": 3376,
+        "description": "Chimpanzee in a Tree",
+        "license": "CC0",
+        "query": "chimpanzee in tree"
+      },
+      {
+        "file": "Chimpanzee in the Limbe Wildlife Center 05.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Chimpanzee_in_the_Limbe_Wildlife_Center_05.jpg/960px-Chimpanzee_in_the_Limbe_Wildlife_Center_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 4032,
+        "height": 3024,
+        "description": "Chimpanzees inhabit tropical forests and savannas of equatorial Africa from Senegal in the west to Lake Albert and northwestern Tanzania in the east. Individual",
+        "license": "CC BY-SA 4.0",
+        "query": "chimpanzee forest Tanzania"
+      },
+      {
+        "file": "Wild Night chimpanzee orangutan 1920.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Wild_Night_chimpanzee_orangutan_1920.jpg/960px-Wild_Night_chimpanzee_orangutan_1920.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 2048,
+        "height": 2048,
+        "description": "Wild Night chimpanzee orangutan 1920",
+        "license": "Public domain",
+        "query": "wild chimpanzee"
+      },
+      {
+        "file": "Chimpanzee in tree Mysore.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Chimpanzee_in_tree_Mysore.jpg/960px-Chimpanzee_in_tree_Mysore.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 3456,
+        "height": 5184,
+        "description": "Chimpanzee in tree",
+        "license": "CC BY-SA 4.0",
+        "query": "chimpanzee in tree"
+      }
+    ]
+  },
+  {
+    "line": "She waited patiently, day after day, until they trusted her.",
+    "candidates": [
+      {
+        "file": "Staring Chimpanzee - Uganda Wildlife Conservation Centre Entebbe.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/3/32/Staring_Chimpanzee_-_Uganda_Wildlife_Conservation_Centre_Entebbe.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 607,
+        "height": 1080,
+        "description": "Uganda Wildlife Conservation Centre Entebbe",
+        "license": "CC BY-SA 4.0",
+        "query": "chimpanzee resting"
+      },
+      {
+        "file": "013 Alpha male chimpanzee at Kibale forest National Park Photo by Giles Laurent.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/013_Alpha_male_chimpanzee_at_Kibale_forest_National_Park_Photo_by_Giles_Laurent.jpg/960px-013_Alpha_male_chimpanzee_at_Kibale_forest_National_Park_Photo_by_Giles_Laurent.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 8640,
+        "height": 5760,
+        "description": "Alpha male chimpanzee at Kibale forest National Park",
+        "license": "CC BY-SA 4.0",
+        "query": "chimpanzee sitting"
+      },
+      {
+        "file": "Jos Schippers - Portrait of a chimpanzee.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Jos_Schippers_-_Portrait_of_a_chimpanzee.jpg/960px-Jos_Schippers_-_Portrait_of_a_chimpanzee.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 5000,
+        "height": 4067,
+        "description": "",
+        "license": "Public domain",
+        "query": "chimpanzee portrait"
+      },
+      {
+        "file": "Resting (7296183116).jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Resting_%287296183116%29.jpg/960px-Resting_%287296183116%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1280,
+        "height": 853,
+        "description": "Common Chimpanzee",
+        "license": "CC BY 2.0",
+        "query": "chimpanzee resting"
+      },
+      {
+        "file": "Chimpanzee sitting in Higashiyama Zoo.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Chimpanzee_sitting_in_Higashiyama_Zoo.jpg/960px-Chimpanzee_sitting_in_Higashiyama_Zoo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1800,
+        "height": 1350,
+        "description": "座っていた東山動植物園のチンパンジー。",
+        "license": "CC BY-SA 4.0",
+        "query": "chimpanzee sitting"
+      },
+      {
+        "file": "Portrait of an Chimpanzee.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Portrait_of_an_Chimpanzee.jpg/960px-Portrait_of_an_Chimpanzee.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1787,
+        "height": 2500,
+        "description": "Portrait of an Chimpanzee sitting on a tree",
+        "license": "CC BY-SA 4.0",
+        "query": "chimpanzee portrait"
+      }
+    ]
+  },
+  {
+    "line": "She saw a chimp poke a stick into a termite mound.",
+    "candidates": [
+      {
+        "file": "Chimpanzee using water as a tool.JPG",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Chimpanzee_using_water_as_a_tool.JPG/960px-Chimpanzee_using_water_as_a_tool.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1650,
+        "height": 2200,
+        "description": "Chimpanzee using water as a tool to reach a floating peanut (i.e. a peanut pod - including the shell) in a tube (Tube is bottom closed and securely attached to ",
+        "license": "CC BY-SA 3.0",
+        "query": "chimpanzee using tool"
+      },
+      {
+        "file": "Termite mound-Tanzania.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Termite_mound-Tanzania.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 800,
+        "height": 1203,
+        "description": "Termite Mound in Tanzania",
+        "license": "Public domain",
+        "query": "termite mound Tanzania"
+      },
+      {
+        "file": "Chimpanzee using grass tool to feed on insects in tree - DPLA - f169c558df6636a23e2049e51e95546c.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Chimpanzee_using_grass_tool_to_feed_on_insects_in_tree_-_DPLA_-_f169c558df6636a23e2049e51e95546c.jpg/960px-Chimpanzee_using_grass_tool_to_feed_on_insects_in_tree_-_DPLA_-_f169c558df6636a23e2049e51e95546c.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 3500,
+        "height": 2411,
+        "description": "35 mm slide; color. Scientific Classification: Kingdom: Animalia; Phylum: Chordata; Class: Mammalia; Order: Primates; Family: Pongidae; Genus: Pan; Genus specie",
+        "license": "CC BY-SA 4.0",
+        "query": "chimpanzee using tool"
+      },
+      {
+        "file": "Leaves Termite Mound.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Leaves_Termite_Mound.jpg/960px-Leaves_Termite_Mound.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 3696,
+        "height": 2448,
+        "description": "This is an image with the theme \"Home + Habitat in Africa\" from:",
+        "license": "CC BY-SA 4.0",
+        "query": "termite mound Tanzania"
+      },
+      {
+        "file": "Chimpanzee using grass tool to feed on insects in tree - DPLA - a9169338f79e1f7374600f34150a794c.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Chimpanzee_using_grass_tool_to_feed_on_insects_in_tree_-_DPLA_-_a9169338f79e1f7374600f34150a794c.jpg/960px-Chimpanzee_using_grass_tool_to_feed_on_insects_in_tree_-_DPLA_-_a9169338f79e1f7374600f34150a794c.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 3500,
+        "height": 2449,
+        "description": "35 mm slide; color. Scientific Classification: Kingdom: Animalia; Phylum: Chordata; Class: Mammalia; Order: Primates; Family: Pongidae; Genus: Pan; Genus specie",
+        "license": "CC BY-SA 4.0",
+        "query": "chimpanzee using tool"
+      },
+      {
+        "file": "Laika ac Termite Mound (9806648556).jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Laika_ac_Termite_Mound_%289806648556%29.jpg/960px-Laika_ac_Termite_Mound_%289806648556%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 3456,
+        "height": 5184,
+        "description": "Termite Mound in Selous Game Reserve, Tanzania",
+        "license": "CC BY-SA 2.0",
+        "query": "termite mound Tanzania"
+      }
+    ]
+  },
+  {
+    "line": "He pulled it out covered in termites, and ate them!",
+    "candidates": [
+      {
+        "file": "Stick tool use by chimpanzees.png",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Stick_tool_use_by_chimpanzees.png/960px-Stick_tool_use_by_chimpanzees.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 3000,
+        "height": 1500,
+        "description": "Stick tool use by a wild (left) and captive (right) chimpanzee",
+        "license": "CC BY-SA 4.0",
+        "query": "chimpanzee tool use"
+      },
+      {
+        "file": "Termite mound Okavango Delta.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Termite_mound_Okavango_Delta.jpg/960px-Termite_mound_Okavango_Delta.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 5184,
+        "height": 3888,
+        "description": "Termite mound in the Okavango Delta, Botswana, March 2019",
+        "license": "CC BY-SA 4.0",
+        "query": "termites"
+      },
+      {
+        "file": "Chimpanzee using water as a tool.JPG",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Chimpanzee_using_water_as_a_tool.JPG/960px-Chimpanzee_using_water_as_a_tool.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1650,
+        "height": 2200,
+        "description": "Chimpanzee using water as a tool to reach a floating peanut (i.e. a peanut pod - including the shell) in a tube (Tube is bottom closed and securely attached to ",
+        "license": "CC BY-SA 3.0",
+        "query": "chimpanzee tool use"
+      },
+      {
+        "file": "Termite mound in the Okavango Delta.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Termite_mound_in_the_Okavango_Delta.jpg/960px-Termite_mound_in_the_Okavango_Delta.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 3625,
+        "height": 4342,
+        "description": "Termite mound in the Okavango Delta, Botswana, March 2019",
+        "license": "CC BY-SA 4.0",
+        "query": "termites"
+      },
+      {
+        "file": "Common Chimpanzee uses cuboid tool in the lab.png",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Common_Chimpanzee_uses_cuboid_tool_in_the_lab.png/960px-Common_Chimpanzee_uses_cuboid_tool_in_the_lab.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 2066,
+        "height": 1839,
+        "description": "A chimpanzee using a cuboid-shaped hammer to crack open a nut in a pit of the anvil",
+        "license": "CC BY-SA 2.5",
+        "query": "chimpanzee tool use"
+      },
+      {
+        "file": "Termite mound group of insert.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Termite_mound_group_of_insert.jpg/960px-Termite_mound_group_of_insert.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 3000,
+        "height": 4000,
+        "description": "A Termite mound group of insert in sub Sahara forest area northern East Nigeria",
+        "license": "CC BY-SA 3.0",
+        "query": "termites"
+      }
+    ]
+  },
+  {
+    "line": "People had thought only humans could make tools.",
+    "candidates": [
+      {
+        "file": "Chimpanzee mother with baby.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/5/57/Chimpanzee_mother_with_baby.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 528,
+        "height": 800,
+        "description": "Chimpanzee mother with baby",
+        "license": "CC BY-SA 2.0",
+        "query": "chimpanzee mother baby"
+      },
+      {
+        "file": "Chimpanzee family group walking - DPLA - b48cc78ed727402ed62d9b806fa3596b.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Chimpanzee_family_group_walking_-_DPLA_-_b48cc78ed727402ed62d9b806fa3596b.jpg/960px-Chimpanzee_family_group_walking_-_DPLA_-_b48cc78ed727402ed62d9b806fa3596b.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 3500,
+        "height": 2419,
+        "description": "35 mm slide; color. Scientific Classification: Kingdom: Animalia; Phylum: Chordata; Class: Mammalia; Order: Primates; Family: Pongidae; Genus: Pan; Genus specie",
+        "license": "CC BY-SA 4.0",
+        "query": "chimpanzee family"
+      },
+      {
+        "file": "Two chimpanzees grooming - DPLA - 3ec8c7eabe0f423d51184e06ee0f98ae.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Two_chimpanzees_grooming_-_DPLA_-_3ec8c7eabe0f423d51184e06ee0f98ae.jpg/960px-Two_chimpanzees_grooming_-_DPLA_-_3ec8c7eabe0f423d51184e06ee0f98ae.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 3500,
+        "height": 2401,
+        "description": "35 mm slide; color. Scientific Classification: Kingdom: Animalia; Phylum: Chordata; Class: Mammalia; Order: Primates; Family: Pongidae; Genus: Pan; Genus specie",
+        "license": "CC BY-SA 4.0",
+        "query": "chimpanzees grooming"
+      },
+      {
+        "file": "006 Chimpanzee mother and baby at Kibale forest National Park Photo by Giles Laurent.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/006_Chimpanzee_mother_and_baby_at_Kibale_forest_National_Park_Photo_by_Giles_Laurent.jpg/960px-006_Chimpanzee_mother_and_baby_at_Kibale_forest_National_Park_Photo_by_Giles_Laurent.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 8640,
+        "height": 5760,
+        "description": "Chimpanzee mother and baby at Kibale forest National Park",
+        "license": "CC BY-SA 4.0",
+        "query": "chimpanzee mother baby"
+      },
+      {
+        "file": "Chimpanzee family group in grass - DPLA - 62ed6325d4f1c7099d27857b4d3c0c6b.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Chimpanzee_family_group_in_grass_-_DPLA_-_62ed6325d4f1c7099d27857b4d3c0c6b.jpg/960px-Chimpanzee_family_group_in_grass_-_DPLA_-_62ed6325d4f1c7099d27857b4d3c0c6b.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 3500,
+        "height": 2425,
+        "description": "35 mm slide; color. Scientific Classification: Kingdom: Animalia; Phylum: Chordata; Class: Mammalia; Order: Primates; Family: Pongidae; Genus: Pan; Genus specie",
+        "license": "CC BY-SA 4.0",
+        "query": "chimpanzee family"
+      },
+      {
+        "file": "Two chimpanzees grooming - DPLA - 0301f0daec3e4c364d1a75d3cefb706c.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Two_chimpanzees_grooming_-_DPLA_-_0301f0daec3e4c364d1a75d3cefb706c.jpg/960px-Two_chimpanzees_grooming_-_DPLA_-_0301f0daec3e4c364d1a75d3cefb706c.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 3500,
+        "height": 2423,
+        "description": "35 mm slide; color. Scientific Classification: Kingdom: Animalia; Phylum: Chordata; Class: Mammalia; Order: Primates; Family: Pongidae; Genus: Pan; Genus specie",
+        "license": "CC BY-SA 4.0",
+        "query": "chimpanzees grooming"
+      }
+    ]
+  }
+]
