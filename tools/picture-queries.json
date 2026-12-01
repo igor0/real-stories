@@ -1,77 +1,51 @@
 {
-  "james-lind-scurvy-1747__r2": [
+  "florence-nightingale-hospital-reform__r3": [
     {
-      "line": "p5 The sailors who ate oranges and lemons got better fast!",
+      "line": "Under the hospital, the drains were broken and overflowing.",
       "queries": [
-        "oranges and lemons fruit",
-        "citrus fruits",
-        "fresh oranges"
-      ]
-    }
-  ],
-  "smallpox-jenner-to-1977__r2": [
-    {
-      "line": "p6 Since 1977, no one has caught smallpox again.",
-      "queries": [
-        "smallpox eradication postage stamp",
-        "WHO smallpox eradication stamp",
-        "smallpox eradication 1980 stamp"
-      ]
-    }
-  ],
-  "semmelweis-handwashing-childbed-fever__r2": [
-    {
-      "line": "p1 In a big hospital in Vienna, many new mothers got sick.",
-      "queries": [
-        "Allgemeines Krankenhaus Wien",
-        "Altes AKH Wien",
-        "Vienna General Hospital engraving"
+        "Selimiye Barracks Istanbul",
+        "Scutari barracks 1854 lithograph",
+        "Barrack Hospital Scutari"
       ]
     },
     {
-      "line": "p4 The doctors didn't wash their hands between patients.",
+      "line": "Workers cleaned out the drains and let in fresh air.",
       "queries": [
-        "Staphylococcus aureus colorized micrograph",
-        "bacteria colorized scanning electron micrograph"
+        "Victorian sewer construction workers",
+        "sewer workers 19th century engraving"
       ]
     }
   ],
-  "florence-nightingale-hospital-reform__r2": [
+  "discovery-of-insulin-1921-1922__r3": [
     {
-      "line": "p6 Hospitals everywhere began to keep clean.",
+      "line": "Doctors could only give them a tiny bit of food.",
       "queries": [
-        "Nightingale ward",
-        "St Thomas Hospital 1871 ward",
-        "clean hospital ward"
+        "Starvation treatment of diabetes 1915",
+        "small meal plate",
+        "empty plate"
       ]
-    }
-  ],
-  "pasteur-rabies-joseph-meister-1885__r2": [
+    },
     {
-      "line": "p1 A boy named Joseph was bitten by a sick dog.",
+      "line": "Teddy and his mother took the train to Toronto.",
       "queries": [
-        "dog painting 19th century",
-        "Alsace village 19th century painting"
+        "1920s passenger train Canada",
+        "Union Station Toronto 1920s",
+        "steam passenger train 1920s"
       ]
-    }
-  ],
-  "discovery-of-insulin-1921-1922__r2": [
+    },
     {
-      "line": "p4 A boy named Leonard got the very first shot.",
+      "line": "He got his first shot of insulin.",
       "queries": [
-        "Toronto General Hospital 1920s",
-        "insulin syringe 1920s",
-        "Connaught Laboratories insulin"
+        "Iletin insulin Lilly 1923",
+        "insulin bottle 1920s",
+        "early insulin vial"
       ]
-    }
-  ],
-  "polio-vaccine-salk-1954__r2": [
+    },
     {
-      "line": "p3 A scientist named Jonas Salk made a vaccine.",
+      "line": "A year later he wrote: I can climb a tree!",
       "queries": [
-        "polio vaccine vial",
-        "Salk vaccine bottle",
-        "Connaught polio vaccine"
+        "boy climbing a tree",
+        "children climbing tree painting"
       ]
     }
   ]
