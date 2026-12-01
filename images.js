@@ -2176,6 +2176,166 @@ window.STORY_IMAGES = {
 };
 
 window.PAGE_IMAGES = {
+  "age-of-earth-clair-patterson-lead": [
+    {
+      "article": "File:Hadean.png",
+      "credit": "Tim Bertelink",
+      "description": "Artist's impression of the Hadean Eon.Regarding the large Moon: Lunar distance – @media screen{html.skin-theme-clientpref-night .mw-parser-output .inline-quote-talk{color:#00B785}}@media screen and (p",
+      "file": "Hadean.png",
+      "height": 1124,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hadean.png",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Hadean.png/960px-Hadean.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/03/Hadean.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2092
+    },
+    {
+      "article": "File:Canyon-diablo-meteorite.jpg",
+      "credit": "Geoffrey Notkin, Aerolite Meteorites of Tucson Original uploader was…",
+      "description": "Canyon Diablo iron meteorite (IIIAB) 2,641 grams. Note colorful natural patina. Image is missing a needed scale.",
+      "file": "Canyon-diablo-meteorite.jpg",
+      "height": 450,
+      "license": "CC BY-SA 2.5",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Canyon-diablo-meteorite.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Canyon-diablo-meteorite.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Canyon-diablo-meteorite.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 600
+    },
+    {
+      "article": "File:Dust storm in Black Rocks Desert nn.jpg",
+      "credit": "Brocken Inaglory",
+      "description": "Dust Storm in Black Rock Desert, Nevada (USA).",
+      "file": "Dust storm in Black Rocks Desert nn.jpg",
+      "height": 1381,
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dust_storm_in_Black_Rocks_Desert_nn.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Dust_storm_in_Black_Rocks_Desert_nn.jpg/960px-Dust_storm_in_Black_Rocks_Desert_nn.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/08/Dust_storm_in_Black_Rocks_Desert_nn.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1850
+    },
+    {
+      "article": "File:Cleanroom suit.jpg",
+      "credit": "Steve Jurvetson",
+      "description": "Group inspecting an optical circuit after the wafer dicing saw.",
+      "file": "Cleanroom suit.jpg",
+      "height": 684,
+      "license": "CC BY 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cleanroom_suit.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Cleanroom_suit.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Cleanroom_suit.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 919
+    },
+    {
+      "article": "File:Earth imaged by DSCOVR in 2021.png",
+      "credit": "NASA / DSCOVR",
+      "description": "Earth imaged by DSCOVR in 2021",
+      "file": "Earth imaged by DSCOVR in 2021.png",
+      "height": 2000,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Earth_imaged_by_DSCOVR_in_2021.png",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Earth_imaged_by_DSCOVR_in_2021.png/960px-Earth_imaged_by_DSCOVR_in_2021.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/39/Earth_imaged_by_DSCOVR_in_2021.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2000
+    },
+    {
+      "article": "File:EthylCorporationSign.jpg",
+      "credit": "Plazak",
+      "description": "Sign on an antique gasoline pump, advertising gasoline additive (tetraethyl lead) by the Ethyl Corporation. Photo taken at the highway rest stop on I-94 westbound, east of Bismarck, North Dakota, USA.",
+      "file": "EthylCorporationSign.jpg",
+      "height": 1800,
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:EthylCorporationSign.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/EthylCorporationSign.jpg/960px-EthylCorporationSign.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/bd/EthylCorporationSign.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1550
+    },
+    {
+      "article": "File:UK Imperial gallon petrol pump C.1989.png",
+      "credit": "Louiseldon",
+      "description": "A British petrol pump selling unleaded in Imperial Gallons C.1989",
+      "file": "UK Imperial gallon petrol pump C.1989.png",
+      "height": 726,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:UK_Imperial_gallon_petrol_pump_C.1989.png",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/UK_Imperial_gallon_petrol_pump_C.1989.png/960px-UK_Imperial_gallon_petrol_pump_C.1989.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a9/UK_Imperial_gallon_petrol_pump_C.1989.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1268
+    }
+  ],
+  "chicxulub-impact-iridium-crater": [
+    {
+      "article": "File:Naturalis-Trix-Trex-1.jpg",
+      "credit": "Hay Kranen",
+      "description": "Dinosaur skeleton 'Trix' in Naturalis (Leiden)",
+      "file": "Naturalis-Trix-Trex-1.jpg",
+      "height": 3024,
+      "license": "CC BY 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Naturalis-Trix-Trex-1.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Naturalis-Trix-Trex-1.jpg/960px-Naturalis-Trix-Trex-1.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Naturalis-Trix-Trex-1.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 4032
+    },
+    {
+      "article": "File:Stevns Klint, Cretaceous-Paleogene boundary.jpg",
+      "credit": "BasaltWeaver",
+      "description": "Stevns Klint, Cretaceous-Paleogene boundary - fiskler, grey clay layer inbetween over- and underlying chalk strata",
+      "file": "Stevns Klint, Cretaceous-Paleogene boundary.jpg",
+      "height": 3024,
+      "license": "CC BY 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Stevns_Klint,_Cretaceous-Paleogene_boundary.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Stevns_Klint%2C_Cretaceous-Paleogene_boundary.jpg/960px-Stevns_Klint%2C_Cretaceous-Paleogene_boundary.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Stevns_Klint%2C_Cretaceous-Paleogene_boundary.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 4032
+    },
+    {
+      "article": "File:BennuAsteroid.jpg",
+      "credit": "NASA/Goddard/University of Arizona",
+      "description": "This mosaic image of asteroid Bennu is composed of 12 PolyCam images collected on Dec. 2 by the OSIRIS-REx spacecraft from a range of 15 miles (24 km). The image was obtained at a 50° phase angle betw",
+      "file": "BennuAsteroid.jpg",
+      "height": 1125,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:BennuAsteroid.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/BennuAsteroid.jpg/960px-BennuAsteroid.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/32/BennuAsteroid.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1190
+    },
+    {
+      "article": "File:Chicxulub impact - artist impression.jpg",
+      "credit": "Donald E. Davis",
+      "description": "http://www2.jpl.nasa.gov/files/images/captions/p45062.txt: Chicxulub impact site December 28, 1994 This painting by Donald E. Davis depicts an asteroid slamming into tropical, shallow seas of the sulf",
+      "file": "Chicxulub impact - artist impression.jpg",
+      "height": 2228,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chicxulub_impact_-_artist_impression.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Chicxulub_impact_-_artist_impression.jpg/960px-Chicxulub_impact_-_artist_impression.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Chicxulub_impact_-_artist_impression.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2785
+    },
+    {
+      "article": "File:Cenote Zaci Yucatan 2008.jpg",
+      "credit": "Bernard DUPONT",
+      "description": "Valladolid, Yucatan, MEXICO",
+      "file": "Cenote Zaci Yucatan 2008.jpg",
+      "height": 2592,
+      "license": "CC BY-SA 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cenote_Zaci_Yucatan_2008.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Cenote_Zaci_Yucatan_2008.jpg/960px-Cenote_Zaci_Yucatan_2008.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Cenote_Zaci_Yucatan_2008.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3872
+    },
+    {
+      "article": "File:Erithacus rubecula with cocked head.jpg",
+      "credit": "Francis C. Franklin",
+      "description": "European Robin (Erithacus rubecula)",
+      "file": "Erithacus rubecula with cocked head.jpg",
+      "height": 2059,
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Erithacus_rubecula_with_cocked_head.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Erithacus_rubecula_with_cocked_head.jpg/960px-Erithacus_rubecula_with_cocked_head.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Erithacus_rubecula_with_cocked_head.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2574
+    }
+  ],
   "columbus-size-of-the-world-1492": [
     {
       "article": "File:Behaims Erdapfel.jpg",
@@ -2262,6 +2422,80 @@ window.PAGE_IMAGES = {
       "width": 13708
     }
   ],
+  "copernicus-tycho-and-kepler": [
+    {
+      "article": "File:1660 illustration of Claudius Ptolemy's geocentric model of the Universe.jpg",
+      "credit": "Andreas Cellarius",
+      "description": "1660 illustration of Claudius Ptolemy's geocentric model of the Universe",
+      "file": "1660 illustration of Claudius Ptolemy's geocentric model of the Universe.jpg",
+      "height": 10993,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:1660_illustration_of_Claudius_Ptolemy%27s_geocentric_model_of_the_Universe.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/1660_illustration_of_Claudius_Ptolemy%27s_geocentric_model_of_the_Universe.jpg/960px-1660_illustration_of_Claudius_Ptolemy%27s_geocentric_model_of_the_Universe.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/65/1660_illustration_of_Claudius_Ptolemy%27s_geocentric_model_of_the_Universe.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 12970
+    },
+    {
+      "article": "File:Copernican heliocentrism diagram-2.jpg",
+      "credit": "Copernican_heliocentrism_diagram.jpg: Own work from Copernicus 1543…",
+      "description": "Image of heliocentric model from Nicolaus Copernicus' \"De revolutionibus orbium coelestium\".",
+      "file": "Copernican heliocentrism diagram-2.jpg",
+      "height": 2630,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Copernican_heliocentrism_diagram-2.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Copernican_heliocentrism_diagram-2.jpg/960px-Copernican_heliocentrism_diagram-2.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/28/Copernican_heliocentrism_diagram-2.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3070
+    },
+    {
+      "article": "File:Tycho Brahe.JPG",
+      "credit": "Eduard Ender (1822-1883)",
+      "description": "Tycho Brahe",
+      "file": "Tycho Brahe.JPG",
+      "height": 1600,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tycho_Brahe.JPG",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Tycho_Brahe.JPG/960px-Tycho_Brahe.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Tycho_Brahe.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1081
+    },
+    {
+      "article": "File:Tycho-Brahe-Mural-Quadrant.jpg",
+      "credit": "Unknown authorUnknown author",
+      "description": "Tycho Brahe's mural quadrant in Uranienborg (Uraniborg). The quadrant (radius c. 194cm) was made from brass and was affixed to a wall that was oriented precisely north-south. The observer (right) view",
+      "file": "Tycho-Brahe-Mural-Quadrant.jpg",
+      "height": 2024,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tycho-Brahe-Mural-Quadrant.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Tycho-Brahe-Mural-Quadrant.jpg/960px-Tycho-Brahe-Mural-Quadrant.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Tycho-Brahe-Mural-Quadrant.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1499
+    },
+    {
+      "article": "File:OSIRIS Mars true color.jpg",
+      "credit": "ESA & MPS for OSIRIS Team MPS/UPD/LAM/IAA/RSSD/INTA/UPM/DASP/IDA, CC BY-SA…",
+      "description": "True color image of Mars taken by the OSIRIS instrument on the ESA Rosetta spacecraft during its February 2007 flyby of the planet. The image was generated using the OSIRIS orange (red), green, and bl",
+      "file": "OSIRIS Mars true color.jpg",
+      "height": 2205,
+      "license": "CC BY-SA 3.0 igo",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:OSIRIS_Mars_true_color.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/OSIRIS_Mars_true_color.jpg/960px-OSIRIS_Mars_true_color.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/02/OSIRIS_Mars_true_color.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2205
+    },
+    {
+      "article": "File:EllipticalOrbits.jpg",
+      "credit": "AstroOgier",
+      "description": "The figure shows at the top the relative orbit and at the bottom two absolute orbits for two stars revolving around each other. The eccentricity of the orbits is e = 0.6 and the heavier star (orange c",
+      "file": "EllipticalOrbits.jpg",
+      "height": 2207,
+      "license": "CC0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:EllipticalOrbits.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/EllipticalOrbits.jpg/960px-EllipticalOrbits.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/EllipticalOrbits.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2519
+    }
+  ],
   "discovery-of-insulin-1921-1922": [
     {
       "article": "File:Blausen 0301 Diabetes GlucoseMonitoring.png",
@@ -2346,6 +2580,228 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Inzul%C3%ADnov%C3%A1_pera.jpg/960px-Inzul%C3%ADnov%C3%A1_pera.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "url": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Inzul%C3%ADnov%C3%A1_pera.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 1000
+    }
+  ],
+  "discovery-of-neptune-1846": [
+    {
+      "article": "File:Uranus - Voyager 2.jpg",
+      "credit": "NASA",
+      "description": "Once considered one of the blander-looking planets, Uranus (pronounced YOOR un nus) has been revealed as a dynamic world with some of the brightest clouds in the outer solar system and 11 rings. The f",
+      "file": "Uranus - Voyager 2.jpg",
+      "height": 390,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Uranus_-_Voyager_2.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Uranus_-_Voyager_2.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Uranus_-_Voyager_2.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 400
+    },
+    {
+      "article": "File:22. Orbits of outer planets, with their positions (22722062366).jpg",
+      "credit": "Community Archives",
+      "description": "Slide produced by the Province of Ontario Picture Bureau, probably in the 1920s, for use in Ontario schools. Donated to the Community Archives of Belleville and Hastings County by Mike and Sue Mills i",
+      "file": "22. Orbits of outer planets, with their positions (22722062366).jpg",
+      "height": 1664,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:22._Orbits_of_outer_planets,_with_their_positions_(22722062366).jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/22._Orbits_of_outer_planets%2C_with_their_positions_%2822722062366%29.jpg/960px-22._Orbits_of_outer_planets%2C_with_their_positions_%2822722062366%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/fd/22._Orbits_of_outer_planets%2C_with_their_positions_%2822722062366%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1777
+    },
+    {
+      "article": "File:Urbain Jean Joseph Leverrier. Line engraving. Wellcome V0003533.jpg",
+      "credit": "",
+      "description": "Urbain Jean Joseph Leverrier. Line engraving. Iconographic Collections Keywords: portrait prints; engravings; Urbain Jean Joseph Leverrier",
+      "file": "Urbain Jean Joseph Leverrier. Line engraving. Wellcome V0003533.jpg",
+      "height": 3286,
+      "license": "CC BY 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Urbain_Jean_Joseph_Leverrier._Line_engraving._Wellcome_V0003533.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Urbain_Jean_Joseph_Leverrier._Line_engraving._Wellcome_V0003533.jpg/960px-Urbain_Jean_Joseph_Leverrier._Line_engraving._Wellcome_V0003533.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Urbain_Jean_Joseph_Leverrier._Line_engraving._Wellcome_V0003533.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2200
+    },
+    {
+      "article": "File:NHP 1879 Berlin Sternwarte Nordseite Tafel VI.jpg",
+      "credit": "Trigonometrische Abteilung der Landesaufnahme",
+      "description": "Royal Observatory in Berlin, Mean sea level benchmark 1879",
+      "file": "NHP 1879 Berlin Sternwarte Nordseite Tafel VI.jpg",
+      "height": 4817,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:NHP_1879_Berlin_Sternwarte_Nordseite_Tafel_VI.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/NHP_1879_Berlin_Sternwarte_Nordseite_Tafel_VI.jpg/960px-NHP_1879_Berlin_Sternwarte_Nordseite_Tafel_VI.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/fe/NHP_1879_Berlin_Sternwarte_Nordseite_Tafel_VI.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3200
+    },
+    {
+      "article": "File:Deutsches Museum München - 15803973590.jpg",
+      "credit": "tm-md",
+      "description": "The 9\"-aperture refractor telescope which was used by Johann Gottfried Galle at Berlin Observatory in 1846 for the discovery of Neptune. The telescope has an aperture of 24 cm and a focal length of 43",
+      "file": "Deutsches Museum München - 15803973590.jpg",
+      "height": 1646,
+      "license": "CC BY-SA 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Deutsches_Museum_M%C3%BCnchen_-_15803973590.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Deutsches_Museum_M%C3%BCnchen_-_15803973590.jpg/960px-Deutsches_Museum_M%C3%BCnchen_-_15803973590.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Deutsches_Museum_M%C3%BCnchen_-_15803973590.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1052
+    },
+    {
+      "article": "File:Neptune Full.jpg",
+      "credit": "NASA",
+      "description": "This enhanced-color picture of Neptune was produced from the last whole planet images taken through the green and orange filters on the Voyager 2 narrow angle camera. The images were taken at a range ",
+      "file": "Neptune Full.jpg",
+      "height": 2200,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Neptune_Full.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Neptune_Full.jpg/960px-Neptune_Full.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/56/Neptune_Full.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2200
+    }
+  ],
+  "eddington-1919-eclipse-einstein": [
+    {
+      "article": "File:Gravitational Lensing Diagram (2018-23-4149-Image).png",
+      "credit": "IMAGE: NASA, ESA, Ann Feild (STScI), Frank Summers (STScI)",
+      "description": "This diagram illustrates how rays of light from a distant galaxy or star can be bent by the gravity of an intervening galaxy cluster. As a result, an observer on Earth sees the distant object appear b",
+      "file": "Gravitational Lensing Diagram (2018-23-4149-Image).png",
+      "height": 2100,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gravitational_Lensing_Diagram_(2018-23-4149-Image).png",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Gravitational_Lensing_Diagram_%282018-23-4149-Image%29.png/960px-Gravitational_Lensing_Diagram_%282018-23-4149-Image%29.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Gravitational_Lensing_Diagram_%282018-23-4149-Image%29.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3000
+    },
+    {
+      "article": "File:Glare (166534597).jpeg",
+      "credit": "Tyto Albatraoz",
+      "description": "500px provided description: Practicing lens glare. Looking forward to natural shaft effect [#autumn ,#sky ,#sun ,#sunlight ,#light ,#tree ,#street lamp ,#glare ,#Tao Dan Park ,#tytoalbatraoz]",
+      "file": "Glare (166534597).jpeg",
+      "height": 1365,
+      "license": "CC BY 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Glare_(166534597).jpeg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Glare_%28166534597%29.jpeg/960px-Glare_%28166534597%29.jpeg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/97/Glare_%28166534597%29.jpeg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2048
+    },
+    {
+      "article": "File:Solar eclipse 1999 4.jpg",
+      "credit": "Luc Viatour",
+      "description": "Total Solar eclipse in France.",
+      "file": "Solar eclipse 1999 4.jpg",
+      "height": 3489,
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Solar_eclipse_1999_4.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Solar_eclipse_1999_4.jpg/960px-Solar_eclipse_1999_4.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Solar_eclipse_1999_4.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3543
+    },
+    {
+      "article": "File:Principe.jpeg",
+      "credit": "unknown author",
+      "description": "Island of Principe (Sao Tome and Principe), 1727. The inscription says: \"The ISLAND of PRINCESS lies between the Islands of FERNANDO PO & St. THOMÉ in the Latitude of 1 Degree 30 Minutes N. all belong",
+      "file": "Principe.jpeg",
+      "height": 490,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Principe.jpeg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Principe.jpeg/960px-Principe.jpeg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Principe.jpeg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1000
+    },
+    {
+      "article": "File:Sun breaking through clouds over ocean.jpg",
+      "credit": "bigwavephoto",
+      "description": "",
+      "file": "Sun breaking through clouds over ocean.jpg",
+      "height": 2928,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sun_breaking_through_clouds_over_ocean.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Sun_breaking_through_clouds_over_ocean.jpg/960px-Sun_breaking_through_clouds_over_ocean.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Sun_breaking_through_clouds_over_ocean.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 4392
+    },
+    {
+      "article": "File:Highest resolution image of the 1919 solar eclipse.tif",
+      "credit": "ESO/Landessternwarte Heidelberg-Königstuhl/F. W. Dyson, A. S. Eddington, &…",
+      "description": "Almost exactly 100 years ago, a remarkable event occurred: a total solar eclipse. This eclipse was special in more ways than one. Firstly, at just under seven minutes in duration, it was the longest s",
+      "file": "Highest resolution image of the 1919 solar eclipse.tif",
+      "height": 14191,
+      "license": "CC BY 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Highest_resolution_image_of_the_1919_solar_eclipse.tif",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Highest_resolution_image_of_the_1919_solar_eclipse.tif/lossy-page1-960px-Highest_resolution_image_of_the_1919_solar_eclipse.tif.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Highest_resolution_image_of_the_1919_solar_eclipse.tif?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 23800
+    }
+  ],
+  "eratosthenes-measuring-earth": [
+    {
+      "article": "File:Illustration showing the coast at Alexandria Wellcome L0051909.jpg",
+      "credit": "",
+      "description": "Illustration showing the coast at Alexandria Rare Books",
+      "file": "Illustration showing the coast at Alexandria Wellcome L0051909.jpg",
+      "height": 3312,
+      "license": "CC BY 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Illustration_showing_the_coast_at_Alexandria_Wellcome_L0051909.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Illustration_showing_the_coast_at_Alexandria_Wellcome_L0051909.jpg/960px-Illustration_showing_the_coast_at_Alexandria_Wellcome_L0051909.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/df/Illustration_showing_the_coast_at_Alexandria_Wellcome_L0051909.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 6468
+    },
+    {
+      "article": "File:Le Globe Terrestre presenté d'une maniere nouvelle.jpg",
+      "credit": "Salvador Lirelli",
+      "description": "This is a set of maps depicting the world on a Polar Projection and a Mercator's Projection by Salvador Lirelli, dedicated to the King of Sardinia and approved by the Royal Academy of Science of Turin",
+      "file": "Le Globe Terrestre presenté d'une maniere nouvelle.jpg",
+      "height": 2634,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Le_Globe_Terrestre_present%C3%A9_d%27une_maniere_nouvelle.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Le_Globe_Terrestre_present%C3%A9_d%27une_maniere_nouvelle.jpg/960px-Le_Globe_Terrestre_present%C3%A9_d%27une_maniere_nouvelle.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/20/Le_Globe_Terrestre_present%C3%A9_d%27une_maniere_nouvelle.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3214
+    },
+    {
+      "article": "File:Aswan Nile R23.jpg",
+      "credit": "Marc Ryckaert (MJJR)",
+      "description": "The Nile in Aswan, Egypt",
+      "file": "Aswan Nile R23.jpg",
+      "height": 2582,
+      "license": "CC BY 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aswan_Nile_R23.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Aswan_Nile_R23.jpg/960px-Aswan_Nile_R23.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Aswan_Nile_R23.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3888
+    },
+    {
+      "article": "File:Extending Shadow by using a hat on a stick.jpg",
+      "credit": "Erik Albers",
+      "description": "An old man puts his hat on a walking stick to extend his shadow in the evening sun.",
+      "file": "Extending Shadow by using a hat on a stick.jpg",
+      "height": 1375,
+      "license": "CC0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Extending_Shadow_by_using_a_hat_on_a_stick.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Extending_Shadow_by_using_a_hat_on_a_stick.jpg/960px-Extending_Shadow_by_using_a_hat_on_a_stick.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/83/Extending_Shadow_by_using_a_hat_on_a_stick.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2444
+    },
+    {
+      "article": "File:Eratosthenes.png",
+      "credit": "Lookang many thanks to author of original simulation = Todd K. Timberlake…",
+      "description": "Measurements taken at Alexandria and Syene. Eratosthenes calculated the circumference of the Earth without leaving Egypt. Eratosthenes knew that on the summer solstice at local noon in the Ancient Egy",
+      "file": "Eratosthenes.png",
+      "height": 542,
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eratosthenes.png",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/9/98/Eratosthenes.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/98/Eratosthenes.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 701
+    },
+    {
+      "article": "File:The Earth seen from Apollo 17.jpg",
+      "credit": "NASA/Apollo 17 crew; taken by either Harrison Schmitt or Ron Evans",
+      "description": "\"The Blue Marble\" is a famous photograph of the Earth taken on December 7, 1972, by the crew of the Apollo 17 spacecraft en route to the Moon at a distance of about 29,400 kilometres (18,300 mi). It s",
+      "file": "The Earth seen from Apollo 17.jpg",
+      "height": 3002,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Earth_seen_from_Apollo_17.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/The_Earth_seen_from_Apollo_17.jpg/960px-The_Earth_seen_from_Apollo_17.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/97/The_Earth_seen_from_Apollo_17.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3000
     }
   ],
   "ether-day-1846": [
@@ -2494,6 +2950,154 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/%22Florence_Nightingale%22_ward%2C_St._Thomas%27s_Hospital_Wellcome_L0014151.jpg/960px-%22Florence_Nightingale%22_ward%2C_St._Thomas%27s_Hospital_Wellcome_L0014151.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "url": "https://upload.wikimedia.org/wikipedia/commons/1/15/%22Florence_Nightingale%22_ward%2C_St._Thomas%27s_Hospital_Wellcome_L0014151.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 1655
+    }
+  ],
+  "galileo-moons-of-jupiter-1610": [
+    {
+      "article": "File:Galileo telescope replica.jpg",
+      "credit": "Michael Dunn",
+      "description": "A replica of the earliest surviving telescope attributed to Galileo Galilei, on display at the Griffith Observatory.",
+      "file": "Galileo telescope replica.jpg",
+      "height": 1200,
+      "license": "CC BY 2.5",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Galileo_telescope_replica.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Galileo_telescope_replica.jpg/960px-Galileo_telescope_replica.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Galileo_telescope_replica.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1600
+    },
+    {
+      "article": "File:Jupiter OPAL 2024.png",
+      "credit": "NASA/STSCI (S.T.A.R.S)",
+      "description": "Jupiter in true color by Hubble's \"Outer Planet Atmospheres Legacy RUSSIAN AND GERMAN \" - NOVMEBER 30 1410",
+      "file": "Jupiter OPAL 2024.png",
+      "height": 1639,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jupiter_OPAL_2024.png",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Jupiter_OPAL_2024.png/960px-Jupiter_OPAL_2024.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Jupiter_OPAL_2024.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1810
+    },
+    {
+      "article": "File:Medicean Stars.png",
+      "credit": "History of Science Collections, University of Oklahoma Libraries",
+      "description": "Galileo's drawings of Jupiter and its Medicean Stars from Sidereus Nuncius. Image courtesy of the History of Science Collections, University of Oklahoma Libraries.",
+      "file": "Medicean Stars.png",
+      "height": 1964,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Medicean_Stars.png",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Medicean_Stars.png/960px-Medicean_Stars.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Medicean_Stars.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1334
+    },
+    {
+      "article": "File:Jupiter-and-its-moons-amateur.jpg",
+      "credit": "user:salamander724",
+      "description": "Jupiter and four Galilean moons taken by Dobsonian telescope (Io was on the same line of sight with Jupiter, thus cannot be seen)",
+      "file": "Jupiter-and-its-moons-amateur.jpg",
+      "height": 1555,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jupiter-and-its-moons-amateur.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Jupiter-and-its-moons-amateur.jpg/960px-Jupiter-and-its-moons-amateur.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Jupiter-and-its-moons-amateur.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1554
+    },
+    {
+      "article": "File:Jupiter Family of Moons by Juno.png",
+      "credit": "NASA/JPL-Caltech/SwRI/MSSS/Kevin M. Gill",
+      "description": "A montage of Jupiter together with its Galilean (biggest) moons. All moons except Callisto are updated with Juno's latest images.",
+      "file": "Jupiter Family of Moons by Juno.png",
+      "height": 1654,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jupiter_Family_of_Moons_by_Juno.png",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Jupiter_Family_of_Moons_by_Juno.png/960px-Jupiter_Family_of_Moons_by_Juno.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/90/Jupiter_Family_of_Moons_by_Juno.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2081
+    },
+    {
+      "article": "File:2020 Lornetka Baigish 8x30.jpg",
+      "credit": "Jacek Halicki",
+      "description": "Baigish binocular 8x30",
+      "file": "2020 Lornetka Baigish 8x30.jpg",
+      "height": 3470,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2020_Lornetka_Baigish_8x30.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/2020_Lornetka_Baigish_8x30.jpg/960px-2020_Lornetka_Baigish_8x30.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/2020_Lornetka_Baigish_8x30.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 4670
+    }
+  ],
+  "halleys-comet-prediction": [
+    {
+      "article": "File:Bayeux Tapestry 32-33 comet Halley Harold.jpg",
+      "credit": "Myrabella",
+      "description": "Bayeux Tapestry - Scene 32 : men staring at Halley's Comet - Scene 33 : Harold at Westminster",
+      "file": "Bayeux Tapestry 32-33 comet Halley Harold.jpg",
+      "height": 2583,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bayeux_Tapestry_32-33_comet_Halley_Harold.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Bayeux_Tapestry_32-33_comet_Halley_Harold.jpg/960px-Bayeux_Tapestry_32-33_comet_Halley_Harold.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Bayeux_Tapestry_32-33_comet_Halley_Harold.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 4021
+    },
+    {
+      "article": "File:Edmond Halley 072 old version.jpg",
+      "credit": "Richard Phillips",
+      "description": "Edmond Halley (1656-1741)",
+      "file": "Edmond Halley 072 old version.jpg",
+      "height": 598,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Edmond_Halley_072_old_version.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Edmond_Halley_072_old_version.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Edmond_Halley_072_old_version.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 370
+    },
+    {
+      "article": "File:PSM V76 D021 Orbit of the planets and halley comet.png",
+      "credit": "Unknown authorUnknown author",
+      "description": "Orbit of the planets and halley comet",
+      "file": "PSM V76 D021 Orbit of the planets and halley comet.png",
+      "height": 1265,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:PSM_V76_D021_Orbit_of_the_planets_and_halley_comet.png",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/PSM_V76_D021_Orbit_of_the_planets_and_halley_comet.png/960px-PSM_V76_D021_Orbit_of_the_planets_and_halley_comet.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/91/PSM_V76_D021_Orbit_of_the_planets_and_halley_comet.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1619
+    },
+    {
+      "article": "File:Komeet, RP-P-OB-103.449.jpg",
+      "credit": "Rijksmuseum",
+      "description": "IdentificatieTitel(s): KomeetObjecttype: prent Objectnummer: RP-P-OB-103.449Opschriften / Merken: verzamelaarsmerk, verso, gestempeld: Lugt 2228Omschrijving: Een komeet aan een nachtelijke hemel.Verva",
+      "file": "Komeet, RP-P-OB-103.449.jpg",
+      "height": 2634,
+      "license": "CC0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Komeet,_RP-P-OB-103.449.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Komeet%2C_RP-P-OB-103.449.jpg/960px-Komeet%2C_RP-P-OB-103.449.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Komeet%2C_RP-P-OB-103.449.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3820
+    },
+    {
+      "article": "File:Smyth Daylight View over Table Bay Showing the Great Comet of 1843.jpg",
+      "credit": "Charles Piazzi Smyth",
+      "description": "An eyewitness account of the Great Comet of 1843 painted by the astronomer Charles Piazzi Smyth.",
+      "file": "Smyth Daylight View over Table Bay Showing the Great Comet of 1843.jpg",
+      "height": 1280,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Smyth_Daylight_View_over_Table_Bay_Showing_the_Great_Comet_of_1843.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Smyth_Daylight_View_over_Table_Bay_Showing_the_Great_Comet_of_1843.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Smyth_Daylight_View_over_Table_Bay_Showing_the_Great_Comet_of_1843.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 867
+    },
+    {
+      "article": "File:Lspn comet halley.jpg",
+      "credit": "NASA/W. Liller",
+      "description": "Comet 1P/Halley as taken March 8, 1986 by W. Liller, Easter Island, part of the International Halley Watch (IHW) Large Scale Phenomena Network.",
+      "file": "Lspn comet halley.jpg",
+      "height": 1036,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lspn_comet_halley.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Lspn_comet_halley.jpg/960px-Lspn_comet_halley.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Lspn_comet_halley.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1492
     }
   ],
   "james-lind-scurvy-1747": [
@@ -2864,6 +3468,154 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Penicillin_poster_5.40.tif/lossy-page1-960px-Penicillin_poster_5.40.tif.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Penicillin_poster_5.40.tif?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 2395
+    }
+  ],
+  "plate-tectonics-wegener-tharp": [
+    {
+      "article": "File:Political Map of South America and Africa Adapted to Woodbridge's Geography.jpg",
+      "credit": "William Woodbridge",
+      "description": "Political Map of South America and Africa",
+      "file": "Political Map of South America and Africa Adapted to Woodbridge's Geography.jpg",
+      "height": 2666,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Political_Map_of_South_America_and_Africa_Adapted_to_Woodbridge%27s_Geography.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Political_Map_of_South_America_and_Africa_Adapted_to_Woodbridge%27s_Geography.jpg/960px-Political_Map_of_South_America_and_Africa_Adapted_to_Woodbridge%27s_Geography.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Political_Map_of_South_America_and_Africa_Adapted_to_Woodbridge%27s_Geography.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 4000
+    },
+    {
+      "article": "File:Mesosaurus fossil (Cropped).jpg",
+      "credit": "Kevmin https://commons.wikimedia.org/wiki/User:Kevmin",
+      "description": "Mesosaurus fossil (Cropped from original)",
+      "file": "Mesosaurus fossil (Cropped).jpg",
+      "height": 345,
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mesosaurus_fossil_(Cropped).jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Mesosaurus_fossil_%28Cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Mesosaurus_fossil_%28Cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 371
+    },
+    {
+      "article": "File:Pangaea Breakup.gif",
+      "credit": "Carie Frantz (Carie027)",
+      "description": "Animation of the breakup of Pangaea, based on a USGS figure: https://pubs.usgs.gov/gip/dynamic/historical.html",
+      "file": "Pangaea Breakup.gif",
+      "height": 257,
+      "license": "CC0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pangaea_Breakup.gif",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Pangaea_Breakup.gif?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Pangaea_Breakup.gif?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 312
+    },
+    {
+      "article": "File:Wegener Expedition-1929 10.jpg",
+      "credit": "Wegener, Alfred Lothar",
+      "description": "Boat 'Krabbe. Photograph of the preparatory expedition 1929 Greenland",
+      "file": "Wegener Expedition-1929 10.jpg",
+      "height": 3460,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wegener_Expedition-1929_10.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Wegener_Expedition-1929_10.jpg/960px-Wegener_Expedition-1929_10.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Wegener_Expedition-1929_10.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 4090
+    },
+    {
+      "article": "File:Iceland's Mid-Atlantic Ridge during snow.jpg",
+      "credit": "This work taken by Bar Harel. If you want to reuse it outside Wikimedia…",
+      "description": "A shot taken from a plane over Iceland's south-western part of the mountain range caused by the Mid-Atlantic Ridge (Reykjanes Ridge). The shot is pointing towards the south-east (taken from above the ",
+      "file": "Iceland's Mid-Atlantic Ridge during snow.jpg",
+      "height": 3609,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Iceland%27s_Mid-Atlantic_Ridge_during_snow.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Iceland%27s_Mid-Atlantic_Ridge_during_snow.jpg/960px-Iceland%27s_Mid-Atlantic_Ridge_during_snow.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/49/Iceland%27s_Mid-Atlantic_Ridge_during_snow.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 5975
+    },
+    {
+      "article": "File:Tectonic plates.png",
+      "credit": "Map:USGS Description:Muriel Gottrop~commonswiki",
+      "description": "English text version of Image:Tectonic plates (empty).svg Tectonic plates of the Earth. From wikipedia.en, retrieved from USGS site: http://pubs.usgs.gov/publications/text/slabs.html Original Image UR",
+      "file": "Tectonic plates.png",
+      "height": 4600,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tectonic_plates.png",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Tectonic_plates.png/960px-Tectonic_plates.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Tectonic_plates.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 6740
+    }
+  ],
+  "pluto-discovery-and-flyby": [
+    {
+      "article": "File:Flagstaff-Lowell Observatory-1894-McAllister Dome-1995.jpg",
+      "credit": "Marine 69-71",
+      "description": "Lowell Observatory-McAllister Dome",
+      "file": "Flagstaff-Lowell Observatory-1894-McAllister Dome-1995.jpg",
+      "height": 3456,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flagstaff-Lowell_Observatory-1894-McAllister_Dome-1995.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Flagstaff-Lowell_Observatory-1894-McAllister_Dome-1995.jpg/960px-Flagstaff-Lowell_Observatory-1894-McAllister_Dome-1995.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/32/Flagstaff-Lowell_Observatory-1894-McAllister_Dome-1995.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 4608
+    },
+    {
+      "article": "File:The Telescope that Discovered Pluto.jpg",
+      "credit": "James Jones",
+      "description": "Clyde William Tombaugh used a 13-inch telescope (an astrograph, to be precise) within this building to image Pluto.",
+      "file": "The Telescope that Discovered Pluto.jpg",
+      "height": 2048,
+      "license": "CC BY 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Telescope_that_Discovered_Pluto.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/The_Telescope_that_Discovered_Pluto.jpg/960px-The_Telescope_that_Discovered_Pluto.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/ad/The_Telescope_that_Discovered_Pluto.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1536
+    },
+    {
+      "article": "File:Pluto discovery plates.png",
+      "credit": "Clyde Tombaugh",
+      "description": "Original plates from Clyde Tombaugh's discovery of Pluto. (apparent magnitude +15.1)",
+      "file": "Pluto discovery plates.png",
+      "height": 1101,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pluto_discovery_plates.png",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Pluto_discovery_plates.png/960px-Pluto_discovery_plates.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Pluto_discovery_plates.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1779
+    },
+    {
+      "article": "File:Pluto in True Color - High-Res.jpg",
+      "credit": "NASA/Johns Hopkins University Applied Physics Laboratory/Southwest Research…",
+      "description": "Pluto's image taken by New Horizons on July 14, 2015, from a range of 22,025 miles (35,445 kilometers). The striking features on Pluto are clearly visible, including the bright expanse of Pluto's icy,",
+      "file": "Pluto in True Color - High-Res.jpg",
+      "height": 8000,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pluto_in_True_Color_-_High-Res.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Pluto_in_True_Color_-_High-Res.jpg/960px-Pluto_in_True_Color_-_High-Res.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Pluto_in_True_Color_-_High-Res.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 8000
+    },
+    {
+      "article": "File:PIA19703-PlutoFlyby-NewHorizons-ArtistConcept-20150709.jpg",
+      "credit": "NASA/Johns Hopkins University Applied Physics Laboratory/Southwest Research…",
+      "description": "PIA19703: NASA Missions Have Their Eyes Peeled on Pluto (Artist's Concept) http://photojournal.jpl.nasa.gov/catalog/PIA19703 This artist's concept shows NASA's fleet of observatories busily gathering ",
+      "file": "PIA19703-PlutoFlyby-NewHorizons-ArtistConcept-20150709.jpg",
+      "height": 833,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:PIA19703-PlutoFlyby-NewHorizons-ArtistConcept-20150709.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/PIA19703-PlutoFlyby-NewHorizons-ArtistConcept-20150709.jpg/960px-PIA19703-PlutoFlyby-NewHorizons-ArtistConcept-20150709.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/ad/PIA19703-PlutoFlyby-NewHorizons-ArtistConcept-20150709.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1041
+    },
+    {
+      "article": "File:Pluto-01 Stern 03 Pluto Color TXT.jpg",
+      "credit": "NASA / Johns Hopkins University Applied Physics Laboratory / Southwest…",
+      "description": "NASA's New Horizons spacecraft captured this high-resolution enhanced color view of Pluto on July 14, 2015. The image combines blue, red and infrared images taken by the Ralph/Multispectral Visual Ima",
+      "file": "Pluto-01 Stern 03 Pluto Color TXT.jpg",
+      "height": 8000,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pluto-01_Stern_03_Pluto_Color_TXT.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Pluto-01_Stern_03_Pluto_Color_TXT.jpg/960px-Pluto-01_Stern_03_Pluto_Color_TXT.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Pluto-01_Stern_03_Pluto_Color_TXT.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 8000
     }
   ],
   "polio-vaccine-salk-1954": [
