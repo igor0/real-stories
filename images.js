@@ -2373,7 +2373,18 @@ window.PAGE_IMAGES = {
       "url": "https://upload.wikimedia.org/wikipedia/commons/2/22/Ether_Day%2C_or_The_First_Operation_with_Ether_by_Robert_C._Hinckley.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 2048
     },
-    null
+    {
+      "article": "File:Inside the Ether Dome at Massachusetts General Hospital.jpg",
+      "credit": "Kenneth C. Zirkel",
+      "description": "Inside the Ether Dome at Massachusetts General Hospital, Boston, Massachusetts",
+      "file": "Inside the Ether Dome at Massachusetts General Hospital.jpg",
+      "height": 2400,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Inside_the_Ether_Dome_at_Massachusetts_General_Hospital.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Inside_the_Ether_Dome_at_Massachusetts_General_Hospital.jpg/960px-Inside_the_Ether_Dome_at_Massachusetts_General_Hospital.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Inside_the_Ether_Dome_at_Massachusetts_General_Hospital.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3600
+    }
   ],
   "florence-nightingale-hospital-reform": [
     {
@@ -2486,7 +2497,18 @@ window.PAGE_IMAGES = {
       "url": "https://upload.wikimedia.org/wikipedia/commons/2/23/James_Lind-conqueror_of_scurvy.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 4027
     },
-    null,
+    {
+      "article": "File:James Lind by Chalmers.jpg",
+      "credit": "George Chalmers",
+      "description": "Portrait of James Lind (1716-1794)",
+      "file": "James Lind by Chalmers.jpg",
+      "height": 551,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:James_Lind_by_Chalmers.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d4/James_Lind_by_Chalmers.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/James_Lind_by_Chalmers.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 468
+    },
     {
       "article": "File:Citrus fruits.jpg",
       "credit": "Scott Bauer, USDA",
