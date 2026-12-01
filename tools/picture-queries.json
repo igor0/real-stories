@@ -1,450 +1,617 @@
 {
-  "eratosthenes-measuring-earth": [
+  "archimedes-crown-buoyancy": [
     {
-      "line": "Long ago in Egypt, a man named Eratosthenes ran a giant library.",
+      "line": "A king had a new golden crown.",
       "queries": [
-        "Library of Alexandria illustration",
-        "Great Library of Alexandria engraving"
+        "ancient Greek gold wreath",
+        "golden wreath crown museum"
       ]
     },
     {
-      "line": "He wondered: how big is the whole Earth?",
+      "line": "He worried that the goldsmith had cheated and mixed in silver.",
       "queries": [
-        "Earth globe antique",
-        "Earth from space"
+        "gold and silver nuggets",
+        "silver ingot"
       ]
     },
     {
-      "line": "In a town to the south, the noon Sun shone straight down a deep well.",
+      "line": "He asked a clever man named Archimedes to find out.",
       "queries": [
-        "Aswan Nile",
-        "old stone well",
-        "Eratosthenes well Aswan"
+        "Domenico Fetti Archimedes",
+        "Archimedes painting"
       ]
     },
     {
-      "line": "In his city, on the same day, a stick still made a shadow.",
+      "line": "Climbing into his bath, Archimedes saw the water rise.",
       "queries": [
-        "gnomon shadow",
-        "stick shadow sun",
-        "obelisk shadow"
+        "bathtub water",
+        "Archimedes bath engraving"
       ]
     },
     {
-      "line": "That meant the ground curved between the two cities.",
+      "line": "He shouted \"Eureka!\" That means \"I found it!\"",
       "queries": [
-        "Eratosthenes measure of Earth circumference diagram",
-        "Eratosthenes experiment"
+        "Eureka Archimedes illustration",
+        "Archimedes eureka"
       ]
     },
     {
-      "line": "He measured the shadow and worked out the size of the Earth. He was almost right!",
+      "line": "A crown with silver in it pushes away more water. The goldsmith had cheated!",
       "queries": [
-        "Blue Marble Earth",
-        "Earth seen from space Apollo"
+        "water displacement measuring cup",
+        "Archimedes principle diagram"
       ]
     }
   ],
-  "copernicus-tycho-and-kepler": [
+  "galileo-falling-objects-apollo-15": [
     {
-      "line": "Long ago, people thought the Sun and planets went around the Earth.",
+      "line": "Long ago, people thought heavy things fall faster than light things.",
       "queries": [
-        "geocentric model illustration",
-        "Ptolemaic system diagram"
+        "Aristotle bust",
+        "Aristotle painting"
       ]
     },
     {
-      "line": "Copernicus said: no, the Earth goes around the Sun!",
+      "line": "Galileo said: everything falls the same, if air doesn’t get in the way.",
       "queries": [
-        "Copernican heliocentric system",
-        "Copernicus De revolutionibus diagram"
+        "Galileo Galilei portrait Sustermans",
+        "Galileo painting"
       ]
     },
     {
-      "line": "Tycho Brahe, a man with a metal nose, measured the planets every night.",
+      "line": "He rolled balls down long ramps to test it.",
       "queries": [
-        "Tycho Brahe portrait",
-        "Tycho Brahe painting"
+        "Galileo inclined plane",
+        "Galileo ramp experiment museum"
       ]
     },
     {
-      "line": "He built giant measuring tools on his own island.",
+      "line": "A story says he dropped balls from the Leaning Tower of Pisa.",
       "queries": [
-        "Tycho Brahe mural quadrant",
-        "Uraniborg"
+        "Leaning Tower of Pisa",
+        "Pisa tower"
       ]
     },
     {
-      "line": "Kepler used Tycho’s numbers to study Mars for years and years.",
+      "line": "In 1971, an astronaut dropped a hammer and a feather on the Moon, where there is no air.",
       "queries": [
-        "Mars planet",
-        "Johannes Kepler portrait"
+        "Apollo 15 hammer feather",
+        "Apollo 15 David Scott Moon"
       ]
     },
     {
-      "line": "He found that planets move in stretched circles called ellipses.",
+      "line": "They landed at exactly the same time!",
       "queries": [
-        "Kepler first law ellipse diagram",
-        "elliptical orbit diagram"
+        "feather",
+        "falcon feather"
       ]
     }
   ],
-  "galileo-moons-of-jupiter-1610": [
+  "magdeburg-hemispheres-1650s": [
     {
-      "line": "Galileo built a telescope and pointed it at the night sky.",
+      "line": "We live at the bottom of an ocean of air, but we don’t feel it pushing.",
       "queries": [
-        "Galileo telescope museum",
-        "Galileo Galilei telescope replica"
+        "blue sky clouds",
+        "atmosphere from space"
       ]
     },
     {
-      "line": "He looked at Jupiter, a big, bright planet.",
+      "line": "Otto von Guericke built a pump that sucked the air out of things.",
       "queries": [
-        "Jupiter planet Cassini",
-        "Jupiter true color"
+        "Guericke air pump",
+        "Otto von Guericke vacuum pump"
       ]
     },
     {
-      "line": "Next to Jupiter he saw three tiny stars in a line.",
+      "line": "He put two metal bowls together and pumped out the air inside.",
       "queries": [
-        "Sidereus Nuncius Jupiter moons sketches",
-        "Galileo Medicean stars drawing"
+        "Magdeburg hemispheres museum",
+        "Magdeburg hemispheres Deutsches Museum"
       ]
     },
     {
-      "line": "The next night, the little stars had moved!",
+      "line": "Then teams of horses tried to pull the bowls apart.",
       "queries": [
-        "Jupiter and moons through telescope",
-        "Jupiter with Galilean moons amateur"
+        "Magdeburg hemispheres engraving horses",
+        "Guericke horses experiment"
       ]
     },
     {
-      "line": "They were moons going around Jupiter!",
+      "line": "They couldn’t! The air outside was pressing the bowls together.",
       "queries": [
-        "Galilean moons montage",
-        "Io Europa Ganymede Callisto"
+        "Magdeburg hemispheres demonstration",
+        "Magdeburg Guericke statue"
       ]
     },
     {
-      "line": "You can see them too, with binoculars!",
+      "line": "When he let the air back in, the bowls came apart easily.",
       "queries": [
-        "binoculars",
-        "child stargazing binoculars"
+        "Magdeburg hemispheres replica",
+        "hemispheres vacuum demonstration"
       ]
     }
   ],
-  "halleys-comet-prediction": [
+  "newton-gravity-apple-and-moon": [
     {
-      "line": "Long ago, people were scared when a comet appeared in the sky.",
+      "line": "A sickness closed Isaac Newton’s school, so he went home to the family farm.",
       "queries": [
-        "Bayeux Tapestry Halley comet",
-        "comet medieval illustration"
+        "Woolsthorpe Manor",
+        "Woolsthorpe Manor apple tree"
       ]
     },
     {
-      "line": "Edmond Halley studied old records of comets.",
+      "line": "He saw an apple fall and wondered: what pulls it down?",
       "queries": [
-        "Edmond Halley portrait",
-        "Halley painting"
+        "apple falling tree",
+        "Newton apple tree Woolsthorpe"
       ]
     },
     {
-      "line": "He found that one comet came back about every 76 years!",
+      "line": "Does the same pull reach all the way up to the Moon?",
       "queries": [
-        "Halley comet orbit diagram",
-        "comet orbit animation"
+        "Moon full",
+        "Moon over trees night"
       ]
     },
     {
-      "line": "He said: it will come back in 1758.",
+      "line": "Imagine a cannon on a giant mountain, firing faster and faster.",
       "queries": [
-        "1758 comet return",
-        "comet 18th century engraving"
+        "Newton cannonball",
+        "Newton mountain cannon orbit"
       ]
     },
     {
-      "line": "Halley didn’t live to see it, but on Christmas night 1758, the comet came back!",
+      "line": "Fire fast enough, and the ball falls all the way around the Earth!",
       "queries": [
-        "comet painting night sky",
-        "Great Comet painting"
+        "International Space Station orbit Earth",
+        "satellite orbit Earth"
       ]
     },
     {
-      "line": "It will come again in 2061. Maybe you will see it!",
+      "line": "The Moon is falling around the Earth too. That’s gravity!",
       "queries": [
-        "Halley comet 1986 photo",
-        "Halley comet Liller"
+        "Moon and Earth from space",
+        "Earthrise Moon"
       ]
     }
   ],
-  "discovery-of-neptune-1846": [
+  "speed-of-light-ole-romer-1676": [
     {
-      "line": "Astronomers watched the planet Uranus move around the Sun.",
+      "line": "When you switch on a light, it seems to reach you instantly.",
       "queries": [
-        "Uranus planet Voyager",
-        "Uranus true color"
+        "lit candle dark",
+        "flashlight beam"
       ]
     },
     {
-      "line": "But Uranus kept going the wrong way, as if something was pulling it.",
+      "line": "Ole Rømer watched Jupiter’s moon Io slide behind Jupiter.",
       "queries": [
-        "Uranus orbit diagram",
-        "solar system outer planets orbits"
+        "Io Jupiter Cassini",
+        "Io moon"
       ]
     },
     {
-      "line": "Le Verrier did huge sums to find the hidden planet.",
+      "line": "He used it like a clock in the sky.",
       "queries": [
-        "Urbain Le Verrier portrait",
-        "Le Verrier statue Paris Observatory"
+        "17th century telescope",
+        "Paris Observatory 17th century"
       ]
     },
     {
-      "line": "He wrote a letter: look right here!",
+      "line": "When Earth was far from Jupiter, Io was late!",
       "queries": [
-        "Berlin Observatory 1846",
-        "old Berlin Observatory"
+        "Rømer speed of light diagram",
+        "Earth Jupiter orbits diagram"
       ]
     },
     {
-      "line": "That night, astronomers in Berlin found a new planet!",
+      "line": "The light had farther to travel. Light takes time!",
       "queries": [
-        "Fraunhofer refractor Berlin",
-        "historic refracting telescope"
+        "sunlight rays",
+        "light beam laser"
       ]
     },
     {
-      "line": "It was Neptune, the blue planet, found with math!",
+      "line": "Light is so fast it could zoom around the Earth seven times in one second!",
       "queries": [
-        "Neptune Voyager 2",
-        "Neptune planet"
+        "Earth at night from space",
+        "Earth globe"
       ]
     }
   ],
-  "plate-tectonics-wegener-tharp": [
+  "franklin-kite-and-lightning-rod": [
     {
-      "line": "Look at a map: South America and Africa fit like puzzle pieces!",
+      "line": "Long ago, lightning set houses and churches on fire.",
       "queries": [
-        "South America Africa map",
-        "Atlantic Ocean map continents"
+        "lightning strike",
+        "lightning storm night"
       ]
     },
     {
-      "line": "Alfred Wegener found the same fossils on both sides of the ocean.",
+      "line": "Ben Franklin wondered: is lightning a giant electric spark?",
       "queries": [
-        "Mesosaurus fossil",
-        "Glossopteris fossil"
+        "Benjamin Franklin portrait Duplessis",
+        "Benjamin Franklin painting"
       ]
     },
     {
-      "line": "He said the continents were once joined, then drifted apart.",
+      "line": "In a storm, he flew a kite with a metal key on the string.",
       "queries": [
-        "Pangaea map",
-        "Pangaea animation"
+        "Franklin kite Currier Ives",
+        "Franklin kite experiment"
       ]
     },
     {
-      "line": "Most scientists laughed. Continents can’t move!",
+      "line": "A spark jumped from the key. Lightning is electricity!",
       "queries": [
-        "Alfred Wegener Greenland",
-        "Alfred Wegener expedition"
+        "Benjamin West Franklin drawing electricity from the sky",
+        "electric spark"
       ]
     },
     {
-      "line": "Years later, Marie Tharp mapped the ocean floor and found a giant crack.",
+      "line": "It was very dangerous. Never, ever try it!",
       "queries": [
-        "Mid-Atlantic Ridge map",
-        "ocean floor bathymetry Atlantic"
+        "thunderstorm clouds",
+        "dark storm clouds"
       ]
     },
     {
-      "line": "Now we know the land moves, as slowly as your fingernails grow!",
+      "line": "He invented the lightning rod to keep buildings safe.",
       "queries": [
-        "tectonic plates map",
-        "Iceland rift Thingvellir"
+        "lightning rod roof",
+        "lightning conductor church"
       ]
     }
   ],
-  "eddington-1919-eclipse-einstein": [
+  "priestley-lavoisier-and-oxygen": [
     {
-      "line": "Einstein had a strange idea: the Sun can bend starlight.",
+      "line": "Joseph Priestley focused sunlight with a big lens.",
       "queries": [
-        "gravitational lensing diagram",
-        "light bending sun diagram"
+        "burning glass lens",
+        "magnifying glass sunlight"
       ]
     },
     {
-      "line": "But stars next to the Sun are too hard to see.",
+      "line": "He heated a red powder, and a new gas came out.",
       "queries": [
-        "Sun glare sky",
-        "the Sun"
+        "mercury(II) oxide red powder",
+        "Priestley laboratory equipment"
       ]
     },
     {
-      "line": "Except during a total eclipse, when the Moon covers the Sun!",
+      "line": "In this gas, a candle burned extra bright!",
       "queries": [
-        "total solar eclipse corona",
-        "total eclipse 2017"
+        "candle flame",
+        "bright candle flame"
       ]
     },
     {
-      "line": "In 1919, scientists sailed to an island near Africa to watch one.",
+      "line": "A mouse in a jar of this gas stayed lively for a long time.",
       "queries": [
-        "Príncipe island",
-        "Sao Tome and Principe coast"
+        "house mouse",
+        "mouse"
       ]
     },
     {
-      "line": "Clouds covered the sky! Then, just in time, they began to clear.",
+      "line": "A French scientist named Lavoisier called the gas oxygen.",
       "queries": [
-        "clouds sun breaking through",
-        "eclipse through clouds"
+        "Lavoisier laboratory",
+        "Antoine Lavoisier David painting"
       ]
     },
     {
-      "line": "The photos showed the stars had moved. Einstein was right!",
+      "line": "Oxygen is in the air we breathe, every moment of every day!",
       "queries": [
-        "1919 eclipse Eddington photograph",
-        "1919 solar eclipse plate"
+        "forest fresh air",
+        "child running field"
       ]
     }
   ],
-  "pluto-discovery-and-flyby": [
+  "galvani-frog-legs-volta-battery": [
     {
-      "line": "Astronomers wondered: is there another planet past Neptune?",
+      "line": "Luigi Galvani was studying frogs in his lab.",
       "queries": [
-        "Lowell Observatory",
-        "Lowell Observatory dome"
+        "Galvani frog experiment engraving",
+        "Galvani De viribus electricitatis"
       ]
     },
     {
-      "line": "A farm boy named Clyde built his own telescopes and got a job looking for it.",
+      "line": "When metal touched a frog’s leg, the leg kicked!",
       "queries": [
-        "Clyde Tombaugh telescope",
-        "homemade telescope"
+        "Galvani frog legs experiment",
+        "frog legs electricity illustration"
       ]
     },
     {
-      "line": "He compared photos of stars, looking for a dot that moved.",
+      "line": "Galvani thought the electricity came from the frog.",
       "queries": [
-        "Pluto discovery plates",
-        "blink comparator"
+        "green frog",
+        "frog"
       ]
     },
     {
-      "line": "In 1930 he found it! A girl named Venetia, age 11, named it Pluto.",
+      "line": "Alessandro Volta said: no, it comes from two different metals.",
       "queries": [
-        "Pluto Hubble",
-        "Pluto discovery 1930"
+        "Alessandro Volta portrait",
+        "Volta painting"
       ]
     },
     {
-      "line": "In 2015, a spacecraft flew all the way to Pluto.",
+      "line": "He stacked metal discs with salty cloth in between.",
       "queries": [
-        "New Horizons spacecraft",
-        "New Horizons Pluto flyby artist"
+        "Voltaic pile museum",
+        "Volta pile Tempio Voltiano"
       ]
     },
     {
-      "line": "Pluto has a giant heart on it!",
+      "line": "It was the first battery!",
       "queries": [
-        "Pluto true color heart",
-        "Pluto New Horizons"
+        "batteries",
+        "AA batteries"
       ]
     }
   ],
-  "age-of-earth-clair-patterson-lead": [
+  "michael-faraday-electromagnetic-induction-1831": [
     {
-      "line": "How old is the Earth? A scientist named Clair Patterson wanted to find out.",
+      "line": "Michael Faraday was a poor boy who worked for a bookbinder.",
       "queries": [
-        "early Earth illustration",
-        "Hadean Earth artist"
+        "bookbinding workshop",
+        "bookbinder 19th century"
       ]
     },
     {
-      "line": "He studied a rock from space: a meteorite.",
+      "line": "He read the science books he was binding, and he loved them.",
       "queries": [
-        "Canyon Diablo meteorite",
-        "iron meteorite"
+        "old books library",
+        "antique books"
       ]
     },
     {
-      "line": "But tiny bits of lead dust kept getting into his tests.",
+      "line": "He got a job washing bottles for a famous scientist, and learned everything.",
       "queries": [
-        "laboratory glassware 1950s",
-        "dust particles"
+        "Faraday laboratory Royal Institution painting",
+        "Royal Institution"
       ]
     },
     {
-      "line": "So he built the cleanest lab in the world.",
+      "line": "People knew electricity could make a magnet. Could a magnet make electricity?",
       "queries": [
-        "clean room laboratory",
-        "cleanroom suit"
+        "bar magnet",
+        "horseshoe magnet"
       ]
     },
     {
-      "line": "The answer: the Earth is about four and a half billion years old!",
+      "line": "He pushed a magnet into a coil of wire, and electricity flowed!",
       "queries": [
-        "Earth from space Blue Marble",
-        "Earth DSCOVR"
+        "Faraday induction experiment",
+        "Faraday coil magnet"
       ]
     },
     {
-      "line": "He found the lead came from car fuel, and fought to take it out.",
+      "line": "Power stations still make electricity this way today.",
       "queries": [
-        "Ethyl gasoline pump antique",
-        "leaded gasoline sign"
-      ]
-    },
-    {
-      "line": "Today, gasoline has no lead, and children are healthier.",
-      "queries": [
-        "unleaded petrol pump",
-        "gas station pump"
+        "electric generator power station",
+        "wind turbines"
       ]
     }
   ],
-  "chicxulub-impact-iridium-crater": [
+  "mendeleev-periodic-table-gallium": [
     {
-      "line": "Dinosaurs lived for millions of years, and then they disappeared.",
+      "line": "Everything is made of building blocks called elements.",
       "queries": [
-        "Tyrannosaurus skeleton museum",
-        "dinosaur skeleton"
+        "chemical elements samples",
+        "periodic table of elements samples"
       ]
     },
     {
-      "line": "Scientists found a thin layer of clay in rocks in Italy.",
+      "line": "Dmitri Mendeleev wrote each element on a card.",
       "queries": [
-        "Gubbio K-T boundary",
-        "Cretaceous Paleogene boundary layer"
+        "Mendeleev",
+        "Mendeleev desk cards"
       ]
     },
     {
-      "line": "It was full of iridium, a metal that comes from space rocks.",
+      "line": "He moved the cards around and saw a pattern!",
       "queries": [
-        "asteroid",
-        "asteroid Bennu"
+        "Mendeleev periodic table 1869",
+        "Mendeleev first periodic table"
       ]
     },
     {
-      "line": "A giant asteroid must have hit the Earth!",
+      "line": "He left gaps for elements nobody had found yet.",
       "queries": [
-        "Chicxulub impact artist",
-        "asteroid impact painting Don Davis"
+        "Mendeleev table gaps",
+        "Mendeleev 1871 table"
       ]
     },
     {
-      "line": "The crater was found, buried under Mexico.",
+      "line": "Then one was found: gallium, a metal that melts in your hand!",
       "queries": [
-        "Chicxulub crater gravity map",
-        "Yucatan cenote"
+        "gallium melting hand",
+        "gallium crystals"
       ]
     },
     {
-      "line": "Some dinosaurs survived. Today we call them birds!",
+      "line": "Today his table hangs in classrooms all over the world.",
       "queries": [
-        "robin bird",
-        "colorful bird"
+        "periodic table",
+        "periodic table poster classroom"
+      ]
+    }
+  ],
+  "discovery-of-x-rays-rontgen-1895": [
+    {
+      "line": "Wilhelm Röntgen was doing an experiment in a dark room.",
+      "queries": [
+        "Crookes tube",
+        "cathode ray tube antique"
+      ]
+    },
+    {
+      "line": "Across the room, a screen began to glow!",
+      "queries": [
+        "fluorescent screen glow",
+        "glowing green screen dark"
+      ]
+    },
+    {
+      "line": "Invisible rays were passing right through paper and wood!",
+      "queries": [
+        "X-ray tube antique",
+        "Roentgen laboratory"
+      ]
+    },
+    {
+      "line": "He took a picture of his wife’s hand. It showed her bones and her ring!",
+      "queries": [
+        "Hand mit Ringen",
+        "first X-ray Anna Bertha Roentgen"
+      ]
+    },
+    {
+      "line": "He called them X-rays, because X means “unknown.”",
+      "queries": [
+        "X-ray hand modern",
+        "hand x-ray"
+      ]
+    },
+    {
+      "line": "Today, doctors use X-rays to see broken bones.",
+      "queries": [
+        "X-ray broken arm",
+        "radiograph fracture"
+      ]
+    }
+  ],
+  "discovery-of-radioactivity-becquerel-curies": [
+    {
+      "line": "Henri Becquerel had a glowing rock that contained uranium.",
+      "queries": [
+        "uraninite pitchblende",
+        "uranium ore"
+      ]
+    },
+    {
+      "line": "It was cloudy, so he put the rock and a wrapped photo plate in a dark drawer.",
+      "queries": [
+        "wooden drawer",
+        "grey cloudy sky Paris"
+      ]
+    },
+    {
+      "line": "Later, the plate showed a picture anyway! The rock gave off invisible rays.",
+      "queries": [
+        "Becquerel plate uranium 1896",
+        "Becquerel photographic plate"
+      ]
+    },
+    {
+      "line": "Marie and Pierre Curie wanted to know more.",
+      "queries": [
+        "Curie laboratory",
+        "Pierre and Marie Curie laboratory"
+      ]
+    },
+    {
+      "line": "They boiled and stirred tonnes of rock in an old shed.",
+      "queries": [
+        "Curie shed rue Lhomond",
+        "Curie hangar"
+      ]
+    },
+    {
+      "line": "They found new elements. One, called radium, glowed in the dark!",
+      "queries": [
+        "radium glow dark",
+        "radium luminous dial"
+      ]
+    }
+  ],
+  "rutherford-gold-foil-nucleus-1909": [
+    {
+      "line": "Everything is made of tiny atoms. But what’s inside an atom?",
+      "queries": [
+        "atom illustration",
+        "atom model"
+      ]
+    },
+    {
+      "line": "Scientists fired tiny particles at a very thin sheet of gold.",
+      "queries": [
+        "gold leaf",
+        "gold foil"
+      ]
+    },
+    {
+      "line": "Almost all of them went straight through.",
+      "queries": [
+        "Geiger Marsden experiment diagram",
+        "Rutherford gold foil experiment"
+      ]
+    },
+    {
+      "line": "But a few bounced right back!",
+      "queries": [
+        "Rutherford scattering diagram",
+        "gold foil scattering"
+      ]
+    },
+    {
+      "line": "So an atom has a tiny, heavy middle, called the nucleus.",
+      "queries": [
+        "Rutherford atom model",
+        "atomic nucleus illustration"
+      ]
+    },
+    {
+      "line": "If an atom were as big as a stadium, the middle would be the size of a pea!",
+      "queries": [
+        "stadium aerial view",
+        "green peas"
+      ]
+    }
+  ],
+  "splitting-the-atom-meitner-frisch-1938": [
+    {
+      "line": "Lise Meitner was a scientist who studied tiny atoms.",
+      "queries": [
+        "Kaiser Wilhelm Institute chemistry Berlin",
+        "old laboratory 1930s"
+      ]
+    },
+    {
+      "line": "She had to escape from Germany to Sweden, with just a small suitcase.",
+      "queries": [
+        "old suitcase",
+        "vintage suitcase"
+      ]
+    },
+    {
+      "line": "Her friend sent a puzzling letter: uranium had turned into barium!",
+      "queries": [
+        "old letter handwriting",
+        "vintage letter envelope"
+      ]
+    },
+    {
+      "line": "On a snowy walk, Lise and her nephew worked out the answer.",
+      "queries": [
+        "snowy forest Sweden",
+        "winter forest path snow"
+      ]
+    },
+    {
+      "line": "The atom had split in two, like a wobbly water drop!",
+      "queries": [
+        "nuclear fission diagram",
+        "water drop splash"
+      ]
+    },
+    {
+      "line": "Splitting atoms makes huge amounts of energy, used in power stations today.",
+      "queries": [
+        "nuclear power plant cooling towers",
+        "nuclear power station"
       ]
     }
   ]
