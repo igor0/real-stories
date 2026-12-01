@@ -2570,6 +2570,80 @@ window.PAGE_IMAGES = {
       "width": 2519
     }
   ],
+  "darwin-wallace-natural-selection": [
+    {
+      "article": "File:HMS Beagle by Conrad Martens.jpg",
+      "credit": "Conrad Martens (1801 - 21 August 1878)",
+      "description": "HMS Beagle at Tierra del Fuego (painted by Conrad Martens). HMS Beagle in the seaways of Tierra del Fuego, painting by Conrad Martens during the voyage of the Beagle (1831-1836), from The Illustrated ",
+      "file": "HMS Beagle by Conrad Martens.jpg",
+      "height": 821,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:HMS_Beagle_by_Conrad_Martens.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/HMS_Beagle_by_Conrad_Martens.jpg/960px-HMS_Beagle_by_Conrad_Martens.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/22/HMS_Beagle_by_Conrad_Martens.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1235
+    },
+    {
+      "article": "File:Galápagos tortoise (Chelonoidis nigra) Santa Cruz.jpg",
+      "credit": "Charles J. Sharp",
+      "description": "Head of a male Galápagos tortoise (Chelonoidis nigra) feeding on Santa Cruz Island, Galapagos Islands.",
+      "file": "Galápagos tortoise (Chelonoidis nigra) Santa Cruz.jpg",
+      "height": 2048,
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gal%C3%A1pagos_tortoise_(Chelonoidis_nigra)_Santa_Cruz.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Gal%C3%A1pagos_tortoise_%28Chelonoidis_nigra%29_Santa_Cruz.jpg/960px-Gal%C3%A1pagos_tortoise_%28Chelonoidis_nigra%29_Santa_Cruz.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Gal%C3%A1pagos_tortoise_%28Chelonoidis_nigra%29_Santa_Cruz.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3072
+    },
+    {
+      "article": "File:Darwin's finches by Gould.jpg",
+      "credit": "John Gould (14.Sep.1804 - 3.Feb.1881)",
+      "description": "Darwin's finches or Galapagos finches. Darwin, 1845. Journal of researches into the natural history and geology of the countries visited during the voyage of H.M.S. Beagle round the world, under the C",
+      "file": "Darwin's finches by Gould.jpg",
+      "height": 1319,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Darwin%27s_finches_by_Gould.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Darwin%27s_finches_by_Gould.jpg/960px-Darwin%27s_finches_by_Gould.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Darwin%27s_finches_by_Gould.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1748
+    },
+    {
+      "article": "File:Darwin tree cut.png",
+      "credit": "Charles Darwin",
+      "description": "Charles Darwin's 1837 sketch, his first diagram of an evolutionary tree from his First Notebook on Transmutation of Species (1837) on view at the the Museum of Natural History in Manhattan. Interpreta",
+      "file": "Darwin tree cut.png",
+      "height": 612,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Darwin_tree_cut.png",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/0/09/Darwin_tree_cut.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/09/Darwin_tree_cut.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 620
+    },
+    {
+      "article": "File:Magnificent Bird of Paradise Mivart.png",
+      "credit": "",
+      "description": "",
+      "file": "Magnificent Bird of Paradise Mivart.png",
+      "height": 918,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Magnificent_Bird_of_Paradise_Mivart.png",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Magnificent_Bird_of_Paradise_Mivart.png/960px-Magnificent_Bird_of_Paradise_Mivart.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/94/Magnificent_Bird_of_Paradise_Mivart.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1174
+    },
+    {
+      "article": "File:Tree of life by Haeckel.jpg",
+      "credit": "Ernst Haeckel",
+      "description": "Ernst Haeckel's \"tree of life\", Darwin's metaphorical description of the pattern of universal common descent made literal by his greatest popularizer in the German scientific world. This is the Englis",
+      "file": "Tree of life by Haeckel.jpg",
+      "height": 2856,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tree_of_life_by_Haeckel.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Tree_of_life_by_Haeckel.jpg/960px-Tree_of_life_by_Haeckel.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/de/Tree_of_life_by_Haeckel.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1804
+    }
+  ],
   "discovery-of-insulin-1921-1922": [
     {
       "article": "File:Blausen 0301 Diabetes GlucoseMonitoring.png",
@@ -3618,6 +3692,154 @@ window.PAGE_IMAGES = {
       "width": 12000
     }
   ],
+  "jane-goodall-chimpanzees-gombe": [
+    {
+      "article": "File:Lake Tanganyika shores.jpg",
+      "credit": "MKANZA BENSON TANU",
+      "description": "Shores of Lake Tanganyika",
+      "file": "Lake Tanganyika shores.jpg",
+      "height": 1000,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lake_Tanganyika_shores.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Lake_Tanganyika_shores.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Lake_Tanganyika_shores.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 750
+    },
+    {
+      "article": "File:Chimpanzee Tree.jpg",
+      "credit": "Thecodemachine",
+      "description": "Chimpanzee in a Tree",
+      "file": "Chimpanzee Tree.jpg",
+      "height": 3376,
+      "license": "CC0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chimpanzee_Tree.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Chimpanzee_Tree.jpg/960px-Chimpanzee_Tree.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/55/Chimpanzee_Tree.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 6000
+    },
+    {
+      "article": "File:Jos Schippers - Portrait of a chimpanzee.jpg",
+      "credit": "Jos Schippers",
+      "description": "",
+      "file": "Jos Schippers - Portrait of a chimpanzee.jpg",
+      "height": 4067,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jos_Schippers_-_Portrait_of_a_chimpanzee.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Jos_Schippers_-_Portrait_of_a_chimpanzee.jpg/960px-Jos_Schippers_-_Portrait_of_a_chimpanzee.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Jos_Schippers_-_Portrait_of_a_chimpanzee.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 5000
+    },
+    {
+      "article": "File:Termite mound-Tanzania.jpg",
+      "credit": "Vierka Maráková, Slovakia",
+      "description": "Termite Mound in Tanzania",
+      "file": "Termite mound-Tanzania.jpg",
+      "height": 1203,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Termite_mound-Tanzania.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Termite_mound-Tanzania.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Termite_mound-Tanzania.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 800
+    },
+    {
+      "article": "File:Stick tool use by chimpanzees.png",
+      "credit": "William Daniel Snyder",
+      "description": "Stick tool use by a wild (left) and captive (right) chimpanzee",
+      "file": "Stick tool use by chimpanzees.png",
+      "height": 1500,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Stick_tool_use_by_chimpanzees.png",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Stick_tool_use_by_chimpanzees.png/960px-Stick_tool_use_by_chimpanzees.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/12/Stick_tool_use_by_chimpanzees.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3000
+    },
+    {
+      "article": "File:Chimpanzee mother with baby.jpg",
+      "credit": "derekkeats",
+      "description": "Chimpanzee mother with baby",
+      "file": "Chimpanzee mother with baby.jpg",
+      "height": 800,
+      "license": "CC BY-SA 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chimpanzee_mother_with_baby.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/5/57/Chimpanzee_mother_with_baby.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/57/Chimpanzee_mother_with_baby.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 528
+    }
+  ],
+  "leeuwenhoek-microorganisms": [
+    {
+      "article": "File:Réplica del microscopio de Leeuwenhoek.jpg",
+      "credit": "Moira Costa, Fotografia:Teresa Llordés",
+      "description": "Index of all categories 0 A B C D E F G H I J K L M N O P Q R S T U V W X Y Z {{{breadcrumb}}}",
+      "file": "Réplica del microscopio de Leeuwenhoek.jpg",
+      "height": 334,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:R%C3%A9plica_del_microscopio_de_Leeuwenhoek.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3e/R%C3%A9plica_del_microscopio_de_Leeuwenhoek.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/R%C3%A9plica_del_microscopio_de_Leeuwenhoek.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 500
+    },
+    {
+      "article": "File:Delft lake in febr..JPG",
+      "credit": "Natubes",
+      "description": "Delft lake in february.",
+      "file": "Delft lake in febr..JPG",
+      "height": 2736,
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Delft_lake_in_febr..JPG",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Delft_lake_in_febr..JPG/960px-Delft_lake_in_febr..JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/Delft_lake_in_febr..JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3648
+    },
+    {
+      "article": "File:Mikrofoto.de-Vorticella 4.jpg",
+      "credit": "Frank Fox",
+      "description": "Vorticella species",
+      "file": "Mikrofoto.de-Vorticella 4.jpg",
+      "height": 667,
+      "license": "CC BY-SA 3.0 de",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mikrofoto.de-Vorticella_4.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Mikrofoto.de-Vorticella_4.jpg/960px-Mikrofoto.de-Vorticella_4.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/00/Mikrofoto.de-Vorticella_4.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1000
+    },
+    {
+      "article": "File:Plate XXVIII - Illustrations to Leeuwenhoeks Letter on the animalcules found on Duckweed.jpg",
+      "credit": "Unknown draughtsman of Antoni van Leeuwenhoek",
+      "description": "Dobell Plate XXVIII - Illustrations to Leeuwenhoeks Letter on the animalcules found on Duckweed. Reduced from the engravings published in Phil. Trans. (1703) (in the original drawings, in red crayons,",
+      "file": "Plate XXVIII - Illustrations to Leeuwenhoeks Letter on the animalcules found on Duckweed.jpg",
+      "height": 2671,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Plate_XXVIII_-_Illustrations_to_Leeuwenhoeks_Letter_on_the_animalcules_found_on_Duckweed.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Plate_XXVIII_-_Illustrations_to_Leeuwenhoeks_Letter_on_the_animalcules_found_on_Duckweed.jpg/960px-Plate_XXVIII_-_Illustrations_to_Leeuwenhoeks_Letter_on_the_animalcules_found_on_Duckweed.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/50/Plate_XXVIII_-_Illustrations_to_Leeuwenhoeks_Letter_on_the_animalcules_found_on_Duckweed.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2611
+    },
+    {
+      "article": "File:Gresham College from Record of RS.jpg",
+      "credit": "Unknown artist, after an illustration in John Ward, Lives of the Professors…",
+      "description": "View from above of Gresham College, London, as it was in the eighteenth century",
+      "file": "Gresham College from Record of RS.jpg",
+      "height": 387,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gresham_College_from_Record_of_RS.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/9/96/Gresham_College_from_Record_of_RS.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/96/Gresham_College_from_Record_of_RS.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 584
+    },
+    {
+      "article": "File:Diatoms through the microscope.jpg",
+      "credit": "Prof. Gordon T. Taylor, Stony Brook University",
+      "description": "Assorted diatoms as seen through a microscope. These specimens were living between crystals of annual sea ice in McMurdo Sound, Antarctica. Image digitized from original 35mm Ektachrome slide. These t",
+      "file": "Diatoms through the microscope.jpg",
+      "height": 1180,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Diatoms_through_the_microscope.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Diatoms_through_the_microscope.jpg/960px-Diatoms_through_the_microscope.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/31/Diatoms_through_the_microscope.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1796
+    }
+  ],
   "london-cholera-1854": [
     {
       "article": "File:Rookery St Giles.jpg",
@@ -3692,6 +3914,80 @@ window.PAGE_IMAGES = {
       "width": 4032
     }
   ],
+  "lucy-and-laetoli-footprints": [
+    {
+      "article": "File:Fonds Raymonde Bonnefille - Ethiopie, Hadar - Mission 1973 - Paysage Hadar avec voiture (MédiHAL 5354623).jpg",
+      "credit": "French National Research Institute for Sustainable Development / National…",
+      "description": "Photograph of the Hadar region in Ethiopia. The vastness of the landscape is striking. Mountains are visible in the background. The vegetation is sparse. The earth begins to turn to sand. There is no ",
+      "file": "Fonds Raymonde Bonnefille - Ethiopie, Hadar - Mission 1973 - Paysage Hadar avec voiture (MédiHAL 5354623).jpg",
+      "height": 2450,
+      "license": "Licence Ouverte",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fonds_Raymonde_Bonnefille_-_Ethiopie,_Hadar_-_Mission_1973_-_Paysage_Hadar_avec_voiture_(M%C3%A9diHAL_5354623).jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Fonds_Raymonde_Bonnefille_-_Ethiopie%2C_Hadar_-_Mission_1973_-_Paysage_Hadar_avec_voiture_%28M%C3%A9diHAL_5354623%29.jpg/960px-Fonds_Raymonde_Bonnefille_-_Ethiopie%2C_Hadar_-_Mission_1973_-_Paysage_Hadar_avec_voiture_%28M%C3%A9diHAL_5354623%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Fonds_Raymonde_Bonnefille_-_Ethiopie%2C_Hadar_-_Mission_1973_-_Paysage_Hadar_avec_voiture_%28M%C3%A9diHAL_5354623%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3686
+    },
+    {
+      "article": "File:Excavation of a large animal fossil bone at Nesher Ramla.jpg",
+      "credit": "ד\"ר יוסי זיידנר - Yossi Zaidner",
+      "description": "נשר רמלה הוא אתר ארכאולוגי-פרהיסטורי שהתגלה בעקבות פעולות חציבה במפעל נשר רמלה בשפלה. האתר נמצא בתוך שקע קרסטי גדול, תחת כיפת השמים. חפירות האתר חשפו שכבות ארכאולוגיות עמוקות המעידות על ביקורים חוזרים",
+      "file": "Excavation of a large animal fossil bone at Nesher Ramla.jpg",
+      "height": 2336,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Excavation_of_a_large_animal_fossil_bone_at_Nesher_Ramla.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Excavation_of_a_large_animal_fossil_bone_at_Nesher_Ramla.jpg/960px-Excavation_of_a_large_animal_fossil_bone_at_Nesher_Ramla.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/39/Excavation_of_a_large_animal_fossil_bone_at_Nesher_Ramla.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3504
+    },
+    {
+      "article": "File:Reconstruction of the fossil skeleton of \"Lucy\" the Australopithecus afarensis.jpg",
+      "credit": "120",
+      "description": "« Lucy » skeleton (AL 288-1) Australopithecus afarensis, cast from Museum national d'histoire naturelle, Paris",
+      "file": "Reconstruction of the fossil skeleton of \"Lucy\" the Australopithecus afarensis.jpg",
+      "height": 2413,
+      "license": "CC BY 2.5",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Reconstruction_of_the_fossil_skeleton_of_%22Lucy%22_the_Australopithecus_afarensis.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Reconstruction_of_the_fossil_skeleton_of_%22Lucy%22_the_Australopithecus_afarensis.jpg/960px-Reconstruction_of_the_fossil_skeleton_of_%22Lucy%22_the_Australopithecus_afarensis.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Reconstruction_of_the_fossil_skeleton_of_%22Lucy%22_the_Australopithecus_afarensis.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1000
+    },
+    {
+      "article": "File:\"Lucy\" Australopithecus.jpg",
+      "credit": "Lamminiaz",
+      "description": "\"Lucy\" Australopithecus the Museum of Evolution, Warsaw, Poland",
+      "file": "\"Lucy\" Australopithecus.jpg",
+      "height": 4000,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%22Lucy%22_Australopithecus.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/%22Lucy%22_Australopithecus.jpg/960px-%22Lucy%22_Australopithecus.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/35/%22Lucy%22_Australopithecus.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3000
+    },
+    {
+      "article": "File:NHM - Laetoli Fußspuren.jpg",
+      "credit": "Wolfgang Sauber",
+      "description": "Natural History Museum, Vienna ( Austria ). Casts of the Laetoli footprints.",
+      "file": "NHM - Laetoli Fußspuren.jpg",
+      "height": 2454,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:NHM_-_Laetoli_Fu%C3%9Fspuren.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/NHM_-_Laetoli_Fu%C3%9Fspuren.jpg/960px-NHM_-_Laetoli_Fu%C3%9Fspuren.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/0f/NHM_-_Laetoli_Fu%C3%9Fspuren.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3996
+    },
+    {
+      "article": "File:Footprints to follow at the beach of Gopalpur on the sea.jpg",
+      "credit": "Soulful sunshine",
+      "description": "Footprints to follow at the beach of Gopalpur on the sea",
+      "file": "Footprints to follow at the beach of Gopalpur on the sea.jpg",
+      "height": 1280,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Footprints_to_follow_at_the_beach_of_Gopalpur_on_the_sea.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Footprints_to_follow_at_the_beach_of_Gopalpur_on_the_sea.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Footprints_to_follow_at_the_beach_of_Gopalpur_on_the_sea.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 772
+    }
+  ],
   "magdeburg-hemispheres-1650s": [
     {
       "article": "File:Top of Atmosphere.jpg",
@@ -3764,6 +4060,154 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Magdeburg_hemispheres_small.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
       "url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Magdeburg_hemispheres_small.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 245
+    }
+  ],
+  "martha-last-passenger-pigeon": [
+    {
+      "article": "File:Flock of passenger pigeons.jpg",
+      "credit": "Frank Bond",
+      "description": "Flock of passenger pigeons.",
+      "file": "Flock of passenger pigeons.jpg",
+      "height": 1399,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flock_of_passenger_pigeons.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Flock_of_passenger_pigeons.jpg/960px-Flock_of_passenger_pigeons.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Flock_of_passenger_pigeons.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2416
+    },
+    {
+      "article": "File:John J. Audubon - Passenger Pigeon - Google Art Project.jpg",
+      "credit": "John James Audubon",
+      "description": "",
+      "file": "John J. Audubon - Passenger Pigeon - Google Art Project.jpg",
+      "height": 3813,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:John_J._Audubon_-_Passenger_Pigeon_-_Google_Art_Project.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/John_J._Audubon_-_Passenger_Pigeon_-_Google_Art_Project.jpg/960px-John_J._Audubon_-_Passenger_Pigeon_-_Google_Art_Project.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/John_J._Audubon_-_Passenger_Pigeon_-_Google_Art_Project.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3001
+    },
+    {
+      "article": "File:Passenger pigeon shoot.jpg",
+      "credit": "Smith Bennett[1]",
+      "description": "Passenger pigeon flock being hunted in Louisiana. The Illustrated Shooting and Dramatic News.",
+      "file": "Passenger pigeon shoot.jpg",
+      "height": 3165,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Passenger_pigeon_shoot.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Passenger_pigeon_shoot.jpg/960px-Passenger_pigeon_shoot.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/89/Passenger_pigeon_shoot.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 4294
+    },
+    {
+      "article": "File:Lake at the Zoo, Cincinnati, Ohio (NYPL b12647398-69529).tiff",
+      "credit": "Detroit Publishing Company",
+      "description": "* 1907-1908. First series with divided backs (for message and address) exclusively.",
+      "file": "Lake at the Zoo, Cincinnati, Ohio (NYPL b12647398-69529).tiff",
+      "height": 1599,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lake_at_the_Zoo,_Cincinnati,_Ohio_(NYPL_b12647398-69529).tiff",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Lake_at_the_Zoo%2C_Cincinnati%2C_Ohio_%28NYPL_b12647398-69529%29.tiff/lossy-page1-960px-Lake_at_the_Zoo%2C_Cincinnati%2C_Ohio_%28NYPL_b12647398-69529%29.tiff.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Lake_at_the_Zoo%2C_Cincinnati%2C_Ohio_%28NYPL_b12647398-69529%29.tiff?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2368
+    },
+    {
+      "article": "File:Martha last passenger pigeon 1912.jpg",
+      "credit": "Enno Meyer",
+      "description": "Martha the last passenger pigeon.",
+      "file": "Martha last passenger pigeon 1912.jpg",
+      "height": 2206,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Martha_last_passenger_pigeon_1912.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Martha_last_passenger_pigeon_1912.jpg/960px-Martha_last_passenger_pigeon_1912.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Martha_last_passenger_pigeon_1912.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1587
+    },
+    {
+      "article": "File:Weisskopf Seeadler haliaeetus leucocephalus 8 amk.jpg",
+      "credit": "AngMoKio",
+      "description": "Bald eagle",
+      "file": "Weisskopf Seeadler haliaeetus leucocephalus 8 amk.jpg",
+      "height": 2675,
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Weisskopf_Seeadler_haliaeetus_leucocephalus_8_amk.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Weisskopf_Seeadler_haliaeetus_leucocephalus_8_amk.jpg/960px-Weisskopf_Seeadler_haliaeetus_leucocephalus_8_amk.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Weisskopf_Seeadler_haliaeetus_leucocephalus_8_amk.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2000
+    }
+  ],
+  "mary-anning-ichthyosaur": [
+    {
+      "article": "File:Lias Cliff, West of Lyme Regis - geograph.org.uk - 771487.jpg",
+      "credit": "Nigel Chadwick",
+      "description": "Lias Cliff, West of Lyme Regis Excellent for Ammonites.",
+      "file": "Lias Cliff, West of Lyme Regis - geograph.org.uk - 771487.jpg",
+      "height": 480,
+      "license": "CC BY-SA 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lias_Cliff,_West_of_Lyme_Regis_-_geograph.org.uk_-_771487.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Lias_Cliff%2C_West_of_Lyme_Regis_-_geograph.org.uk_-_771487.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Lias_Cliff%2C_West_of_Lyme_Regis_-_geograph.org.uk_-_771487.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 640
+    },
+    {
+      "article": "File:Ammonite Fossil at Lyme Regis in England.jpg",
+      "credit": "Mark Ireland (https://www.flickr.com/people/mark_i_geo/)",
+      "description": "Ammonite fossil at Lyme Regis in England.",
+      "file": "Ammonite Fossil at Lyme Regis in England.jpg",
+      "height": 685,
+      "license": "CC BY 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ammonite_Fossil_at_Lyme_Regis_in_England.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Ammonite_Fossil_at_Lyme_Regis_in_England.jpg/960px-Ammonite_Fossil_at_Lyme_Regis_in_England.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/99/Ammonite_Fossil_at_Lyme_Regis_in_England.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1024
+    },
+    {
+      "article": "File:Ichthyosaurus sp. skull.jpg",
+      "credit": "Gary Todd",
+      "description": "Natural History Museum, London, England, UK. Complete indexed photo collection at WorldHistoryPics.com.",
+      "file": "Ichthyosaurus sp. skull.jpg",
+      "height": 3456,
+      "license": "CC0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ichthyosaurus_sp._skull.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Ichthyosaurus_sp._skull.jpg/960px-Ichthyosaurus_sp._skull.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Ichthyosaurus_sp._skull.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 5184
+    },
+    {
+      "article": "File:Ichthyosaurus sp 2.jpg",
+      "credit": "Ballista at English Wikipedia",
+      "description": "Photographer: User:Ballista from Dinosaurland, Lyme Regis, England",
+      "file": "Ichthyosaurus sp 2.jpg",
+      "height": 827,
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ichthyosaurus_sp_2.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Ichthyosaurus_sp_2.jpg/960px-Ichthyosaurus_sp_2.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/45/Ichthyosaurus_sp_2.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2523
+    },
+    {
+      "article": "File:Ichthyosaur hharder.png",
+      "credit": "Heinrich Harder (1858-1935)",
+      "description": "This Painting shows a ichthyosaur of an undetermined genus and was made to illustrate one card of a set of 30 collector cards from \"Tiere der Urwelt\" (Animals of the Prehistoric World). From the serie",
+      "file": "Ichthyosaur hharder.png",
+      "height": 411,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ichthyosaur_hharder.png",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Ichthyosaur_hharder.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Ichthyosaur_hharder.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 660
+    },
+    {
+      "article": "File:Mary Anning painting.jpg",
+      "credit": "Credited to 'Mr. Grey' in Crispin Tickell's book 'Mary Anning of Lyme Regis'…",
+      "description": "Portrait of Mary Anning with her dog Tray and the Golden Cap outcrop in the background, Natural History Museum, London. This painting was owned by her brother Joseph, and presented to the museum in 19",
+      "file": "Mary Anning painting.jpg",
+      "height": 7283,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mary_Anning_painting.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Mary_Anning_painting.jpg/960px-Mary_Anning_painting.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Mary_Anning_painting.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 5633
     }
   ],
   "mendeleev-periodic-table-gallium": [
@@ -3912,6 +4356,80 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/2013-10-03_Fierza_Hydroelectric_Power_Station%2C_Albania_0632.jpg/960px-2013-10-03_Fierza_Hydroelectric_Power_Station%2C_Albania_0632.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "url": "https://upload.wikimedia.org/wikipedia/commons/0/0a/2013-10-03_Fierza_Hydroelectric_Power_Station%2C_Albania_0632.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 5472
+    }
+  ],
+  "monarch-butterfly-migration-urquhart": [
+    {
+      "article": "File:Monarch Butterfly Danaus plexippus on Milkweed Hybrid 2800px.jpg",
+      "credit": "Photo by and (c)2008 Derek Ramsey (Ram-Man)",
+      "description": "Photograph of a female Monarch Butterflyen (Danaus plexippus en ) on a Mexican Milkweeden (Asclepias curassavica en 'Silky Gold'). The picture was taken in Aston Township, Pennsylvania.",
+      "file": "Monarch Butterfly Danaus plexippus on Milkweed Hybrid 2800px.jpg",
+      "height": 1850,
+      "license": "GFDL 1.2",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Monarch_Butterfly_Danaus_plexippus_on_Milkweed_Hybrid_2800px.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Monarch_Butterfly_Danaus_plexippus_on_Milkweed_Hybrid_2800px.jpg/960px-Monarch_Butterfly_Danaus_plexippus_on_Milkweed_Hybrid_2800px.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Monarch_Butterfly_Danaus_plexippus_on_Milkweed_Hybrid_2800px.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2800
+    },
+    {
+      "article": "File:Monarch Tagging - Summer of 2019 (e627dbc5-0e5c-45b8-a30e-792d63175c98).jpg",
+      "credit": "NPS",
+      "description": "Butterfly with a sticker on its wing Pipestone caught and tagged monarch butterflies for the first time in 2019 Keywords: pipestone; monarch; butterfly; tag; tagging",
+      "file": "Monarch Tagging - Summer of 2019 (e627dbc5-0e5c-45b8-a30e-792d63175c98).jpg",
+      "height": 1365,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Monarch_Tagging_-_Summer_of_2019_(e627dbc5-0e5c-45b8-a30e-792d63175c98).jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Monarch_Tagging_-_Summer_of_2019_%28e627dbc5-0e5c-45b8-a30e-792d63175c98%29.jpg/960px-Monarch_Tagging_-_Summer_of_2019_%28e627dbc5-0e5c-45b8-a30e-792d63175c98%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Monarch_Tagging_-_Summer_of_2019_%28e627dbc5-0e5c-45b8-a30e-792d63175c98%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2048
+    },
+    {
+      "article": "File:Monarch Migration map.jpg",
+      "credit": "National Park Service",
+      "description": "Monarch Butterfly Migration map",
+      "file": "Monarch Migration map.jpg",
+      "height": 625,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Monarch_Migration_map.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Monarch_Migration_map.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Monarch_Migration_map.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 875
+    },
+    {
+      "article": "File:Cerro Pelón (San Luis de la Paz, Guanajuato).jpg",
+      "credit": "Juan Carlos Fonseca Mata",
+      "description": "Cerro Pelón en el municipio de San Luis de la Paz, Guanajuato, México.",
+      "file": "Cerro Pelón (San Luis de la Paz, Guanajuato).jpg",
+      "height": 5487,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cerro_Pel%C3%B3n_(San_Luis_de_la_Paz,_Guanajuato).jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Cerro_Pel%C3%B3n_%28San_Luis_de_la_Paz%2C_Guanajuato%29.jpg/960px-Cerro_Pel%C3%B3n_%28San_Luis_de_la_Paz%2C_Guanajuato%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Cerro_Pel%C3%B3n_%28San_Luis_de_la_Paz%2C_Guanajuato%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 7316
+    },
+    {
+      "article": "File:Monarch butterfly rush 2.jpg",
+      "credit": "Scott Clark from Lexington KY, USA",
+      "description": "¡Mariposa Monarcha in Michocan Mexico",
+      "file": "Monarch butterfly rush 2.jpg",
+      "height": 683,
+      "license": "CC BY 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Monarch_butterfly_rush_2.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Monarch_butterfly_rush_2.jpg/960px-Monarch_butterfly_rush_2.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/39/Monarch_butterfly_rush_2.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1024
+    },
+    {
+      "article": "File:Monarch butterflies cluster in SC 3.jpg",
+      "credit": "Brocken Inaglory",
+      "description": "Monarch butterflies cluster in Santa Cruz, California. Monarch butterflies migrate to Santa Cruz to spend a winter.",
+      "file": "Monarch butterflies cluster in SC 3.jpg",
+      "height": 1600,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Monarch_butterflies_cluster_in_SC_3.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Monarch_butterflies_cluster_in_SC_3.jpg/960px-Monarch_butterflies_cluster_in_SC_3.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/13/Monarch_butterflies_cluster_in_SC_3.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2400
     }
   ],
   "newton-gravity-apple-and-moon": [
@@ -4494,6 +5012,80 @@ window.PAGE_IMAGES = {
       "width": 5184
     }
   ],
+  "rediscovery-of-the-coelacanth-1938": [
+    {
+      "article": "File:Coelacanth from Painten.jpg",
+      "credit": "Dean Falk Schnabel",
+      "description": "Fossil of Coelacanth",
+      "file": "Coelacanth from Painten.jpg",
+      "height": 2322,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Coelacanth_from_Painten.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Coelacanth_from_Painten.jpg/960px-Coelacanth_from_Painten.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Coelacanth_from_Painten.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 4128
+    },
+    {
+      "article": "File:'Trawlers' c.1935 (RAHS-Osborne Photograph Collection) (22171006342).jpg",
+      "credit": "Royal Australian Historical Society",
+      "description": "This image is part of the ‘Osborne Collection’ of images of Sydney in the 1920s and 1930s, which was kindly donated to the Royal Australian Historical Society by Lyle and Jennie Osborne in 2011. While",
+      "file": "'Trawlers' c.1935 (RAHS-Osborne Photograph Collection) (22171006342).jpg",
+      "height": 849,
+      "license": "No restrictions",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%27Trawlers%27_c.1935_(RAHS-Osborne_Photograph_Collection)_(22171006342).jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/%27Trawlers%27_c.1935_%28RAHS-Osborne_Photograph_Collection%29_%2822171006342%29.jpg/960px-%27Trawlers%27_c.1935_%28RAHS-Osborne_Photograph_Collection%29_%2822171006342%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/%27Trawlers%27_c.1935_%28RAHS-Osborne_Photograph_Collection%29_%2822171006342%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1000
+    },
+    {
+      "article": "File:Latimeria chalumnae (model) (coelacanth) 1 (15695435636).jpg",
+      "credit": "James St. John",
+      "description": "Latimeria chalumnae (model) - coelacanth (Cincinnati Museum of Natural History and Science; Cincinnati, Ohio, USA) The coelacanth (Latimeria chalumnae Smith, 1939) is one of the famous marine fish on ",
+      "file": "Latimeria chalumnae (model) (coelacanth) 1 (15695435636).jpg",
+      "height": 1849,
+      "license": "CC BY 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Latimeria_chalumnae_(model)_(coelacanth)_1_(15695435636).jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Latimeria_chalumnae_%28model%29_%28coelacanth%29_1_%2815695435636%29.jpg/960px-Latimeria_chalumnae_%28model%29_%28coelacanth%29_1_%2815695435636%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/93/Latimeria_chalumnae_%28model%29_%28coelacanth%29_1_%2815695435636%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2907
+    },
+    {
+      "article": "File:Coelacanth model, Devonian - Houston Museum of Natural Science - DSC01709.JPG",
+      "credit": "Daderot",
+      "description": "Exhibit in the Houston Museum of Natural Science, Houston, Texas, USA. Photography was permitted in the museum without restriction.",
+      "file": "Coelacanth model, Devonian - Houston Museum of Natural Science - DSC01709.JPG",
+      "height": 2122,
+      "license": "CC0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Coelacanth_model,_Devonian_-_Houston_Museum_of_Natural_Science_-_DSC01709.JPG",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Coelacanth_model%2C_Devonian_-_Houston_Museum_of_Natural_Science_-_DSC01709.JPG/960px-Coelacanth_model%2C_Devonian_-_Houston_Museum_of_Natural_Science_-_DSC01709.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Coelacanth_model%2C_Devonian_-_Houston_Museum_of_Natural_Science_-_DSC01709.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 4288
+    },
+    {
+      "article": "File:Coelacanth off Pumula on the KwaZulu-Natal South Coast, South Africa, on 22 November 2019.png",
+      "credit": "Bruce A.S. Henderson",
+      "description": "Coelacanth 69 m off Pumula on the KwaZulu-Natal South Coast, South Africa, on 22 November 2019 (photo: Bruce Henderson)",
+      "file": "Coelacanth off Pumula on the KwaZulu-Natal South Coast, South Africa, on 22 November 2019.png",
+      "height": 578,
+      "license": "CC BY 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Coelacanth_off_Pumula_on_the_KwaZulu-Natal_South_Coast,_South_Africa,_on_22_November_2019.png",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Coelacanth_off_Pumula_on_the_KwaZulu-Natal_South_Coast%2C_South_Africa%2C_on_22_November_2019.png/960px-Coelacanth_off_Pumula_on_the_KwaZulu-Natal_South_Coast%2C_South_Africa%2C_on_22_November_2019.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Coelacanth_off_Pumula_on_the_KwaZulu-Natal_South_Coast%2C_South_Africa%2C_on_22_November_2019.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 963
+    },
+    {
+      "article": "File:LightningVolt Deep Blue Sea.jpg",
+      "credit": "Photo by Lars Lentz",
+      "description": "Deep blue sea",
+      "file": "LightningVolt Deep Blue Sea.jpg",
+      "height": 480,
+      "license": "CC BY-SA 1.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:LightningVolt_Deep_Blue_Sea.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a5/LightningVolt_Deep_Blue_Sea.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/LightningVolt_Deep_Blue_Sea.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 384
+    }
+  ],
   "rutherford-gold-foil-nucleus-1909": [
     {
       "article": "File:Atom cartoon.png",
@@ -4862,6 +5454,302 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/De_Molen_%28windmill%29_and_the_nuclear_power_plant_cooling_tower_in_Doel%2C_Belgium_%28DSCF3859%29.jpg/960px-De_Molen_%28windmill%29_and_the_nuclear_power_plant_cooling_tower_in_Doel%2C_Belgium_%28DSCF3859%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "url": "https://upload.wikimedia.org/wikipedia/commons/5/54/De_Molen_%28windmill%29_and_the_nuclear_power_plant_cooling_tower_in_Doel%2C_Belgium_%28DSCF3859%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 4821
+    }
+  ],
+  "svalbard-global-seed-vault": [
+    {
+      "article": "File:Seed variety.jpg",
+      "credit": "Rickproser",
+      "description": "Collection of variety of vegetable and herb seeds",
+      "file": "Seed variety.jpg",
+      "height": 2460,
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Seed_variety.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Seed_variety.jpg/960px-Seed_variety.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/53/Seed_variety.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3280
+    },
+    {
+      "article": "File:Beans in gene bank, with closeup.jpg",
+      "credit": "Neil Palmer (CIAT)",
+      "description": "Beans at the CIAT gene bank in Colombia, which has just sent its latest consignments of seeds for conservation at the Global Seed Vault in Svalbard, Norway.",
+      "file": "Beans in gene bank, with closeup.jpg",
+      "height": 2832,
+      "license": "CC BY-SA 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Beans_in_gene_bank,_with_closeup.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Beans_in_gene_bank%2C_with_closeup.jpg/960px-Beans_in_gene_bank%2C_with_closeup.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Beans_in_gene_bank%2C_with_closeup.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 4256
+    },
+    {
+      "article": "File:Entrance to the Seed Vault (cropped).jpg",
+      "credit": "Subiet",
+      "description": "Entrance to the Seed Vault during Polar Night, highlighting its illuminated artwork",
+      "file": "Entrance to the Seed Vault (cropped).jpg",
+      "height": 2336,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Entrance_to_the_Seed_Vault_(cropped).jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Entrance_to_the_Seed_Vault_%28cropped%29.jpg/960px-Entrance_to_the_Seed_Vault_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/97/Entrance_to_the_Seed_Vault_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3024
+    },
+    {
+      "article": "File:Beshindlaye (بشندلايا), Syria - Wheat field - PHBZ024 2016 5278 - Dumbarton Oaks.jpg",
+      "credit": "Frank Kidner",
+      "description": "",
+      "file": "Beshindlaye (بشندلايا), Syria - Wheat field - PHBZ024 2016 5278 - Dumbarton Oaks.jpg",
+      "height": 2780,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Beshindlaye_(%D8%A8%D8%B4%D9%86%D8%AF%D9%84%D8%A7%D9%8A%D8%A7),_Syria_-_Wheat_field_-_PHBZ024_2016_5278_-_Dumbarton_Oaks.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Beshindlaye_%28%D8%A8%D8%B4%D9%86%D8%AF%D9%84%D8%A7%D9%8A%D8%A7%29%2C_Syria_-_Wheat_field_-_PHBZ024_2016_5278_-_Dumbarton_Oaks.jpg/960px-Beshindlaye_%28%D8%A8%D8%B4%D9%86%D8%AF%D9%84%D8%A7%D9%8A%D8%A7%29%2C_Syria_-_Wheat_field_-_PHBZ024_2016_5278_-_Dumbarton_Oaks.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Beshindlaye_%28%D8%A8%D8%B4%D9%86%D8%AF%D9%84%D8%A7%D9%8A%D8%A7%29%2C_Syria_-_Wheat_field_-_PHBZ024_2016_5278_-_Dumbarton_Oaks.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 4156
+    },
+    {
+      "article": "File:Svalbard Global Seed Vault, inside the vault - panoramio - Dag Endresen.jpg",
+      "credit": "Dag Endresen",
+      "description": "Svalbard Global Seed Vault, inside the vault",
+      "file": "Svalbard Global Seed Vault, inside the vault - panoramio - Dag Endresen.jpg",
+      "height": 2448,
+      "license": "CC BY 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Svalbard_Global_Seed_Vault,_inside_the_vault_-_panoramio_-_Dag_Endresen.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Svalbard_Global_Seed_Vault%2C_inside_the_vault_-_panoramio_-_Dag_Endresen.jpg/960px-Svalbard_Global_Seed_Vault%2C_inside_the_vault_-_panoramio_-_Dag_Endresen.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/71/Svalbard_Global_Seed_Vault%2C_inside_the_vault_-_panoramio_-_Dag_Endresen.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3264
+    },
+    {
+      "article": "File:Sunset-over-the-wheat-field-featured.jpg",
+      "credit": "Dreamy Pixel",
+      "description": "Sunset over the wheat field featured.",
+      "file": "Sunset-over-the-wheat-field-featured.jpg",
+      "height": 4912,
+      "license": "CC BY 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sunset-over-the-wheat-field-featured.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Sunset-over-the-wheat-field-featured.jpg/960px-Sunset-over-the-wheat-field-featured.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/04/Sunset-over-the-wheat-field-featured.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 6000
+    }
+  ],
+  "the-bone-wars-cope-and-marsh": [
+    {
+      "article": "File:Washakie Badlands, Wyoming - NARA - 519556.jpg",
+      "credit": "Timothy H. O'Sullivan",
+      "description": "",
+      "file": "Washakie Badlands, Wyoming - NARA - 519556.jpg",
+      "height": 1832,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Washakie_Badlands,_Wyoming_-_NARA_-_519556.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Washakie_Badlands%2C_Wyoming_-_NARA_-_519556.jpg/960px-Washakie_Badlands%2C_Wyoming_-_NARA_-_519556.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Washakie_Badlands%2C_Wyoming_-_NARA_-_519556.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3000
+    },
+    {
+      "article": "File:Cope Elasmosaurus.jpg",
+      "credit": "Edward Cope.",
+      "description": "The \"head-on-the-wrong-end\" version of Elasmosaurus platyurus published by Cope (1869, Pl. II, Fig. 1). The ten dorsal vertebrae shown in black approximate those noted by Cope to be missing from the t",
+      "file": "Cope Elasmosaurus.jpg",
+      "height": 405,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cope_Elasmosaurus.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Cope_Elasmosaurus.jpg/960px-Cope_Elasmosaurus.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Cope_Elasmosaurus.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2581
+    },
+    {
+      "article": "File:Elasmosaurus skeletal.png",
+      "credit": "Wedel & Taylor",
+      "description": "Skeletal reconstruction of Elasmosaurus. Modified from Cope (1870).",
+      "file": "Elasmosaurus skeletal.png",
+      "height": 521,
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Elasmosaurus_skeletal.png",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Elasmosaurus_skeletal.png/960px-Elasmosaurus_skeletal.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/56/Elasmosaurus_skeletal.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3750
+    },
+    {
+      "article": "File:Como Bluff.jpg",
+      "credit": "Anky-man at English Wikipedia (Original text: Ankyman)",
+      "description": "Como Bluff, Wyoming, site of numerous important dinosaur discoveries in the late 1800s.",
+      "file": "Como Bluff.jpg",
+      "height": 523,
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Como_Bluff.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/1/13/Como_Bluff.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/13/Como_Bluff.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 792
+    },
+    {
+      "article": "File:Stegosaurus skeleton at National Museum of Scotland.jpg",
+      "credit": "Mike Pennington",
+      "description": "Stegosaurus skeleton, National Museums of Scotland, Chambers Street, Edinburgh",
+      "file": "Stegosaurus skeleton at National Museum of Scotland.jpg",
+      "height": 679,
+      "license": "CC BY-SA 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Stegosaurus_skeleton_at_National_Museum_of_Scotland.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/2/26/Stegosaurus_skeleton_at_National_Museum_of_Scotland.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/26/Stegosaurus_skeleton_at_National_Museum_of_Scotland.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 901
+    },
+    {
+      "article": "File:Peabody Museum of Natural History - Triceratops and Friends.jpg",
+      "credit": "tosh chiang",
+      "description": "Peabody Museum of Natural History - Dinosaur Hall: Triceratops, Torosaurus and other Dinosaurs",
+      "file": "Peabody Museum of Natural History - Triceratops and Friends.jpg",
+      "height": 4160,
+      "license": "CC BY 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Peabody_Museum_of_Natural_History_-_Triceratops_and_Friends.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Peabody_Museum_of_Natural_History_-_Triceratops_and_Friends.jpg/960px-Peabody_Museum_of_Natural_History_-_Triceratops_and_Friends.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Peabody_Museum_of_Natural_History_-_Triceratops_and_Friends.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 6240
+    }
+  ],
+  "tiktaalik-discovery-2004": [
+    {
+      "article": "File:Ichthyostega BW (flipped).jpg",
+      "credit": "Nobu Tamura (https://spinops.blogspot.com)",
+      "description": "Ichthyostega pencil drawing, digital coloring, based on reconstruction by Ahlberg, 2005",
+      "file": "Ichthyostega BW (flipped).jpg",
+      "height": 244,
+      "license": "CC BY 2.5",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ichthyostega_BW_(flipped).jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/8/89/Ichthyostega_BW_%28flipped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/89/Ichthyostega_BW_%28flipped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 727
+    },
+    {
+      "article": "File:Ellesmere Island 03.jpg",
+      "credit": "Matti&Keti",
+      "description": "Carl Troll Glacier with active arctic push-moraine, Borup Fiord area, Northern Ellesmere Island (Grant Land). The sunny and warm weather causes sandspouts in the dry washout plain. August 4, 1978, by ",
+      "file": "Ellesmere Island 03.jpg",
+      "height": 2176,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ellesmere_Island_03.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Ellesmere_Island_03.jpg/960px-Ellesmere_Island_03.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/63/Ellesmere_Island_03.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3284
+    },
+    {
+      "article": "File:Polar Bear - Alaska.jpg",
+      "credit": "Alan Wilson",
+      "description": "Female polar bear (Ursus maritimus) near Kaktovik, Barter Island, Alaska.",
+      "file": "Polar Bear - Alaska.jpg",
+      "height": 600,
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Polar_Bear_-_Alaska.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/0/09/Polar_Bear_-_Alaska.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/09/Polar_Bear_-_Alaska.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 900
+    },
+    {
+      "article": "File:Tiktaalik fossil.JPG",
+      "credit": "Conty",
+      "description": "Diagram over what paleontologists have found of the sarcopterygiin fish Tiktaalik roseae.",
+      "file": "Tiktaalik fossil.JPG",
+      "height": 278,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tiktaalik_fossil.JPG",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/9/92/Tiktaalik_fossil.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/92/Tiktaalik_fossil.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 928
+    },
+    {
+      "article": "File:Tiktaalik roseae life restor.jpg",
+      "credit": "Zina Deretsky, National Science Foundation",
+      "description": "Life restoration of Tiktaalik roseae, a transitional fossil (\"missing link\") between sarcopterygian fishes and tetrapods from the late Devonian period of North America. New research has provided the f",
+      "file": "Tiktaalik roseae life restor.jpg",
+      "height": 1092,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tiktaalik_roseae_life_restor.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Tiktaalik_roseae_life_restor.jpg/960px-Tiktaalik_roseae_life_restor.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Tiktaalik_roseae_life_restor.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1890
+    },
+    {
+      "article": "File:Fins to hands.png",
+      "credit": "Neil Pezzoni",
+      "description": "A sequence of color-coded diagrams showing homology between the pectoral fin bones of lobe-finned fish (Eusthenopteron), elpistostegalian fish (Panderichthys, Tiktaalik, Elpistostege), and tetrapods (",
+      "file": "Fins to hands.png",
+      "height": 1295,
+      "license": "CC BY 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fins_to_hands.png",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Fins_to_hands.png/960px-Fins_to_hands.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/35/Fins_to_hands.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2576
+    }
+  ],
+  "wolves-return-to-yellowstone-1995": [
+    {
+      "article": "File:Hayden Valley Yellowstone River 01.jpg",
+      "credit": "Dirtsc",
+      "description": "Hayden Valley, Yellowstone River",
+      "file": "Hayden Valley Yellowstone River 01.jpg",
+      "height": 3456,
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hayden_Valley_Yellowstone_River_01.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Hayden_Valley_Yellowstone_River_01.jpg/960px-Hayden_Valley_Yellowstone_River_01.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Hayden_Valley_Yellowstone_River_01.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 5184
+    },
+    {
+      "article": "File:Elk herd (7545398724).jpg",
+      "credit": "Yellowstone National Park from Yellowstone NP, USA",
+      "description": "Elk herd near Mammoth; Jim Peaco; June 1999; Catalog #16096",
+      "file": "Elk herd (7545398724).jpg",
+      "height": 1326,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Elk_herd_(7545398724).jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Elk_herd_%287545398724%29.jpg/960px-Elk_herd_%287545398724%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Elk_herd_%287545398724%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1999
+    },
+    {
+      "article": "File:Reintroduced wolves being carried to acclimation pens, Yellowstone National Park, January, 1995.jpg",
+      "credit": "",
+      "description": "",
+      "file": "Reintroduced wolves being carried to acclimation pens, Yellowstone National Park, January, 1995.jpg",
+      "height": 1371,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Reintroduced_wolves_being_carried_to_acclimation_pens,_Yellowstone_National_Park,_January,_1995.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Reintroduced_wolves_being_carried_to_acclimation_pens%2C_Yellowstone_National_Park%2C_January%2C_1995.jpg/960px-Reintroduced_wolves_being_carried_to_acclimation_pens%2C_Yellowstone_National_Park%2C_January%2C_1995.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Reintroduced_wolves_being_carried_to_acclimation_pens%2C_Yellowstone_National_Park%2C_January%2C_1995.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1999
+    },
+    {
+      "article": "File:Yellowstone Delta Pack wolf (15273417887).jpg",
+      "credit": "Yellowstone National Park from Yellowstone NP, USA",
+      "description": "Yellowstone Delta Pack wolf; Dan Stahler; November 2013; Catalog #19660d",
+      "file": "Yellowstone Delta Pack wolf (15273417887).jpg",
+      "height": 2632,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Yellowstone_Delta_Pack_wolf_(15273417887).jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Yellowstone_Delta_Pack_wolf_%2815273417887%29.jpg/960px-Yellowstone_Delta_Pack_wolf_%2815273417887%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Yellowstone_Delta_Pack_wolf_%2815273417887%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3651
+    },
+    {
+      "article": "File:Fig. 1 -Riparian willow recovery (26485120926).jpg",
+      "credit": "Oregon State University",
+      "description": "Between 2002 and 2015, willows have become more abundant and taller along Blacktail Deer Creek in Yellowstone’s northern range. (Photo courtesy of Robert Beschta)",
+      "file": "Fig. 1 -Riparian willow recovery (26485120926).jpg",
+      "height": 2603,
+      "license": "CC BY-SA 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fig._1_-Riparian_willow_recovery_(26485120926).jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Fig._1_-Riparian_willow_recovery_%2826485120926%29.jpg/960px-Fig._1_-Riparian_willow_recovery_%2826485120926%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/46/Fig._1_-Riparian_willow_recovery_%2826485120926%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2400
+    },
+    {
+      "article": "File:Beaver, Yellowstone River (32977426504).jpg",
+      "credit": "Yellowstone National Park",
+      "description": "NPS / Neal Herbert",
+      "file": "Beaver, Yellowstone River (32977426504).jpg",
+      "height": 3591,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Beaver,_Yellowstone_River_(32977426504).jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Beaver%2C_Yellowstone_River_%2832977426504%29.jpg/960px-Beaver%2C_Yellowstone_River_%2832977426504%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/93/Beaver%2C_Yellowstone_River_%2832977426504%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 5386
     }
   ]
 };
