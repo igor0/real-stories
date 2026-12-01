@@ -19,7 +19,7 @@ Every story comes in two parts:
 1. **Pages for your child.** Five or six short pages, one simple sentence on each, with a picture. Turn the pages together, and as your child learns to read, let them read them to you.
 2. **The story for you.** A fuller version, about five minutes long, to read aloud or retell in your own words. It fills in the people, the clues and the surprises, and gives you answers for the questions that follow.
 
-The stories are grouped into 15 chapters, including medicine, space, inventions, ancient worlds, voyages, disasters and rescues, and why everyday things are the way they are. Within each chapter they run in the order they happened.
+The stories are grouped into 17 chapters on four shelves: Science, Inventions, Adventures and History. Within each chapter they run in the order they happened.
 
 ## A note on accuracy
 
@@ -29,7 +29,7 @@ Pictures come from Wikipedia and Wikimedia Commons, under free licences, with cr
 
 ## Status
 
-The book is being rewritten one chapter at a time into the two-part format. Medicine and Public Health; Sky and Earth; Matter, Forces, and Energy; and The Living World are done. The other chapters still have only the grown-up version for now.
+The book is being rewritten one chapter at a time into the two-part format. Medicine, Stars and Planets, Planet Earth, Physics and Chemistry, and Living Things are done. The other chapters still have only the grown-up version for now.
 
 ## For the curious
 

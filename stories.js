@@ -1,31 +1,56 @@
 // Real Stories: the book's contents.
 // Each story: id, title, chapter, year (for ordering; negative = BC), when (shown under the title),
-// kids (one short sentence per page), kidPictures (for each page, Wikipedia articles to take its picture from), story (paragraphs for a grown-up to read or retell),
+// kids (one short sentence per page), kidPictures (for each page, the picture to show), story (paragraphs for a grown-up to read or retell),
 // connectsTo (related story ids), sources, imageArticles (Wikipedia articles to take a picture from),
 // images (optional hand-picked pictures).
-window.CHAPTERS = [
-  "Medicine and Public Health",
-  "Sky and Earth",
-  "Matter, Forces, and Energy",
-  "The Living World",
-  "Inventions and Engineering",
-  "How Computers, the Internet, and AI Work",
-  "Space Exploration",
-  "Voyages and Maps",
-  "Survival, Rescue, and Disasters",
-  "Ancient and Medieval Worlds",
-  "War and Its Consequences",
-  "Politics and the Making of Nations",
-  "How We Found the Past",
-  "Arts, Culture, and Sport",
-  "Why Everyday Things Are the Way They Are"
+
+// The home page groups the chapters onto shelves.
+window.SHELVES = [
+  {
+    "name": "Science",
+    "chapters": [
+      "Medicine",
+      "Stars and Planets",
+      "Planet Earth",
+      "Physics and Chemistry",
+      "Living Things"
+    ]
+  },
+  {
+    "name": "Inventions",
+    "chapters": [
+      "Inventions",
+      "Computers",
+      "Space Travel",
+      "Everyday Things"
+    ]
+  },
+  {
+    "name": "Adventures",
+    "chapters": [
+      "Explorers",
+      "Disasters and Rescues"
+    ]
+  },
+  {
+    "name": "History",
+    "chapters": [
+      "Ancient World",
+      "Middle Ages",
+      "Wars",
+      "Freedom and Fairness",
+      "Archaeology",
+      "Arts and Sport"
+    ]
+  }
 ];
+window.CHAPTERS = window.SHELVES.reduce(function (all, shelf) { return all.concat(shelf.chapters); }, []);
 
 window.STORIES = [
   {
     "id": "james-lind-scurvy-1747",
     "title": "The Sailors Who Needed Oranges",
-    "chapter": "Medicine and Public Health",
+    "chapter": "Medicine",
     "year": 1747,
     "when": "1747",
     "kids": [
@@ -83,7 +108,7 @@ window.STORIES = [
   {
     "id": "smallpox-jenner-to-1977",
     "title": "How We Got Rid of Smallpox",
-    "chapter": "Medicine and Public Health",
+    "chapter": "Medicine",
     "year": 1796,
     "when": "1796–1977",
     "kids": [
@@ -142,7 +167,7 @@ window.STORIES = [
   {
     "id": "ether-day-1846",
     "title": "The Day Surgery Stopped Hurting",
-    "chapter": "Medicine and Public Health",
+    "chapter": "Medicine",
     "year": 1846,
     "when": "1846",
     "kids": [
@@ -195,7 +220,7 @@ window.STORIES = [
   {
     "id": "semmelweis-handwashing-childbed-fever",
     "title": "Why Doctors Wash Their Hands",
-    "chapter": "Medicine and Public Health",
+    "chapter": "Medicine",
     "year": 1847,
     "when": "1847",
     "kids": [
@@ -250,8 +275,8 @@ window.STORIES = [
   },
   {
     "id": "london-cholera-1854",
-    "title": "The Pump on Broad Street",
-    "chapter": "Medicine and Public Health",
+    "title": "The Water Pump That Made People Sick",
+    "chapter": "Medicine",
     "year": 1854,
     "when": "1854",
     "kids": [
@@ -318,8 +343,8 @@ window.STORIES = [
   },
   {
     "id": "florence-nightingale-hospital-reform",
-    "title": "The Lady with the Lamp",
-    "chapter": "Medicine and Public Health",
+    "title": "The Nurse with the Lamp",
+    "chapter": "Medicine",
     "year": 1854,
     "when": "1854",
     "kids": [
@@ -377,8 +402,8 @@ window.STORIES = [
   },
   {
     "id": "pasteur-rabies-joseph-meister-1885",
-    "title": "Saving Joseph from Rabies",
-    "chapter": "Medicine and Public Health",
+    "title": "Saving a Boy from Rabies",
+    "chapter": "Medicine",
     "year": 1885,
     "when": "1885",
     "kids": [
@@ -439,7 +464,7 @@ window.STORIES = [
   {
     "id": "discovery-of-insulin-1921-1922",
     "title": "A Medicine Called Insulin",
-    "chapter": "Medicine and Public Health",
+    "chapter": "Medicine",
     "year": 1921,
     "when": "1921–1922",
     "kids": [
@@ -501,8 +526,8 @@ window.STORIES = [
   },
   {
     "id": "nome-serum-run-1925",
-    "title": "The Dog Sled Race to Nome",
-    "chapter": "Medicine and Public Health",
+    "title": "The Dog Sled Race to Save the Children",
+    "chapter": "Medicine",
     "year": 1925,
     "when": "1925",
     "kids": [
@@ -555,8 +580,8 @@ window.STORIES = [
   },
   {
     "id": "penicillin-fleming-and-oxford",
-    "title": "The Mould That Kills Germs",
-    "chapter": "Medicine and Public Health",
+    "title": "The Mold That Kills Germs",
+    "chapter": "Medicine",
     "year": 1928,
     "when": "1928",
     "kids": [
@@ -610,7 +635,7 @@ window.STORIES = [
   {
     "id": "polio-vaccine-salk-1954",
     "title": "Stopping Polio",
-    "chapter": "Medicine and Public Health",
+    "chapter": "Medicine",
     "year": 1954,
     "when": "1954",
     "kids": [
@@ -663,7 +688,7 @@ window.STORIES = [
   {
     "id": "eratosthenes-measuring-earth",
     "title": "Measuring the Earth with Shadows",
-    "chapter": "Sky and Earth",
+    "chapter": "Planet Earth",
     "year": -240,
     "when": "About 240 BC",
     "kids": [
@@ -719,7 +744,7 @@ window.STORIES = [
   {
     "id": "copernicus-tycho-and-kepler",
     "title": "Does the Earth Go Around the Sun?",
-    "chapter": "Sky and Earth",
+    "chapter": "Stars and Planets",
     "year": 1543,
     "when": "1543–1609",
     "kids": [
@@ -778,7 +803,7 @@ window.STORIES = [
   {
     "id": "galileo-moons-of-jupiter-1610",
     "title": "The Moons of Jupiter",
-    "chapter": "Sky and Earth",
+    "chapter": "Stars and Planets",
     "year": 1610,
     "when": "1610",
     "kids": [
@@ -835,7 +860,7 @@ window.STORIES = [
   {
     "id": "halleys-comet-prediction",
     "title": "The Comet That Came Back",
-    "chapter": "Sky and Earth",
+    "chapter": "Stars and Planets",
     "year": 1705,
     "when": "1705–1758",
     "kids": [
@@ -890,7 +915,7 @@ window.STORIES = [
   {
     "id": "discovery-of-neptune-1846",
     "title": "Finding a Planet with Math",
-    "chapter": "Sky and Earth",
+    "chapter": "Stars and Planets",
     "year": 1846,
     "when": "1846",
     "kids": [
@@ -945,7 +970,7 @@ window.STORIES = [
   {
     "id": "plate-tectonics-wegener-tharp",
     "title": "Moving Continents",
-    "chapter": "Sky and Earth",
+    "chapter": "Planet Earth",
     "year": 1912,
     "when": "1912–1960s",
     "kids": [
@@ -1006,7 +1031,7 @@ window.STORIES = [
   {
     "id": "eddington-1919-eclipse-einstein",
     "title": "Starlight That Bends",
-    "chapter": "Sky and Earth",
+    "chapter": "Stars and Planets",
     "year": 1919,
     "when": "1919",
     "kids": [
@@ -1061,7 +1086,7 @@ window.STORIES = [
   {
     "id": "pluto-discovery-and-flyby",
     "title": "Pluto, the Little Planet",
-    "chapter": "Sky and Earth",
+    "chapter": "Stars and Planets",
     "year": 1930,
     "when": "1930",
     "kids": [
@@ -1115,7 +1140,7 @@ window.STORIES = [
   {
     "id": "age-of-earth-clair-patterson-lead",
     "title": "How Old Is the Earth?",
-    "chapter": "Sky and Earth",
+    "chapter": "Planet Earth",
     "year": 1953,
     "when": "1953",
     "kids": [
@@ -1178,7 +1203,7 @@ window.STORIES = [
   {
     "id": "chicxulub-impact-iridium-crater",
     "title": "What Happened to the Dinosaurs?",
-    "chapter": "Sky and Earth",
+    "chapter": "Planet Earth",
     "year": 1980,
     "when": "1980",
     "kids": [
@@ -1238,7 +1263,7 @@ window.STORIES = [
   {
     "id": "archimedes-crown-buoyancy",
     "title": "The King's Golden Crown",
-    "chapter": "Matter, Forces, and Energy",
+    "chapter": "Physics and Chemistry",
     "year": -250,
     "when": "About 250 BC",
     "kids": [
@@ -1297,7 +1322,7 @@ window.STORIES = [
   {
     "id": "galileo-falling-objects-apollo-15",
     "title": "The Hammer and the Feather",
-    "chapter": "Matter, Forces, and Energy",
+    "chapter": "Physics and Chemistry",
     "year": 1590,
     "when": "1590s and 1971",
     "kids": [
@@ -1353,7 +1378,7 @@ window.STORIES = [
   {
     "id": "magdeburg-hemispheres-1650s",
     "title": "The Bowls the Horses Couldn’t Pull Apart",
-    "chapter": "Matter, Forces, and Energy",
+    "chapter": "Physics and Chemistry",
     "year": 1650,
     "when": "1650",
     "kids": [
@@ -1410,7 +1435,7 @@ window.STORIES = [
   {
     "id": "newton-gravity-apple-and-moon",
     "title": "Why Things Fall",
-    "chapter": "Matter, Forces, and Energy",
+    "chapter": "Physics and Chemistry",
     "year": 1666,
     "when": "1666",
     "kids": [
@@ -1471,7 +1496,7 @@ window.STORIES = [
   {
     "id": "speed-of-light-ole-romer-1676",
     "title": "How Fast Is Light?",
-    "chapter": "Matter, Forces, and Energy",
+    "chapter": "Physics and Chemistry",
     "year": 1676,
     "when": "1676",
     "kids": [
@@ -1525,7 +1550,7 @@ window.STORIES = [
   {
     "id": "franklin-kite-and-lightning-rod",
     "title": "Catching Lightning",
-    "chapter": "Matter, Forces, and Energy",
+    "chapter": "Physics and Chemistry",
     "year": 1752,
     "when": "1752",
     "kids": [
@@ -1585,7 +1610,7 @@ window.STORIES = [
   {
     "id": "priestley-lavoisier-and-oxygen",
     "title": "Discovering Oxygen",
-    "chapter": "Matter, Forces, and Energy",
+    "chapter": "Physics and Chemistry",
     "year": 1774,
     "when": "1774",
     "kids": [
@@ -1644,7 +1669,7 @@ window.STORIES = [
   {
     "id": "galvani-frog-legs-volta-battery",
     "title": "The First Battery",
-    "chapter": "Matter, Forces, and Energy",
+    "chapter": "Physics and Chemistry",
     "year": 1780,
     "when": "1780–1800",
     "kids": [
@@ -1703,7 +1728,7 @@ window.STORIES = [
   {
     "id": "michael-faraday-electromagnetic-induction-1831",
     "title": "Making Electricity with Magnets",
-    "chapter": "Matter, Forces, and Energy",
+    "chapter": "Physics and Chemistry",
     "year": 1831,
     "when": "1831",
     "kids": [
@@ -1763,7 +1788,7 @@ window.STORIES = [
   {
     "id": "mendeleev-periodic-table-gallium",
     "title": "The Table of Elements",
-    "chapter": "Matter, Forces, and Energy",
+    "chapter": "Physics and Chemistry",
     "year": 1869,
     "when": "1869",
     "kids": [
@@ -1822,7 +1847,7 @@ window.STORIES = [
   {
     "id": "discovery-of-x-rays-rontgen-1895",
     "title": "Seeing Inside the Body",
-    "chapter": "Matter, Forces, and Energy",
+    "chapter": "Physics and Chemistry",
     "year": 1895,
     "when": "1895",
     "kids": [
@@ -1882,7 +1907,7 @@ window.STORIES = [
   {
     "id": "discovery-of-radioactivity-becquerel-curies",
     "title": "Mysterious Rays from a Rock",
-    "chapter": "Matter, Forces, and Energy",
+    "chapter": "Physics and Chemistry",
     "year": 1896,
     "when": "1896",
     "kids": [
@@ -1947,7 +1972,7 @@ window.STORIES = [
   {
     "id": "rutherford-gold-foil-nucleus-1909",
     "title": "What’s Inside an Atom?",
-    "chapter": "Matter, Forces, and Energy",
+    "chapter": "Physics and Chemistry",
     "year": 1909,
     "when": "1909",
     "kids": [
@@ -2003,7 +2028,7 @@ window.STORIES = [
   {
     "id": "splitting-the-atom-meitner-frisch-1938",
     "title": "Splitting the Atom",
-    "chapter": "Matter, Forces, and Energy",
+    "chapter": "Physics and Chemistry",
     "year": 1938,
     "when": "1938",
     "kids": [
@@ -2063,7 +2088,7 @@ window.STORIES = [
   {
     "id": "leeuwenhoek-microorganisms",
     "title": "Tiny Creatures in a Drop of Water",
-    "chapter": "The Living World",
+    "chapter": "Living Things",
     "year": 1676,
     "when": "1670s",
     "kids": [
@@ -2119,7 +2144,7 @@ window.STORIES = [
   {
     "id": "mary-anning-ichthyosaur",
     "title": "The Sea Dragon in the Cliff",
-    "chapter": "The Living World",
+    "chapter": "Living Things",
     "year": 1811,
     "when": "1811",
     "kids": [
@@ -2175,7 +2200,7 @@ window.STORIES = [
   {
     "id": "darwin-wallace-natural-selection",
     "title": "How Living Things Change",
-    "chapter": "The Living World",
+    "chapter": "Living Things",
     "year": 1835,
     "when": "1835–1859",
     "kids": [
@@ -2240,7 +2265,7 @@ window.STORIES = [
   {
     "id": "the-bone-wars-cope-and-marsh",
     "title": "The Great Dinosaur Race",
-    "chapter": "The Living World",
+    "chapter": "Living Things",
     "year": 1872,
     "when": "1870s–1890s",
     "kids": [
@@ -2296,7 +2321,7 @@ window.STORIES = [
   {
     "id": "martha-last-passenger-pigeon",
     "title": "The Last Passenger Pigeon",
-    "chapter": "The Living World",
+    "chapter": "Living Things",
     "year": 1914,
     "when": "1914",
     "kids": [
@@ -2356,7 +2381,7 @@ window.STORIES = [
   {
     "id": "rediscovery-of-the-coelacanth-1938",
     "title": "The Fish from the Age of Dinosaurs",
-    "chapter": "The Living World",
+    "chapter": "Living Things",
     "year": 1938,
     "when": "1938",
     "kids": [
@@ -2417,7 +2442,7 @@ window.STORIES = [
   {
     "id": "jane-goodall-chimpanzees-gombe",
     "title": "Chimpanzees That Use Tools",
-    "chapter": "The Living World",
+    "chapter": "Living Things",
     "year": 1960,
     "when": "1960",
     "kids": [
@@ -2472,7 +2497,7 @@ window.STORIES = [
   {
     "id": "lucy-and-laetoli-footprints",
     "title": "The First Upright Walkers",
-    "chapter": "The Living World",
+    "chapter": "Living Things",
     "year": 1974,
     "when": "1974",
     "kids": [
@@ -2532,7 +2557,7 @@ window.STORIES = [
   {
     "id": "monarch-butterfly-migration-urquhart",
     "title": "Where the Butterflies Go",
-    "chapter": "The Living World",
+    "chapter": "Living Things",
     "year": 1975,
     "when": "1975",
     "kids": [
@@ -2591,7 +2616,7 @@ window.STORIES = [
   {
     "id": "wolves-return-to-yellowstone-1995",
     "title": "Wolves Come Home to Yellowstone",
-    "chapter": "The Living World",
+    "chapter": "Living Things",
     "year": 1995,
     "when": "1995",
     "kids": [
@@ -2647,7 +2672,7 @@ window.STORIES = [
   {
     "id": "tiktaalik-discovery-2004",
     "title": "When Fish Came onto Land",
-    "chapter": "The Living World",
+    "chapter": "Living Things",
     "year": 2004,
     "when": "2004",
     "kids": [
@@ -2703,7 +2728,7 @@ window.STORIES = [
   {
     "id": "svalbard-global-seed-vault",
     "title": "The Seed Vault in the Ice",
-    "chapter": "The Living World",
+    "chapter": "Living Things",
     "year": 2008,
     "when": "2008–2015",
     "kids": [
@@ -2758,7 +2783,7 @@ window.STORIES = [
   {
     "id": "gutenberg-movable-type-and-jikji",
     "title": "The Printing Press",
-    "chapter": "Inventions and Engineering",
+    "chapter": "Inventions",
     "year": 1450,
     "when": "About 1450",
     "kids": [],
@@ -2789,7 +2814,7 @@ window.STORIES = [
   {
     "id": "john-harrison-longitude-clocks",
     "title": "A Clock for Sailors",
-    "chapter": "Inventions and Engineering",
+    "chapter": "Inventions",
     "year": 1761,
     "when": "1761",
     "kids": [],
@@ -2819,7 +2844,7 @@ window.STORIES = [
   {
     "id": "steam-engine-watt-and-rainhill-trials",
     "title": "The Steam Train Race",
-    "chapter": "Inventions and Engineering",
+    "chapter": "Inventions",
     "year": 1769,
     "when": "1769–1829",
     "kids": [],
@@ -2848,7 +2873,7 @@ window.STORIES = [
   {
     "id": "montgolfier-balloon-flights-1783",
     "title": "The First Balloon Ride",
-    "chapter": "Inventions and Engineering",
+    "chapter": "Inventions",
     "year": 1783,
     "when": "1783",
     "kids": [],
@@ -2874,7 +2899,7 @@ window.STORIES = [
   {
     "id": "elisha-otis-safety-elevator-1854",
     "title": "The Elevator That Didn’t Fall",
-    "chapter": "Inventions and Engineering",
+    "chapter": "Inventions",
     "year": 1854,
     "when": "1854",
     "kids": [],
@@ -2901,7 +2926,7 @@ window.STORIES = [
   {
     "id": "transatlantic-telegraph-cable-1858-1866",
     "title": "A Cable Across the Ocean",
-    "chapter": "Inventions and Engineering",
+    "chapter": "Inventions",
     "year": 1858,
     "when": "1858",
     "kids": [],
@@ -2927,7 +2952,7 @@ window.STORIES = [
   {
     "id": "brooklyn-bridge-emily-warren-roebling",
     "title": "Building the Brooklyn Bridge",
-    "chapter": "Inventions and Engineering",
+    "chapter": "Inventions",
     "year": 1869,
     "when": "1869–1883",
     "kids": [],
@@ -2956,7 +2981,7 @@ window.STORIES = [
   {
     "id": "the-telephone-sound-to-wire-1876",
     "title": "The First Telephone Call",
-    "chapter": "Inventions and Engineering",
+    "chapter": "Inventions",
     "year": 1876,
     "when": "1876",
     "kids": [],
@@ -2982,7 +3007,7 @@ window.STORIES = [
   {
     "id": "muybridge-horse-in-motion-1878",
     "title": "Does a Running Horse Fly?",
-    "chapter": "Inventions and Engineering",
+    "chapter": "Inventions",
     "year": 1878,
     "when": "1878",
     "kids": [],
@@ -3006,7 +3031,7 @@ window.STORIES = [
   {
     "id": "light-bulb-and-war-of-the-currents",
     "title": "Light Bulbs and Electric Cities",
-    "chapter": "Inventions and Engineering",
+    "chapter": "Inventions",
     "year": 1879,
     "when": "1879",
     "kids": [],
@@ -3035,7 +3060,7 @@ window.STORIES = [
   {
     "id": "bertha-benz-road-trip-1888",
     "title": "The First Long Car Trip",
-    "chapter": "Inventions and Engineering",
+    "chapter": "Inventions",
     "year": 1888,
     "when": "1888",
     "kids": [],
@@ -3064,7 +3089,7 @@ window.STORIES = [
   {
     "id": "eiffel-tower-1889-survival",
     "title": "The Tower That Almost Came Down",
-    "chapter": "Inventions and Engineering",
+    "chapter": "Inventions",
     "year": 1889,
     "when": "1889",
     "kids": [],
@@ -3090,7 +3115,7 @@ window.STORIES = [
   {
     "id": "marconi-radio-and-titanic",
     "title": "Messages Through the Air",
-    "chapter": "Inventions and Engineering",
+    "chapter": "Inventions",
     "year": 1901,
     "when": "1901",
     "kids": [],
@@ -3121,7 +3146,7 @@ window.STORIES = [
   {
     "id": "wright-brothers-first-powered-flights-1903",
     "title": "The First Airplane",
-    "chapter": "Inventions and Engineering",
+    "chapter": "Inventions",
     "year": 1903,
     "when": "1903",
     "kids": [],
@@ -3151,7 +3176,7 @@ window.STORIES = [
   {
     "id": "panama-canal-construction",
     "title": "Digging the Panama Canal",
-    "chapter": "Inventions and Engineering",
+    "chapter": "Inventions",
     "year": 1904,
     "when": "1904–1914",
     "kids": [],
@@ -3176,7 +3201,7 @@ window.STORIES = [
   {
     "id": "punch-cards-jacquard-and-hollerith",
     "title": "Cards with Holes",
-    "chapter": "How Computers, the Internet, and AI Work",
+    "chapter": "Computers",
     "year": 1804,
     "when": "1804–1890",
     "kids": [],
@@ -3204,7 +3229,7 @@ window.STORIES = [
   {
     "id": "shannon-binary-logic-1s-and-0s",
     "title": "Ones and Zeros",
-    "chapter": "How Computers, the Internet, and AI Work",
+    "chapter": "Computers",
     "year": 1937,
     "when": "1937",
     "kids": [],
@@ -3235,7 +3260,7 @@ window.STORIES = [
   {
     "id": "turing-and-enigma-code",
     "title": "Breaking the Secret Code",
-    "chapter": "How Computers, the Internet, and AI Work",
+    "chapter": "Computers",
     "year": 1940,
     "when": "1940",
     "kids": [],
@@ -3266,7 +3291,7 @@ window.STORIES = [
   {
     "id": "vacuum-tubes-to-silicon-chip",
     "title": "From Giant Computers to Tiny Chips",
-    "chapter": "How Computers, the Internet, and AI Work",
+    "chapter": "Computers",
     "year": 1946,
     "when": "1946–1958",
     "kids": [],
@@ -3301,7 +3326,7 @@ window.STORIES = [
   {
     "id": "packet-switching-lo-message-1969",
     "title": "The First Internet Message",
-    "chapter": "How Computers, the Internet, and AI Work",
+    "chapter": "Computers",
     "year": 1969,
     "when": "1969",
     "kids": [],
@@ -3338,7 +3363,7 @@ window.STORIES = [
   {
     "id": "a-computer-in-every-home",
     "title": "A Computer in Every Home",
-    "chapter": "How Computers, the Internet, and AI Work",
+    "chapter": "Computers",
     "year": 1977,
     "when": "1970s–1980s",
     "kids": [],
@@ -3363,7 +3388,7 @@ window.STORIES = [
   {
     "id": "gps-and-einsteins-clocks",
     "title": "How a Phone Knows Where It Is",
-    "chapter": "How Computers, the Internet, and AI Work",
+    "chapter": "Computers",
     "year": 1978,
     "when": "1978",
     "kids": [],
@@ -3393,7 +3418,7 @@ window.STORIES = [
   {
     "id": "undersea-fiber-optic-cables",
     "title": "The Internet Under the Sea",
-    "chapter": "How Computers, the Internet, and AI Work",
+    "chapter": "Computers",
     "year": 1988,
     "when": "Since 1988",
     "kids": [],
@@ -3418,7 +3443,7 @@ window.STORIES = [
   {
     "id": "how-ai-learns-pretraining-posttraining",
     "title": "Teaching Computers to Learn",
-    "chapter": "How Computers, the Internet, and AI Work",
+    "chapter": "Computers",
     "year": 2016,
     "when": "2016",
     "kids": [],
@@ -3455,7 +3480,7 @@ window.STORIES = [
   {
     "id": "goddard-rocket-cabbage-field-1926",
     "title": "The Rocket in the Cabbage Field",
-    "chapter": "Space Exploration",
+    "chapter": "Space Travel",
     "year": 1926,
     "when": "1926",
     "kids": [],
@@ -3481,7 +3506,7 @@ window.STORIES = [
   {
     "id": "sputnik-1957",
     "title": "The First Satellite",
-    "chapter": "Space Exploration",
+    "chapter": "Space Travel",
     "year": 1957,
     "when": "1957",
     "kids": [],
@@ -3507,7 +3532,7 @@ window.STORIES = [
   {
     "id": "first-animals-in-orbit-laika-and-enos",
     "title": "Animals in Space",
-    "chapter": "Space Exploration",
+    "chapter": "Space Travel",
     "year": 1957,
     "when": "1957–1961",
     "kids": [],
@@ -3536,7 +3561,7 @@ window.STORIES = [
   {
     "id": "yuri-gagarin-vostok-1-1961",
     "title": "The First Person in Space",
-    "chapter": "Space Exploration",
+    "chapter": "Space Travel",
     "year": 1961,
     "when": "1961",
     "kids": [],
@@ -3562,7 +3587,7 @@ window.STORIES = [
   {
     "id": "katherine-johnson-and-john-glenn-1962",
     "title": "Checking the Math for Space",
-    "chapter": "Space Exploration",
+    "chapter": "Space Travel",
     "year": 1962,
     "when": "1962",
     "kids": [],
@@ -3591,7 +3616,7 @@ window.STORIES = [
   {
     "id": "first-spacewalk-alexei-leonov-1965",
     "title": "The First Spacewalk",
-    "chapter": "Space Exploration",
+    "chapter": "Space Travel",
     "year": 1965,
     "when": "1965",
     "kids": [],
@@ -3616,7 +3641,7 @@ window.STORIES = [
   {
     "id": "apollo-8-and-earthrise-1968",
     "title": "Earthrise",
-    "chapter": "Space Exploration",
+    "chapter": "Space Travel",
     "year": 1968,
     "when": "1968",
     "kids": [],
@@ -3644,7 +3669,7 @@ window.STORIES = [
   {
     "id": "apollo-11-first-moon-landing-1969",
     "title": "Landing on the Moon",
-    "chapter": "Space Exploration",
+    "chapter": "Space Travel",
     "year": 1969,
     "when": "1969",
     "kids": [],
@@ -3670,7 +3695,7 @@ window.STORIES = [
   {
     "id": "apollo-13-1970",
     "title": "Apollo 13: The Trip Home",
-    "chapter": "Space Exploration",
+    "chapter": "Space Travel",
     "year": 1970,
     "when": "1970",
     "kids": [],
@@ -3706,7 +3731,7 @@ window.STORIES = [
   {
     "id": "voyager-missions-grand-tour",
     "title": "A Tour of the Giant Planets",
-    "chapter": "Space Exploration",
+    "chapter": "Space Travel",
     "year": 1977,
     "when": "1977",
     "kids": [],
@@ -3730,7 +3755,7 @@ window.STORIES = [
   {
     "id": "hubble-space-telescope-repair-1993",
     "title": "Fixing a Telescope in Space",
-    "chapter": "Space Exploration",
+    "chapter": "Space Travel",
     "year": 1993,
     "when": "1993",
     "kids": [],
@@ -3758,7 +3783,7 @@ window.STORIES = [
   {
     "id": "mars-rovers-and-ingenuity-helicopter",
     "title": "Robots on Mars",
-    "chapter": "Space Exploration",
+    "chapter": "Space Travel",
     "year": 2004,
     "when": "2004–2021",
     "kids": [],
@@ -3786,7 +3811,7 @@ window.STORIES = [
   {
     "id": "rosetta-and-philae-comet-landing-2014",
     "title": "Landing on a Comet",
-    "chapter": "Space Exploration",
+    "chapter": "Space Travel",
     "year": 2014,
     "when": "2014",
     "kids": [],
@@ -3815,7 +3840,7 @@ window.STORIES = [
   {
     "id": "rockets-that-land-booster-recovery",
     "title": "Rockets That Land",
-    "chapter": "Space Exploration",
+    "chapter": "Space Travel",
     "year": 2015,
     "when": "2015",
     "kids": [],
@@ -3844,7 +3869,7 @@ window.STORIES = [
   {
     "id": "james-webb-space-telescope-unfolding",
     "title": "The Telescope That Unfolded Itself",
-    "chapter": "Space Exploration",
+    "chapter": "Space Travel",
     "year": 2021,
     "when": "2021",
     "kids": [],
@@ -3868,7 +3893,7 @@ window.STORIES = [
   {
     "id": "vikings-in-america-lanse-aux-meadows",
     "title": "The Vikings Reach America",
-    "chapter": "Voyages and Maps",
+    "chapter": "Explorers",
     "year": 1000,
     "when": "About 1000",
     "kids": [],
@@ -3896,7 +3921,7 @@ window.STORIES = [
   {
     "id": "ibn-battuta-thirty-year-journeys",
     "title": "Thirty Years on the Road",
-    "chapter": "Voyages and Maps",
+    "chapter": "Explorers",
     "year": 1325,
     "when": "1325",
     "kids": [],
@@ -3921,7 +3946,7 @@ window.STORIES = [
   {
     "id": "zheng-he-treasure-fleets-1400s",
     "title": "China’s Giant Treasure Ships",
-    "chapter": "Voyages and Maps",
+    "chapter": "Explorers",
     "year": 1400,
     "when": "1400",
     "kids": [],
@@ -3950,7 +3975,7 @@ window.STORIES = [
   {
     "id": "columbus-size-of-the-world-1492",
     "title": "Columbus Sails West",
-    "chapter": "Voyages and Maps",
+    "chapter": "Explorers",
     "year": 1492,
     "when": "1492",
     "kids": [
@@ -4011,7 +4036,7 @@ window.STORIES = [
   {
     "id": "magellan-voyage-1519",
     "title": "The First Trip Around the World",
-    "chapter": "Voyages and Maps",
+    "chapter": "Explorers",
     "year": 1519,
     "when": "1519",
     "kids": [],
@@ -4042,7 +4067,7 @@ window.STORIES = [
   {
     "id": "captain-cook-transit-of-venus-and-tupaia",
     "title": "Watching Venus Cross the Sun",
-    "chapter": "Voyages and Maps",
+    "chapter": "Explorers",
     "year": 1769,
     "when": "1769",
     "kids": [],
@@ -4076,7 +4101,7 @@ window.STORIES = [
   {
     "id": "lewis-and-clark-and-sacagawea",
     "title": "Across America to the Pacific",
-    "chapter": "Voyages and Maps",
+    "chapter": "Explorers",
     "year": 1804,
     "when": "1804",
     "kids": [],
@@ -4104,7 +4129,7 @@ window.STORIES = [
   {
     "id": "search-for-franklin-expedition-erebus-terror",
     "title": "The Lost Ships in the Ice",
-    "chapter": "Voyages and Maps",
+    "chapter": "Explorers",
     "year": 1845,
     "when": "1845",
     "kids": [],
@@ -4129,7 +4154,7 @@ window.STORIES = [
   {
     "id": "nellie-bly-72-day-race-1889",
     "title": "Around the World in 72 Days",
-    "chapter": "Voyages and Maps",
+    "chapter": "Explorers",
     "year": 1889,
     "when": "1889",
     "kids": [],
@@ -4153,7 +4178,7 @@ window.STORIES = [
   {
     "id": "race-to-the-south-pole-amundsen-scott",
     "title": "The Race to the South Pole",
-    "chapter": "Voyages and Maps",
+    "chapter": "Explorers",
     "year": 1911,
     "when": "1911",
     "kids": [],
@@ -4184,7 +4209,7 @@ window.STORIES = [
   {
     "id": "everest-1953-hillary-and-tenzing",
     "title": "The Top of the World",
-    "chapter": "Voyages and Maps",
+    "chapter": "Explorers",
     "year": 1953,
     "when": "1953",
     "kids": [],
@@ -4209,7 +4234,7 @@ window.STORIES = [
   {
     "id": "deepest-place-in-the-ocean-trieste-1960",
     "title": "The Deepest Place in the Ocean",
-    "chapter": "Voyages and Maps",
+    "chapter": "Explorers",
     "year": 1960,
     "when": "1960",
     "kids": [],
@@ -4238,7 +4263,7 @@ window.STORIES = [
   {
     "id": "polynesian-navigators-and-hokulea",
     "title": "Finding Islands by the Stars",
-    "chapter": "Voyages and Maps",
+    "chapter": "Explorers",
     "year": 1976,
     "when": "1976",
     "kids": [],
@@ -4266,7 +4291,7 @@ window.STORIES = [
   {
     "id": "eruption-of-vesuvius-ad-79-pliny",
     "title": "The Volcano Above Pompeii",
-    "chapter": "Survival, Rescue, and Disasters",
+    "chapter": "Disasters and Rescues",
     "year": 79,
     "when": "AD 79",
     "kids": [],
@@ -4295,7 +4320,7 @@ window.STORIES = [
   {
     "id": "sinking-and-recovery-of-the-vasa",
     "title": "The Ship That Sank on Its First Day",
-    "chapter": "Survival, Rescue, and Disasters",
+    "chapter": "Disasters and Rescues",
     "year": 1628,
     "when": "1628",
     "kids": [],
@@ -4320,7 +4345,7 @@ window.STORIES = [
   {
     "id": "great-fire-of-london-1666",
     "title": "The Great Fire of London",
-    "chapter": "Survival, Rescue, and Disasters",
+    "chapter": "Disasters and Rescues",
     "year": 1666,
     "when": "1666",
     "kids": [],
@@ -4345,7 +4370,7 @@ window.STORIES = [
   {
     "id": "krakatoa-eruption-1883",
     "title": "The Volcano Heard Around the World",
-    "chapter": "Survival, Rescue, and Disasters",
+    "chapter": "Disasters and Rescues",
     "year": 1883,
     "when": "1883",
     "kids": [],
@@ -4371,7 +4396,7 @@ window.STORIES = [
   {
     "id": "san-francisco-earthquake-1906",
     "title": "The San Francisco Earthquake",
-    "chapter": "Survival, Rescue, and Disasters",
+    "chapter": "Disasters and Rescues",
     "year": 1906,
     "when": "1906",
     "kids": [],
@@ -4396,7 +4421,7 @@ window.STORIES = [
   {
     "id": "titanic-and-its-sister-ships",
     "title": "The Titanic and Its Sisters",
-    "chapter": "Survival, Rescue, and Disasters",
+    "chapter": "Disasters and Rescues",
     "year": 1912,
     "when": "1911–1916",
     "kids": [],
@@ -4427,7 +4452,7 @@ window.STORIES = [
   {
     "id": "shackleton-endurance-expedition-1914",
     "title": "Trapped in the Ice",
-    "chapter": "Survival, Rescue, and Disasters",
+    "chapter": "Disasters and Rescues",
     "year": 1914,
     "when": "1914",
     "kids": [],
@@ -4457,7 +4482,7 @@ window.STORIES = [
   {
     "id": "mount-st-helens-eruption-1980",
     "title": "The Mountain That Blew Its Top",
-    "chapter": "Survival, Rescue, and Disasters",
+    "chapter": "Disasters and Rescues",
     "year": 1980,
     "when": "1980",
     "kids": [],
@@ -4482,7 +4507,7 @@ window.STORIES = [
   {
     "id": "tilly-smith-2004-tsunami",
     "title": "The Girl Who Warned the Beach",
-    "chapter": "Survival, Rescue, and Disasters",
+    "chapter": "Disasters and Rescues",
     "year": 2004,
     "when": "2004",
     "kids": [],
@@ -4509,7 +4534,7 @@ window.STORIES = [
   {
     "id": "miracle-on-the-hudson-2009",
     "title": "The Plane That Landed on a River",
-    "chapter": "Survival, Rescue, and Disasters",
+    "chapter": "Disasters and Rescues",
     "year": 2009,
     "when": "2009",
     "kids": [],
@@ -4533,7 +4558,7 @@ window.STORIES = [
   {
     "id": "chilean-mine-rescue-2010",
     "title": "Rescuing the Miners",
-    "chapter": "Survival, Rescue, and Disasters",
+    "chapter": "Disasters and Rescues",
     "year": 2010,
     "when": "2010",
     "kids": [],
@@ -4558,7 +4583,7 @@ window.STORIES = [
   {
     "id": "tham-luang-cave-rescue-2018",
     "title": "The Boys in the Cave",
-    "chapter": "Survival, Rescue, and Disasters",
+    "chapter": "Disasters and Rescues",
     "year": 2018,
     "when": "2018",
     "kids": [],
@@ -4582,7 +4607,7 @@ window.STORIES = [
   {
     "id": "building-great-pyramid-merer-logbook",
     "title": "Building the Great Pyramid",
-    "chapter": "Ancient and Medieval Worlds",
+    "chapter": "Ancient World",
     "year": -2560,
     "when": "About 2560 BC",
     "kids": [],
@@ -4610,7 +4635,7 @@ window.STORIES = [
   {
     "id": "deir-el-medina-workers-strike",
     "title": "The Village of the Tomb Builders",
-    "chapter": "Ancient and Medieval Worlds",
+    "chapter": "Ancient World",
     "year": -1157,
     "when": "About 1157 BC",
     "kids": [],
@@ -4635,7 +4660,7 @@ window.STORIES = [
   {
     "id": "siddhartha-gautama-turning-point",
     "title": "The Prince Who Left the Palace",
-    "chapter": "Ancient and Medieval Worlds",
+    "chapter": "Ancient World",
     "year": -500,
     "when": "About 500 BC",
     "kids": [],
@@ -4659,7 +4684,7 @@ window.STORIES = [
   {
     "id": "battle-of-marathon-490-bc",
     "title": "The Battle of Marathon",
-    "chapter": "Ancient and Medieval Worlds",
+    "chapter": "Ancient World",
     "year": -490,
     "when": "490 BC",
     "kids": [],
@@ -4685,7 +4710,7 @@ window.STORIES = [
   {
     "id": "thermopylae-and-salamis-480-bc",
     "title": "The Narrow Pass and the Sea Battle",
-    "chapter": "Ancient and Medieval Worlds",
+    "chapter": "Ancient World",
     "year": -480,
     "when": "480 BC",
     "kids": [],
@@ -4714,7 +4739,7 @@ window.STORIES = [
   {
     "id": "alexander-the-great-conquests",
     "title": "Alexander’s Long March",
-    "chapter": "Ancient and Medieval Worlds",
+    "chapter": "Ancient World",
     "year": -336,
     "when": "336 BC",
     "kids": [],
@@ -4739,7 +4764,7 @@ window.STORIES = [
   {
     "id": "ashoka-kalinga-and-rock-edicts",
     "title": "The King Who Chose Peace",
-    "chapter": "Ancient and Medieval Worlds",
+    "chapter": "Ancient World",
     "year": -261,
     "when": "About 261 BC",
     "kids": [],
@@ -4767,7 +4792,7 @@ window.STORIES = [
   {
     "id": "first-emperor-of-china",
     "title": "The First Emperor of China",
-    "chapter": "Ancient and Medieval Worlds",
+    "chapter": "Ancient World",
     "year": -221,
     "when": "221 BC",
     "kids": [],
@@ -4796,7 +4821,7 @@ window.STORIES = [
   {
     "id": "hannibal-war-elephants-alps-218-bc",
     "title": "Elephants over the Alps",
-    "chapter": "Ancient and Medieval Worlds",
+    "chapter": "Ancient World",
     "year": -218,
     "when": "218 BC",
     "kids": [],
@@ -4820,7 +4845,7 @@ window.STORIES = [
   {
     "id": "assassination-of-julius-caesar-44-bc",
     "title": "The Ides of March",
-    "chapter": "Ancient and Medieval Worlds",
+    "chapter": "Ancient World",
     "year": -44,
     "when": "44 BC",
     "kids": [],
@@ -4846,7 +4871,7 @@ window.STORIES = [
   {
     "id": "secret-of-silk-silkworm-eggs",
     "title": "The Secret of Silk",
-    "chapter": "Ancient and Medieval Worlds",
+    "chapter": "Middle Ages",
     "year": 552,
     "when": "About AD 552",
     "kids": [],
@@ -4874,7 +4899,7 @@ window.STORIES = [
   {
     "id": "muhammad-and-the-hijra-622",
     "title": "The Journey to Medina",
-    "chapter": "Ancient and Medieval Worlds",
+    "chapter": "Middle Ages",
     "year": 622,
     "when": "622",
     "kids": [],
@@ -4898,7 +4923,7 @@ window.STORIES = [
   {
     "id": "genghis-khan-and-mongol-empire",
     "title": "The Mongol Riders",
-    "chapter": "Ancient and Medieval Worlds",
+    "chapter": "Middle Ages",
     "year": 1206,
     "when": "1206",
     "kids": [],
@@ -4926,7 +4951,7 @@ window.STORIES = [
   {
     "id": "mansa-musa-pilgrimage-to-mecca-1324",
     "title": "The Golden King of Mali",
-    "chapter": "Ancient and Medieval Worlds",
+    "chapter": "Middle Ages",
     "year": 1324,
     "when": "1324",
     "kids": [],
@@ -4952,7 +4977,7 @@ window.STORIES = [
   {
     "id": "joan-of-arc-1429-1431",
     "title": "Joan of Arc",
-    "chapter": "Ancient and Medieval Worlds",
+    "chapter": "Middle Ages",
     "year": 1429,
     "when": "1429",
     "kids": [],
@@ -4980,7 +5005,7 @@ window.STORIES = [
   {
     "id": "fall-of-constantinople-1453",
     "title": "Ships over a Hill",
-    "chapter": "Ancient and Medieval Worlds",
+    "chapter": "Middle Ages",
     "year": 1453,
     "when": "1453",
     "kids": [],
@@ -5004,7 +5029,7 @@ window.STORIES = [
   {
     "id": "tenochtitlan-and-cortes-1519-1521",
     "title": "The City on the Lake",
-    "chapter": "Ancient and Medieval Worlds",
+    "chapter": "Middle Ages",
     "year": 1519,
     "when": "1519",
     "kids": [],
@@ -5034,7 +5059,7 @@ window.STORIES = [
   {
     "id": "inca-empire-chasquis-and-atahualpa",
     "title": "Roads in the Clouds",
-    "chapter": "Ancient and Medieval Worlds",
+    "chapter": "Middle Ages",
     "year": 1532,
     "when": "1532",
     "kids": [],
@@ -5066,7 +5091,7 @@ window.STORIES = [
   {
     "id": "spanish-armada-1588",
     "title": "The Spanish Armada",
-    "chapter": "War and Its Consequences",
+    "chapter": "Wars",
     "year": 1588,
     "when": "1588",
     "kids": [],
@@ -5090,7 +5115,7 @@ window.STORIES = [
   {
     "id": "napoleon-march-to-moscow-1812",
     "title": "Napoleon’s Winter in Russia",
-    "chapter": "War and Its Consequences",
+    "chapter": "Wars",
     "year": 1812,
     "when": "1812",
     "kids": [],
@@ -5115,7 +5140,7 @@ window.STORIES = [
   {
     "id": "how-first-world-war-began-1914",
     "title": "How a Wrong Turn Started a War",
-    "chapter": "War and Its Consequences",
+    "chapter": "Wars",
     "year": 1914,
     "when": "1914",
     "kids": [],
@@ -5144,7 +5169,7 @@ window.STORIES = [
   {
     "id": "christmas-truce-1914",
     "title": "The Christmas Truce",
-    "chapter": "War and Its Consequences",
+    "chapter": "Wars",
     "year": 1914,
     "when": "1914",
     "kids": [],
@@ -5168,7 +5193,7 @@ window.STORIES = [
   {
     "id": "evacuation-of-dunkirk-1940",
     "title": "The Little Ships of Dunkirk",
-    "chapter": "War and Its Consequences",
+    "chapter": "Wars",
     "year": 1940,
     "when": "1940",
     "kids": [],
@@ -5193,7 +5218,7 @@ window.STORIES = [
   {
     "id": "navajo-code-talkers-wwii",
     "title": "The Code No One Could Break",
-    "chapter": "War and Its Consequences",
+    "chapter": "Wars",
     "year": 1942,
     "when": "1942",
     "kids": [],
@@ -5218,7 +5243,7 @@ window.STORIES = [
   {
     "id": "rescue-of-danish-jews-1943",
     "title": "The Boats to Sweden",
-    "chapter": "War and Its Consequences",
+    "chapter": "Wars",
     "year": 1943,
     "when": "1943",
     "kids": [],
@@ -5242,7 +5267,7 @@ window.STORIES = [
   {
     "id": "d-day-weather-forecast-and-inflatable-army-1944",
     "title": "The Weather and the Rubber Tanks",
-    "chapter": "War and Its Consequences",
+    "chapter": "Wars",
     "year": 1944,
     "when": "1944",
     "kids": [],
@@ -5276,7 +5301,7 @@ window.STORIES = [
   {
     "id": "berlin-airlift-1948-1949",
     "title": "Feeding a City by Air",
-    "chapter": "War and Its Consequences",
+    "chapter": "Wars",
     "year": 1948,
     "when": "1948",
     "kids": [],
@@ -5301,7 +5326,7 @@ window.STORIES = [
   {
     "id": "cuban-missile-crisis-arkhipov-1962",
     "title": "The War That Didn’t Happen",
-    "chapter": "War and Its Consequences",
+    "chapter": "Wars",
     "year": 1962,
     "when": "1962",
     "kids": [],
@@ -5337,7 +5362,7 @@ window.STORIES = [
   {
     "id": "democracy-in-athens-and-ostracism",
     "title": "Voting in Ancient Athens",
-    "chapter": "Politics and the Making of Nations",
+    "chapter": "Freedom and Fairness",
     "year": -450,
     "when": "400s BC",
     "kids": [],
@@ -5367,7 +5392,7 @@ window.STORIES = [
   {
     "id": "magna-carta-1215",
     "title": "Magna Carta",
-    "chapter": "Politics and the Making of Nations",
+    "chapter": "Freedom and Fairness",
     "year": 1215,
     "when": "1215",
     "kids": [],
@@ -5392,7 +5417,7 @@ window.STORIES = [
   {
     "id": "american-independence-and-statue-of-liberty",
     "title": "The Statue of Liberty’s Story",
-    "chapter": "Politics and the Making of Nations",
+    "chapter": "Freedom and Fairness",
     "year": 1776,
     "when": "1776–1886",
     "kids": [],
@@ -5423,7 +5448,7 @@ window.STORIES = [
   {
     "id": "french-revolution-1789-to-napoleon",
     "title": "Storming the Bastille",
-    "chapter": "Politics and the Making of Nations",
+    "chapter": "Freedom and Fairness",
     "year": 1789,
     "when": "1789",
     "kids": [],
@@ -5455,7 +5480,7 @@ window.STORIES = [
   {
     "id": "haitian-revolution-1791-1804",
     "title": "Haiti Wins Its Freedom",
-    "chapter": "Politics and the Making of Nations",
+    "chapter": "Freedom and Fairness",
     "year": 1791,
     "when": "1791",
     "kids": [],
@@ -5480,7 +5505,7 @@ window.STORIES = [
   {
     "id": "harriet-tubman-lincoln-and-end-of-slavery",
     "title": "The Underground Railroad",
-    "chapter": "Politics and the Making of Nations",
+    "chapter": "Freedom and Fairness",
     "year": 1849,
     "when": "1849–1865",
     "kids": [],
@@ -5509,7 +5534,7 @@ window.STORIES = [
   {
     "id": "last-emperor-of-china-puyi",
     "title": "The Last Emperor",
-    "chapter": "Politics and the Making of Nations",
+    "chapter": "Freedom and Fairness",
     "year": 1908,
     "when": "1908",
     "kids": [],
@@ -5533,7 +5558,7 @@ window.STORIES = [
   {
     "id": "gandhis-salt-march-1930",
     "title": "The March to the Sea for Salt",
-    "chapter": "Politics and the Making of Nations",
+    "chapter": "Freedom and Fairness",
     "year": 1930,
     "when": "1930",
     "kids": [],
@@ -5557,7 +5582,7 @@ window.STORIES = [
   {
     "id": "from-enemies-to-european-union-coal-steel",
     "title": "From Enemies to Friends",
-    "chapter": "Politics and the Making of Nations",
+    "chapter": "Freedom and Fairness",
     "year": 1951,
     "when": "1951",
     "kids": [],
@@ -5582,7 +5607,7 @@ window.STORIES = [
   {
     "id": "montgomery-bus-boycott-1955-1956",
     "title": "The Bus Boycott",
-    "chapter": "Politics and the Making of Nations",
+    "chapter": "Freedom and Fairness",
     "year": 1955,
     "when": "1955",
     "kids": [],
@@ -5610,7 +5635,7 @@ window.STORIES = [
   {
     "id": "fall-of-the-berlin-wall-1989",
     "title": "The Night the Wall Opened",
-    "chapter": "Politics and the Making of Nations",
+    "chapter": "Freedom and Fairness",
     "year": 1989,
     "when": "1989",
     "kids": [],
@@ -5635,7 +5660,7 @@ window.STORIES = [
   {
     "id": "south-africa-1994-election",
     "title": "Everyone Votes in South Africa",
-    "chapter": "Politics and the Making of Nations",
+    "chapter": "Freedom and Fairness",
     "year": 1994,
     "when": "1994",
     "kids": [],
@@ -5657,7 +5682,7 @@ window.STORIES = [
   {
     "id": "malala-yousafzai-right-to-education",
     "title": "The Girl Who Spoke Up for School",
-    "chapter": "Politics and the Making of Nations",
+    "chapter": "Freedom and Fairness",
     "year": 2012,
     "when": "2012",
     "kids": [],
@@ -5679,7 +5704,7 @@ window.STORIES = [
   {
     "id": "rosetta-stone-and-hieroglyphs",
     "title": "The Stone That Unlocked Hieroglyphs",
-    "chapter": "How We Found the Past",
+    "chapter": "Archaeology",
     "year": 1799,
     "when": "1799–1822",
     "kids": [],
@@ -5709,7 +5734,7 @@ window.STORIES = [
   {
     "id": "schliemann-and-troy",
     "title": "Digging for Troy",
-    "chapter": "How We Found the Past",
+    "chapter": "Archaeology",
     "year": 1871,
     "when": "1871",
     "kids": [],
@@ -5738,7 +5763,7 @@ window.STORIES = [
   {
     "id": "antikythera-mechanism-1901",
     "title": "The Ancient Computer from the Sea",
-    "chapter": "How We Found the Past",
+    "chapter": "Archaeology",
     "year": 1901,
     "when": "1901",
     "kids": [],
@@ -5763,7 +5788,7 @@ window.STORIES = [
   {
     "id": "machu-picchu-1911",
     "title": "The City in the Mountains",
-    "chapter": "How We Found the Past",
+    "chapter": "Archaeology",
     "year": 1911,
     "when": "1911",
     "kids": [],
@@ -5788,7 +5813,7 @@ window.STORIES = [
   {
     "id": "tutankhamuns-tomb-1922",
     "title": "Tutankhamun’s Tomb",
-    "chapter": "How We Found the Past",
+    "chapter": "Archaeology",
     "year": 1922,
     "when": "1922",
     "kids": [],
@@ -5813,7 +5838,7 @@ window.STORIES = [
   {
     "id": "sutton-hoo-ship-burial-1939",
     "title": "The Ghost Ship in the Ground",
-    "chapter": "How We Found the Past",
+    "chapter": "Archaeology",
     "year": 1939,
     "when": "1939",
     "kids": [],
@@ -5837,7 +5862,7 @@ window.STORIES = [
   {
     "id": "lascaux-cave-paintings-1940",
     "title": "The Painted Cave",
-    "chapter": "How We Found the Past",
+    "chapter": "Archaeology",
     "year": 1940,
     "when": "1940",
     "kids": [],
@@ -5862,7 +5887,7 @@ window.STORIES = [
   {
     "id": "dead-sea-scrolls-1947",
     "title": "Scrolls in a Cave",
-    "chapter": "How We Found the Past",
+    "chapter": "Archaeology",
     "year": 1947,
     "when": "1947",
     "kids": [],
@@ -5887,7 +5912,7 @@ window.STORIES = [
   {
     "id": "terracotta-army-1974",
     "title": "The Clay Army",
-    "chapter": "How We Found the Past",
+    "chapter": "Archaeology",
     "year": 1974,
     "when": "1974",
     "kids": [],
@@ -5918,7 +5943,7 @@ window.STORIES = [
   {
     "id": "finding-the-titanic-robert-ballard-1985",
     "title": "Finding the Titanic",
-    "chapter": "How We Found the Past",
+    "chapter": "Archaeology",
     "year": 1985,
     "when": "1985",
     "kids": [],
@@ -5947,7 +5972,7 @@ window.STORIES = [
   {
     "id": "otzi-the-iceman-1991",
     "title": "The Iceman",
-    "chapter": "How We Found the Past",
+    "chapter": "Archaeology",
     "year": 1991,
     "when": "1991",
     "kids": [],
@@ -5971,8 +5996,8 @@ window.STORIES = [
   },
   {
     "id": "king-under-the-car-park-richard-iii-2012",
-    "title": "The King Under the Car Park",
-    "chapter": "How We Found the Past",
+    "title": "The King Under the Parking Lot",
+    "chapter": "Archaeology",
     "year": 2012,
     "when": "2012",
     "kids": [],
@@ -5996,7 +6021,7 @@ window.STORIES = [
   {
     "id": "hidden-city-of-angkor-lidar",
     "title": "The Hidden City in the Jungle",
-    "chapter": "How We Found the Past",
+    "chapter": "Archaeology",
     "year": 2012,
     "when": "2012",
     "kids": [],
@@ -6020,7 +6045,7 @@ window.STORIES = [
   {
     "id": "olympic-games-ancient-and-modern",
     "title": "The Olympic Games",
-    "chapter": "Arts, Culture, and Sport",
+    "chapter": "Arts and Sport",
     "year": -776,
     "when": "776 BC and 1896",
     "kids": [],
@@ -6049,7 +6074,7 @@ window.STORIES = [
   {
     "id": "michelangelo-and-sistine-ceiling",
     "title": "Painting the Sistine Ceiling",
-    "chapter": "Arts, Culture, and Sport",
+    "chapter": "Arts and Sport",
     "year": 1508,
     "when": "1508",
     "kids": [],
@@ -6074,7 +6099,7 @@ window.STORIES = [
   {
     "id": "shakespeare-globe-and-first-folio-1623",
     "title": "Saving Shakespeare’s Plays",
-    "chapter": "Arts, Culture, and Sport",
+    "chapter": "Arts and Sport",
     "year": 1623,
     "when": "1623",
     "kids": [],
@@ -6103,7 +6128,7 @@ window.STORIES = [
   {
     "id": "sequoyah-and-cherokee-writing-system",
     "title": "Writing Down the Cherokee Language",
-    "chapter": "Arts, Culture, and Sport",
+    "chapter": "Arts and Sport",
     "year": 1821,
     "when": "1821",
     "kids": [],
@@ -6132,7 +6157,7 @@ window.STORIES = [
   {
     "id": "beethovens-ninth-symphony-1824",
     "title": "The Music Beethoven Couldn’t Hear",
-    "chapter": "Arts, Culture, and Sport",
+    "chapter": "Arts and Sport",
     "year": 1824,
     "when": "1824",
     "kids": [],
@@ -6157,7 +6182,7 @@ window.STORIES = [
   {
     "id": "louis-braille-and-raised-dot-writing",
     "title": "Reading with Fingertips",
-    "chapter": "Arts, Culture, and Sport",
+    "chapter": "Arts and Sport",
     "year": 1824,
     "when": "1824",
     "kids": [],
@@ -6186,7 +6211,7 @@ window.STORIES = [
   {
     "id": "edisons-phonograph-1877",
     "title": "The First Recorded Voice",
-    "chapter": "Arts, Culture, and Sport",
+    "chapter": "Arts and Sport",
     "year": 1877,
     "when": "1877",
     "kids": [],
@@ -6213,7 +6238,7 @@ window.STORIES = [
   {
     "id": "theft-of-the-mona-lisa-1911",
     "title": "The Stolen Mona Lisa",
-    "chapter": "Arts, Culture, and Sport",
+    "chapter": "Arts and Sport",
     "year": 1911,
     "when": "1911",
     "kids": [],
@@ -6241,7 +6266,7 @@ window.STORIES = [
   {
     "id": "jesse-owens-1936-berlin-olympics",
     "title": "Four Gold Medals in Berlin",
-    "chapter": "Arts, Culture, and Sport",
+    "chapter": "Arts and Sport",
     "year": 1936,
     "when": "1936",
     "kids": [],
@@ -6269,7 +6294,7 @@ window.STORIES = [
   {
     "id": "jackie-robinson-breaking-baseball-color-barrier-1947",
     "title": "Breaking Baseball’s Color Line",
-    "chapter": "Arts, Culture, and Sport",
+    "chapter": "Arts and Sport",
     "year": 1947,
     "when": "1947",
     "kids": [],
@@ -6292,7 +6317,7 @@ window.STORIES = [
   {
     "id": "four-minute-mile-roger-bannister-1954",
     "title": "The Four-Minute Mile",
-    "chapter": "Arts, Culture, and Sport",
+    "chapter": "Arts and Sport",
     "year": 1954,
     "when": "1954",
     "kids": [],
@@ -6318,7 +6343,7 @@ window.STORIES = [
   {
     "id": "the-alphabet-phoenician-to-roman",
     "title": "Where Our Letters Come From",
-    "chapter": "Why Everyday Things Are the Way They Are",
+    "chapter": "Everyday Things",
     "year": -1000,
     "when": "About 1000 BC",
     "kids": [],
@@ -6350,7 +6375,7 @@ window.STORIES = [
   {
     "id": "money-coins-and-paper-currency",
     "title": "The First Coins",
-    "chapter": "Why Everyday Things Are the Way They Are",
+    "chapter": "Everyday Things",
     "year": -600,
     "when": "About 600 BC",
     "kids": [],
@@ -6382,7 +6407,7 @@ window.STORIES = [
   {
     "id": "zero-and-our-numbers",
     "title": "The Number Zero",
-    "chapter": "Why Everyday Things Are the Way They Are",
+    "chapter": "Everyday Things",
     "year": 628,
     "when": "AD 628–1202",
     "kids": [],
@@ -6415,7 +6440,7 @@ window.STORIES = [
   {
     "id": "why-english-has-two-words-cow-beef-pig-pork",
     "title": "Cows and Beef, Pigs and Pork",
-    "chapter": "Why Everyday Things Are the Way They Are",
+    "chapter": "Everyday Things",
     "year": 1066,
     "when": "1066",
     "kids": [],
@@ -6444,7 +6469,7 @@ window.STORIES = [
   {
     "id": "chocolate-cacao-to-chocolate-bar",
     "title": "From Cacao to Chocolate",
-    "chapter": "Why Everyday Things Are the Way They Are",
+    "chapter": "Everyday Things",
     "year": 1520,
     "when": "1500s–1847",
     "kids": [],
@@ -6468,7 +6493,7 @@ window.STORIES = [
   {
     "id": "the-potato-andes-to-europe-and-ireland",
     "title": "The Potato’s Long Journey",
-    "chapter": "Why Everyday Things Are the Way They Are",
+    "chapter": "Everyday Things",
     "year": 1570,
     "when": "1500s",
     "kids": [],
@@ -6493,7 +6518,7 @@ window.STORIES = [
   {
     "id": "calendar-and-missing-days-1582",
     "title": "The Days That Disappeared",
-    "chapter": "Why Everyday Things Are the Way They Are",
+    "chapter": "Everyday Things",
     "year": 1582,
     "when": "1582",
     "kids": [],
@@ -6522,8 +6547,8 @@ window.STORIES = [
   },
   {
     "id": "the-metre-french-revolution-measurement",
-    "title": "Measuring the Metre",
-    "chapter": "Why Everyday Things Are the Way They Are",
+    "title": "Measuring the Meter",
+    "chapter": "Everyday Things",
     "year": 1792,
     "when": "1792",
     "kids": [],
@@ -6548,7 +6573,7 @@ window.STORIES = [
   {
     "id": "food-in-cans-appert-and-can-opener",
     "title": "Food in Cans",
-    "chapter": "Why Everyday Things Are the Way They Are",
+    "chapter": "Everyday Things",
     "year": 1810,
     "when": "1810",
     "kids": [],
@@ -6581,7 +6606,7 @@ window.STORIES = [
   {
     "id": "the-bicycle-karl-drais-1817",
     "title": "The First Bicycle",
-    "chapter": "Why Everyday Things Are the Way They Are",
+    "chapter": "Everyday Things",
     "year": 1817,
     "when": "1817",
     "kids": [],
@@ -6610,7 +6635,7 @@ window.STORIES = [
   {
     "id": "the-postage-stamp-rowland-hill-1840",
     "title": "The First Stamp",
-    "chapter": "Why Everyday Things Are the Way They Are",
+    "chapter": "Everyday Things",
     "year": 1840,
     "when": "1840",
     "kids": [],
@@ -6638,7 +6663,7 @@ window.STORIES = [
   {
     "id": "great-stink-london-sewers-1858",
     "title": "The Great Stink",
-    "chapter": "Why Everyday Things Are the Way They Are",
+    "chapter": "Everyday Things",
     "year": 1858,
     "when": "1858",
     "kids": [],
@@ -6672,7 +6697,7 @@ window.STORIES = [
   {
     "id": "time-zones-1883-railroads",
     "title": "The Day of Two Noons",
-    "chapter": "Why Everyday Things Are the Way They Are",
+    "chapter": "Everyday Things",
     "year": 1883,
     "when": "1883",
     "kids": [],
@@ -6701,7 +6726,7 @@ window.STORIES = [
   {
     "id": "the-teddy-bear-1902",
     "title": "The First Teddy Bear",
-    "chapter": "Why Everyday Things Are the Way They Are",
+    "chapter": "Everyday Things",
     "year": 1902,
     "when": "1902",
     "kids": [],
@@ -6725,7 +6750,7 @@ window.STORIES = [
   {
     "id": "velcro-george-de-mestral-1941",
     "title": "How Burrs Gave Us Velcro",
-    "chapter": "Why Everyday Things Are the Way They Are",
+    "chapter": "Everyday Things",
     "year": 1941,
     "when": "1941",
     "kids": [],

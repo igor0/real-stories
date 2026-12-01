@@ -23,6 +23,9 @@
     })
     .filter(function (c) { return c.stories.length > 0; });
 
+  // Shelves group the chapters on the home page; without them, everything goes on one shelf.
+  var shelves = window.SHELVES || [{ name: '', chapters: chapters }];
+
   var chapterBySlug = {};
   var chapterByName = {};
   chapterList.forEach(function (c) { chapterBySlug[c.slug] = c; chapterByName[c.name] = c; });
@@ -73,12 +76,17 @@
         '<h1>Real Stories</h1>' +
         '<p class="lede">' + stories.length + ' true stories from history and science.</p>' +
       '</header>' +
-      '<div class="tiles">' +
-        chapterList.map(function (c) {
-          var n = c.stories.length;
-          return tile(chapterLink(c), chapterCover(c), c.name, n + (n === 1 ? ' story' : ' stories'));
-        }).join('') +
-      '</div>',
+      shelves.map(function (shelf) {
+        var cs = shelf.chapters.map(function (name) { return chapterByName[name]; }).filter(Boolean);
+        if (!cs.length) return '';
+        return '<section class="shelf"><h2 class="shelf-title">' + esc(shelf.name) + '</h2>' +
+          '<div class="tiles">' +
+            cs.map(function (c) {
+              var n = c.stories.length;
+              return tile(chapterLink(c), chapterCover(c), c.name, n + (n === 1 ? ' story' : ' stories'));
+            }).join('') +
+          '</div></section>';
+      }).join(''),
       '', true
     );
   }

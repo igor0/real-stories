@@ -2,13 +2,14 @@
 // A story not listed here uses its first page; a chapter not listed uses its first story's picture.
 window.COVERS = {
   chapters: {
-    'Medicine and Public Health': ['smallpox-jenner-to-1977', 3],
-    'Sky and Earth': ['halleys-comet-prediction', 6],
-    'Matter, Forces, and Energy': ['magdeburg-hemispheres-1650s', 5],
-    'The Living World': ['monarch-butterfly-migration-urquhart', 5]
+    'Medicine': ['smallpox-jenner-to-1977', 3],
+    'Stars and Planets': ['halleys-comet-prediction', 6],
+    'Planet Earth': ['chicxulub-impact-iridium-crater', 1],
+    'Physics and Chemistry': ['magdeburg-hemispheres-1650s', 5],
+    'Living Things': ['monarch-butterfly-migration-urquhart', 5]
   },
   stories: {
-    // Medicine and Public Health
+    // Medicine
     'james-lind-scurvy-1747': 5,
     'smallpox-jenner-to-1977': 3,
     'ether-day-1846': 4,
@@ -20,7 +21,7 @@ window.COVERS = {
     'nome-serum-run-1925': 3,
     'penicillin-fleming-and-oxford': 3,
     'polio-vaccine-salk-1954': 4,
-    // Sky and Earth
+    // Stars and Planets; Planet Earth
     'eratosthenes-measuring-earth': 4,
     'copernicus-tycho-and-kepler': 1,
     'galileo-moons-of-jupiter-1610': 5,
@@ -31,7 +32,7 @@ window.COVERS = {
     'pluto-discovery-and-flyby': 4,
     'age-of-earth-clair-patterson-lead': 1,
     'chicxulub-impact-iridium-crater': 1,
-    // Matter, Forces, and Energy
+    // Physics and Chemistry
     'archimedes-crown-buoyancy': 1,
     'galileo-falling-objects-apollo-15': 5,
     'magdeburg-hemispheres-1650s': 5,
@@ -46,7 +47,7 @@ window.COVERS = {
     'discovery-of-radioactivity-becquerel-curies': 6,
     'rutherford-gold-foil-nucleus-1909': 5,
     'splitting-the-atom-meitner-frisch-1938': 5,
-    // The Living World
+    // Living Things
     'leeuwenhoek-microorganisms': 1,
     'mary-anning-ichthyosaur': 6,
     'darwin-wallace-natural-selection': 2,
