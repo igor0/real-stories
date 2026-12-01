@@ -2336,6 +2336,80 @@ window.PAGE_IMAGES = {
       "width": 1268
     }
   ],
+  "alexander-the-great-conquests": [
+    {
+      "article": "File:Alexander & Bucephalus by John Steell.JPG",
+      "credit": "Stefan Schäfer, Lich",
+      "description": "Alexander & Bucephalus by John Steell located in front of Edinburgh's City Chambers. Modelled 1832, cast in bronze 1883, presented to the city by the subscribers 1884.",
+      "file": "Alexander & Bucephalus by John Steell.JPG",
+      "height": 2973,
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Alexander_%26_Bucephalus_by_John_Steell.JPG",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Alexander_%26_Bucephalus_by_John_Steell.JPG/960px-Alexander_%26_Bucephalus_by_John_Steell.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/36/Alexander_%26_Bucephalus_by_John_Steell.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 4460
+    },
+    {
+      "article": "File:Alexander the Great mosaic.jpg",
+      "credit": "Unknown authorUnknown author",
+      "description": "Alexander Mosaic (detail), House of the Faun, Pompeii",
+      "file": "Alexander the Great mosaic.jpg",
+      "height": 1536,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Alexander_the_Great_mosaic.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Alexander_the_Great_mosaic.jpg/960px-Alexander_the_Great_mosaic.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Alexander_the_Great_mosaic.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2560
+    },
+    {
+      "article": "File:Hindu Kush mountains (30357238428).jpg",
+      "credit": "Ninara from Helsinki, Finland",
+      "description": "Aghanistan, Pakistan",
+      "file": "Hindu Kush mountains (30357238428).jpg",
+      "height": 1973,
+      "license": "CC BY 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hindu_Kush_mountains_(30357238428).jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Hindu_Kush_mountains_%2830357238428%29.jpg/960px-Hindu_Kush_mountains_%2830357238428%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Hindu_Kush_mountains_%2830357238428%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3547
+    },
+    {
+      "article": "File:Lighthouse - Thiersch.png",
+      "credit": "Prof. Hermann Thiersch (1874–1939)",
+      "description": "A drawing of the Pharos of Alexandria by German archaeologist Prof. H. Thiersch (1909).",
+      "file": "Lighthouse - Thiersch.png",
+      "height": 1276,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lighthouse_-_Thiersch.png",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Lighthouse_-_Thiersch.png/960px-Lighthouse_-_Thiersch.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/22/Lighthouse_-_Thiersch.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1500
+    },
+    {
+      "article": "File:Alexander Sarcophagus, Istanbul Archaeological Museums 2020.jpg",
+      "credit": "Kingbjelica",
+      "description": "Alexander sarcophagus after restoration at Istanbul Archeology Museum, January 2020.",
+      "file": "Alexander Sarcophagus, Istanbul Archaeological Museums 2020.jpg",
+      "height": 3096,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Alexander_Sarcophagus,_Istanbul_Archaeological_Museums_2020.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Alexander_Sarcophagus%2C_Istanbul_Archaeological_Museums_2020.jpg/960px-Alexander_Sarcophagus%2C_Istanbul_Archaeological_Museums_2020.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/10/Alexander_Sarcophagus%2C_Istanbul_Archaeological_Museums_2020.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 4128
+    },
+    {
+      "article": "File:Map-alexander-empire.png",
+      "credit": "George Willis Botsford Ph.D. (1862-1917)",
+      "description": "Map of empire of Alexander the Great shortly after acquiring the Persian Empire.",
+      "file": "Map-alexander-empire.png",
+      "height": 605,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Map-alexander-empire.png",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/1/14/Map-alexander-empire.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/14/Map-alexander-empire.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 929
+    }
+  ],
   "apollo-11-first-moon-landing-1969": [
     {
       "article": "File:Apollo 11 Launch2.jpg",
@@ -2632,6 +2706,228 @@ window.PAGE_IMAGES = {
       "width": 224
     }
   ],
+  "ashoka-kalinga-and-rock-edicts": [
+    {
+      "article": "File:Ashoka Maurya Empire 250 BCE.jpg",
+      "credit": "Bongan",
+      "description": "Map of the Mauryan Empire circa 260 BCE, illustrating the territorial extent during the reign of Emperor Ashoka[1]. Based on information from the Berkshire Encyclopedia of World History (2nd ed.), p. ",
+      "file": "Ashoka Maurya Empire 250 BCE.jpg",
+      "height": 1571,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ashoka_Maurya_Empire_250_BCE.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Ashoka_Maurya_Empire_250_BCE.jpg/960px-Ashoka_Maurya_Empire_250_BCE.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Ashoka_Maurya_Empire_250_BCE.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1800
+    },
+    {
+      "article": "File:Dhauli Peace Pagoda.jpg",
+      "credit": "Psubhashish at or.wikipedia",
+      "description": "Dhauli Peace Pagoda",
+      "file": "Dhauli Peace Pagoda.jpg",
+      "height": 2790,
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dhauli_Peace_Pagoda.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Dhauli_Peace_Pagoda.jpg/960px-Dhauli_Peace_Pagoda.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Dhauli_Peace_Pagoda.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 4280
+    },
+    {
+      "article": "File:The Eastern Gateway of the Sanchi Stupa No. 1.jpg",
+      "credit": "Sharvarism",
+      "description": "The Eastern Gateway of The Great Stupa (Stupa No. 1), it is the third gateway to have been constructed, here the carvings depict historical events during the life of Buddha in addition to many miracle",
+      "file": "The Eastern Gateway of the Sanchi Stupa No. 1.jpg",
+      "height": 3600,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Eastern_Gateway_of_the_Sanchi_Stupa_No._1.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/The_Eastern_Gateway_of_the_Sanchi_Stupa_No._1.jpg/960px-The_Eastern_Gateway_of_the_Sanchi_Stupa_No._1.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/16/The_Eastern_Gateway_of_the_Sanchi_Stupa_No._1.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 5400
+    },
+    {
+      "article": "File:Ashoka pillar at Vaishali, Bihar, India.jpg",
+      "credit": "Bpilgrim (talk · contribs)",
+      "description": "Ashoka pillar at Vaishali, Bihar, India",
+      "file": "Ashoka pillar at Vaishali, Bihar, India.jpg",
+      "height": 1704,
+      "license": "CC BY-SA 2.5",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ashoka_pillar_at_Vaishali,_Bihar,_India.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Ashoka_pillar_at_Vaishali%2C_Bihar%2C_India.jpg/960px-Ashoka_pillar_at_Vaishali%2C_Bihar%2C_India.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Ashoka_pillar_at_Vaishali%2C_Bihar%2C_India.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2272
+    },
+    {
+      "article": "File:Ashoka Rock Edict at Junagadh.jpg",
+      "credit": "Jadia gaurang at English Wikipedia",
+      "description": "This image is of Ashoka's Rock edict at Junagadh. I have captured it when I visited Janagadh early 2007.",
+      "file": "Ashoka Rock Edict at Junagadh.jpg",
+      "height": 960,
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ashoka_Rock_Edict_at_Junagadh.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Ashoka_Rock_Edict_at_Junagadh.jpg/960px-Ashoka_Rock_Edict_at_Junagadh.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/40/Ashoka_Rock_Edict_at_Junagadh.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1280
+    },
+    {
+      "article": "File:Lion Capital of Ashoka.jpg",
+      "credit": "Yann (talk)",
+      "description": "Lion Capital of Ashoka.jpg",
+      "file": "Lion Capital of Ashoka.jpg",
+      "height": 3459,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lion_Capital_of_Ashoka.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Lion_Capital_of_Ashoka.jpg/960px-Lion_Capital_of_Ashoka.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/60/Lion_Capital_of_Ashoka.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2300
+    }
+  ],
+  "assassination-of-julius-caesar-44-bc": [
+    {
+      "article": "File:Forum romanum 6k (5760x2097).jpg",
+      "credit": "BeBo86",
+      "description": "The Forum Romanum in Rome. HDR panoramic view out of 9 pictures (3 exposures at 3 different angles). Picture taken from the Capitoline Museums.",
+      "file": "Forum romanum 6k (5760x2097).jpg",
+      "height": 2097,
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Forum_romanum_6k_(5760x2097).jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Forum_romanum_6k_%285760x2097%29.jpg/960px-Forum_romanum_6k_%285760x2097%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Forum_romanum_6k_%285760x2097%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 5760
+    },
+    {
+      "article": "File:The \"Tusculum portrait\", a rare bust of Julius Caesar in his lifetime, 45 - 43 BC, Moi, Auguste, Empereur de Rome exhibition, Grand Palais, Paris - 14628246546.jpg",
+      "credit": "Following Hadrian",
+      "description": "Turin, Museum of Antiquities.",
+      "file": "The \"Tusculum portrait\", a rare bust of Julius Caesar in his lifetime, 45 - 43 BC, Moi, Auguste, Empereur de Rome exhibition, Grand Palais, Paris - 14628246546.jpg",
+      "height": 4595,
+      "license": "CC BY-SA 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_%22Tusculum_portrait%22,_a_rare_bust_of_Julius_Caesar_in_his_lifetime,_45_-_43_BC,_Moi,_Auguste,_Empereur_de_Rome_exhibition,_Grand_Palais,_Paris_-_14628246546.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/The_%22Tusculum_portrait%22%2C_a_rare_bust_of_Julius_Caesar_in_his_lifetime%2C_45_-_43_BC%2C_Moi%2C_Auguste%2C_Empereur_de_Rome_exhibition%2C_Grand_Palais%2C_Paris_-_14628246546.jpg/960px-thumbnail.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/The_%22Tusculum_portrait%22%2C_a_rare_bust_of_Julius_Caesar_in_his_lifetime%2C_45_-_43_BC%2C_Moi%2C_Auguste%2C_Empereur_de_Rome_exhibition%2C_Grand_Palais%2C_Paris_-_14628246546.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2981
+    },
+    {
+      "article": "File:Roman relief, Forum Romanum, Decennalia Base, Rome (2005).jpg",
+      "credit": "",
+      "description": "",
+      "file": "Roman relief, Forum Romanum, Decennalia Base, Rome (2005).jpg",
+      "height": 1063,
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Roman_relief,_Forum_Romanum,_Decennalia_Base,_Rome_(2005).jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Roman_relief%2C_Forum_Romanum%2C_Decennalia_Base%2C_Rome_%282005%29.jpg/960px-Roman_relief%2C_Forum_Romanum%2C_Decennalia_Base%2C_Rome_%282005%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/83/Roman_relief%2C_Forum_Romanum%2C_Decennalia_Base%2C_Rome_%282005%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1417
+    },
+    {
+      "article": "File:Ides of march coin.jpg",
+      "credit": "British Museum",
+      "description": "Silver coin. (whole) (whole) Head of Brutus right, bearded; around, inscription; around, inscription. Border of dots. (obverse) (obverse) Pileus between two daggers; below, inscription. Border of dots",
+      "file": "Ides of march coin.jpg",
+      "height": 1767,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ides_of_march_coin.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Ides_of_march_coin.jpg/960px-Ides_of_march_coin.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Ides_of_march_coin.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2500
+    },
+    {
+      "article": "File:Largo di Torre Argentina 4.jpg",
+      "credit": "Wknight94",
+      "description": "Largo di Torre Argentina in Rome. Temple A is in the distant left, Temple B is in the nearer left, and steps leading towards Temple C are in the front.",
+      "file": "Largo di Torre Argentina 4.jpg",
+      "height": 2304,
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Largo_di_Torre_Argentina_4.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Largo_di_Torre_Argentina_4.jpg/960px-Largo_di_Torre_Argentina_4.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Largo_di_Torre_Argentina_4.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3072
+    },
+    {
+      "article": "File:Statue-Augustus.jpg",
+      "credit": "Till Niermann",
+      "description": "front view",
+      "file": "Statue-Augustus.jpg",
+      "height": 2250,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Statue-Augustus.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Statue-Augustus.jpg/960px-Statue-Augustus.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Statue-Augustus.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1500
+    }
+  ],
+  "battle-of-marathon-490-bc": [
+    {
+      "article": "File:The trireme Olympias on 23 February 2019.jpg",
+      "credit": "George E. Koronaios",
+      "description": "The reconstructed ancient Athenian trireme Olympias. Flisvos Marina, Paleo Faliro, Attica, Greece.",
+      "file": "The trireme Olympias on 23 February 2019.jpg",
+      "height": 3987,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_trireme_Olympias_on_23_February_2019.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/The_trireme_Olympias_on_23_February_2019.jpg/960px-The_trireme_Olympias_on_23_February_2019.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/ed/The_trireme_Olympias_on_23_February_2019.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 5981
+    },
+    {
+      "article": "File:Marathon, Greece (1).jpg",
+      "credit": "afromusing",
+      "description": "Marathon, Attica, Greece.",
+      "file": "Marathon, Greece (1).jpg",
+      "height": 1063,
+      "license": "CC BY 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Marathon,_Greece_(1).jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Marathon%2C_Greece_%281%29.jpg/960px-Marathon%2C_Greece_%281%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/80/Marathon%2C_Greece_%281%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1600
+    },
+    {
+      "article": "File:Corinthian helmet 15153 NAMAthens.jpg",
+      "credit": "Jebulon",
+      "description": "Ancient Greek helmet, Corinthian style. Bronze. ca. 600 BCE. NAMAthens.",
+      "file": "Corinthian helmet 15153 NAMAthens.jpg",
+      "height": 2815,
+      "license": "CC0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Corinthian_helmet_15153_NAMAthens.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Corinthian_helmet_15153_NAMAthens.jpg/960px-Corinthian_helmet_15153_NAMAthens.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Corinthian_helmet_15153_NAMAthens.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2741
+    },
+    {
+      "article": "File:Tumulus (tomb) in Marathon.jpg",
+      "credit": "amanderson2",
+      "description": "Hill, the tumulus, where the Athenians were buried after the Battle of Marathon.",
+      "file": "Tumulus (tomb) in Marathon.jpg",
+      "height": 545,
+      "license": "CC BY 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tumulus_(tomb)_in_Marathon.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/8/86/Tumulus_%28tomb%29_in_Marathon.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/86/Tumulus_%28tomb%29_in_Marathon.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 800
+    },
+    {
+      "article": "File:Statue of Pheidippides along the Marathon Road.jpg",
+      "credit": "The original uploader was Hammer of the Gods27 at English Wikipedia.",
+      "description": "Statue of Pheidippides along the Marathon Road.",
+      "file": "Statue of Pheidippides along the Marathon Road.jpg",
+      "height": 443,
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Statue_of_Pheidippides_along_the_Marathon_Road.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Statue_of_Pheidippides_along_the_Marathon_Road.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Statue_of_Pheidippides_along_the_Marathon_Road.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 708
+    },
+    {
+      "article": "File:Athens Marathon 1980-01.jpg",
+      "credit": "Brakspear (talk)",
+      "description": "Runners competing in the 1980 Athens Marathon, won by Jean-Paul Didim",
+      "file": "Athens Marathon 1980-01.jpg",
+      "height": 1341,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Athens_Marathon_1980-01.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Athens_Marathon_1980-01.jpg/960px-Athens_Marathon_1980-01.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Athens_Marathon_1980-01.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1647
+    }
+  ],
   "bertha-benz-road-trip-1888": [
     {
       "article": "File:Patent-Motorwagen Nr.1 Benz 2.jpg",
@@ -2780,6 +3076,80 @@ window.PAGE_IMAGES = {
       "width": 450
     }
   ],
+  "building-great-pyramid-merer-logbook": [
+    {
+      "article": "File:Great Pyramid of Giza - Pyramid of Khufu.jpg",
+      "credit": "Douwe C. van der Zee",
+      "description": "Pyramid of Khufu - May 2023",
+      "file": "Great Pyramid of Giza - Pyramid of Khufu.jpg",
+      "height": 1125,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Great_Pyramid_of_Giza_-_Pyramid_of_Khufu.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Great_Pyramid_of_Giza_-_Pyramid_of_Khufu.jpg/960px-Great_Pyramid_of_Giza_-_Pyramid_of_Khufu.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Great_Pyramid_of_Giza_-_Pyramid_of_Khufu.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2000
+    },
+    {
+      "article": "File:Pyramid of Cheops - side.jpg",
+      "credit": "kallerna",
+      "description": "Side of the Pyramid of Cheops.",
+      "file": "Pyramid of Cheops - side.jpg",
+      "height": 2000,
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pyramid_of_Cheops_-_side.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Pyramid_of_Cheops_-_side.jpg/960px-Pyramid_of_Cheops_-_side.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/86/Pyramid_of_Cheops_-_side.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3000
+    },
+    {
+      "article": "File:Model of Brewers, Bakers, and Butchers MET 11.150.12 view 2.jpg",
+      "credit": "",
+      "description": "Model, butchers, bakers, brewers",
+      "file": "Model of Brewers, Bakers, and Butchers MET 11.150.12 view 2.jpg",
+      "height": 2222,
+      "license": "CC0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Model_of_Brewers,_Bakers,_and_Butchers_MET_11.150.12_view_2.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Model_of_Brewers%2C_Bakers%2C_and_Butchers_MET_11.150.12_view_2.jpg/960px-Model_of_Brewers%2C_Bakers%2C_and_Butchers_MET_11.150.12_view_2.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/50/Model_of_Brewers%2C_Bakers%2C_and_Butchers_MET_11.150.12_view_2.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3852
+    },
+    {
+      "article": "File:Papyrus of Ani, plate 31 - Basti.jpg",
+      "credit": "Unknown ancient Egyptian scribe and painter; facsimile published by the…",
+      "description": "The judge of the dead Basti (Bꜣstj, centre) in the Negative Confession (Book of the Dead, spell 125) of the Papyrus of Ani (British Museum EA 10470). He is the 13th of the 42 judges from the left. Abo",
+      "file": "Papyrus of Ani, plate 31 - Basti.jpg",
+      "height": 1020,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Papyrus_of_Ani,_plate_31_-_Basti.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/4/48/Papyrus_of_Ani%2C_plate_31_-_Basti.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/48/Papyrus_of_Ani%2C_plate_31_-_Basti.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 475
+    },
+    {
+      "article": "File:Nile River, Felucca boats, Aswan, Egypt.jpg",
+      "credit": "Vyacheslav Argenberg",
+      "description": "Nile River, Aswan, Egypt.",
+      "file": "Nile River, Felucca boats, Aswan, Egypt.jpg",
+      "height": 2048,
+      "license": "CC BY 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nile_River,_Felucca_boats,_Aswan,_Egypt.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Nile_River%2C_Felucca_boats%2C_Aswan%2C_Egypt.jpg/960px-Nile_River%2C_Felucca_boats%2C_Aswan%2C_Egypt.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/10/Nile_River%2C_Felucca_boats%2C_Aswan%2C_Egypt.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3072
+    },
+    {
+      "article": "File:All Gizah Pyramids.jpg",
+      "credit": "Ricardo Liberato",
+      "description": "All Giza Pyramids in one shot.",
+      "file": "All Gizah Pyramids.jpg",
+      "height": 2906,
+      "license": "CC BY-SA 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:All_Gizah_Pyramids.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/All_Gizah_Pyramids.jpg/960px-All_Gizah_Pyramids.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/All_Gizah_Pyramids.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 4372
+    }
+  ],
   "calendar-and-missing-days-1582": [
     {
       "article": "File:Seasons-is.jpg",
@@ -2854,6 +3224,80 @@ window.PAGE_IMAGES = {
       "width": 3008
     }
   ],
+  "captain-cook-transit-of-venus-and-tupaia": [
+    {
+      "article": "File:SDO's Ultra-high Definition View of 2012 Venus Transit (304 Angstrom Full Disc 02).jpg",
+      "credit": "NASA/SDO, AIA",
+      "description": "On June 5-6 2012, SDO is collecting images of one of the rarest predictable solar events: the transit of Venus across the face of the sun. This event happens in pairs eight years apart that are separa",
+      "file": "SDO's Ultra-high Definition View of 2012 Venus Transit (304 Angstrom Full Disc 02).jpg",
+      "height": 4096,
+      "license": "CC BY 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:SDO%27s_Ultra-high_Definition_View_of_2012_Venus_Transit_(304_Angstrom_Full_Disc_02).jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/SDO%27s_Ultra-high_Definition_View_of_2012_Venus_Transit_%28304_Angstrom_Full_Disc_02%29.jpg/960px-SDO%27s_Ultra-high_Definition_View_of_2012_Venus_Transit_%28304_Angstrom_Full_Disc_02%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/47/SDO%27s_Ultra-high_Definition_View_of_2012_Venus_Transit_%28304_Angstrom_Full_Disc_02%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 4096
+    },
+    {
+      "article": "File:2012 Transit of Venus.jpg",
+      "credit": "Santoshkumarmahato",
+      "description": "Planet Venus (pictured as a black dot) in its transit in front of the Sun, as seen in Binnaguri, West Bengal, India on Wednesday the 6th June 2012. Taken with a USB webcam using a 130mm Newtonian tele",
+      "file": "2012 Transit of Venus.jpg",
+      "height": 455,
+      "license": "CC BY 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2012_Transit_of_Venus.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/9/90/2012_Transit_of_Venus.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/90/2012_Transit_of_Venus.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 638
+    },
+    {
+      "article": "File:HMS Endeavour off the coast of New Holland, by Samuel Atkins c.1794.jpg",
+      "credit": "Samuel Atkins (c.1760-1810)",
+      "description": "Painting by Samuel Atkins (1787-1808) of Endeavour off the coast of New Holland during Cook's voyage of discovery 1768-1771. Inscription on reverse of painting indicates it relates to the grounding of",
+      "file": "HMS Endeavour off the coast of New Holland, by Samuel Atkins c.1794.jpg",
+      "height": 1025,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:HMS_Endeavour_off_the_coast_of_New_Holland,_by_Samuel_Atkins_c.1794.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/HMS_Endeavour_off_the_coast_of_New_Holland%2C_by_Samuel_Atkins_c.1794.jpg/960px-HMS_Endeavour_off_the_coast_of_New_Holland%2C_by_Samuel_Atkins_c.1794.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/32/HMS_Endeavour_off_the_coast_of_New_Holland%2C_by_Samuel_Atkins_c.1794.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1424
+    },
+    {
+      "article": "File:Point Venus lighthouse, Tahiti, 2017.jpg",
+      "credit": "Pi3.124",
+      "description": "Point Venus lighthouse, Tahiti, 2017",
+      "file": "Point Venus lighthouse, Tahiti, 2017.jpg",
+      "height": 5312,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Point_Venus_lighthouse,_Tahiti,_2017.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Point_Venus_lighthouse%2C_Tahiti%2C_2017.jpg/960px-Point_Venus_lighthouse%2C_Tahiti%2C_2017.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/36/Point_Venus_lighthouse%2C_Tahiti%2C_2017.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2988
+    },
+    {
+      "article": "File:Tahitian sailing canoes, painting by Henry Byam Martin.jpg",
+      "credit": "Henry Byam Martin",
+      "description": "Tahitian sailing canoes.",
+      "file": "Tahitian sailing canoes, painting by Henry Byam Martin.jpg",
+      "height": 1134,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tahitian_sailing_canoes,_painting_by_Henry_Byam_Martin.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Tahitian_sailing_canoes%2C_painting_by_Henry_Byam_Martin.jpg/960px-Tahitian_sailing_canoes%2C_painting_by_Henry_Byam_Martin.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Tahitian_sailing_canoes%2C_painting_by_Henry_Byam_Martin.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1042
+    },
+    {
+      "article": "File:Tupaia's map, c. 1769.jpg",
+      "credit": "James Cook",
+      "description": "Tupaia's chart of the islands surrounding Tahiti in Oceania",
+      "file": "Tupaia's map, c. 1769.jpg",
+      "height": 5145,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tupaia%27s_map,_c._1769.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Tupaia%27s_map%2C_c._1769.jpg/960px-Tupaia%27s_map%2C_c._1769.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Tupaia%27s_map%2C_c._1769.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 7657
+    }
+  ],
   "chicxulub-impact-iridium-crater": [
     {
       "article": "File:Naturalis-Trix-Trex-1.jpg",
@@ -2926,6 +3370,80 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Erithacus_rubecula_with_cocked_head.jpg/960px-Erithacus_rubecula_with_cocked_head.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "url": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Erithacus_rubecula_with_cocked_head.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 2574
+    }
+  ],
+  "chilean-mine-rescue-2010": [
+    {
+      "article": "File:San Jose Mine, Chile.jpg",
+      "credit": "Jesse Allen and Robert Simmon",
+      "description": "Natural-colour satellite image of the San Jose mine and its surroundings. The mine complex appears as an uneven patch of gray in the midst of camel-coloured hills devoid of vegetation just above the c",
+      "file": "San Jose Mine, Chile.jpg",
+      "height": 3000,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:San_Jose_Mine,_Chile.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/San_Jose_Mine%2C_Chile.jpg/960px-San_Jose_Mine%2C_Chile.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/df/San_Jose_Mine%2C_Chile.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3000
+    },
+    {
+      "article": "File:Mine tunnel wall.jpg",
+      "credit": "Strokesfan42",
+      "description": "Wall of underground mine tunnel in Sterling Hill Mine",
+      "file": "Mine tunnel wall.jpg",
+      "height": 2992,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mine_tunnel_wall.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Mine_tunnel_wall.jpg/960px-Mine_tunnel_wall.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/79/Mine_tunnel_wall.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2992
+    },
+    {
+      "article": "File:Geotechnical Drilling Rig at Desert - By Eng. Fadi Fayyadh Al Toubeh - panoramio.jpg",
+      "credit": "Fadi Fayad Al Taoba",
+      "description": "Geotechnical Drilling Rig at Desert - By Eng. Fadi Fayyadh Al Toubeh",
+      "file": "Geotechnical Drilling Rig at Desert - By Eng. Fadi Fayyadh Al Toubeh - panoramio.jpg",
+      "height": 1080,
+      "license": "CC BY 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Geotechnical_Drilling_Rig_at_Desert_-_By_Eng._Fadi_Fayyadh_Al_Toubeh_-_panoramio.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Geotechnical_Drilling_Rig_at_Desert_-_By_Eng._Fadi_Fayyadh_Al_Toubeh_-_panoramio.jpg/960px-Geotechnical_Drilling_Rig_at_Desert_-_By_Eng._Fadi_Fayyadh_Al_Toubeh_-_panoramio.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Geotechnical_Drilling_Rig_at_Desert_-_By_Eng._Fadi_Fayyadh_Al_Toubeh_-_panoramio.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1920
+    },
+    {
+      "article": "File:Paisaje cerca de la mina de Collahuasi, Chile, 2016-02-10, DD 16-21 PAN.JPG",
+      "credit": "Diego Delso",
+      "description": "Panoramic view (aprox. 200 degrees) of a landscape near Collahuasi Mine, northern Chile.",
+      "file": "Paisaje cerca de la mina de Collahuasi, Chile, 2016-02-10, DD 16-21 PAN.JPG",
+      "height": 2648,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Paisaje_cerca_de_la_mina_de_Collahuasi,_Chile,_2016-02-10,_DD_16-21_PAN.JPG",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Paisaje_cerca_de_la_mina_de_Collahuasi%2C_Chile%2C_2016-02-10%2C_DD_16-21_PAN.JPG/960px-Paisaje_cerca_de_la_mina_de_Collahuasi%2C_Chile%2C_2016-02-10%2C_DD_16-21_PAN.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Paisaje_cerca_de_la_mina_de_Collahuasi%2C_Chile%2C_2016-02-10%2C_DD_16-21_PAN.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 13143
+    },
+    {
+      "article": "File:Replica of the Fénix 2 Chilean Mine Rescue Capsule in Canberra.jpg",
+      "credit": "Tom Worthington",
+      "description": "Replica of the Fénix 2 (Phoenix) capsule used to rescue 33 trapped Chilean miners in 2010. Given to Canberra and erected opposite the Australian National University student offices.",
+      "file": "Replica of the Fénix 2 Chilean Mine Rescue Capsule in Canberra.jpg",
+      "height": 1144,
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Replica_of_the_F%C3%A9nix_2_Chilean_Mine_Rescue_Capsule_in_Canberra.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Replica_of_the_F%C3%A9nix_2_Chilean_Mine_Rescue_Capsule_in_Canberra.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Replica_of_the_F%C3%A9nix_2_Chilean_Mine_Rescue_Capsule_in_Canberra.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 858
+    },
+    {
+      "article": "File:Chile Mine Rescue (5075430391).jpg",
+      "credit": "Secretaria de Comunicaciones from Chile",
+      "description": "HUGO INFANTE/GOVERNMENT OF CHILE ***Austrian mine workers install the final platform where the crane is being installed, hours before the rescue operation to lift the trapped workers out of the San Jo",
+      "file": "Chile Mine Rescue (5075430391).jpg",
+      "height": 3744,
+      "license": "CC BY 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chile_Mine_Rescue_(5075430391).jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Chile_Mine_Rescue_%285075430391%29.jpg/960px-Chile_Mine_Rescue_%285075430391%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/57/Chile_Mine_Rescue_%285075430391%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 5616
     }
   ],
   "chocolate-cacao-to-chocolate-bar": [
@@ -3234,6 +3752,154 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Tree_of_life_by_Haeckel.jpg/960px-Tree_of_life_by_Haeckel.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "url": "https://upload.wikimedia.org/wikipedia/commons/d/de/Tree_of_life_by_Haeckel.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 1804
+    }
+  ],
+  "deepest-place-in-the-ocean-trieste-1960": [
+    {
+      "article": "File:Cross section of mariana trench.jpg",
+      "credit": "Original uploader was Dino at English Wikipedia.",
+      "description": "From Source Image, from Source Page",
+      "file": "Cross section of mariana trench.jpg",
+      "height": 319,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cross_section_of_mariana_trench.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Cross_section_of_mariana_trench.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Cross_section_of_mariana_trench.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 600
+    },
+    {
+      "article": "File:Deep blue Red Sea reefs.jpg",
+      "credit": "European Space Agency",
+      "description": "This beautiful true-colour image features the Red Sea coral reefs off the coast of Saudi Arabia. This vast, desolate area in the very northern corner of the Red Sea is bordered by the Hejaz Mountains ",
+      "file": "Deep blue Red Sea reefs.jpg",
+      "height": 1601,
+      "license": "Attribution",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Deep_blue_Red_Sea_reefs.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Deep_blue_Red_Sea_reefs.jpg/960px-Deep_blue_Red_Sea_reefs.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Deep_blue_Red_Sea_reefs.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1920
+    },
+    {
+      "article": "File:Bathyscaphe Trieste.jpg",
+      "credit": "Unknown authorUnknown author",
+      "description": "Bathyscaphe Trieste, a Italian-built deep-diving research submersible vehicle, which with its crew of two reached a record maximum depth of about 10,911 metres (35,797 ft), in the first descent of the",
+      "file": "Bathyscaphe Trieste.jpg",
+      "height": 4560,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bathyscaphe_Trieste.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Bathyscaphe_Trieste.jpg/960px-Bathyscaphe_Trieste.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/36/Bathyscaphe_Trieste.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 5665
+    },
+    {
+      "article": "File:USN 1044871 Bathyscaphe Trieste.jpg",
+      "credit": "United States Navy",
+      "description": "Bathyscaphe Trieste after her dive at 18,600 feet. On the conning tower are Dr. Andrea B. Rechnitzer (left) and Jacques Piccard, the two men who were at the controls.",
+      "file": "USN 1044871 Bathyscaphe Trieste.jpg",
+      "height": 1020,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:USN_1044871_Bathyscaphe_Trieste.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/USN_1044871_Bathyscaphe_Trieste.jpg/960px-USN_1044871_Bathyscaphe_Trieste.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/de/USN_1044871_Bathyscaphe_Trieste.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1280
+    },
+    {
+      "article": "File:Challenger Deep Dive 071222 by V Vescovo in DSV Limiting Factor - Southern Wall of Western Pool.jpg",
+      "credit": "Vlvescovo",
+      "description": "This is an image of the southern subduction slope and wall as photographed by a Samsung phone on July 12, 2022 in the Western Pool of Challenger Deep. The estimated depth of this photo was 10,800 mete",
+      "file": "Challenger Deep Dive 071222 by V Vescovo in DSV Limiting Factor - Southern Wall of Western Pool.jpg",
+      "height": 4032,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Challenger_Deep_Dive_071222_by_V_Vescovo_in_DSV_Limiting_Factor_-_Southern_Wall_of_Western_Pool.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Challenger_Deep_Dive_071222_by_V_Vescovo_in_DSV_Limiting_Factor_-_Southern_Wall_of_Western_Pool.jpg/960px-Challenger_Deep_Dive_071222_by_V_Vescovo_in_DSV_Limiting_Factor_-_Southern_Wall_of_Western_Pool.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Challenger_Deep_Dive_071222_by_V_Vescovo_in_DSV_Limiting_Factor_-_Southern_Wall_of_Western_Pool.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3024
+    },
+    {
+      "article": "File:Snailfish and cusk eels.jpg",
+      "credit": "OldMateWA",
+      "description": "A successful baited lander deployment - Diamantina Fracture Zone, East Indian Ocean. Four fish can be seen (excluding bait attached to lander). Foreground: an unknown (potentially new) snailfish (fami",
+      "file": "Snailfish and cusk eels.jpg",
+      "height": 1080,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Snailfish_and_cusk_eels.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Snailfish_and_cusk_eels.jpg/960px-Snailfish_and_cusk_eels.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Snailfish_and_cusk_eels.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1920
+    }
+  ],
+  "deir-el-medina-workers-strike": [
+    {
+      "article": "File:Luxor Valley of the Kings R01.jpg",
+      "credit": "Marc Ryckaert",
+      "description": "Luxor (Egypt): road leading to the Valley of the Kings",
+      "file": "Luxor Valley of the Kings R01.jpg",
+      "height": 3215,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Luxor_Valley_of_the_Kings_R01.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Luxor_Valley_of_the_Kings_R01.jpg/960px-Luxor_Valley_of_the_Kings_R01.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/92/Luxor_Valley_of_the_Kings_R01.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 4822
+    },
+    {
+      "article": "File:Deir el-Medina ruins (2009a).jpg",
+      "credit": "Andrew®",
+      "description": "A view of the surviving ruins of the Deir el-Medina workman's village at Thebes, Upper Egypt. It housed a community of professional architects, masons, painters and decorators who were kept segregated",
+      "file": "Deir el-Medina ruins (2009a).jpg",
+      "height": 2592,
+      "license": "CC BY 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Deir_el-Medina_ruins_(2009a).jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Deir_el-Medina_ruins_%282009a%29.jpg/960px-Deir_el-Medina_ruins_%282009a%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/35/Deir_el-Medina_ruins_%282009a%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3888
+    },
+    {
+      "article": "File:Hieratic Ostracon with accounts MET LC-26 3 167 EGDP027779.jpg",
+      "credit": "",
+      "description": "; Ostracon, hieratic",
+      "file": "Hieratic Ostracon with accounts MET LC-26 3 167 EGDP027779.jpg",
+      "height": 3840,
+      "license": "CC0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hieratic_Ostracon_with_accounts_MET_LC-26_3_167_EGDP027779.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Hieratic_Ostracon_with_accounts_MET_LC-26_3_167_EGDP027779.jpg/960px-Hieratic_Ostracon_with_accounts_MET_LC-26_3_167_EGDP027779.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/58/Hieratic_Ostracon_with_accounts_MET_LC-26_3_167_EGDP027779.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3840
+    },
+    {
+      "article": "File:Beer jar, baked clay - Museo Egizio, Turin S 14967 p01.jpg",
+      "credit": "",
+      "description": "",
+      "file": "Beer jar, baked clay - Museo Egizio, Turin S 14967 p01.jpg",
+      "height": 6725,
+      "license": "CC0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Beer_jar,_baked_clay_-_Museo_Egizio,_Turin_S_14967_p01.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Beer_jar%2C_baked_clay_-_Museo_Egizio%2C_Turin_S_14967_p01.jpg/960px-Beer_jar%2C_baked_clay_-_Museo_Egizio%2C_Turin_S_14967_p01.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/df/Beer_jar%2C_baked_clay_-_Museo_Egizio%2C_Turin_S_14967_p01.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 4833
+    },
+    {
+      "article": "File:Egyptian harvest.jpg",
+      "credit": "Anonymous Egyptian tomb artist(s)",
+      "description": "",
+      "file": "Egyptian harvest.jpg",
+      "height": 1095,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Egyptian_harvest.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Egyptian_harvest.jpg/960px-Egyptian_harvest.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Egyptian_harvest.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1246
+    },
+    {
+      "article": "File:Arbre sennedjem tombe.jpg",
+      "credit": "Soutekh67",
+      "description": "La déesse du sycomore offrant nourriture et eau à Sennedjem et à son épouse",
+      "file": "Arbre sennedjem tombe.jpg",
+      "height": 253,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Arbre_sennedjem_tombe.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/1/17/Arbre_sennedjem_tombe.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/17/Arbre_sennedjem_tombe.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 255
     }
   ],
   "discovery-of-insulin-1921-1922": [
@@ -3840,6 +4506,80 @@ window.PAGE_IMAGES = {
       "width": 3000
     }
   ],
+  "eruption-of-vesuvius-ad-79-pliny": [
+    {
+      "article": "File:Forum (Pompeii) and the Vesuvio.jpg",
+      "credit": "Commonists",
+      "description": "Forum (Pompeii) and the Vesuvio",
+      "file": "Forum (Pompeii) and the Vesuvio.jpg",
+      "height": 5486,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Forum_(Pompeii)_and_the_Vesuvio.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Forum_%28Pompeii%29_and_the_Vesuvio.jpg/960px-Forum_%28Pompeii%29_and_the_Vesuvio.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/36/Forum_%28Pompeii%29_and_the_Vesuvio.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 8308
+    },
+    {
+      "article": "File:Frans Vervloet - The Bay of Naples with the Lighthouse, and Vesuvius Beyond.jpg",
+      "credit": "Frans Vervloet",
+      "description": "",
+      "file": "Frans Vervloet - The Bay of Naples with the Lighthouse, and Vesuvius Beyond.jpg",
+      "height": 885,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Frans_Vervloet_-_The_Bay_of_Naples_with_the_Lighthouse,_and_Vesuvius_Beyond.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Frans_Vervloet_-_The_Bay_of_Naples_with_the_Lighthouse%2C_and_Vesuvius_Beyond.jpg/960px-Frans_Vervloet_-_The_Bay_of_Naples_with_the_Lighthouse%2C_and_Vesuvius_Beyond.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/54/Frans_Vervloet_-_The_Bay_of_Naples_with_the_Lighthouse%2C_and_Vesuvius_Beyond.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1180
+    },
+    {
+      "article": "File:J.C. Dahl - Eruption of the Volcano Vesuvius - Google Art Project.jpg",
+      "credit": "J.C. Dahl (1788 Bergen - 1857 Dresden) – Creator (Norwegian) Born in Bergen.…",
+      "description": "",
+      "file": "J.C. Dahl - Eruption of the Volcano Vesuvius - Google Art Project.jpg",
+      "height": 3026,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:J.C._Dahl_-_Eruption_of_the_Volcano_Vesuvius_-_Google_Art_Project.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/J.C._Dahl_-_Eruption_of_the_Volcano_Vesuvius_-_Google_Art_Project.jpg/960px-J.C._Dahl_-_Eruption_of_the_Volcano_Vesuvius_-_Google_Art_Project.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/J.C._Dahl_-_Eruption_of_the_Volcano_Vesuvius_-_Google_Art_Project.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 4319
+    },
+    {
+      "article": "File:Capo Miseno.jpg",
+      "credit": "Retaggio",
+      "description": "Cape Miseno from Procida - photo by it:utente:Retaggio",
+      "file": "Capo Miseno.jpg",
+      "height": 380,
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Capo_Miseno.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/1/18/Capo_Miseno.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/18/Capo_Miseno.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 640
+    },
+    {
+      "article": "File:Composition ruins Pompeii.jpg",
+      "credit": "Jebulon",
+      "description": "Composition with ruins in Pompeii, Italy.",
+      "file": "Composition ruins Pompeii.jpg",
+      "height": 3056,
+      "license": "CC0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Composition_ruins_Pompeii.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Composition_ruins_Pompeii.jpg/960px-Composition_ruins_Pompeii.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/39/Composition_ruins_Pompeii.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 4592
+    },
+    {
+      "article": "File:Cave Canem Poeta Trágico 03.jpg",
+      "credit": "Miguel Hermoso Cuesta",
+      "description": "Pompeya. Casa del Poeta Trágico. Mosaico en la entrada.",
+      "file": "Cave Canem Poeta Trágico 03.jpg",
+      "height": 4032,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cave_Canem_Poeta_Tr%C3%A1gico_03.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Cave_Canem_Poeta_Tr%C3%A1gico_03.jpg/960px-Cave_Canem_Poeta_Tr%C3%A1gico_03.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Cave_Canem_Poeta_Tr%C3%A1gico_03.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3024
+    }
+  ],
   "ether-day-1846": [
     {
       "article": "File:BLW 19th Century Operating Table.jpg",
@@ -3900,6 +4640,80 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Inside_the_Ether_Dome_at_Massachusetts_General_Hospital.jpg/960px-Inside_the_Ether_Dome_at_Massachusetts_General_Hospital.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Inside_the_Ether_Dome_at_Massachusetts_General_Hospital.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 3600
+    }
+  ],
+  "everest-1953-hillary-and-tenzing": [
+    {
+      "article": "File:Everest, Himalayas.jpg",
+      "credit": "Vyacheslav Argenberg",
+      "description": "Mount Everest, the highest mountain in the world. Mount Everest, Nepal, Himalayas.",
+      "file": "Everest, Himalayas.jpg",
+      "height": 2688,
+      "license": "CC BY 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Everest,_Himalayas.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Everest%2C_Himalayas.jpg/960px-Everest%2C_Himalayas.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/90/Everest%2C_Himalayas.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 4032
+    },
+    {
+      "article": "File:Mount Everest as seen from Drukair2 PLW edit.jpg",
+      "credit": "Mount_Everest_as_seen_from_Drukair2.jpg: shrimpo1967 derivative work: Papa…",
+      "description": "View northward to Mount Everest from an aircraft from airline company Drukair in Bhutan. The aircraft is south of the mountains, directed north. Mount Everest is above the ridge connecting Nuptse and ",
+      "file": "Mount Everest as seen from Drukair2 PLW edit.jpg",
+      "height": 1615,
+      "license": "CC BY-SA 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mount_Everest_as_seen_from_Drukair2_PLW_edit.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Mount_Everest_as_seen_from_Drukair2_PLW_edit.jpg/960px-Mount_Everest_as_seen_from_Drukair2_PLW_edit.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Mount_Everest_as_seen_from_Drukair2_PLW_edit.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2971
+    },
+    {
+      "article": "File:Climbers' tents at Mt. Everest Base Camp, Tibet.jpg",
+      "credit": "Gail Morrison",
+      "description": "Tents of climbers from top of hill at Everest Base Camp These are tents of climbers in the restricted area not open to tourists.",
+      "file": "Climbers' tents at Mt. Everest Base Camp, Tibet.jpg",
+      "height": 768,
+      "license": "CC BY 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Climbers%27_tents_at_Mt._Everest_Base_Camp,_Tibet.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Climbers%27_tents_at_Mt._Everest_Base_Camp%2C_Tibet.jpg/960px-Climbers%27_tents_at_Mt._Everest_Base_Camp%2C_Tibet.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Climbers%27_tents_at_Mt._Everest_Base_Camp%2C_Tibet.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1024
+    },
+    {
+      "article": "File:Crossing a crevasse on a ladder bridge on Island Peak's glacier in the Himalayas.jpg",
+      "credit": "Abudunia",
+      "description": "In order to ascend Island Peak (Imja Tse), you must first cross the glacier & its various crevasses. The way to do this is by tying ladders together & making a bridge out of them.",
+      "file": "Crossing a crevasse on a ladder bridge on Island Peak's glacier in the Himalayas.jpg",
+      "height": 996,
+      "license": "CC0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Crossing_a_crevasse_on_a_ladder_bridge_on_Island_Peak%27s_glacier_in_the_Himalayas.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Crossing_a_crevasse_on_a_ladder_bridge_on_Island_Peak%27s_glacier_in_the_Himalayas.jpg/960px-Crossing_a_crevasse_on_a_ladder_bridge_on_Island_Peak%27s_glacier_in_the_Himalayas.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/82/Crossing_a_crevasse_on_a_ladder_bridge_on_Island_Peak%27s_glacier_in_the_Himalayas.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1474
+    },
+    {
+      "article": "File:Hillary Step near Everest top.jpg",
+      "credit": "Debasish biswas kolkata",
+      "description": "Hillary Step",
+      "file": "Hillary Step near Everest top.jpg",
+      "height": 1776,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hillary_Step_near_Everest_top.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Hillary_Step_near_Everest_top.jpg/960px-Hillary_Step_near_Everest_top.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/23/Hillary_Step_near_Everest_top.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2816
+    },
+    {
+      "article": "File:Sunset view of Everest.jpg",
+      "credit": "Nir B. Gurung",
+      "description": "Mount Everest is the Himalaya mountain range located in the Mahalangur Himal sub-range of the Himalayas. The China–Nepal border runs across its summit point.",
+      "file": "Sunset view of Everest.jpg",
+      "height": 4000,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sunset_view_of_Everest.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Sunset_view_of_Everest.jpg/960px-Sunset_view_of_Everest.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/72/Sunset_view_of_Everest.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 6000
     }
   ],
   "first-animals-in-orbit-laika-and-enos": [
@@ -3974,6 +4788,80 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Vostok_6_capsule_on_display%2C_2016.jpg/960px-Vostok_6_capsule_on_display%2C_2016.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "url": "https://upload.wikimedia.org/wikipedia/commons/4/49/Vostok_6_capsule_on_display%2C_2016.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 3264
+    }
+  ],
+  "first-emperor-of-china": [
+    {
+      "article": "File:Warring States Bronze Map of Palace.jpg",
+      "credit": "Gary Todd",
+      "description": "Warring States Zhongshan State Gallery, Hebei Museum, Shijiazhuang. Complete indexed photo collection at www.WorldHistoryPics.com.",
+      "file": "Warring States Bronze Map of Palace.jpg",
+      "height": 3456,
+      "license": "CC0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Warring_States_Bronze_Map_of_Palace.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Warring_States_Bronze_Map_of_Palace.jpg/960px-Warring_States_Bronze_Map_of_Palace.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Warring_States_Bronze_Map_of_Palace.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 5184
+    },
+    {
+      "article": "File:Qin Shi Huang statue.jpg",
+      "credit": "JesseW900",
+      "description": "A modern statue of Qin Shi Huang (the first emperor of China) near the Terracotta Army in Xi'an",
+      "file": "Qin Shi Huang statue.jpg",
+      "height": 2781,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Qin_Shi_Huang_statue.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Qin_Shi_Huang_statue.jpg/960px-Qin_Shi_Huang_statue.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Qin_Shi_Huang_statue.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1945
+    },
+    {
+      "article": "File:Banliang Coins of Qin and Han Dynasties 03.jpg",
+      "credit": "Gary Lee Todd, Ph.D.",
+      "description": "Shanghai Museum Coin Gallery. Complete indexed photo collection at www.WorldHistoryPics.com.",
+      "file": "Banliang Coins of Qin and Han Dynasties 03.jpg",
+      "height": 4752,
+      "license": "CC0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Banliang_Coins_of_Qin_and_Han_Dynasties_03.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Banliang_Coins_of_Qin_and_Han_Dynasties_03.jpg/960px-Banliang_Coins_of_Qin_and_Han_Dynasties_03.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Banliang_Coins_of_Qin_and_Han_Dynasties_03.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3168
+    },
+    {
+      "article": "File:Great Wall of China July 2006.JPG",
+      "credit": "Velatrix",
+      "description": "The Great Wall of China at Mutianyu, near Beijing, in July 2006.",
+      "file": "Great Wall of China July 2006.JPG",
+      "height": 1712,
+      "license": "CC0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Great_Wall_of_China_July_2006.JPG",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Great_Wall_of_China_July_2006.JPG/960px-Great_Wall_of_China_July_2006.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Great_Wall_of_China_July_2006.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2288
+    },
+    {
+      "article": "File:Park at the Mausoleum of the First Qin Emperor (93324).jpg",
+      "credit": "Ideophagous",
+      "description": "Park at the Mausoleum of the First Qin Emperor",
+      "file": "Park at the Mausoleum of the First Qin Emperor (93324).jpg",
+      "height": 2448,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Park_at_the_Mausoleum_of_the_First_Qin_Emperor_(93324).jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Park_at_the_Mausoleum_of_the_First_Qin_Emperor_%2893324%29.jpg/960px-Park_at_the_Mausoleum_of_the_First_Qin_Emperor_%2893324%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Park_at_the_Mausoleum_of_the_First_Qin_Emperor_%2893324%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3264
+    },
+    {
+      "article": "File:51714-Terracota-Army.jpg",
+      "credit": "xiquinhosilva",
+      "description": "Terracotta Army in Xi'an, China",
+      "file": "51714-Terracota-Army.jpg",
+      "height": 1987,
+      "license": "CC BY 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:51714-Terracota-Army.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/51714-Terracota-Army.jpg/960px-51714-Terracota-Army.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/88/51714-Terracota-Army.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3000
     }
   ],
   "first-spacewalk-alexei-leonov-1965": [
@@ -4654,6 +5542,80 @@ window.PAGE_IMAGES = {
       "width": 4912
     }
   ],
+  "great-fire-of-london-1666": [
+    {
+      "article": "File:Old House in Grub Street, London, illustrating timber construction.jpg",
+      "credit": "Henry Thew Stephenson derivative work: — billinghurst sDrewth",
+      "description": "Old House in Grub Street, London, illustrating timber construction; /317The Elizabethan People View of an old house lately standing in Sweedon's Passage, Grub Street",
+      "file": "Old House in Grub Street, London, illustrating timber construction.jpg",
+      "height": 1408,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Old_House_in_Grub_Street,_London,_illustrating_timber_construction.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Old_House_in_Grub_Street%2C_London%2C_illustrating_timber_construction.jpg/960px-Old_House_in_Grub_Street%2C_London%2C_illustrating_timber_construction.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Old_House_in_Grub_Street%2C_London%2C_illustrating_timber_construction.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1162
+    },
+    {
+      "article": "File:Thomas Faryner shop plaque Pudding Lane City of London England.jpg",
+      "credit": "Acabashi",
+      "description": "Plaque to the shop of Thomas Faryner, the King's Baker, on Pudding Lane in the City of London England, the seat of the 1666 Great Fire of London. The plaque was erected by the Worshipful Company of Ba",
+      "file": "Thomas Faryner shop plaque Pudding Lane City of London England.jpg",
+      "height": 2533,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Thomas_Faryner_shop_plaque_Pudding_Lane_City_of_London_England.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Thomas_Faryner_shop_plaque_Pudding_Lane_City_of_London_England.jpg/960px-Thomas_Faryner_shop_plaque_Pudding_Lane_City_of_London_England.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/28/Thomas_Faryner_shop_plaque_Pudding_Lane_City_of_London_England.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 4052
+    },
+    {
+      "article": "File:Lieve Verschuier - De grote brand van Londen in 1666 - 380 - Museum of Fine Arts, Budapest.jpg",
+      "credit": "Lieve Verschuier",
+      "description": "",
+      "file": "Lieve Verschuier - De grote brand van Londen in 1666 - 380 - Museum of Fine Arts, Budapest.jpg",
+      "height": 628,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lieve_Verschuier_-_De_grote_brand_van_Londen_in_1666_-_380_-_Museum_of_Fine_Arts,_Budapest.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Lieve_Verschuier_-_De_grote_brand_van_Londen_in_1666_-_380_-_Museum_of_Fine_Arts%2C_Budapest.jpg/960px-Lieve_Verschuier_-_De_grote_brand_van_Londen_in_1666_-_380_-_Museum_of_Fine_Arts%2C_Budapest.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Lieve_Verschuier_-_De_grote_brand_van_Londen_in_1666_-_380_-_Museum_of_Fine_Arts%2C_Budapest.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1000
+    },
+    {
+      "article": "File:Parmigiano Reggiano meules MIN Rungis.jpg",
+      "credit": "Myrabella",
+      "description": "Rounds of Parmigiano-Reggiano on sale in the Rungis International Market, France.",
+      "file": "Parmigiano Reggiano meules MIN Rungis.jpg",
+      "height": 3158,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Parmigiano_Reggiano_meules_MIN_Rungis.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Parmigiano_Reggiano_meules_MIN_Rungis.jpg/960px-Parmigiano_Reggiano_meules_MIN_Rungis.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/48/Parmigiano_Reggiano_meules_MIN_Rungis.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2105
+    },
+    {
+      "article": "File:Great Fire of London Map.png",
+      "credit": "Bunchofgrapes derivative work Tom Fish · geo.fish · Fish Eye",
+      "description": "Spread of the Great Fire of London based on Tinniswood (2003, p. 97) and Hollar (1666). This map is a part of a remake of a mapseries made by Bunchofgrapes in 2006 to fix accessability issues. The ori",
+      "file": "Great Fire of London Map.png",
+      "height": 1500,
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Great_Fire_of_London_Map.png",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Great_Fire_of_London_Map.png/960px-Great_Fire_of_London_Map.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/95/Great_Fire_of_London_Map.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2550
+    },
+    {
+      "article": "File:St Paul's Cathedral Dome from One New Change - Square Crop.jpg",
+      "credit": "Colin",
+      "description": "The dome of St Paul's Cathedral. Looking west on the roof terrace of One New Change in the City of London. Photographer's notes: Each of the 23 frames were taken with a Sony A77II camera and Sony 50 f",
+      "file": "St Paul's Cathedral Dome from One New Change - Square Crop.jpg",
+      "height": 7514,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:St_Paul%27s_Cathedral_Dome_from_One_New_Change_-_Square_Crop.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/St_Paul%27s_Cathedral_Dome_from_One_New_Change_-_Square_Crop.jpg/960px-St_Paul%27s_Cathedral_Dome_from_One_New_Change_-_Square_Crop.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/43/St_Paul%27s_Cathedral_Dome_from_One_New_Change_-_Square_Crop.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 7514
+    }
+  ],
   "great-stink-london-sewers-1858": [
     {
       "article": "File:Pool of the Thames engraving by William Miller after Sir A W Calcott.jpg",
@@ -4876,6 +5838,80 @@ window.PAGE_IMAGES = {
       "width": 1492
     }
   ],
+  "hannibal-war-elephants-alps-218-bc": [
+    {
+      "article": "File:Punic Ruins, Carthage.jpg",
+      "credit": "upyernoz",
+      "description": "Punic Ruins, Carthage.",
+      "file": "Punic Ruins, Carthage.jpg",
+      "height": 825,
+      "license": "CC BY 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Punic_Ruins,_Carthage.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Punic_Ruins%2C_Carthage.jpg/960px-Punic_Ruins%2C_Carthage.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/88/Punic_Ruins%2C_Carthage.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1280
+    },
+    {
+      "article": "File:Hannibal Barca bust from Capua photo.jpg",
+      "credit": "Fratelli Alinari",
+      "description": "A glass plate photograph of the marble bust of Hannibal Barca. The bust of the Carthaginian general was discovered in the Italian city of Capua in 1667. The Roman era bust was made between the 1st cen",
+      "file": "Hannibal Barca bust from Capua photo.jpg",
+      "height": 1400,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hannibal_Barca_bust_from_Capua_photo.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Hannibal_Barca_bust_from_Capua_photo.jpg/960px-Hannibal_Barca_bust_from_Capua_photo.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Hannibal_Barca_bust_from_Capua_photo.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1157
+    },
+    {
+      "article": "File:Hannibal traversant les Alpes à dos d'éléphant - Nicolas Poussin.jpg",
+      "credit": "Attributed to Nicolas Poussin",
+      "description": "",
+      "file": "Hannibal traversant les Alpes à dos d'éléphant - Nicolas Poussin.jpg",
+      "height": 1854,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hannibal_traversant_les_Alpes_%C3%A0_dos_d%27%C3%A9l%C3%A9phant_-_Nicolas_Poussin.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Hannibal_traversant_les_Alpes_%C3%A0_dos_d%27%C3%A9l%C3%A9phant_-_Nicolas_Poussin.jpg/960px-Hannibal_traversant_les_Alpes_%C3%A0_dos_d%27%C3%A9l%C3%A9phant_-_Nicolas_Poussin.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Hannibal_traversant_les_Alpes_%C3%A0_dos_d%27%C3%A9l%C3%A9phant_-_Nicolas_Poussin.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2500
+    },
+    {
+      "article": "File:Julian Alps from Vrsic Pass (3).jpg",
+      "credit": "Krzysztof Golik",
+      "description": "Julian Alps seen from Vršič Pass, Upper Carniola, Slovenia",
+      "file": "Julian Alps from Vrsic Pass (3).jpg",
+      "height": 2317,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Julian_Alps_from_Vrsic_Pass_(3).jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Julian_Alps_from_Vrsic_Pass_%283%29.jpg/960px-Julian_Alps_from_Vrsic_Pass_%283%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/88/Julian_Alps_from_Vrsic_Pass_%283%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 7037
+    },
+    {
+      "article": "File:Col de la Traversette @ Lancebranlette 01.jpg",
+      "credit": "Rémih",
+      "description": "Le col de la Traversette depuis le sommet de Lancebranlette, Séez, Savoie, France",
+      "file": "Col de la Traversette @ Lancebranlette 01.jpg",
+      "height": 3888,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Col_de_la_Traversette_@_Lancebranlette_01.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Col_de_la_Traversette_%40_Lancebranlette_01.jpg/960px-Col_de_la_Traversette_%40_Lancebranlette_01.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Col_de_la_Traversette_%40_Lancebranlette_01.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 5184
+    },
+    {
+      "article": "File:African bush elephants (Loxodonta africana) female with six-week-old baby.jpg",
+      "credit": "Charles J. Sharp",
+      "description": "African bush elephants (Loxodonta africana) female with six-week-old baby, Matetsi Safari Area, Zimbabwe",
+      "file": "African bush elephants (Loxodonta africana) female with six-week-old baby.jpg",
+      "height": 3718,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:African_bush_elephants_(Loxodonta_africana)_female_with_six-week-old_baby.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/African_bush_elephants_%28Loxodonta_africana%29_female_with_six-week-old_baby.jpg/960px-African_bush_elephants_%28Loxodonta_africana%29_female_with_six-week-old_baby.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/African_bush_elephants_%28Loxodonta_africana%29_female_with_six-week-old_baby.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 5576
+    }
+  ],
   "how-ai-learns-pretraining-posttraining": [
     {
       "article": "File:Code on computer monitor (Unsplash).jpg",
@@ -5022,6 +6058,80 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Pillars_of_creation_2014_HST_WFC3-UVIS_full-res_denoised.jpg/960px-Pillars_of_creation_2014_HST_WFC3-UVIS_full-res_denoised.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "url": "https://upload.wikimedia.org/wikipedia/commons/6/68/Pillars_of_creation_2014_HST_WFC3-UVIS_full-res_denoised.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 6780
+    }
+  ],
+  "ibn-battuta-thirty-year-journeys": [
+    {
+      "article": "File:Tangier Medina 4.JPG",
+      "credit": "Ypsilon from Finland",
+      "description": "Artisan in a shop in Tangier's Medina.",
+      "file": "Tangier Medina 4.JPG",
+      "height": 3200,
+      "license": "CC0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tangier_Medina_4.JPG",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Tangier_Medina_4.JPG/960px-Tangier_Medina_4.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/83/Tangier_Medina_4.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2400
+    },
+    {
+      "article": "File:Caravan in the desert.jpg",
+      "credit": "Sergey Pesterev",
+      "description": "Caravan in the desert. Morocco, Sahara.",
+      "file": "Caravan in the desert.jpg",
+      "height": 4169,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Caravan_in_the_desert.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Caravan_in_the_desert.jpg/960px-Caravan_in_the_desert.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Caravan_in_the_desert.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 6253
+    },
+    {
+      "article": "File:Dhow znz.jpg",
+      "credit": "Muhammad Mahdi Karim",
+      "description": "A Dhow in the Indian Ocean. Crew members pull the ropes to adjust sails. The background shows the Zanzibar Island.",
+      "file": "Dhow znz.jpg",
+      "height": 1579,
+      "license": "GFDL 1.2",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dhow_znz.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Dhow_znz.jpg/960px-Dhow_znz.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/80/Dhow_znz.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2368
+    },
+    {
+      "article": "File:Great Mosque of Djenné 1.jpg",
+      "credit": "Andy Gilham",
+      "description": "w:Great Mosque of Djenné",
+      "file": "Great Mosque of Djenné 1.jpg",
+      "height": 768,
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Great_Mosque_of_Djenn%C3%A9_1.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Great_Mosque_of_Djenn%C3%A9_1.jpg/960px-Great_Mosque_of_Djenn%C3%A9_1.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Great_Mosque_of_Djenn%C3%A9_1.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1024
+    },
+    {
+      "article": "File:1375 Atlas Catalan Abraham Cresques.jpg",
+      "credit": "Cresques Abraham",
+      "description": "Atlas from the 14th century attributed to Abraham Cresques.",
+      "file": "1375 Atlas Catalan Abraham Cresques.jpg",
+      "height": 3850,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:1375_Atlas_Catalan_Abraham_Cresques.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/1375_Atlas_Catalan_Abraham_Cresques.jpg/960px-1375_Atlas_Catalan_Abraham_Cresques.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/35/1375_Atlas_Catalan_Abraham_Cresques.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 11811
+    },
+    {
+      "article": "File:Manuscript Leaves from an Arabic Manuscript MET sf21-148-7s3.jpg",
+      "credit": "",
+      "description": "Arabic; Manuscript leaves; Manuscripts and Illuminations",
+      "file": "Manuscript Leaves from an Arabic Manuscript MET sf21-148-7s3.jpg",
+      "height": 2316,
+      "license": "CC0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Manuscript_Leaves_from_an_Arabic_Manuscript_MET_sf21-148-7s3.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Manuscript_Leaves_from_an_Arabic_Manuscript_MET_sf21-148-7s3.jpg/960px-Manuscript_Leaves_from_an_Arabic_Manuscript_MET_sf21-148-7s3.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/68/Manuscript_Leaves_from_an_Arabic_Manuscript_MET_sf21-148-7s3.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1688
     }
   ],
   "james-lind-scurvy-1747": [
@@ -5394,6 +6504,80 @@ window.PAGE_IMAGES = {
       "width": 4555
     }
   ],
+  "krakatoa-eruption-1883": [
+    {
+      "article": "File:1801 Cary Map of the East Indies and Southeast Asia ( Singapore, Borneo, Sumatra, Java, Philippines) - Geographicus - EastIndies-cary-1801.jpg",
+      "credit": "",
+      "description": "An exceptionally beautiful example of John Cary’s important 1801 Map of the East Indies. Covers all of Southeast Asia and the Malay Peninsula, including Singapore, as well as the Philippines, Borneo, ",
+      "file": "1801 Cary Map of the East Indies and Southeast Asia ( Singapore, Borneo, Sumatra, Java, Philippines) - Geographicus - EastIndies-cary-1801.jpg",
+      "height": 4406,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:1801_Cary_Map_of_the_East_Indies_and_Southeast_Asia_(_Singapore,_Borneo,_Sumatra,_Java,_Philippines)_-_Geographicus_-_EastIndies-cary-1801.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/1801_Cary_Map_of_the_East_Indies_and_Southeast_Asia_%28_Singapore%2C_Borneo%2C_Sumatra%2C_Java%2C_Philippines%29_-_Geographicus_-_EastIndies-cary-1801.jpg/960px-1801_Cary_Map_of_the_East_Indies_and_Southeast_Asia_%28_Singapore%2C_Borneo%2C_Sumatra%2C_Java%2C_Philippines%29_-_Geographicus_-_EastIndies-cary-1801.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b4/1801_Cary_Map_of_the_East_Indies_and_Southeast_Asia_%28_Singapore%2C_Borneo%2C_Sumatra%2C_Java%2C_Philippines%29_-_Geographicus_-_EastIndies-cary-1801.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 5000
+    },
+    {
+      "article": "File:Krakatoa eruption lithograph.jpg",
+      "credit": "Lithograph: Parker & Coward, Britain;",
+      "description": "An 1888 lithograph of the 1883 eruption of Krakatoa.",
+      "file": "Krakatoa eruption lithograph.jpg",
+      "height": 3468,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Krakatoa_eruption_lithograph.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Krakatoa_eruption_lithograph.jpg/960px-Krakatoa_eruption_lithograph.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/49/Krakatoa_eruption_lithograph.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2726
+    },
+    {
+      "article": "File:Rodrigues Island Beach.jpg",
+      "credit": "Giorgio Minguzzi",
+      "description": "A woman wearing a bikini walking down the beach of Rodrigues Island",
+      "file": "Rodrigues Island Beach.jpg",
+      "height": 2848,
+      "license": "CC BY-SA 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rodrigues_Island_Beach.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Rodrigues_Island_Beach.jpg/960px-Rodrigues_Island_Beach.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Rodrigues_Island_Beach.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 4288
+    },
+    {
+      "article": "File:Raikoke Volcano Erupts (48132762546).jpg",
+      "credit": "Astronaut photograph ISS059-E-119250 was acquired on June 22, 2019, with a…",
+      "description": "Unlike some of its perpetually active neighbors on the Kamchatka Peninsula, Raikoke Volcano on the Kuril Islands rarely erupts. The small, oval-shaped island most recently exploded in 1778 and 1924. T",
+      "file": "Raikoke Volcano Erupts (48132762546).jpg",
+      "height": 5568,
+      "license": "CC BY 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Raikoke_Volcano_Erupts_(48132762546).jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Raikoke_Volcano_Erupts_%2848132762546%29.jpg/960px-Raikoke_Volcano_Erupts_%2848132762546%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Raikoke_Volcano_Erupts_%2848132762546%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3712
+    },
+    {
+      "article": "File:Vivid evening sky over Warton - geograph.org.uk - 4645938.jpg",
+      "credit": "Karl and Ali",
+      "description": "Vivid evening sky over Warton",
+      "file": "Vivid evening sky over Warton - geograph.org.uk - 4645938.jpg",
+      "height": 800,
+      "license": "CC BY-SA 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vivid_evening_sky_over_Warton_-_geograph.org.uk_-_4645938.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Vivid_evening_sky_over_Warton_-_geograph.org.uk_-_4645938.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Vivid_evening_sky_over_Warton_-_geograph.org.uk_-_4645938.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 600
+    },
+    {
+      "article": "File:AnukKrakatau-volcanological-survey-of-Indonesia-1979.jpg",
+      "credit": "Volcanological Survey of Indonesia via Smithsonian Institution",
+      "description": "Anak Krakatau, in foreground (circa 1979), rebuilding its central cone following an approximately 50-year eruptive and remodeling period. Rakata Island (the last vestiges of Krakatau Island) is in the",
+      "file": "AnukKrakatau-volcanological-survey-of-Indonesia-1979.jpg",
+      "height": 219,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:AnukKrakatau-volcanological-survey-of-Indonesia-1979.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/9/92/AnukKrakatau-volcanological-survey-of-Indonesia-1979.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/92/AnukKrakatau-volcanological-survey-of-Indonesia-1979.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 320
+    }
+  ],
   "leeuwenhoek-microorganisms": [
     {
       "article": "File:Réplica del microscopio de Leeuwenhoek.jpg",
@@ -5466,6 +6650,80 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Diatoms_through_the_microscope.jpg/960px-Diatoms_through_the_microscope.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "url": "https://upload.wikimedia.org/wikipedia/commons/3/31/Diatoms_through_the_microscope.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 1796
+    }
+  ],
+  "lewis-and-clark-and-sacagawea": [
+    {
+      "article": "File:Little Missouri in Theodore Roosevelt NP ND1.jpg",
+      "credit": "Acroterion",
+      "description": "The Little Missouri River and storm clouds just before sunset in the south unit of Theodore Roosevelt National Park, North Dakota, USA",
+      "file": "Little Missouri in Theodore Roosevelt NP ND1.jpg",
+      "height": 3474,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Little_Missouri_in_Theodore_Roosevelt_NP_ND1.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Little_Missouri_in_Theodore_Roosevelt_NP_ND1.jpg/960px-Little_Missouri_in_Theodore_Roosevelt_NP_ND1.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/71/Little_Missouri_in_Theodore_Roosevelt_NP_ND1.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 5472
+    },
+    {
+      "article": "File:Keelboat Replica Sides P7280445.JPG",
+      "credit": "Chris Light",
+      "description": "Keelboat replica in the Lewis and Clark State Historic Site entrance, outside of Alton, Illinois.",
+      "file": "Keelboat Replica Sides P7280445.JPG",
+      "height": 1536,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Keelboat_Replica_Sides_P7280445.JPG",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Keelboat_Replica_Sides_P7280445.JPG/960px-Keelboat_Replica_Sides_P7280445.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Keelboat_Replica_Sides_P7280445.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2048
+    },
+    {
+      "article": "File:Sakakawea-statue-inscription-bismarck-nd-2004.jpg",
+      "credit": "",
+      "description": "",
+      "file": "Sakakawea-statue-inscription-bismarck-nd-2004.jpg",
+      "height": 498,
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sakakawea-statue-inscription-bismarck-nd-2004.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/3/38/Sakakawea-statue-inscription-bismarck-nd-2004.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/38/Sakakawea-statue-inscription-bismarck-nd-2004.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 625
+    },
+    {
+      "article": "File:Lemhi Pass.jpg",
+      "credit": "United States Forest Service",
+      "description": "Lemhi Pass, Beaverhead-Deerlodge National Forest, Montana, United States",
+      "file": "Lemhi Pass.jpg",
+      "height": 672,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lemhi_Pass.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/1/14/Lemhi_Pass.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/14/Lemhi_Pass.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 948
+    },
+    {
+      "article": "File:Cape Disappointment and Cape Disappointment Light.jpg",
+      "credit": "Adbar",
+      "description": "Cape Disappointment and Cape Disappointment Light and mouth of the Columbia river in the Cape Disappointment State Park, Washington.",
+      "file": "Cape Disappointment and Cape Disappointment Light.jpg",
+      "height": 2592,
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cape_Disappointment_and_Cape_Disappointment_Light.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Cape_Disappointment_and_Cape_Disappointment_Light.jpg/960px-Cape_Disappointment_and_Cape_Disappointment_Light.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Cape_Disappointment_and_Cape_Disappointment_Light.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3872
+    },
+    {
+      "article": "File:Map of Lewis and Clark's Track, Across the Western Portion of North America, published 1814.jpg",
+      "credit": "",
+      "description": "",
+      "file": "Map of Lewis and Clark's Track, Across the Western Portion of North America, published 1814.jpg",
+      "height": 3043,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Map_of_Lewis_and_Clark%27s_Track,_Across_the_Western_Portion_of_North_America,_published_1814.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Map_of_Lewis_and_Clark%27s_Track%2C_Across_the_Western_Portion_of_North_America%2C_published_1814.jpg/960px-Map_of_Lewis_and_Clark%27s_Track%2C_Across_the_Western_Portion_of_North_America%2C_published_1814.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Map_of_Lewis_and_Clark%27s_Track%2C_Across_the_Western_Portion_of_North_America%2C_published_1814.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 7000
     }
   ],
   "light-bulb-and-war-of-the-currents": [
@@ -5762,6 +7020,80 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Magdeburg_hemispheres_small.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
       "url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Magdeburg_hemispheres_small.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 245
+    }
+  ],
+  "magellan-voyage-1519": [
+    {
+      "article": "File:Nao Victoria.jpg",
+      "credit": "Gnsin",
+      "description": "Replica of the Victoria, a nao, the only one of Magellan's five ships to return to Spain in 1522, thus becoming the first ship having circumnavigated the globe. Photographed in Nagoya, Japan.",
+      "file": "Nao Victoria.jpg",
+      "height": 960,
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nao_Victoria.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Nao_Victoria.jpg/960px-Nao_Victoria.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/43/Nao_Victoria.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1280
+    },
+    {
+      "article": "File:StraitOfMagellan.jpg",
+      "credit": "Jacques Descloitres, MODIS Rapid Response Team, NASA/GSFC",
+      "description": "Until the Panama Canal was finished in 1914, the Strait of Magellan was the only safe way to move between the Atlantic and Pacific Oceans. Protected by the Tierra del Fuego to the south and the bulk o",
+      "file": "StraitOfMagellan.jpg",
+      "height": 2600,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:StraitOfMagellan.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/StraitOfMagellan.jpg/960px-StraitOfMagellan.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/05/StraitOfMagellan.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2000
+    },
+    {
+      "article": "File:Calm blue Pacific Ocean at the little arch, islands, South Mazatlan, Sinaloa, Mexico (4671242178).jpg",
+      "credit": "Wonderlane from Seattle, USA",
+      "description": "Calm blue Pacific Ocean at the little arch, islands, South Mazatlan, Sinaloa, Mexico",
+      "file": "Calm blue Pacific Ocean at the little arch, islands, South Mazatlan, Sinaloa, Mexico (4671242178).jpg",
+      "height": 1864,
+      "license": "CC0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Calm_blue_Pacific_Ocean_at_the_little_arch,_islands,_South_Mazatlan,_Sinaloa,_Mexico_(4671242178).jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Calm_blue_Pacific_Ocean_at_the_little_arch%2C_islands%2C_South_Mazatlan%2C_Sinaloa%2C_Mexico_%284671242178%29.jpg/960px-Calm_blue_Pacific_Ocean_at_the_little_arch%2C_islands%2C_South_Mazatlan%2C_Sinaloa%2C_Mexico_%284671242178%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Calm_blue_Pacific_Ocean_at_the_little_arch%2C_islands%2C_South_Mazatlan%2C_Sinaloa%2C_Mexico_%284671242178%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2804
+    },
+    {
+      "article": "File:Ludolf Backhuysen - A States Yacht and other ships on the sea in stormy weather, l22033.jpg",
+      "credit": "Ludolf Bakhuizen",
+      "description": "",
+      "file": "Ludolf Backhuysen - A States Yacht and other ships on the sea in stormy weather, l22033.jpg",
+      "height": 1262,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ludolf_Backhuysen_-_A_States_Yacht_and_other_ships_on_the_sea_in_stormy_weather,_l22033.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Ludolf_Backhuysen_-_A_States_Yacht_and_other_ships_on_the_sea_in_stormy_weather%2C_l22033.jpg/960px-Ludolf_Backhuysen_-_A_States_Yacht_and_other_ships_on_the_sea_in_stormy_weather%2C_l22033.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/21/Ludolf_Backhuysen_-_A_States_Yacht_and_other_ships_on_the_sea_in_stormy_weather%2C_l22033.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2000
+    },
+    {
+      "article": "File:Detail from a map of Ortelius - Magellan's ship Victoria.png",
+      "credit": "Abraham Ortelius",
+      "description": "Detail from a map of Ortelius: Magellan's ship Victoria",
+      "file": "Detail from a map of Ortelius - Magellan's ship Victoria.png",
+      "height": 1538,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Detail_from_a_map_of_Ortelius_-_Magellan%27s_ship_Victoria.png",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Detail_from_a_map_of_Ortelius_-_Magellan%27s_ship_Victoria.png/960px-Detail_from_a_map_of_Ortelius_-_Magellan%27s_ship_Victoria.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Detail_from_a_map_of_Ortelius_-_Magellan%27s_ship_Victoria.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2522
+    },
+    {
+      "article": "File:Magellan's voyage HE.png",
+      "credit": "Orias at Hebrew Wikipedia",
+      "description": "מפת המסע של מגלן שתרגמתי לעברית רישיון יוצרים MesserWoland and Petr Dlouhý תרגום הקובץ: orias",
+      "file": "Magellan's voyage HE.png",
+      "height": 400,
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Magellan%27s_voyage_HE.png",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Magellan%27s_voyage_HE.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Magellan%27s_voyage_HE.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 800
     }
   ],
   "marconi-radio-and-titanic": [
@@ -6208,6 +7540,80 @@ window.PAGE_IMAGES = {
       "width": 5472
     }
   ],
+  "miracle-on-the-hudson-2009": [
+    {
+      "article": "File:N672AW Airbus A320 US Airways (8904141517).jpg",
+      "credit": "Aeroprints.com",
+      "description": "At Phoenix Sky Harbor International",
+      "file": "N672AW Airbus A320 US Airways (8904141517).jpg",
+      "height": 3168,
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:N672AW_Airbus_A320_US_Airways_(8904141517).jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/N672AW_Airbus_A320_US_Airways_%288904141517%29.jpg/960px-N672AW_Airbus_A320_US_Airways_%288904141517%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/59/N672AW_Airbus_A320_US_Airways_%288904141517%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 4752
+    },
+    {
+      "article": "File:A flock of Canada Geese in Mechelen.jpg",
+      "credit": "Dominique hoekman",
+      "description": "Canada Goose",
+      "file": "A flock of Canada Geese in Mechelen.jpg",
+      "height": 2333,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_flock_of_Canada_Geese_in_Mechelen.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/A_flock_of_Canada_Geese_in_Mechelen.jpg/960px-A_flock_of_Canada_Geese_in_Mechelen.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/A_flock_of_Canada_Geese_in_Mechelen.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3461
+    },
+    {
+      "article": "File:George Washington Bridge from Ross Point NJ1.jpg",
+      "credit": "Acroterion",
+      "description": "The George Washington Bridge from Ross Point, New Jersey",
+      "file": "George Washington Bridge from Ross Point NJ1.jpg",
+      "height": 1638,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:George_Washington_Bridge_from_Ross_Point_NJ1.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/George_Washington_Bridge_from_Ross_Point_NJ1.jpg/960px-George_Washington_Bridge_from_Ross_Point_NJ1.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/George_Washington_Bridge_from_Ross_Point_NJ1.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 5472
+    },
+    {
+      "article": "File:US Airways Flight 1549 (N106US) after crashing into the Hudson River (crop 1).jpg",
+      "credit": "Greg L",
+      "description": "Photo of US Airways Flight 1549 after crashing into the Hudson River in New York City, United States.",
+      "file": "US Airways Flight 1549 (N106US) after crashing into the Hudson River (crop 1).jpg",
+      "height": 904,
+      "license": "CC BY 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:US_Airways_Flight_1549_(N106US)_after_crashing_into_the_Hudson_River_(crop_1).jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/US_Airways_Flight_1549_%28N106US%29_after_crashing_into_the_Hudson_River_%28crop_1%29.jpg/960px-US_Airways_Flight_1549_%28N106US%29_after_crashing_into_the_Hudson_River_%28crop_1%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/74/US_Airways_Flight_1549_%28N106US%29_after_crashing_into_the_Hudson_River_%28crop_1%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1040
+    },
+    {
+      "article": "File:US Air Flight 1549 rescue efforts.jpg",
+      "credit": "Photo by Chris Gardner, USACE New York District Public Affairs",
+      "description": "US Airways Flight 1549 crashed into the Hudson River Thursday, January 15 after leaving LaGuardia Airport on its way to Charlotte N.C. Joint rescue efforts by the Coast Guard, NYPD and nearby ferries ",
+      "file": "US Air Flight 1549 rescue efforts.jpg",
+      "height": 2592,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:US_Air_Flight_1549_rescue_efforts.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/US_Air_Flight_1549_rescue_efforts.jpg/960px-US_Air_Flight_1549_rescue_efforts.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/US_Air_Flight_1549_rescue_efforts.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3872
+    },
+    {
+      "article": "File:N106US aviation museum.jpg",
+      "credit": "RadioFan",
+      "description": "The Airbus A320 involved in N106US US Airways Flight 1549 on display at Carolinas Aviation Museum",
+      "file": "N106US aviation museum.jpg",
+      "height": 2304,
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:N106US_aviation_museum.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/N106US_aviation_museum.jpg/960px-N106US_aviation_museum.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/14/N106US_aviation_museum.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3456
+    }
+  ],
   "monarch-butterfly-migration-urquhart": [
     {
       "article": "File:Monarch Butterfly Danaus plexippus on Milkweed Hybrid 2800px.jpg",
@@ -6430,6 +7836,80 @@ window.PAGE_IMAGES = {
       "width": 3332
     }
   ],
+  "mount-st-helens-eruption-1980": [
+    {
+      "article": "File:St Helens before 1980 eruption.jpg",
+      "credit": "United States Geological Survey",
+      "description": "Mount St. Helens before the May 18, 1980 eruption. View from the northeast of Spirit Lake.",
+      "file": "St Helens before 1980 eruption.jpg",
+      "height": 1971,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:St_Helens_before_1980_eruption.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/St_Helens_before_1980_eruption.jpg/960px-St_Helens_before_1980_eruption.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/St_Helens_before_1980_eruption.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2901
+    },
+    {
+      "article": "File:Steam Plume, Mount St Helens (4939).jpg",
+      "credit": "Astronaut photograph ISS009-E-28346 was acquired October 13, 2004 with a…",
+      "description": "Early in October 2004 Mt. St. Helens rumbled back to life with earthquakes, minor eruptions of steam and ash, and renewed growth of the summit lava dome. Fortuitous trajectories of the International S",
+      "file": "Steam Plume, Mount St Helens (4939).jpg",
+      "height": 662,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Steam_Plume,_Mount_St_Helens_(4939).jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Steam_Plume%2C_Mount_St_Helens_%284939%29.jpg/960px-Steam_Plume%2C_Mount_St_Helens_%284939%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/31/Steam_Plume%2C_Mount_St_Helens_%284939%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1000
+    },
+    {
+      "article": "File:MSH80 st helens eruption plume 07-22-80.jpg",
+      "credit": "Mike Doukas",
+      "description": "After May 18th five more explosive eruptions of Mount St. Helens occurred in 1980, including this spectacular event of July 22nd. This eruption sent pumice and ash 6 to 11 miles (10-18 kilometers) int",
+      "file": "MSH80 st helens eruption plume 07-22-80.jpg",
+      "height": 2888,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:MSH80_st_helens_eruption_plume_07-22-80.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/MSH80_st_helens_eruption_plume_07-22-80.jpg/960px-MSH80_st_helens_eruption_plume_07-22-80.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/MSH80_st_helens_eruption_plume_07-22-80.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1980
+    },
+    {
+      "article": "File:800604-2-17 Blowdown, Mount St Helens, May 1980 - Hughes (21851831898).jpg",
+      "credit": "U.S. Forest Service- Pacific Northwest Region",
+      "description": "800604-2-17 Blowdown, Mount St Helens, May 1980 - Hughes",
+      "file": "800604-2-17 Blowdown, Mount St Helens, May 1980 - Hughes (21851831898).jpg",
+      "height": 2438,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:800604-2-17_Blowdown,_Mount_St_Helens,_May_1980_-_Hughes_(21851831898).jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/800604-2-17_Blowdown%2C_Mount_St_Helens%2C_May_1980_-_Hughes_%2821851831898%29.jpg/960px-800604-2-17_Blowdown%2C_Mount_St_Helens%2C_May_1980_-_Hughes_%2821851831898%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/800604-2-17_Blowdown%2C_Mount_St_Helens%2C_May_1980_-_Hughes_%2821851831898%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3600
+    },
+    {
+      "article": "File:061 Fireweed and MSH resize (21851945358).jpg",
+      "credit": "U.S. Forest Service- Pacific Northwest Region",
+      "description": "061 Fireweed and MSH_resize",
+      "file": "061 Fireweed and MSH resize (21851945358).jpg",
+      "height": 808,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:061_Fireweed_and_MSH_resize_(21851945358).jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/061_Fireweed_and_MSH_resize_%2821851945358%29.jpg/960px-061_Fireweed_and_MSH_resize_%2821851945358%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/59/061_Fireweed_and_MSH_resize_%2821851945358%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1200
+    },
+    {
+      "article": "File:Mt St Helens 8985.jpg",
+      "credit": "Chris Light",
+      "description": "Mount St. Helens from Elk Rock Viewpoint.",
+      "file": "Mt St Helens 8985.jpg",
+      "height": 4000,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mt_St_Helens_8985.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Mt_St_Helens_8985.jpg/960px-Mt_St_Helens_8985.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Mt_St_Helens_8985.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 6000
+    }
+  ],
   "muybridge-horse-in-motion-1878": [
     {
       "article": "File:Edvard Munch - Galloping Horse - Google Art Project.jpg",
@@ -6502,6 +7982,80 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/The_zoopraxiscope-Horse_galloping-Animated.gif/960px-The_zoopraxiscope-Horse_galloping-Animated.gif?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "url": "https://upload.wikimedia.org/wikipedia/commons/0/06/The_zoopraxiscope-Horse_galloping-Animated.gif?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 969
+    }
+  ],
+  "nellie-bly-72-day-race-1889": [
+    {
+      "article": "File:Verne Tour du Monde.jpg",
+      "credit": "Jean Engel / Jules Verne",
+      "description": "Cover of the French first edition of Jules Verne's Around the World in Eighty Days. Published on January 30, 1873,[1] printed by Gauthier-Villars, published by Pierre-Jules Hetzel & Cie, Paris. 217 pa",
+      "file": "Verne Tour du Monde.jpg",
+      "height": 1000,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Verne_Tour_du_Monde.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/8/86/Verne_Tour_du_Monde.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/86/Verne_Tour_du_Monde.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 672
+    },
+    {
+      "article": "File:Around the World in Seventy-Two Days board game.jpg",
+      "credit": "Unknown authorUnknown author",
+      "description": "Around the World in Seventy-Two Days board game",
+      "file": "Around the World in Seventy-Two Days board game.jpg",
+      "height": 792,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Around_the_World_in_Seventy-Two_Days_board_game.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Around_the_World_in_Seventy-Two_Days_board_game.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Around_the_World_in_Seventy-Two_Days_board_game.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 792
+    },
+    {
+      "article": "File:Gladstone Bag.jpg",
+      "credit": "Darbyandjoan1 at English Wikipedia",
+      "description": "Photo of luggage",
+      "file": "Gladstone Bag.jpg",
+      "height": 840,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gladstone_Bag.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Gladstone_Bag.jpg/960px-Gladstone_Bag.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Gladstone_Bag.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1155
+    },
+    {
+      "article": "File:Antonio Nicolo Gasparo Jacobsen - Het ss. Oranje Nassau van de Koninklijke West Indische Maildienst - A.1652(03) - Het Scheepvaartmuseum.jpg",
+      "credit": "Antonio Jacobsen",
+      "description": "",
+      "file": "Antonio Nicolo Gasparo Jacobsen - Het ss. Oranje Nassau van de Koninklijke West Indische Maildienst - A.1652(03) - Het Scheepvaartmuseum.jpg",
+      "height": 1178,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Antonio_Nicolo_Gasparo_Jacobsen_-_Het_ss._Oranje_Nassau_van_de_Koninklijke_West_Indische_Maildienst_-_A.1652(03)_-_Het_Scheepvaartmuseum.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Antonio_Nicolo_Gasparo_Jacobsen_-_Het_ss._Oranje_Nassau_van_de_Koninklijke_West_Indische_Maildienst_-_A.1652%2803%29_-_Het_Scheepvaartmuseum.jpg/960px-Antonio_Nicolo_Gasparo_Jacobsen_-_Het_ss._Oranje_Nassau_van_de_Koninklijke_West_Indische_Maildienst_-_A.1652%2803%29_-_Het_Scheepvaartmuseum.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Antonio_Nicolo_Gasparo_Jacobsen_-_Het_ss._Oranje_Nassau_van_de_Koninklijke_West_Indische_Maildienst_-_A.1652%2803%29_-_Het_Scheepvaartmuseum.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1953
+    },
+    {
+      "article": "File:Macaque India 3.jpg",
+      "credit": "Thomas Schoch",
+      "description": "Rhesus Macaque (Macaca mulatta) in Agra, northern India.",
+      "file": "Macaque India 3.jpg",
+      "height": 2500,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Macaque_India_3.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Macaque_India_3.jpg/960px-Macaque_India_3.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/96/Macaque_India_3.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2024
+    },
+    {
+      "article": "File:Round the World Nellie Bly board game box.jpg",
+      "credit": "Mary Mark Ockerbloom",
+      "description": "Round the World Nellie Bly board game box Round the World with Nellie Bly is a board game which was published in 1890 by McLoughlin Bros., New York, in celebration of Nellie Bly's circumnavigation of ",
+      "file": "Round the World Nellie Bly board game box.jpg",
+      "height": 3192,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Round_the_World_Nellie_Bly_board_game_box.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Round_the_World_Nellie_Bly_board_game_box.jpg/960px-Round_the_World_Nellie_Bly_board_game_box.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/62/Round_the_World_Nellie_Bly_board_game_box.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1854
     }
   ],
   "newton-gravity-apple-and-moon": [
@@ -7158,6 +8712,80 @@ window.PAGE_IMAGES = {
       "width": 2309
     }
   ],
+  "polynesian-navigators-and-hokulea": [
+    {
+      "article": "File:Triangular atoll in the western Pacific - NOAA - line0112.jpg",
+      "credit": "Richard B. Mieremet, Senior Advisor, NOAA OSDIA",
+      "description": "Triangular atoll in the western Pacific",
+      "file": "Triangular atoll in the western Pacific - NOAA - line0112.jpg",
+      "height": 1164,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Triangular_atoll_in_the_western_Pacific_-_NOAA_-_line0112.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Triangular_atoll_in_the_western_Pacific_-_NOAA_-_line0112.jpg/960px-Triangular_atoll_in_the_western_Pacific_-_NOAA_-_line0112.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Triangular_atoll_in_the_western_Pacific_-_NOAA_-_line0112.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1792
+    },
+    {
+      "article": "File:Polynesian double-hulled and outrigger canoes.jpg",
+      "credit": "Nurg",
+      "description": "Three double-hulled canoes, from left to right Hikianalia, Hōkūleʻa and Paikea, and in the foreground a small double-outrigger canoe, at Ngatangiia Harbour, Rarotonga",
+      "file": "Polynesian double-hulled and outrigger canoes.jpg",
+      "height": 2185,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Polynesian_double-hulled_and_outrigger_canoes.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Polynesian_double-hulled_and_outrigger_canoes.jpg/960px-Polynesian_double-hulled_and_outrigger_canoes.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/13/Polynesian_double-hulled_and_outrigger_canoes.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3653
+    },
+    {
+      "article": "File:Hokule'aSailing2009.jpg",
+      "credit": "HongKongHuey",
+      "description": "Hōkūle`a, a modern Hawaiian wa'a kaulua or voyaging canoe, sailing off Honolulu, photo taken from onboard the Chinese junk Princess Taiping, January 22, 2009.",
+      "file": "Hokule'aSailing2009.jpg",
+      "height": 716,
+      "license": "CC BY 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hokule%27aSailing2009.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/2/21/Hokule%27aSailing2009.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/21/Hokule%27aSailing2009.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 955
+    },
+    {
+      "article": "File:Ocean of Stars.jpg",
+      "credit": "Milkazi91",
+      "description": "Starry night over Diani beach, Kenya",
+      "file": "Ocean of Stars.jpg",
+      "height": 3072,
+      "license": "CC BY 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ocean_of_Stars.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Ocean_of_Stars.jpg/960px-Ocean_of_Stars.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Ocean_of_Stars.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 4080
+    },
+    {
+      "article": "File:Male greater frigate bird displaying.jpg",
+      "credit": "Charles J. Sharp",
+      "description": "Male greater frigate bird displaying. Photograph taken on Genovesa Island (El Barranco) in the Galapagos Islands using Canon EOS300D and Canon 300mm Image Stabilizer EF lens with Skylight 1A filter.",
+      "file": "Male greater frigate bird displaying.jpg",
+      "height": 1881,
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Male_greater_frigate_bird_displaying.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Male_greater_frigate_bird_displaying.jpg/960px-Male_greater_frigate_bird_displaying.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/20/Male_greater_frigate_bird_displaying.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2861
+    },
+    {
+      "article": "File:Tahiti ISS007 14626.jpg",
+      "credit": "NASA",
+      "description": "NASA astronaut image of Tahiti, Society Islands, French Polynesia",
+      "file": "Tahiti ISS007 14626.jpg",
+      "height": 2000,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tahiti_ISS007_14626.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Tahiti_ISS007_14626.jpg/960px-Tahiti_ISS007_14626.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/56/Tahiti_ISS007_14626.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2600
+    }
+  ],
   "priestley-lavoisier-and-oxygen": [
     {
       "article": "File:Bernières' immense burning glass - DPLA - 4faca3a5c46791b9c5d493eca2258a0d.jpg",
@@ -7304,6 +8932,80 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/IBM_card_storage.NARA.jpg/960px-IBM_card_storage.NARA.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "url": "https://upload.wikimedia.org/wikipedia/commons/8/87/IBM_card_storage.NARA.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 3841
+    }
+  ],
+  "race-to-the-south-pole-amundsen-scott": [
+    {
+      "article": "File:Antarctica 6400px from Blue Marble.jpg",
+      "credit": "Dave Pape",
+      "description": "Antarctica. An orthographic projection of NASA's Blue Marble data set (1 km resolution global satellite composite). \"MODIS observations of polar sea ice were combined with observations of Antarctica m",
+      "file": "Antarctica 6400px from Blue Marble.jpg",
+      "height": 6400,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Antarctica_6400px_from_Blue_Marble.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Antarctica_6400px_from_Blue_Marble.jpg/960px-Antarctica_6400px_from_Blue_Marble.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Antarctica_6400px_from_Blue_Marble.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 6400
+    },
+    {
+      "article": "File:Antarctica 1912 edit.jpg",
+      "credit": "August Heinrich Petermann / Hermann Habenicht",
+      "description": "Map of Antarctica. Scale [ca. 1:40,000,000]. Col., 34 × 41 cm.",
+      "file": "Antarctica 1912 edit.jpg",
+      "height": 4296,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Antarctica_1912_edit.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Antarctica_1912_edit.jpg/960px-Antarctica_1912_edit.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Antarctica_1912_edit.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 4940
+    },
+    {
+      "article": "File:Greenland 467 (35130903436).jpg",
+      "credit": "Markus Trienke",
+      "description": "Huskies sled dogs in Kulusuk, Greenland.",
+      "file": "Greenland 467 (35130903436).jpg",
+      "height": 3773,
+      "license": "CC BY-SA 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Greenland_467_(35130903436).jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Greenland_467_%2835130903436%29.jpg/960px-Greenland_467_%2835130903436%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/04/Greenland_467_%2835130903436%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 5661
+    },
+    {
+      "article": "File:Aan de Zuidpool - p1913-160.jpg",
+      "credit": "Olav Bjaaland (1873–1961)",
+      "description": "Aan de Zuidpool",
+      "file": "Aan de Zuidpool - p1913-160.jpg",
+      "height": 3280,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aan_de_Zuidpool_-_p1913-160.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Aan_de_Zuidpool_-_p1913-160.jpg/960px-Aan_de_Zuidpool_-_p1913-160.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/44/Aan_de_Zuidpool_-_p1913-160.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 4920
+    },
+    {
+      "article": "File:Terra Nova Expedition a week after landing.jpg",
+      "credit": "Herbert Ponting",
+      "description": "Terra Nova Expedition a week after landing, photographed by Herbert Ponting, Terra Nova expedition, Antarctica, 1911. Published in Scott's Last Expedition, Sir Robert Falcon Scott, 1913.",
+      "file": "Terra Nova Expedition a week after landing.jpg",
+      "height": 472,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Terra_Nova_Expedition_a_week_after_landing.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Terra_Nova_Expedition_a_week_after_landing.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Terra_Nova_Expedition_a_week_after_landing.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 649
+    },
+    {
+      "article": "File:Amundsen–Scott South Pole Station 01.jpg",
+      "credit": "Christopher Michel",
+      "description": "Amundsen–Scott South Pole Station",
+      "file": "Amundsen–Scott South Pole Station 01.jpg",
+      "height": 2796,
+      "license": "CC BY 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Amundsen%E2%80%93Scott_South_Pole_Station_01.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Amundsen%E2%80%93Scott_South_Pole_Station_01.jpg/960px-Amundsen%E2%80%93Scott_South_Pole_Station_01.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Amundsen%E2%80%93Scott_South_Pole_Station_01.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3728
     }
   ],
   "rediscovery-of-the-coelacanth-1938": [
@@ -7602,6 +9304,154 @@ window.PAGE_IMAGES = {
       "width": 4180
     }
   ],
+  "san-francisco-earthquake-1906": [
+    {
+      "article": "File:Sanfranciscoearthquake1906.jpg",
+      "credit": "",
+      "description": "San Francisco, California, United States. Smoldering after the 1906 earthquake, called the Friscoquake. Taken from the tower of the Union Ferry Building. Market Street between Sacramento and Third Str",
+      "file": "Sanfranciscoearthquake1906.jpg",
+      "height": 1090,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sanfranciscoearthquake1906.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Sanfranciscoearthquake1906.jpg/960px-Sanfranciscoearthquake1906.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Sanfranciscoearthquake1906.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1408
+    },
+    {
+      "article": "File:Aerial-SanAndreas-CarrizoPlain.jpg",
+      "credit": "John Wiley User:Jw4nvc - Santa Barbara, California",
+      "description": "Aerial photo of San Andreas Fault looking northwest onto the Carrizo Plain with Soda Lake visible at the upper left.",
+      "file": "Aerial-SanAndreas-CarrizoPlain.jpg",
+      "height": 768,
+      "license": "CC BY 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aerial-SanAndreas-CarrizoPlain.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Aerial-SanAndreas-CarrizoPlain.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Aerial-SanAndreas-CarrizoPlain.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 829
+    },
+    {
+      "article": "File:San Francisco Earthquake of 1906, Burning of San Francisco. Mission District - NARA - 524395.tif",
+      "credit": "Chadwick, H. D., Photographer (NARA record: 8467279)",
+      "description": "",
+      "file": "San Francisco Earthquake of 1906, Burning of San Francisco. Mission District - NARA - 524395.tif",
+      "height": 1682,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:San_Francisco_Earthquake_of_1906,_Burning_of_San_Francisco._Mission_District_-_NARA_-_524395.tif",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/San_Francisco_Earthquake_of_1906%2C_Burning_of_San_Francisco._Mission_District_-_NARA_-_524395.tif/lossy-page1-960px-San_Francisco_Earthquake_of_1906%2C_Burning_of_San_Francisco._Mission_District_-_NARA_-_524395.tif.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/San_Francisco_Earthquake_of_1906%2C_Burning_of_San_Francisco._Mission_District_-_NARA_-_524395.tif?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2000
+    },
+    {
+      "article": "File:Camp in Golden Gate Park Under Military Control After the 1906 San Francisco Earthquake.jpg",
+      "credit": "Committee Papers of the Senate Committee on Printing of the 60th Congress,…",
+      "description": "Photograph of a Camp in Golden Gate Park Under Military Control After the 1906 San Francisco Earthquake, 1906",
+      "file": "Camp in Golden Gate Park Under Military Control After the 1906 San Francisco Earthquake.jpg",
+      "height": 1819,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Camp_in_Golden_Gate_Park_Under_Military_Control_After_the_1906_San_Francisco_Earthquake.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Camp_in_Golden_Gate_Park_Under_Military_Control_After_the_1906_San_Francisco_Earthquake.jpg/960px-Camp_in_Golden_Gate_Park_Under_Military_Control_After_the_1906_San_Francisco_Earthquake.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Camp_in_Golden_Gate_Park_Under_Military_Control_After_the_1906_San_Francisco_Earthquake.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2483
+    },
+    {
+      "article": "File:Palace of Fine Arts (16794p).jpg",
+      "credit": "Rhododendrites",
+      "description": "Morning golden hour at the Palace of Fine Arts in San Francisco, United States. 18-frame panorama.",
+      "file": "Palace of Fine Arts (16794p).jpg",
+      "height": 6252,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Palace_of_Fine_Arts_(16794p).jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Palace_of_Fine_Arts_%2816794p%29.jpg/960px-Palace_of_Fine_Arts_%2816794p%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/16/Palace_of_Fine_Arts_%2816794p%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 10074
+    },
+    {
+      "article": "File:SF Transamerica full CA.jpg",
+      "credit": "Daniel Schwen",
+      "description": "Transamerica building, downtown San Francisco, CA, USA. Photo taken from Coit tower.",
+      "file": "SF Transamerica full CA.jpg",
+      "height": 5221,
+      "license": "CC BY-SA 2.5",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:SF_Transamerica_full_CA.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/SF_Transamerica_full_CA.jpg/960px-SF_Transamerica_full_CA.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/SF_Transamerica_full_CA.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3000
+    }
+  ],
+  "search-for-franklin-expedition-erebus-terror": [
+    {
+      "article": "File:HMS Erebus and Terror - ILN 1845.jpg",
+      "credit": "The Illustrated London News, ILN staff Unknown authorUnknown author",
+      "description": "H.M.S. Erebus and TerrorImage taken from: Departure of the \"Erebus\" and \"Terror\" on the Arctic Expedition. Illustration for The Illustrated London News, 24 May 1845.Full page One of the ships of Sir J",
+      "file": "HMS Erebus and Terror - ILN 1845.jpg",
+      "height": 523,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:HMS_Erebus_and_Terror_-_ILN_1845.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/0/08/HMS_Erebus_and_Terror_-_ILN_1845.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/08/HMS_Erebus_and_Terror_-_ILN_1845.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 750
+    },
+    {
+      "article": "File:Northwest passage.jpg",
+      "credit": "",
+      "description": "",
+      "file": "Northwest passage.jpg",
+      "height": 960,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Northwest_passage.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Northwest_passage.jpg/960px-Northwest_passage.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Northwest_passage.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2560
+    },
+    {
+      "article": "File:Ship Trapped in Pack Ice by William C. Bradford, c. 1871, oil on canvas, Saint Louis Art Museum.jpg",
+      "credit": "Hiart",
+      "description": "Ship Trapped in Pack Ice by William C. Bradford, c. 1871, oil on canvas, Saint Louis Art Museum",
+      "file": "Ship Trapped in Pack Ice by William C. Bradford, c. 1871, oil on canvas, Saint Louis Art Museum.jpg",
+      "height": 2703,
+      "license": "CC0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ship_Trapped_in_Pack_Ice_by_William_C._Bradford,_c._1871,_oil_on_canvas,_Saint_Louis_Art_Museum.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Ship_Trapped_in_Pack_Ice_by_William_C._Bradford%2C_c._1871%2C_oil_on_canvas%2C_Saint_Louis_Art_Museum.jpg/960px-Ship_Trapped_in_Pack_Ice_by_William_C._Bradford%2C_c._1871%2C_oil_on_canvas%2C_Saint_Louis_Art_Museum.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/61/Ship_Trapped_in_Pack_Ice_by_William_C._Bradford%2C_c._1871%2C_oil_on_canvas%2C_Saint_Louis_Art_Museum.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 4518
+    },
+    {
+      "article": "File:François Musin - The Search for Sir John Franklin in the Arctic.jpeg",
+      "credit": "François Musin",
+      "description": "HMS Resolute in Search of Sir John Franklin",
+      "file": "François Musin - The Search for Sir John Franklin in the Arctic.jpeg",
+      "height": 1710,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fran%C3%A7ois_Musin_-_The_Search_for_Sir_John_Franklin_in_the_Arctic.jpeg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Fran%C3%A7ois_Musin_-_The_Search_for_Sir_John_Franklin_in_the_Arctic.jpeg/960px-Fran%C3%A7ois_Musin_-_The_Search_for_Sir_John_Franklin_in_the_Arctic.jpeg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/46/Fran%C3%A7ois_Musin_-_The_Search_for_Sir_John_Franklin_in_the_Arctic.jpeg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2880
+    },
+    {
+      "article": "File:Inuit Kayak frame (41307062230).jpg",
+      "credit": "Thomas Quine",
+      "description": "Royal Ontario Museum, Toronto, Canada, 2017",
+      "file": "Inuit Kayak frame (41307062230).jpg",
+      "height": 3648,
+      "license": "CC BY 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Inuit_Kayak_frame_(41307062230).jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Inuit_Kayak_frame_%2841307062230%29.jpg/960px-Inuit_Kayak_frame_%2841307062230%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/82/Inuit_Kayak_frame_%2841307062230%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 5472
+    },
+    {
+      "article": "File:Ship's bell recovered from the HMS Erebus from Frankin's lost expedition, Nattilik Heritage Centre, Gjoa Haven, September 2019.jpg",
+      "credit": "Kerry Raymond",
+      "description": "Replica of the ship's bell recovered from the HMS Erebus from Frankin's lost expedition, Nattilik Heritage Centre, Gjoa Haven, September 2019. The year 1845 is visible near the top of the bell.",
+      "file": "Ship's bell recovered from the HMS Erebus from Frankin's lost expedition, Nattilik Heritage Centre, Gjoa Haven, September 2019.jpg",
+      "height": 1080,
+      "license": "CC BY 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ship%27s_bell_recovered_from_the_HMS_Erebus_from_Frankin%27s_lost_expedition,_Nattilik_Heritage_Centre,_Gjoa_Haven,_September_2019.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Ship%27s_bell_recovered_from_the_HMS_Erebus_from_Frankin%27s_lost_expedition%2C_Nattilik_Heritage_Centre%2C_Gjoa_Haven%2C_September_2019.jpg/960px-Ship%27s_bell_recovered_from_the_HMS_Erebus_from_Frankin%27s_lost_expedition%2C_Nattilik_Heritage_Centre%2C_Gjoa_Haven%2C_September_2019.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Ship%27s_bell_recovered_from_the_HMS_Erebus_from_Frankin%27s_lost_expedition%2C_Nattilik_Heritage_Centre%2C_Gjoa_Haven%2C_September_2019.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1920
+    }
+  ],
   "semmelweis-handwashing-childbed-fever": [
     {
       "article": "File:Wiener AKH zur Zeit der Eroffnung im Jahre 1784.jpg",
@@ -7676,6 +9526,80 @@ window.PAGE_IMAGES = {
       "width": 2384
     }
   ],
+  "shackleton-endurance-expedition-1914": [
+    {
+      "article": "File:Endurance night 1915 SLNSW.jpg",
+      "credit": "Frank Hurley",
+      "description": "Shackleton’s ship Endurance illuminated at night using 20 flashes, Weddell Sea, Antarctica, 1915, by Frank Hurley, vintage gelatiin silver print by Hurley, State Library of New South Wales, PXA 715",
+      "file": "Endurance night 1915 SLNSW.jpg",
+      "height": 3502,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Endurance_night_1915_SLNSW.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Endurance_night_1915_SLNSW.jpg/960px-Endurance_night_1915_SLNSW.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Endurance_night_1915_SLNSW.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2590
+    },
+    {
+      "article": "File:Endurance trapped in pack ice.jpg",
+      "credit": "Frank Hurley",
+      "description": "HMS Endurance trapped in Antarctic pack ice. First published on the page opposite p. 156 of Hurley's Argonauts of the South (1925), London and New York: Putnam & Sons.",
+      "file": "Endurance trapped in pack ice.jpg",
+      "height": 1804,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Endurance_trapped_in_pack_ice.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Endurance_trapped_in_pack_ice.jpg/960px-Endurance_trapped_in_pack_ice.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Endurance_trapped_in_pack_ice.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2408
+    },
+    {
+      "article": "File:South - the story of Shackleton's last expedition, 1914-1917 - Ocean Camp.jpg",
+      "credit": "Author Ernest Henry Shackleton Photograph by F. Hurley",
+      "description": "Ocean Camp",
+      "file": "South - the story of Shackleton's last expedition, 1914-1917 - Ocean Camp.jpg",
+      "height": 1262,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:South_-_the_story_of_Shackleton%27s_last_expedition,_1914-1917_-_Ocean_Camp.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/South_-_the_story_of_Shackleton%27s_last_expedition%2C_1914-1917_-_Ocean_Camp.jpg/960px-South_-_the_story_of_Shackleton%27s_last_expedition%2C_1914-1917_-_Ocean_Camp.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/5a/South_-_the_story_of_Shackleton%27s_last_expedition%2C_1914-1917_-_Ocean_Camp.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2090
+    },
+    {
+      "article": "File:Elephant Island with Iceberg.jpg",
+      "credit": "Lieutenant Philip Hall, NOAA Corps",
+      "description": "Picture of Elephant Island taken from the sea by an employee of the The National Oceanic and Atmospheric Administration",
+      "file": "Elephant Island with Iceberg.jpg",
+      "height": 1188,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Elephant_Island_with_Iceberg.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Elephant_Island_with_Iceberg.jpg/960px-Elephant_Island_with_Iceberg.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/10/Elephant_Island_with_Iceberg.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1820
+    },
+    {
+      "article": "File:InSightOfOurGoal-NearingSouthGeorgia.jpg",
+      "credit": "Probably George Marston, the expedition's artist",
+      "description": "le James Caird près de la Géorgie du sud",
+      "file": "InSightOfOurGoal-NearingSouthGeorgia.jpg",
+      "height": 392,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:InSightOfOurGoal-NearingSouthGeorgia.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/0/00/InSightOfOurGoal-NearingSouthGeorgia.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/00/InSightOfOurGoal-NearingSouthGeorgia.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 500
+    },
+    {
+      "article": "File:Yelcho-1906.png",
+      "credit": "Unknown authorUnknown author",
+      "description": "Escampavia Yelcho",
+      "file": "Yelcho-1906.png",
+      "height": 465,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Yelcho-1906.png",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/5/59/Yelcho-1906.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/59/Yelcho-1906.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 660
+    }
+  ],
   "shannon-binary-logic-1s-and-0s": [
     {
       "article": "File:Finger-counting to 15.png",
@@ -7748,6 +9672,154 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Landscape_pixel_art.png/960px-Landscape_pixel_art.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Landscape_pixel_art.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 1216
+    }
+  ],
+  "siddhartha-gautama-turning-point": [
+    {
+      "article": "File:Siddardha Ragodayam.jpg",
+      "credit": "Damerla Rama Rao",
+      "description": "Sri Damerla Rama Rao(1897 - 1925) who is also lived on the same period of famous Indian painter Raja Ravi Varma. Like Raja Ravi Varma, Sri Damerla Rama Rao(1897-1925) is also one of the extraordinary ",
+      "file": "Siddardha Ragodayam.jpg",
+      "height": 619,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Siddardha_Ragodayam.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Siddardha_Ragodayam.jpg/960px-Siddardha_Ragodayam.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Siddardha_Ragodayam.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1124
+    },
+    {
+      "article": "File:Four Heavenly Messengers.jpg",
+      "credit": "User:Sacca",
+      "description": "The painting depicts the 4 heavenly messengers which the Bodhisatta Siddhartha Gautama (the Buddha-to-be) encounters on his trips outside the palace: (1) an old man, (2) a sick man, (3) a corpse and a",
+      "file": "Four Heavenly Messengers.jpg",
+      "height": 1467,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Four_Heavenly_Messengers.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Four_Heavenly_Messengers.jpg/960px-Four_Heavenly_Messengers.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/46/Four_Heavenly_Messengers.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1713
+    },
+    {
+      "article": "File:The Great Departure of the Buddha, Gandhara School of Art, circa 100-200 CE, Schist, housed in the V&A Museum , London.jpg",
+      "credit": "SpeakingArch",
+      "description": "The Great Departure of the Buddha, Gandhara School of Art, circa 100-200 CE, Schist, housed in the V&A Museum , London. Prince Siddhartha Gautama (the Buddha’s name before he reached enlightenment) is",
+      "file": "The Great Departure of the Buddha, Gandhara School of Art, circa 100-200 CE, Schist, housed in the V&A Museum , London.jpg",
+      "height": 1200,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Great_Departure_of_the_Buddha,_Gandhara_School_of_Art,_circa_100-200_CE,_Schist,_housed_in_the_V%26A_Museum_,_London.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/The_Great_Departure_of_the_Buddha%2C_Gandhara_School_of_Art%2C_circa_100-200_CE%2C_Schist%2C_housed_in_the_V%26A_Museum_%2C_London.jpg/960px-The_Great_Departure_of_the_Buddha%2C_Gandhara_School_of_Art%2C_circa_100-200_CE%2C_Schist%2C_housed_in_the_V%26A_Museum_%2C_London.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/00/The_Great_Departure_of_the_Buddha%2C_Gandhara_School_of_Art%2C_circa_100-200_CE%2C_Schist%2C_housed_in_the_V%26A_Museum_%2C_London.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1200
+    },
+    {
+      "article": "File:Bodhi Tree Maha Bodhi Temple Bodh Gaya India - panoramio.jpg",
+      "credit": "Hiroki Ogawa",
+      "description": "Bodhi Tree Maha Bodhi Temple Bodh Gaya India",
+      "file": "Bodhi Tree Maha Bodhi Temple Bodh Gaya India - panoramio.jpg",
+      "height": 2400,
+      "license": "CC BY 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bodhi_Tree_Maha_Bodhi_Temple_Bodh_Gaya_India_-_panoramio.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Bodhi_Tree_Maha_Bodhi_Temple_Bodh_Gaya_India_-_panoramio.jpg/960px-Bodhi_Tree_Maha_Bodhi_Temple_Bodh_Gaya_India_-_panoramio.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Bodhi_Tree_Maha_Bodhi_Temple_Bodh_Gaya_India_-_panoramio.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1800
+    },
+    {
+      "article": "File:Afghanistan, Gandhara, Hadda, late Kushan Period - Seated Buddha - 1967.39 - Cleveland Museum of Art.jpg",
+      "credit": "anonymous",
+      "description": "The site of Hadda, now destroyed, had numerous Buddhist stupas. Each was decorated with images of Buddha in niches around the square bases. This Buddha is typical of the seated type, with both feet co",
+      "file": "Afghanistan, Gandhara, Hadda, late Kushan Period - Seated Buddha - 1967.39 - Cleveland Museum of Art.jpg",
+      "height": 6820,
+      "license": "CC0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Afghanistan,_Gandhara,_Hadda,_late_Kushan_Period_-_Seated_Buddha_-_1967.39_-_Cleveland_Museum_of_Art.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Afghanistan%2C_Gandhara%2C_Hadda%2C_late_Kushan_Period_-_Seated_Buddha_-_1967.39_-_Cleveland_Museum_of_Art.jpg/960px-Afghanistan%2C_Gandhara%2C_Hadda%2C_late_Kushan_Period_-_Seated_Buddha_-_1967.39_-_Cleveland_Museum_of_Art.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/68/Afghanistan%2C_Gandhara%2C_Hadda%2C_late_Kushan_Period_-_Seated_Buddha_-_1967.39_-_Cleveland_Museum_of_Art.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 5160
+    },
+    {
+      "article": "File:Buddhist monks walking in front of the temple Haw Pha Bang in Luang Prabang.jpg",
+      "credit": "Basile Morin",
+      "description": "Group of seven Buddhist monks walking with umbrellas in front of the temple Haw Pha Bang, a sunny day with gray clouds in Luang Prabang, Laos",
+      "file": "Buddhist monks walking in front of the temple Haw Pha Bang in Luang Prabang.jpg",
+      "height": 3460,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Buddhist_monks_walking_in_front_of_the_temple_Haw_Pha_Bang_in_Luang_Prabang.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Buddhist_monks_walking_in_front_of_the_temple_Haw_Pha_Bang_in_Luang_Prabang.jpg/960px-Buddhist_monks_walking_in_front_of_the_temple_Haw_Pha_Bang_in_Luang_Prabang.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Buddhist_monks_walking_in_front_of_the_temple_Haw_Pha_Bang_in_Luang_Prabang.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 5190
+    }
+  ],
+  "sinking-and-recovery-of-the-vasa": [
+    {
+      "article": "File:Vasa (ship, 1627), 64 Gun Warship, Stockholm, Sweden - Murat Özsoy 24.jpg",
+      "credit": "Murat Özsoy 1958",
+      "description": "Swedish warship built between 1626-28. The ship foundered after sailing about 1,300 m (1,400 yd) into her maiden voyage on 10 August 1628. Salvaged in 1961.",
+      "file": "Vasa (ship, 1627), 64 Gun Warship, Stockholm, Sweden - Murat Özsoy 24.jpg",
+      "height": 1200,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vasa_(ship,_1627),_64_Gun_Warship,_Stockholm,_Sweden_-_Murat_%C3%96zsoy_24.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Vasa_%28ship%2C_1627%29%2C_64_Gun_Warship%2C_Stockholm%2C_Sweden_-_Murat_%C3%96zsoy_24.jpg/960px-Vasa_%28ship%2C_1627%29%2C_64_Gun_Warship%2C_Stockholm%2C_Sweden_-_Murat_%C3%96zsoy_24.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/32/Vasa_%28ship%2C_1627%29%2C_64_Gun_Warship%2C_Stockholm%2C_Sweden_-_Murat_%C3%96zsoy_24.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1600
+    },
+    {
+      "article": "File:Vasa stern vase.jpg",
+      "credit": "Peter Isotalo",
+      "description": "The coat of arms of the House of Vasa on the transom of the 17th century warship Vasa on display at the Vasa Museum in Stockholm.",
+      "file": "Vasa stern vase.jpg",
+      "height": 2592,
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vasa_stern_vase.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Vasa_stern_vase.jpg/960px-Vasa_stern_vase.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/76/Vasa_stern_vase.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1944
+    },
+    {
+      "article": "File:Vasa model showing colour scheme of decorated stern.jpg",
+      "credit": "Anneli Karlsson / Vasamuseet",
+      "description": "Vasa model showing colour scheme of decorated stern",
+      "file": "Vasa model showing colour scheme of decorated stern.jpg",
+      "height": 2717,
+      "license": "CC BY 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vasa_model_showing_colour_scheme_of_decorated_stern.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Vasa_model_showing_colour_scheme_of_decorated_stern.jpg/960px-Vasa_model_showing_colour_scheme_of_decorated_stern.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Vasa_model_showing_colour_scheme_of_decorated_stern.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 4134
+    },
+    {
+      "article": "File:Harbour of Stockholm - Bonaventura Peeters (1636).jpg",
+      "credit": "Bonaventura Peeters the Elder",
+      "description": "",
+      "file": "Harbour of Stockholm - Bonaventura Peeters (1636).jpg",
+      "height": 2787,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Harbour_of_Stockholm_-_Bonaventura_Peeters_(1636).jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Harbour_of_Stockholm_-_Bonaventura_Peeters_%281636%29.jpg/960px-Harbour_of_Stockholm_-_Bonaventura_Peeters_%281636%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/98/Harbour_of_Stockholm_-_Bonaventura_Peeters_%281636%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 4699
+    },
+    {
+      "article": "File:Vasa 14 maj 1961.jpg",
+      "credit": "Press photo",
+      "description": "Royal ship \"Vasa\" on the way into Beckholmen's dry dock",
+      "file": "Vasa 14 maj 1961.jpg",
+      "height": 1200,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vasa_14_maj_1961.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Vasa_14_maj_1961.jpg/960px-Vasa_14_maj_1961.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/08/Vasa_14_maj_1961.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1544
+    },
+    {
+      "article": "File:Vasa museum In Stockholm.jpg",
+      "credit": "John Samuel",
+      "description": "Vasa museum In Stockholm",
+      "file": "Vasa museum In Stockholm.jpg",
+      "height": 2848,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vasa_museum_In_Stockholm.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Vasa_museum_In_Stockholm.jpg/960px-Vasa_museum_In_Stockholm.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Vasa_museum_In_Stockholm.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 4272
     }
   ],
   "smallpox-jenner-to-1977": [
@@ -8192,6 +10264,80 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Sunset-over-the-wheat-field-featured.jpg/960px-Sunset-over-the-wheat-field-featured.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "url": "https://upload.wikimedia.org/wikipedia/commons/0/04/Sunset-over-the-wheat-field-featured.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 6000
+    }
+  ],
+  "tham-luang-cave-rescue-2018": [
+    {
+      "article": "File:Tham Luang Nang Non, cave mouth.jpg",
+      "credit": "NaN · Mot Dang",
+      "description": "The mouth of Tham Luang cave, Tham Luang–Khun Nam Nang Non, Mae Sai, Chiang Rai, Thailand.",
+      "file": "Tham Luang Nang Non, cave mouth.jpg",
+      "height": 900,
+      "license": "CC BY 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tham_Luang_Nang_Non,_cave_mouth.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Tham_Luang_Nang_Non%2C_cave_mouth.jpg/960px-Tham_Luang_Nang_Non%2C_cave_mouth.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Tham_Luang_Nang_Non%2C_cave_mouth.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1600
+    },
+    {
+      "article": "File:Monsoon rain in Yangon, Myanmar, 20160812 082637.jpg",
+      "credit": "Jakub Hałun",
+      "description": "Monsoon rain in Yangon, Myanmar",
+      "file": "Monsoon rain in Yangon, Myanmar, 20160812 082637.jpg",
+      "height": 1743,
+      "license": "CC BY 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Monsoon_rain_in_Yangon,_Myanmar,_20160812_082637.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Monsoon_rain_in_Yangon%2C_Myanmar%2C_20160812_082637.jpg/960px-Monsoon_rain_in_Yangon%2C_Myanmar%2C_20160812_082637.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Monsoon_rain_in_Yangon%2C_Myanmar%2C_20160812_082637.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3098
+    },
+    {
+      "article": "File:Cave Diver.png",
+      "credit": "Bailessa",
+      "description": "cave diving",
+      "file": "Cave Diver.png",
+      "height": 1468,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cave_Diver.png",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Cave_Diver.png/960px-Cave_Diver.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Cave_Diver.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2878
+    },
+    {
+      "article": "File:Divers in Suhadolca 2021.jpg",
+      "credit": "Borut Furlan",
+      "description": "Three divers in a tunnel of the cave Suhadolca near Cerknica, one of the longest flooded caves in Slovenia, photo by Borut Furlan, February 28, 2021. Each diver has attached a slave strobe to illumina",
+      "file": "Divers in Suhadolca 2021.jpg",
+      "height": 1080,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Divers_in_Suhadolca_2021.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Divers_in_Suhadolca_2021.jpg/960px-Divers_in_Suhadolca_2021.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Divers_in_Suhadolca_2021.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1620
+    },
+    {
+      "article": "File:Full face diving mask - ocean reef.JPG",
+      "credit": "Mark.murphy",
+      "description": "A diver wearing an Ocean Reef full face mask",
+      "file": "Full face diving mask - ocean reef.JPG",
+      "height": 468,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Full_face_diving_mask_-_ocean_reef.JPG",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/7/71/Full_face_diving_mask_-_ocean_reef.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/71/Full_face_diving_mask_-_ocean_reef.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 543
+    },
+    {
+      "article": "File:Tham Luang - monument2.jpg",
+      "credit": "Taweetham",
+      "description": "Tham Luang - monument",
+      "file": "Tham Luang - monument2.jpg",
+      "height": 1536,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tham_Luang_-_monument2.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Tham_Luang_-_monument2.jpg/960px-Tham_Luang_-_monument2.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/07/Tham_Luang_-_monument2.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2048
     }
   ],
   "the-alphabet-phoenician-to-roman": [
@@ -8786,6 +10932,80 @@ window.PAGE_IMAGES = {
       "width": 1552
     }
   ],
+  "thermopylae-and-salamis-480-bc": [
+    {
+      "article": "File:Persepolis The Persian Soldiers-edit1.jpg",
+      "credit": "User:Arad",
+      "description": "Carving of Persian (rounded hats) and Median Soldiers in traditional costume with Farvahar on Persepolis",
+      "file": "Persepolis The Persian Soldiers-edit1.jpg",
+      "height": 1241,
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Persepolis_The_Persian_Soldiers-edit1.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Persepolis_The_Persian_Soldiers-edit1.jpg/960px-Persepolis_The_Persian_Soldiers-edit1.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Persepolis_The_Persian_Soldiers-edit1.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1882
+    },
+    {
+      "article": "File:Thermopylae ancient coastline large.jpg",
+      "credit": "Fkerasar",
+      "description": "View of the Thermopylae pass at the area of the Phocian Wall. In ancient times the coastline was where the modern road lies, or even closer to the mountain.",
+      "file": "Thermopylae ancient coastline large.jpg",
+      "height": 1920,
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Thermopylae_ancient_coastline_large.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Thermopylae_ancient_coastline_large.jpg/960px-Thermopylae_ancient_coastline_large.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Thermopylae_ancient_coastline_large.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2560
+    },
+    {
+      "article": "File:Leonidas Statue 01.jpg",
+      "credit": "Pimpinellus",
+      "description": "Marmorstatue Leonidas darstellend, um 480 n. Chr., Gipsabguss des frühklassischen Originals im Archäologischen Museum von Sparta",
+      "file": "Leonidas Statue 01.jpg",
+      "height": 5472,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Leonidas_Statue_01.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Leonidas_Statue_01.jpg/960px-Leonidas_Statue_01.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/21/Leonidas_Statue_01.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3072
+    },
+    {
+      "article": "File:Strait of Salamis.jpg",
+      "credit": "Jona Lendering",
+      "description": "Strait of Salamis",
+      "file": "Strait of Salamis.jpg",
+      "height": 2408,
+      "license": "CC0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Strait_of_Salamis.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Strait_of_Salamis.jpg/960px-Strait_of_Salamis.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Strait_of_Salamis.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3600
+    },
+    {
+      "article": "File:Olympias.1.JPG",
+      "credit": "Χρήστης Templar52",
+      "description": "Trireme Olympias of the Hellenic Navy",
+      "file": "Olympias.1.JPG",
+      "height": 960,
+      "license": "Attribution",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Olympias.1.JPG",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Olympias.1.JPG/960px-Olympias.1.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Olympias.1.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1280
+    },
+    {
+      "article": "File:Parthenon from west.jpg",
+      "credit": "User:Mountain",
+      "description": "Parthenon from west",
+      "file": "Parthenon from west.jpg",
+      "height": 1536,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Parthenon_from_west.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Parthenon_from_west.jpg/960px-Parthenon_from_west.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Parthenon_from_west.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2048
+    }
+  ],
   "tiktaalik-discovery-2004": [
     {
       "article": "File:Ichthyostega BW (flipped).jpg",
@@ -8860,6 +11080,80 @@ window.PAGE_IMAGES = {
       "width": 2576
     }
   ],
+  "tilly-smith-2004-tsunami": [
+    {
+      "article": "File:Banana beach Phuket 2017 - 06.jpg",
+      "credit": "This photo was taken by Anton Zelenov. Please credit this with : Photo :…",
+      "description": "Sunrize over Banana beach, Phuket, Thailand early in the morning.",
+      "file": "Banana beach Phuket 2017 - 06.jpg",
+      "height": 2835,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Banana_beach_Phuket_2017_-_06.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Banana_beach_Phuket_2017_-_06.jpg/960px-Banana_beach_Phuket_2017_-_06.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Banana_beach_Phuket_2017_-_06.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 4252
+    },
+    {
+      "article": "File:Beach, Lydd on Sea - geograph.org.uk - 449281.jpg",
+      "credit": "Simon Carey",
+      "description": "Beach, Lydd on Sea Looking northwards along the line of sand and shingle. Much of the shingle here is dumped from the southern end of the Dungeness peninsula which is gradually receding whereas the ea",
+      "file": "Beach, Lydd on Sea - geograph.org.uk - 449281.jpg",
+      "height": 479,
+      "license": "CC BY-SA 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Beach,_Lydd_on_Sea_-_geograph.org.uk_-_449281.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/0/02/Beach%2C_Lydd_on_Sea_-_geograph.org.uk_-_449281.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/02/Beach%2C_Lydd_on_Sea_-_geograph.org.uk_-_449281.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 640
+    },
+    {
+      "article": "File:Tsunami run-up, height, and inundation.png",
+      "credit": "U.S. Geological Survey",
+      "description": "Diagram Illustrating how to measure tsunami run-up, height, and inundation (common measurement of a tsunami)",
+      "file": "Tsunami run-up, height, and inundation.png",
+      "height": 159,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tsunami_run-up,_height,_and_inundation.png",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/0/06/Tsunami_run-up%2C_height%2C_and_inundation.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/06/Tsunami_run-up%2C_height%2C_and_inundation.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 415
+    },
+    {
+      "article": "File:Big wave breaking in Santa Cruz.jpg",
+      "credit": "Brocken Inaglory",
+      "description": "A big wave is breaking in Santa Cruz, California.",
+      "file": "Big wave breaking in Santa Cruz.jpg",
+      "height": 1333,
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Big_wave_breaking_in_Santa_Cruz.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Big_wave_breaking_in_Santa_Cruz.jpg/960px-Big_wave_breaking_in_Santa_Cruz.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Big_wave_breaking_in_Santa_Cruz.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2000
+    },
+    {
+      "article": "File:Leaving Tsunami Hazard Zone Sign SBCA.jpg",
+      "credit": "Niranjan Arminius",
+      "description": "Tsunami Hazard Zone Sign in Santa Barbara, California",
+      "file": "Leaving Tsunami Hazard Zone Sign SBCA.jpg",
+      "height": 1459,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Leaving_Tsunami_Hazard_Zone_Sign_SBCA.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Leaving_Tsunami_Hazard_Zone_Sign_SBCA.jpg/960px-Leaving_Tsunami_Hazard_Zone_Sign_SBCA.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Leaving_Tsunami_Hazard_Zone_Sign_SBCA.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1747
+    },
+    {
+      "article": "File:Semporna Sabah Tsunami-Early-Warning-System-03.jpg",
+      "credit": "CEphoto, Uwe Aranas",
+      "description": "Semporna, Sabah: Sirens of a station of the Malaysian National Tsunami Early Warning System (MNTEWS) in front of the Semporna Mosque",
+      "file": "Semporna Sabah Tsunami-Early-Warning-System-03.jpg",
+      "height": 3728,
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Semporna_Sabah_Tsunami-Early-Warning-System-03.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Semporna_Sabah_Tsunami-Early-Warning-System-03.jpg/960px-Semporna_Sabah_Tsunami-Early-Warning-System-03.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Semporna_Sabah_Tsunami-Early-Warning-System-03.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3728
+    }
+  ],
   "time-zones-1883-railroads": [
     {
       "article": "File:Sundial on the porch of St. Giles Church, Chesterton.jpg",
@@ -8932,6 +11226,80 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/World_Time_Zones_Map%281%29.png/960px-World_Time_Zones_Map%281%29.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "url": "https://upload.wikimedia.org/wikipedia/commons/9/95/World_Time_Zones_Map%281%29.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 4000
+    }
+  ],
+  "titanic-and-its-sister-ships": [
+    {
+      "article": "File:Olympic Titanic Belfast.jpg",
+      "credit": "Robert Welch",
+      "description": "RMS Olympic and RMS Titanic under construction in Belfast, Ireland, October 1910",
+      "file": "Olympic Titanic Belfast.jpg",
+      "height": 2888,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Olympic_Titanic_Belfast.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Olympic_Titanic_Belfast.jpg/960px-Olympic_Titanic_Belfast.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/44/Olympic_Titanic_Belfast.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3800
+    },
+    {
+      "article": "File:RMS Olympic arriving Jarrow for scrapping.jpg",
+      "credit": "Enrique L from United States",
+      "description": "RMS Olympic arrives for scrapping in Jarrow, England, in October 1935.Olympic was one of the most beautiful and amazing ocean liners built in early 1910s.Nicknamed \"The Old Reliable\" during World War ",
+      "file": "RMS Olympic arriving Jarrow for scrapping.jpg",
+      "height": 515,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:RMS_Olympic_arriving_Jarrow_for_scrapping.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/9/91/RMS_Olympic_arriving_Jarrow_for_scrapping.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/91/RMS_Olympic_arriving_Jarrow_for_scrapping.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 800
+    },
+    {
+      "article": "File:Titanic leaving Southampton.png",
+      "credit": "AnonymousUnknown author",
+      "description": "The Titanic leaving Southampton",
+      "file": "Titanic leaving Southampton.png",
+      "height": 1640,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Titanic_leaving_Southampton.png",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Titanic_leaving_Southampton.png/960px-Titanic_leaving_Southampton.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Titanic_leaving_Southampton.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2732
+    },
+    {
+      "article": "File:North Atlantic iceberg 1912.jpg",
+      "credit": "Marshall Everett",
+      "description": "North Atlantic iceberg",
+      "file": "North Atlantic iceberg 1912.jpg",
+      "height": 500,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:North_Atlantic_iceberg_1912.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2c/North_Atlantic_iceberg_1912.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/2c/North_Atlantic_iceberg_1912.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 753
+    },
+    {
+      "article": "File:Lifeboat on davits.JPG",
+      "credit": "Pmarshal",
+      "description": "Lifeboat aboard Star Princess cruise liner being deployed from davits for use as an excursion ferry to shore",
+      "file": "Lifeboat on davits.JPG",
+      "height": 3119,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lifeboat_on_davits.JPG",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Lifeboat_on_davits.JPG/960px-Lifeboat_on_davits.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Lifeboat_on_davits.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2339
+    },
+    {
+      "article": "File:HMHS Britannic.jpg",
+      "credit": "Allan C. Green",
+      "description": "HMHS Britannic seen during World War I",
+      "file": "HMHS Britannic.jpg",
+      "height": 2892,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:HMHS_Britannic.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/HMHS_Britannic.jpg/960px-HMHS_Britannic.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/48/HMHS_Britannic.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 5026
     }
   ],
   "transatlantic-telegraph-cable-1858-1866": [
@@ -9302,6 +11670,80 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Stride_rite_sneakers_10101.jpeg/960px-Stride_rite_sneakers_10101.jpeg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "url": "https://upload.wikimedia.org/wikipedia/commons/6/60/Stride_rite_sneakers_10101.jpeg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 4032
+    }
+  ],
+  "vikings-in-america-lanse-aux-meadows": [
+    {
+      "article": "File:Osebergskipet 2016.jpg",
+      "credit": "Petter Ulleland",
+      "description": "The Oseberg ship on display at the Viking ship museum, Oslo.",
+      "file": "Osebergskipet 2016.jpg",
+      "height": 3264,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Osebergskipet_2016.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Osebergskipet_2016.jpg/960px-Osebergskipet_2016.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Osebergskipet_2016.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 4547
+    },
+    {
+      "article": "File:Greenland southwest coast - 6.jpg",
+      "credit": "APK",
+      "description": "Southwest coast of Greenland",
+      "file": "Greenland southwest coast - 6.jpg",
+      "height": 3024,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Greenland_southwest_coast_-_6.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Greenland_southwest_coast_-_6.jpg/960px-Greenland_southwest_coast_-_6.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/97/Greenland_southwest_coast_-_6.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 4032
+    },
+    {
+      "article": "File:Christian Krohg - Leiv Eirikson discovering America - Google Art Project.jpg",
+      "credit": "Christian Krohg",
+      "description": "",
+      "file": "Christian Krohg - Leiv Eirikson discovering America - Google Art Project.jpg",
+      "height": 4594,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Christian_Krohg_-_Leiv_Eirikson_discovering_America_-_Google_Art_Project.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Christian_Krohg_-_Leiv_Eirikson_discovering_America_-_Google_Art_Project.jpg/960px-Christian_Krohg_-_Leiv_Eirikson_discovering_America_-_Google_Art_Project.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/04/Christian_Krohg_-_Leiv_Eirikson_discovering_America_-_Google_Art_Project.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 6912
+    },
+    {
+      "article": "File:L'Anse Aux Meadows, Newfoundland (ASTER).jpg",
+      "credit": "NASA/METI/AIST/Japan Space Systems, and U.S./Japan ASTER Science Team",
+      "description": "L'Anse aux Meadows is a site on the northernmost tip of the island of Newfoundland, located in the Province of Newfoundland and Labrador, Canada, where the remains of a Viking village were discovered ",
+      "file": "L'Anse Aux Meadows, Newfoundland (ASTER).jpg",
+      "height": 1611,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:L%27Anse_Aux_Meadows,_Newfoundland_(ASTER).jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/L%27Anse_Aux_Meadows%2C_Newfoundland_%28ASTER%29.jpg/960px-L%27Anse_Aux_Meadows%2C_Newfoundland_%28ASTER%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/be/L%27Anse_Aux_Meadows%2C_Newfoundland_%28ASTER%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1639
+    },
+    {
+      "article": "File:Flateyjarbok Olaf Tryggvason.jpg",
+      "credit": "Gilwellian",
+      "description": "Flateyjarbók: Death of King Olaf II in battle of Stiklestad, miniatures of Olaf Tryggvason XIII-XIV Centuries",
+      "file": "Flateyjarbok Olaf Tryggvason.jpg",
+      "height": 1552,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flateyjarbok_Olaf_Tryggvason.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Flateyjarbok_Olaf_Tryggvason.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Flateyjarbok_Olaf_Tryggvason.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 960
+    },
+    {
+      "article": "File:L'Anse aux Meadows, entrance to long house.jpg",
+      "credit": "D. Gordon E. Robertson",
+      "description": "Entrance to sod house, L'Anse aux Meadows, Newfoundland and Labrador, Canada",
+      "file": "L'Anse aux Meadows, entrance to long house.jpg",
+      "height": 2160,
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:L%27Anse_aux_Meadows,_entrance_to_long_house.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/L%27Anse_aux_Meadows%2C_entrance_to_long_house.jpg/960px-L%27Anse_aux_Meadows%2C_entrance_to_long_house.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/L%27Anse_aux_Meadows%2C_entrance_to_long_house.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3840
     }
   ],
   "voyager-missions-grand-tour": [
@@ -9746,6 +12188,80 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Citizen_SLD-100NR_calculator.jpg/960px-Citizen_SLD-100NR_calculator.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "url": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Citizen_SLD-100NR_calculator.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 2517
+    }
+  ],
+  "zheng-he-treasure-fleets-1400s": [
+    {
+      "article": "File:IMMH Chinese treasure ship model.jpg",
+      "credit": "Damián Morán Dauchez",
+      "description": "model of a Chinese treasure ship",
+      "file": "IMMH Chinese treasure ship model.jpg",
+      "height": 3374,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:IMMH_Chinese_treasure_ship_model.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/IMMH_Chinese_treasure_ship_model.jpg/960px-IMMH_Chinese_treasure_ship_model.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/53/IMMH_Chinese_treasure_ship_model.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 5130
+    },
+    {
+      "article": "File:2016 Malakka, Stadhuys (09).jpg",
+      "credit": "Marcin Konsek",
+      "description": "This is a photo of a monument in Malaysia, identified by ID",
+      "file": "2016 Malakka, Stadhuys (09).jpg",
+      "height": 4849,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2016_Malakka,_Stadhuys_(09).jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/2016_Malakka%2C_Stadhuys_%2809%29.jpg/960px-2016_Malakka%2C_Stadhuys_%2809%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/0e/2016_Malakka%2C_Stadhuys_%2809%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3233
+    },
+    {
+      "article": "File:Zheng He Treasure Ship Model (15829289311).jpg",
+      "credit": "Gary Todd from Xinzheng, China",
+      "description": "State Gifts Presented to Chinese Leaders, National Museum, Beijing. Complete indexed photo collection at WorldHistoryPics.com.",
+      "file": "Zheng He Treasure Ship Model (15829289311).jpg",
+      "height": 3456,
+      "license": "CC0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Zheng_He_Treasure_Ship_Model_(15829289311).jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Zheng_He_Treasure_Ship_Model_%2815829289311%29.jpg/960px-Zheng_He_Treasure_Ship_Model_%2815829289311%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/13/Zheng_He_Treasure_Ship_Model_%2815829289311%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 5184
+    },
+    {
+      "article": "File:Voyages of Zheng He.png",
+      "credit": "SY",
+      "description": "Voyages of Zheng He (1405 - 1433) during Ming Dynasty",
+      "file": "Voyages of Zheng He.png",
+      "height": 792,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Voyages_of_Zheng_He.png",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Voyages_of_Zheng_He.png/960px-Voyages_of_Zheng_He.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/29/Voyages_of_Zheng_He.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1126
+    },
+    {
+      "article": "File:Tribute Giraffe with Attendant cropped.jpg",
+      "credit": "Shen Du (沈度, 1357–1434)Note: In contrast to the other references, the…",
+      "description": "On 20 September 1414, Bengali envoys presented a tribute giraffe in the name of King Saif Al-Din Hamzah Shah of Bengal (r. 1410–12) to the Yongle Emperor of Ming China (r. 1402–24). The Yongle Emperor",
+      "file": "Tribute Giraffe with Attendant cropped.jpg",
+      "height": 2528,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tribute_Giraffe_with_Attendant_cropped.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Tribute_Giraffe_with_Attendant_cropped.jpg/960px-Tribute_Giraffe_with_Attendant_cropped.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/17/Tribute_Giraffe_with_Attendant_cropped.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2063
+    },
+    {
+      "article": "File:Three giraffes 01.jpg",
+      "credit": "Byrdyak",
+      "description": "A group of giraffe in the Masai Mara National Park.",
+      "file": "Three giraffes 01.jpg",
+      "height": 2832,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Three_giraffes_01.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Three_giraffes_01.jpg/960px-Three_giraffes_01.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/89/Three_giraffes_01.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 4256
     }
   ]
 };
