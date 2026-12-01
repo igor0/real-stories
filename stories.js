@@ -7117,10 +7117,21 @@ window.STORIES = [
     "chapter": "Middle Ages",
     "year": 552,
     "when": "About AD 552",
-    "kids": [],
+    "kids": [
+      "Silk is a smooth, shiny cloth. Long ago, only China knew how to make it.",
+      "It comes from caterpillars called silkworms!",
+      "Each silkworm spins a cocoon from one long, long thread.",
+      "Traders carried silk across deserts on the Silk Road.",
+      "A story says monks hid silkworm eggs in hollow walking sticks.",
+      "Then people far from China learned to make silk too."
+    ],
     "story": [
-      "For hundreds of years, merchants carried bolts of smooth, shimmering silk along the Silk Road from China to Persia and the Mediterranean, while outsiders knew very little about how silk was actually made.",
-      "According to a story told by the 6th-century historian Procopius, two monks traveled to the eastern lands and returned to Constantinople around the 550s carrying silkworm eggs tucked inside hollow bamboo canes. Whether every detail is legend or lore, silk-making took root in the Byzantine Empire, ending China's monopoly on the craft."
+      "Silk is a smooth, shining cloth, light and strong, that takes dye in beautiful colors. For thousands of years, only China knew how to make it. Chinese legends say an empress discovered it about five thousand years ago, when a cocoon fell into her cup of hot tea and began to unravel into a long, fine thread.",
+      "Silk comes from the silkworm, the caterpillar of a moth. It eats only mulberry leaves, and when it is ready to change into a moth, it spins a cocoon around itself from a single thread of silk up to a kilometer long. Silk makers boil the cocoons, find the end of the thread, and unwind it, twisting several threads together to make yarn for weaving.",
+      "China kept this a closely guarded secret. Silk was carried west along the trade routes later called the Silk Road, passed from merchant to merchant across deserts and mountains, all the way to Persia and the Roman Empire. Rich Romans paid huge sums for it. Some Romans believed silk grew on trees, like a kind of fluffy leaf.",
+      "In the 500s, the Eastern Roman Empire, called the Byzantine Empire, ruled from the great city of Constantinople. Its emperor, Justinian, was frustrated that all his silk had to be bought through Persia, his enemy, at very high prices.",
+      "According to the historian Procopius, some monks came to Justinian around the year 552. They had lived in a land far to the east where silk was made, and they had learned the secret: silk came from worms. The worms themselves couldn’t survive the long journey, but their tiny eggs could. Justinian promised them a big reward, and the monks traveled back east. They returned with silkworm eggs hidden inside hollow bamboo walking sticks, kept warm, and hatched them in Constantinople, feeding the caterpillars on mulberry leaves.",
+      "Historians aren’t sure every detail of the story is true. But from that time, silk was made in the Byzantine Empire, and later in Italy, France and other countries. The Silk Road went on carrying many other things for centuries: spices, paper, glass, horses, and ideas like new religions, inventions and stories."
     ],
     "connectsTo": [
       "fall-of-constantinople-1453"
@@ -7137,6 +7148,26 @@ window.STORIES = [
     ],
     "imageArticles": [
       "Byzantine silk"
+    ],
+    "kidPictures": [
+      [
+        "File:Silk cloth 01.jpg"
+      ],
+      [
+        "File:Bombyx mori Caterpillar 30days 02.jpg"
+      ],
+      [
+        "File:Cocoon - Bombyx mori - Kolkata 2013-06-04 8545.JPG"
+      ],
+      [
+        "File:Taklamakan-d08.jpg"
+      ],
+      [
+        "File:Hosios Loukas (nave, north-west bay) - Luke Gournikiotes.jpg"
+      ],
+      [
+        "File:Thai Silk Weaving 1 - Ban Tha Sawang.jpg"
+      ]
     ]
   },
   {
@@ -7145,10 +7176,21 @@ window.STORIES = [
     "chapter": "Middle Ages",
     "year": 622,
     "when": "622",
-    "kids": [],
+    "kids": [
+      "Long ago, Mecca was a busy desert town where camel caravans came and went.",
+      "A man named Muhammad lived there. People said he was honest and trustworthy.",
+      "He taught that there is one God, and that people should care for the poor.",
+      "Some powerful people didn’t like it, and his followers were in danger.",
+      "So they made a long journey to the city of Medina.",
+      "That journey began the Islamic calendar."
+    ],
     "story": [
-      "In early 7th-century Mecca, Muhammad began preaching devotion to one God and calling for care for the poor and vulnerable, which put him at odds with influential Meccan leaders who saw their status and trade threatened.",
-      "In AD 622, facing rising pressure and danger, Muhammad and his followers made the journey—the Hijra—north to the oasis town of Medina, where leaders had invited him to help settle local feuds. That move shaped the first Muslim community and was later chosen as Year 1 of the Islamic calendar."
+      "About 1,400 years ago, Mecca was a busy trading town in the desert of Arabia. In its center stood the Kaaba, a cube-shaped shrine that people from many tribes came to visit, and which held statues of many different gods. Caravans of camels came and went, carrying goods between Yemen and Syria.",
+      "Muhammad was born in Mecca around the year 570. His parents died when he was young, and he was raised by his grandfather and then his uncle. He became a merchant, known for being honest; people called him al-Amin, \"the trustworthy one.\" He married a successful businesswoman named Khadija.",
+      "Muslims believe that when Muhammad was about forty, while he was praying alone in a cave on a mountain outside Mecca, the angel Gabriel came to him with messages from God. Muhammad began to teach that there is only one God, and that people should pray, be honest, and care for the poor, orphans and widows. These messages were later gathered into the Quran, the holy book of Islam.",
+      "Some people in Mecca followed him. But many of the town’s powerful leaders didn’t like his teachings, which challenged their gods and the wealth that came from the pilgrims. His followers were mocked and mistreated, and some were hurt. After Khadija and his uncle died, things grew more dangerous.",
+      "Meanwhile, people from the town of Yathrib, an oasis about 350 kilometers to the north, invited Muhammad to come and help settle the feuds between their tribes. In 622, his followers slipped away in small groups. Muhammad and his friend Abu Bakr left last. Islamic tradition tells how they hid in a cave while searchers passed by, and that a spider spun a web over the entrance, so the searchers thought nobody could be inside.",
+      "The journey is called the Hijra, meaning \"migration.\" Yathrib became known as Medina, \"the city,\" and there Muhammad led a growing community. The Islamic calendar counts its years from the Hijra. Today, Islam is followed by almost two billion people around the world."
     ],
     "connectsTo": [
       "mansa-musa-pilgrimage-to-mecca-1324"
@@ -7161,6 +7203,26 @@ window.STORIES = [
     ],
     "imageArticles": [
       "Al-Masjid an-Nabawi"
+    ],
+    "kidPictures": [
+      [
+        "File:Ad Dahna desert - A journey.jpg"
+      ],
+      [
+        "File:Jabal al-Nour And cave Hira.jpg"
+      ],
+      [
+        "File:Birmingham Quran manuscript full.jpg"
+      ],
+      [
+        "File:Wadi Rum, Jordan, The Wadi Rum Visitor Center.jpg"
+      ],
+      [
+        "File:Lush Oasis of Date Palm Trees.jpg"
+      ],
+      [
+        "File:Masjid Nabawi The Prophet's Mosque, Madina.jpg"
+      ]
     ]
   },
   {
@@ -7169,10 +7231,21 @@ window.STORIES = [
     "chapter": "Middle Ages",
     "year": 1206,
     "when": "1206",
-    "kids": [],
+    "kids": [
+      "On the wide grasslands of Mongolia, people lived in round tents and rode horses.",
+      "A boy named Temüjin grew up there, in hard times.",
+      "He brought all the tribes together and became Genghis Khan.",
+      "His riders could travel very far and fast on their horses.",
+      "The Mongols built the biggest empire of its time.",
+      "Merchants could travel safely across Asia."
+    ],
     "story": [
-      "Growing up as a boy named Temüjin on the windswept Mongolian steppe in the late 1100s, he faced raids, capture, and hard survival after his father's death.",
-      "Through alliances, strategy, and fierce determination, he united rival steppe tribes and was named Genghis Khan in 1206. He organized his army by tens, hundreds, and thousands, set up fast horse-relay stations called the Yam to carry messages quickly across vast distances, and launched conquests that built the largest contiguous land empire in history."
+      "The steppe of Mongolia is a vast, windy grassland, freezing in winter and hot in summer. For thousands of years, people there lived as nomads, moving with their herds of horses, sheep and goats, and living in round felt tents called gers. Children learned to ride horses almost before they could walk.",
+      "Around 1162, a boy named Temüjin was born there. When he was about nine, his father was poisoned by enemies, and his family was abandoned by their tribe. His mother, Hoelun, kept her children alive by gathering roots and berries and catching fish. Temüjin was later captured and held prisoner with a heavy wooden collar around his neck, but he escaped.",
+      "He grew up to be a skillful, determined leader. He made friends and alliances, and won battle after battle against rival tribes. Unusually, he promoted people for their skill and loyalty, not for their family. In 1206, the tribes of the steppe gathered and named him Genghis Khan, meaning something like \"universal ruler.\" For the first time, all the Mongol tribes were united.",
+      "Genghis Khan organized his army in groups of ten, a hundred, a thousand and ten thousand. His riders could travel enormous distances, each with several spare horses, and shoot arrows from the saddle at full gallop. He set up a system of relay stations, called the Yam, where messengers could change to fresh horses and carry news hundreds of kilometers in a day.",
+      "His armies conquered northern China, Central Asia and Persia. The conquests were often brutal, and many cities that resisted were destroyed. After his death in 1227, his sons and grandsons kept expanding. The Mongol Empire became the largest connected land empire in history, stretching from Korea to Hungary.",
+      "Under Mongol rule, it became much safer to travel the long roads across Asia. Merchants, missionaries and travelers like Marco Polo crossed from Europe to China, and ideas, goods and inventions spread in both directions. Today, Genghis Khan is remembered in Mongolia as the father of the nation, and a giant silver statue of him on horseback stands on the steppe."
     ],
     "connectsTo": [
       "inca-empire-chasquis-and-atahualpa"
@@ -7189,6 +7262,26 @@ window.STORIES = [
     ],
     "imageArticles": [
       "Genghis Khan"
+    ],
+    "kidPictures": [
+      [
+        "File:Festiwal Naadam na stepie na obrzeżach Ułan Bator 34.JPG"
+      ],
+      [
+        "File:Herders. in Khustain Nuruu National Park (Mongolia) (2).jpg"
+      ],
+      [
+        "File:YuanEmperorAlbumGenghisPortrait.jpg"
+      ],
+      [
+        "File:Rider in Mongolia, 2012.jpg"
+      ],
+      [
+        "File:Mongol Empire at its extent.png"
+      ],
+      [
+        "File:Caravan Silk Road.jpg"
+      ]
     ]
   },
   {
@@ -7197,10 +7290,21 @@ window.STORIES = [
     "chapter": "Middle Ages",
     "year": 1324,
     "when": "1324",
-    "kids": [],
+    "kids": [
+      "Long ago, the kingdom of Mali in Africa was rich in gold.",
+      "Its king was named Mansa Musa.",
+      "He made a long trip across the desert, with camels carrying gold.",
+      "He gave away so much gold that it became less valuable!",
+      "He built a great mosque of mud in Timbuktu.",
+      "Timbuktu became a city of books and learning."
+    ],
     "story": [
-      "In the 1300s, the Mali Empire in West Africa grew wealthy from goldfields and caravan trade crossing the Sahara Desert, with cities like Timbuktu becoming centers of learning and commerce.",
-      "In 1324, ruler Mansa Musa set out on a famous pilgrimage to Mecca with a massive caravan of attendants, camels, and gold. Stopping in Cairo, he handed out and spent so much gold that its market value in Egypt dropped for years—and travelers' tales of his wealth drew wider attention to West Africa on maps of the world."
+      "Seven hundred years ago, the Empire of Mali stretched across much of West Africa, along the great Niger River. It was one of the richest places in the world. Its land had huge gold fields, and it controlled trade routes across the Sahara Desert, where camel caravans carried gold north and brought back salt, which was so precious that it was sometimes traded for gold.",
+      "Around 1312, a new ruler took the throne: Mansa Musa. \"Mansa\" means king or emperor. He was a devout Muslim, and in 1324 he set out on the pilgrimage to Mecca, more than 6,000 kilometers away, across the Sahara.",
+      "His journey became legendary. Writers of the time described a huge caravan with thousands of people, officials, soldiers and servants, and camels carrying great loads of gold. Historians aren’t sure of the exact numbers, but everyone agreed it was the grandest procession anyone had seen.",
+      "When Mansa Musa stopped in Cairo, in Egypt, he gave away and spent so much gold that, according to the historian al-Umari, who visited Cairo years later, the price of gold there dropped and stayed low for more than a decade. People in Cairo were still talking about him twelve years later.",
+      "On his way home, Mansa Musa brought back scholars, and an architect, who built mosques, including the great Djinguereber Mosque in Timbuktu, made of mud brick and wood. Timbuktu became a famous center of learning, with libraries holding thousands of handwritten books about astronomy, mathematics, medicine and law. Families in Timbuktu kept many of these manuscripts for centuries, and when the city was in danger in 2012, librarians smuggled hundreds of thousands of them to safety.",
+      "News of Mansa Musa spread all the way to Europe. In 1375, a mapmaker in Majorca drew the Catalan Atlas, a beautiful map of the known world. In West Africa it shows a king on a throne, wearing a golden crown and holding up a gold nugget: Mansa Musa."
     ],
     "connectsTo": [
       "ibn-battuta-thirty-year-journeys",
@@ -7215,6 +7319,26 @@ window.STORIES = [
     ],
     "imageArticles": [
       "Mansa Musa"
+    ],
+    "kidPictures": [
+      [
+        "File:GoldNuggetUSGOV.jpg"
+      ],
+      [
+        "File:Catalan Atlas BNF Sheet 6 Mansa Musa.jpg"
+      ],
+      [
+        "File:Caravan in the desert.jpg"
+      ],
+      [
+        "File:Cairo, Minaret, Egypt.jpg"
+      ],
+      [
+        "File:Timbuktu Mosque Sankore.jpg"
+      ],
+      [
+        "File:Timbuktu-manuscripts-astronomy-mathematics.jpg"
+      ]
     ]
   },
   {
@@ -7223,10 +7347,21 @@ window.STORIES = [
     "chapter": "Middle Ages",
     "year": 1429,
     "when": "1429",
-    "kids": [],
+    "kids": [
+      "Long ago, France and England fought a war that lasted a hundred years.",
+      "A farm girl named Joan said that voices told her to help France.",
+      "She went to the prince and asked to join the army.",
+      "Carrying a white banner, she led the soldiers to save the city of Orléans.",
+      "The prince was crowned King of France.",
+      "Joan became one of France’s greatest heroes."
+    ],
     "story": [
-      "By 1429, much of northern France was under English or Burgundian control during the long Hundred Years' War, and the French royal heir Charles had not yet been crowned king.",
-      "A teenage girl from Domrémy named Joan of Arc—saying divine voices called her to help lift the siege of Orléans and see Charles crowned—convinced the prince to give her a place with the army. She inspired troops at Orléans in 1429, but in 1430 she was captured in battle, handed over to her enemies, and burned at the stake in Rouen in 1431."
+      "Six hundred years ago, England and France had been fighting for almost a hundred years, a long series of wars now called the Hundred Years’ War. By 1428, English armies and their French allies, the Burgundians, held much of northern France, including Paris. The French prince, Charles, had not even been crowned king. The English were besieging the city of Orléans, and if it fell, France might be lost.",
+      "Joan was a farmer’s daughter from the village of Domrémy, in eastern France. She couldn’t read or write. When she was about thirteen, she said, she began to hear the voices of saints, telling her she must help drive out the English and see Charles crowned king.",
+      "At about sixteen, she convinced a local commander to send her to Charles. She cut her hair short and dressed in men’s clothes for the long, dangerous journey. A story says Charles disguised himself among his courtiers to test her, but she walked straight to him. After she was questioned by churchmen, Charles gave her armor, a horse, and a place with the army going to rescue Orléans.",
+      "She carried a white banner and rode at the front. The tired, discouraged French soldiers were inspired by her. In May 1429, after days of fighting, during which she was wounded by an arrow, the French broke the siege of Orléans. People called her the Maid of Orléans.",
+      "More victories followed, and in July 1429, Charles was crowned King Charles VII in the great cathedral of Reims, with Joan standing nearby holding her banner. She was seventeen.",
+      "The next year, she was captured by the Burgundians and handed over to the English. They put her on trial, and in 1431, at the age of nineteen, she was put to death. Twenty-five years later, a new trial declared her innocent, and in 1920 the Catholic Church named her a saint. The French won the war in 1453, and Joan became one of the great heroes of France."
     ],
     "connectsTo": [
       "why-english-has-two-words-cow-beef-pig-pork"
@@ -7243,6 +7378,26 @@ window.STORIES = [
     ],
     "imageArticles": [
       "Joan of Arc"
+    ],
+    "kidPictures": [
+      [
+        "File:Battle of crecy froissart.jpg"
+      ],
+      [
+        "File:Birthplace of Joan of Arc at Domremy-la-Puccelle, by Henry Ossawa Tanner.jpg"
+      ],
+      [
+        "File:Jeanne d'Arc présentée à Charles VII (cropped).jpg"
+      ],
+      [
+        "File:Lenepveu, Jeanne d'Arc au siège d'Orléans.jpg"
+      ],
+      [
+        "File:Ingres coronation charles vii.jpg"
+      ],
+      [
+        "File:Paris 75001 Place des Pyramides Jeanne d'Arc equestre by Frémiet W2.jpg"
+      ]
     ]
   },
   {
@@ -7251,10 +7406,21 @@ window.STORIES = [
     "chapter": "Middle Ages",
     "year": 1453,
     "when": "1453",
-    "kids": [],
+    "kids": [
+      "Constantinople was a great city with huge walls.",
+      "A giant chain across the harbor kept enemy ships out.",
+      "A young sultan named Mehmed came with enormous cannons.",
+      "He had his ships pulled over a hill on greased logs, into this harbor!",
+      "After seven weeks, his army got into the city.",
+      "The city became the capital of the Ottoman Empire. Today, it’s called Istanbul."
+    ],
     "story": [
-      "For a thousand years, Constantinople stood behind towering double land walls and guarded its Golden Horn inlet with a heavy iron chain, turning away many would-be conquerors.",
-      "In 1453, 21-year-old Ottoman Sultan Mehmed II laid siege with huge cannons that battered the walls—and when the harbor chain blocked his ships, he had wooden tracks laid and greased so crews could haul dozens of ships over a hill right into the Golden Horn. After intense fighting in May 1453, the city fell, bringing the Byzantine Empire to an end."
+      "Constantinople, today called Istanbul, was founded by the Roman emperor Constantine in 330, on the narrow strait where Europe meets Asia. For more than a thousand years it was the capital of the Eastern Roman, or Byzantine, Empire, one of the largest and richest cities in the world, with the magnificent church of Hagia Sophia at its heart.",
+      "It was also one of the best-defended cities on Earth. On the land side stood the Theodosian Walls: a moat, then a wall, then a taller inner wall with nearly a hundred towers. The sea protected the other sides. Its harbor, a long inlet called the Golden Horn, was closed by a giant iron chain floated across its mouth. Many armies had attacked Constantinople, and almost none had broken in.",
+      "By 1453, though, the Byzantine Empire had shrunk to little more than the city itself, surrounded by the lands of the Ottoman Turks. Their young sultan, Mehmed II, was twenty-one, and he was determined to take the city. He gathered a huge army, and he hired a Hungarian engineer named Orban to cast enormous bronze cannons, one so big it took sixty oxen to pull. The cannons pounded the ancient walls day after day, and the defenders worked every night to repair them.",
+      "Mehmed’s ships couldn’t get past the great chain into the Golden Horn. So he did something astonishing. His workers built a road of greased wooden logs over the hill behind the town of Galata, and on April 22, oxen and men hauled about seventy ships out of the water, over the hill, and down into the Golden Horn. The defenders woke up to find enemy ships inside their harbor.",
+      "After a siege of about seven weeks, on May 29, 1453, the Ottoman army broke through the walls. The last Byzantine emperor, Constantine XI, died in the fighting. Mehmed rode into the city and went to Hagia Sophia, which became a mosque.",
+      "Mehmed made Constantinople his capital, and it became the center of the Ottoman Empire for almost five hundred years. Many Greek scholars fled to Italy, bringing ancient books with them, which helped spark the Renaissance. Historians often use 1453 to mark the end of the Middle Ages."
     ],
     "connectsTo": [
       "secret-of-silk-silkworm-eggs"
@@ -7267,6 +7433,26 @@ window.STORIES = [
     ],
     "imageArticles": [
       "Fall of Constantinople"
+    ],
+    "kidPictures": [
+      [
+        "File:Theodosian Walls of Constantinople, Istanbul (24053561188).jpg"
+      ],
+      [
+        "File:Istanbul Archaeology Museums - İstanbul Arkeoloji Müzeleri - Istanbul, Turkey (10582521774).jpg"
+      ],
+      [
+        "File:Dardanelles Gun Turkish Bronze.jpg"
+      ],
+      [
+        "File:Golden horn view.jpg"
+      ],
+      [
+        "File:Benjamin-Constant-The Entry of Mahomet II into Constantinople-1876.jpg"
+      ],
+      [
+        "File:Hagia Sophia Mars 2013.jpg"
+      ]
     ]
   },
   {
@@ -7275,10 +7461,21 @@ window.STORIES = [
     "chapter": "Middle Ages",
     "year": 1519,
     "when": "1519",
-    "kids": [],
+    "kids": [
+      "A legend said: build your city where an eagle sits on a cactus.",
+      "The Aztecs built a great city in the middle of a lake.",
+      "They grew food on floating gardens, and paddled canoes on canals.",
+      "Spanish soldiers came, and were amazed by the city.",
+      "After a long war, and a terrible sickness, the city fell.",
+      "Mexico City was built on top. Today, people dig up the old temple."
+    ],
     "story": [
-      "Rising from an island in Lake Texcoco in central Mexico, the Aztec capital Tenochtitlan amazed visitors with causeways, aqueducts, bustling markets, and chinampas—productive raised garden plots built on the lakebed.",
-      "When Hernán Cortés arrived with Spanish forces in 1519, he navigated delicate diplomacy with Emperor Moctezuma II and teamed up with Indigenous rivals who resented Aztec rule. As conflict escalated, an outbreak of smallpox—a disease with no prior history in the Americas—hit Tenochtitlan hard before the city fell in 1521."
+      "In the 1300s, according to their legends, the Aztecs, or Mexica, were told by their god to build their city where they found an eagle perched on a cactus, eating a snake. They found it on a swampy island in Lake Texcoco, in the Valley of Mexico. There, around 1325, they founded Tenochtitlan. Today, that eagle on a cactus is on the flag of Mexico.",
+      "Over two hundred years, Tenochtitlan grew into one of the largest cities in the world, with perhaps 200,000 people. Long raised roads called causeways connected it to the shore, and canals ran through it like streets, full of canoes. An aqueduct brought fresh water from the hills. Farmers grew corn, beans and flowers on chinampas, floating gardens built up from mud in the shallow lake. At the center stood the Great Temple, a huge stepped pyramid with two shrines on top. The Aztecs ruled a large empire and collected tribute, goods and people, from many conquered peoples, who often resented them.",
+      "In 1519, Spanish soldiers led by Hernán Cortés landed on the coast. With them was a young Indigenous woman, Malintzin, who spoke several languages and became Cortés’s translator and adviser. Cortés made alliances with peoples who hated Aztec rule, especially the Tlaxcalans, and marched inland with thousands of warriors.",
+      "When the Spanish first saw Tenochtitlan, gleaming on the lake, one of them, Bernal Díaz, wrote that it was like an enchanted city from a storybook, and that some soldiers asked if they were dreaming. The emperor, Moctezuma II, welcomed them as guests. But the Spanish took him prisoner in his own palace.",
+      "Fighting broke out. Moctezuma died, and the Spanish were driven out of the city at night, losing many men. But a terrible new disease, smallpox, which the Spanish had brought from Europe, swept through the city and killed huge numbers of people, who had never met it before. In 1521, Cortés returned with his allies and boats, and after a long siege the city fell.",
+      "The Spanish built Mexico City on top of the ruins. For centuries, the old city lay hidden beneath it. Then in 1978, electricity workers digging in the middle of Mexico City found a giant carved stone, and archaeologists uncovered the remains of the Great Temple, which you can visit today."
     ],
     "connectsTo": [
       "smallpox-jenner-to-1977",
@@ -7297,6 +7494,26 @@ window.STORIES = [
     ],
     "imageArticles": [
       "Tenochtitlan"
+    ],
+    "kidPictures": [
+      [
+        "File:An eagle resting on a cactus holding a snake in its beak (from the Mexican coat of arms) MET DP869589.jpg"
+      ],
+      [
+        "File:Diego Rivera Mural of Mexican History Ceremonial Center at Tenochtitlan (9778803611).jpg"
+      ],
+      [
+        "File:Chinampas.jpg"
+      ],
+      [
+        "File:Spanish armor.jpg"
+      ],
+      [
+        "File:Ruinas del Templo Mayor - Centro Histórico de Ciudad de México.jpg"
+      ],
+      [
+        "File:Coyolxauhqui 4095977415 b89d64f008-2.jpg"
+      ]
     ]
   },
   {
@@ -7305,10 +7522,21 @@ window.STORIES = [
     "chapter": "Middle Ages",
     "year": 1532,
     "when": "1532",
-    "kids": [],
+    "kids": [
+      "The Incas ruled a huge empire, high in the mountains of South America.",
+      "They built long stone roads, and bridges woven from grass.",
+      "Runners raced along the roads to carry messages, like a relay race!",
+      "They kept records with knots tied in colorful strings.",
+      "Their stone walls fit together perfectly, with no glue!",
+      "High on a mountain, they built Machu Picchu."
+    ],
     "story": [
-      "High in the Andes mountains, Inca builders connected steep valleys and high plateaus with thousands of miles of roads, fitted stone walls that stood firm in earthquakes, and woven grass suspension bridges—one of which, Q'eswachaka, is still rewoven each year.",
-      "Fast relay runners called chasquis sprinted between stations to pass messages along the network. In 1532, Spanish conquistador Francisco Pizarro and a small force ambushed and captured Emperor Atahualpa at Cajamarca; Atahualpa offered a room filled with gold and silver as ransom, yet Pizarro still had him executed in 1533."
+      "Five hundred years ago, the Inca Empire stretched for about 4,000 kilometers along the Andes mountains of South America, through what is now Peru, Ecuador, Bolivia, Chile and Argentina. Its people called it Tawantinsuyu, \"the four parts together.\" Its capital was Cusco, high in the mountains.",
+      "To hold such a long, mountainous empire together, the Incas built a road network of about 40,000 kilometers, the Qhapaq Ñan. Roads were paved with stone, climbed mountains with stone staircases, and crossed deep river gorges on bridges woven from grass. One of them, the Q’eswachaka bridge, is still rebuilt every year by local villagers, using the old methods.",
+      "The Incas had no horses or wheeled carts, so messages were carried by runners called chasquis. They waited at small stations every few kilometers. When a runner arrived, he called out his message to the next runner, who sprinted off with it. In this way, a message could travel about 240 kilometers in a day, and it was said the emperor in Cusco could eat fresh fish from the ocean, carried up by relay.",
+      "The Incas had no writing as we know it. Instead, they kept records with quipus: bundles of colored strings, with knots tied in different places to record numbers, like taxes, harvests and people. Along the roads were storehouses full of food, cloth and weapons, ready for armies and for hard years.",
+      "Inca stonemasons were amazing builders. They cut huge stones to fit together so perfectly, without any mortar, that you can’t slip a knife blade between them. Their walls have survived earthquakes that knocked down later Spanish buildings. High on a mountain ridge, they built the beautiful city of Machu Picchu.",
+      "In the 1520s, smallpox brought from Europe swept through the empire ahead of the Spanish, killing the emperor and starting a war between his two sons. In 1532, a small group of Spanish soldiers led by Francisco Pizarro met the winner, Atahualpa, at the town of Cajamarca, ambushed his unarmed attendants and captured him. Atahualpa offered to fill a large room once with gold and twice with silver to be set free. His people brought it, but the Spanish killed him anyway, and went on to conquer the empire. Many Inca roads, walls and terraces are still used today, and millions of people in the Andes still speak Quechua, the language of the Incas."
     ],
     "connectsTo": [
       "genghis-khan-and-mongol-empire",
@@ -7329,6 +7557,26 @@ window.STORIES = [
     "imageArticles": [
       "Queshuachaca",
       "Inca road system"
+    ],
+    "kidPictures": [
+      [
+        "File:The Sacred Valley, Peru-2 (8445855270).jpg"
+      ],
+      [
+        "File:Puente Q'eswachaka, Quehue, Cusco, Perú.jpg"
+      ],
+      [
+        "File:A chaski, 1615.jpg"
+      ],
+      [
+        "File:Inca Quipu.jpg"
+      ],
+      [
+        "File:Calle Inca Roca - Cusco - Peru - dry stone wall.jpg"
+      ],
+      [
+        "File:Machu Picchu, Perú, 2015-07-30, DD 47.JPG"
+      ]
     ]
   },
   {
@@ -7337,10 +7585,21 @@ window.STORIES = [
     "chapter": "Wars",
     "year": 1588,
     "when": "1588",
-    "kids": [],
+    "kids": [
+      "Long ago, the King of Spain sent a giant fleet of ships to attack England.",
+      "The Spanish ships sailed in a big curved shape, like a crescent moon.",
+      "The English ships were smaller and faster.",
+      "At night, the English sent burning ships drifting toward the Spanish fleet!",
+      "The wind blew the Spanish ships away, into stormy seas.",
+      "Queen Elizabeth said: \"The wind blew, and they were scattered.\""
+    ],
     "story": [
-      "In the summer of 1588, King Philip II of Spain sent a grand fleet of roughly 130 ships—the Spanish Armada—north toward England to help carry an invading army across the Channel.",
-      "In the Channel, agile English vessels harassed the fleet and, off Calais, sent blazing fireships drifting toward the anchored ships at night, breaking their tight defensive formation. Forced to sail home the long way around stormy Scotland and Ireland, many Spanish ships were battered by gales and shipwrecked."
+      "In the 1580s, Spain was the most powerful country in Europe, ruled by King Philip II, with an empire stretching across the Americas. England, ruled by Queen Elizabeth I, was much smaller. The two countries had become enemies, divided by religion, by English help for rebels against Spain in the Netherlands, and by English sea captains like Francis Drake, who attacked Spanish treasure ships.",
+      "In 1587, Drake sailed into the Spanish harbor of Cádiz and burned dozens of ships being prepared for an invasion. He called it \"singeing the King of Spain’s beard.\" It delayed the Spanish, but only for a year.",
+      "In May 1588, the Spanish Armada set out: about 130 ships carrying around 30,000 men. Their plan was to sail up the English Channel, join a Spanish army waiting in the Netherlands, and carry it across to invade England. A famous story says Drake was playing a game of bowls in Plymouth when the Armada was sighted, and insisted on finishing his game before going to fight, but no one knows if it’s true.",
+      "The Armada sailed up the Channel in a tight crescent-shaped formation, which was hard to attack. The English ships were smaller and faster, and they kept their distance, firing their cannons, but couldn’t break it. Then the Armada anchored off the port of Calais, in France. At midnight, the English set eight old ships on fire and let the wind and tide carry them, blazing, toward the Spanish fleet. The Spanish captains cut their anchor ropes in a panic and scattered. In the battle that followed, at Gravelines, the English were able to attack the scattered ships.",
+      "The wind then blew the Armada north, away from the Spanish army. To get home, it had to sail all the way around Scotland and Ireland, into fierce autumn storms. Many ships were wrecked on the rocky coasts, and only about half of the Armada made it back to Spain.",
+      "Queen Elizabeth had a medal made that said, in Latin, \"God blew and they were scattered.\" The defeat of the Armada became one of the most famous events in English history, and showed that Spain could be beaten at sea."
     ],
     "connectsTo": [
       "sinking-and-recovery-of-the-vasa"
@@ -7353,6 +7612,26 @@ window.STORIES = [
     ],
     "imageArticles": [
       "Spanish Armada"
+    ],
+    "kidPictures": [
+      [
+        "File:Invincible Armada.jpg"
+      ],
+      [
+        "File:The track of the Armada around Britain and Ireland RMG D3301.tiff"
+      ],
+      [
+        "File:Spanish Galleon Firing its Cannon.jpg"
+      ],
+      [
+        "File:Spanish Armada fireships.jpg"
+      ],
+      [
+        "File:Ivan Aivazovsky - Ship in the Stormy Sea.jpg"
+      ],
+      [
+        "File:Armada Portrait Elizabeth I Queens House.jpg"
+      ]
     ]
   },
   {
@@ -7361,10 +7640,21 @@ window.STORIES = [
     "chapter": "Wars",
     "year": 1812,
     "when": "1812",
-    "kids": [],
+    "kids": [
+      "Long ago, an emperor of France named Napoleon ruled much of Europe.",
+      "He marched a huge army into Russia.",
+      "The Russians kept moving back, deeper into their big country.",
+      "Napoleon reached Moscow, but it was empty, and much of it burned.",
+      "Then winter came. It was freezing cold, and they had no food.",
+      "Only a few of his soldiers made it home."
+    ],
     "story": [
-      "By 1812, Napoleon's armies dominated much of continental Europe, and he gathered a massive force—over half a million men across the campaign—to invade Russia and force Tsar Alexander I to comply with his trade blockade.",
-      "Instead of fighting a single knockout battle near the border, Russian commanders retreated deep into the country, straining Napoleon's supply lines. When Napoleon entered Moscow in September, much of the city burned and no peace came—turning the autumn and winter retreat back west into a grueling disaster."
+      "By 1812, Napoleon Bonaparte, the Emperor of France, controlled most of Europe. He had won so many battles that people thought he couldn’t be beaten. But the Russian emperor, Tsar Alexander I, refused to stop trading with Britain, Napoleon’s great enemy. So Napoleon decided to invade Russia.",
+      "In June 1812, he crossed the Neman River with the biggest army Europe had ever seen, the Grande Armée, more than 400,000 men from France and many other countries, with horses, cannons and thousands of wagons. He expected a short war, and to win it with one big battle in a few weeks.",
+      "Instead, the Russian armies retreated, deeper and deeper into their huge country. As they went, they and the local people burned crops and villages, so Napoleon’s army couldn’t find food. It was a scorching summer, and many of Napoleon’s soldiers fell sick or ran out of supplies long before they met the enemy.",
+      "In September, the two armies finally fought a terrible battle at Borodino, near Moscow. Neither side truly won, but the Russian army retreated again, and Napoleon marched into Moscow. He expected the Tsar to ask for peace. Instead, the city was almost empty, and fires broke out and burned much of it. The Tsar never answered Napoleon’s messages.",
+      "Napoleon waited in Moscow for five weeks. Then, in October, with winter coming and no food, he gave the order to march home. It was a disaster. The Russian winter came early and was bitterly cold. Russian soldiers and Cossack horsemen attacked the long columns. Horses died, wagons and cannons were left behind, and soldiers struggled through the snow without warm clothes or food. In late November, crossing the icy Berezina River on bridges built by brave engineers standing in the freezing water, the army lost many more men.",
+      "Of the huge army that marched into Russia, only a small part came back. It was the beginning of the end for Napoleon. Two years later, the countries of Europe joined together and defeated him. The Russian composer Tchaikovsky later wrote the 1812 Overture, a piece of music with real cannon blasts, to celebrate the victory."
     ],
     "connectsTo": [
       "french-revolution-1789-to-napoleon",
@@ -7378,6 +7668,26 @@ window.STORIES = [
     ],
     "imageArticles": [
       "French invasion of Russia"
+    ],
+    "kidPictures": [
+      [
+        "File:David - Napoleon crossing the Alps - Malmaison1.jpg"
+      ],
+      [
+        "File:Crossing the Neman in Russia 1812 by Clark.jpg"
+      ],
+      [
+        "File:Forest road Slavne 2017 BW G9.jpg"
+      ],
+      [
+        "File:Napoleon in burning Moscow - Adam Albrecht (1841) 2.jpg"
+      ],
+      [
+        "File:Alfred Wierusz-Kowalski 1849-1916 Zima – Odwrót Napoleona spod Moskwy.jpg"
+      ],
+      [
+        "File:Russia. Moscow Region. Winter pine wood, lake Kratovskoe area.JPG"
+      ]
     ]
   },
   {
@@ -7386,10 +7696,21 @@ window.STORIES = [
     "chapter": "Wars",
     "year": 1914,
     "when": "1914",
-    "kids": [],
+    "kids": [
+      "In 1914, the big countries of Europe were rivals, with big armies.",
+      "A prince from Austria visited the city of Sarajevo.",
+      "His driver took a wrong turn, and stopped in the wrong place.",
+      "A young man there attacked him, and the prince died.",
+      "Then country after country joined in a war, like falling dominoes.",
+      "It became one of the biggest wars ever: the First World War."
+    ],
     "story": [
-      "In June 1914, Europe already had tense rivalries and interlocking military alliances, yet peace still held—until a single day in Sarajevo.",
-      "On June 28, 1914, Archduke Franz Ferdinand, heir to the Austro-Hungarian throne, survived a grenade attack in the city, but later that morning his driver took a wrong turn and stopped near a café where conspirator Gavrilo Princip happened to be—and Princip shot him. Within weeks, blame, ultimatums, and chain-reaction mobilizations drew major European powers into the First World War."
+      "In 1914, Europe was crowded with rival empires: Germany, Austria-Hungary, Russia, France and Britain. They were building bigger and bigger armies and navies, and they had made promises, called alliances, to defend each other. Some people said Europe was like a room full of gunpowder, waiting for a spark.",
+      "Austria-Hungary was a big empire made of many different peoples. Some of them, like many Serbs living in Bosnia, wanted to be free of it. A small secret group of young Bosnian Serbs planned to kill the heir to Austria-Hungary’s throne, Archduke Franz Ferdinand, when he visited the city of Sarajevo, the capital of Bosnia.",
+      "On June 28, 1914, the Archduke and his wife, Sophie, rode through Sarajevo in an open car. One of the plotters threw a bomb, but it bounced off the car and exploded behind it, hurting people in the car behind. The Archduke went on to the town hall, where he angrily complained about the welcome.",
+      "Afterward, he decided to visit the injured people in hospital. But nobody told his driver about the change of plan. The driver turned into the wrong street, was told to stop and back up, and the car stalled, right in front of a café where another of the plotters, a nineteen-year-old named Gavrilo Princip, happened to be standing. He stepped forward and fired his pistol. The Archduke and Sophie were both killed.",
+      "Austria-Hungary blamed Serbia, and in July declared war on it. Then the alliances pulled in country after country, like dominoes falling. Russia came to defend Serbia; Germany came to support Austria-Hungary and declared war on Russia and France; when German armies marched through Belgium, Britain joined in. Within about five weeks, most of Europe was at war.",
+      "Many people thought it would be over by Christmas. Instead, it lasted more than four years and spread around the world. It was called the Great War, and later the First World War. Millions of soldiers and civilians died, and empires collapsed. Historians still debate why it happened; the wrong turn in Sarajevo was the spark, but the gunpowder had been piling up for years."
     ],
     "connectsTo": [
       "christmas-truce-1914",
@@ -7407,6 +7728,26 @@ window.STORIES = [
     ],
     "imageArticles": [
       "Latin Bridge"
+    ],
+    "kidPictures": [
+      [
+        "File:Triplice Aliança e Entente.png"
+      ],
+      [
+        "File:Latin Bridge 2023.jpg"
+      ],
+      [
+        "File:Franz Ferdinand Gräf + Stift Car.jpg"
+      ],
+      [
+        "File:Sarajevo - Latinska ćuprija (49094942983).jpg"
+      ],
+      [
+        "File:Dominoes falling.jpg"
+      ],
+      [
+        "File:Camomille sauvage (Matricaria chamomilla), coquelicots (Papaver rhoeas) au bord d'un champ d'orge (Hordeum vulgare).jpg"
+      ]
     ]
   },
   {
@@ -7415,10 +7756,21 @@ window.STORIES = [
     "chapter": "Wars",
     "year": 1914,
     "when": "1914",
-    "kids": [],
+    "kids": [
+      "During a war, soldiers lived in muddy ditches called trenches.",
+      "On Christmas Eve, they heard the other side singing carols.",
+      "In the morning, soldiers climbed out and shook hands.",
+      "They swapped chocolate, cake, and buttons.",
+      "Some even kicked a ball around together!",
+      "For one day, there was peace."
+    ],
     "story": [
-      "By December 1914, the first months of World War I had bogged down into cold, muddy trenches facing each other across 'no-man's-land' on the Western Front.",
-      "As Christmas approached, quiet along parts of the line turned into an informal truce: soldiers called across the trenches, sang songs, traded chocolate, cigarettes, or buttons, and stepped out into no-man's-land to bury the dead and even kick a ball around. High commands on both sides soon cracked down to keep the war going, making the truce a brief human pause."
+      "By December 1914, the First World War had been going on for five months. In Belgium and France, the armies had dug long lines of trenches facing each other, sometimes less than a hundred meters apart, from the sea to Switzerland. Between them was \"no man’s land,\" a strip of mud, barbed wire and shell holes. The soldiers lived in cold, wet, muddy trenches, and it was dangerous even to raise your head.",
+      "On Christmas Eve, along parts of the front, something unexpected happened. British soldiers saw small Christmas trees with candles appearing along the tops of the German trenches. They heard German soldiers singing Christmas carols, like \"Stille Nacht,\" \"Silent Night.\" The British sang carols back. Soldiers called out greetings across no man’s land.",
+      "On Christmas morning, in some places, soldiers climbed out of their trenches, at first carefully, without weapons, and walked out to meet each other. They shook hands and wished each other a happy Christmas. They swapped small presents: chocolate, cake, buttons from their uniforms, cigarettes and tobacco, and showed each other photographs of their families. Soldiers from both sides helped bury their fallen comrades, and some held religious services together.",
+      "Several soldiers wrote in letters home that they had played football with the enemy in no man’s land, kicking around a ball, or even a tin can, on the frozen ground. Historians think there were probably a few informal kickabouts, but not real organized matches.",
+      "The truce was not everywhere, and in some places the fighting went on. Where it happened, it lasted a day, and in a few places, several days. Then the officers ordered the soldiers back to the war. Generals on both sides were unhappy about it and made sure it didn’t happen again on such a scale in later years.",
+      "The Christmas Truce is remembered as a moment when ordinary people, on opposite sides of a terrible war, saw each other as human beings. Today there are memorials to it, including one in Belgium with a football on top."
     ],
     "connectsTo": [
       "how-first-world-war-began-1914"
@@ -7431,6 +7783,26 @@ window.STORIES = [
     ],
     "imageArticles": [
       "Christmas truce"
+    ],
+    "kidPictures": [
+      [
+        "File:Yorkshire Trench & Dug-Out J5.jpg"
+      ],
+      [
+        "File:Candle on Christmas tree 7.jpg"
+      ],
+      [
+        "File:1914-es karácsonyi fegyverszünet.jpg"
+      ],
+      [
+        "File:Princess Mary Christmas 1914 Gift Box (2952822474).jpg"
+      ],
+      [
+        "File:Football match between Gais and AIK, 1934-352106037606.jpg"
+      ],
+      [
+        "File:Christmas Truce 1914 Memorial.jpg"
+      ]
     ]
   },
   {
@@ -7439,10 +7811,21 @@ window.STORIES = [
     "chapter": "Wars",
     "year": 1940,
     "when": "1940",
-    "kids": [],
+    "kids": [
+      "In a war, many soldiers were trapped on a beach in France.",
+      "Big ships couldn’t get close to the shallow beach.",
+      "So hundreds of little boats came to help.",
+      "Fishing boats, ferries, and sailboats crossed the sea.",
+      "They carried the soldiers home to England, again and again.",
+      "Some of the little ships still sail today!"
+    ],
     "story": [
-      "In May 1940, fast German armored thrusts cut through northern France and pushed hundreds of thousands of British, French, and Belgian soldiers back toward the English Channel port of Dunkirk.",
-      "While rear-guard units held a tight defensive perimeter around the town and harbor, the Royal Navy organized Operation Dynamo—aided by hundreds of smaller 'little ships' including ferries, fishing boats, and private craft able to reach shallow beaches and piers. Over nine days, more than 338,000 troops were pulled off the coast, preserving a vital fighting force."
+      "In May 1940, early in the Second World War, German armies swept through Belgium and France with astonishing speed, using tanks and planes together. They cut off hundreds of thousands of British, French and Belgian soldiers, pushing them back toward the coast of northern France, to the port of Dunkirk and its long sandy beaches.",
+      "The soldiers were trapped with their backs to the sea. Britain’s leaders feared they might rescue only a small part of the army. The Royal Navy began a rescue plan, called Operation Dynamo, organized by Admiral Bertram Ramsay from tunnels deep in the white cliffs of Dover.",
+      "There was a problem: the beaches were long and shallow, so big navy ships couldn’t get close to shore. Soldiers waded out into the water up to their shoulders to reach small boats, or waited in long lines on a narrow wooden and concrete pier, called the Mole, where bigger ships could tie up.",
+      "So the call went out for small boats. Hundreds of them came from England, crossing the Channel: fishing boats, ferries, pleasure cruisers, lifeboats, yachts, even old paddle steamers, many crewed by their own owners, fishermen and volunteers. They became known as the \"little ships.\" They ferried soldiers from the beaches out to the bigger ships, or carried them all the way back to England themselves. Planes flew overhead, and it was very dangerous.",
+      "For nine days, from May 26 to June 4, the boats went back and forth. The navy had hoped to rescue about 45,000 men. Instead, more than 338,000 soldiers were brought safely to England, including many French soldiers. French troops fighting to hold back the Germans around the town made the rescue possible, and many of them were captured.",
+      "The British Prime Minister, Winston Churchill, reminded people that \"wars are not won by evacuations.\" But the rescue gave Britain an army to keep fighting with, and people spoke of the \"Dunkirk spirit,\" of ordinary people pulling together in a crisis. Some of the little ships still sail today, and every few years they cross the Channel together to Dunkirk to remember."
     ],
     "connectsTo": [
       "d-day-weather-forecast-and-inflatable-army-1944",
@@ -7456,6 +7839,26 @@ window.STORIES = [
     ],
     "imageArticles": [
       "Dunkirk evacuation"
+    ],
+    "kidPictures": [
+      [
+        "File:Beach and casino, Malo-les Bains, France-LCCN2001698438.jpg"
+      ],
+      [
+        "File:East Mole Dunkirk.jpg"
+      ],
+      [
+        "File:Mimosa - Dunkirk Little Ships - Ramsgate May 2025 (116).jpg"
+      ],
+      [
+        "File:Paddle Steamer Medway Queen, Gillingham - geograph.org.uk - 7773386.jpg"
+      ],
+      [
+        "File:Dover White Cliffs 1.jpg"
+      ],
+      [
+        "File:SB Pudge 5006.jpg"
+      ]
     ]
   },
   {
@@ -7464,10 +7867,21 @@ window.STORIES = [
     "chapter": "Wars",
     "year": 1942,
     "when": "1942",
-    "kids": [],
+    "kids": [
+      "In a big war, soldiers sent secret messages by radio.",
+      "The enemy was always listening, and trying to break the code.",
+      "Navajo soldiers made a code from their own language.",
+      "A submarine was an \"iron fish.\" A tank was a \"turtle\"!",
+      "Nobody could ever break their code.",
+      "Today, the code talkers are honored as heroes."
+    ],
     "story": [
-      "In fast-moving Pacific island battles during World War II, military commanders needed a way to send radio orders quickly without enemy listeners cracking the cipher.",
-      "The U.S. Marine Corps recruited Navajo speakers who built a code around their tonal, complex language—using everyday words or clever metaphors for military terms like planes, ships, and commands—translating messages in seconds without slow machines. Afterward, many code talkers returned home to a country where federal boarding schools had once tried to stamp out their native language."
+      "During the Second World War, American forces fought Japan across the islands of the Pacific Ocean. Soldiers needed to send orders by radio quickly. But the enemy was listening, and codes could take a long time to put into code and out again, and could sometimes be broken.",
+      "A man named Philip Johnston, who had grown up on the Navajo reservation as the son of a missionary and spoke Navajo, had an idea. The Navajo language, spoken by the Diné people of the American Southwest, was very complicated, had no written alphabet at the time, and was spoken by very few people outside the Navajo Nation. Almost no one in Japan would have heard it.",
+      "In 1942, the U.S. Marine Corps recruited the first twenty-nine young Navajo men. Together they invented a code based on their language. Navajo had no words for many military things, so they used words from nature. A fighter plane was a \"hummingbird\"; a bomber was a \"buzzard\"; a submarine was an \"iron fish\"; a tank was a \"turtle\". For spelling out names, each English letter had several Navajo words: A could be \"wol-la-chee,\" ant, or \"be-la-sana,\" apple. The code talkers had to memorize everything. Nothing was written down on the battlefield.",
+      "It was fast and accurate. The code talkers could send a message in under a minute that took machines much longer. Eventually, about four hundred Navajo served as code talkers. They fought in many of the hardest battles in the Pacific. At the Battle of Iwo Jima in 1945, six code talkers sent more than eight hundred messages without a single error. A Marine officer said that without the Navajos, the Marines would never have taken Iwo Jima.",
+      "The enemy never broke the code. Yet when the code talkers came home, they were sworn to keep it secret, in case it was needed again. For more than twenty years they couldn’t tell even their families what they had done. And when they were children, many of them had been punished at boarding schools for speaking Navajo, the very language that later helped their country.",
+      "The code was finally made public in 1968. In 2001, the original twenty-nine code talkers were awarded the Congressional Gold Medal, one of America’s highest honors. Today, August 14 is National Navajo Code Talkers Day."
     ],
     "connectsTo": [
       "turing-and-enigma-code",
@@ -7481,6 +7895,26 @@ window.STORIES = [
     ],
     "imageArticles": [
       "Code talker"
+    ],
+    "kidPictures": [
+      [
+        "File:SCR-300 battery-powered FM voice receiver transmitter, Motorola, 1940 - National Electronics Museum - DSC00176.JPG"
+      ],
+      [
+        "File:SCR-300 and PRC-6 compared.jpg"
+      ],
+      [
+        "File:Monument Valley 2.jpg"
+      ],
+      [
+        "File:Tortoise portrait.JPG"
+      ],
+      [
+        "File:Navajo Code Talkers Statue.jpg"
+      ],
+      [
+        "File:2000 Navajo Code Talkers Congressional Gold Medal.jpg"
+      ]
     ]
   },
   {
@@ -7489,10 +7923,21 @@ window.STORIES = [
     "chapter": "Wars",
     "year": 1943,
     "when": "1943",
-    "kids": [],
+    "kids": [
+      "In a war long ago, Jewish families in Denmark were in danger.",
+      "A secret warning came: hide, quickly!",
+      "Neighbors hid them in their homes, churches, and hospitals.",
+      "At night, fishermen took them across the sea to Sweden.",
+      "Sweden welcomed them, and they were safe.",
+      "Almost all of them were saved by their neighbors."
+    ],
     "story": [
-      "For much of the German occupation of Denmark during World War II, Danish institutions and citizens pushed back against harsh anti-Jewish measures until German officials planned a mass roundup in early October 1943.",
-      "A German diplomat tipped off Danish contacts, and the warning spread fast—leading neighbors, doctors, church leaders, and resistance helpers to hide families and arrange boat crossings across the narrow sound to Sweden. Thanks to that collective effort, around seven thousand Danish Jews escaped to safety in Sweden."
+      "In April 1940, during the Second World War, Germany invaded Denmark. Nazi Germany persecuted Jewish people across Europe. But for a while, Denmark was treated differently. Its king and government stayed in place, and the Danish leaders refused to pass laws against Denmark’s Jews, about 7,800 people. They said Danish Jews were Danish citizens like everyone else.",
+      "By 1943, many Danes were resisting the occupation, and the Germans took direct control. They secretly planned to arrest all the Jews in Denmark on the night of October 1–2, 1943, which was the Jewish New Year, when families would be at home together.",
+      "But a German official, a diplomat named Georg Ferdinand Duckwitz, couldn’t accept it. He secretly told Danish politicians about the plan. They passed the warning to the leaders of the Jewish community, and on the morning of September 29, the rabbi of Copenhagen’s synagogue, Marcus Melchior, told the people at the morning service: go home, warn everyone you know, and hide.",
+      "Then, all over Denmark, ordinary people helped. Neighbors, friends, and strangers hid Jewish families in their homes, in churches, in hospitals and in summer cottages. Doctors checked Jewish people into hospitals under false names. Taxi drivers, students and fishermen helped them get to the coast. Many Danes who helped could have been arrested themselves.",
+      "Just across the narrow strait called the Øresund lay Sweden, which wasn’t in the war, and which announced it would welcome them. Over about three weeks, fishermen and other boat owners carried people across at night, hidden under nets, in holds or behind piles of fish, in boats of every size. Some crossings took less than an hour. When the Germans came to make their arrests, they found very few people at home.",
+      "More than 7,000 people escaped to safety in Sweden. When the war ended, most came home, and many found that their neighbors had looked after their homes, pets and belongings while they were away. The rescue of Denmark’s Jews is remembered as one of the bravest examples of a whole people choosing to protect their neighbors."
     ],
     "connectsTo": [
       "evacuation-of-dunkirk-1940"
@@ -7505,6 +7950,26 @@ window.STORIES = [
     ],
     "imageArticles": [
       "Rescue of the Danish Jews"
+    ],
+    "kidPictures": [
+      [
+        "File:2018 - Nyhavn on sunset.jpg"
+      ],
+      [
+        "File:THE GREAT SYNAGOGUE,COPENHAGEN, DENMARK.jpg"
+      ],
+      [
+        "File:Holbøl (Aabenraa), the village church and the bell tower.jpg"
+      ],
+      [
+        "File:Night Fishing Boat Departing - Tanzania.jpg"
+      ],
+      [
+        "File:Helsingborg, Inre hamnen.jpg"
+      ],
+      [
+        "File:Danish Rescue Boat (USHMM).jpg"
+      ]
     ]
   },
   {
@@ -7513,10 +7978,21 @@ window.STORIES = [
     "chapter": "Wars",
     "year": 1944,
     "when": "1944",
-    "kids": [],
+    "kids": [
+      "In a big war, an army planned to cross the sea to France.",
+      "They needed to keep it a secret: where would they land?",
+      "So they made a fake army, with blow-up rubber tanks!",
+      "A weather scientist warned: a big storm is coming!",
+      "He found a short break in the storm, just right for crossing.",
+      "They landed in France, and the fake army fooled the enemy."
+    ],
     "story": [
-      "Launching an amphibious invasion across the English Channel onto the beaches of Normandy in June 1944 depended heavily on the weather—rough surf could swamp landing craft, and low clouds could scatter paratroopers.",
-      "When storms spoiled an initial June 5 target, chief weather forecaster Group Captain James Stagg and his team spotted a brief break of calmer weather for June 6, leading General Eisenhower to give the go-ahead. At the same time, Allied deception units used inflatable tanks, fake camps, and phony radio chatter to keep German forces guessing about where the real blow would fall."
+      "In 1944, during the Second World War, the Allies, including Britain, the United States and Canada, planned to cross the English Channel and land a huge army on the beaches of Normandy, in France, to begin freeing Europe from Nazi Germany. It would be the biggest seaborne invasion in history, with thousands of ships and more than 150,000 soldiers on the first day.",
+      "Everything depended on surprise. The Germans knew an invasion was coming, but not where. The shortest crossing was to Calais, and the Allies wanted the Germans to believe they would land there. So they invented an entire fake army, called the First U.S. Army Group, in southeast England, right across from Calais. It had a real, famous general, George Patton, in charge, but it was mostly made of fake radio messages, fake camps, and inflatable rubber tanks, trucks and planes that looked real from the air.",
+      "Artists and designers in a special unit, nicknamed the Ghost Army, helped with tricks like these. Some of the decoy tanks were so light that a few soldiers could pick one up, and a story is told of two strangers who were surprised to see soldiers lifting a tank. Double agents, spies whom the Germans thought were working for them, sent false reports too.",
+      "The landing also needed the right weather: a calm sea for the boats, a bright moon for the paratroopers, and a low tide at dawn. Only a few days in early June would do. The invasion was set for June 5. But a Scottish weather scientist, Group Captain James Stagg, and his team predicted a storm, and the commander, General Dwight Eisenhower, postponed it. The storm came, just as Stagg had said.",
+      "Then Stagg brought surprising news: a short gap in the bad weather was coming on June 6. The German weather forecasters, who had fewer weather reports from the Atlantic, thought the storm would last for days; some German commanders even went away. Eisenhower thought hard, and said, \"OK, let’s go.\"",
+      "On June 6, 1944, D-Day, the Allies landed on five beaches in Normandy. The fighting was very hard, and many soldiers lost their lives. But the landings succeeded, partly because the Germans, still fooled by the fake army, kept many troops waiting near Calais for weeks. Less than a year later, the war in Europe was over."
     ],
     "connectsTo": [
       "turing-and-enigma-code",
@@ -7539,6 +8015,26 @@ window.STORIES = [
     "imageArticles": [
       "Ghost Army",
       "Operation Fortitude"
+    ],
+    "kidPictures": [
+      [
+        "File:EnglishChannel.jpg"
+      ],
+      [
+        "File:Southwick house D day map room 2019-9-11.jpg"
+      ],
+      [
+        "File:Ghost Army dummy tank, International Spy Museum.jpg"
+      ],
+      [
+        "File:Storm clouds above the sea 2.jpg"
+      ],
+      [
+        "File:Normandy 2013 (9211976763).jpg"
+      ],
+      [
+        "File:Plan d'eau (Colleville-sur-Mer).jpg"
+      ]
     ]
   },
   {
@@ -7547,10 +8043,21 @@ window.STORIES = [
     "chapter": "Wars",
     "year": 1948,
     "when": "1948",
-    "kids": [],
+    "kids": [
+      "After a big war, the city of Berlin was cut off. No trucks or trains could get in.",
+      "How would two million people get food?",
+      "Airplanes flew in, day and night, carrying food and coal!",
+      "A plane landed about every minute!",
+      "One pilot dropped candy to children on tiny parachutes.",
+      "After almost a year, the city was open again!"
+    ],
     "story": [
-      "In June 1948, with tensions rising between the Soviet Union and Western Allies after World War II, Soviet authorities cut off road, rail, and canal routes into West Berlin—leaving over two million residents and Allied garrisons cut off from overland supplies.",
-      "Western leaders answered with a massive airlift: hundreds of transport planes flew in day and night carrying flour, coal, medicine, and everyday goods, landing at tight intervals even in winter fog. After nearly a year and hundreds of thousands of flights, the blockade ended in May 1949."
+      "After the Second World War ended in 1945, defeated Germany was divided into four zones, run by the United States, Britain, France and the Soviet Union. The capital, Berlin, was deep inside the Soviet zone, but it was also divided in four. West Berlin, run by the three Western countries, was like an island, surrounded by Soviet-controlled land.",
+      "The former allies soon fell out. In June 1948, the Soviet Union blocked every road, railway and canal into West Berlin. More than two million people lived there, and the city needed food and coal brought in every day. The Soviets hoped the Western countries would give up West Berlin.",
+      "But there were three air corridors, routes through the sky that had been agreed in writing. So the Western allies decided to do something nobody thought possible: to supply an entire city by air.",
+      "Planes flew in day and night, in every kind of weather, carrying flour, milk powder, dried potatoes, medicine and, most of all, coal for heating and electricity. At the busiest times, a plane landed in West Berlin about every minute. Berliners worked to unload them, and they built a whole new airport, Tegel, in about three months, partly by hand. On one day in April 1949, nearly 1,400 flights brought in about 13,000 tons of supplies.",
+      "An American pilot, Gail Halvorsen, saw children watching the planes from behind the fence at Tempelhof airport. He gave them some chewing gum, and promised to drop sweets the next day, wiggling his plane’s wings so they would know it was him. He tied candy to little parachutes made from handkerchiefs. Other pilots joined in, and people sent sweets and handkerchiefs from all over America. Children called the planes \"Rosinenbomber,\" raisin bombers, and Halvorsen became known as the Candy Bomber.",
+      "In May 1949, after almost a year, the Soviet Union lifted the blockade. The airlift had carried more than two million tons of supplies in about 278,000 flights. Former enemies had become friends, and the people of West Berlin had made it through."
     ],
     "connectsTo": [
       "fall-of-the-berlin-wall-1989",
@@ -7564,6 +8071,26 @@ window.STORIES = [
     ],
     "imageArticles": [
       "Berlin Blockade"
+    ],
+    "kidPictures": [
+      [
+        "File:Brandenburger Tor nachts.jpg"
+      ],
+      [
+        "File:Bild-LuftkorridoreBerlin1989.jpg"
+      ],
+      [
+        "File:Douglas C-54E Skymaster during Berlin Airlift c1948.jpg"
+      ],
+      [
+        "File:C-54 landing at Tempelhof.jpg"
+      ],
+      [
+        "File:C-54 dropping candy during Berlin Airlift c1949.jpg"
+      ],
+      [
+        "File:Berlin Airlift Memorial - geograph.org.uk - 847867.jpg"
+      ]
     ]
   },
   {
@@ -7572,13 +8099,21 @@ window.STORIES = [
     "chapter": "Wars",
     "year": 1962,
     "when": "1962",
-    "kids": [],
+    "kids": [
+      "Long ago, two big countries were rivals, and had very dangerous weapons.",
+      "In 1962, a spy plane spotted missiles on the island of Cuba.",
+      "Navy ships surrounded Cuba. Everyone was scared.",
+      "Deep under the sea, a submarine was in trouble.",
+      "One officer, Vasili Arkhipov, said \"No,\" and the submarine came up to the surface.",
+      "The leaders talked, and the danger passed."
+    ],
     "story": [
-      "For thirteen days in October 1962, the United States and the Soviet Union stood closer to nuclear war than at any other time in history. American spy planes had photographed Soviet nuclear missile sites being built on the island of Cuba, just ninety miles from Florida, and President John F. Kennedy ordered a naval blockade around the island.",
-      "One of the closest calls happened underwater, hidden from the news cameras. Four Soviet submarines had slipped toward Cuba, including submarine B-59, which carried a torpedo tipped with a nuclear warhead.",
-      "On October 27, U.S. Navy ships spotted B-59 and began dropping small practice depth charges—loud underwater explosions meant to signal the submarine to come to the surface.",
-      "Deep below, the Soviet crew had been cut off from radio news from Moscow for days. Inside the submarine, the air conditioning had failed, temperatures climbed past 110 degrees, and the crew barely had enough air to breathe. The captain feared World War III had already started above them and wanted to launch the nuclear torpedo.",
-      "Usually, launching required agreement from the captain and the political officer. Because Vasili Arkhipov was the flotilla's chief of staff riding aboard B-59, all three men had to agree. Two said yes; Arkhipov said no, keeping calm and persuading the captain to surface and await orders from Moscow instead. That single refusal prevented a nuclear explosion that could have triggered all-out war."
+      "After the Second World War, the United States and the Soviet Union became rivals in what was called the Cold War. Both built nuclear weapons, so powerful that a war between them could destroy whole countries. In October 1962, American spy planes took photographs showing that the Soviet Union was secretly building bases for nuclear missiles in Cuba, an island just 150 kilometers from Florida.",
+      "President John F. Kennedy announced that the U.S. Navy would form a ring of ships around Cuba, a \"quarantine,\" to stop more missiles from arriving. For thirteen days, the world held its breath. People everywhere were afraid that a nuclear war might start.",
+      "One of the closest calls happened underwater, out of sight. Four Soviet submarines had been sent toward Cuba. One of them, B-59, carried a torpedo with a nuclear warhead. Deep underwater, the crew couldn’t hear the news from Moscow. Their air conditioning had broken; it was over 45 degrees Celsius inside, the air was stale, and the sailors were exhausted.",
+      "On October 27, American ships found B-59 and began dropping small practice depth charges, loud underwater bangs meant to tell the submarine to come up to the surface. But the Soviet crew didn’t know that. To them, it sounded like an attack. The captain, Valentin Savitsky, thought the war might already have started, and he wanted to fire the nuclear torpedo.",
+      "Usually, firing it needed the agreement of the captain and the political officer. But on board was also Vasili Arkhipov, the commander of the whole group of submarines. He was second in command on B-59, but he had to agree too. The captain and the political officer said yes. Arkhipov said no. He calmed the captain down and persuaded him to bring the submarine to the surface and wait for orders from Moscow.",
+      "The next day, the Soviet leader, Nikita Khrushchev, agreed to remove the missiles from Cuba, and in secret, the United States agreed to remove some of its own missiles from Turkey. The crisis was over. Afterwards, the two countries set up a direct telephone line, the \"hotline,\" so their leaders could talk quickly in an emergency. Arkhipov’s calm \"no\" was kept secret for decades. Today, he is remembered as a man who may have helped save the world."
     ],
     "connectsTo": [
       "splitting-the-atom-meitner-frisch-1938",
@@ -7600,6 +8135,26 @@ window.STORIES = [
     ],
     "imageArticles": [
       "Cuban Missile Crisis"
+    ],
+    "kidPictures": [
+      [
+        "File:Cold War Map (1974).png"
+      ],
+      [
+        "File:5th Reconnaissance Squadron - U-2 Osan.jpg"
+      ],
+      [
+        "File:A US Navy destroyer anchored at Monaco c1960.jpg"
+      ],
+      [
+        "File:A port bow view of a Soviet-built Cuban Foxtrot class patrol submarine underway.jpg"
+      ],
+      [
+        "File:Soviet b-59 submarine.jpg"
+      ],
+      [
+        "File:Jimmy Carter Library and Museum 99.JPG"
+      ]
     ]
   },
   {
@@ -7608,10 +8163,21 @@ window.STORIES = [
     "chapter": "Freedom and Fairness",
     "year": -450,
     "when": "400s BC",
-    "kids": [],
+    "kids": [
+      "Long ago in Athens, the people decided things together.",
+      "They met on a hill to talk and vote.",
+      "Anyone could stand up and say what he thought.",
+      "To stop anyone from becoming too powerful, they voted with bits of broken pottery!",
+      "Whoever got the most votes had to leave the city for ten years.",
+      "We call it democracy: power of the people."
+    ],
     "story": [
-      "In 5th-century BC Athens, citizens didn't just pick representatives once every few years—eligible citizens met in open assemblies on the Pnyx hill to speak, debate, and vote directly on decrees and policies.",
-      "To keep any single leader from turning into a tyrant, Athenians used a practice called ostracism: if a vote was called, citizens scratched a name onto a piece of broken pottery—an ostrakon—and the person with the most votes against them had to leave Athens for ten years without losing property or honor."
+      "About 2,500 years ago, the Greek city of Athens tried something new. Instead of being ruled by a king or a few rich families, the citizens would make the decisions themselves. They called it \"demokratia,\" from \"demos,\" the people, and \"kratos,\" power: power of the people. That’s where our word democracy comes from.",
+      "Around forty times a year, the citizens met in the open air on a hill called the Pnyx, sitting on the rocky slope. Thousands came. Anyone could stand on the speaker’s platform and give his opinion, and then they voted, usually by raising their hands, on laws, taxes, and whether to go to war. Many public jobs were filled not by election but by lottery, using a clever stone machine called a kleroterion, so that ordinary citizens took turns running the city.",
+      "Juries in Athens were huge, often 500 citizens or more, so that no one could bribe them all. They voted using small bronze discs, and a water clock timed the speeches, so everyone got a fair turn.",
+      "The Athenians were afraid that one powerful man might take over and become a tyrant. So they had an unusual custom called ostracism. Once a year, they could vote on whether to hold one. If they did, each citizen scratched the name of a man he thought was becoming too powerful onto a broken piece of pottery, called an ostrakon. If enough votes were cast, the man with the most had to leave Athens for ten years. He wasn’t punished otherwise, and he could keep his property. Archaeologists have found thousands of these pottery pieces with names scratched on them, some written in the same handwriting, as if someone had prepared them in advance.",
+      "A story told about a politician named Aristides, nicknamed \"the Just,\" says that a citizen who couldn’t write asked him, not knowing who he was, to scratch \"Aristides\" on his ostrakon. Aristides asked why. \"I’m tired of hearing him called the Just,\" the man said. Aristides wrote his own name.",
+      "Athenian democracy had big limits. Only adult men whose parents were Athenian could vote. Women, enslaved people and foreigners living in Athens, most of the population, could not. Still, the idea that ordinary people could govern themselves has inspired people ever since."
     ],
     "connectsTo": [
       "battle-of-marathon-490-bc",
@@ -7630,6 +8196,26 @@ window.STORIES = [
     "imageArticles": [
       "Ostracon",
       "Pnyx"
+    ],
+    "kidPictures": [
+      [
+        "File:Attica 06-13 Athens 50 View from Philopappos - Acropolis Hill.jpg"
+      ],
+      [
+        "File:Speaker's Platform, Pnyx Hill, Athens (4695990765).jpg"
+      ],
+      [
+        "File:Discurso funebre pericles.PNG"
+      ],
+      [
+        "File:Ostracon of Themistocles - Museum of the Ancient Agora - Joy of Museum.jpg"
+      ],
+      [
+        "File:Ostraka for Ostracism, 5th century BC, Museum of the Ancient Agora, Athens, Greece (13896440260).jpg"
+      ],
+      [
+        "File:Wooden ballot box - Smithsonian.jpg"
+      ]
     ]
   },
   {
@@ -7638,10 +8224,21 @@ window.STORIES = [
     "chapter": "Freedom and Fairness",
     "year": 1215,
     "when": "1215",
-    "kids": [],
+    "kids": [
+      "Long ago, a king of England named John did whatever he wanted.",
+      "He took people’s money and land, and put people in prison unfairly.",
+      "The lords got angry, and made him meet them in a meadow.",
+      "He had to agree to a list of promises called Magna Carta.",
+      "It said that even the king has to follow the rules.",
+      "Its ideas still help keep people’s rights safe today."
+    ],
     "story": [
-      "By 1215, England's King John had angered many barons and church leaders with steep taxes, costly war losses, and harsh punishments.",
-      "Armed barons forced John to meet at Runnymede by the Thames in June 1215 and agree to Magna Carta—a charter stating that even the king was subject to the law and could not simply seize property or imprison free men without lawful judgment. Fighting broke out again within months, yet later kings reissued revised versions that kept the charter's principles alive."
+      "Eight hundred years ago, the kings of England had enormous power. King John, who ruled from 1199, was especially unpopular. He lost most of England’s lands in France in wars, and to pay for more wars he demanded more and more money from the barons, the powerful lords, through heavy taxes and fines. He took people’s land and threw people in prison without a fair trial. He also quarreled with the Pope, and for a time all the church services in England were stopped.",
+      "In 1215, many of the barons rebelled. They captured London. King John had to agree to meet them.",
+      "On June 15, 1215, they met in a meadow called Runnymede, beside the River Thames, near Windsor. There, the king agreed to a long list of promises, written in Latin on a large sheet of parchment. It was called the Great Charter: Magna Carta.",
+      "Most of its rules were about the barons’ rights, taxes, and things like fish traps in rivers. But a few lines became very famous. One said that no free man could be arrested, imprisoned, or have his land taken, except by the lawful judgment of his equals or by the law of the land. Another said: \"To no one will we sell, to no one deny or delay right or justice.\" The most important idea was that even the king had to obey the law.",
+      "King John didn’t keep his promises. Within a few weeks he asked the Pope to cancel the charter, and war broke out again. But John died the next year, and Magna Carta was reissued several times by the kings after him, and became part of English law.",
+      "Over the centuries, people fighting for their rights pointed to Magna Carta again and again. American colonists used it to argue against British taxes, and its ideas helped shape the U.S. Constitution and the Universal Declaration of Human Rights. Four original copies from 1215 still survive. Each one is sealed with the king’s wax seal, because kings didn’t sign documents back then."
     ],
     "connectsTo": [
       "democracy-in-athens-and-ostracism",
@@ -7655,6 +8252,26 @@ window.STORIES = [
     ],
     "imageArticles": [
       "Magna Carta"
+    ],
+    "kidPictures": [
+      [
+        "File:Worcester Cathedral - King John - geograph.org.uk - 6651775.jpg"
+      ],
+      [
+        "File:Tower of London viewed from the River Thames.jpg"
+      ],
+      [
+        "File:The River Thames, Runnymede - geograph.org.uk - 169855.jpg"
+      ],
+      [
+        "File:Magna Carta (British Library Cotton MS Augustus II.106).jpg"
+      ],
+      [
+        "File:Great Seal of King John - Articles of the Barons (1215) - BL Add MS 4838.jpg"
+      ],
+      [
+        "File:Magna Carta Memorial, Runnymede - geograph.org.uk - 3764169.jpg"
+      ]
     ]
   },
   {
@@ -7663,10 +8280,21 @@ window.STORIES = [
     "chapter": "Freedom and Fairness",
     "year": 1776,
     "when": "1776–1886",
-    "kids": [],
+    "kids": [
+      "Long ago, America was made of colonies ruled by Britain.",
+      "In 1776, they declared: we want to be free and rule ourselves!",
+      "France helped them win their independence.",
+      "To celebrate their friendship, France built a giant statue.",
+      "It was shipped across the ocean in 214 boxes!",
+      "The Statue of Liberty still welcomes people to America."
+    ],
     "story": [
-      "When the Statue of Liberty rose in New York Harbor in 1886, it was a gift from France—designed by Frédéric Auguste Bartholdi with an internal iron framework engineered by Gustave Eiffel—marking friendship between two republics.",
-      "That bond reached back to the American War of Independence, when colonists clashed with British rule over taxes and self-government and declared independence in 1776. Crucial French money, weapons, soldiers, and naval forces helped turn the tide, culminating in the 1781 victory at Yorktown that led to peace and independence."
+      "In the 1700s, thirteen British colonies stretched along the east coast of North America. Many colonists grew angry that the British government in London taxed them, though they had no representatives in Parliament. \"No taxation without representation!\" they said. In 1773, in Boston, protesters dumped chests of British tea into the harbor, an event called the Boston Tea Party.",
+      "Fighting broke out in 1775. On July 4, 1776, leaders of the colonies approved the Declaration of Independence, written mostly by Thomas Jefferson. It said that \"all men are created equal\" and have rights to \"Life, Liberty and the pursuit of Happiness,\" and declared the colonies to be the United States of America. At the time, those words did not apply to enslaved people, to women or to Native Americans; it took many more years of struggle to extend them.",
+      "The war was long and hard. The Americans, led by General George Washington, received crucial help from France: money, weapons, soldiers and a navy. A young French nobleman, the Marquis de Lafayette, became one of Washington’s generals. In 1781, at Yorktown, American and French forces trapped a British army and forced it to surrender. In 1783, Britain recognized American independence.",
+      "A century later, a French scholar named Édouard de Laboulaye had an idea: France should give the United States a gift to celebrate their friendship and the hundredth birthday of American independence. A sculptor, Frédéric Auguste Bartholdi, designed a gigantic statue of a woman representing Liberty, holding up a torch, with a tablet in her other arm inscribed with the date of the Declaration, July 4, 1776. At her feet lies a broken chain.",
+      "The statue was made of thin copper sheets hammered over wooden molds. Inside, an iron skeleton designed by Gustave Eiffel, who later built the Eiffel Tower, holds it up. It was built in Paris, then taken apart into 350 pieces, packed into 214 crates, and shipped to New York. Americans had to raise money for the pedestal; when funds ran out, a newspaper publisher, Joseph Pulitzer, promised to print the name of every person who gave, and more than 120,000 people sent money, many just a few cents.",
+      "The Statue of Liberty was unveiled in 1886. It was shiny copper-colored at first, but over about thirty years it turned green, as copper does in the air. For millions of immigrants arriving by ship, it was the first thing they saw of America. A poem by Emma Lazarus on its base calls it the \"Mother of Exiles,\" welcoming people who long to be free."
     ],
     "connectsTo": [
       "franklin-kite-and-lightning-rod",
@@ -7686,6 +8314,26 @@ window.STORIES = [
     ],
     "imageArticles": [
       "Statue of Liberty"
+    ],
+    "kidPictures": [
+      [
+        "File:Boston Tea Party Currier colored.jpg"
+      ],
+      [
+        "File:John Trumbull - The Declaration of Independence, July 4, 1776 - 1832.3 - Yale University Art Gallery.jpg"
+      ],
+      [
+        "File:Surrender of Lord Cornwallis.jpg"
+      ],
+      [
+        "File:Head of the Statue of Liberty on display in a park in Paris.jpg"
+      ],
+      [
+        "File:Interior view, looking upward inside the Statue of Liberty, New York, New York LCCN2011631559.tif"
+      ],
+      [
+        "File:Statue of Liberty, NY.jpg"
+      ]
     ]
   },
   {
@@ -7694,10 +8342,21 @@ window.STORIES = [
     "chapter": "Freedom and Fairness",
     "year": 1789,
     "when": "1789",
-    "kids": [],
+    "kids": [
+      "Long ago, the king and queen of France lived in a giant palace.",
+      "But many people were poor and hungry, and bread cost too much.",
+      "In 1789, the people of Paris captured a prison called the Bastille.",
+      "They said: all people are born free and equal!",
+      "France became a country with no king.",
+      "Today, July 14 is France’s big holiday, with fireworks!"
+    ],
     "story": [
-      "In 1789, France was deep in debt, ordinary people struggled with high bread prices after poor harvests, and commoners carried heavy taxes while nobles and clergy held sweeping privileges.",
-      "In July 1789, crowds in Paris attacked the Bastille—a royal fortress and prison—sparking sweeping changes that ended feudal privileges, toppled the monarchy, and created a republic. After years of turmoil, fierce political swings, and wars with neighboring monarchies, general Napoleon Bonaparte seized power in 1799 and soon crowned himself emperor."
+      "In 1789, France was ruled by King Louis XVI and Queen Marie Antoinette, who lived in great luxury at the palace of Versailles. French society was divided into three groups, called estates: the clergy, the nobles, and everyone else. The first two paid almost no taxes. Ordinary people, peasants, workers and merchants, paid most of them.",
+      "The government was nearly bankrupt, partly from paying for wars, including helping the Americans win independence. Bad harvests made bread, the main food for poor families, very expensive. People were hungry and angry. The king called a great meeting, the Estates-General, to fix the money problems. The representatives of ordinary people declared themselves the National Assembly, and swore not to go home until France had a constitution.",
+      "In Paris, people feared the king would use soldiers to shut down the Assembly. On July 14, 1789, a crowd went to the Bastille, an old fortress used as a royal prison, looking for gunpowder. After hours of fighting, they captured it. There were only seven prisoners inside, but the Bastille was a symbol of the king’s power, and its fall became a symbol of freedom. Workers soon tore it down, stone by stone.",
+      "That August, the Assembly abolished the special privileges of the nobles and published the Declaration of the Rights of Man and of the Citizen, which said that \"men are born and remain free and equal in rights.\" The motto of the Revolution was \"Liberty, Equality, Fraternity,\" meaning brotherhood.",
+      "The years that followed were full of turmoil. In 1792 France became a republic, and the king and queen were put to death. A period called the Terror followed, when many people were executed as enemies of the Revolution. France went to war with much of Europe. In 1799, a successful young general named Napoleon Bonaparte took power, and in 1804 he crowned himself Emperor.",
+      "The Revolution was violent and chaotic, but its ideas, that people have rights and that a government gets its power from the people, spread around the world. The metric system came from it too. Today, July 14, Bastille Day, is France’s national holiday, celebrated with parades and fireworks."
     ],
     "connectsTo": [
       "priestley-lavoisier-and-oxygen",
@@ -7718,6 +8377,26 @@ window.STORIES = [
     ],
     "imageArticles": [
       "Storming of the Bastille"
+    ],
+    "kidPictures": [
+      [
+        "File:Chateau Versailles Galerie des Glaces.jpg"
+      ],
+      [
+        "File:Brot 001 2016 07 03.jpg"
+      ],
+      [
+        "File:Prise de la Bastille IMG 2250.jpg"
+      ],
+      [
+        "File:Declaration of the Rights of Man and of the Citizen in 1789 cropped header.jpg"
+      ],
+      [
+        "File:La Liberté guidant le peuple - Eugène Delacroix - Musée du Louvre Peintures RF 129 - après restauration 2024.jpg"
+      ],
+      [
+        "File:Eiffel Tower fireworks on Bastille Day 2017 (36303814541).jpg"
+      ]
     ]
   },
   {
@@ -7726,10 +8405,21 @@ window.STORIES = [
     "chapter": "Freedom and Fairness",
     "year": 1791,
     "when": "1791",
-    "kids": [],
+    "kids": [
+      "Long ago, on an island in the Caribbean, many people were forced to work as slaves.",
+      "In 1791, they rose up to win their freedom.",
+      "Their great leader was Toussaint Louverture.",
+      "They fought for many years, and won.",
+      "In 1804, Haiti became a free country!",
+      "Every New Year’s Day, Haitians eat pumpkin soup to celebrate."
+    ],
     "story": [
-      "In the late 1700s, the Caribbean colony of Saint-Domingue produced a huge share of the world's sugar and coffee through brutal plantation slavery.",
-      "Inspired by ideals of liberty and driven by resistance to bondage, enslaved people launched a massive revolt in 1791, with skilled commander Toussaint Louverture rising to lead forces in a complex struggle against French, Spanish, and British armies. Even after Louverture was captured and died in French imprisonment, Jean-Jacques Dessalines and his forces prevailed, declaring Haiti independent on January 1, 1804."
+      "In the 1700s, the French colony of Saint-Domingue, on the western part of the Caribbean island of Hispaniola, was one of the richest places in the world. Its plantations grew a huge share of the world’s sugar and coffee. That wealth came from the work of about half a million enslaved Africans, who were forced to work under terrible conditions. Many died within a few years of arriving.",
+      "News of the French Revolution, and its words about liberty and equality, reached the island. In August 1791, enslaved people in the north of the colony met secretly, and launched an enormous uprising. It spread from plantation to plantation. It was the beginning of the only successful revolution by enslaved people in history.",
+      "Its greatest leader was Toussaint Louverture. He had been born enslaved, had learned to read, and had gained his freedom before the revolution. He turned out to be a brilliant general and politician. Over the next years, Spain and Britain both invaded the island, and Toussaint outmaneuvered them all. In 1793 and 1794 France abolished slavery, and Toussaint became governor of the colony.",
+      "But in 1802, Napoleon, who now ruled France, sent a large army to take back control and bring back slavery. Toussaint was tricked into a meeting, arrested, and shipped to a cold prison in the mountains of France, where he died in 1803. As he was taken away, he is said to have warned that they had cut down only the trunk of the tree of liberty, and that it would grow back from its many, deep roots.",
+      "He was right. His former general, Jean-Jacques Dessalines, led the fight on. Yellow fever devastated the French army. In November 1803, the revolutionaries won the decisive Battle of Vertières, and on January 1, 1804, Dessalines declared independence. The new nation took the island’s original Taíno name: Haiti. It was the first country in the world created by people who had freed themselves from slavery, and the second independent country in the Americas, after the United States.",
+      "Haiti paid a heavy price. Other countries refused to recognize it for years, and in 1825 France forced Haiti to pay a huge sum to be recognized, a debt that burdened the country for more than a century. But the Haitian Revolution inspired enslaved people and abolitionists everywhere, and every January 1, Haitians celebrate their independence by eating a pumpkin soup called soup joumou, a dish once forbidden to enslaved people."
     ],
     "connectsTo": [
       "french-revolution-1789-to-napoleon",
@@ -7743,6 +8433,26 @@ window.STORIES = [
     ],
     "imageArticles": [
       "Citadelle Laferrière"
+    ],
+    "kidPictures": [
+      [
+        "File:Backcountry Haiti Mountain (36836040).jpeg"
+      ],
+      [
+        "File:Officier de la Révolution haïtienne.jpg"
+      ],
+      [
+        "File:Général Toussaint Louverture.jpg"
+      ],
+      [
+        "File:Citadelle Laferrière Aerial View.jpg"
+      ],
+      [
+        "File:Flag of Haiti (WFB 2013).gif"
+      ],
+      [
+        "File:Soup joumou.jpg"
+      ]
     ]
   },
   {
@@ -7751,10 +8461,21 @@ window.STORIES = [
     "chapter": "Freedom and Fairness",
     "year": 1849,
     "when": "1849–1865",
-    "kids": [],
+    "kids": [
+      "Harriet Tubman was born a slave, but she dreamed of being free.",
+      "One night, she escaped, following the North Star.",
+      "She came back again and again to lead others to freedom.",
+      "Secret helpers hid them along the way, on the \"Underground Railroad.\"",
+      "She never lost a single person!",
+      "Later, slavery ended in America."
+    ],
     "story": [
-      "Born into slavery in Maryland, Harriet Tubman escaped north to freedom in 1849—and then risked arrest and capture again and again by returning to guide roughly seventy people (by her own account, across about thirteen trips) along the Underground Railroad.",
-      "During the American Civil War, she worked with Union forces as a scout, nurse, and intelligence gatherer, helping lead a raid along South Carolina's Combahee River that freed hundreds of enslaved people. President Abraham Lincoln issued the Emancipation Proclamation in 1863, and the Thirteenth Amendment abolished slavery nationwide in December 1865."
+      "Harriet Tubman was born into slavery in Maryland around 1822, with the name Araminta Ross. As a girl, she was hired out to work for other families, and was often treated cruelly. When she was a teenager, an overseer threw a heavy weight at another enslaved person and hit her in the head instead. For the rest of her life she had sudden sleeping spells and visions.",
+      "In 1849, afraid she would be sold away from her family, she escaped. She traveled at night, about 145 kilometers, following the North Star, to Pennsylvania, a state where slavery was not allowed. \"When I found I had crossed that line,\" she later said, \"I looked at my hands to see if I was the same person. There was such a glory over everything.\"",
+      "She could have stayed safe. Instead, she went back, again and again, about thirteen times, to lead family members and others to freedom. She was part of the Underground Railroad, a secret network of people, Black and white, who helped those escaping slavery. It wasn’t a real railroad. \"Stations\" were safe houses, \"conductors\" were guides, and \"passengers\" were the people escaping. Tubman led about seventy people to freedom, and was never caught. She later said, \"I never ran my train off the track, and I never lost a passenger.\"",
+      "She used clever tricks. She traveled in winter, when nights were long, and left on Saturday nights, because notices about runaways couldn’t be printed in newspapers until Monday. She used songs as secret signals. People called her \"Moses,\" after the prophet who led his people out of slavery.",
+      "During the Civil War, which began in 1861, Tubman worked for the Union army as a cook, nurse, scout and spy. In 1863, she helped lead a raid up the Combahee River in South Carolina that freed more than 700 enslaved people. She was the first woman to lead an armed raid in the war.",
+      "In 1863, President Abraham Lincoln’s Emancipation Proclamation declared enslaved people in the rebelling states free, and in 1865, after the North won the war, the Thirteenth Amendment ended slavery throughout the United States. Harriet Tubman spent the rest of her long life in Auburn, New York, caring for elderly people and working for women’s right to vote. She died in 1913."
     ],
     "connectsTo": [
       "haitian-revolution-1791-1804",
@@ -7772,6 +8493,26 @@ window.STORIES = [
     ],
     "imageArticles": [
       "Underground Railroad"
+    ],
+    "kidPictures": [
+      [
+        "File:Great marsh 1.JPG"
+      ],
+      [
+        "File:Polaris (α UMi - 1 UMi).jpg"
+      ],
+      [
+        "File:Statue of Harriet Tubman Ypsilanti Michigan.JPG"
+      ],
+      [
+        "File:Levi Coffin House, front and southern side.jpg"
+      ],
+      [
+        "File:Harriet Tubman Civil War Woodcut.jpg"
+      ],
+      [
+        "File:Emancipation Proclamation, 01-01-1863 (Page 5 of 5) (3695345254).jpg"
+      ]
     ]
   },
   {
@@ -7780,10 +8521,21 @@ window.STORIES = [
     "chapter": "Freedom and Fairness",
     "year": 1908,
     "when": "1908",
-    "kids": [],
+    "kids": [
+      "For thousands of years, emperors ruled China.",
+      "In 1908, a little boy named Puyi became emperor. He was only two!",
+      "He lived in a giant palace called the Forbidden City.",
+      "Then people decided China should have no emperor.",
+      "Puyi grew up and lived as an ordinary man, working as a gardener.",
+      "Now, anyone can visit his palace!"
+    ],
     "story": [
-      "In 1908, a toddler named Puyi—not yet three years old—was placed on the Dragon Throne as the last emperor of China's Qing dynasty.",
-      "China was already straining under rebellions, foreign pressure, and calls for reform, and in 1911–1912 a revolution toppled the imperial system that had lasted more than two thousand years. After later years as a figurehead ruler under Japanese control in Manchuria and time in custody, Puyi spent his final years as an ordinary citizen working in Beijing."
+      "For more than two thousand years, China was ruled by emperors. The last ruling family, the Qing dynasty, ruled from the Forbidden City in Beijing, a huge walled palace with nearly a thousand buildings, golden-yellow roofs, and red walls. Ordinary people were not allowed inside.",
+      "In November 1908, the powerful Empress Dowager Cixi, who had ruled China for decades, chose a little boy, her grandnephew Puyi, to be the next emperor. He was not yet three years old. At his coronation he cried and wanted to go home, and his father whispered to him, \"Don’t cry, it’ll be over soon.\" Some people later remembered those words as a bad omen.",
+      "Puyi grew up in the Forbidden City, surrounded by servants who did everything for him. He was treated like a god. Everything he wore was yellow, a color only the emperor could use. But China was in trouble. Foreign countries had forced it to give up land and trade rights, and many Chinese people wanted change.",
+      "In 1911, a revolution broke out. Its leaders, inspired by the ideas of a doctor named Sun Yat-sen, wanted to end the rule of emperors. In February 1912, Puyi, who was six, gave up the throne, and China became a republic. The emperors were gone after more than two thousand years. Puyi was allowed to keep living in the palace for a while, still treated as an emperor inside its walls, though he no longer ruled anything.",
+      "His later life was full of twists. In 1924 he was forced out of the Forbidden City. He became a puppet ruler for the Japanese, who had invaded northeastern China. After the Second World War he was captured, and spent years in prison. When he was released in 1959, he lived as an ordinary citizen in Beijing, working as a gardener at a botanical garden, and later as an editor. He even wrote a book about his life.",
+      "Today, the Forbidden City is a museum, called the Palace Museum, and millions of visitors walk through the halls that ordinary people were once forbidden to enter."
     ],
     "connectsTo": [
       "first-emperor-of-china"
@@ -7796,6 +8548,26 @@ window.STORIES = [
     ],
     "imageArticles": [
       "Forbidden City"
+    ],
+    "kidPictures": [
+      [
+        "File:Sunset of the Forbidden City 2006.JPG"
+      ],
+      [
+        "File:DragonThrone.jpg"
+      ],
+      [
+        "File:Beijing forbidden city roof-20071018-RM-144550.jpg"
+      ],
+      [
+        "File:Flag of Republic of China(1912—1928).jpg"
+      ],
+      [
+        "File:Beijing Botanical Garden - Oct 09 - IMG 1193.jpg"
+      ],
+      [
+        "File:Forbidden City, Garden.jpg"
+      ]
     ]
   },
   {
@@ -7804,10 +8576,21 @@ window.STORIES = [
     "chapter": "Freedom and Fairness",
     "year": 1930,
     "when": "1930",
-    "kids": [],
+    "kids": [
+      "Long ago, India was ruled by Britain.",
+      "Everyone needs salt, but Indians weren’t allowed to make their own.",
+      "Mahatma Gandhi walked all the way to the sea, to protest peacefully.",
+      "Thousands of people joined him on the way.",
+      "At the beach, he picked up a lump of salt. That broke the unfair law!",
+      "His peaceful protest inspired people all over the world."
+    ],
     "story": [
-      "Salt is something every person needs to live, yet under British colonial rule in India, salt laws and taxes barred Indians from freely making or selling it on their own coasts.",
-      "In March 1930, Mahatma Gandhi set out on a 240-mile march on foot from his ashram near Ahmedabad to the sea at Dandi, joined along the route by growing crowds. Reaching the shore in April and picking up salt formed by evaporating seawater was a simple, unmistakable act of peaceful defiance that sparked nationwide protests."
+      "In 1930, India was ruled by Britain, as part of the British Empire. Many Indians wanted their country to be free. Their most famous leader was Mohandas Gandhi, called Mahatma, meaning \"great soul.\" Gandhi believed in fighting injustice without violence: by refusing to obey unfair laws, peacefully, and accepting the punishment. He called it satyagraha, \"holding on to truth.\"",
+      "Everyone needs salt, especially in India’s hot climate, where people sweat a lot. But British law said Indians couldn’t make or sell their own salt; they had to buy it, and pay a tax on it, even the poorest people. Salt could be collected for free from the sea, but doing so was against the law.",
+      "Gandhi chose this law to break, because it affected everyone, rich and poor, Hindu and Muslim. On March 12, 1930, he set out from his ashram, a community near the city of Ahmedabad, with 78 followers, to walk to the sea at the village of Dandi, about 390 kilometers away. He was sixty years old. Every day, they walked through villages, and Gandhi spoke to the crowds. Newspapers around the world followed the march, and more and more people joined.",
+      "On April 6, after 24 days, Gandhi reached the beach at Dandi. Early in the morning he waded into the sea, then bent down and scooped up a lump of salty mud from the shore. By doing that, he broke the law. \"With this,\" he said, \"I am shaking the foundations of the British Empire.\"",
+      "All over India, people followed his example, making salt from seawater and selling it. The British arrested tens of thousands of people, including Gandhi himself. In May, peaceful protesters marched on a salt works at Dharasana. Line after line of them were beaten by police, and none fought back. An American reporter, Webb Miller, sent the story around the world, and many people were shocked.",
+      "The Salt March didn’t win independence right away. That came in 1947, after many more years of struggle. But it showed the world the power of peaceful protest. Gandhi’s ideas inspired many others, including Martin Luther King Jr. in America and Nelson Mandela in South Africa."
     ],
     "connectsTo": [
       "montgomery-bus-boycott-1955-1956",
@@ -7820,7 +8603,27 @@ window.STORIES = [
         "url": "https://en.wikipedia.org/wiki/Salt_March"
       }
     ],
-    "imageArticles": []
+    "imageArticles": [],
+    "kidPictures": [
+      [
+        "File:Map of India, 1930.jpg"
+      ],
+      [
+        "File:Marakkanam Salt Pans.JPG"
+      ],
+      [
+        "File:Dandi March headed by Mahatma Gandhi at International Dolls Museum, Delhi.jpg"
+      ],
+      [
+        "File:Sculpture of Dandi March.jpg"
+      ],
+      [
+        "File:Dandi Beach.jpg"
+      ],
+      [
+        "File:Charkha (spinning wheel)1.jpg"
+      ]
+    ]
   },
   {
     "id": "from-enemies-to-european-union-coal-steel",
@@ -7828,10 +8631,21 @@ window.STORIES = [
     "chapter": "Freedom and Fairness",
     "year": 1951,
     "when": "1951",
-    "kids": [],
+    "kids": [
+      "France and Germany used to fight many wars.",
+      "After a terrible war, many cities were in ruins.",
+      "A man had an idea: let’s share our coal and steel.",
+      "In 1951, six countries agreed to work together.",
+      "More and more countries joined, and became the European Union.",
+      "Former enemies became friends!"
+    ],
     "story": [
-      "Within seventy-five years, France and Germany fought three major wars—in 1870, 1914, and 1939—leaving cities in ruins and millions dead across Europe.",
-      "In 1951, six nations—France, West Germany, Italy, Belgium, the Netherlands, and Luxembourg—took a practical step toward lasting peace by creating a shared market for coal and steel, the essential materials of heavy industry and war. That economic cooperation expanded over decades into the European Union."
+      "France and Germany are neighbors, and for a long time they were bitter enemies. In just seventy-five years, they fought three terrible wars against each other: in 1870, in 1914 and in 1939. The last two grew into world wars. When the Second World War ended in 1945, much of Europe lay in ruins, and millions of people had died.",
+      "Many people wondered: how could Europe stop this from ever happening again?",
+      "A French businessman and diplomat named Jean Monnet had an idea. Coal and steel were what countries needed to make tanks, guns and warships. What if France and Germany put their coal and steel industries under one shared authority, so that neither could secretly build up its weapons against the other? If their industries were tied together, he believed, war between them would become not just unthinkable, but impossible.",
+      "The French foreign minister, Robert Schuman, liked the plan. On May 9, 1950, in a famous speech in Paris, he proposed it to the world. \"Europe will not be made all at once,\" he said, \"or according to a single plan. It will be built through concrete achievements which first create a real solidarity.\"",
+      "In 1951, six countries signed a treaty creating the European Coal and Steel Community: France, West Germany, Italy, Belgium, the Netherlands and Luxembourg. It worked. Trade grew, and former enemies began cooperating. In 1957, the same six countries agreed to build a common market for all kinds of goods.",
+      "Over the following decades, that community grew into the European Union, with twenty-seven member countries today. People can travel, live and work freely between them, and many use the same money, the euro. France and Germany have not fought a war against each other since 1945. In 2012, the European Union was awarded the Nobel Peace Prize, and May 9 is celebrated as Europe Day."
     ],
     "connectsTo": [
       "how-first-world-war-began-1914",
@@ -7845,6 +8659,26 @@ window.STORIES = [
     ],
     "imageArticles": [
       "European Coal and Steel Community"
+    ],
+    "kidPictures": [
+      [
+        "File:Europe in 1923.jpg"
+      ],
+      [
+        "File:Marshall Plan poster.JPG"
+      ],
+      [
+        "File:13 Industry of Australia - Steelworks of BlueScope Steel Limited company in Port Kembla, Australia.jpg"
+      ],
+      [
+        "File:1951 CECA ECSC.jpg"
+      ],
+      [
+        "File:European Union Map (printable).png"
+      ],
+      [
+        "File:Zeebrugge Belgium Signpost-with-EU-Flag-and-Belgium-Flag-01.jpg"
+      ]
     ]
   },
   {
@@ -7853,10 +8687,21 @@ window.STORIES = [
     "chapter": "Freedom and Fairness",
     "year": 1955,
     "when": "1955",
-    "kids": [],
+    "kids": [
+      "Long ago, in some places, laws made Black people sit at the back of the bus.",
+      "One day, Rosa Parks was told to give her seat to a white man. She said no.",
+      "People decided to stop riding the buses until the rules were fair.",
+      "They walked to work, and shared rides, for more than a year!",
+      "A young minister named Martin Luther King Jr. helped lead them.",
+      "They won! Now everyone can sit anywhere on the bus."
+    ],
     "story": [
-      "On December 1, 1955, in Montgomery, Alabama, Rosa Parks refused a bus driver's order to give up her seat in the 'colored section' when the front filled up, leading to her arrest.",
-      "Local organizers—including the Women's Political Council, E. D. Nixon, and young pastor Martin Luther King Jr.—called for a boycott of city buses that lasted 381 days. Because buses were vital for work and school, neighbors organized carpools and walked miles while legal challenges led to a Supreme Court affirmation ending segregated seating on Montgomery buses."
+      "In the 1950s, in many Southern states of the United States, laws kept Black and white people apart. This was called segregation. In Montgomery, Alabama, Black passengers had to sit at the back of the city buses. If the white seats filled up, Black passengers could be ordered to give up their seats and stand. Black riders were the majority of passengers, and they were often treated rudely.",
+      "On December 1, 1955, Rosa Parks, a 42-year-old seamstress, was riding the bus home from work. When the white section filled up, the driver ordered her and three other Black passengers to give up their seats. The others moved. Rosa Parks stayed seated. \"People always say that I didn’t give up my seat because I was tired,\" she later wrote, \"but that isn’t true... No, the only tired I was, was tired of giving in.\" She was arrested.",
+      "Rosa Parks was a respected member of the community and had worked for years for the NAACP, a civil rights organization. Leaders in Montgomery decided this was the moment to act. Jo Ann Robinson, a college teacher, and her students stayed up all night printing tens of thousands of leaflets asking Black people not to ride the buses on Monday, December 5, the day of Parks’s trial.",
+      "Almost no Black passengers rode the buses that day. That evening, at a packed church, the community decided to continue the boycott. They chose a 26-year-old minister named Martin Luther King Jr. to lead their new organization. He spoke about the power of peaceful protest.",
+      "The boycott lasted 381 days. People walked to work, sometimes many miles, in rain and cold. They organized car pools, with hundreds of cars, and churches bought station wagons to drive people. One elderly woman, asked if she was tired from walking, reportedly said, \"My feet is tired, but my soul is at rest.\" The boycott leaders faced arrests and threats, and Dr. King’s house was bombed, but they kept to peaceful protest.",
+      "Meanwhile, a lawyer, Fred Gray, took the case of four other women who had been mistreated on the buses to court. In November 1956, the United States Supreme Court ruled that segregation on buses was against the Constitution. On December 21, 1956, Black passengers in Montgomery boarded the buses and sat wherever they liked. The boycott helped start the civil rights movement, which won new laws protecting equal rights in the 1960s."
     ],
     "connectsTo": [
       "harriet-tubman-lincoln-and-end-of-slavery",
@@ -7873,7 +8718,27 @@ window.STORIES = [
         "url": "https://en.wikipedia.org/wiki/Rosa_Parks"
       }
     ],
-    "imageArticles": []
+    "imageArticles": [],
+    "kidPictures": [
+      [
+        "File:Rosa Parks Bus - The Henry Ford Museum (53624306174).jpg"
+      ],
+      [
+        "File:Rosa Parks seat on bus.png"
+      ],
+      [
+        "File:1955 Montgomery Bus Boycott 37c USA stamp.gif"
+      ],
+      [
+        "File:People walking by Old Tombstone City Hall.jpg"
+      ],
+      [
+        "File:Dexter Avenue King Memorial Baptist Church.jpg"
+      ],
+      [
+        "File:Exhibit at Henry Ford Museum about Rosa Parks bus.jpg"
+      ]
+    ]
   },
   {
     "id": "fall-of-the-berlin-wall-1989",
@@ -7881,10 +8746,21 @@ window.STORIES = [
     "chapter": "Freedom and Fairness",
     "year": 1989,
     "when": "1989",
-    "kids": [],
+    "kids": [
+      "Long ago, a wall was built right through the city of Berlin.",
+      "People on one side couldn’t visit their families on the other side.",
+      "Many people marched peacefully, carrying candles.",
+      "One night in 1989, by mistake, an official said: the gates are open!",
+      "Crowds poured through, and climbed on the wall to celebrate!",
+      "Germany became one country again."
+    ],
     "story": [
-      "For twenty-eight years after August 1961, the Berlin Wall of concrete, barbed wire, and watchtowers cut through Berlin, separating families and keeping East Germans from traveling freely to the West.",
-      "On the evening of November 9, 1989, East German spokesman Günter Schabowski announced new travel rules at a live press conference and, when pressed on timing, said they applied 'immediately, without delay.' News flashed on television, thousands of people gathered at checkpoints like Bornholmer Strasse, and stressed border guards eventually swung the gates open."
+      "After the Second World War, Germany was split in two: West Germany, a democracy allied with the United States, and East Germany, a communist country controlled by the Soviet Union. The city of Berlin was split too. Millions of East Germans escaped to the West, many of them through Berlin.",
+      "So on the night of August 13, 1961, East German soldiers strung barbed wire across the middle of Berlin, and soon built a concrete wall. Families and friends were separated overnight; some people couldn’t even go to work across the street. Over the years the wall became a barrier of two walls with a \"death strip\" between them, with watchtowers, searchlights and guards. Some people still tried to escape, by tunneling under, climbing over, flying in homemade hot-air balloons or hiding in cars, and some lost their lives trying.",
+      "By 1989, things were changing. The Soviet leader, Mikhail Gorbachev, had begun reforms, and in Poland and Hungary people were winning more freedom. In East Germany, hundreds of thousands of people marched peacefully through the streets, carrying candles and chanting, \"We are the people!\" Many fled to the West through Hungary.",
+      "On the evening of November 9, 1989, an East German official named Günter Schabowski held a press conference on television. He read out new rules allowing East Germans to travel abroad. A reporter asked: when do the new rules start? Schabowski hadn’t been told. He shuffled through his papers and said: \"As far as I know... immediately, without delay.\"",
+      "It was a mistake: the rules were supposed to start the next day, with proper permits. But people had heard it on TV. Thousands rushed to the checkpoints in the wall, shouting \"Open the gate!\" The guards had no orders. At the Bornholmer Street crossing, the officer in charge, Harald Jäger, finally decided to open the gate rather than use force. Crowds poured through.",
+      "That night, East and West Berliners hugged, cried, and celebrated. People climbed on top of the wall at the Brandenburg Gate and danced. In the following days, people chipped pieces off the wall with hammers as souvenirs. Less than a year later, on October 3, 1990, East and West Germany became one country again. A few stretches of the wall still stand today, covered in paintings, as a reminder."
     ],
     "connectsTo": [
       "berlin-airlift-1948-1949",
@@ -7898,6 +8774,26 @@ window.STORIES = [
     ],
     "imageArticles": [
       "Fall of the Berlin Wall"
+    ],
+    "kidPictures": [
+      [
+        "File:Berlinermauer.jpg"
+      ],
+      [
+        "File:09 Brandenburg 1 Grenzwachturm Bergfelde.JPG"
+      ],
+      [
+        "File:Bundesarchiv Bild 183-1989-1023-022, Leipzig, Montagsdemonstration.jpg"
+      ],
+      [
+        "File:Bornholmerstraße Grenzübergang 1984.jpg"
+      ],
+      [
+        "File:West and East Germans at the Brandenburg Gate in 1989.jpg"
+      ],
+      [
+        "File:East side gallery, Berlin Wall (Ank Kumar, Infosys Limited ) 07.jpg"
+      ]
     ]
   },
   {
@@ -7906,10 +8802,21 @@ window.STORIES = [
     "chapter": "Freedom and Fairness",
     "year": 1994,
     "when": "1994",
-    "kids": [],
+    "kids": [
+      "Long ago, in South Africa, unfair laws kept people apart by the color of their skin.",
+      "Most people weren’t allowed to vote.",
+      "Nelson Mandela fought against it, and was put in prison for 27 years.",
+      "People all over the world said: free Nelson Mandela!",
+      "In 1994, everyone could vote for the first time. The lines were very long!",
+      "Mandela became president, and South Africa became the Rainbow Nation."
+    ],
     "story": [
-      "Under South Africa's apartheid system, laws divided people by race and barred the Black majority from voting in national elections or choosing their government.",
-      "Following decades of resistance, international pressure, and negotiations after Nelson Mandela was freed in 1990 after twenty-seven years in prison, South Africa held its first open, multiracial election in April 1994. Millions of first-time voters waited in long, patient lines around the country to cast ballots, electing Nelson Mandela as the country's first Black president."
+      "For most of the twentieth century, South Africa was run by a white minority government. From 1948, it enforced a system called apartheid, which means \"apartness\" in Afrikaans. Laws divided people into racial groups and kept them separate. Black South Africans, the large majority of the country, could not vote in national elections, were forced to live in certain areas, had to carry passes, and were given worse schools, hospitals and jobs. Even beaches and park benches were marked \"whites only.\"",
+      "Many people fought against apartheid. One of them was Nelson Mandela, a lawyer and leader of the African National Congress, the ANC. In 1964, he was sentenced to life in prison. He spent eighteen of his twenty-seven years in prison on Robben Island, off Cape Town, breaking rocks in a lime quarry, where the glare of the white rock damaged his eyes. He refused offers of freedom that came with conditions.",
+      "Over the years, resistance grew inside South Africa, including protests by schoolchildren in Soweto in 1976. Around the world, people pressured the government: many countries stopped trading with South Africa, and its teams were banned from the Olympics and international sports. Concerts and campaigns called \"Free Nelson Mandela.\"",
+      "In 1990, the new president, F. W. de Klerk, released Mandela from prison and began talks to end apartheid. The negotiations were difficult and sometimes violent, but in 1993 they agreed on a new constitution. Mandela and de Klerk shared the Nobel Peace Prize.",
+      "On April 27, 1994, South Africa held its first election in which everyone could vote, whatever their race. Millions of people voted for the first time in their lives. Lines stretched for kilometers, and people waited for hours in the sun, many of them dressed in their best clothes. Elderly people who had waited their whole lives to vote stood beside young people. The ANC won, and on May 10, 1994, Nelson Mandela became South Africa’s first Black president.",
+      "Mandela worked for reconciliation, bringing people together rather than seeking revenge. In 1995, when South Africa won the Rugby World Cup, he wore the green jersey of the Springboks, a team that had been a symbol of white South Africa, and presented the trophy, a gesture that moved the whole country. April 27 is now Freedom Day in South Africa. South Africans often call their country the \"Rainbow Nation.\""
     ],
     "connectsTo": [
       "gandhis-salt-march-1930"
@@ -7920,7 +8827,27 @@ window.STORIES = [
         "url": "https://en.wikipedia.org/wiki/1994_South_African_general_election"
       }
     ],
-    "imageArticles": []
+    "imageArticles": [],
+    "kidPictures": [
+      [
+        "File:Apartheid-signs-trainstation.jpg"
+      ],
+      [
+        "File:Soweto township.jpg"
+      ],
+      [
+        "File:Nelson Mandela's prison cell, Robben Island, South Africa.jpg"
+      ],
+      [
+        "File:Late Nelson Mandela Statue, Pretoria South Africa Redux.png"
+      ],
+      [
+        "File:2014 Elections-002.jpg"
+      ],
+      [
+        "File:Flag of South Africa (WFB 2013).gif"
+      ]
+    ]
   },
   {
     "id": "malala-yousafzai-right-to-education",
@@ -7928,10 +8855,21 @@ window.STORIES = [
     "chapter": "Freedom and Fairness",
     "year": 2012,
     "when": "2012",
-    "kids": [],
+    "kids": [
+      "Malala lived in a beautiful valley in Pakistan, and loved going to school.",
+      "Then some people said that girls weren’t allowed to go to school.",
+      "Malala spoke up: every girl should be able to learn!",
+      "Some people tried to stop her, and she was badly hurt. But she got better.",
+      "She gave a speech: \"One child, one teacher, one book, one pen can change the world.\"",
+      "She won the Nobel Peace Prize, and helps girls everywhere go to school."
+    ],
     "story": [
-      "In Pakistan's Swat Valley, Malala Yousafzai loved going to school—until militants gained control and ordered girls' schools shut down.",
-      "Writing under a pen name for the BBC as a young girl and later speaking publicly, she insisted girls deserved an education; in October 2012, a gunman stopped her school bus and shot her. Treated first in Pakistan and then in Birmingham, England, she recovered and went on to champion schooling for girls worldwide, winning the Nobel Peace Prize in 2014 at seventeen."
+      "Malala Yousafzai was born in 1997 in the Swat Valley, a beautiful region of mountains, rivers and orchards in northern Pakistan. Her father, Ziauddin, ran a school, and Malala loved learning. She was often the top of her class.",
+      "In 2007, a group of armed extremists called the Taliban began taking control of the Swat Valley. They said girls should not go to school, and they destroyed many girls’ schools. In January 2009, they ordered all girls’ schools in the area to close.",
+      "Malala was eleven. She began writing a diary for the BBC’s Urdu website, under a false name, Gul Makai, describing what life was like and how much she wanted to go to school. She also began speaking out in public, on television and in newspapers, saying that every girl has the right to an education. She became well known in Pakistan, and in 2011 she won Pakistan’s first National Youth Peace Prize.",
+      "Her courage made her a target. On October 9, 2012, when she was fifteen, a gunman stopped her school bus on the way home, asked \"Who is Malala?\", and shot her. Two of her friends were also hurt. Malala was badly injured. She was flown to hospital, and then to Birmingham, in England, for more treatment. People all around the world sent cards and prayed for her.",
+      "She recovered. On her sixteenth birthday, in July 2013, she gave a speech at the United Nations in New York. \"One child, one teacher, one book and one pen can change the world,\" she said. She and her father started a charity, the Malala Fund, which works to help girls around the world go to school.",
+      "In 2014, at the age of seventeen, Malala was awarded the Nobel Peace Prize, the youngest person ever to receive it. She shared it with Kailash Satyarthi, an Indian campaigner against child labor. She went on to study at Oxford University. Today, she continues to speak up for the millions of girls around the world who still can’t go to school."
     ],
     "connectsTo": [
       "gandhis-salt-march-1930"
@@ -7942,7 +8880,27 @@ window.STORIES = [
         "url": "https://en.wikipedia.org/wiki/Malala_Yousafzai"
       }
     ],
-    "imageArticles": []
+    "imageArticles": [],
+    "kidPictures": [
+      [
+        "File:Swat River in Kalam, Honeymoon Hotel in Swat Valley, Pakistan.jpg"
+      ],
+      [
+        "File:Empty classroom 2020.jpg"
+      ],
+      [
+        "File:Notebook with pen, August, 2019.jpg"
+      ],
+      [
+        "File:Queen Elizabeth Hospital Birmingham.jpg"
+      ],
+      [
+        "File:United Nations General Assembly Hall (3).jpg"
+      ],
+      [
+        "File:Nobel Peace Prize of Jimmy Carter.jpg"
+      ]
+    ]
   },
   {
     "id": "rosetta-stone-and-hieroglyphs",
@@ -7950,10 +8908,21 @@ window.STORIES = [
     "chapter": "Archaeology",
     "year": 1799,
     "when": "1799–1822",
-    "kids": [],
+    "kids": [
+      "Long ago, Egyptians wrote with little pictures called hieroglyphs.",
+      "For many hundreds of years, nobody could read them.",
+      "Then soldiers found a stone with writing in three kinds of script.",
+      "One kind was Greek, which scholars could read!",
+      "A young man named Champollion worked on the puzzle for years.",
+      "He figured it out! Now we can read hieroglyphs."
+    ],
     "story": [
-      "For over a thousand years after ancient Egyptian writing fell out of use, nobody could read the carved hieroglyphs covering temple walls and tombs.",
-      "In 1799, soldiers in Egypt found a dark stone slab—the Rosetta Stone—bearing a priestly decree written in three scripts: hieroglyphs, everyday Demotic script, and Ancient Greek. Using the Greek text as a guide, Thomas Young made key early steps on phonetic spellings in royal names, and in 1822 Jean-François Champollion broke through by showing how hieroglyphs used both sound symbols and meaning signs."
+      "The walls of ancient Egyptian temples and tombs are covered in hieroglyphs: little pictures of birds, eyes, snakes, feet and reeds. For more than three thousand years, Egyptians wrote with them. But by about AD 400, the last people who could read them were gone. For fourteen hundred years, nobody in the world could understand a single word.",
+      "In July 1799, French soldiers who had invaded Egypt under Napoleon were rebuilding an old fort near the town of Rashid, which Europeans called Rosetta. In the wall they found a large slab of dark stone covered in writing. An officer named Pierre-François Bouchard realized it might be important.",
+      "The stone had the same message written three times, in three different scripts: hieroglyphs at the top; Demotic, the everyday handwriting of Egypt, in the middle; and ancient Greek at the bottom. Scholars could read Greek. It turned out to be a decree from 196 BC about honoring a young king, Ptolemy V. If the same words were in all three scripts, then the Greek could be used as a key to unlock the others.",
+      "It was still a fiendish puzzle. The British took the stone, which is now in the British Museum in London, and copies were sent to scholars across Europe. An English scientist, Thomas Young, made important progress. He worked out that some hieroglyphs inside oval rings, called cartouches, spelled the names of kings.",
+      "A young Frenchman named Jean-François Champollion had been fascinated by Egypt since he was a boy, and he had learned many languages, including Coptic, a late form of the Egyptian language still used in church services. Comparing royal names like Ptolemy and Cleopatra, he worked out the sounds of many signs. Then he realized the key secret: hieroglyphs were a mix. Some signs stood for sounds, like letters, and others stood for whole ideas.",
+      "On September 14, 1822, Champollion reportedly rushed into his brother’s office, shouted \"Je tiens l’affaire!\", \"I’ve got it!\", and fainted. Soon he could read whole hieroglyphic texts. The voices of ancient Egypt could be heard again. Today, \"a Rosetta Stone\" means any key that unlocks a mystery."
     ],
     "connectsTo": [
       "rosetta-and-philae-comet-landing-2014",
@@ -7972,6 +8941,26 @@ window.STORIES = [
     ],
     "imageArticles": [
       "Rosetta Stone"
+    ],
+    "kidPictures": [
+      [
+        "File:Hieroglyphs from the tomb of Seti I.jpg"
+      ],
+      [
+        "File:Temple of Horus at Edfu, wall carving- Egypt Wellcome M0002874.jpg"
+      ],
+      [
+        "File:Rosetta Stone.JPG"
+      ],
+      [
+        "File:Greek Script from Rosetta Stone (36536704245).jpg"
+      ],
+      [
+        "File:Leon Cogniet - Jean-Francois Champollion.jpg"
+      ],
+      [
+        "File:Edfu cartouche Cleopatra 2.JPG"
+      ]
     ]
   },
   {
@@ -7980,10 +8969,21 @@ window.STORIES = [
     "chapter": "Archaeology",
     "year": 1871,
     "when": "1871",
-    "kids": [],
+    "kids": [
+      "An old Greek poem told about a great city called Troy.",
+      "A story said soldiers hid inside a giant wooden horse!",
+      "People wondered: was Troy real, or just a story?",
+      "A man named Schliemann started digging in a big hill in Turkey.",
+      "He found many cities, one on top of another, like layers of a cake!",
+      "Today, you can walk among the walls of Troy."
+    ],
     "story": [
-      "For centuries, readers debated whether the walled city of Troy in Homer's Iliad was purely a story or stood on real ground.",
-      "Starting in the 1870s, Heinrich Schliemann—working with Frank Calvert, who had identified Hisarlık in Turkey as a strong candidate—dug into the mound and found stone walls and artifacts of an ancient city. However, because ancient settlements piled up layer after layer on the same hill, his wide, fast trenches cut straight through the Bronze Age level matching the Trojan War era."
+      "Almost three thousand years ago, the Greek poet Homer told the story of the Trojan War in a long poem called the Iliad. It tells of the great walled city of Troy, besieged by Greek heroes for ten years, of brave Hector and swift Achilles. Another story tells how the Greeks finally got into the city by hiding soldiers inside a giant wooden horse. For a long time, many scholars thought Troy was only a legend.",
+      "Heinrich Schliemann was a German businessman who had grown rich trading. He loved Homer and was determined to find Troy. In 1868 he traveled to Turkey. There, Frank Calvert, a British man who lived in the area and owned part of the land, had already become convinced that Troy lay under a big mound called Hisarlik, near the coast. He had even dug a little there himself.",
+      "In 1871, Schliemann began digging at Hisarlik with large teams of workers. He was in a hurry to reach the Troy of Homer, which he believed would be at the bottom. He cut a huge trench right through the mound, destroying a lot of the upper layers as he went, which upset later archaeologists.",
+      "He found that the mound was made of many cities, built one on top of another over thousands of years, like layers of a cake. In 1873 he announced he had found \"Priam’s Treasure,\" a collection of gold jewelry, cups and weapons, named after the king of Troy in the Iliad. His wife Sophia was photographed wearing some of the jewelry. But the treasure turned out to be about a thousand years older than Homer’s Troy, and some people doubted his stories about how he found it.",
+      "Later archaeologists, digging more carefully, counted at least nine main cities in the mound. One of them, which they call Troy VI or VIIa, from around 1200 BC, was a large, strong city with mighty walls, and some show signs of fire and destruction. Many archaeologists think it might be the city behind Homer’s story, though no one can be sure the Trojan War really happened as the poem tells it.",
+      "Schliemann made mistakes and sometimes stretched the truth. But he showed that the world of Homer’s stories had a real place behind it. Today, Troy is a World Heritage Site in Turkey, and visitors can walk among its ancient walls, and see a big wooden horse built for tourists."
     ],
     "connectsTo": [
       "antikythera-mechanism-1901",
@@ -8001,6 +9001,26 @@ window.STORIES = [
     ],
     "imageArticles": [
       "Troy"
+    ],
+    "kidPictures": [
+      [
+        "File:Iliad - 14th Century.jpg"
+      ],
+      [
+        "File:Trojan horse in Canakkale, Turkey.jpg"
+      ],
+      [
+        "File:Hisarlık (City of Troy).jpg"
+      ],
+      [
+        "File:Troy Schliemann trench 2650.jpg"
+      ],
+      [
+        "File:Walls of Troy (2).jpg"
+      ],
+      [
+        "File:Troy ramp 2665.jpg"
+      ]
     ]
   },
   {
@@ -8009,10 +9029,21 @@ window.STORIES = [
     "chapter": "Archaeology",
     "year": 1901,
     "when": "1901",
-    "kids": [],
+    "kids": [
+      "Long ago, divers looking for sponges found an old shipwreck.",
+      "They brought up statues from the bottom of the sea.",
+      "They also found a lumpy green rock.",
+      "Inside were tiny gear wheels!",
+      "It was a machine for showing the Sun, Moon, and stars.",
+      "It’s more than 2,000 years old, the oldest computer ever found!"
+    ],
     "story": [
-      "In 1901, Greek sponge divers sheltered from a storm near the small island of Antikythera and explored a sunken ancient shipwreck, bringing up statues and a corroded lump of bronze.",
-      "Inside that green crust were delicate interlocking bronze gearwheels—an ancient geared device from around two thousand years ago that nobody expected to find from antiquity. Later X-ray scans showed its intricate gear train modeled cycles of the Sun, Moon, lunar phases, and eclipses with remarkable precision."
+      "In the spring of 1900, Greek sponge divers sailing home from North Africa were caught in a storm and sheltered near the small island of Antikythera, between Crete and mainland Greece. When the weather cleared, one diver, Elias Stadiatis, went down to look for sponges. He came up shaking, saying he had seen a heap of dead bodies on the seabed. They turned out to be bronze and marble statues, lying around the wreck of an ancient Roman-era ship.",
+      "Over the next year, with help from the Greek navy, the divers brought up treasures: bronze and marble statues, glass bowls, pottery and coins. Diving in those days was very dangerous, wearing heavy suits and breathing air pumped from the surface, and one diver died.",
+      "Among the finds was a shapeless lump of corroded bronze and wood, about the size of a shoebox, that nobody paid much attention to. In May 1902, an archaeologist named Valerios Stais noticed that it had cracked open, and inside he saw a gear wheel, with tiny triangular teeth.",
+      "No one had thought the ancient Greeks could make anything like it. Over the next century, scientists studied it with X-rays and, in 2005, with powerful CT scanners that let them see inside the fragments in 3D. They counted at least thirty bronze gears, some with more than two hundred teeth, and found thousands of tiny letters of instructions engraved inside.",
+      "It turned out to be an astronomical calculator, made about 2,100 years ago, perhaps based on ideas from the astronomer Hipparchus or the inventor Archimedes. By turning a handle, you could see on its dials where the Sun and Moon would be in the sky on any date, the phase of the Moon, and when eclipses would happen. It probably also showed the planets. One dial even showed the four-year cycle of the Olympic Games.",
+      "The Antikythera Mechanism is often called the world’s oldest known computer. Nothing as complex has been found from the next thousand years. It is now in the National Archaeological Museum in Athens, and scientists are still working out its secrets."
     ],
     "connectsTo": [
       "discovery-of-x-rays-rontgen-1895",
@@ -8026,6 +9057,26 @@ window.STORIES = [
     ],
     "imageArticles": [
       "Antikythera mechanism"
+    ],
+    "kidPictures": [
+      [
+        "File:Antikythera island seen from ferry from Kissamos.jpg"
+      ],
+      [
+        "File:Antikythera Ephebe Upper Body.jpg"
+      ],
+      [
+        "File:Antikythera Fragment G (Front).webp"
+      ],
+      [
+        "File:Antikythera Fragment A (Front).webp"
+      ],
+      [
+        "File:Antikythera model front panel Mogi Vicentini 2007.JPG"
+      ],
+      [
+        "File:Archäologisches Nationalmuseum Athen.jpg"
+      ]
     ]
   },
   {
@@ -8034,10 +9085,21 @@ window.STORIES = [
     "chapter": "Archaeology",
     "year": 1911,
     "when": "1911",
-    "kids": [],
+    "kids": [
+      "High in the mountains of Peru, the Incas built a city on a mountaintop.",
+      "Their stone walls fit together perfectly.",
+      "Later, people left, and the jungle grew over it.",
+      "Local farmers knew it was there.",
+      "In 1911, a local boy led an explorer up to see it.",
+      "Now, people from all over the world come to visit!"
+    ],
     "story": [
-      "High above the rushing Urubamba River in Peru, Inca stonemasons shaped fitted granite blocks into walls, plazas, and agricultural terraces along a steep mountain ridge.",
-      "While local farmers knew the site and farmed nearby land, it remained largely unknown to the wider outside world until July 1911, when local guides—including a young boy named Pablito Alvarez—led Hiram Bingham's expedition up the overgrown slope to the stone ruins of Machu Picchu."
+      "High in the Andes mountains of Peru, on a narrow ridge between two peaks, far above the roaring Urubamba River, lies Machu Picchu. It was built by the Incas around 1450, probably as a royal estate for the emperor Pachacuti, a mountain retreat where he and his court could stay. It had palaces, temples, fountains, houses and hundreds of stepped farming terraces clinging to the steep slopes.",
+      "Its stone walls are a marvel. Inca masons shaped big granite blocks so carefully that they fit together without mortar, so tightly that you can’t slip a knife blade between them. When earthquakes shake the ground, the stones bounce and settle back into place. Channels carried spring water through the city to sixteen stone fountains, one after another.",
+      "Machu Picchu was used for less than a hundred years. After the Spanish conquered the Inca Empire in the 1530s, it was abandoned. Remarkably, the Spanish never found it, so it was never looted or destroyed. Over the centuries the jungle grew over much of it.",
+      "Local farmers knew it was there. A few families even lived and farmed on its terraces. But the outside world knew almost nothing about it.",
+      "In July 1911, an American explorer and teacher named Hiram Bingham was searching for the last Inca strongholds. A local farmer, Melchor Arteaga, offered to guide him up the steep mountainside in pouring rain, for a small payment. At the top, a family farming there sent a young boy, Pablito Alvarez, to lead Bingham to the ruins. Bingham was amazed by the beautiful walls appearing out of the jungle.",
+      "Bingham came back with expeditions to clear the site and study it, and photographs of Machu Picchu in National Geographic magazine made it famous around the world. He took thousands of objects back to Yale University in the United States; after a long dispute, they were returned to Peru in 2011 and 2012. Today, Machu Picchu is one of the most famous places on Earth. In 2007 it was voted one of the New Seven Wonders of the World."
     ],
     "connectsTo": [
       "inca-empire-chasquis-and-atahualpa",
@@ -8051,6 +9113,26 @@ window.STORIES = [
     ],
     "imageArticles": [
       "Machu Picchu"
+    ],
+    "kidPictures": [
+      [
+        "File:80 - Machu Picchu - Juin 2009 - edit.jpg"
+      ],
+      [
+        "File:Machu Picchu, Perú, 2015-07-30, DD 43.JPG"
+      ],
+      [
+        "File:Peru Machu Picchu Sunrise.jpg"
+      ],
+      [
+        "File:Llama on Machu Picchu.jpg"
+      ],
+      [
+        "File:Hiram Bingham 1912 at Machu Picchu (cropped).jpg"
+      ],
+      [
+        "File:Peru Machu Picchu Sunrise 2.jpg"
+      ]
     ]
   },
   {
@@ -8059,10 +9141,21 @@ window.STORIES = [
     "chapter": "Archaeology",
     "year": 1922,
     "when": "1922",
-    "kids": [],
+    "kids": [
+      "Kings of Egypt were buried with treasures, in secret tombs.",
+      "Robbers found most of them. But one tomb was still hidden.",
+      "Workers found a stone step, then stairs going down.",
+      "Howard Carter peeked in: \"I see wonderful things!\"",
+      "Inside were golden treasures for a young king named Tutankhamun.",
+      "His beautiful golden mask is in a museum today."
+    ],
     "story": [
-      "By 1922, archaeologists had searched Egypt's Valley of the Kings for years, and most royal tombs had already been robbed in antiquity—leaving Howard Carter with little to show for long seasons of digging.",
-      "In early November 1922, right as a season backed by Lord Carnarvon was getting underway, workers uncovered a stone step cut into the valley floor leading to a plastered door. Inside lay the remarkably intact tomb of young King Tutankhamun, filled with treasures that opened a vivid window into ancient Egypt."
+      "The pharaohs of ancient Egypt were buried with treasures to take into the afterlife. Many were buried in tombs cut into the rock of the Valley of the Kings, near the city of Luxor. But almost all of those tombs had been broken into and robbed, often in ancient times.",
+      "A British archaeologist named Howard Carter believed that one king’s tomb was still missing: Tutankhamun, a young pharaoh who ruled about 3,300 years ago and died at about nineteen. For years, paid by a wealthy Englishman, Lord Carnarvon, Carter searched the valley, moving tons of rubble and finding almost nothing. In 1922, Lord Carnarvon told him there was money for just one more season.",
+      "On November 4, 1922, just days into that last season, a water boy, according to one story, or a workman, uncovered a stone step cut into the rock. Workers cleared a staircase of sixteen steps leading down to a sealed doorway. Carter covered it back up and sent a telegram to Lord Carnarvon in England, who hurried to Egypt.",
+      "On November 26, Carter made a small hole in the second sealed door, held up a candle, and peered in. Hot air rushed out, making the flame flicker. As his eyes adjusted, details emerged from the darkness: strange animals, statues and gold, everywhere the glint of gold. Lord Carnarvon asked, \"Can you see anything?\" Carter replied, \"Yes, wonderful things.\"",
+      "The tomb held more than five thousand objects: golden couches shaped like animals, chariots, a golden throne, jewelry, weapons, toys, board games, food, and even a lock of his grandmother’s hair. It took Carter and his team about ten years to record and remove everything carefully. In 1925 they opened the king’s nested coffins. The innermost one was made of solid gold, and on the young king’s head was a gold mask with blue stripes of glass and lapis lazuli.",
+      "Tutankhamun was not one of Egypt’s greatest pharaohs. He is famous because his tomb, small and hidden under rubble from later tombs, was almost untouched. When Lord Carnarvon died a few months after the opening, newspapers made up stories about a \"mummy’s curse,\" but there was no curse: Carter lived for many more years. Today Tutankhamun’s treasures are in the Grand Egyptian Museum near the pyramids of Giza."
     ],
     "connectsTo": [
       "deir-el-medina-workers-strike",
@@ -8076,6 +9169,26 @@ window.STORIES = [
     ],
     "imageArticles": [
       "Mask of Tutankhamun"
+    ],
+    "kidPictures": [
+      [
+        "File:Luxor Valley of the Kings R01.jpg"
+      ],
+      [
+        "File:Tourists outside Tutankhamun's tomb, February 1923.jpg"
+      ],
+      [
+        "File:Tut-ench-Amun - ein agyptisches Konigsgrab Bd. 1 1924 (151709708).jpg"
+      ],
+      [
+        "File:Tutankhamun tomb photographs 2 020.jpg"
+      ],
+      [
+        "File:Tutankhamun throne 3.jpg"
+      ],
+      [
+        "File:Mask of Tutankhamun in 2025.jpg"
+      ]
     ]
   },
   {
@@ -8084,10 +9197,21 @@ window.STORIES = [
     "chapter": "Archaeology",
     "year": 1939,
     "when": "1939",
-    "kids": [],
+    "kids": [
+      "A woman wondered what was inside the grassy hills on her land.",
+      "A digger named Basil Brown found rows of old iron rivets.",
+      "It was the shape of a giant ship, buried in the sand!",
+      "Inside were treasures for a king.",
+      "There was even a helmet with a face mask!",
+      "Today, you can see the treasures in a museum."
+    ],
     "story": [
-      "In the summer of 1939, as war clouds gathered in Europe, excavator Basil Brown carefully dug into a grassy mound at Sutton Hoo in Suffolk, England.",
-      "Beneath the soil lay the ghost of a 90-foot wooden ship—the wood had decayed away, yet iron rivets and stained sand preserved its exact curved shape—holding a dazzling hoard of Anglo-Saxon jewelry, coins, weapons, and a decorated helmet. The burial showed early medieval England was far from a dark age of crude crafts."
+      "In Suffolk, in the east of England, there is a place called Sutton Hoo, with a group of low, grassy mounds overlooking a river. The land belonged to a widow named Edith Pretty. She wondered what might be inside the mounds, and in 1938 she hired a local self-taught archaeologist, Basil Brown, to dig into them.",
+      "Basil Brown had left school at twelve, but he had taught himself astronomy, geology and archaeology, and he was very skillful. In 1939, he began digging into the biggest mound. He soon found iron rivets, the kind used to hold the planks of a wooden ship together, still in neat rows.",
+      "The wood of the ship had rotted away completely over 1,300 years, but it had left its exact shape as a \"ghost\" in the sand: dark stains where the planks had been, with the iron rivets still in place. Brown carefully uncovered it with a trowel and even a paintbrush. It was a ship about 27 meters long, which had been dragged up from the river and buried in a trench, with a burial chamber in the middle.",
+      "As news spread, expert archaeologists arrived and took over the digging of the chamber. They found an astonishing treasure: a magnificent iron helmet decorated with bronze, with a face mask; gold buckles and shoulder clasps decorated with garnets; a sword; a shield; silver bowls from the eastern Mediterranean; drinking horns; and coins from France. It was the richest burial ever found in Britain.",
+      "There was no body left, because the acidic sandy soil had dissolved it. But most experts think it was the grave of Raedwald, a king of the East Angles, who died around 624. The treasures showed that the so-called Dark Ages in England were not so dark after all: these people were skilled craftsmen who traded across Europe.",
+      "The discovery came just weeks before the Second World War began, and the treasures were hidden for safety in a London Underground tunnel. Edith Pretty generously gave them all to the nation. Today they are in the British Museum, and the helmet, rebuilt from hundreds of rusty fragments, is one of the most famous objects in Britain."
     ],
     "connectsTo": [
       "why-english-has-two-words-cow-beef-pig-pork"
@@ -8100,6 +9224,26 @@ window.STORIES = [
     ],
     "imageArticles": [
       "Sutton Hoo helmet"
+    ],
+    "kidPictures": [
+      [
+        "File:Reconstructed burial mound at Sutton Hoo - geograph.org.uk - 5581449.jpg"
+      ],
+      [
+        "File:Old iron and rivets - geograph.org.uk - 7962285.jpg"
+      ],
+      [
+        "File:SHIP MED.jpg"
+      ],
+      [
+        "File:Anglo-Saxon Shoulder Clasp from Sutton Hoo Burial, 625-630 AD.jpg"
+      ],
+      [
+        "File:Replica of Sutton Hoo helmet - geograph.org.uk - 7020637.jpg"
+      ],
+      [
+        "File:British Museum Great Court, London, UK - Diliff.jpg"
+      ]
     ]
   },
   {
@@ -8108,10 +9252,21 @@ window.STORIES = [
     "chapter": "Archaeology",
     "year": 1940,
     "when": "1940",
-    "kids": [],
+    "kids": [
+      "Four teenagers and a dog found a hole in the woods.",
+      "They crawled down into a dark cave, with a little lamp.",
+      "The walls were covered with paintings of animals!",
+      "People painted them more than 17,000 years ago!",
+      "They used colors made from rocks, and their fingers.",
+      "To keep the paintings safe, people now visit a copy of the cave."
+    ],
     "story": [
-      "In September 1940, four French teenagers—Marcel Ravidat, Jacques Marsal, Georges Agnel, and Simon Coencas—were out in the woods near Montignac when a dog named Robot disappeared into a hole near an uprooted tree.",
-      "Crawling down a steep shaft into the dark, they found vast chambers painted with charging aurochs, horses, and deer made roughly 17,000 years ago using mineral pigments. Later, breathing, mold, and light threatened the delicate art, so the original cave was closed and faithful replicas were created for visitors."
+      "On September 8, 1940, an eighteen-year-old named Marcel Ravidat was walking in the woods on a hill above the town of Montignac, in southwest France, with his dog, Robot. The dog ran over to a hole left where a tree had fallen. Marcel had heard local legends of a secret tunnel that led to treasure. He took a look, then decided to come back better prepared.",
+      "On September 12, he came back with three friends, Jacques Marsal, Georges Agnel and Simon Coencas, aged between thirteen and sixteen. They widened the hole, slid down a steep shaft, and found themselves in the dark, with only a little oil lamp. As they lifted the lamp, they saw them: paintings of animals all over the walls and ceiling. Huge black bulls, red cows, horses, deer, and even a strange spotted creature, seeming to run and leap in the flickering light.",
+      "The boys promised to keep it a secret, and came back the next days to explore further. Then they told their teacher, Léon Laval, who called in experts. One of them, the priest and prehistory expert Henri Breuil, called it \"the Sistine Chapel of prehistory.\"",
+      "The paintings were made about 17,000 years ago, during the last Ice Age, by people who hunted the animals they painted. There are about six hundred paintings and about fifteen hundred engravings. The artists made paints from minerals, like red and yellow ochre and black manganese, ground into powder. They painted with their fingers, with pads of moss or fur, and by blowing paint through hollow bones. They used the bumps of the cave walls to make the animals look rounded and alive, and worked by the light of little stone lamps burning animal fat. Some paintings are high up, so they must have built scaffolding.",
+      "After the war, the cave was opened to visitors, and more than a thousand people a day came. But their breath, the warmth of their bodies, and the lights caused green mold and white crystals to grow on the walls, threatening the paintings. In 1963 the cave was closed to the public forever.",
+      "So that people can still see the art, exact copies have been built nearby, called Lascaux II and Lascaux IV, with every painting carefully reproduced. Jacques Marsal became one of the cave’s guardians and spent much of his life looking after it."
     ],
     "connectsTo": [
       "michelangelo-and-sistine-ceiling",
@@ -8125,6 +9280,26 @@ window.STORIES = [
     ],
     "imageArticles": [
       "Lascaux"
+    ],
+    "kidPictures": [
+      [
+        "File:Sous-bois Dordogne.jpg"
+      ],
+      [
+        "File:Lascaux entrance.jpg"
+      ],
+      [
+        "File:Lascaux painting.jpg"
+      ],
+      [
+        "File:Lascaux horse replica.jpg"
+      ],
+      [
+        "File:Red Ochre 2.jpg"
+      ],
+      [
+        "File:Lascaux II, Salle des taureaux-4970.jpg"
+      ]
     ]
   },
   {
@@ -8133,10 +9308,21 @@ window.STORIES = [
     "chapter": "Archaeology",
     "year": 1947,
     "when": "1947",
-    "kids": [],
+    "kids": [
+      "Near the Dead Sea, there are dry cliffs full of caves.",
+      "A young shepherd threw a stone into a cave, and heard something break.",
+      "Inside were old clay jars, with scrolls inside them!",
+      "The scrolls were about 2,000 years old.",
+      "They had copies of very old books, written very carefully.",
+      "Today, they are kept in a museum with a roof shaped like a jar lid."
+    ],
     "story": [
-      "Near the rugged cliffs above the Dead Sea in 1946 or 1947, a young shepherd searching for a stray animal threw a stone into a dark cave opening and heard the clink and crack of breaking clay.",
-      "Inside were tall pottery jars holding old leather and papyrus scrolls wrapped in linen—the first of the Dead Sea Scrolls. Dating mostly from roughly two thousand years ago, the scrolls became one of the most important manuscript discoveries for studying ancient history and scripture."
+      "The Dead Sea, between Israel, the West Bank and Jordan, is the lowest place on land on Earth, and so salty that people float in it. Along its western shore rise dry, rocky cliffs, full of caves.",
+      "In late 1946 or early 1947, a young Bedouin shepherd named Muhammad edh-Dhib was looking for a lost goat near a place called Qumran. He threw a stone into a cave opening in the cliff and heard something break, like pottery. When he and his cousins climbed in later, they found tall clay jars, and inside some of them were rolled-up scrolls wrapped in linen.",
+      "The shepherds didn’t know what they had. They sold the scrolls to an antiques dealer in Bethlehem, and from there they passed to scholars. One of them, a professor named Eleazar Sukenik, realized they were extremely old. In the following years, archaeologists and Bedouin searched the other caves of the area, and found pieces of about nine hundred scrolls in eleven caves, many of them in tens of thousands of tiny fragments.",
+      "The scrolls were written mostly about two thousand years ago, between about 250 BC and AD 68, in Hebrew, Aramaic and Greek, on animal skin and papyrus. Many are copies of books of the Hebrew Bible, a thousand years older than any copies known before. One, the Great Isaiah Scroll, is more than seven meters long and almost complete. Others are rules, hymns, calendars and writings of a Jewish community of that time.",
+      "When scholars compared them with later copies, they found that the texts had been copied with remarkable care over a thousand years, with mostly small differences. The scrolls also taught historians a great deal about Jewish life and beliefs at the time of the Second Temple in Jerusalem.",
+      "The very dry desert air had preserved them. Today, many of the scrolls are kept in a special building in Jerusalem called the Shrine of the Book, whose white roof is shaped like the lid of one of the jars they were found in. Scientists have photographed them in very high detail and put the images online, so anyone in the world can see them."
     ],
     "connectsTo": [
       "gutenberg-movable-type-and-jikji"
@@ -8150,6 +9336,26 @@ window.STORIES = [
     "imageArticles": [
       "Qumran Caves",
       "Qumran"
+    ],
+    "kidPictures": [
+      [
+        "File:Qumran cliffs.jpg"
+      ],
+      [
+        "File:Cave in Qumran historical place bible scrolls.jpg"
+      ],
+      [
+        "File:Dead Sea Scrolls jars.jpg"
+      ],
+      [
+        "File:Psalms Scroll.jpg"
+      ],
+      [
+        "File:Psalms Scroll 11Q5.jpg"
+      ],
+      [
+        "File:Shrine of the Book 20180705.jpg"
+      ]
     ]
   },
   {
@@ -8158,13 +9364,21 @@ window.STORIES = [
     "chapter": "Archaeology",
     "year": 1974,
     "when": "1974",
-    "kids": [],
+    "kids": [
+      "Farmers in China were digging a well to find water.",
+      "Instead, they found pieces of a clay man!",
+      "It was part of a huge army of clay soldiers, buried long ago.",
+      "They were made to guard the First Emperor of China.",
+      "Every soldier has a different face!",
+      "There are even clay horses and chariots!"
+    ],
     "story": [
-      "In March 1974, a group of farmers in Shaanxi province in China were digging a well in a dry field to find water for their crops. Instead of hitting water, their shovels struck something hard and baked.",
-      "When they dug further, they uncovered a life-size head and torso made of baked clay—terracotta.",
-      "Archaeologists arrived and realized the farmers had stumbled onto the edge of a staggering underground army buried more than two thousand years earlier to guard the tomb of Qin Shi Huang, the First Emperor.",
-      "Across huge underground vaults—some still filled with ash and timber beams from an ancient fire—teams have uncovered thousands of life-size warriors: archers kneeling with crossbows, armored infantry, officers, and clay horses pulling wooden chariots.",
-      "What makes them extra striking is that they aren't identical cookie-cutter statues. Craftsmen shaped different hairstyles, armor patterns, and expressions, and painted them in bright colors before burying them—though much of the paint flaked off once exposed to air."
+      "In March 1974, during a drought, a group of farmers in Lintong, near the city of Xi’an in China, were digging a well to find water for their crops. Instead of water, their shovels struck something hard: pieces of baked clay, called terracotta. One of the farmers, Yang Zhifa, found what he first thought was part of an old pot.",
+      "As they dug further, they uncovered a life-size head and body made of clay. A local museum worker, Zhao Kangmin, realized it might be important, and started gluing the pieces together. Soon, archaeologists arrived and realized the farmers had found the edge of something extraordinary.",
+      "Buried about 1.5 kilometers from the giant tomb mound of Qin Shi Huang, the First Emperor of China, who died in 210 BC, was an underground army. In huge pits, lined up in battle formation, stood thousands of life-size soldiers made of terracotta, with horses and wooden chariots. They had been placed there more than two thousand years ago to guard the emperor in the afterlife.",
+      "So far, archaeologists have found around two thousand warriors, and estimate there are about eight thousand in all, still mostly buried. There are archers kneeling and standing, foot soldiers in armor, cavalrymen beside their horses, and generals. No two faces seem quite the same: craftsmen shaped different hairstyles, beards, armor and expressions. Many of them held real bronze weapons, some still sharp.",
+      "When they were made, the soldiers were painted in bright colors: red, green, blue, purple, with pink faces. But when they are dug up, the paint, exposed to the dry air, can curl and flake off in minutes. That is one reason archaeologists dig very slowly and carefully, waiting for better ways to protect the colors.",
+      "The emperor’s own tomb, under the nearby mound, has never been opened. Ancient records describe it as a model of his empire, with rivers of mercury. Today, the Terracotta Army is one of the most famous archaeological sites in the world, and the farmers who found it became well known; some of them even signed books for visitors at the museum."
     ],
     "connectsTo": [
       "first-emperor-of-china"
@@ -8181,6 +9395,26 @@ window.STORIES = [
     ],
     "imageArticles": [
       "Terracotta Army"
+    ],
+    "kidPictures": [
+      [
+        "File:Shaanxi Countryside (9911312203).jpg"
+      ],
+      [
+        "File:Qin Terracotta Warrior 08.jpg"
+      ],
+      [
+        "File:51714-Terracota-Army.jpg"
+      ],
+      [
+        "File:Terracotta Army General Sculpture.jpg"
+      ],
+      [
+        "File:2011 Qin Terracotta Kneeling Archer.jpg"
+      ],
+      [
+        "File:Qin Terracotta Army Horses, Pit 1.jpg"
+      ]
     ]
   },
   {
@@ -8189,10 +9423,21 @@ window.STORIES = [
     "chapter": "Archaeology",
     "year": 1985,
     "when": "1985",
-    "kids": [],
+    "kids": [
+      "The Titanic sank long ago, deep in the ocean.",
+      "Nobody knew exactly where it was.",
+      "Scientists towed a camera sled close to the sea floor.",
+      "In 1985, a giant round boiler appeared on the screen. They found it!",
+      "A little submarine went down to look.",
+      "Now the Titanic is slowly turning to rust on the sea floor."
+    ],
     "story": [
-      "More than seventy years after the RMS Titanic sank in April 1912, nobody knew its exact resting place on the deep ocean floor more than two miles down.",
-      "In 1985, oceanographer Robert Ballard led a search using deep-sea imaging gear, aided by a Cold War agreement with the U.S. Navy to inspect two sunken submarines while searching for Titanic. Realizing that debris from a sinking ship trails behind it in currents, Ballard's team tracked a line of wreckage first—leading straight to Titanic's boilers and broken hull on September 1, 1985."
+      "The Titanic sank in the North Atlantic in April 1912, after hitting an iceberg. For more than seventy years, no one knew exactly where it lay. It was nearly four kilometers deep, in total darkness, and the position its crew had radioed that night turned out to be a few miles off. Several expeditions searched and failed.",
+      "Robert Ballard was an American ocean scientist who explored the deep sea. He wanted to find the Titanic. But deep-sea expeditions are very expensive. In the 1980s, the U.S. Navy paid for his new deep-sea camera system, but gave him a secret mission first: to visit and photograph the wrecks of two American nuclear submarines, Thresher and Scorpion, which had sunk in the 1960s. Only if there was time left over could he look for the Titanic.",
+      "Studying the submarine wrecks taught Ballard something important. When a ship sinks, it leaves a long trail of debris, smaller and lighter pieces scattered over a wide area by the currents. A trail is much easier to find than one ship. So instead of looking for the hull, he would look for the trail.",
+      "In 1985, working with a French team led by Jean-Louis Michel, who had first searched with sonar, Ballard towed a sled of video cameras called Argo back and forth just above the sea floor, watching the pictures in shifts, day and night. He had only about twelve days left.",
+      "At about one o’clock in the morning on September 1, 1985, pieces of metal appeared on the screen. Then a huge round boiler, like the ones in the Titanic. They had found it. The crew cheered; then, remembering that more than 1,500 people had died there, they held a moment of silence.",
+      "They found that the Titanic had broken in two as it sank, which some survivors had said, and the two halves lay about 600 meters apart. The next year, Ballard went down himself in a small submarine called Alvin, and a little robot named Jason Jr. peered inside. He asked people not to take things from the wreck, to respect it as a grave. Today, tiny iron-eating bacteria are slowly turning the wreck into long rusty icicles, called rusticles, and one day it will crumble away."
     ],
     "connectsTo": [
       "deepest-place-in-the-ocean-trieste-1960",
@@ -8210,6 +9455,26 @@ window.STORIES = [
     ],
     "imageArticles": [
       "Wreck of the Titanic"
+    ],
+    "kidPictures": [
+      [
+        "File:Titanic leaving Southampton.png"
+      ],
+      [
+        "File:Atlantic ocean waves and wind patterns.jpg"
+      ],
+      [
+        "File:RV Knorr-port side (2012 Woods Hole).jpg"
+      ],
+      [
+        "File:Olympic's boilers.jpg"
+      ],
+      [
+        "File:ALVIN submersible.jpg"
+      ],
+      [
+        "File:Detached rusticles hires.jpg"
+      ]
     ]
   },
   {
@@ -8218,10 +9483,21 @@ window.STORIES = [
     "chapter": "Archaeology",
     "year": 1991,
     "when": "1991",
-    "kids": [],
+    "kids": [
+      "Two hikers were walking high in the snowy mountains.",
+      "They saw someone frozen in the melting ice.",
+      "He was more than 5,000 years old! People called him Ötzi.",
+      "He had a coat of animal skin, and shoes stuffed with grass.",
+      "He carried a copper axe, a bow, and arrows.",
+      "Today, scientists study him in a museum, kept as cold as ice."
+    ],
     "story": [
-      "In September 1991, German hikers Erika and Helmut Simon were walking near a high ridge in the Ötztal Alps along the Italian-Austrian border when they spotted the upper body of a figure frozen in melting ice.",
-      "Scientists realized he wasn't a modern mountaineer—he was a Copper Age traveler who lived around 5,300 years ago, preserved by cold and ice. His stitched hide clothing, grass-insulated shoes, copper-bladed axe, and clues from tests and scans turned him into a remarkable time capsule of prehistoric life."
+      "On September 19, 1991, two hikers from Germany, Erika and Helmut Simon, were walking high in the Ötztal Alps, on the border between Austria and Italy, more than 3,200 meters up. That summer had been unusually warm, and the glaciers had melted back more than usual. In a rocky gully, they saw a brown shape sticking out of the melting ice: the head and shoulders of a person.",
+      "At first, everyone thought it was a mountaineer who had died in an accident in recent years. Police and rescuers used a jackhammer and ski poles to free the body from the ice, damaging it a little. But when an archaeologist, Konrad Spindler, looked at the axe found next to the body, he realized it was more than 4,000 years old. The man in the ice was about 5,300 years old, older than the pyramids of Egypt.",
+      "He was nicknamed Ötzi, after the valley. He had been preserved, almost like a natural mummy, by the cold and the ice. It was the oldest naturally preserved human body ever found in Europe, with his skin, organs, clothes and equipment.",
+      "His clothes and tools tell us how people lived in the Copper Age. He wore a coat made of strips of goat and sheep skin, leggings, a loincloth, a bearskin hat, and shoes stuffed with grass to keep his feet warm. He carried a copper axe, which was rare and valuable, a flint knife, a quiver of arrows, an unfinished longbow, a backpack frame, two birch-bark containers, one used to carry embers to start a fire, and a pouch with a fire-starting kit. He even carried mushrooms threaded on a leather strip, which may have been a medicine. He had more than sixty tattoos, simple lines and crosses made by rubbing charcoal into small cuts, mostly on his joints; scientists think they may have been a kind of treatment for aches.",
+      "By studying the food in his stomach, scientists learned that his last meal was ibex meat, a wild mountain goat, with grains. Pollen in his gut even told them which season he died in, late spring. Scans showed an arrowhead in his shoulder: he had been shot from behind, and probably died soon after. How and why remains a mystery.",
+      "The border between Austria and Italy runs through the mountains there, and surveyors found that Ötzi was about 90 meters inside Italy. Today he lies in a special cold room at the South Tyrol Museum of Archaeology in Bolzano, Italy, kept at the same temperature as a glacier, where visitors can see him through a small window."
     ],
     "connectsTo": [
       "lucy-and-laetoli-footprints",
@@ -8235,6 +9511,26 @@ window.STORIES = [
     ],
     "imageArticles": [
       "Ötzi"
+    ],
+    "kidPictures": [
+      [
+        "File:Blick vom Signalgipfel des Wilden Freigers nach Westen.jpg"
+      ],
+      [
+        "File:Similaun 7.jpg"
+      ],
+      [
+        "File:Oetzi Memorial.jpg"
+      ],
+      [
+        "File:Ötzi shoe (replica), bearskin with deerskin upper, internal cage of twined linden bark, padded grass insulation - Bata Shoe Museum - DSC00004.JPG"
+      ],
+      [
+        "File:ReconstructedOetziAxe.jpg"
+      ],
+      [
+        "File:SouthTyrolArchaeologyMuseum.JPG"
+      ]
     ]
   },
   {
@@ -8243,10 +9539,21 @@ window.STORIES = [
     "chapter": "Archaeology",
     "year": 2012,
     "when": "2012",
-    "kids": [],
+    "kids": [
+      "Long ago, a king named Richard was killed in a battle.",
+      "He was buried in a church, but later the church was knocked down.",
+      "Over time, everyone forgot where he was buried.",
+      "In 2012, people dug in a parking lot to look for him.",
+      "They found his bones! Scientists checked his DNA to be sure.",
+      "Now he is buried in a grand church, with a proper funeral."
+    ],
     "story": [
-      "After King Richard III died fighting at the Battle of Bosworth Field in 1485, his body was taken to Leicester and buried in the church of the Grey Friars—but centuries later, after the friary was torn down, nobody knew where his grave lay.",
-      "In 2012, archaeologists began digging trenches inside a city council car park in Leicester and soon uncovered a skeleton showing severe curvature of the spine (scoliosis) and battle wounds. Genetic comparison with living descendants on his sister's line confirmed the remains belonged to King Richard III."
+      "In 1485, King Richard III of England was killed fighting at the Battle of Bosworth Field, the last English king to die in battle. The winner, Henry Tudor, became King Henry VII. Richard’s body was taken to the nearby town of Leicester and buried quickly in the church of a group of friars, called the Greyfriars, without much ceremony.",
+      "About fifty years later, King Henry VIII closed the monasteries. The friary was torn down, and over the centuries houses, gardens and roads were built over the land. People forgot exactly where the church had been. There was even a legend that Richard’s bones had been dug up and thrown into the river.",
+      "In the 2000s, a writer named Philippa Langley, who belonged to a society that studies Richard III, became determined to find him. Using old maps, historian John Ashdown-Hill and others worked out that the friary church had probably stood under what was now a parking lot belonging to the local council. Langley raised money, and convinced archaeologists from the University of Leicester to dig.",
+      "In August 2012, they began cutting trenches through the asphalt of the parking lot. Langley later said that when she walked over one spot, marked with a painted letter \"R\" meaning \"reserved,\" she had a strange feeling. On the very first day, in the first trench, almost under that spot, the archaeologists found human leg bones.",
+      "The skeleton belonged to a man in his early thirties, with a strongly curved spine, a condition called scoliosis, which matched old descriptions of Richard’s uneven shoulders. The skull had several battle wounds. Most amazingly, scientists compared its DNA with two living relatives of Richard’s family, descendants of his sister, including a furniture maker in London named Michael Ibsen. They matched. In February 2013, the University announced that, beyond reasonable doubt, the skeleton was King Richard III.",
+      "In 2015, more than 500 years after he died, Richard III was reburied in Leicester Cathedral, with a royal funeral, watched by crowds and on television. The parking lot became a visitor center telling his story, built around the very spot where he was found."
     ],
     "connectsTo": [
       "shakespeare-globe-and-first-folio-1623"
@@ -8259,6 +9566,26 @@ window.STORIES = [
     ],
     "imageArticles": [
       "Richard III of England"
+    ],
+    "kidPictures": [
+      [
+        "File:British - Richard III - Google Art Project.jpg"
+      ],
+      [
+        "File:The ruins of a medieval Franciscan Friary - geograph.org.uk - 7392902.jpg"
+      ],
+      [
+        "File:Leicester Cathedral south facade.jpg"
+      ],
+      [
+        "File:Greyfriars Car Park, Cardiff - geograph.org.uk - 5503383.jpg"
+      ],
+      [
+        "File:DNA double helix horizontal.png"
+      ],
+      [
+        "File:Tomb of Richard III (2).jpg"
+      ]
     ]
   },
   {
@@ -8267,10 +9594,21 @@ window.STORIES = [
     "chapter": "Archaeology",
     "year": 2012,
     "when": "2012",
-    "kids": [],
+    "kids": [
+      "In Cambodia, there is a giant temple called Angkor Wat.",
+      "Around it, there was once a huge city.",
+      "But the jungle grew over it, and hid it.",
+      "Scientists flew over it, shining lasers down through the trees.",
+      "The lasers made a map of the ground under the jungle!",
+      "They found streets, ponds, and canals of a lost city!"
+    ],
     "story": [
-      "Visitors to Angkor in Cambodia see towering stone temples like Angkor Wat, yet those temples once sat inside a vast medieval metropolis that supported hundreds of thousands of people.",
-      "Thick tropical forest canopy hid much of the ground beneath it from traditional mapping until archaeologists used LIDAR—firing laser pulses from a helicopter to measure ground height through gaps in leaves. The resulting maps revealed straight roads, canals, water reservoirs, and house mounds spreading far around the temples."
+      "Angkor Wat, in Cambodia, is the largest religious building in the world. It was built in the early 1100s by King Suryavarman II of the Khmer Empire, first as a Hindu temple and later used by Buddhists. Its five towers, shaped like lotus buds, rise over a huge moat, and its walls are covered with carvings of gods, dancers, battles and stories.",
+      "Angkor Wat is just one of many temples in the area. For centuries, Angkor was the capital of the Khmer Empire, which ruled much of Southeast Asia. But in the 1400s the capital moved away, and the jungle grew over much of the land. Monks kept using Angkor Wat, and local people always knew about the temples. When French explorers visited in the 1800s, they marveled at the ruins in the forest.",
+      "The stone temples survived, but the houses, palaces and markets where people lived had been built of wood, which rotted away. The canals, roads and ponds were hidden under thick forest. How big had the city really been? It was hard to tell, because the jungle made it almost impossible to map the ground.",
+      "In 2012, a team led by an Australian archaeologist, Damian Evans, tried a new tool: lidar. A helicopter flew back and forth over the forest, firing hundreds of thousands of laser pulses every second toward the ground. Most bounced off the leaves, but some found tiny gaps and reached the ground below. Computers measured how long each pulse took to bounce back, and removed the trees, creating a 3D map of the bare ground underneath.",
+      "The maps revealed a whole hidden city, laid out in a grid of streets and blocks, with house mounds, ponds, canals, embankments and fields, spreading far beyond the temples. Angkor had been one of the largest cities in the world before modern times, home to perhaps hundreds of thousands of people. In 2015, more flights revealed even more hidden cities in the region.",
+      "The maps also showed how Angkor’s people managed water, with a huge system of canals and reservoirs to store rain from the monsoon. Some archaeologists think floods and droughts that damaged this system may have helped the city decline. Lidar is now used to discover lost cities and roads hidden under forests all around the world."
     ],
     "connectsTo": [
       "machu-picchu-1911"
@@ -8283,6 +9621,26 @@ window.STORIES = [
     ],
     "imageArticles": [
       "Angkor Wat"
+    ],
+    "kidPictures": [
+      [
+        "File:Angkor Wat with its reflection (cropped).jpg"
+      ],
+      [
+        "File:2016 Angkor, Angkor Thom, Bajon (14).jpg"
+      ],
+      [
+        "File:Tree roots and temple, Ta Prohm, Angkor, Cambodia.jpg"
+      ],
+      [
+        "File:Helicopter passing low over forest Helena Valley June 2020.jpg"
+      ],
+      [
+        "File:LIDAR image of the City of Durham, 1m resolution.tiff"
+      ],
+      [
+        "File:Angkor Wat - 012 Moat (8580652653).jpg"
+      ]
     ]
   },
   {
@@ -8291,10 +9649,21 @@ window.STORIES = [
     "chapter": "Arts and Sport",
     "year": -776,
     "when": "776 BC and 1896",
-    "kids": [],
+    "kids": [
+      "Long ago in Greece, people held races at a place called Olympia.",
+      "Athletes ran, wrestled, and threw the discus.",
+      "Winners got a crown made of olive leaves.",
+      "Much later, the Olympic Games started again, in 1896.",
+      "Now athletes come from all over the world.",
+      "The Olympic flame is still lit in Olympia, by the Sun!"
+    ],
     "story": [
-      "Starting in 776 BC according to ancient tradition, Greeks gathered every four years at Olympia to compete in footraces, wrestling, discus, javelin, and chariot races during a sacred truce.",
-      "The ancient games carried on for roughly a thousand years before fading out in late antiquity. In 1896, driven by revival efforts led by Pierre de Coubertin, the modern Olympic Games opened in Athens—where Greek water carrier Spyridon Louis thrilled the crowd by winning the marathon."
+      "According to ancient Greek tradition, the first Olympic Games were held in 776 BC at Olympia, a holy place in southern Greece dedicated to Zeus, the king of the gods. At first, there was just one event: a sprint of about 190 meters, the length of the stadium. The first champion we know of was a cook named Koroibos.",
+      "The Games were held every four years, in summer, and Greek cities sent their best athletes. During the Games, there was a sacred truce, so athletes and fans could travel safely even if their cities were at war. Over time, more events were added: longer races, wrestling, boxing, the pentathlon with discus and javelin, a race in armor, and chariot races. Athletes competed naked, and only men could take part; married women weren’t even allowed to watch.",
+      "Winners didn’t get gold medals. They received a crown of olive leaves, cut from a sacred tree at Olympia. But back home, they were treated as heroes, with statues, poems, and sometimes free meals for life.",
+      "The ancient Games went on for more than a thousand years. They ended around AD 393, after the Roman emperor, a Christian, banned old religious festivals. Over the centuries, Olympia was buried by floods and earthquakes, and forgotten. In the 1870s, German archaeologists dug it out, uncovering the stadium and temples.",
+      "A French educator, Pierre de Coubertin, believed sport could build character and bring nations together in peace. He worked to bring back the Olympic Games for the whole world. The first modern Olympics were held in Athens in 1896, in a rebuilt ancient marble stadium. About 240 athletes from fourteen countries took part. The first modern Olympic champion was an American, James Connolly, in the triple jump. The marathon, a new race inspired by the old legend, was won by a Greek water carrier, Spyridon Louis, to the joy of the crowd.",
+      "Today, the Summer and Winter Olympics bring together thousands of athletes from more than two hundred countries. The five Olympic rings, designed by Coubertin, stand for the five inhabited continents joined together. And before every Games, the Olympic flame is still lit by the rays of the Sun at Olympia, then carried by relay to the host city."
     ],
     "connectsTo": [
       "battle-of-marathon-490-bc",
@@ -8312,6 +9681,26 @@ window.STORIES = [
     ],
     "imageArticles": [
       "Ancient Olympic Games"
+    ],
+    "kidPictures": [
+      [
+        "File:Ancient Olympia Stadium in Greece (51224128585).jpg"
+      ],
+      [
+        "File:Greek vase with runners at the panathenaic games 530 bC.jpg"
+      ],
+      [
+        "File:Kotinos light background.jpg"
+      ],
+      [
+        "File:Athens 1896-The Pan-Athenian stadium from the top of the tiers.jpg"
+      ],
+      [
+        "File:Olympic rings on the Eiffel Tower 2024 (21).jpg"
+      ],
+      [
+        "File:The Olympic Flame lighting ceremony will take place at Ancient Olympia (51224127695).jpg"
+      ]
     ]
   },
   {
@@ -8320,10 +9709,21 @@ window.STORIES = [
     "chapter": "Arts and Sport",
     "year": 1508,
     "when": "1508",
-    "kids": [],
+    "kids": [
+      "Michelangelo was a great artist who carved statues out of marble.",
+      "The Pope asked him to paint a giant ceiling.",
+      "He stood on tall wooden scaffolding, looking up, for four years!",
+      "He painted on wet plaster, before it dried.",
+      "He painted more than 300 people, and stories from the Bible.",
+      "Today, millions of people come to look up at it."
+    ],
     "story": [
-      "Michelangelo saw himself primarily as a sculptor who freed figures from blocks of marble, so when Pope Julius II urged him to paint the huge ceiling of the Sistine Chapel in 1508, Michelangelo wasn't eager.",
-      "Painting in true fresco ('buon fresco') meant laying fresh wet plaster each day and painting fast before it dried, standing and craning upward on wooden scaffolding for roughly four years. The finished vault—with scenes from Genesis including The Creation of Adam—became one of art history's landmarks."
+      "Michelangelo Buonarroti, born in 1475 in Tuscany, Italy, was one of the greatest artists of the Renaissance. He thought of himself first as a sculptor. When he was still in his twenties, he carved the Pietà, a statue of Mary holding Jesus, and then the giant marble David in Florence, more than five meters tall.",
+      "In 1508, Pope Julius II, a powerful and impatient man, asked him to paint the ceiling of the Sistine Chapel in the Vatican, in Rome. Michelangelo didn’t want to. He said painting was not his art, and some say his rivals had suggested him for the job hoping he would fail. But you didn’t say no to the Pope.",
+      "The ceiling is enormous, about forty meters long and thirteen meters wide, curving over twenty meters above the floor. Michelangelo designed a special wooden scaffolding, attached to the walls, so that services could continue in the chapel below. He painted in fresco: each day, fresh wet plaster was spread on a small area, and he painted on it before it dried, so the colors became part of the wall. Any mistake meant chipping off the plaster and starting again.",
+      "He didn’t lie on his back, as people often imagine. He stood, leaning backwards, with his head tipped up and paint dripping onto his face, for hours at a time. He wrote a funny poem complaining about it: his beard pointed to the sky, his belly was squashed under his chin, and his back was bent like a bow. Assistants helped mix colors and plaster, but he painted almost all of it himself.",
+      "It took four years, from 1508 to 1512. The ceiling shows stories from the Book of Genesis, the creation of the world, Adam and Eve, and Noah’s flood, surrounded by more than three hundred figures of prophets, sibyls and others. The most famous scene, the Creation of Adam, shows God reaching out to give life to Adam, their fingers almost touching. Pope Julius was so impatient that he climbed the scaffolding to check, and once threatened to throw Michelangelo off it.",
+      "When it was revealed in 1512, people were amazed. Years later, Michelangelo returned to paint The Last Judgment on the wall behind the altar. Between 1980 and 1994, the ceiling was carefully cleaned, removing centuries of candle soot, and its bright original colors appeared again. Today, millions of visitors come every year to stand beneath it and look up."
     ],
     "connectsTo": [
       "lascaux-cave-paintings-1940",
@@ -8337,6 +9737,26 @@ window.STORIES = [
     ],
     "imageArticles": [
       "Sistine Chapel ceiling"
+    ],
+    "kidPictures": [
+      [
+        "File:Michelangelo's Pieta 5450 cropncleaned edit.jpg"
+      ],
+      [
+        "File:Sistina-interno.jpg"
+      ],
+      [
+        "File:Michelangelo - Sistine Chapel ceiling -6th bay.jpg"
+      ],
+      [
+        "File:Prophet Jonah.jpg"
+      ],
+      [
+        "File:The Creation of Adam perspective fix.jpg"
+      ],
+      [
+        "File:...Look waay up (3576819643).jpg"
+      ]
     ]
   },
   {
@@ -8345,10 +9765,21 @@ window.STORIES = [
     "chapter": "Arts and Sport",
     "year": 1623,
     "when": "1623",
-    "kids": [],
+    "kids": [
+      "William Shakespeare wrote famous plays, long ago in England.",
+      "They were performed in a round theater called the Globe.",
+      "One day, a stage cannon set the roof on fire, and it burned down!",
+      "Many of his plays had never been printed in a book.",
+      "After he died, his friends collected his plays into one big book.",
+      "Thanks to them, we can still read and watch his plays today!"
+    ],
     "story": [
-      "In William Shakespeare's day, playwrights didn't usually publish polished collected books of their plays—scripts belonged to acting companies and were meant to be spoken on stage.",
-      "In June 1613, a theatrical cannon shot during a performance of Henry VIII set the thatched roof of the Globe Theatre ablaze, burning the playhouse to the ground. Seven years after Shakespeare died, two of his fellow actors, John Heminges and Henry Condell, gathered scripts to print the 1623 First Folio—saving eighteen plays that had never appeared in print before."
+      "William Shakespeare was born in 1564 in Stratford-upon-Avon, a market town in England. As a young man he went to London and became an actor and a writer of plays. He wrote about 38 of them, including Romeo and Juliet, Hamlet, Macbeth, A Midsummer Night’s Dream and The Tempest, and he is often called the greatest writer in the English language.",
+      "His acting company built a theater on the south bank of the River Thames in 1599, called the Globe. It was round, open to the sky in the middle, with a thatched straw roof over the galleries. Rich people paid more to sit in the covered seats. Ordinary people paid a penny to stand in the yard in front of the stage, and were called \"groundlings.\" They shouted, cheered, ate and drank during the shows. There was no scenery and no electric light; plays were performed in the afternoon, and all the women’s parts were played by boys.",
+      "On June 29, 1613, during a performance of Shakespeare’s play Henry VIII, a small cannon was fired to celebrate the entrance of the king. A spark landed on the thatched roof. At first nobody noticed. Within an hour, the whole Globe had burned to the ground. Nobody was hurt; one man’s trousers caught fire, and someone put it out with a bottle of ale. The theater was rebuilt the next year, with a tile roof.",
+      "In those days, plays weren’t thought of as serious literature. Scripts belonged to the acting companies, and many were never printed. About half of Shakespeare’s plays had never been published when he died in 1616. Some that had been printed were full of mistakes, written down from memory by actors or audience members.",
+      "Two of Shakespeare’s fellow actors and friends, John Heminges and Henry Condell, wanted to save his plays. They gathered his scripts and the best copies they could find. In 1623, seven years after his death, they published thirty-six plays in one big book, now called the First Folio. Eighteen of them, including Macbeth, The Tempest, Twelfth Night and Julius Caesar, had never been printed before. Without the First Folio, they might have been lost forever.",
+      "About 750 copies were printed, and around 235 survive today, some of them among the most valuable books in the world. And in 1997, a new Globe theater, built as close as possible to the original, with a thatched roof, opened near the old site in London, where Shakespeare’s plays are performed again in the open air."
     ],
     "connectsTo": [
       "gutenberg-movable-type-and-jikji",
@@ -8366,6 +9797,26 @@ window.STORIES = [
     ],
     "imageArticles": [
       "Globe Theatre"
+    ],
+    "kidPictures": [
+      [
+        "File:Birthplace of Shakespeare.jpg"
+      ],
+      [
+        "File:The Globe Theatre, in London, in 2011.jpg"
+      ],
+      [
+        "File:UK - 34 - Globe Theatre - roof catching the evening sun (2997021285).jpg"
+      ],
+      [
+        "File:Bird Feather Feather Paper pen Bird feather made into dipping pen, inkwell, paper, handwritten letter, inkblots, etc. 2505306 Edited 2020.jpg"
+      ],
+      [
+        "File:First Folio - Folger Shakespeare Library - DSC09660.JPG"
+      ],
+      [
+        "File:The stage of Shakespeare's Globe Theatre, Southwark - geograph.org.uk - 267646.jpg"
+      ]
     ]
   },
   {
@@ -8374,10 +9825,21 @@ window.STORIES = [
     "chapter": "Arts and Sport",
     "year": 1821,
     "when": "1821",
-    "kids": [],
+    "kids": [
+      "Sequoyah was a Cherokee silversmith. His language had never been written down.",
+      "He saw others use \"talking leaves,\" marks on paper, to send messages.",
+      "He made a symbol for each sound in the Cherokee language.",
+      "His daughter read out a secret message. It worked!",
+      "Soon, thousands of Cherokee people could read and write.",
+      "Giant sequoia trees may be named after him!"
+    ],
     "story": [
-      "Watching how Europeans used written marks on paper to keep records and send messages across miles, Sequoyah became determined to create a writing system for his own Cherokee language—even though he couldn't read any language himself.",
-      "At first neighbors thought he was chasing a strange hobby, and he tried picture signs and complex marks before realizing a smaller set of symbols for spoken syllables worked cleanly. His 86-character syllabary caught on so quickly that thousands of Cherokee people learned to read and write within a few years."
+      "Sequoyah was a Cherokee silversmith born around 1770 in Tennessee. He could not read or write in any language. The Cherokee language had never been written down at all.",
+      "But Sequoyah saw that white Americans could make marks on paper, which he called \"talking leaves,\" that carried messages across great distances and kept words for the future. He believed his people should have that power too.",
+      "Around 1809, he set to work. At first he tried making a picture for every word, but there were far too many words. He collected thousands of signs and threw the idea away. Then he realized that Cherokee words are made up of a smaller number of sounds, or syllables, like \"ga,\" \"ne,\" \"tsa.\" If he made one symbol for each syllable, anyone who could speak Cherokee could write any word.",
+      "It took him about twelve years. Some neighbors thought he was wasting his time, or even practicing witchcraft. According to some accounts, his wife burned his early work. He kept going, borrowing shapes from English letters he saw in books, though he didn’t know their sounds, and inventing others. In the end he had 86 symbols, later reduced to 85. This kind of writing system is called a syllabary.",
+      "In 1821, he showed it to the Cherokee leaders. To prove it worked, he and his young daughter Ayoka sat apart; the leaders told Sequoyah a message, he wrote it down, and Ayoka, who hadn’t heard it, read it out exactly. The leaders were astonished. Because each symbol matched a sound people already knew, the syllabary was easy to learn. Within a few years, thousands of Cherokee people could read and write.",
+      "In 1828, the Cherokee Nation started its own newspaper, the Cherokee Phoenix, printed in both English and Cherokee. Sequoyah is one of very few people in history to have created a whole writing system on his own. The giant sequoia trees of California may have been named after him, though nobody is sure, and today the Cherokee syllabary is still taught in schools and used on road signs, in books and even on phones."
     ],
     "connectsTo": [
       "navajo-code-talkers-wwii",
@@ -8395,6 +9857,26 @@ window.STORIES = [
     ],
     "imageArticles": [
       "Cherokee syllabary"
+    ],
+    "kidPictures": [
+      [
+        "File:Meadow in the Smoky Mountains (41665h).jpg"
+      ],
+      [
+        "File:Letter in Fanny Longfellow's handwriting signed by Santa Claus to Ernest Longfellow, 24 December 1854 (ec3f701e-b2ce-4035-984d-092dd69f79ac).jpg"
+      ],
+      [
+        "File:Sequoyah painting.jpg"
+      ],
+      [
+        "File:CherokeeBible.jpg"
+      ],
+      [
+        "File:Cherokee Phoenix first issue.jpg"
+      ],
+      [
+        "File:Giant sequoias in Sequoia National Park 2013.jpg"
+      ]
     ]
   },
   {
@@ -8403,10 +9885,21 @@ window.STORIES = [
     "chapter": "Arts and Sport",
     "year": 1824,
     "when": "1824",
-    "kids": [],
+    "kids": [
+      "Beethoven was a great composer and pianist.",
+      "But as he grew older, he slowly went deaf.",
+      "He could still hear the music in his head, and wrote it down.",
+      "His Ninth Symphony had a choir singing a song called \"Ode to Joy.\"",
+      "At the end, he couldn’t hear the audience cheering, so a singer turned him around to see.",
+      "Today, people all over the world sing his \"Ode to Joy.\""
+    ],
     "story": [
-      "Imagine writing music of sweeping power and delicate detail when your own hearing has faded to near silence.",
-      "By the time Ludwig van Beethoven finished his Ninth Symphony in 1824, he was almost entirely deaf, relying on ear trumpets, memory, and an inner musical ear. At the premiere in Vienna, Beethoven stood near the stage—and when the hall erupted in applause at the end, a singer turned him gently around so he could see the waving hands and cheering crowd."
+      "Ludwig van Beethoven was born in 1770 in Bonn, Germany. His father pushed him hard to be a child music star, like Mozart. He became a brilliant pianist and composer, and as a young man moved to Vienna, the music capital of Europe, where he amazed audiences with his playing and his bold, powerful new music.",
+      "But in his late twenties, something terrible began to happen. He started to lose his hearing. First there was a ringing and buzzing in his ears; then he struggled to hear voices and high notes. For a musician, it was a disaster. In 1802, he wrote a letter to his brothers, called the Heiligenstadt Testament, describing his despair and his decision to keep living for the sake of his art.",
+      "He kept composing, and some of his greatest music came after he began to go deaf. He could still hear the music in his head and write it down. He tried ear trumpets, big metal cones, to catch more sound. Toward the end of his life, people wrote what they wanted to say to him in \"conversation books,\" and many of these notebooks survive.",
+      "His Ninth Symphony, finished in 1824, was something new. In its last part, he did something no one had done in a symphony before: he added singers. A choir and four soloists sing a poem by Friedrich Schiller, \"Ode to Joy,\" about all people becoming brothers and sisters.",
+      "The first performance was in Vienna on May 7, 1824. Beethoven, now almost completely deaf, stood on stage beside the conductor, showing the tempos. When the music ended, the audience burst into applause, waving hats and handkerchiefs. But Beethoven, still facing the orchestra, couldn’t hear it. One of the singers, a young contralto named Caroline Unger, gently turned him around so he could see the cheering crowd.",
+      "Beethoven died three years later, in 1827. The tune of the \"Ode to Joy\" is now one of the most famous melodies in the world. It is the anthem of the European Union, and it was played when the Berlin Wall fell in 1989."
     ],
     "connectsTo": [
       "louis-braille-and-raised-dot-writing",
@@ -8420,6 +9913,26 @@ window.STORIES = [
     ],
     "imageArticles": [
       "Symphony No. 9 (Beethoven)"
+    ],
+    "kidPictures": [
+      [
+        "File:Joseph Karl Stieler's Beethoven mit dem Manuskript der Missa solemnis.jpg"
+      ],
+      [
+        "File:Wien Josephinum Hörrohr Beethoven-174751.jpg"
+      ],
+      [
+        "File:Beethoven - Autograph of the Quartet no. 13, III, 71-72.jpg"
+      ],
+      [
+        "File:Orchestra Wellington in concert at the MFC.jpg"
+      ],
+      [
+        "File:Karl Wenzel Zajicek Kärtnertortheater 2.jpg"
+      ],
+      [
+        "File:Musikverein, Viena, Austria, 2020-01-31, DD 170-172 HDR.jpg"
+      ]
     ]
   },
   {
@@ -8428,10 +9941,21 @@ window.STORIES = [
     "chapter": "Arts and Sport",
     "year": 1824,
     "when": "1824",
-    "kids": [],
+    "kids": [
+      "When Louis Braille was little, he had an accident and became blind.",
+      "At school, books for blind children had big bumpy letters. They were hard to read.",
+      "A soldier showed him a code of raised dots, for reading in the dark.",
+      "Louis made it simpler: just six dots for each letter.",
+      "Blind people could read by feeling the dots with their fingertips!",
+      "Today, braille is everywhere, even on elevator buttons."
+    ],
     "story": [
-      "Around age three in Coupvray, France, Louis Braille injured one eye with a sharp awl in his father's leatherworking shop, and infection spread to affect both eyes, leaving him blind.",
-      "Attending the Royal Institute for Blind Youth in Paris, he found raised-letter books slow and bulky to read—until an army officer demonstrated 'night writing,' a code of raised dots designed for reading messages in the dark. Working from that idea as a teenager, Braille created a neat six-dot pattern that let people read smoothly and write with a stylus."
+      "Louis Braille was born in 1809 in Coupvray, a small village near Paris, France. His father made saddles and harnesses for horses. When Louis was three, playing in his father’s workshop, he tried to cut a piece of leather with a sharp tool called an awl, and it slipped into his eye. The wound became infected, and the infection spread to his other eye. By the age of five, he was completely blind.",
+      "Louis was clever and determined. His parents and the village teacher and priest helped him learn. At ten, he won a scholarship to the Royal Institute for Blind Youth in Paris, one of the first schools for blind children in the world.",
+      "The school had books for blind students, with big letters pressed into the paper so they could be felt with fingers. But the letters were hard to tell apart by touch, reading was very slow, and the books were huge and heavy. The school had only a few of them. And students couldn’t write that way themselves.",
+      "In 1821, a former army captain, Charles Barbier, visited the school. He had invented \"night writing,\" a code of raised dots that soldiers could read by touch in the dark, without lighting a lamp that might give away their position. It used patterns of up to twelve dots for sounds, and it was too complicated to use easily, but twelve-year-old Louis saw the idea’s power: dots are much easier to feel than lines.",
+      "Louis spent the next three years improving it, often working late into the night. By the time he was fifteen, in 1824, he had made a much simpler system. Each letter fits in a small cell of just six dots, two across and three down, small enough to feel with one fingertip at once. With 63 possible patterns, there were enough for every letter, numbers, punctuation and even music. Blind people could also write it themselves, using a slate and a pointed stylus to punch the dots.",
+      "His fellow students loved it, but the school’s officials were slow to accept it, and at one point it was even banned there. Braille became a teacher at the school, and died in 1852, at only 43. Two years later, the school officially adopted his system, and it spread around the world. Today, braille is used in almost every language, on books, signs, elevator buttons and even medicine boxes."
     ],
     "connectsTo": [
       "beethovens-ninth-symphony-1824",
@@ -8449,6 +9973,26 @@ window.STORIES = [
     ],
     "imageArticles": [
       "Braille"
+    ],
+    "kidPictures": [
+      [
+        "File:Braille house.JPG"
+      ],
+      [
+        "File:Tales of the Birds by William Warde Fowler - embossed cover.jpg"
+      ],
+      [
+        "File:Comparative Lettering Hauy-Barbier-Braille.tif"
+      ],
+      [
+        "File:Medidas da cela de braille no Documento técnico B 1.jpg"
+      ],
+      [
+        "File:A person reading a braille book.jpg"
+      ],
+      [
+        "File:Elevator panel with Braille.jpg"
+      ]
     ]
   },
   {
@@ -8457,10 +10001,21 @@ window.STORIES = [
     "chapter": "Arts and Sport",
     "year": 1877,
     "when": "1877",
-    "kids": [],
+    "kids": [
+      "Long ago, sounds disappeared as soon as they were made.",
+      "Thomas Edison built a machine with a cylinder wrapped in tinfoil.",
+      "He shouted, \"Mary had a little lamb!\" into it.",
+      "Then the machine played his voice back!",
+      "Later, people listened to music at home on records.",
+      "Now we can listen to recorded music everywhere!"
+    ],
     "story": [
-      "Before the late 1870s, no machine could capture a human voice or a song and play it back later—every performance was gone as soon as the sound waves faded.",
-      "In 1877, working at his Menlo Park laboratory, Thomas Edison sketched a cylinder machine wrapped in a sheet of tinfoil: sound vibrations moved a diaphragm and needle to press tiny grooves into the foil. When Edison spoke 'Mary had a little lamb' and turned the crank back to the start, the machine played his voice back, astonishing listeners who wondered if a trick was being played."
+      "Before 1877, every sound in the world vanished as soon as it was made. You could write down words or music, but no one had ever heard a recording of a voice, because no machine could capture sound and play it back.",
+      "Sound is a vibration, a shaking of the air. In 1857, a Frenchman named Édouard-Léon Scott de Martinville invented a machine, the phonautograph, that drew wavy lines of sound onto paper blackened with soot. But it could only draw sound, not play it back. More than 150 years later, in 2008, scientists used computers to turn his drawings into sound, and heard a faint voice singing a French song from 1860.",
+      "In 1877, Thomas Edison was working at his laboratory in Menlo Park, New Jersey, on ways to improve the telegraph and telephone. He noticed that a needle touching a moving paper tape vibrated with the sounds. He sketched a machine: a metal cylinder wrapped in a sheet of tinfoil, turned by a hand crank. When you spoke into a mouthpiece, your voice made a thin disc, called a diaphragm, vibrate, and a needle attached to it pressed tiny dents into the foil. To play it back, a second needle ran along the dents, making the diaphragm vibrate again, and the sound came out.",
+      "His machinist, John Kruesi, built it in about thirty hours. In December 1877, Edison turned the crank and shouted into it a nursery rhyme: \"Mary had a little lamb, its fleece was white as snow.\" Then he wound the cylinder back and played it. Out came his own voice, scratchy but clear. \"I was never so taken aback in my life,\" he said later.",
+      "He called it the phonograph, meaning \"sound writer.\" People were astonished; some thought it was a trick, with a hidden person speaking. Newspapers called Edison \"the Wizard of Menlo Park.\" The tinfoil wore out after a few plays, so later machines used wax cylinders, and then the flat disc records invented by Emile Berliner, which played on gramophones.",
+      "For the first time, people could hear the voices of the past and listen to music at home. Recording led to records, tapes, CDs and today’s music streaming. One of the oldest surviving recordings of Edison’s own voice is him reciting \"Mary had a little lamb\" again, years later, for a demonstration."
     ],
     "connectsTo": [
       "muybridge-horse-in-motion-1878",
@@ -8476,6 +10031,26 @@ window.STORIES = [
     "imageArticles": [
       "Phonograph cylinder",
       "Phonograph"
+    ],
+    "kidPictures": [
+      [
+        "File:Phonautograph 1859.jpg"
+      ],
+      [
+        "File:Edison tinfoil Kruesi phonograph (replica).jpg"
+      ],
+      [
+        "File:Lamb 09807-a.jpg"
+      ],
+      [
+        "File:Edison cylinder phonograph, Syria Mosque brick, and Edison Home Phonograph - Bayernhof Museum - DSC06361.JPG"
+      ],
+      [
+        "File:Berliner Gramophone 3301Z.png"
+      ],
+      [
+        "File:Bose QuietComfort 25 Acoustic Noise Cancelling Headphones with Carry Case.jpg"
+      ]
     ]
   },
   {
@@ -8484,10 +10059,21 @@ window.STORIES = [
     "chapter": "Arts and Sport",
     "year": 1911,
     "when": "1911",
-    "kids": [],
+    "kids": [
+      "Long ago, Leonardo da Vinci painted the Mona Lisa.",
+      "It hung in a big museum in Paris, called the Louvre.",
+      "One morning in 1911, a man dressed as a worker walked out with it under his coat!",
+      "When people noticed, there were only four hooks on the wall.",
+      "Two years later, it was found in Italy.",
+      "Now it’s the most famous painting in the world!"
+    ],
     "story": [
-      "Before August 1911, the Mona Lisa hung in the Louvre in Paris as a famous Renaissance portrait, though plenty of other paintings drew just as much attention.",
-      "Then on a Monday when the museum was closed for cleaning, former staffer Vincenzo Peruggia hid in a closet, lifted the painting from its frame, tucked it under his work smock, and walked out. The theft sparked massive newspaper coverage and police searches—and curious visitors even came to look at the empty spot on the wall before the painting was recovered in Italy two years later."
+      "The Mona Lisa was painted by Leonardo da Vinci in the early 1500s. It shows a woman, probably Lisa Gherardini, the wife of a silk merchant in Florence, with a mysterious little smile. Leonardo kept the painting with him for years, and it ended up in the collection of the kings of France, and later in the Louvre museum in Paris. In 1911, it was admired by experts, but it was not yet the most famous painting in the world.",
+      "On Monday, August 21, 1911, the Louvre was closed for cleaning. Early that morning, a man named Vincenzo Peruggia, an Italian handyman who had once worked at the Louvre making glass cases for paintings, slipped into the museum, wearing a white workman’s smock like the museum workers. Some accounts say he had hidden in a storage closet overnight.",
+      "He walked into the room where the Mona Lisa hung, lifted the painting, which is painted on a wooden panel, off its hooks, took it out of its frame and glass in a stairwell, hid it under his smock, and walked out of the museum. Nobody stopped him.",
+      "Nobody even noticed it was missing until the next day, when a painter came to sketch it and saw only four iron hooks on the wall. The guards thought it had been taken to be photographed. When they realized it had been stolen, the museum closed for a week. Police searched everywhere. The French poet Guillaume Apollinaire was arrested for a few days, and his friend, the young painter Pablo Picasso, was questioned, but neither had anything to do with it.",
+      "Newspapers around the world printed pictures of the Mona Lisa, and suddenly everyone knew her face. When the Louvre reopened, crowds came just to stare at the empty space on the wall. For two years, the painting was hidden in Peruggia’s small room in Paris, in a trunk with a false bottom.",
+      "In 1913, Peruggia took it to Florence, and wrote to an art dealer, Alfredo Geri, offering to sell it. Geri and the director of the Uffizi gallery came to see it in his hotel room, checked that it was real, and called the police. Peruggia said he wanted to return the painting to Italy, where Leonardo had painted it; he spent only a few months in prison. The Mona Lisa returned to the Louvre, more famous than ever. Today it hangs behind bulletproof glass, and millions of people a year line up to see it."
     ],
     "connectsTo": [
       "michelangelo-and-sistine-ceiling"
@@ -8504,6 +10090,26 @@ window.STORIES = [
     ],
     "imageArticles": [
       "Mona Lisa"
+    ],
+    "kidPictures": [
+      [
+        "File:Mona Lisa, by Leonardo da Vinci, from C2RMF retouched.jpg"
+      ],
+      [
+        "File:Louvre (Ank kumar Infosys) 05.jpg"
+      ],
+      [
+        "File:The Louvre, a gallery in the Louvre, Paris, France, between ca. 1890 and ca. 1900.jpg"
+      ],
+      [
+        "File:Mona Lisa stolen-1911.jpg"
+      ],
+      [
+        "File:Ponte Vecchio at dusk 1.JPG"
+      ],
+      [
+        "File:Mona Lisa crowd.jpg"
+      ]
     ]
   },
   {
@@ -8512,10 +10118,21 @@ window.STORIES = [
     "chapter": "Arts and Sport",
     "year": 1936,
     "when": "1936",
-    "kids": [],
+    "kids": [
+      "Jesse Owens loved to run, faster than anyone.",
+      "In 1936, he went to the Olympic Games in Germany.",
+      "The country’s rulers said some people were better than others because of their race. That was wrong.",
+      "Jesse won four gold medals!",
+      "A German jumper, Luz Long, became his friend.",
+      "Today, a street in Berlin is named after Jesse Owens."
+    ],
     "story": [
-      "When the 1936 Olympic Games opened in Berlin, the host regime wanted the games to showcase its ideology of racial hierarchy.",
-      "American sprinter and jumper Jesse Owens—who had once set world records in a single afternoon at a college meet in Ann Arbor—won four gold medals in Berlin: the 100-meter dash, 200-meter dash, long jump, and 4x100-meter relay. During the long jump, German competitor Luz Long offered encouraging advice that helped Owens qualify and showed sportsmanship across political divides."
+      "Jesse Owens was born in 1913 in Alabama, the grandson of enslaved people. His family were poor sharecroppers who moved north to Cleveland, Ohio, looking for a better life. Jesse worked odd jobs, delivering groceries and shining shoes, but he loved to run. A junior high school coach, Charles Riley, noticed his talent and trained him before school, because Jesse had to work after school.",
+      "At Ohio State University, on one afternoon in May 1935, at a college track meet in Ann Arbor, Michigan, Owens set three world records and tied a fourth, all in about forty-five minutes, despite a sore back. It is still remembered as one of the greatest days in sports history.",
+      "The next year, the 1936 Olympic Games were held in Berlin, Germany. The country was ruled by Adolf Hitler and the Nazi Party, who believed in a false and cruel idea that some races were superior to others. They wanted the Games to show off their power and their ideas. Some Americans argued their team should stay home, in protest, but the team went.",
+      "In front of about 100,000 people, Jesse Owens won the 100-meter dash. Then he won the long jump, in a contest with a German jumper, Luz Long. In the qualifying round, Owens had fouled twice; the story goes that Long gave him friendly advice, and in the final they competed fiercely. When Owens won, Long was the first to congratulate him, and they walked around the stadium arm in arm. They stayed friends, writing letters, until Long was killed in the Second World War.",
+      "Owens went on to win the 200 meters, and a fourth gold medal in the 4 × 100-meter relay. His four gold medals were a powerful answer to the Nazis’ claims, and crowds in Berlin cheered him and asked for his autograph.",
+      "But when Owens came home, he still faced racism. After a celebration in his honor in New York, he had to ride the freight elevator to his own party, because the hotel didn’t let Black guests use the main one. He struggled to earn a living for years. Later in life, he became a respected speaker, and in 1976 he received the Presidential Medal of Freedom. A street in Berlin by the Olympic Stadium is now named Jesse-Owens-Allee."
     ],
     "connectsTo": [
       "olympic-games-ancient-and-modern",
@@ -8532,7 +10149,27 @@ window.STORIES = [
         "url": "https://en.wikipedia.org/wiki/Luz_Long"
       }
     ],
-    "imageArticles": []
+    "imageArticles": [],
+    "kidPictures": [
+      [
+        "File:All-weather running track.jpg"
+      ],
+      [
+        "File:Berliner Olympiastadion night.jpg"
+      ],
+      [
+        "File:Olympiaglocke 1936 Berlin 06.jpg"
+      ],
+      [
+        "File:Olympic Gold Medal 1936.png"
+      ],
+      [
+        "File:Army Athletics Long Jumper at The Inter Corps Athletics Competition at Tidworth, Wiltshire MOD 45152793 (cropped).jpg"
+      ],
+      [
+        "File:Jesse-Owens-Allee - geo.hlipp.de - 3481.jpg"
+      ]
+    ]
   },
   {
     "id": "jackie-robinson-breaking-baseball-color-barrier-1947",
@@ -8540,10 +10177,21 @@ window.STORIES = [
     "chapter": "Arts and Sport",
     "year": 1947,
     "when": "1947",
-    "kids": [],
+    "kids": [
+      "Long ago, Black players weren’t allowed in Major League Baseball.",
+      "They played in their own leagues, and many were amazing players.",
+      "A team owner chose Jackie Robinson to change that.",
+      "In 1947, he played for the Brooklyn Dodgers.",
+      "Some people were mean, but he stayed strong and played great.",
+      "Now every year, every player wears his number: 42."
+    ],
     "story": [
-      "By the mid-1940s, talented Black baseball players starred in the Negro leagues while an unwritten color barrier kept them out of Major League Baseball.",
-      "Brooklyn Dodgers president Branch Rickey chose Jackie Robinson—an accomplished athlete known for grit and poise—to cross that line, asking him to stay steady under intense scrutiny and hostility. Debuting in April 1947, Robinson won Rookie of the Year and helped change baseball, leading Major League Baseball to retire his number 42 across every club."
+      "For the first half of the twentieth century, Major League Baseball, the top professional league in America, had an unwritten rule: no Black players. Black players played in their own leagues, the Negro leagues, and many of them, like the pitcher Satchel Paige and the catcher Josh Gibson, were as good as or better than anyone in the major leagues.",
+      "Branch Rickey, the president of the Brooklyn Dodgers, wanted to change that. He thought it was wrong, and he also wanted the best players for his team. He searched for a player who was not only excellent, but strong enough to handle the abuse he knew would come. He chose Jackie Robinson.",
+      "Robinson had been a star in four sports at UCLA and had served as an officer in the army during the Second World War, where he was court-martialed for refusing to move to the back of an army bus, and found not guilty. In 1945 he was playing for the Kansas City Monarchs in the Negro leagues. When they met, Rickey told him he would face insults and threats, and asked him not to fight back for the first few years. Robinson asked, \"Are you looking for a Negro who is afraid to fight back?\" Rickey answered that he wanted a player \"with guts enough not to fight back.\"",
+      "On April 15, 1947, Jackie Robinson played first base for the Dodgers at Ebbets Field in Brooklyn, the first Black player in the major leagues in modern times. That season he faced terrible abuse: insults from players and fans, pitches thrown at his head, threats against his family, and some teammates who didn’t want to play with him. He kept his promise and answered with his play. He hit well, and was so fast and daring that he stole bases, even home plate.",
+      "There were moments of support too. A story tells that, during a game in Cincinnati, the Dodgers’ captain, Pee Wee Reese, a white player from Kentucky, walked over and put his arm around Robinson’s shoulders in front of the jeering crowd. At the end of the season, Robinson was named the first Rookie of the Year.",
+      "Over the next years, more Black players joined the major leagues. Robinson played ten seasons and helped the Dodgers win the World Series in 1955. Later he worked for civil rights. In 1997, his number, 42, was retired by every major league team. Every year on April 15, Jackie Robinson Day, every player in the major leagues wears number 42."
     ],
     "connectsTo": [
       "montgomery-bus-boycott-1955-1956",
@@ -8555,7 +10203,27 @@ window.STORIES = [
         "url": "https://en.wikipedia.org/wiki/Jackie_Robinson"
       }
     ],
-    "imageArticles": []
+    "imageArticles": [],
+    "kidPictures": [
+      [
+        "File:Vintage Leather Baseball Glove.jpg"
+      ],
+      [
+        "File:Negro League emblem.jpg"
+      ],
+      [
+        "File:Ebbets1913OpeningDay.jpg"
+      ],
+      [
+        "File:Jackie Robinson Statue.png"
+      ],
+      [
+        "File:Anthony Rendon base running (14194435936).jpg"
+      ],
+      [
+        "File:2018-10-03 11 52 29 View north along New Jersey State Route 42 (North-South Freeway) between Exit 7 and Exit 7B in Gloucester Township, Camden County, New Jersey.jpg"
+      ]
+    ]
   },
   {
     "id": "four-minute-mile-roger-bannister-1954",
@@ -8563,10 +10231,21 @@ window.STORIES = [
     "chapter": "Arts and Sport",
     "year": 1954,
     "when": "1954",
-    "kids": [],
+    "kids": [
+      "A mile is four laps around a running track.",
+      "People thought running it in less than four minutes was impossible!",
+      "Roger Bannister was a doctor-in-training who trained in his lunch break.",
+      "In 1954, two friends ran with him, to help him keep a fast pace.",
+      "He crossed the finish line in 3 minutes, 59 seconds!",
+      "Once he did it, many more runners did too."
+    ],
     "story": [
-      "For a long time, running a mile in under four minutes sounded like a physical wall no human could break.",
-      "On a breezy evening on May 6, 1954, at the Iffley Road track in Oxford, 25-year-old medical student Roger Bannister—fitting training around hospital shifts—paced his race with teammates and sprinted the final lap to finish in 3 minutes 59.4 seconds. Just forty-six days later, Australian runner John Landy ran 3:58.0, showing how quickly a 'limit' can fall once someone proves it's possible."
+      "For a long time, running a mile in under four minutes seemed impossible. A mile is four laps of a running track. To beat four minutes, you have to run each lap in less than a minute, without slowing down. In 1945, the Swedish runner Gunder Hägg set a world record of 4 minutes 1.4 seconds. For nine years, nobody could beat it. Some people even said that the human body couldn’t go faster.",
+      "Roger Bannister was a British medical student in London. He trained in his lunch break, often for only about half an hour a day, then went back to his studies at the hospital. He studied how the body uses oxygen when running, and he planned his training carefully, running fast laps with short rests.",
+      "He knew other runners, like John Landy in Australia, were also trying to break four minutes. He wanted to be first.",
+      "On May 6, 1954, Bannister ran in a race at the Iffley Road track in Oxford. The weather was cold and windy, and he almost decided not to try. But just before the race, the wind dropped. Two friends, Chris Brasher and Chris Chataway, ran with him as pacemakers, taking turns in front to set an even speed and block the wind. Brasher led for the first two laps, then Chataway took over.",
+      "With about 300 yards to go, Bannister surged past and sprinted for the finish, putting everything he had into the last lap. He crossed the line and collapsed, exhausted. The announcer, Norris McWhirter, teased the crowd of about 3,000 by reading out a long list of records first. When he got to \"The time was three...\", the rest was lost in the roar of the crowd. It was 3 minutes 59.4 seconds.",
+      "Just 46 days later, John Landy ran even faster. Once people knew it could be done, more and more runners broke four minutes. Today, about 2,000 people have done it, and the world record, set by Hicham El Guerrouj in 1999, is 3 minutes 43.13 seconds. Bannister became a famous brain doctor, and later said that his medical work was more important than the race."
     ],
     "connectsTo": [
       "jesse-owens-1936-berlin-olympics"
@@ -8581,7 +10260,27 @@ window.STORIES = [
         "url": "https://en.wikipedia.org/wiki/Roger_Bannister"
       }
     ],
-    "imageArticles": []
+    "imageArticles": [],
+    "kidPictures": [
+      [
+        "File:All-weather running track.jpg"
+      ],
+      [
+        "File:Minerva Stopwatch, 1810191305, ako.jpg"
+      ],
+      [
+        "File:The Grandstand at the Sir Roger Bannister running track.jpg"
+      ],
+      [
+        "File:Runners in a race (Unsplash).jpg"
+      ],
+      [
+        "File:Iffley Road Track, Oxford - blue plaque.JPG"
+      ],
+      [
+        "File:Hyde 7 Road Race, A group of runners - geograph.org.uk - 5008986.jpg"
+      ]
+    ]
   },
   {
     "id": "the-alphabet-phoenician-to-roman",
