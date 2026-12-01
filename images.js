@@ -625,18 +625,6 @@ window.STORY_IMAGES = {
     "url": "https://upload.wikimedia.org/wikipedia/commons/5/57/Anonymous_-_Prise_de_la_Bastille.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
     "width": 8332
   },
-  "from-enemies-to-european-union-coal-steel": {
-    "article": "European Coal and Steel Community",
-    "credit": "Vectorization: Holek (talk · contribs)",
-    "description": "Flag of the former European Coal and Steel Community, twelve star version used since 1986 onwards.",
-    "file": "Flag_of_the_European_Coal_and_Steel_Community_12_Star_Version.svg",
-    "height": 300,
-    "license": "Public domain",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_the_European_Coal_and_Steel_Community_12_Star_Version.svg",
-    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Flag_of_the_European_Coal_and_Steel_Community_12_Star_Version.svg/960px-Flag_of_the_European_Coal_and_Steel_Community_12_Star_Version.svg.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Flag_of_the_European_Coal_and_Steel_Community_12_Star_Version.svg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-    "width": 450
-  },
   "galileo-falling-objects-apollo-15": {
     "article": "Galileo's Leaning Tower of Pisa experiment",
     "credit": "The original uploader was Theresa knott at English Wikibooks.",
@@ -2082,16 +2070,28 @@ window.PAGE_IMAGES = {
       "width": 640
     },
     {
-      "article": "File:Altair 8800 computer in Intel Museum.jpg",
-      "credit": "David290",
-      "description": "Altair 8800 computer in Intel Museum",
-      "file": "Altair 8800 computer in Intel Museum.jpg",
-      "height": 3024,
+      "article": "File:Apple-1, 1976, Computer History Museum.jpg",
+      "credit": "The wub",
+      "description": "Apple-1, 1976, Computer History Museum",
+      "file": "Apple-1, 1976, Computer History Museum.jpg",
+      "height": 2779,
       "license": "CC BY-SA 4.0",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Altair_8800_computer_in_Intel_Museum.jpg",
-      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Altair_8800_computer_in_Intel_Museum.jpg/960px-Altair_8800_computer_in_Intel_Museum.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Altair_8800_computer_in_Intel_Museum.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-      "width": 4032
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Apple-1,_1976,_Computer_History_Museum.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Apple-1%2C_1976%2C_Computer_History_Museum.jpg/960px-Apple-1%2C_1976%2C_Computer_History_Museum.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/18/Apple-1%2C_1976%2C_Computer_History_Museum.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 4941
+    },
+    {
+      "article": "File:Jobsmovie Los Altos.JPG",
+      "credit": "Haha169",
+      "description": "Filming at Steve Jobs' childhood home at 2066 Crist Drive, Los Altos.",
+      "file": "Jobsmovie Los Altos.JPG",
+      "height": 2736,
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jobsmovie_Los_Altos.JPG",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Jobsmovie_Los_Altos.JPG/960px-Jobsmovie_Los_Altos.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Jobsmovie_Los_Altos.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3648
     },
     {
       "article": "File:Apple II at Musée Bolo.jpg",
@@ -2104,18 +2104,6 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Apple_II_at_Mus%C3%A9e_Bolo.jpg/960px-Apple_II_at_Mus%C3%A9e_Bolo.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "url": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Apple_II_at_Mus%C3%A9e_Bolo.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 5616
-    },
-    {
-      "article": "File:The First Mouse, 1964 - prototype, invented by Douglas Engelbart and built by Bill English at the Stanford Research Institute (SRI) - National Museum of American History (2015-10-13 by Kazuhisa OTSUBO).jpg",
-      "credit": "Kazuhisa OTSUBO from Tokyo, Japan",
-      "description": "The First Mouse, 1964 国立アメリカ歴史博物館 ワシントンDC",
-      "file": "The First Mouse, 1964 - prototype, invented by Douglas Engelbart and built by Bill English at the Stanford Research Institute (SRI) - National Museum of American History (2015-10-13 by Kazuhisa OTSUBO).jpg",
-      "height": 722,
-      "license": "CC BY 2.0",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_First_Mouse,_1964_-_prototype,_invented_by_Douglas_Engelbart_and_built_by_Bill_English_at_the_Stanford_Research_Institute_(SRI)_-_National_Museum_of_American_History_(2015-10-13_by_Kazuhisa_OTSUBO).jpg",
-      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/The_First_Mouse%2C_1964_-_prototype%2C_invented_by_Douglas_Engelbart_and_built_by_Bill_English_at_the_Stanford_Research_Institute_%28SRI%29_-_National_Museum_of_American_History_%282015-10-13_by_Kazuhisa_OTSUBO%29.jpg/960px-thumbnail.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/The_First_Mouse%2C_1964_-_prototype%2C_invented_by_Douglas_Engelbart_and_built_by_Bill_English_at_the_Stanford_Research_Institute_%28SRI%29_-_National_Museum_of_American_History_%282015-10-13_by_Kazuhisa_OTSUBO%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-      "width": 1080
     },
     {
       "article": "File:IBM Thinkpad R51.jpg",
@@ -3178,6 +3166,80 @@ window.PAGE_IMAGES = {
       "width": 450
     }
   ],
+  "bruno-stars-are-suns-exoplanets": [
+    {
+      "article": "File:Bronze statue of Giordano Bruno by Ettore Ferrari , Campo de' Fiori, Roma.jpg",
+      "credit": "Livioandronico2013",
+      "description": "Bronze statue of Giordano Bruno by Ettore Ferrari , Campo de' Fiori, Rome",
+      "file": "Bronze statue of Giordano Bruno by Ettore Ferrari , Campo de' Fiori, Roma.jpg",
+      "height": 5041,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bronze_statue_of_Giordano_Bruno_by_Ettore_Ferrari_,_Campo_de%27_Fiori,_Roma.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Bronze_statue_of_Giordano_Bruno_by_Ettore_Ferrari_%2C_Campo_de%27_Fiori%2C_Roma.jpg/960px-Bronze_statue_of_Giordano_Bruno_by_Ettore_Ferrari_%2C_Campo_de%27_Fiori%2C_Roma.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/02/Bronze_statue_of_Giordano_Bruno_by_Ettore_Ferrari_%2C_Campo_de%27_Fiori%2C_Roma.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3703
+    },
+    {
+      "article": "File:036 Milky Way during Perseids seen from Oeschinensee with water reflections Photo by Giles Laurent.jpg",
+      "credit": "Giles Laurent",
+      "description": "Vertical panorama of the Milky Way during Perseids photographed from Oeschinensee with water reflections. Here is a step by step guide to do astrophotography. Equipment needed: 1) a tripod (mandatory ",
+      "file": "036 Milky Way during Perseids seen from Oeschinensee with water reflections Photo by Giles Laurent.jpg",
+      "height": 13630,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:036_Milky_Way_during_Perseids_seen_from_Oeschinensee_with_water_reflections_Photo_by_Giles_Laurent.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/036_Milky_Way_during_Perseids_seen_from_Oeschinensee_with_water_reflections_Photo_by_Giles_Laurent.jpg/960px-036_Milky_Way_during_Perseids_seen_from_Oeschinensee_with_water_reflections_Photo_by_Giles_Laurent.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/2f/036_Milky_Way_during_Perseids_seen_from_Oeschinensee_with_water_reflections_Photo_by_Giles_Laurent.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 7457
+    },
+    {
+      "article": "File:Exoplanet K2-18 b (Illustration).jpg",
+      "credit": "Illustration: NASA, ESA, CSA, Joseph Olmsted (STScI) Science: Nikku…",
+      "description": "This illustration shows what exoplanet K2-18 b could look like based on science data. K2-18 b, an exoplanet 8.6 times as massive as Earth, orbits the cool dwarf star K2-18 in the habitable zone and li",
+      "file": "Exoplanet K2-18 b (Illustration).jpg",
+      "height": 2160,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Exoplanet_K2-18_b_(Illustration).jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Exoplanet_K2-18_b_%28Illustration%29.jpg/960px-Exoplanet_K2-18_b_%28Illustration%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/27/Exoplanet_K2-18_b_%28Illustration%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3840
+    },
+    {
+      "article": "File:Very Large Telescope against a beautiful twilight on Cerro Paranal.jpg",
+      "credit": "ESO/B. Tafreshi (twanight.org)",
+      "description": "Sunset is typically a sign that another working day is over. City lights are slowly switched on as people return home eager to enjoy the evening and a good night’s sleep. However, this does not apply ",
+      "file": "Very Large Telescope against a beautiful twilight on Cerro Paranal.jpg",
+      "height": 9752,
+      "license": "CC BY 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Very_Large_Telescope_against_a_beautiful_twilight_on_Cerro_Paranal.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Very_Large_Telescope_against_a_beautiful_twilight_on_Cerro_Paranal.jpg/960px-Very_Large_Telescope_against_a_beautiful_twilight_on_Cerro_Paranal.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Very_Large_Telescope_against_a_beautiful_twilight_on_Cerro_Paranal.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 50000
+    },
+    {
+      "article": "File:Radial Velocity Exoplanet Detection.png",
+      "credit": "Tenefifi",
+      "description": "Illustration of the radial velocity method for the detection of extrasolar planets",
+      "file": "Radial Velocity Exoplanet Detection.png",
+      "height": 443,
+      "license": "CC0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Radial_Velocity_Exoplanet_Detection.png",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Radial_Velocity_Exoplanet_Detection.png/960px-Radial_Velocity_Exoplanet_Detection.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/12/Radial_Velocity_Exoplanet_Detection.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1218
+    },
+    {
+      "article": "File:Comparing the TRAPPIST-1 planets (eso1706o).tiff",
+      "credit": "NASA/R. Hurt/T. Pyle",
+      "description": "A size comparison of the planets of the TRAPPIST-1 system, lined up in order of increasing distance from their host star. The planetary surfaces are portrayed with an artist’s impression of their pote",
+      "file": "Comparing the TRAPPIST-1 planets (eso1706o).tiff",
+      "height": 3000,
+      "license": "CC BY 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Comparing_the_TRAPPIST-1_planets_(eso1706o).tiff",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Comparing_the_TRAPPIST-1_planets_%28eso1706o%29.tiff/lossy-page1-960px-Comparing_the_TRAPPIST-1_planets_%28eso1706o%29.tiff.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Comparing_the_TRAPPIST-1_planets_%28eso1706o%29.tiff?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 6000
+    }
+  ],
   "building-great-pyramid-merer-logbook": [
     {
       "article": "File:Great Pyramid of Giza - Pyramid of Khufu.jpg",
@@ -3328,30 +3390,6 @@ window.PAGE_IMAGES = {
   ],
   "captain-cook-transit-of-venus-and-tupaia": [
     {
-      "article": "File:SDO's Ultra-high Definition View of 2012 Venus Transit (304 Angstrom Full Disc 02).jpg",
-      "credit": "NASA/SDO, AIA",
-      "description": "On June 5-6 2012, SDO is collecting images of one of the rarest predictable solar events: the transit of Venus across the face of the sun. This event happens in pairs eight years apart that are separa",
-      "file": "SDO's Ultra-high Definition View of 2012 Venus Transit (304 Angstrom Full Disc 02).jpg",
-      "height": 4096,
-      "license": "CC BY 2.0",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:SDO%27s_Ultra-high_Definition_View_of_2012_Venus_Transit_(304_Angstrom_Full_Disc_02).jpg",
-      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/SDO%27s_Ultra-high_Definition_View_of_2012_Venus_Transit_%28304_Angstrom_Full_Disc_02%29.jpg/960px-SDO%27s_Ultra-high_Definition_View_of_2012_Venus_Transit_%28304_Angstrom_Full_Disc_02%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/4/47/SDO%27s_Ultra-high_Definition_View_of_2012_Venus_Transit_%28304_Angstrom_Full_Disc_02%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-      "width": 4096
-    },
-    {
-      "article": "File:2012 Transit of Venus.jpg",
-      "credit": "Santoshkumarmahato",
-      "description": "Planet Venus (pictured as a black dot) in its transit in front of the Sun, as seen in Binnaguri, West Bengal, India on Wednesday the 6th June 2012. Taken with a USB webcam using a 130mm Newtonian tele",
-      "file": "2012 Transit of Venus.jpg",
-      "height": 455,
-      "license": "CC BY 3.0",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2012_Transit_of_Venus.jpg",
-      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/9/90/2012_Transit_of_Venus.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/9/90/2012_Transit_of_Venus.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-      "width": 638
-    },
-    {
       "article": "File:HMS Endeavour off the coast of New Holland, by Samuel Atkins c.1794.jpg",
       "credit": "Samuel Atkins (c.1760-1810)",
       "description": "Painting by Samuel Atkins (1787-1808) of Endeavour off the coast of New Holland during Cook's voyage of discovery 1768-1771. Inscription on reverse of painting indicates it relates to the grounding of",
@@ -3362,18 +3400,6 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/HMS_Endeavour_off_the_coast_of_New_Holland%2C_by_Samuel_Atkins_c.1794.jpg/960px-HMS_Endeavour_off_the_coast_of_New_Holland%2C_by_Samuel_Atkins_c.1794.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "url": "https://upload.wikimedia.org/wikipedia/commons/3/32/HMS_Endeavour_off_the_coast_of_New_Holland%2C_by_Samuel_Atkins_c.1794.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 1424
-    },
-    {
-      "article": "File:Point Venus lighthouse, Tahiti, 2017.jpg",
-      "credit": "Pi3.124",
-      "description": "Point Venus lighthouse, Tahiti, 2017",
-      "file": "Point Venus lighthouse, Tahiti, 2017.jpg",
-      "height": 5312,
-      "license": "CC BY-SA 4.0",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Point_Venus_lighthouse,_Tahiti,_2017.jpg",
-      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Point_Venus_lighthouse%2C_Tahiti%2C_2017.jpg/960px-Point_Venus_lighthouse%2C_Tahiti%2C_2017.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/3/36/Point_Venus_lighthouse%2C_Tahiti%2C_2017.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-      "width": 2988
     },
     {
       "article": "File:Tahitian sailing canoes, painting by Henry Byam Martin.jpg",
@@ -3388,6 +3414,18 @@ window.PAGE_IMAGES = {
       "width": 1042
     },
     {
+      "article": "File:Tahaa raiatea.jpg",
+      "credit": "Image by Courtesy of NASA/JPL-Caltech",
+      "description": "Satellite Image of the Islands of Taha'a and Rai'atea (French Polynesia) in the Pacific Ocean",
+      "file": "Tahaa raiatea.jpg",
+      "height": 536,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tahaa_raiatea.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/2/27/Tahaa_raiatea.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/27/Tahaa_raiatea.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 375
+    },
+    {
       "article": "File:Tupaia's map, c. 1769.jpg",
       "credit": "James Cook",
       "description": "Tupaia's chart of the islands surrounding Tahiti in Oceania",
@@ -3398,6 +3436,30 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Tupaia%27s_map%2C_c._1769.jpg/960px-Tupaia%27s_map%2C_c._1769.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "url": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Tupaia%27s_map%2C_c._1769.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 7657
+    },
+    {
+      "article": "File:Wellington pirogues du Musée Te Papa Tongarewa (2).jpg",
+      "credit": "Pierre André Leclercq",
+      "description": "Waka (canoe) (1820) Museum of New Zealand Te Papa Tongarewa, Wellington, New Zealand",
+      "file": "Wellington pirogues du Musée Te Papa Tongarewa (2).jpg",
+      "height": 1943,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wellington_pirogues_du_Mus%C3%A9e_Te_Papa_Tongarewa_(2).jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Wellington_pirogues_du_Mus%C3%A9e_Te_Papa_Tongarewa_%282%29.jpg/960px-Wellington_pirogues_du_Mus%C3%A9e_Te_Papa_Tongarewa_%282%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/38/Wellington_pirogues_du_Mus%C3%A9e_Te_Papa_Tongarewa_%282%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2934
+    },
+    {
+      "article": "File:Waka Hourua arriving Māhia, Tuia 250 commemoration 15 Dec 2019.jpg",
+      "credit": "Lucy Firenze",
+      "description": "Double-hulled voyaging waka (canoe) during a national commemoration, Tuia 250, which marked 250 years since first onshore meetings between Māori and Europeans and celebrated Pacific voyaging heritage.",
+      "file": "Waka Hourua arriving Māhia, Tuia 250 commemoration 15 Dec 2019.jpg",
+      "height": 3456,
+      "license": "CC0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Waka_Hourua_arriving_M%C4%81hia,_Tuia_250_commemoration_15_Dec_2019.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Waka_Hourua_arriving_M%C4%81hia%2C_Tuia_250_commemoration_15_Dec_2019.jpg/960px-Waka_Hourua_arriving_M%C4%81hia%2C_Tuia_250_commemoration_15_Dec_2019.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/59/Waka_Hourua_arriving_M%C4%81hia%2C_Tuia_250_commemoration_15_Dec_2019.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 4608
     }
   ],
   "chicxulub-impact-iridium-crater": [
@@ -3782,6 +3844,80 @@ window.PAGE_IMAGES = {
       "width": 13708
     }
   ],
+  "compass-and-earth-magnet": [
+    {
+      "article": "File:Lodestone (Magnet Cove Complex, mid-Cretaceous, 96-102 Ma; Magnet Cove, Arkansas, USA) 4.jpg",
+      "credit": "James St. John",
+      "description": "Lodestone from the Cretaceous of Arkansas, USA Magnetite is Fe3O4, a moderately common iron oxide mineral and the # 2 iron ore mineral. It has a metallic luster, dark gray to black color and streak, a",
+      "file": "Lodestone (Magnet Cove Complex, mid-Cretaceous, 96-102 Ma; Magnet Cove, Arkansas, USA) 4.jpg",
+      "height": 2420,
+      "license": "CC BY 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lodestone_(Magnet_Cove_Complex,_mid-Cretaceous,_96-102_Ma;_Magnet_Cove,_Arkansas,_USA)_4.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Lodestone_%28Magnet_Cove_Complex%2C_mid-Cretaceous%2C_96-102_Ma%3B_Magnet_Cove%2C_Arkansas%2C_USA%29_4.jpg/960px-Lodestone_%28Magnet_Cove_Complex%2C_mid-Cretaceous%2C_96-102_Ma%3B_Magnet_Cove%2C_Arkansas%2C_USA%29_4.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/95/Lodestone_%28Magnet_Cove_Complex%2C_mid-Cretaceous%2C_96-102_Ma%3B_Magnet_Cove%2C_Arkansas%2C_USA%29_4.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2893
+    },
+    {
+      "article": "File:Chinese compass-CnAM 7460-IMG 6450-black.jpg",
+      "credit": "Rama",
+      "description": "",
+      "file": "Chinese compass-CnAM 7460-IMG 6450-black.jpg",
+      "height": 2426,
+      "license": "CC BY-SA 3.0 fr",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chinese_compass-CnAM_7460-IMG_6450-black.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Chinese_compass-CnAM_7460-IMG_6450-black.jpg/960px-Chinese_compass-CnAM_7460-IMG_6450-black.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Chinese_compass-CnAM_7460-IMG_6450-black.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2426
+    },
+    {
+      "article": "File:Compass Study (4925267732).jpg",
+      "credit": "Calsidyrose from Spring, TX, USA",
+      "description": "Vintage compass on a vintage map. My husband got me this lovely, palm-sized vintage compass at a ship salvage shop and antique dealer in Bangladesh. The walnut-toned wood box has a metal label reading",
+      "file": "Compass Study (4925267732).jpg",
+      "height": 1411,
+      "license": "CC BY 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Compass_Study_(4925267732).jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Compass_Study_%284925267732%29.jpg/960px-Compass_Study_%284925267732%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Compass_Study_%284925267732%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2203
+    },
+    {
+      "article": "File:Gilbert De Magnete Illo082.jpg",
+      "credit": "William Gilbert",
+      "description": "Illustration from De Magnete, etc. by William Gilbert (1600, translated 1900), showing how iron cleaves to a terrella",
+      "file": "Gilbert De Magnete Illo082.jpg",
+      "height": 971,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gilbert_De_Magnete_Illo082.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Gilbert_De_Magnete_Illo082.jpg/960px-Gilbert_De_Magnete_Illo082.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Gilbert_De_Magnete_Illo082.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1773
+    },
+    {
+      "article": "File:Bar-magnets-attracting-iron-filings max.jpg",
+      "credit": "MikeRun, Vera Wurmsdobler",
+      "description": "Magnetic field of two attracting bar magnets made visible using iron filings",
+      "file": "Bar-magnets-attracting-iron-filings max.jpg",
+      "height": 1257,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bar-magnets-attracting-iron-filings_max.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Bar-magnets-attracting-iron-filings_max.jpg/960px-Bar-magnets-attracting-iron-filings_max.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Bar-magnets-attracting-iron-filings_max.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2191
+    },
+    {
+      "article": "File:Aurora borealis over Eielson Air Force Base, Alaska.jpg",
+      "credit": "United States Air Force photo by Senior Airman Joshua Strang",
+      "description": "Eielson Air Force Base, Alaska — The Aurora Borealis, or Northern Lights, shines above Bear Lake",
+      "file": "Aurora borealis over Eielson Air Force Base, Alaska.jpg",
+      "height": 1960,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aurora_borealis_over_Eielson_Air_Force_Base,_Alaska.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Aurora_borealis_over_Eielson_Air_Force_Base%2C_Alaska.jpg/960px-Aurora_borealis_over_Eielson_Air_Force_Base%2C_Alaska.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Aurora_borealis_over_Eielson_Air_Force_Base%2C_Alaska.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3008
+    }
+  ],
   "copernicus-tycho-and-kepler": [
     {
       "article": "File:1660 illustration of Claudius Ptolemy's geocentric model of the Universe.jpg",
@@ -3808,6 +3944,18 @@ window.PAGE_IMAGES = {
       "width": 3070
     },
     {
+      "article": "File:Meadow with poppies at sunset.jpg",
+      "credit": "Annatsach",
+      "description": "Meadow with poppies at sunset (northern Greece)",
+      "file": "Meadow with poppies at sunset.jpg",
+      "height": 3000,
+      "license": "CC BY 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Meadow_with_poppies_at_sunset.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Meadow_with_poppies_at_sunset.jpg/960px-Meadow_with_poppies_at_sunset.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/25/Meadow_with_poppies_at_sunset.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 4496
+    },
+    {
       "article": "File:Tycho Brahe.JPG",
       "credit": "Eduard Ender (1822-1883)",
       "description": "Tycho Brahe",
@@ -3818,18 +3966,6 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Tycho_Brahe.JPG/960px-Tycho_Brahe.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Tycho_Brahe.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 1081
-    },
-    {
-      "article": "File:Tycho-Brahe-Mural-Quadrant.jpg",
-      "credit": "Unknown authorUnknown author",
-      "description": "Tycho Brahe's mural quadrant in Uranienborg (Uraniborg). The quadrant (radius c. 194cm) was made from brass and was affixed to a wall that was oriented precisely north-south. The observer (right) view",
-      "file": "Tycho-Brahe-Mural-Quadrant.jpg",
-      "height": 2024,
-      "license": "Public domain",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tycho-Brahe-Mural-Quadrant.jpg",
-      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Tycho-Brahe-Mural-Quadrant.jpg/960px-Tycho-Brahe-Mural-Quadrant.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Tycho-Brahe-Mural-Quadrant.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-      "width": 1499
     },
     {
       "article": "File:OSIRIS Mars true color.jpg",
@@ -3844,16 +3980,16 @@ window.PAGE_IMAGES = {
       "width": 2205
     },
     {
-      "article": "File:EllipticalOrbits.jpg",
-      "credit": "AstroOgier",
-      "description": "The figure shows at the top the relative orbit and at the bottom two absolute orbits for two stars revolving around each other. The eccentricity of the orbits is e = 0.6 and the heavier star (orange c",
-      "file": "EllipticalOrbits.jpg",
-      "height": 2207,
-      "license": "CC0",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:EllipticalOrbits.jpg",
-      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/EllipticalOrbits.jpg/960px-EllipticalOrbits.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/EllipticalOrbits.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-      "width": 2519
+      "article": "File:Italy - birthday cake with candles 5.jpg",
+      "credit": "Francesca Cesa Bianchi, Milano",
+      "description": "Torta di compleanno alla futta (di tipo Fabiola), meringhe e panna montata con candeline",
+      "file": "Italy - birthday cake with candles 5.jpg",
+      "height": 1785,
+      "license": "CC BY-SA 3.0 it",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Italy_-_birthday_cake_with_candles_5.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Italy_-_birthday_cake_with_candles_5.jpg/960px-Italy_-_birthday_cake_with_candles_5.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Italy_-_birthday_cake_with_candles_5.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2625
     }
   ],
   "cuban-missile-crisis-arkhipov-1962": [
@@ -4794,18 +4930,6 @@ window.PAGE_IMAGES = {
       "width": 1200
     },
     {
-      "article": "File:Eiffel Tower, full-view looking toward the Trocadero, Exposition Universal, 1900, Paris, France.jpg",
-      "credit": "Unknown authorUnknown author",
-      "description": "Eiffel Tower, full-view looking toward the Trocadero, Exposition Universal, 1900, Paris, France",
-      "file": "Eiffel Tower, full-view looking toward the Trocadero, Exposition Universal, 1900, Paris, France.jpg",
-      "height": 3301,
-      "license": "Public domain",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eiffel_Tower,_full-view_looking_toward_the_Trocadero,_Exposition_Universal,_1900,_Paris,_France.jpg",
-      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Eiffel_Tower%2C_full-view_looking_toward_the_Trocadero%2C_Exposition_Universal%2C_1900%2C_Paris%2C_France.jpg/960px-Eiffel_Tower%2C_full-view_looking_toward_the_Trocadero%2C_Exposition_Universal%2C_1900%2C_Paris%2C_France.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/6/67/Eiffel_Tower%2C_full-view_looking_toward_the_Trocadero%2C_Exposition_Universal%2C_1900%2C_Paris%2C_France.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-      "width": 2334
-    },
-    {
       "article": "File:Antenne tour Eiffel 1914.jpg",
       "credit": "Unknown",
       "description": "Eiffel Tower antenna, 1914",
@@ -4828,6 +4952,18 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Eiffel_Tower_and_Pont_Alexandre_III_at_night.jpg/960px-Eiffel_Tower_and_Pont_Alexandre_III_at_night.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "url": "https://upload.wikimedia.org/wikipedia/commons/d/de/Eiffel_Tower_and_Pont_Alexandre_III_at_night.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 4288
+    },
+    {
+      "article": "File:Eiffel Tower, full-view looking toward the Trocadero, Exposition Universal, 1900, Paris, France.jpg",
+      "credit": "Unknown authorUnknown author",
+      "description": "Eiffel Tower, full-view looking toward the Trocadero, Exposition Universal, 1900, Paris, France",
+      "file": "Eiffel Tower, full-view looking toward the Trocadero, Exposition Universal, 1900, Paris, France.jpg",
+      "height": 3301,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eiffel_Tower,_full-view_looking_toward_the_Trocadero,_Exposition_Universal,_1900,_Paris,_France.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Eiffel_Tower%2C_full-view_looking_toward_the_Trocadero%2C_Exposition_Universal%2C_1900%2C_Paris%2C_France.jpg/960px-Eiffel_Tower%2C_full-view_looking_toward_the_Trocadero%2C_Exposition_Universal%2C_1900%2C_Paris%2C_France.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/67/Eiffel_Tower%2C_full-view_looking_toward_the_Trocadero%2C_Exposition_Universal%2C_1900%2C_Paris%2C_France.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2334
     }
   ],
   "elisha-otis-safety-elevator-1854": [
@@ -5632,6 +5768,80 @@ window.PAGE_IMAGES = {
       "width": 3000
     }
   ],
+  "first-photo-of-a-black-hole-2019": [
+    {
+      "article": "File:Black hole (artist's impression) (heic0211h).jpg",
+      "credit": "European Space Agency, NASA and Felix Mirabel (the French Atomic Energy…",
+      "description": "Artist's impression of a stellar-mass black hole.",
+      "file": "Black hole (artist's impression) (heic0211h).jpg",
+      "height": 2400,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Black_hole_(artist%27s_impression)_(heic0211h).jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Black_hole_%28artist%27s_impression%29_%28heic0211h%29.jpg/960px-Black_hole_%28artist%27s_impression%29_%28heic0211h%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Black_hole_%28artist%27s_impression%29_%28heic0211h%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3000
+    },
+    {
+      "article": "File:M87-full jpg.jpg",
+      "credit": "Credits: NASA, ESA and the Hubble Heritage Team (STScI/AURA);…",
+      "description": "Messier 87 Streaming out from the center of M87 like a cosmic searchlight is one of nature’s most amazing phenomena: a black-hole-powered jet of subatomic particles traveling at nearly the speed of li",
+      "file": "M87-full jpg.jpg",
+      "height": 3815,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:M87-full_jpg.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/M87-full_jpg.jpg/960px-M87-full_jpg.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a3/M87-full_jpg.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3854
+    },
+    {
+      "article": "File:The Atacama Large Millimeter Array (ALMA) by night, under the Magellanic Clouds.jpg",
+      "credit": "ESO/C. Malin",
+      "description": "Antennas of the Atacama Large Millimeter/submillimeter Array (ALMA), on the Chajnantor Plateau in the Atacama Desert in the Chilean Andes. The Large and Small Magellanic Clouds, two companion galaxies",
+      "file": "The Atacama Large Millimeter Array (ALMA) by night, under the Magellanic Clouds.jpg",
+      "height": 2832,
+      "license": "CC BY 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Atacama_Large_Millimeter_Array_(ALMA)_by_night,_under_the_Magellanic_Clouds.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/The_Atacama_Large_Millimeter_Array_%28ALMA%29_by_night%2C_under_the_Magellanic_Clouds.jpg/960px-The_Atacama_Large_Millimeter_Array_%28ALMA%29_by_night%2C_under_the_Magellanic_Clouds.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a3/The_Atacama_Large_Millimeter_Array_%28ALMA%29_by_night%2C_under_the_Magellanic_Clouds.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 4256
+    },
+    {
+      "article": "File:Submillimeter Array on Mauna Kea.JPG",
+      "credit": "Kevstan",
+      "description": "The eight 6-metre adio telescopes of the Submillimeter Array at 4,100 metres above sea level on Mauna Kea, Hawaii.",
+      "file": "Submillimeter Array on Mauna Kea.JPG",
+      "height": 2112,
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Submillimeter_Array_on_Mauna_Kea.JPG",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Submillimeter_Array_on_Mauna_Kea.JPG/960px-Submillimeter_Array_on_Mauna_Kea.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Submillimeter_Array_on_Mauna_Kea.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2816
+    },
+    {
+      "article": "File:Virginia Tech - data center.jpg",
+      "credit": "Christopher Bowns",
+      "description": "Virginia Tech - data center",
+      "file": "Virginia Tech - data center.jpg",
+      "height": 2448,
+      "license": "CC BY-SA 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Virginia_Tech_-_data_center.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Virginia_Tech_-_data_center.jpg/960px-Virginia_Tech_-_data_center.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Virginia_Tech_-_data_center.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3264
+    },
+    {
+      "article": "File:Black hole - Messier 87.jpg",
+      "credit": "Event Horizon Telescope",
+      "description": "The Event Horizon Telescope (EHT) — a planet-scale array of eight ground-based radio telescopes forged through international collaboration — was designed to capture images of a black hole. In coordina",
+      "file": "Black hole - Messier 87.jpg",
+      "height": 4320,
+      "license": "CC BY 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Black_hole_-_Messier_87.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Black_hole_-_Messier_87.jpg/960px-Black_hole_-_Messier_87.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Black_hole_-_Messier_87.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 7416
+    }
+  ],
   "first-spacewalk-alexei-leonov-1965": [
     {
       "article": "File:1980 CPA 5064.jpg",
@@ -5704,6 +5914,80 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Sellers_translating_along_truss_during_EVA-3_on_STS-121.jpg/960px-Sellers_translating_along_truss_during_EVA-3_on_STS-121.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Sellers_translating_along_truss_during_EVA-3_on_STS-121.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 3024
+    }
+  ],
+  "first-weather-forecast-fitzroy": [
+    {
+      "article": "File:Cloud cumulonimbus at baltic sea(1).jpg",
+      "credit": "Arnold Paul",
+      "description": "Cumulonimbus cloud at the Baltic Sea near island of Öland, Sweden.",
+      "file": "Cloud cumulonimbus at baltic sea(1).jpg",
+      "height": 2448,
+      "license": "CC BY-SA 2.5",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cloud_cumulonimbus_at_baltic_sea(1).jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Cloud_cumulonimbus_at_baltic_sea%281%29.jpg/960px-Cloud_cumulonimbus_at_baltic_sea%281%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Cloud_cumulonimbus_at_baltic_sea%281%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3264
+    },
+    {
+      "article": "File:Ivan Aivazovsky - Ship in the Stormy Sea.jpg",
+      "credit": "Ivan Aivazovsky",
+      "description": "",
+      "file": "Ivan Aivazovsky - Ship in the Stormy Sea.jpg",
+      "height": 1471,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ivan_Aivazovsky_-_Ship_in_the_Stormy_Sea.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Ivan_Aivazovsky_-_Ship_in_the_Stormy_Sea.jpg/960px-Ivan_Aivazovsky_-_Ship_in_the_Stormy_Sea.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/70/Ivan_Aivazovsky_-_Ship_in_the_Stormy_Sea.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1063
+    },
+    {
+      "article": "File:FitzRoy Barometer (01).jpg",
+      "credit": "Jowaninpensans",
+      "description": "In 1854, Admiral Fitzroy loaned a barometer to Mousehole to provide the Met Office with data to improve storm warnings, and to provide Mousehole fishermen warning of pending bad weather.",
+      "file": "FitzRoy Barometer (01).jpg",
+      "height": 4032,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:FitzRoy_Barometer_(01).jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/FitzRoy_Barometer_%2801%29.jpg/960px-FitzRoy_Barometer_%2801%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/FitzRoy_Barometer_%2801%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3024
+    },
+    {
+      "article": "File:Telegraph Key & Relay - Victorian Telegraph Service, 1860s.jpg",
+      "credit": "Museums Victoria",
+      "description": "The telegraph key and relay was used to transmit and receive electric signals using the Morse system. This telegraph was used by the Victorian Telegraph Service in Melbourne, Australia in the 1860s.",
+      "file": "Telegraph Key & Relay - Victorian Telegraph Service, 1860s.jpg",
+      "height": 552,
+      "license": "CC BY 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Telegraph_Key_%26_Relay_-_Victorian_Telegraph_Service,_1860s.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Telegraph_Key_%26_Relay_-_Victorian_Telegraph_Service%2C_1860s.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Telegraph_Key_%26_Relay_-_Victorian_Telegraph_Service%2C_1860s.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 728
+    },
+    {
+      "article": "File:1909 London Weather Map 7am 16 Feb 1909.png",
+      "credit": "Met Office",
+      "description": "London Weather Map at 7am on 16 February 1909",
+      "file": "1909 London Weather Map 7am 16 Feb 1909.png",
+      "height": 329,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:1909_London_Weather_Map_7am_16_Feb_1909.png",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f1/1909_London_Weather_Map_7am_16_Feb_1909.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/1909_London_Weather_Map_7am_16_Feb_1909.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 487
+    },
+    {
+      "article": "File:Himawari 8 Full Disk Aug 21 2015 0210Z.jpg",
+      "credit": "Himawari 8 satellite operated by the Japan Meteorological Agency",
+      "description": "The Himawari 8 satellite’s full disk, Rayleigh-corrected, true-color image of Typhoons Goni and Atsani created from the AHI sensor.",
+      "file": "Himawari 8 Full Disk Aug 21 2015 0210Z.jpg",
+      "height": 5500,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Himawari_8_Full_Disk_Aug_21_2015_0210Z.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Himawari_8_Full_Disk_Aug_21_2015_0210Z.jpg/960px-Himawari_8_Full_Disk_Aug_21_2015_0210Z.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Himawari_8_Full_Disk_Aug_21_2015_0210Z.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 5500
     }
   ],
   "florence-nightingale-hospital-reform": [
@@ -5866,6 +6150,80 @@ window.PAGE_IMAGES = {
       "width": 4624
     }
   ],
+  "ford-model-t-assembly-line": [
+    {
+      "article": "File:Driver and passengers in an early automobile.jpg",
+      "credit": "Unknown authorUnknown author",
+      "description": "Horizontal, black and white photograph of a driver and two passengers in the backseat of an early auto. The car is in front of a large stone building with columns and multiple sets of doors.Title: Dri",
+      "file": "Driver and passengers in an early automobile.jpg",
+      "height": 4790,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Driver_and_passengers_in_an_early_automobile.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Driver_and_passengers_in_an_early_automobile.jpg/960px-Driver_and_passengers_in_an_early_automobile.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Driver_and_passengers_in_an_early_automobile.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 5990
+    },
+    {
+      "article": "File:Ford T Jon Sullivan.jpg",
+      "credit": "Jon Sullivan",
+      "description": "A Ford Model T in the Mother Goose parade.",
+      "file": "Ford T Jon Sullivan.jpg",
+      "height": 768,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ford_T_Jon_Sullivan.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Ford_T_Jon_Sullivan.jpg/960px-Ford_T_Jon_Sullivan.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/31/Ford_T_Jon_Sullivan.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1024
+    },
+    {
+      "article": "File:Highland Park Ford plant.jpg",
+      "credit": "Andrew Jameson (talk) at en.wikipedia",
+      "description": "The Highland Park Ford Motor Company plant — in Highland Park, Michigan. Listed on the US National Register of Historic Places (NRHP), and is a designated National Historic Landmark.",
+      "file": "Highland Park Ford plant.jpg",
+      "height": 744,
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Highland_Park_Ford_plant.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Highland_Park_Ford_plant.jpg/960px-Highland_Park_Ford_plant.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/85/Highland_Park_Ford_plant.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1374
+    },
+    {
+      "article": "File:Ford assembly line - 1913.jpg",
+      "credit": "Unknown authorUnknown author",
+      "description": "Конвейерная линия Генри Форда (фото 1913 года).",
+      "file": "Ford assembly line - 1913.jpg",
+      "height": 2826,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ford_assembly_line_-_1913.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Ford_assembly_line_-_1913.jpg/960px-Ford_assembly_line_-_1913.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/29/Ford_assembly_line_-_1913.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3916
+    },
+    {
+      "article": "File:1924-1925 Ford Model T T4 Tourer (12703173263).jpg",
+      "credit": "Sicnag",
+      "description": "(Although the source name labels this as a 1926 car, the styling shows it's actually a 1924-1925 model, as indicated by his own \"T4\" nomenclature.) The Model T Ford was built from 1908-1927. The Ford ",
+      "file": "1924-1925 Ford Model T T4 Tourer (12703173263).jpg",
+      "height": 3456,
+      "license": "CC BY 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:1924-1925_Ford_Model_T_T4_Tourer_(12703173263).jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/1924-1925_Ford_Model_T_T4_Tourer_%2812703173263%29.jpg/960px-1924-1925_Ford_Model_T_T4_Tourer_%2812703173263%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a9/1924-1925_Ford_Model_T_T4_Tourer_%2812703173263%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 5184
+    },
+    {
+      "article": "File:Family and Ford Model T (4586513789).jpg",
+      "credit": "William Creswell from Bremerton, Washington, USA",
+      "description": "Unidentified family in a Ford Model T.",
+      "file": "Family and Ford Model T (4586513789).jpg",
+      "height": 1807,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Family_and_Ford_Model_T_(4586513789).jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Family_and_Ford_Model_T_%284586513789%29.jpg/960px-Family_and_Ford_Model_T_%284586513789%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/46/Family_and_Ford_Model_T_%284586513789%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2305
+    }
+  ],
   "franklin-kite-and-lightning-rod": [
     {
       "article": "File:Lightning striking the Eiffel Tower - NOAA.jpg",
@@ -6014,80 +6372,6 @@ window.PAGE_IMAGES = {
       "width": 1600
     }
   ],
-  "from-enemies-to-european-union-coal-steel": [
-    {
-      "article": "File:Europe in 1923.jpg",
-      "credit": "Bacon, George Washington (1830-1921)",
-      "description": "Bacon's standard map of Europe, 1923. Relief shown by hachures and spot heights. Shows steamship routes and time zones. Published by Weber Costello Co., 84 x 111 cm. Scale 1:5,500,000 (W 52°--E 80°/N ",
-      "file": "Europe in 1923.jpg",
-      "height": 5456,
-      "license": "Public domain",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Europe_in_1923.jpg",
-      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Europe_in_1923.jpg/960px-Europe_in_1923.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Europe_in_1923.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-      "width": 7097
-    },
-    {
-      "article": "File:Marshall Plan poster.JPG",
-      "credit": "E. Spreckmeester (also credited as \"I. Spreekmeester\"), published Economic…",
-      "description": "One of a number of posters created by the Economic Cooperation Administration, an agency of the U.S. government, to sell the Marshall Plan in Europe. Includes versions of the flags of those Western Eu",
-      "file": "Marshall Plan poster.JPG",
-      "height": 976,
-      "license": "Public domain",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Marshall_Plan_poster.JPG",
-      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Marshall_Plan_poster.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Marshall_Plan_poster.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-      "width": 714
-    },
-    {
-      "article": "File:13 Industry of Australia - Steelworks of BlueScope Steel Limited company in Port Kembla, Australia.jpg",
-      "credit": "Marek Ślusarczyk (Tupungato) Photo gallery",
-      "description": "Steelworks of BlueScope Steel Limited company in Port Kembla, Australia.",
-      "file": "13 Industry of Australia - Steelworks of BlueScope Steel Limited company in Port Kembla, Australia.jpg",
-      "height": 1600,
-      "license": "CC BY 3.0",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:13_Industry_of_Australia_-_Steelworks_of_BlueScope_Steel_Limited_company_in_Port_Kembla,_Australia.jpg",
-      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/13_Industry_of_Australia_-_Steelworks_of_BlueScope_Steel_Limited_company_in_Port_Kembla%2C_Australia.jpg/960px-13_Industry_of_Australia_-_Steelworks_of_BlueScope_Steel_Limited_company_in_Port_Kembla%2C_Australia.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/13_Industry_of_Australia_-_Steelworks_of_BlueScope_Steel_Limited_company_in_Port_Kembla%2C_Australia.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-      "width": 2400
-    },
-    {
-      "article": "File:1951 CECA ECSC.jpg",
-      "credit": "Marc Baronnet",
-      "description": "Traité instituant la Communauté européenne du charbon et de l'acier (CECA). Paris, 18 avril 1951.",
-      "file": "1951 CECA ECSC.jpg",
-      "height": 3024,
-      "license": "CC BY-SA 4.0",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:1951_CECA_ECSC.jpg",
-      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/1951_CECA_ECSC.jpg/960px-1951_CECA_ECSC.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/1951_CECA_ECSC.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-      "width": 4032
-    },
-    {
-      "article": "File:European Union Map (printable).png",
-      "credit": "Grnz26",
-      "description": "Map of European Union",
-      "file": "European Union Map (printable).png",
-      "height": 1808,
-      "license": "CC BY 4.0",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:European_Union_Map_(printable).png",
-      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/European_Union_Map_%28printable%29.png/960px-European_Union_Map_%28printable%29.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/European_Union_Map_%28printable%29.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-      "width": 2200
-    },
-    {
-      "article": "File:Zeebrugge Belgium Signpost-with-EU-Flag-and-Belgium-Flag-01.jpg",
-      "credit": "CEphoto, Uwe Aranas",
-      "description": "Zeebrugge, Belgium: Signpost in front of the lifting bridge in the port of Zeebrugge (Belgium)",
-      "file": "Zeebrugge Belgium Signpost-with-EU-Flag-and-Belgium-Flag-01.jpg",
-      "height": 3840,
-      "license": "CC BY-SA 3.0",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Zeebrugge_Belgium_Signpost-with-EU-Flag-and-Belgium-Flag-01.jpg",
-      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Zeebrugge_Belgium_Signpost-with-EU-Flag-and-Belgium-Flag-01.jpg/960px-Zeebrugge_Belgium_Signpost-with-EU-Flag-and-Belgium-Flag-01.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/7/77/Zeebrugge_Belgium_Signpost-with-EU-Flag-and-Belgium-Flag-01.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-      "width": 3840
-    }
-  ],
   "galileo-falling-objects-apollo-15": [
     {
       "article": "File:Aristotle Altemps Inv8575.jpg",
@@ -6234,6 +6518,80 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/2020_Lornetka_Baigish_8x30.jpg/960px-2020_Lornetka_Baigish_8x30.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/2020_Lornetka_Baigish_8x30.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 4670
+    }
+  ],
+  "galileo-on-trial-1633": [
+    {
+      "article": "File:Galilei telescopes, Museo Galileo, Florence, Inv. 242, 2428, 224088.jpg",
+      "credit": "Zde",
+      "description": "Galilei telescopes. (3) Designer and constructor: Galileo Galilei, ca 1610. Wood, paper, copper; length 1273 mm. Museo Galileo, Florence, Inv. 2427. A telescope designed and built by Galileo Galilei a",
+      "file": "Galilei telescopes, Museo Galileo, Florence, Inv. 242, 2428, 224088.jpg",
+      "height": 3875,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Galilei_telescopes,_Museo_Galileo,_Florence,_Inv._242,_2428,_224088.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Galilei_telescopes%2C_Museo_Galileo%2C_Florence%2C_Inv._242%2C_2428%2C_224088.jpg/960px-Galilei_telescopes%2C_Museo_Galileo%2C_Florence%2C_Inv._242%2C_2428%2C_224088.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/36/Galilei_telescopes%2C_Museo_Galileo%2C_Florence%2C_Inv._242%2C_2428%2C_224088.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 5825
+    },
+    {
+      "article": "File:Bartolomeu Velho 1568.jpg",
+      "credit": "Bartolomeu Velho",
+      "description": "Figure of the heavenly bodies - Illuminated illustration of the Ptolemaic geocentric conception of the Universe by Portuguese cosmographer and cartographer Bartolomeu Velho (?-1568). From his work Cos",
+      "file": "Bartolomeu Velho 1568.jpg",
+      "height": 2402,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bartolomeu_Velho_1568.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Bartolomeu_Velho_1568.jpg/960px-Bartolomeu_Velho_1568.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Bartolomeu_Velho_1568.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3255
+    },
+    {
+      "article": "File:Galileos Dialogue Title Page.png",
+      "credit": "Giovanni Battista Landini",
+      "description": "Frontispiece (by Stefan Della Bella) and title page of Galileo Galilei's Dialogue Concerning the Two Chief World Systems, published by Giovanni Battista Landini in 1632 in Florence.",
+      "file": "Galileos Dialogue Title Page.png",
+      "height": 2550,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Galileos_Dialogue_Title_Page.png",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Galileos_Dialogue_Title_Page.png/960px-Galileos_Dialogue_Title_Page.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Galileos_Dialogue_Title_Page.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3500
+    },
+    {
+      "article": "File:Galileo before the Holy Office.jpg",
+      "credit": "Joseph-Nicolas Robert-Fleury",
+      "description": "",
+      "file": "Galileo before the Holy Office.jpg",
+      "height": 3441,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Galileo_before_the_Holy_Office.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Galileo_before_the_Holy_Office.jpg/960px-Galileo_before_the_Holy_Office.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Galileo_before_the_Holy_Office.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 5425
+    },
+    {
+      "article": "File:North America from low orbiting satellite Suomi NPP.jpg",
+      "credit": "NASA/NOAA/GSFC/Suomi NPP/VIIRS/Norman Kuring",
+      "description": "A view of most of North America taken from a low orbit of about 826 km altitude. The whole hemisphere is not visible owing to the low orbit, and the horizon is at a distance of about 3,300 km, while t",
+      "file": "North America from low orbiting satellite Suomi NPP.jpg",
+      "height": 8000,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:North_America_from_low_orbiting_satellite_Suomi_NPP.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/North_America_from_low_orbiting_satellite_Suomi_NPP.jpg/960px-North_America_from_low_orbiting_satellite_Suomi_NPP.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/2c/North_America_from_low_orbiting_satellite_Suomi_NPP.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 8000
+    },
+    {
+      "article": "File:Statue of Galileo Galilei (Uffizi Gallery).jpg",
+      "credit": "Yair Haklai",
+      "description": "Statue of Galileo Galilei (Uffizi Gallery)",
+      "file": "Statue of Galileo Galilei (Uffizi Gallery).jpg",
+      "height": 4032,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Statue_of_Galileo_Galilei_(Uffizi_Gallery).jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Statue_of_Galileo_Galilei_%28Uffizi_Gallery%29.jpg/960px-Statue_of_Galileo_Galilei_%28Uffizi_Gallery%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/71/Statue_of_Galileo_Galilei_%28Uffizi_Gallery%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2268
     }
   ],
   "galvani-frog-legs-volta-battery": [
@@ -6472,40 +6830,28 @@ window.PAGE_IMAGES = {
       "width": 2205
     },
     {
-      "article": "File:Goddard Rocket Apparatus Patent.png",
-      "credit": "Robert H. Goddard",
-      "description": "Diagram from a copy of Robert Goddard's Rocket Apparatus Patent.",
-      "file": "Goddard Rocket Apparatus Patent.png",
-      "height": 606,
-      "license": "Public domain",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Goddard_Rocket_Apparatus_Patent.png",
-      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/1/18/Goddard_Rocket_Apparatus_Patent.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/1/18/Goddard_Rocket_Apparatus_Patent.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-      "width": 417
-    },
-    {
-      "article": "File:First Flight of a Liquid Propellant Rocket (GSFC 20171208 Archive e002224).jpg",
-      "credit": "NASA Goddard Space Flight Center",
-      "description": "Dr. Robert H. Goddard and a liquid oxygen-gasoline rocket in the frame from which it was fired on March 16, 1926, at Auburn, Massachusetts. From 1930 to 1941, Dr. Goddard made substantial progress in ",
-      "file": "First Flight of a Liquid Propellant Rocket (GSFC 20171208 Archive e002224).jpg",
-      "height": 4296,
-      "license": "Public domain",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:First_Flight_of_a_Liquid_Propellant_Rocket_(GSFC_20171208_Archive_e002224).jpg",
-      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/First_Flight_of_a_Liquid_Propellant_Rocket_%28GSFC_20171208_Archive_e002224%29.jpg/960px-First_Flight_of_a_Liquid_Propellant_Rocket_%28GSFC_20171208_Archive_e002224%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/5/53/First_Flight_of_a_Liquid_Propellant_Rocket_%28GSFC_20171208_Archive_e002224%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-      "width": 3297
-    },
-    {
-      "article": "File:Brassica oleracea 2011 G1.jpg",
+      "article": "File:Toy balloons 2011 G2.jpg",
       "credit": "George Chernilevsky",
-      "description": "Cabbage (Brassica oleracea) in a kitchen garden.",
-      "file": "Brassica oleracea 2011 G1.jpg",
-      "height": 3450,
+      "description": "Toy balloons",
+      "file": "Toy balloons 2011 G2.jpg",
+      "height": 5040,
       "license": "Public domain",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Brassica_oleracea_2011_G1.jpg",
-      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Brassica_oleracea_2011_G1.jpg/960px-Brassica_oleracea_2011_G1.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Brassica_oleracea_2011_G1.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-      "width": 4020
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toy_balloons_2011_G2.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Toy_balloons_2011_G2.jpg/960px-Toy_balloons_2011_G2.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/16/Toy_balloons_2011_G2.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3360
+    },
+    {
+      "article": "File:RS-68 rocket engine test.jpg",
+      "credit": "NASA",
+      "description": "An RS-68 engine undergoing hot-fire testing at NASA's Stennis Space Center during its developmental phase. RS-68 being tested at NASA's Stennis Space Center. The nearly transparent exhaust is due to t",
+      "file": "RS-68 rocket engine test.jpg",
+      "height": 750,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:RS-68_rocket_engine_test.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4d/RS-68_rocket_engine_test.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/RS-68_rocket_engine_test.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 600
     },
     {
       "article": "File:Dr. Goddard Transports Rocket - GPN-2000-001693.jpg",
@@ -6518,6 +6864,18 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Dr._Goddard_Transports_Rocket_-_GPN-2000-001693.jpg/960px-Dr._Goddard_Transports_Rocket_-_GPN-2000-001693.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "url": "https://upload.wikimedia.org/wikipedia/commons/5/55/Dr._Goddard_Transports_Rocket_-_GPN-2000-001693.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 2952
+    },
+    {
+      "article": "File:First Flight of a Liquid Propellant Rocket (GSFC 20171208 Archive e002224).jpg",
+      "credit": "NASA Goddard Space Flight Center",
+      "description": "Dr. Robert H. Goddard and a liquid oxygen-gasoline rocket in the frame from which it was fired on March 16, 1926, at Auburn, Massachusetts. From 1930 to 1941, Dr. Goddard made substantial progress in ",
+      "file": "First Flight of a Liquid Propellant Rocket (GSFC 20171208 Archive e002224).jpg",
+      "height": 4296,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:First_Flight_of_a_Liquid_Propellant_Rocket_(GSFC_20171208_Archive_e002224).jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/First_Flight_of_a_Liquid_Propellant_Rocket_%28GSFC_20171208_Archive_e002224%29.jpg/960px-First_Flight_of_a_Liquid_Propellant_Rocket_%28GSFC_20171208_Archive_e002224%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/53/First_Flight_of_a_Liquid_Propellant_Rocket_%28GSFC_20171208_Archive_e002224%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3297
     },
     {
       "article": "File:Apollo 11 Launch - GPN-2000-000628.jpg",
@@ -7272,6 +7630,80 @@ window.PAGE_IMAGES = {
       "width": 2856
     }
   ],
+  "how-big-is-the-sky": [
+    {
+      "article": "File:FlammarionWoodcut.jpg",
+      "credit": "AnonymousUnknown author",
+      "description": "The Flammarion engraving is a wood engraving by an unknown artist that first appeared in Camille Flammarion's L'atmosphère: météorologie populaire (1888). The image depicts a man crawling under the ed",
+      "file": "FlammarionWoodcut.jpg",
+      "height": 2666,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:FlammarionWoodcut.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/FlammarionWoodcut.jpg/960px-FlammarionWoodcut.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/dd/FlammarionWoodcut.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2934
+    },
+    {
+      "article": "File:Cellarius ptolemaic system.jpg",
+      "credit": "Jan van Loon",
+      "description": "From Andreas Cellarius Harmonia Macrocosmica, 1660/61. Chart showing signs of the zodiac and the solar system with world at centre. Plate 2: SCENOGRAPHIA SYSTEMATIS MVNDANI PTOLEMAICI - Scenography of",
+      "file": "Cellarius ptolemaic system.jpg",
+      "height": 5893,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cellarius_ptolemaic_system.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Cellarius_ptolemaic_system.jpg/960px-Cellarius_ptolemaic_system.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Cellarius_ptolemaic_system.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 7046
+    },
+    {
+      "article": "File:1661 Cellarius's chart illustrating Copernicus' heliocentric model of the universe.jpg",
+      "credit": "Andreas Cellarius",
+      "description": "1661 Cellarius's chart illustrating Copernicus' heliocentric model of the universe",
+      "file": "1661 Cellarius's chart illustrating Copernicus' heliocentric model of the universe.jpg",
+      "height": 11486,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:1661_Cellarius%27s_chart_illustrating_Copernicus%27_heliocentric_model_of_the_universe.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/1661_Cellarius%27s_chart_illustrating_Copernicus%27_heliocentric_model_of_the_universe.jpg/960px-1661_Cellarius%27s_chart_illustrating_Copernicus%27_heliocentric_model_of_the_universe.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/26/1661_Cellarius%27s_chart_illustrating_Copernicus%27_heliocentric_model_of_the_universe.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 13430
+    },
+    {
+      "article": "File:036 Milky Way during Perseids seen from Oeschinensee with water reflections Photo by Giles Laurent.jpg",
+      "credit": "Giles Laurent",
+      "description": "Vertical panorama of the Milky Way during Perseids photographed from Oeschinensee with water reflections. Here is a step by step guide to do astrophotography. Equipment needed: 1) a tripod (mandatory ",
+      "file": "036 Milky Way during Perseids seen from Oeschinensee with water reflections Photo by Giles Laurent.jpg",
+      "height": 13630,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:036_Milky_Way_during_Perseids_seen_from_Oeschinensee_with_water_reflections_Photo_by_Giles_Laurent.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/036_Milky_Way_during_Perseids_seen_from_Oeschinensee_with_water_reflections_Photo_by_Giles_Laurent.jpg/960px-036_Milky_Way_during_Perseids_seen_from_Oeschinensee_with_water_reflections_Photo_by_Giles_Laurent.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/2f/036_Milky_Way_during_Perseids_seen_from_Oeschinensee_with_water_reflections_Photo_by_Giles_Laurent.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 7457
+    },
+    {
+      "article": "File:Andromeda Galaxy (with h-alpha).jpg",
+      "credit": "Adam Evans",
+      "description": "The Andromeda Galaxy is a spiral galaxy approximately 2.5 million light-years away in the constellation Andromeda. The image also shows Messier Objects 32 and 110, as well as NGC 206 (a bright star cl",
+      "file": "Andromeda Galaxy (with h-alpha).jpg",
+      "height": 1971,
+      "license": "CC BY 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Andromeda_Galaxy_(with_h-alpha).jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Andromeda_Galaxy_%28with_h-alpha%29.jpg/960px-Andromeda_Galaxy_%28with_h-alpha%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/98/Andromeda_Galaxy_%28with_h-alpha%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3000
+    },
+    {
+      "article": "File:Hubble ultra deep field.jpg",
+      "credit": "NASA and the European Space Agency.",
+      "description": "The Hubble Ultra Deep Field, is an image of a small region of space in the constellation Fornax, composited from Hubble Space Telescope data accumulated over a period from September 3, 2003 through Ja",
+      "file": "Hubble ultra deep field.jpg",
+      "height": 3100,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hubble_ultra_deep_field.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Hubble_ultra_deep_field.jpg/960px-Hubble_ultra_deep_field.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Hubble_ultra_deep_field.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3100
+    }
+  ],
   "how-first-world-war-began-1914": [
     {
       "article": "File:Triplice Aliança e Entente.png",
@@ -7344,6 +7776,80 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Camomille_sauvage_%28Matricaria_chamomilla%29%2C_coquelicots_%28Papaver_rhoeas%29_au_bord_d%27un_champ_d%27orge_%28Hordeum_vulgare%29.jpg/960px-Camomille_sauvage_%28Matricaria_chamomilla%29%2C_coquelicots_%28Papaver_rhoeas%29_au_bord_d%27un_champ_d%27orge_%28Hordeum_vulgare%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "url": "https://upload.wikimedia.org/wikipedia/commons/7/72/Camomille_sauvage_%28Matricaria_chamomilla%29%2C_coquelicots_%28Papaver_rhoeas%29_au_bord_d%27un_champ_d%27orge_%28Hordeum_vulgare%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 5994
+    }
+  ],
+  "hubble-andromeda-var-1923": [
+    {
+      "article": "File:Andromeda Galaxy (with h-alpha).jpg",
+      "credit": "Adam Evans",
+      "description": "The Andromeda Galaxy is a spiral galaxy approximately 2.5 million light-years away in the constellation Andromeda. The image also shows Messier Objects 32 and 110, as well as NGC 206 (a bright star cl",
+      "file": "Andromeda Galaxy (with h-alpha).jpg",
+      "height": 1971,
+      "license": "CC BY 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Andromeda_Galaxy_(with_h-alpha).jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Andromeda_Galaxy_%28with_h-alpha%29.jpg/960px-Andromeda_Galaxy_%28with_h-alpha%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/98/Andromeda_Galaxy_%28with_h-alpha%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3000
+    },
+    {
+      "article": "File:Messier51 sRGB.jpg",
+      "credit": "NASA and European Space Agency",
+      "description": "The Whirlpool Galaxy (Spiral Galaxy M51, NGC 5194), a classic spiral galaxy located in the Canes Venatici constellation, and its companion NGC 5195.",
+      "file": "Messier51 sRGB.jpg",
+      "height": 7965,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Messier51_sRGB.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Messier51_sRGB.jpg/960px-Messier51_sRGB.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/db/Messier51_sRGB.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 11477
+    },
+    {
+      "article": "File:Cepheid Variable Star in Galaxy M100 (2005-12-1694).jpg",
+      "credit": "Dr. Wendy L. Freedman, Observatories of the Carnegie Institution of…",
+      "description": "Cepheid Variable Star in Galaxy M100",
+      "file": "Cepheid Variable Star in Galaxy M100 (2005-12-1694).jpg",
+      "height": 600,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cepheid_Variable_Star_in_Galaxy_M100_(2005-12-1694).jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Cepheid_Variable_Star_in_Galaxy_M100_%282005-12-1694%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Cepheid_Variable_Star_in_Galaxy_M100_%282005-12-1694%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 700
+    },
+    {
+      "article": "File:Hooker Telescope Mount Wilson 2019.jpg",
+      "credit": "Antony-22",
+      "description": "Hooker 100-inch telescope at Mount Wilson Observatory in 2019",
+      "file": "Hooker Telescope Mount Wilson 2019.jpg",
+      "height": 4608,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hooker_Telescope_Mount_Wilson_2019.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Hooker_Telescope_Mount_Wilson_2019.jpg/960px-Hooker_Telescope_Mount_Wilson_2019.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Hooker_Telescope_Mount_Wilson_2019.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3456
+    },
+    {
+      "article": "File:Snapshots of the star that changed the Universe (opo1115d).jpg",
+      "credit": "Illustration Credit: NASA, ESA and Z. Levay (STScI). Credit: NASA, ESA and…",
+      "description": "Views of a famous pulsating star taken nearly 90 years apart and a portrait of its galactic home are shown in this image collection.The pancake-shaped disk of stars, gas, and dust that make up the And",
+      "file": "Snapshots of the star that changed the Universe (opo1115d).jpg",
+      "height": 2400,
+      "license": "CC BY 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Snapshots_of_the_star_that_changed_the_Universe_(opo1115d).jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Snapshots_of_the_star_that_changed_the_Universe_%28opo1115d%29.jpg/960px-Snapshots_of_the_star_that_changed_the_Universe_%28opo1115d%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/51/Snapshots_of_the_star_that_changed_the_Universe_%28opo1115d%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3000
+    },
+    {
+      "article": "File:Antennae galaxies xl.jpg",
+      "credit": "NASA, ESA, and the Hubble Heritage Team (STScI/AURA)-ESA/Hubble Collaboration",
+      "description": "Original caption from NASA: “This NASA Hubble Space Telescope image of the Antennae galaxies (NGC 4038 & 4039) is the sharpest yet of this merging pair of galaxies. During the course of the collision,",
+      "file": "Antennae galaxies xl.jpg",
+      "height": 3885,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Antennae_galaxies_xl.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Antennae_galaxies_xl.jpg/960px-Antennae_galaxies_xl.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Antennae_galaxies_xl.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3915
     }
   ],
   "hubble-space-telescope-repair-1993": [
@@ -7494,6 +8000,154 @@ window.PAGE_IMAGES = {
       "width": 1688
     }
   ],
+  "ice-ages-louis-agassiz": [
+    {
+      "article": "File:Bigrock.jpg",
+      "credit": "Coaxial at English Wikipedia",
+      "description": "Big Rock (glacial erratic). Big Rock (also known as Okotoks Erratic) is a glacial erratic situated between the towns of Okotoks and Black Diamond, Alberta, Canada (18 kilometres south of Calgary). The",
+      "file": "Bigrock.jpg",
+      "height": 683,
+      "license": "CC BY 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bigrock.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Bigrock.jpg/960px-Bigrock.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/68/Bigrock.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1024
+    },
+    {
+      "article": "File:Three erratic boulders on the Jesse Gerard Trail in Peoples State Forest.jpg",
+      "credit": "Morrowlong",
+      "description": "Three erratic boulders on the Jesse Gerard Trail in Peoples State Forest",
+      "file": "Three erratic boulders on the Jesse Gerard Trail in Peoples State Forest.jpg",
+      "height": 3024,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Three_erratic_boulders_on_the_Jesse_Gerard_Trail_in_Peoples_State_Forest.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Three_erratic_boulders_on_the_Jesse_Gerard_Trail_in_Peoples_State_Forest.jpg/960px-Three_erratic_boulders_on_the_Jesse_Gerard_Trail_in_Peoples_State_Forest.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/62/Three_erratic_boulders_on_the_Jesse_Gerard_Trail_in_Peoples_State_Forest.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 4032
+    },
+    {
+      "article": "File:Glacial striation 21149.JPG",
+      "credit": "Walter Siegmund",
+      "description": "Glacial striation",
+      "file": "Glacial striation 21149.JPG",
+      "height": 1920,
+      "license": "CC BY 2.5",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Glacial_striation_21149.JPG",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Glacial_striation_21149.JPG/960px-Glacial_striation_21149.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Glacial_striation_21149.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2560
+    },
+    {
+      "article": "File:Greenland-ice sheet hg.jpg",
+      "credit": "Hannes Grobe 20:10, 16 December 2007 (UTC)",
+      "description": "Greenland ice sheet (east coast, view from plane)",
+      "file": "Greenland-ice sheet hg.jpg",
+      "height": 3547,
+      "license": "CC BY-SA 2.5",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Greenland-ice_sheet_hg.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Greenland-ice_sheet_hg.jpg/960px-Greenland-ice_sheet_hg.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Greenland-ice_sheet_hg.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 5209
+    },
+    {
+      "article": "File:Hotelneuchatelois2.jpg",
+      "credit": "Bettannier / De Nicolet",
+      "description": "\"Hôtel des Neuchâtelois\" sur la mer de glace du Lauteraar et Finsteraar. Côté septentrional. - C'était ainsi qu'était nommé un bloc sur la moraine où l'équipe de Louis Agassiz séjournèrent lors de leu",
+      "file": "Hotelneuchatelois2.jpg",
+      "height": 482,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hotelneuchatelois2.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Hotelneuchatelois2.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Hotelneuchatelois2.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 750
+    },
+    {
+      "article": "File:Woolly mammoth (Mammuthus primigenius) - Mauricio Antón.jpg",
+      "credit": "Mauricio Antón",
+      "description": "Woolly mammoths (Mammuthus primigenius) in a late Pleistocene landscape in northern Spain. (Information according to the caption of the same image in Alan Turner (2004) National Geographic Prehistoric",
+      "file": "Woolly mammoth (Mammuthus primigenius) - Mauricio Antón.jpg",
+      "height": 801,
+      "license": "CC BY 2.5",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Woolly_mammoth_(Mammuthus_primigenius)_-_Mauricio_Ant%C3%B3n.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Woolly_mammoth_%28Mammuthus_primigenius%29_-_Mauricio_Ant%C3%B3n.jpg/960px-Woolly_mammoth_%28Mammuthus_primigenius%29_-_Mauricio_Ant%C3%B3n.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Woolly_mammoth_%28Mammuthus_primigenius%29_-_Mauricio_Ant%C3%B3n.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1320
+    }
+  ],
+  "ice-king-frederic-tudor": [
+    {
+      "article": "File:Martinique-Anse-Couleuvre-Luc-Viatour.jpg",
+      "credit": "Lviatour",
+      "description": "Martinique Anse Couleuvre",
+      "file": "Martinique-Anse-Couleuvre-Luc-Viatour.jpg",
+      "height": 3267,
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Martinique-Anse-Couleuvre-Luc-Viatour.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Martinique-Anse-Couleuvre-Luc-Viatour.jpg/960px-Martinique-Anse-Couleuvre-Luc-Viatour.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Martinique-Anse-Couleuvre-Luc-Viatour.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3267
+    },
+    {
+      "article": "File:Fresh Pond, Cambridge, MA 08.jpg",
+      "credit": "CaribDigita",
+      "description": "Reservoir at the Fresh Pond Reservation, Cambridge, Massachusetts. As seen from the hilltop at Kingsley Park.",
+      "file": "Fresh Pond, Cambridge, MA 08.jpg",
+      "height": 480,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fresh_Pond,_Cambridge,_MA_08.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Fresh_Pond%2C_Cambridge%2C_MA_08.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Fresh_Pond%2C_Cambridge%2C_MA_08.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 640
+    },
+    {
+      "article": "File:Melting icecubes.gif",
+      "credit": "Moussa",
+      "description": "A time-lapse animation of icecubes melting in a glass (50 minutes).",
+      "file": "Melting icecubes.gif",
+      "height": 450,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Melting_icecubes.gif",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/1/16/Melting_icecubes.gif?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/16/Melting_icecubes.gif?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 280
+    },
+    {
+      "article": "File:Saw dust (Zaagsel).jpg",
+      "credit": "Rasbak",
+      "description": "Saw dust with hand saw",
+      "file": "Saw dust (Zaagsel).jpg",
+      "height": 2301,
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Saw_dust_(Zaagsel).jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Saw_dust_%28Zaagsel%29.jpg/960px-Saw_dust_%28Zaagsel%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/51/Saw_dust_%28Zaagsel%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1844
+    },
+    {
+      "article": "File:Cutting Ice on the river.jpg",
+      "credit": "John Boyd",
+      "description": "Cutting ice from the river, Toronto, Canada",
+      "file": "Cutting Ice on the river.jpg",
+      "height": 528,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cutting_Ice_on_the_river.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/2/28/Cutting_Ice_on_the_river.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/28/Cutting_Ice_on_the_river.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 792
+    },
+    {
+      "article": "File:Peoples Ice and Cold Storage, Co., Omaha, Nebraska (Architect and engineer, 1909).jpg",
+      "credit": "Internet Archive Book Images",
+      "description": "Peoples Ice and Cold Storage, Co., Omaha, Nebraska Identifier: architectenginee0910sanf (find matches) Title: The Architect & engineer of California and the Pacific Coast Year: 1905 (1900s) Authors: S",
+      "file": "Peoples Ice and Cold Storage, Co., Omaha, Nebraska (Architect and engineer, 1909).jpg",
+      "height": 1378,
+      "license": "No restrictions",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Peoples_Ice_and_Cold_Storage,_Co.,_Omaha,_Nebraska_(Architect_and_engineer,_1909).jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Peoples_Ice_and_Cold_Storage%2C_Co.%2C_Omaha%2C_Nebraska_%28Architect_and_engineer%2C_1909%29.jpg/960px-Peoples_Ice_and_Cold_Storage%2C_Co.%2C_Omaha%2C_Nebraska_%28Architect_and_engineer%2C_1909%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Peoples_Ice_and_Cold_Storage%2C_Co.%2C_Omaha%2C_Nebraska_%28Architect_and_engineer%2C_1909%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1202
+    }
+  ],
   "inca-empire-chasquis-and-atahualpa": [
     {
       "article": "File:The Sacred Valley, Peru-2 (8445855270).jpg",
@@ -7566,6 +8220,80 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Machu_Picchu%2C_Per%C3%BA%2C_2015-07-30%2C_DD_47.JPG/960px-Machu_Picchu%2C_Per%C3%BA%2C_2015-07-30%2C_DD_47.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "url": "https://upload.wikimedia.org/wikipedia/commons/7/71/Machu_Picchu%2C_Per%C3%BA%2C_2015-07-30%2C_DD_47.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 8669
+    }
+  ],
+  "inside-the-earth-inge-lehmann": [
+    {
+      "article": "File:Glowing Lava at Kilauea Vulcano4.jpg",
+      "credit": "Christoph Strässler",
+      "description": "Glowing Lava",
+      "file": "Glowing Lava at Kilauea Vulcano4.jpg",
+      "height": 4644,
+      "license": "CC BY-SA 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Glowing_Lava_at_Kilauea_Vulcano4.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Glowing_Lava_at_Kilauea_Vulcano4.jpg/960px-Glowing_Lava_at_Kilauea_Vulcano4.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Glowing_Lava_at_Kilauea_Vulcano4.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 8256
+    },
+    {
+      "article": "File:Кольская сверхглубокая скважина crop.jpg",
+      "credit": "Andre Belozeroff",
+      "description": "Kola Superdeep Borehole",
+      "file": "Кольская сверхглубокая скважина crop.jpg",
+      "height": 648,
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%9A%D0%BE%D0%BB%D1%8C%D1%81%D0%BA%D0%B0%D1%8F_%D1%81%D0%B2%D0%B5%D1%80%D1%85%D0%B3%D0%BB%D1%83%D0%B1%D0%BE%D0%BA%D0%B0%D1%8F_%D1%81%D0%BA%D0%B2%D0%B0%D0%B6%D0%B8%D0%BD%D0%B0_crop.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/7/74/%D0%9A%D0%BE%D0%BB%D1%8C%D1%81%D0%BA%D0%B0%D1%8F_%D1%81%D0%B2%D0%B5%D1%80%D1%85%D0%B3%D0%BB%D1%83%D0%B1%D0%BE%D0%BA%D0%B0%D1%8F_%D1%81%D0%BA%D0%B2%D0%B0%D0%B6%D0%B8%D0%BD%D0%B0_crop.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/74/%D0%9A%D0%BE%D0%BB%D1%8C%D1%81%D0%BA%D0%B0%D1%8F_%D1%81%D0%B2%D0%B5%D1%80%D1%85%D0%B3%D0%BB%D1%83%D0%B1%D0%BE%D0%BA%D0%B0%D1%8F_%D1%81%D0%BA%D0%B2%D0%B0%D0%B6%D0%B8%D0%BD%D0%B0_crop.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 758
+    },
+    {
+      "article": "File:Black alder twig and water ripples at Wolfsberger Mühle, 2019-06-29.jpg",
+      "credit": "Radomianin",
+      "description": "A twig of black alder (Alnus glutinosa), a piece of deadwood, and water ripples formed by a rising gas bubble. Photographed at the Wolfsberger Mühle on the Reppeliner Bach, about two kilometers north ",
+      "file": "Black alder twig and water ripples at Wolfsberger Mühle, 2019-06-29.jpg",
+      "height": 2372,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Black_alder_twig_and_water_ripples_at_Wolfsberger_M%C3%BChle,_2019-06-29.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Black_alder_twig_and_water_ripples_at_Wolfsberger_M%C3%BChle%2C_2019-06-29.jpg/960px-Black_alder_twig_and_water_ripples_at_Wolfsberger_M%C3%BChle%2C_2019-06-29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/23/Black_alder_twig_and_water_ripples_at_Wolfsberger_M%C3%BChle%2C_2019-06-29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3402
+    },
+    {
+      "article": "File:Kinemetrics seismograph.jpg",
+      "credit": "",
+      "description": "",
+      "file": "Kinemetrics seismograph.jpg",
+      "height": 768,
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kinemetrics_seismograph.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Kinemetrics_seismograph.jpg/960px-Kinemetrics_seismograph.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Kinemetrics_seismograph.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1024
+    },
+    {
+      "article": "File:Earth-crust-cutaway-az.png",
+      "credit": "Jeremy Kemp",
+      "description": "self-made, based on the public domain image File:Earth-crust-cutaway-english.png by Jeremy Kemp, translated to Azerbaijani language by Namikilisu",
+      "file": "Earth-crust-cutaway-az.png",
+      "height": 550,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Earth-crust-cutaway-az.png",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Earth-crust-cutaway-az.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Earth-crust-cutaway-az.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 800
+    },
+    {
+      "article": "File:USDA Eat Healthy Food Group Gallery serving size half large peach.jpg",
+      "credit": "United States Department of Agriculture",
+      "description": "Half of large peach (2.75 inch/7 cm diameter), cut. This counts as a ½ cup-equivalent serving of fruits.",
+      "file": "USDA Eat Healthy Food Group Gallery serving size half large peach.jpg",
+      "height": 650,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:USDA_Eat_Healthy_Food_Group_Gallery_serving_size_half_large_peach.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/8/86/USDA_Eat_Healthy_Food_Group_Gallery_serving_size_half_large_peach.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/86/USDA_Eat_Healthy_Food_Group_Gallery_serving_size_half_large_peach.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 800
     }
   ],
   "james-lind-scurvy-1747": [
@@ -8308,6 +9036,80 @@ window.PAGE_IMAGES = {
       "width": 1796
     }
   ],
+  "leonardo-da-vinci-flying-machines": [
+    {
+      "article": "File:Statue of Leonardo da Vinci (Uffizi).jpg",
+      "credit": "Wikibusters",
+      "description": "Statue of Leonardo da Vinci, outside the Uffizi Gallery in Florence, Italy",
+      "file": "Statue of Leonardo da Vinci (Uffizi).jpg",
+      "height": 2791,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Statue_of_Leonardo_da_Vinci_(Uffizi).jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Statue_of_Leonardo_da_Vinci_%28Uffizi%29.jpg/960px-Statue_of_Leonardo_da_Vinci_%28Uffizi%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Statue_of_Leonardo_da_Vinci_%28Uffizi%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1500
+    },
+    {
+      "article": "File:Vinci - Hammer 2A.jpg",
+      "credit": "Leonardo da Vinci (1452-1519)",
+      "description": "Codex Leicester Hammer 2A – Fol.35v (left) and Fol.2r (right)",
+      "file": "Vinci - Hammer 2A.jpg",
+      "height": 2796,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vinci_-_Hammer_2A.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Vinci_-_Hammer_2A.jpg/960px-Vinci_-_Hammer_2A.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/60/Vinci_-_Hammer_2A.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 4108
+    },
+    {
+      "article": "File:Da Vinci codex du vol des oiseaux Luc Viatour.jpg",
+      "credit": "Photography Luc Viatour",
+      "description": "Codex flight of the birds by Leonardo da Vinci",
+      "file": "Da Vinci codex du vol des oiseaux Luc Viatour.jpg",
+      "height": 2364,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Da_Vinci_codex_du_vol_des_oiseaux_Luc_Viatour.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Da_Vinci_codex_du_vol_des_oiseaux_Luc_Viatour.jpg/960px-Da_Vinci_codex_du_vol_des_oiseaux_Luc_Viatour.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Da_Vinci_codex_du_vol_des_oiseaux_Luc_Viatour.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3353
+    },
+    {
+      "article": "File:Leonardo Design for a Flying Machine, c. 1488.jpg",
+      "credit": "Leonardo da Vinci",
+      "description": "Design for a Flying Machine",
+      "file": "Leonardo Design for a Flying Machine, c. 1488.jpg",
+      "height": 450,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Leonardo_Design_for_a_Flying_Machine,_c._1488.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Leonardo_Design_for_a_Flying_Machine%2C_c._1488.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Leonardo_Design_for_a_Flying_Machine%2C_c._1488.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 620
+    },
+    {
+      "article": "File:Conical Parachute, 1470s, British Museum Add. MSS 34,113, fol. 200v.jpg",
+      "credit": "Francesco di Giorgio Martini",
+      "description": "First known depiction of a parachute. The drawing (British Library Additional Manuscript 34,113, folio 200v.) comes from Italy and is dated at the 1470s, thus slightly preceding Leonardo da Vinci's pa",
+      "file": "Conical Parachute, 1470s, British Museum Add. MSS 34,113, fol. 200v.jpg",
+      "height": 927,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Conical_Parachute,_1470s,_British_Museum_Add._MSS_34,113,_fol._200v.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Conical_Parachute%2C_1470s%2C_British_Museum_Add._MSS_34%2C113%2C_fol._200v.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Conical_Parachute%2C_1470s%2C_British_Museum_Add._MSS_34%2C113%2C_fol._200v.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 615
+    },
+    {
+      "article": "File:CH.VD.Bex 2007-09-02 Airshow 396 16x9-R 5120x2880 (cropped).jpg",
+      "credit": "Roy Egloff",
+      "description": "Skydivers (Swiss Army Parachute Reconnaissance Company 17) at Airshow in Bex, Switzerland, 2007",
+      "file": "CH.VD.Bex 2007-09-02 Airshow 396 16x9-R 5120x2880 (cropped).jpg",
+      "height": 2814,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:CH.VD.Bex_2007-09-02_Airshow_396_16x9-R_5120x2880_(cropped).jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/CH.VD.Bex_2007-09-02_Airshow_396_16x9-R_5120x2880_%28cropped%29.jpg/960px-CH.VD.Bex_2007-09-02_Airshow_396_16x9-R_5120x2880_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/CH.VD.Bex_2007-09-02_Airshow_396_16x9-R_5120x2880_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 4080
+    }
+  ],
   "lewis-and-clark-and-sacagawea": [
     {
       "article": "File:Little Missouri in Theodore Roosevelt NP ND1.jpg",
@@ -8408,6 +9210,30 @@ window.PAGE_IMAGES = {
       "width": 3648
     },
     {
+      "article": "File:Menlo Park Laboratory building reconstructed at Dearborn, Michigan, interior. (fdd0b892-6ea6-46a6-854b-ec6a2c5859b0).jpg",
+      "credit": "Unknown authorUnknown author",
+      "description": "Menlo Park Laboratory building reconstructed at Dearborn, Michigan, interior. Keywords: michigan; henry ford; ford; menlo park; Edison Historic Sites; (EDIS Historical Photo Series Name)",
+      "file": "Menlo Park Laboratory building reconstructed at Dearborn, Michigan, interior. (fdd0b892-6ea6-46a6-854b-ec6a2c5859b0).jpg",
+      "height": 2496,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Menlo_Park_Laboratory_building_reconstructed_at_Dearborn,_Michigan,_interior._(fdd0b892-6ea6-46a6-854b-ec6a2c5859b0).jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Menlo_Park_Laboratory_building_reconstructed_at_Dearborn%2C_Michigan%2C_interior._%28fdd0b892-6ea6-46a6-854b-ec6a2c5859b0%29.jpg/960px-Menlo_Park_Laboratory_building_reconstructed_at_Dearborn%2C_Michigan%2C_interior._%28fdd0b892-6ea6-46a6-854b-ec6a2c5859b0%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Menlo_Park_Laboratory_building_reconstructed_at_Dearborn%2C_Michigan%2C_interior._%28fdd0b892-6ea6-46a6-854b-ec6a2c5859b0%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3044
+    },
+    {
+      "article": "File:Edison carbon filament lamps.jpg",
+      "credit": "https://en.wikipedia.org",
+      "description": "carbon-filament bulb from Thomas Edison's shop in Menlo Park, preside over their introduction in a system of lighting.",
+      "file": "Edison carbon filament lamps.jpg",
+      "height": 174,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Edison_carbon_filament_lamps.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Edison_carbon_filament_lamps.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Edison_carbon_filament_lamps.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 330
+    },
+    {
       "article": "File:Incandescent Lamp Filament.jpg",
       "credit": "Gauravggs",
       "description": "Glowing filament of incandescent lamp.",
@@ -8418,30 +9244,6 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Incandescent_Lamp_Filament.jpg/960px-Incandescent_Lamp_Filament.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "url": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Incandescent_Lamp_Filament.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 3072
-    },
-    {
-      "article": "File:PearlStreetStation.jpg",
-      "credit": "Earl Morter",
-      "description": "A sketch of the Pearl Street Station",
-      "file": "PearlStreetStation.jpg",
-      "height": 919,
-      "license": "Public domain",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:PearlStreetStation.jpg",
-      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/5/58/PearlStreetStation.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/5/58/PearlStreetStation.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-      "width": 600
-    },
-    {
-      "article": "File:Electrical building, World's Columbian Exposition, Chicago, 1892.jpg",
-      "credit": "Charles S. Graham (1852–1911). Printed by Winters Art Litho. Co.",
-      "description": "Electrical building — World Columbian Exposition, Chicago, Illinois",
-      "file": "Electrical building, World's Columbian Exposition, Chicago, 1892.jpg",
-      "height": 5157,
-      "license": "Public domain",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Electrical_building,_World%27s_Columbian_Exposition,_Chicago,_1892.jpg",
-      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Electrical_building%2C_World%27s_Columbian_Exposition%2C_Chicago%2C_1892.jpg/960px-Electrical_building%2C_World%27s_Columbian_Exposition%2C_Chicago%2C_1892.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Electrical_building%2C_World%27s_Columbian_Exposition%2C_Chicago%2C_1892.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-      "width": 8299
     },
     {
       "article": "File:City Lights of the United States 2012.jpg",
@@ -9148,6 +9950,30 @@ window.PAGE_IMAGES = {
       "width": 627
     },
     {
+      "article": "File:Marconi wireless pavilion Cape Cod MA1.jpg",
+      "credit": "Acroterion",
+      "description": "The pavilion at the Marconi wireless station site, Cape Cod, Massachusetts, USA",
+      "file": "Marconi wireless pavilion Cape Cod MA1.jpg",
+      "height": 1689,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Marconi_wireless_pavilion_Cape_Cod_MA1.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Marconi_wireless_pavilion_Cape_Cod_MA1.jpg/960px-Marconi_wireless_pavilion_Cape_Cod_MA1.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/09/Marconi_wireless_pavilion_Cape_Cod_MA1.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2251
+    },
+    {
+      "article": "File:ISS065-E-114723 - View of Mediterranean Sea - Italy and the long peninsula finger - Gargano - Adriatic Sea - Strait of Otranto - Apulia - Ionian Sea - Gulf of Taranto - curvature of the horizon - black space (cropped).jpg",
+      "credit": "Earth Science and Remote Sensing Unit, Lyndon B. Johnson Space Center",
+      "description": "View of Earth taken during ISS Expedition 65. Mediterranean Sea, some clouds, Italy and the long peninsula finger, Gargano, Adriatic Sea, Strait of Otranto to Ionian Sea, Apulia, Gulf of Taranto, Balk",
+      "file": "ISS065-E-114723 - View of Mediterranean Sea - Italy and the long peninsula finger - Gargano - Adriatic Sea - Strait of Otranto - Apulia - Ionian Sea - Gulf of Taranto - curvature of the horizon - black space (cropped).jpg",
+      "height": 3545,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:ISS065-E-114723_-_View_of_Mediterranean_Sea_-_Italy_and_the_long_peninsula_finger_-_Gargano_-_Adriatic_Sea_-_Strait_of_Otranto_-_Apulia_-_Ionian_Sea_-_Gulf_of_Taranto_-_curvature_of_the_horizon_-_black_space_(cropped).jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/ISS065-E-114723_-_View_of_Mediterranean_Sea_-_Italy_and_the_long_peninsula_finger_-_Gargano_-_Adriatic_Sea_-_Strait_of_Otranto_-_Apulia_-_Ionian_Sea_-_Gulf_of_Taranto_-_curvature_of_the_horizon_-_black_space_%28cropped%29.jpg/960px-thumbnail.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/ISS065-E-114723_-_View_of_Mediterranean_Sea_-_Italy_and_the_long_peninsula_finger_-_Gargano_-_Adriatic_Sea_-_Strait_of_Otranto_-_Apulia_-_Ionian_Sea_-_Gulf_of_Taranto_-_curvature_of_the_horizon_-_black_space_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1435
+    },
+    {
       "article": "File:Marconi at newfoundland.jpg",
       "credit": "James M. Vey",
       "description": "Photograph of Guglielmo Marconi and associates raising the receiving antenna by kite at St. John's, Newfoundland in December, 1901 in preparation for his historic first transatlantic radio transmissio",
@@ -9160,40 +9986,16 @@ window.PAGE_IMAGES = {
       "width": 1280
     },
     {
-      "article": "File:Drawing of Marconi Poldhu wireless station 1901.png",
-      "credit": "Jonathan Adolf Wilhelm Zenneck",
-      "description": "Drawing of Guglielmo Marconi's wireless telegraphy transmitting station in Poldhu, Cornwall, erected in 1902 for transatlantic communication with an identical antenna on Cape Cod, Massachusetts. The a",
-      "file": "Drawing of Marconi Poldhu wireless station 1901.png",
-      "height": 623,
-      "license": "Public domain",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Drawing_of_Marconi_Poldhu_wireless_station_1901.png",
-      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Drawing_of_Marconi_Poldhu_wireless_station_1901.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Drawing_of_Marconi_Poldhu_wireless_station_1901.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-      "width": 771
-    },
-    {
-      "article": "File:Titanic Marconi Wireless Radio Room.jpg",
-      "credit": "Francis Browne",
-      "description": "The only picture of the Marconi radio room onboard the Titanic. Harold Bride is seated at the desk.",
-      "file": "Titanic Marconi Wireless Radio Room.jpg",
-      "height": 956,
-      "license": "Public domain",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Titanic_Marconi_Wireless_Radio_Room.jpg",
-      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Titanic_Marconi_Wireless_Radio_Room.jpg/960px-Titanic_Marconi_Wireless_Radio_Room.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/3/37/Titanic_Marconi_Wireless_Radio_Room.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-      "width": 1280
-    },
-    {
-      "article": "File:RMS Carpathia.jpg",
-      "credit": "Unknown authorUnknown author",
-      "description": "Photo of RMS Carpathia",
-      "file": "RMS Carpathia.jpg",
-      "height": 1768,
-      "license": "Public domain",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:RMS_Carpathia.jpg",
-      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/RMS_Carpathia.jpg/960px-RMS_Carpathia.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/9/96/RMS_Carpathia.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-      "width": 3241
+      "article": "File:AM radio transmission towers for WWRC and WSBN ESPN sports radio (3 June 2025).jpg",
+      "credit": "Illegitimate Barrister",
+      "description": "AM radio tower. Object location39° 08′ 02″ N, 77° 18′ 14″ W View this and other nearby images on: OpenStreetMap 39.133889; -77.303889",
+      "file": "AM radio transmission towers for WWRC and WSBN ESPN sports radio (3 June 2025).jpg",
+      "height": 3000,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:AM_radio_transmission_towers_for_WWRC_and_WSBN_ESPN_sports_radio_(3_June_2025).jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/AM_radio_transmission_towers_for_WWRC_and_WSBN_ESPN_sports_radio_%283_June_2025%29.jpg/960px-AM_radio_transmission_towers_for_WWRC_and_WSBN_ESPN_sports_radio_%283_June_2025%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/AM_radio_transmission_towers_for_WWRC_and_WSBN_ESPN_sports_radio_%283_June_2025%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 4000
     }
   ],
   "mars-rovers-and-ingenuity-helicopter": [
@@ -9418,6 +10220,80 @@ window.PAGE_IMAGES = {
       "width": 5633
     }
   ],
+  "mendel-peas-and-dna": [
+    {
+      "article": "File:Hands with Fingers Outstretched.png",
+      "credit": "Eyefive45",
+      "description": "Hands laid flat side by side with fingers stretched out",
+      "file": "Hands with Fingers Outstretched.png",
+      "height": 1720,
+      "license": "CC0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hands_with_Fingers_Outstretched.png",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Hands_with_Fingers_Outstretched.png/960px-Hands_with_Fingers_Outstretched.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Hands_with_Fingers_Outstretched.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2944
+    },
+    {
+      "article": "File:Mendel´s statue.jpg",
+      "credit": "Original uploader was Zarco at cs.wikipedia",
+      "description": "Statue of Gregor Mendel in the area of ​​the Monastery in Brno; Theodor Charlemont sculptor",
+      "file": "Mendel´s statue.jpg",
+      "height": 2112,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mendel%C2%B4s_statue.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Mendel%C2%B4s_statue.jpg/960px-Mendel%C2%B4s_statue.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/29/Mendel%C2%B4s_statue.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2816
+    },
+    {
+      "article": "File:Pisum sativum MHNT.BOT.2010.12.9.jpg",
+      "credit": "Roger Culos",
+      "description": "Pea , fruits and seeds",
+      "file": "Pisum sativum MHNT.BOT.2010.12.9.jpg",
+      "height": 3244,
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pisum_sativum_MHNT.BOT.2010.12.9.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Pisum_sativum_MHNT.BOT.2010.12.9.jpg/960px-Pisum_sativum_MHNT.BOT.2010.12.9.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/df/Pisum_sativum_MHNT.BOT.2010.12.9.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 4962
+    },
+    {
+      "article": "File:Green pea pods.jpg",
+      "credit": "Fumikas Sagisavas",
+      "description": "Green pea pods",
+      "file": "Green pea pods.jpg",
+      "height": 3000,
+      "license": "CC0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Green_pea_pods.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Green_pea_pods.jpg/960px-Green_pea_pods.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/91/Green_pea_pods.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3000
+    },
+    {
+      "article": "File:Gregor Mendel - characteristics of pea plants - english.png",
+      "credit": "LadyofHats, reworked by Sciencia58",
+      "description": "Characteristics of pea plants Gregor Mendel used in hin inheritance experiments",
+      "file": "Gregor Mendel - characteristics of pea plants - english.png",
+      "height": 627,
+      "license": "CC0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gregor_Mendel_-_characteristics_of_pea_plants_-_english.png",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Gregor_Mendel_-_characteristics_of_pea_plants_-_english.png/960px-Gregor_Mendel_-_characteristics_of_pea_plants_-_english.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/be/Gregor_Mendel_-_characteristics_of_pea_plants_-_english.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1280
+    },
+    {
+      "article": "File:DNA double helix horizontal.png",
+      "credit": "Jerome Walker",
+      "description": "DNA double helix horizontal",
+      "file": "DNA double helix horizontal.png",
+      "height": 408,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:DNA_double_helix_horizontal.png",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c4/DNA_double_helix_horizontal.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/DNA_double_helix_horizontal.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 495
+    }
+  ],
   "michael-faraday-electromagnetic-induction-1831": [
     {
       "article": "File:Bookbinding of repeat foliate pattern MET DP-14636-043.jpg",
@@ -9430,18 +10306,6 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Bookbinding_of_repeat_foliate_pattern_MET_DP-14636-043.jpg/960px-Bookbinding_of_repeat_foliate_pattern_MET_DP-14636-043.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "url": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Bookbinding_of_repeat_foliate_pattern_MET_DP-14636-043.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 3200
-    },
-    {
-      "article": "File:Antique-books-woodward.jpg",
-      "credit": "Liam Quin",
-      "description": "Woodward’s History of Wales is shown open to the title page. It’s propped up by an old Latin-English dictionary.",
-      "file": "Antique-books-woodward.jpg",
-      "height": 1017,
-      "license": "Public domain",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Antique-books-woodward.jpg",
-      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Antique-books-woodward.jpg/960px-Antique-books-woodward.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Antique-books-woodward.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-      "width": 981
     },
     {
       "article": "File:M Faraday Lab H Moore.jpg",
@@ -9466,6 +10330,18 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Horseshoe_magnet_metal_shavings.jpg/960px-Horseshoe_magnet_metal_shavings.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Horseshoe_magnet_metal_shavings.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 5546
+    },
+    {
+      "article": "File:Faraday's Magnetic Laboratory.jpg",
+      "credit": "AndyScott",
+      "description": "Faraday's Magnetic Laboratory, Royal Institution. The laboratory was arranged to reflect the 1850's watercolours painted by Harriet Moore. It was dismantled and reconstructed in the 1930s.",
+      "file": "Faraday's Magnetic Laboratory.jpg",
+      "height": 2625,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Faraday%27s_Magnetic_Laboratory.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Faraday%27s_Magnetic_Laboratory.jpg/960px-Faraday%27s_Magnetic_Laboratory.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Faraday%27s_Magnetic_Laboratory.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3500
     },
     {
       "article": "File:Induction experiment.png",
@@ -9802,6 +10678,18 @@ window.PAGE_IMAGES = {
       "width": 2592
     },
     {
+      "article": "File:Hot air balloon hot air inflation 1.JPG",
+      "credit": "Neuroxic",
+      "description": "A hot air balloon being inflated with hot air in Canberra.",
+      "file": "Hot air balloon hot air inflation 1.JPG",
+      "height": 2592,
+      "license": "CC BY 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hot_air_balloon_hot_air_inflation_1.JPG",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Hot_air_balloon_hot_air_inflation_1.JPG/960px-Hot_air_balloon_hot_air_inflation_1.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/08/Hot_air_balloon_hot_air_inflation_1.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3872
+    },
+    {
       "article": "File:Early flight 02562u (2).jpg",
       "credit": "Created/published: Paris : Romanet & Cie., imp. edit.,",
       "description": "N°. 2 – 1re expérience aérostatique à Annonay (1783) First test flight with an aerostat at Annonay · Erster Versuchsflug mit einem Aerostat in Annonay",
@@ -9826,18 +10714,6 @@ window.PAGE_IMAGES = {
       "width": 2844
     },
     {
-      "article": "File:Flock of sheep.jpg",
-      "credit": "Keith Weller",
-      "description": "These particular sheep belong to a research flock at the US Sheep Experiment Station near Dubois, Idaho, USA",
-      "file": "Flock of sheep.jpg",
-      "height": 2700,
-      "license": "Public domain",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flock_of_sheep.jpg",
-      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Flock_of_sheep.jpg/960px-Flock_of_sheep.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Flock_of_sheep.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-      "width": 1776
-    },
-    {
       "article": "File:Early flight 02562u (5).jpg",
       "credit": "Created/published: Paris : Romanet & Cie., imp. edit.,",
       "description": "N°. 5 – Premier voyage aérien par Charles et Robert (1783) First aerial voyage by Charles and Robert · Erste Flugreise mit Charles und Robert",
@@ -9850,16 +10726,16 @@ window.PAGE_IMAGES = {
       "width": 972
     },
     {
-      "article": "File:International hot air balloon festival in leon guanajuato mexico 2012.jpg",
-      "credit": "Tomascastelazo",
-      "description": "International hot air balloon festival in Leon Guanajuato, Mexico, 2012.",
-      "file": "International hot air balloon festival in leon guanajuato mexico 2012.jpg",
-      "height": 4792,
-      "license": "CC BY-SA 3.0",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:International_hot_air_balloon_festival_in_leon_guanajuato_mexico_2012.jpg",
-      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/International_hot_air_balloon_festival_in_leon_guanajuato_mexico_2012.jpg/960px-International_hot_air_balloon_festival_in_leon_guanajuato_mexico_2012.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/International_hot_air_balloon_festival_in_leon_guanajuato_mexico_2012.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-      "width": 3332
+      "article": "File:Flames from burner in hot air balloon.JPG",
+      "credit": "Sunridin",
+      "description": "Flames from burner in hot air balloon",
+      "file": "Flames from burner in hot air balloon.JPG",
+      "height": 3456,
+      "license": "CC BY 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flames_from_burner_in_hot_air_balloon.JPG",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Flames_from_burner_in_hot_air_balloon.JPG/960px-Flames_from_burner_in_hot_air_balloon.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Flames_from_burner_in_hot_air_balloon.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 5184
     }
   ],
   "montgomery-bus-boycott-1955-1956": [
@@ -10752,28 +11628,28 @@ window.PAGE_IMAGES = {
   ],
   "panama-canal-construction": [
     {
-      "article": "File:James E. Buttersworth - Clipper Ship at Cape Horn.jpg",
-      "credit": "James E. Buttersworth",
-      "description": "Clipper Ship Feudding before a gale at Cape Horn",
-      "file": "James E. Buttersworth - Clipper Ship at Cape Horn.jpg",
-      "height": 1403,
+      "article": "File:South America - Blue Marble orthographic.jpg",
+      "credit": "Blue Marble by Reto Stockli, NASA/GSFC; orthographic projection by Dave Pape",
+      "description": "South America. An orthographic projection of NASA's Blue Marble data set (1 km resolution global satellite composite). Image generated by custom Python code with orthographic projection formulas from ",
+      "file": "South America - Blue Marble orthographic.jpg",
+      "height": 10000,
       "license": "Public domain",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:James_E._Buttersworth_-_Clipper_Ship_at_Cape_Horn.jpg",
-      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/James_E._Buttersworth_-_Clipper_Ship_at_Cape_Horn.jpg/960px-James_E._Buttersworth_-_Clipper_Ship_at_Cape_Horn.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/8/84/James_E._Buttersworth_-_Clipper_Ship_at_Cape_Horn.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-      "width": 2100
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:South_America_-_Blue_Marble_orthographic.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/South_America_-_Blue_Marble_orthographic.jpg/960px-South_America_-_Blue_Marble_orthographic.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/54/South_America_-_Blue_Marble_orthographic.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 7200
     },
     {
-      "article": "File:1914 Panama Canal and Canal Zone map.jpg",
-      "credit": "Syndicate Publishing Company",
-      "description": "1914 Panama Canal and Canal Zone map From book: \"Panama and the canal in picture and prose : a complete story of Panama, as well as the history, purpose and promise of its world-famous canal--the most",
-      "file": "1914 Panama Canal and Canal Zone map.jpg",
-      "height": 1718,
-      "license": "Public domain",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:1914_Panama_Canal_and_Canal_Zone_map.jpg",
-      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/1914_Panama_Canal_and_Canal_Zone_map.jpg/960px-1914_Panama_Canal_and_Canal_Zone_map.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/1914_Panama_Canal_and_Canal_Zone_map.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-      "width": 2203
+      "article": "File:Panama relief location map.jpg",
+      "credit": "Alexrk2",
+      "description": "Physical location map of Panama Equirectangular projection. Geographic limits of the map: N: 10.28° N S: 6.79° N W: 83.56° W O: 76.64° W",
+      "file": "Panama relief location map.jpg",
+      "height": 1101,
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Panama_relief_location_map.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Panama_relief_location_map.jpg/960px-Panama_relief_location_map.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/22/Panama_relief_location_map.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2187
     },
     {
       "article": "File:Aedes aegypti.jpg",
@@ -10896,6 +11772,80 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Institut_Pasteur%2C_Paris_28_November_2016.jpg/960px-Institut_Pasteur%2C_Paris_28_November_2016.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "url": "https://upload.wikimedia.org/wikipedia/commons/6/63/Institut_Pasteur%2C_Paris_28_November_2016.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 5472
+    }
+  ],
+  "pasteur-swan-neck-flasks": [
+    {
+      "article": "File:02026 Tomato soup with Italian pasta on a bone broth base.jpg",
+      "credit": "Marsilar",
+      "description": "Tomato soup with Italian pasta on a bone broth base",
+      "file": "02026 Tomato soup with Italian pasta on a bone broth base.jpg",
+      "height": 2807,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:02026_Tomato_soup_with_Italian_pasta_on_a_bone_broth_base.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/02026_Tomato_soup_with_Italian_pasta_on_a_bone_broth_base.jpg/960px-02026_Tomato_soup_with_Italian_pasta_on_a_bone_broth_base.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/82/02026_Tomato_soup_with_Italian_pasta_on_a_bone_broth_base.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2807
+    },
+    {
+      "article": "File:Воздух. Колонии бактерий.tif",
+      "credit": "Alexander Klepnev",
+      "description": "Colonies of bacteria grown in a cultured Petri dish after it has stood open in the kitchen",
+      "file": "Воздух. Колонии бактерий.tif",
+      "height": 1768,
+      "license": "CC BY 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%92%D0%BE%D0%B7%D0%B4%D1%83%D1%85._%D0%9A%D0%BE%D0%BB%D0%BE%D0%BD%D0%B8%D0%B8_%D0%B1%D0%B0%D0%BA%D1%82%D0%B5%D1%80%D0%B8%D0%B9.tif",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/%D0%92%D0%BE%D0%B7%D0%B4%D1%83%D1%85._%D0%9A%D0%BE%D0%BB%D0%BE%D0%BD%D0%B8%D0%B8_%D0%B1%D0%B0%D0%BA%D1%82%D0%B5%D1%80%D0%B8%D0%B9.tif/lossy-page1-960px-%D0%92%D0%BE%D0%B7%D0%B4%D1%83%D1%85._%D0%9A%D0%BE%D0%BB%D0%BE%D0%BD%D0%B8%D0%B8_%D0%B1%D0%B0%D0%BA%D1%82%D0%B5%D1%80%D0%B8%D0%B9.tif.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/fd/%D0%92%D0%BE%D0%B7%D0%B4%D1%83%D1%85._%D0%9A%D0%BE%D0%BB%D0%BE%D0%BD%D0%B8%D0%B8_%D0%B1%D0%B0%D0%BA%D1%82%D0%B5%D1%80%D0%B8%D0%B9.tif?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1767
+    },
+    {
+      "article": "File:Swan neck Flask replica in the Museum Meiji Mura.png",
+      "credit": "Motokoka",
+      "description": "パスツールの白鳥の首のレプリカ（博物館明治村）",
+      "file": "Swan neck Flask replica in the Museum Meiji Mura.png",
+      "height": 1659,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Swan_neck_Flask_replica_in_the_Museum_Meiji_Mura.png",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Swan_neck_Flask_replica_in_the_Museum_Meiji_Mura.png/960px-Swan_neck_Flask_replica_in_the_Museum_Meiji_Mura.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/04/Swan_neck_Flask_replica_in_the_Museum_Meiji_Mura.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1766
+    },
+    {
+      "article": "File:Swan-necked flask used by Pasteur. Wellcome M0012521.jpg",
+      "credit": "",
+      "description": "Swan-necked flask used by Pasteur in his experiments to disprove the doctrine of spontaneous generation. Wellcome Images Keywords: Bacteriology; Louis Pasteur",
+      "file": "Swan-necked flask used by Pasteur. Wellcome M0012521.jpg",
+      "height": 2904,
+      "license": "CC BY 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Swan-necked_flask_used_by_Pasteur._Wellcome_M0012521.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Swan-necked_flask_used_by_Pasteur._Wellcome_M0012521.jpg/960px-Swan-necked_flask_used_by_Pasteur._Wellcome_M0012521.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Swan-necked_flask_used_by_Pasteur._Wellcome_M0012521.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 4040
+    },
+    {
+      "article": "File:Albert Edelfelt - Louis Pasteur - 1885.jpg",
+      "credit": "Albert Edelfelt",
+      "description": "Depicted person: Louis Pasteur",
+      "file": "Albert Edelfelt - Louis Pasteur - 1885.jpg",
+      "height": 2532,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Albert_Edelfelt_-_Louis_Pasteur_-_1885.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Albert_Edelfelt_-_Louis_Pasteur_-_1885.jpg/960px-Albert_Edelfelt_-_Louis_Pasteur_-_1885.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Albert_Edelfelt_-_Louis_Pasteur_-_1885.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2082
+    },
+    {
+      "article": "File:Glass Milk Bottles.tif",
+      "credit": "Pkgx",
+      "description": "Returnable glass milk bottles. US Pint (373 ml) and Gallon (1.89 L)",
+      "file": "Glass Milk Bottles.tif",
+      "height": 2325,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Glass_Milk_Bottles.tif",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Glass_Milk_Bottles.tif/lossy-page1-960px-Glass_Milk_Bottles.tif.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Glass_Milk_Bottles.tif?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2101
     }
   ],
   "penicillin-fleming-and-oxford": [
@@ -11624,6 +12574,80 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Danish_Rescue_Boat_%28USHMM%29.jpg/960px-Danish_Rescue_Boat_%28USHMM%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Danish_Rescue_Boat_%28USHMM%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 8000
+    }
+  ],
+  "robert-hooke-cells-1665": [
+    {
+      "article": "File:Robert Hooke's microscope.png",
+      "credit": "Robert Hooke (Life time: March 3rd, 1703)",
+      "description": "microscope used by Robert Hooke to observe a \"cell\"",
+      "file": "Robert Hooke's microscope.png",
+      "height": 600,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Robert_Hooke%27s_microscope.png",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/8/82/Robert_Hooke%27s_microscope.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/82/Robert_Hooke%27s_microscope.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 541
+    },
+    {
+      "article": "File:HookeFlea01.jpg",
+      "credit": "Robert Hooke",
+      "description": "Schem. XXXIV - Of a Flea. An illustration of a flea.",
+      "file": "HookeFlea01.jpg",
+      "height": 1494,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:HookeFlea01.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/HookeFlea01.jpg/960px-HookeFlea01.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f0/HookeFlea01.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1992
+    },
+    {
+      "article": "File:Wine corks, Rostov-on-Don, Russia.jpg",
+      "credit": "Vyacheslav Argenberg",
+      "description": "Wine bottle cork stoppers used for sealing wine bottles. Wine bottles are traditionally sealed with a cork. Rostov-on-Don, Russia.",
+      "file": "Wine corks, Rostov-on-Don, Russia.jpg",
+      "height": 3264,
+      "license": "CC BY 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wine_corks,_Rostov-on-Don,_Russia.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Wine_corks%2C_Rostov-on-Don%2C_Russia.jpg/960px-Wine_corks%2C_Rostov-on-Don%2C_Russia.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Wine_corks%2C_Rostov-on-Don%2C_Russia.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 4912
+    },
+    {
+      "article": "File:RobertHookeMicrographia1665.jpg",
+      "credit": "Robert Hooke (1635–1707)",
+      "description": "Suber cells and mimosa leaves",
+      "file": "RobertHookeMicrographia1665.jpg",
+      "height": 1600,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:RobertHookeMicrographia1665.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/RobertHookeMicrographia1665.jpg/960px-RobertHookeMicrographia1665.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/fe/RobertHookeMicrographia1665.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1200
+    },
+    {
+      "article": "File:Red onion cells (microscope observation).jpg",
+      "credit": "Edoardo Simon",
+      "description": "Ingrandimento al microscopio ottico",
+      "file": "Red onion cells (microscope observation).jpg",
+      "height": 4160,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Red_onion_cells_(microscope_observation).jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Red_onion_cells_%28microscope_observation%29.jpg/960px-Red_onion_cells_%28microscope_observation%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Red_onion_cells_%28microscope_observation%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3120
+    },
+    {
+      "article": "File:Red Blood Cells.png",
+      "credit": "Aseedtolife",
+      "description": "Red Blood Cell png, blood cells together",
+      "file": "Red Blood Cells.png",
+      "height": 248,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Red_Blood_Cells.png",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Red_Blood_Cells.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Red_Blood_Cells.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 350
     }
   ],
   "rockets-that-land-booster-recovery": [
@@ -12688,6 +13712,18 @@ window.PAGE_IMAGES = {
       "width": 1078
     },
     {
+      "article": "File:Johann Georg Pforr - A landscape with a young woman milking a cow.jpg",
+      "credit": "Johann Georg Pforr",
+      "description": "",
+      "file": "Johann Georg Pforr - A landscape with a young woman milking a cow.jpg",
+      "height": 2641,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Johann_Georg_Pforr_-_A_landscape_with_a_young_woman_milking_a_cow.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Johann_Georg_Pforr_-_A_landscape_with_a_young_woman_milking_a_cow.jpg/960px-Johann_Georg_Pforr_-_A_landscape_with_a_young_woman_milking_a_cow.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Johann_Georg_Pforr_-_A_landscape_with_a_young_woman_milking_a_cow.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3607
+    },
+    {
       "article": "File:Edward Jenner vaccinating a boy. Oil painting by E.-E. Hille Wellcome L0029094 (cropped).jpg",
       "credit": "Eugène Ernest Hillemacher",
       "description": "Edward Jenner vaccinating a boy. Oil painting by E.-E. Hillemacher, 1884. Iconographic Collections Keywords: brn 45436; edward jenner; ic; Vaccination; Immunization; Disease Transmission, Infectious; ",
@@ -12710,18 +13746,6 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Statue_of_Edward_Jenner_-_geograph.org.uk_-_1452436.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
       "url": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Statue_of_Edward_Jenner_-_geograph.org.uk_-_1452436.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 480
-    },
-    {
-      "article": "File:Fighting smallpox in Niger, 1969.jpg",
-      "credit": "Photo Credit: Content Providers(s): CDC/ Dr. J. D. Millar",
-      "description": "Photograph made during Smallpox Eradication and Measles Control Program in Niger, W. Africa, February, 1969. In 1979, the World Health Organization (WHO) declared the global eradication of smallpox, a",
-      "file": "Fighting smallpox in Niger, 1969.jpg",
-      "height": 2750,
-      "license": "Public domain",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fighting_smallpox_in_Niger,_1969.jpg",
-      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Fighting_smallpox_in_Niger%2C_1969.jpg/960px-Fighting_smallpox_in_Niger%2C_1969.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/2/28/Fighting_smallpox_in_Niger%2C_1969.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-      "width": 2124
     },
     {
       "article": "File:United Nations 1978 Postage Stamp - Global Smallpox Eradication.png",
@@ -14156,18 +15180,6 @@ window.PAGE_IMAGES = {
       "width": 3800
     },
     {
-      "article": "File:RMS Olympic arriving Jarrow for scrapping.jpg",
-      "credit": "Enrique L from United States",
-      "description": "RMS Olympic arrives for scrapping in Jarrow, England, in October 1935.Olympic was one of the most beautiful and amazing ocean liners built in early 1910s.Nicknamed \"The Old Reliable\" during World War ",
-      "file": "RMS Olympic arriving Jarrow for scrapping.jpg",
-      "height": 515,
-      "license": "Public domain",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:RMS_Olympic_arriving_Jarrow_for_scrapping.jpg",
-      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/9/91/RMS_Olympic_arriving_Jarrow_for_scrapping.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/9/91/RMS_Olympic_arriving_Jarrow_for_scrapping.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-      "width": 800
-    },
-    {
       "article": "File:Titanic leaving Southampton.png",
       "credit": "AnonymousUnknown author",
       "description": "The Titanic leaving Southampton",
@@ -14204,16 +15216,28 @@ window.PAGE_IMAGES = {
       "width": 2339
     },
     {
-      "article": "File:HMHS Britannic.jpg",
-      "credit": "Allan C. Green",
-      "description": "HMHS Britannic seen during World War I",
-      "file": "HMHS Britannic.jpg",
-      "height": 2892,
+      "article": "File:RMS Carpathia.jpg",
+      "credit": "Unknown authorUnknown author",
+      "description": "Photo of RMS Carpathia",
+      "file": "RMS Carpathia.jpg",
+      "height": 1768,
       "license": "Public domain",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:HMHS_Britannic.jpg",
-      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/HMHS_Britannic.jpg/960px-HMHS_Britannic.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/4/48/HMHS_Britannic.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-      "width": 5026
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:RMS_Carpathia.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/RMS_Carpathia.jpg/960px-RMS_Carpathia.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/96/RMS_Carpathia.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3241
+    },
+    {
+      "article": "File:RMS Olympic arriving Jarrow for scrapping.jpg",
+      "credit": "Enrique L from United States",
+      "description": "RMS Olympic arrives for scrapping in Jarrow, England, in October 1935.Olympic was one of the most beautiful and amazing ocean liners built in early 1910s.Nicknamed \"The Old Reliable\" during World War ",
+      "file": "RMS Olympic arriving Jarrow for scrapping.jpg",
+      "height": 515,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:RMS_Olympic_arriving_Jarrow_for_scrapping.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/9/91/RMS_Olympic_arriving_Jarrow_for_scrapping.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/91/RMS_Olympic_arriving_Jarrow_for_scrapping.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 800
     }
   ],
   "transatlantic-telegraph-cable-1858-1866": [
@@ -14882,6 +15906,80 @@ window.PAGE_IMAGES = {
       "width": 3084
     }
   ],
+  "william-harvey-heart-1628": [
+    {
+      "article": "File:Heart anterior normal anatomy.jpg",
+      "credit": "Patrick J. Lynch, medical illustrator",
+      "description": "Heart normal anterior view with internal heart stuctures-ventricles, atria, valves",
+      "file": "Heart anterior normal anatomy.jpg",
+      "height": 1280,
+      "license": "CC BY 2.5",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Heart_anterior_normal_anatomy.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Heart_anterior_normal_anatomy.jpg/960px-Heart_anterior_normal_anatomy.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/28/Heart_anterior_normal_anatomy.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1400
+    },
+    {
+      "article": "File:Galen detail.jpg",
+      "credit": "Pierre-Roch Vigneron",
+      "description": "Galen of Pergamon (Claudius Galenus, or in French, Claude Galien), the most famous medical researcher of classical antiquity. Lithograph by Pierre Roche Vigneron. (Paris: Lithograph by Gregoire et Den",
+      "file": "Galen detail.jpg",
+      "height": 974,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Galen_detail.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Galen_detail.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Galen_detail.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 777
+    },
+    {
+      "article": "File:'De Motu Cordis', by William Harvey, Frankfurt, Germany, 162 Wellcome L0060483.jpg",
+      "credit": "",
+      "description": "William Harvey (1578-1657), an English physician, was the first person to accurately describe the circulation of blood pumped by the heart. This was one of the most important anatomical discoveries of",
+      "file": "'De Motu Cordis', by William Harvey, Frankfurt, Germany, 162 Wellcome L0060483.jpg",
+      "height": 2832,
+      "license": "CC BY 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%27De_Motu_Cordis%27,_by_William_Harvey,_Frankfurt,_Germany,_162_Wellcome_L0060483.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/%27De_Motu_Cordis%27%2C_by_William_Harvey%2C_Frankfurt%2C_Germany%2C_162_Wellcome_L0060483.jpg/960px-%27De_Motu_Cordis%27%2C_by_William_Harvey%2C_Frankfurt%2C_Germany%2C_162_Wellcome_L0060483.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/%27De_Motu_Cordis%27%2C_by_William_Harvey%2C_Frankfurt%2C_Germany%2C_162_Wellcome_L0060483.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 4256
+    },
+    {
+      "article": "File:Circulation of blood through the heart.png",
+      "credit": "Christinelmiller",
+      "description": "Pathway of blood through the human heart. Image in the bottom right is by Wapcaplet / CC BY-SA (https://creativecommons.org/licenses/by-sa/3.0/)",
+      "file": "Circulation of blood through the heart.png",
+      "height": 2000,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Circulation_of_blood_through_the_heart.png",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Circulation_of_blood_through_the_heart.png/960px-Circulation_of_blood_through_the_heart.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Circulation_of_blood_through_the_heart.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3000
+    },
+    {
+      "article": "File:William Harvey, De Motu Cordis- valves in veins (11291149393).jpg",
+      "credit": "University of Liverpool Faculty of Health & Life Sciences from Liverpool,…",
+      "description": "Detail of fig.1 demonstrating the one way action of the valves in the veins in the the circulation of the blood from 18th-century Latin edition of the anatomical works of William Harvey (1578-1657) co",
+      "file": "William Harvey, De Motu Cordis- valves in veins (11291149393).jpg",
+      "height": 1619,
+      "license": "CC BY-SA 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:William_Harvey,_De_Motu_Cordis-_valves_in_veins_(11291149393).jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/William_Harvey%2C_De_Motu_Cordis-_valves_in_veins_%2811291149393%29.jpg/960px-William_Harvey%2C_De_Motu_Cordis-_valves_in_veins_%2811291149393%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/42/William_Harvey%2C_De_Motu_Cordis-_valves_in_veins_%2811291149393%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1807
+    },
+    {
+      "article": "File:Sankey diagram human circulatory system esp.png",
+      "credit": "Cmglee",
+      "description": "Esquema del aparato circulatorio con la distribución porcentual del gasto cardíaco en los diferentes órganos",
+      "file": "Sankey diagram human circulatory system esp.png",
+      "height": 4000,
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sankey_diagram_human_circulatory_system_esp.png",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Sankey_diagram_human_circulatory_system_esp.png/960px-Sankey_diagram_human_circulatory_system_esp.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/31/Sankey_diagram_human_circulatory_system_esp.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2000
+    }
+  ],
   "wolves-return-to-yellowstone-1995": [
     {
       "article": "File:Hayden Valley Yellowstone River 01.jpg",
@@ -14954,6 +16052,80 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Beaver%2C_Yellowstone_River_%2832977426504%29.jpg/960px-Beaver%2C_Yellowstone_River_%2832977426504%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "url": "https://upload.wikimedia.org/wikipedia/commons/9/93/Beaver%2C_Yellowstone_River_%2832977426504%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 5386
+    }
+  ],
+  "world-wide-web-1989": [
+    {
+      "article": "File:DEC VT100 terminal.jpg",
+      "credit": "Jason Scott",
+      "description": "DEC VT100 terminal at the Living Computer Museum (apparently connected to the museum's DEC PDP-11/70)",
+      "file": "DEC VT100 terminal.jpg",
+      "height": 2464,
+      "license": "CC BY 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:DEC_VT100_terminal.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/DEC_VT100_terminal.jpg/960px-DEC_VT100_terminal.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/99/DEC_VT100_terminal.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2776
+    },
+    {
+      "article": "File:The Globe of Science and Innovation at CERN photographed by Robbie Conceptuel.png",
+      "credit": "Conceptuel",
+      "description": "The Globe of Science and Innovation at CERN photographed in 2022 by Robbie Conceptuel",
+      "file": "The Globe of Science and Innovation at CERN photographed by Robbie Conceptuel.png",
+      "height": 3934,
+      "license": "CC0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Globe_of_Science_and_Innovation_at_CERN_photographed_by_Robbie_Conceptuel.png",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/The_Globe_of_Science_and_Innovation_at_CERN_photographed_by_Robbie_Conceptuel.png/960px-The_Globe_of_Science_and_Innovation_at_CERN_photographed_by_Robbie_Conceptuel.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/The_Globe_of_Science_and_Innovation_at_CERN_photographed_by_Robbie_Conceptuel.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2951
+    },
+    {
+      "article": "File:Araneus trifolium and its web with fog droplets at Twin Peaks in San Francisco.jpg",
+      "credit": "Brocken Inaglory",
+      "description": "Pumpkin spider, Araneus trifolium and its web with fog droplets, San Francisco, USA.",
+      "file": "Araneus trifolium and its web with fog droplets at Twin Peaks in San Francisco.jpg",
+      "height": 2277,
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Araneus_trifolium_and_its_web_with_fog_droplets_at_Twin_Peaks_in_San_Francisco.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Araneus_trifolium_and_its_web_with_fog_droplets_at_Twin_Peaks_in_San_Francisco.jpg/960px-Araneus_trifolium_and_its_web_with_fog_droplets_at_Twin_Peaks_in_San_Francisco.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/67/Araneus_trifolium_and_its_web_with_fog_droplets_at_Twin_Peaks_in_San_Francisco.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3416
+    },
+    {
+      "article": "File:First Web Server.jpg",
+      "credit": "User:Coolcaesar at en.wikipedia",
+      "description": "* This NeXT workstation (a NeXTcube, monitor Cern 57503) was used by Tim Berners-Lee as the first Web server on the World Wide Web. It is shown here as displayed in 2005 at Microcosm, the public scien",
+      "file": "First Web Server.jpg",
+      "height": 1536,
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:First_Web_Server.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/First_Web_Server.jpg/960px-First_Web_Server.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/First_Web_Server.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2048
+    },
+    {
+      "article": "File:Web Browser, Search Engine Page, Gear Cogwheel.png",
+      "credit": "Muhammad Rafizeldi",
+      "description": "Penjelajah, peramban, penelusur web menampilkan mesin pencari dan roda gigi di belakang halaman web",
+      "file": "Web Browser, Search Engine Page, Gear Cogwheel.png",
+      "height": 720,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Web_Browser,_Search_Engine_Page,_Gear_Cogwheel.png",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Web_Browser%2C_Search_Engine_Page%2C_Gear_Cogwheel.png/960px-Web_Browser%2C_Search_Engine_Page%2C_Gear_Cogwheel.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/db/Web_Browser%2C_Search_Engine_Page%2C_Gear_Cogwheel.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1000
+    },
+    {
+      "article": "File:Tablet computer.jpg",
+      "credit": "KK IN HK",
+      "description": "Tablet computer",
+      "file": "Tablet computer.jpg",
+      "height": 3648,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tablet_computer.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Tablet_computer.jpg/960px-Tablet_computer.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/78/Tablet_computer.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 5472
     }
   ],
   "wright-brothers-first-powered-flights-1903": [
