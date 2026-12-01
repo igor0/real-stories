@@ -1,0 +1,356 @@
+[
+  {
+    "line": "Long ago, people already knew the Earth was round.",
+    "candidates": [
+      {
+        "file": "Behaims Erdapfel.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Behaims_Erdapfel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 600,
+        "height": 800,
+        "description": "Terrestrial globe named \"Erdapfel\" produced by Martin Behaim. Considered to be one of the oldest globes ever made.",
+        "license": "CC BY-SA 2.0 de",
+        "query": "Behaim Erdapfel globe"
+      },
+      {
+        "file": "Medieval globe (30217711796).jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Medieval_globe_%2830217711796%29.jpg/960px-Medieval_globe_%2830217711796%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 3648,
+        "height": 5472,
+        "description": "Dresden, Germany, 2010",
+        "license": "CC BY 2.0",
+        "query": "medieval globe"
+      },
+      {
+        "file": "Behaim Globus.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Behaim_Globus.jpg/960px-Behaim_Globus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 2260,
+        "height": 4445,
+        "description": "The \"Erdapfel\" of Martin Behaim is the oldest surviving terrestrial globe. The Americas are not yet included. 1491-1493. Germanisches Nationalmuseum, Nuremberg.",
+        "license": "CC BY-SA 3.0",
+        "query": "Behaim Erdapfel globe"
+      },
+      {
+        "file": "The Globe Inn, Rastrick Common, Rastrick - geograph.org.uk - 159268.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/6/62/The_Globe_Inn%2C_Rastrick_Common%2C_Rastrick_-_geograph.org.uk_-_159268.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 640,
+        "height": 451,
+        "description": "The Globe Inn, Rastrick Common, Rastrick Rastrick Common was a main road from the year dot until the mid-20C, when it became unclassified. It could be on the li",
+        "license": "CC BY-SA 2.0",
+        "query": "medieval globe"
+      },
+      {
+        "file": "Martin Behaim Erdapfel.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Martin_Behaim_Erdapfel.jpg/960px-Martin_Behaim_Erdapfel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 2144,
+        "height": 3608,
+        "description": "Martin Behaim's Globe",
+        "license": "CC BY-SA 3.0",
+        "query": "Behaim Erdapfel globe"
+      },
+      {
+        "file": "Taqi al-Din globe.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Taqi_al-Din_globe.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 443,
+        "height": 467,
+        "description": "Globe made by Taqi ad-Din Muhammad ibn Ma'ruf at the Istanbul Observatory between 1575-1580 CE.",
+        "license": "Public domain",
+        "query": "medieval globe"
+      }
+    ]
+  },
+  {
+    "line": "But nobody knew how big it was.",
+    "candidates": [
+      {
+        "file": "Blue Marble Western Hemisphere.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Blue_Marble_Western_Hemisphere.jpg/960px-Blue_Marble_Western_Hemisphere.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 3718,
+        "height": 3718,
+        "description": "RELEASE DATE: OCTOBER 9, 2007 Credit: NASA/Goddard Space Flight Center/Reto Stöckli A day’s clouds. The shape and texture of the land. The living ocean. City li",
+        "license": "Public domain",
+        "query": "Earth from space Blue Marble"
+      },
+      {
+        "file": "Happy Earth Day! Full Disk True Color (CIRA 2017-04-22).gif",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Happy_Earth_Day%21_Full_Disk_True_Color_%28CIRA_2017-04-22%29.gif/960px-Happy_Earth_Day%21_Full_Disk_True_Color_%28CIRA_2017-04-22%29.gif?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1356,
+        "height": 1400,
+        "description": "Happy Earth Day! Full Disk True Color",
+        "license": "Public domain",
+        "query": "Earth full disk"
+      },
+      {
+        "file": "Blue Marble Eastern Hemisphere.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Blue_Marble_Eastern_Hemisphere.jpg/960px-Blue_Marble_Eastern_Hemisphere.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 3718,
+        "height": 3718,
+        "description": "Composite rendering of the Eastern Hemisphere of Earth, based on data from the Terra and Aqua satellites' MODIS instruments, the Defense Meteorological Satellit",
+        "license": "Public domain",
+        "query": "Earth from space Blue Marble"
+      },
+      {
+        "file": "Full Disk Geocolor (CIRA 2017-04-07).gif",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Full_Disk_Geocolor_%28CIRA_2017-04-07%29.gif/960px-Full_Disk_Geocolor_%28CIRA_2017-04-07%29.gif?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1356,
+        "height": 1356,
+        "description": "Full Disk Geocolor",
+        "license": "Public domain",
+        "query": "Earth full disk"
+      },
+      {
+        "file": "The Earth seen from Apollo 17.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/The_Earth_seen_from_Apollo_17.jpg/960px-The_Earth_seen_from_Apollo_17.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 3000,
+        "height": 3002,
+        "description": "\"The Blue Marble\" is a famous photograph of the Earth taken on December 7, 1972, by the crew of the Apollo 17 spacecraft en route to the Moon at a distance of a",
+        "license": "Public domain",
+        "query": "Earth from space Blue Marble"
+      },
+      {
+        "file": "First GOES-9 full disk image (2268-49).jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/First_GOES-9_full_disk_image_%282268-49%29.jpg/960px-First_GOES-9_full_disk_image_%282268-49%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1075,
+        "height": 1125,
+        "description": "First GOES-9 full disk image.",
+        "license": "Public domain",
+        "query": "Earth full disk"
+      }
+    ]
+  },
+  {
+    "line": "Columbus thought the Earth was small, so Asia must be close.",
+    "candidates": [
+      {
+        "file": "Portrait of a Man, Said to be Christopher Columbus.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Portrait_of_a_Man%2C_Said_to_be_Christopher_Columbus.jpg/960px-Portrait_of_a_Man%2C_Said_to_be_Christopher_Columbus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 4266,
+        "height": 5161,
+        "description": "",
+        "license": "Public domain",
+        "query": "Columbus portrait painting"
+      },
+      {
+        "file": "Toscanelli map.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Toscanelli_map.jpg/960px-Toscanelli_map.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 3806,
+        "height": 2491,
+        "description": "Scan from Justin Winsor, Narrative and critical history of America, Volume 2, page 103. Scans for whole book are at https://archive.org/details/narrcrithistamer",
+        "license": "Public domain",
+        "query": "Toscanelli map"
+      },
+      {
+        "file": "Portrait of Christopher Columbus by Giovanni Squarcina.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/8/87/Portrait_of_Christopher_Columbus_by_Giovanni_Squarcina.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 900,
+        "height": 1300,
+        "description": "Portrait of Christopher Columbus by Giovanni Squarcina, oil on canvas, 111.5 x 78 cm",
+        "license": "Public domain",
+        "query": "Columbus portrait painting"
+      },
+      {
+        "file": "Atlantic Ocean, Toscanelli, 1474.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Atlantic_Ocean%2C_Toscanelli%2C_1474.jpg/960px-Atlantic_Ocean%2C_Toscanelli%2C_1474.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1990,
+        "height": 1215,
+        "description": "The map of the Atlantic Ocean according to Paolo dal Pozzo Toscanelli in 1474, overlaid on top of a current map.",
+        "license": "Public domain",
+        "query": "Toscanelli map"
+      },
+      {
+        "file": "Possible portrait of Christopher Columbus.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Possible_portrait_of_Christopher_Columbus.jpg/960px-Possible_portrait_of_Christopher_Columbus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 2164,
+        "height": 2618,
+        "description": "Портрет человека, возможно Кристофора Колумба",
+        "license": "Public domain",
+        "query": "Columbus portrait painting"
+      },
+      {
+        "file": "Carte de Toscanelli.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Carte_de_Toscanelli.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 714,
+        "height": 379,
+        "description": "Carte de Paolo dal Pozzo Toscanelli",
+        "license": "Public domain",
+        "query": "Toscanelli map"
+      }
+    ]
+  },
+  {
+    "line": "He sailed west with three small ships.",
+    "candidates": [
+      {
+        "file": "Ships Through the Ages (14).jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Ships_Through_the_Ages_%2814%29.jpg/960px-Ships_Through_the_Ages_%2814%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1500,
+        "height": 354,
+        "description": "BPLDC no.: 09_03_000068 Subtitle: Great Carrack; Spanish caravel; Galleass Creator: King, Frederic Leonard (American painter and illustrator, 1879-1947) Date cr",
+        "license": "CC BY 2.0",
+        "query": "Columbus three ships painting"
+      },
+      {
+        "file": "Santa Maria, Nina, and Pinta (replicas), Toledo, Ohio, 1913 - DPLA - d55abee1c8d88be84218982b3c66902a.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Santa_Maria%2C_Nina%2C_and_Pinta_%28replicas%29%2C_Toledo%2C_Ohio%2C_1913_-_DPLA_-_d55abee1c8d88be84218982b3c66902a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 292,
+        "height": 220,
+        "description": "Replicas of Columbus' fleet, the Santa Maria, Nina, and Pinta docked on the Maumee River in 1913. People are gathered on the dock for their chance to tour the s",
+        "license": "Public domain",
+        "query": "Santa Maria Pinta Nina"
+      },
+      {
+        "file": "Tales from far and near - history stories of other lands (1915) (14777887184).jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Tales_from_far_and_near_-_history_stories_of_other_lands_%281915%29_%2814777887184%29.jpg/960px-Tales_from_far_and_near_-_history_stories_of_other_lands_%281915%29_%2814777887184%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1958,
+        "height": 3014,
+        "description": "Identifier: talesfromfarnear00terr (find matches) Title: Tales from far and near : history stories of other lands Year: 1915 (1910s) Authors: Terry, Arthur Guy ",
+        "license": "No restrictions",
+        "query": "Columbus three ships painting"
+      },
+      {
+        "file": "Santa Maria, Nina, and Pinta (replicas), Toledo, Ohio, 1913 - DPLA - d35ffb4dc591b0e1474c9591d63356f5.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Santa_Maria%2C_Nina%2C_and_Pinta_%28replicas%29%2C_Toledo%2C_Ohio%2C_1913_-_DPLA_-_d35ffb4dc591b0e1474c9591d63356f5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 384,
+        "height": 254,
+        "description": "Replicas of Columbus' fleet, the Santa Maria, Nina, and Pinta docked on the Maumee River in 1913. People are gathered on the dock for their chance to tour the s",
+        "license": "Public domain",
+        "query": "Santa Maria Pinta Nina"
+      },
+      {
+        "file": "Maarten Harpertszoon Tromp, 1597-1633 RMG BHC3062.tiff",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Maarten_Harpertszoon_Tromp%2C_1597-1633_RMG_BHC3062.tiff/lossy-page1-960px-Maarten_Harpertszoon_Tromp%2C_1597-1633_RMG_BHC3062.tiff.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 3240,
+        "height": 4000,
+        "description": "Maarten Harpertszoon Tromp, 1597-1633 A three-quarter-length portrait to right wearing a black doublet, buff breeches, steel gorget and white collar. A gold med",
+        "license": "Public domain",
+        "query": "Columbus three ships painting"
+      },
+      {
+        "file": "Replicas of the Nina, Pinta and Santa Maria, Toledo, Ohio (approximately 1914) - DPLA - 7fc0cf36ea302ac64dd85e363679f722.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/5/53/Replicas_of_the_Nina%2C_Pinta_and_Santa_Maria%2C_Toledo%2C_Ohio_%28approximately_1914%29_-_DPLA_-_7fc0cf36ea302ac64dd85e363679f722.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 270,
+        "height": 346,
+        "description": "Replicas of the Columbus fleet ships, Pinta, Santa Maria and Nina, docked in Toledo en route to the opening ceremony of the Panama Canal around 1910. Terms asso",
+        "license": "Public domain",
+        "query": "Santa Maria Pinta Nina"
+      }
+    ]
+  },
+  {
+    "line": "After five weeks at sea, his sailors saw land!",
+    "candidates": [
+      {
+        "file": "BEP-(Multiple)-Landing of Columbus (Vanderlyn).jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/BEP-%28Multiple%29-Landing_of_Columbus_%28Vanderlyn%29.jpg/960px-BEP-%28Multiple%29-Landing_of_Columbus_%28Vanderlyn%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 12480,
+        "height": 6360,
+        "description": "Bureau of Engraving and Printing engraved vignette of John Vanderlyn’s painting Landing of Columbus. Multiple versions of the engraving exist.Scanned from an or",
+        "license": "Public domain",
+        "query": "Columbus landing 1492 painting"
+      },
+      {
+        "file": "Bahamas 1989 (716) San Salvador (25980629372).jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Bahamas_1989_%28716%29_San_Salvador_%2825980629372%29.jpg/960px-Bahamas_1989_%28716%29_San_Salvador_%2825980629372%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 4232,
+        "height": 6356,
+        "description": "Strand an der Fernandez Bay an der Westküste von &lt;a href=\"https://de.wikipedia.org/wiki/San_Salvador_(Bahamas)\" rel=\"nofollow\"&gt;San Salvador&lt;/a&gt; in d",
+        "license": "CC BY-SA 2.0",
+        "query": "San Salvador Bahamas beach"
+      },
+      {
+        "file": "Landing of Columbus (2).jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Landing_of_Columbus_%282%29.jpg/960px-Landing_of_Columbus_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 3000,
+        "height": 1971,
+        "description": "Christopher Columbus is depicted landing in the West Indies, on an island that the natives called Guanahani and he named San Salvador, on October 12, 1492. He r",
+        "license": "Public domain",
+        "query": "Columbus landing 1492 painting"
+      },
+      {
+        "file": "Current lineations & swash lines on aragonite sand beach (San Salvador Island, Bahamas) 1 (15986557271).jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Current_lineations_%26_swash_lines_on_aragonite_sand_beach_%28San_Salvador_Island%2C_Bahamas%29_1_%2815986557271%29.jpg/960px-Current_lineations_%26_swash_lines_on_aragonite_sand_beach_%28San_Salvador_Island%2C_Bahamas%29_1_%2815986557271%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 3008,
+        "height": 2000,
+        "description": "Current lineations (left) &amp; swash lines (center &amp; right) on aragonite sand beach in the Bahamas. Swash lines are sedimentary structures in sandy beach f",
+        "license": "CC BY 2.0",
+        "query": "San Salvador Bahamas beach"
+      },
+      {
+        "file": "John Vanderlyn - Columbus Landing at Guanahani, 1492 - WGA24269.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/John_Vanderlyn_-_Columbus_Landing_at_Guanahani%2C_1492_-_WGA24269.jpg/960px-John_Vanderlyn_-_Columbus_Landing_at_Guanahani%2C_1492_-_WGA24269.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1084,
+        "height": 702,
+        "description": "",
+        "license": "Public domain",
+        "query": "Columbus landing 1492 painting"
+      },
+      {
+        "file": "Bird tracks on aragonite sand beach (San Salvador Island, Bahamas) (15801282538).jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Bird_tracks_on_aragonite_sand_beach_%28San_Salvador_Island%2C_Bahamas%29_%2815801282538%29.jpg/960px-Bird_tracks_on_aragonite_sand_beach_%28San_Salvador_Island%2C_Bahamas%29_%2815801282538%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1797,
+        "height": 1198,
+        "description": "Bird tracks on aragonite sand beach. Locality: southern shoreline of Graham’s Harbour, northern margin of San Salvador Island, eastern Bahamas",
+        "license": "CC BY 2.0",
+        "query": "San Salvador Bahamas beach"
+      }
+    ]
+  },
+  {
+    "line": "It was not Asia. It was a land Europe did not know: America.",
+    "candidates": [
+      {
+        "file": "Waldseemuller map 2.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Waldseemuller_map_2.jpg/960px-Waldseemuller_map_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 13708,
+        "height": 7590,
+        "description": "Waldseemüller map from 1507 is the first map to include the name \"America\" and the first to depict the Americas as separate from Asia. There is only one survivi",
+        "license": "Public domain",
+        "query": "Waldseemuller map 1507"
+      },
+      {
+        "file": "Space Shuttle Columbia launching.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Space_Shuttle_Columbia_launching.jpg/960px-Space_Shuttle_Columbia_launching.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 6084,
+        "height": 6084,
+        "description": "The April 12 launch at Pad 39A of STS-1, just seconds past 7 a.m., carries astronauts John Young and Robert Crippen into an Earth orbital mission scheduled to l",
+        "license": "Public domain",
+        "query": "Americas from space"
+      },
+      {
+        "file": "Ct000725C-wh012 5-Universalis cosmographia secundum Ptholomaei traditionem et Americi Vespucii alioru-m-que lustrationes..png",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Ct000725C-wh012_5-Universalis_cosmographia_secundum_Ptholomaei_traditionem_et_Americi_Vespucii_alioru-m-que_lustrationes..png/960px-Ct000725C-wh012_5-Universalis_cosmographia_secundum_Ptholomaei_traditionem_et_Americi_Vespucii_alioru-m-que_lustrationes..png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 2250,
+        "height": 1254,
+        "description": "",
+        "license": "Public domain",
+        "query": "Waldseemuller map 1507"
+      },
+      {
+        "file": "Deep Space Nine filming model - Star Trek - Exploring New Worlds Exhibit at the Henry Ford Museum, Dearborn, Michigan.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Deep_Space_Nine_filming_model_-_Star_Trek_-_Exploring_New_Worlds_Exhibit_at_the_Henry_Ford_Museum%2C_Dearborn%2C_Michigan.jpg/960px-Deep_Space_Nine_filming_model_-_Star_Trek_-_Exploring_New_Worlds_Exhibit_at_the_Henry_Ford_Museum%2C_Dearborn%2C_Michigan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 5568,
+        "height": 3712,
+        "description": "The Deep Space 9 space station filming miniature used in Star Trek: Deep Space Nine from 1993-1999. Although it is called a miniature, the model is a good 5 fee",
+        "license": "CC BY-SA 2.0",
+        "query": "Americas from space"
+      },
+      {
+        "file": "Universalis cosmographia secundum Ptholomaei traditionem et Americi Vespucii alioru(m)que lustrationes. LOC 2003626426.tif",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Universalis_cosmographia_secundum_Ptholomaei_traditionem_et_Americi_Vespucii_alioru%28m%29que_lustrationes._LOC_2003626426.tif/lossy-page1-960px-Universalis_cosmographia_secundum_Ptholomaei_traditionem_et_Americi_Vespucii_alioru%28m%29que_lustrationes._LOC_2003626426.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 18000,
+        "height": 10029,
+        "description": "Relief shown pictorially. First document known to name America. Red ink grid on 2 sheets. Text applied over blank areas on 2 sheets. Manuscript annotations in t",
+        "license": "Public domain",
+        "query": "Waldseemuller map 1507"
+      },
+      {
+        "file": "Good Morning From the International Space Station.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Good_Morning_From_the_International_Space_Station.jpg/960px-Good_Morning_From_the_International_Space_Station.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 4928,
+        "height": 3280,
+        "description": "NASA astronaut Scott Kelly took this photograph of a moonrise over the western united states.",
+        "license": "Public domain",
+        "query": "Americas from space"
+      }
+    ]
+  }
+]
