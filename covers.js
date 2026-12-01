@@ -144,7 +144,7 @@ window.COVERS = {
     'great-fire-of-london-1666': 3,
     'krakatoa-eruption-1883': 2,
     'san-francisco-earthquake-1906': 4,
-    'titanic-and-its-sisters': 3,
+    'titanic-and-its-sister-ships': 3,
     'shackleton-endurance-expedition-1914': 1,
     'mount-st-helens-eruption-1980': 3,
     'tilly-smith-2004-tsunami': 5,

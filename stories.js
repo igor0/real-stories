@@ -5860,10 +5860,21 @@ window.STORIES = [
     "chapter": "Disasters and Rescues",
     "year": 79,
     "when": "AD 79",
-    "kids": [],
+    "kids": [
+      "Long ago, Pompeii was a busy Roman town near a big mountain.",
+      "People didn’t know the mountain was a volcano.",
+      "One day, it exploded, with a giant cloud of ash!",
+      "A boy named Pliny watched from across the bay, and later wrote about it.",
+      "The ash buried the town for almost 1,700 years.",
+      "Today, people dig it out and see how Romans lived!"
+    ],
     "story": [
-      "For centuries, people around the Bay of Naples farmed fertile slopes near Mount Vesuvius without realizing the quiet mountain was a volcano.",
-      "In AD 79, Vesuvius erupted with a huge column of ash and rock, burying nearby towns like Pompeii and Herculaneum. Seventeen-year-old Pliny the Younger watched the dark cloud rise from across the bay and later wrote letters describing the ashfall and shaking, while his uncle Pliny the Elder sailed ships toward the coast to help evacuate people and never returned."
+      "Two thousand years ago, Pompeii was a busy Roman town near the Bay of Naples, in southern Italy. It had bakeries, shops, bathhouses, a theater and an arena. Rich families had houses with painted walls and gardens, and one house had a mosaic of a dog by the door with the words \"Cave canem\": \"Beware of the dog\". Above the town rose a green mountain covered in vineyards: Mount Vesuvius. Nobody living there knew it was a volcano.",
+      "There were warnings. In AD 62, a strong earthquake damaged Pompeii, and seventeen years later, workers were still repairing buildings. Small tremors shook the ground in the days before the eruption, but people were used to them.",
+      "In AD 79, probably in the autumn, Vesuvius exploded. A huge column of ash, pumice and gas shot up more than thirty kilometers into the sky. Across the bay, in the town of Misenum, a seventeen-year-old named Pliny the Younger was staying with his uncle, Pliny the Elder, an admiral and scientist. Years later, Pliny wrote that the cloud was shaped like an umbrella pine tree, a tall trunk spreading into branches at the top.",
+      "His uncle sailed across the bay with warships to rescue people trapped on the shore. He didn’t come back. Meanwhile, ash and pumice stones rained down on Pompeii for hours, piling up on roofs until they collapsed. Many people fled. The next morning, clouds of scorching hot gas and ash swept down the mountain and buried Pompeii and the nearby town of Herculaneum completely. In Misenum, Pliny and his mother escaped as darkness fell over everything, \"not like a moonless night, but like a sealed room with the lamps put out.\"",
+      "Pompeii lay hidden under about six meters of ash for nearly 1,700 years. When people began digging it out in the 1700s, they found a whole Roman town frozen in time: loaves of bread still in an oven, paintings on the walls, and graffiti scratched by ordinary people, about their friends, their favorite gladiators and the elections.",
+      "Pliny’s letters are the first eyewitness description of an eruption, and scientists still call this kind of tall, explosive eruption \"Plinian\". Vesuvius is still an active volcano, and today scientists watch it closely, with plans to move people away if it wakes up again."
     ],
     "connectsTo": [
       "mount-st-helens-eruption-1980",
@@ -5881,6 +5892,26 @@ window.STORIES = [
     ],
     "imageArticles": [
       "Mount Vesuvius"
+    ],
+    "kidPictures": [
+      [
+        "File:Forum (Pompeii) and the Vesuvio.jpg"
+      ],
+      [
+        "File:Frans Vervloet - The Bay of Naples with the Lighthouse, and Vesuvius Beyond.jpg"
+      ],
+      [
+        "File:J.C. Dahl - Eruption of the Volcano Vesuvius - Google Art Project.jpg"
+      ],
+      [
+        "File:Capo Miseno.jpg"
+      ],
+      [
+        "File:Composition ruins Pompeii.jpg"
+      ],
+      [
+        "File:Cave Canem Poeta Trágico 03.jpg"
+      ]
     ]
   },
   {
@@ -5889,10 +5920,21 @@ window.STORIES = [
     "chapter": "Disasters and Rescues",
     "year": 1628,
     "when": "1628",
-    "kids": [],
+    "kids": [
+      "A king of Sweden ordered the grandest warship ever.",
+      "It was covered in carved and painted statues.",
+      "But it was too tall and too heavy on top.",
+      "On its very first trip, a gust of wind tipped it over, and it sank!",
+      "333 years later, divers found it and lifted it up.",
+      "Now you can visit it in a museum!"
+    ],
     "story": [
-      "On August 10, 1628, crowds gathered in Stockholm harbor to watch the grand maiden voyage of the warship Vasa, decorated with carved wooden statues and armed with dozens of heavy bronze cannons.",
-      "Barely a mile into the harbor, a breeze tilted the ship, water rushed in through open lower cannon ports, and Vasa sank in minutes right before onlookers' eyes. The ship was too top-heavy with too little ballast for its tall rig and heavy guns—and when engineers raised the well-preserved hull in 1961, it became a time capsule of 17th-century life."
+      "In the 1620s, King Gustavus Adolphus of Sweden was at war, and he wanted the mightiest warship in the Baltic Sea. He ordered a new ship, the Vasa, with two decks of heavy bronze cannons, sixty-four in all, and covered in hundreds of carved and painted wooden statues: lions, warriors, mermaids and Roman emperors, to show off Sweden’s power.",
+      "The king kept asking for changes, and the shipbuilders had no plans on paper to check their work, only rules of thumb. The ship ended up too tall and too heavy at the top, with not enough heavy stones, called ballast, in the bottom to keep it steady. Before it sailed, a captain tested its stability by having thirty sailors run back and forth across the deck. The ship rocked so much that he stopped the test after three runs. But nobody dared to tell the king.",
+      "On August 10, 1628, crowds gathered on the shores of Stockholm to watch the Vasa set sail on its first voyage. Flags flew and cannons fired a salute. The ship sailed out into the harbor. Then a gust of wind caught its sails, and it leaned over. It came back up, but a second gust tipped it further, and water poured in through the open gunports. In front of everyone, the Vasa sank. It had sailed only about 1,300 meters.",
+      "About thirty people died. Most of the crew survived by clinging to wreckage or swimming. Over the next decades, divers using a bell full of air managed to raise most of the valuable cannons. Then the ship was forgotten.",
+      "In 1956, a Swedish ship historian named Anders Franzén searched the harbor with a homemade tool that took samples from the bottom, and pulled up a plug of old black oak. The Vasa had been found. Divers spent years digging tunnels under the hull to pass cables through, and on April 24, 1961, after 333 years, the Vasa rose to the surface again.",
+      "The water of the Baltic Sea is cold and not very salty, so the shipworms that eat wooden wrecks in other seas couldn’t live there. The Vasa came up almost complete. Today it stands in its own museum in Stockholm, the best-preserved ship of its time in the world, and one of the most visited museums in Scandinavia."
     ],
     "connectsTo": [
       "archimedes-crown-buoyancy",
@@ -5906,6 +5948,26 @@ window.STORIES = [
     ],
     "imageArticles": [
       "Vasa (ship)"
+    ],
+    "kidPictures": [
+      [
+        "File:Vasa (ship, 1627), 64 Gun Warship, Stockholm, Sweden - Murat Özsoy 24.jpg"
+      ],
+      [
+        "File:Vasa stern vase.jpg"
+      ],
+      [
+        "File:Vasa model showing colour scheme of decorated stern.jpg"
+      ],
+      [
+        "File:Harbour of Stockholm - Bonaventura Peeters (1636).jpg"
+      ],
+      [
+        "File:Vasa 14 maj 1961.jpg"
+      ],
+      [
+        "File:Vasa museum In Stockholm.jpg"
+      ]
     ]
   },
   {
@@ -5914,10 +5976,21 @@ window.STORIES = [
     "chapter": "Disasters and Rescues",
     "year": 1666,
     "when": "1666",
-    "kids": [],
+    "kids": [
+      "Long ago, London’s houses were made of wood, packed close together.",
+      "One night, a fire started in a bakery on Pudding Lane.",
+      "The wind blew the flames from house to house.",
+      "A man named Samuel Pepys buried his cheese in the garden to save it!",
+      "After four days, the fire was finally stopped.",
+      "London was rebuilt with brick and stone, and a new St Paul’s."
+    ],
     "story": [
-      "Early on Sunday, September 2, 1666, a spark in a baker's shop on Pudding Lane in London caught hold in dry weather and strong winds.",
-      "Because so many houses were built of timber with overhanging upper floors packed close together, the fire jumped from roof to roof and burned for four days across much of the old city. Diarist Samuel Pepys wrote about people loading boats with goods—and burying a big wheel of Parmesan cheese and wine in his backyard to keep them safe before London rebuilt in brick and stone."
+      "In 1666, London was a crowded city of narrow streets and wooden houses, built so close together that the upper floors almost touched across the lanes. That summer had been hot and dry, and the wood was dry as tinder.",
+      "Early on Sunday morning, September 2, a fire started in the bakery of Thomas Farriner, the king’s baker, on Pudding Lane. The family escaped through an upstairs window. The Lord Mayor was woken up and came to look, but he thought it was a small fire, said it could easily be put out, and went back to bed.",
+      "A strong wind from the east blew the flames from house to house. Near the river, warehouses full of oil, tar, coal and brandy caught fire. People fled with whatever they could carry, piling their things onto carts and boats on the Thames. In those days, firefighting meant leather buckets of water and hooks to pull down burning houses, and it wasn’t enough.",
+      "A young navy official named Samuel Pepys wrote about the fire in his diary. He saw pigeons that didn’t want to leave their homes, flying around the windows until their wings burned. He hurried to tell King Charles II, and advised him to pull down houses to stop the fire. As the flames came closer to his own house, Pepys dug a hole in his garden and buried his important papers, his wine and his Parmesan cheese.",
+      "For four days the fire burned. The king and his brother James joined in, passing buckets and directing the work. Finally, sailors blew up rows of houses with gunpowder to make gaps that the fire couldn’t jump, and the wind dropped. By then, about 13,000 houses, 87 churches and the great old St Paul’s Cathedral had burned. Very few deaths were recorded, though historians think there may have been more.",
+      "London was rebuilt with wider streets and houses of brick and stone instead of wood. The architect Christopher Wren designed a magnificent new St Paul’s Cathedral with a great dome. Near Pudding Lane, a tall column called the Monument was built to remember the fire. It is 202 feet tall, and it stands exactly 202 feet from where the bakery was."
     ],
     "connectsTo": [
       "san-francisco-earthquake-1906",
@@ -5931,6 +6004,26 @@ window.STORIES = [
     ],
     "imageArticles": [
       "Great Fire of London"
+    ],
+    "kidPictures": [
+      [
+        "File:Old House in Grub Street, London, illustrating timber construction.jpg"
+      ],
+      [
+        "File:Thomas Faryner shop plaque Pudding Lane City of London England.jpg"
+      ],
+      [
+        "File:Lieve Verschuier - De grote brand van Londen in 1666 - 380 - Museum of Fine Arts, Budapest.jpg"
+      ],
+      [
+        "File:Parmigiano Reggiano meules MIN Rungis.jpg"
+      ],
+      [
+        "File:Great Fire of London Map.png"
+      ],
+      [
+        "File:St Paul's Cathedral Dome from One New Change - Square Crop.jpg"
+      ]
     ]
   },
   {
@@ -5939,10 +6032,21 @@ window.STORIES = [
     "chapter": "Disasters and Rescues",
     "year": 1883,
     "when": "1883",
-    "kids": [],
+    "kids": [
+      "Krakatoa was a volcano on an island in the sea.",
+      "In 1883, it exploded with an enormous BANG!",
+      "It was the loudest sound ever heard, thousands of miles away!",
+      "Ash rose high into the sky and spread around the Earth.",
+      "For months, sunsets all over the world glowed bright red!",
+      "Today, a new volcano, the Child of Krakatoa, grows there."
+    ],
     "story": [
-      "In August 1883, the volcano on the island of Krakatoa—between Java and Sumatra in what is now Indonesia—built to a series of massive explosions.",
-      "The roar was heard astonishingly far away across the Indian Ocean, and towering tsunamis swept nearby shores. High-altitude volcanic dust spread around the globe, turning sunsets fiery red for months afterward and inspiring sky watchers and artists alike."
+      "Krakatoa was a volcanic island in the narrow strait between the islands of Java and Sumatra, in what is now Indonesia. Ships sailing between the Indian Ocean and the South China Sea passed by it all the time. It had been quiet for two hundred years.",
+      "In May 1883, it began to rumble and puff clouds of ash and steam. Some people even took a boat trip to look at it. The eruptions grew stronger through the summer.",
+      "On August 26 and 27, Krakatoa exploded in a series of tremendous blasts. The biggest, at about ten o’clock in the morning on August 27, was probably the loudest sound in recorded history. It was heard nearly 5,000 kilometers away, on the island of Rodrigues in the Indian Ocean, where people thought it was the sound of distant cannons. Most of the island of Krakatoa was blown apart and collapsed into the sea.",
+      "The explosions and collapse caused enormous waves, called tsunamis, that swept over the coasts of Java and Sumatra, destroying many towns and villages. Tens of thousands of people lost their lives.",
+      "The air wave from the explosion went around the whole Earth about seven times, and instruments measuring air pressure recorded it in cities all over the world. Ash and tiny droplets rose high into the sky and spread around the globe. For months, sunsets everywhere glowed brilliant red, orange and purple. In towns in New York State and Connecticut, the sky was so red one evening that people called out the fire engines, thinking there was a huge fire. The glowing skies may even have inspired painters.",
+      "It was the first great disaster that the whole world learned about within hours, thanks to telegraph cables. In 1927, a new volcano began to rise from the sea where Krakatoa had been. It is called Anak Krakatau, \"Child of Krakatoa\", and it is still active today, watched closely by scientists."
     ],
     "connectsTo": [
       "eruption-of-vesuvius-ad-79-pliny",
@@ -5957,6 +6061,26 @@ window.STORIES = [
     ],
     "imageArticles": [
       "1883 eruption of Krakatoa"
+    ],
+    "kidPictures": [
+      [
+        "File:1801 Cary Map of the East Indies and Southeast Asia ( Singapore, Borneo, Sumatra, Java, Philippines) - Geographicus - EastIndies-cary-1801.jpg"
+      ],
+      [
+        "File:Krakatoa eruption lithograph.jpg"
+      ],
+      [
+        "File:Rodrigues Island Beach.jpg"
+      ],
+      [
+        "File:Raikoke Volcano Erupts (48132762546).jpg"
+      ],
+      [
+        "File:Vivid evening sky over Warton - geograph.org.uk - 4645938.jpg"
+      ],
+      [
+        "File:AnukKrakatau-volcanological-survey-of-Indonesia-1979.jpg"
+      ]
     ]
   },
   {
@@ -5965,10 +6089,21 @@ window.STORIES = [
     "chapter": "Disasters and Rescues",
     "year": 1906,
     "when": "1906",
-    "kids": [],
+    "kids": [
+      "In 1906, a huge earthquake shook San Francisco.",
+      "The ground moved along a giant crack, called a fault.",
+      "Then fires started, and there was no water to put them out.",
+      "Many people camped in tents in the parks.",
+      "They rebuilt the city, better than before.",
+      "Today, buildings are made to sway without falling down."
+    ],
     "story": [
-      "At 5:12 in the morning on April 18, 1906, a powerful earthquake tore along the San Andreas Fault, shaking San Francisco violently for roughly forty-five seconds.",
-      "The ground movement damaged many buildings and snapped water mains underground. Without steady water pressure to fight spreading blazes, fires burned for three days across neighborhoods and the waterfront—followed by a massive rebuilding effort that reshaped the city."
+      "California sits on the edge of two of the giant slabs of rock that make up the Earth’s surface. The line where they meet, the San Andreas Fault, runs for more than a thousand kilometers. The slabs slide past each other, but not smoothly: they get stuck for years, building up strain, then suddenly slip.",
+      "At 5:12 in the morning on April 18, 1906, they slipped. The ground along the fault jumped sideways by up to six meters. In San Francisco, a city of 400,000 people, the shaking lasted about a minute. Buildings swayed and cracked, chimneys toppled, and streets buckled. People ran out into the streets in their nightclothes.",
+      "The worst was still to come. Broken gas pipes and overturned stoves started fires all over the city. And the earthquake had broken the city’s water pipes, so firefighters had almost no water to fight them. The fire chief had been badly hurt in the earthquake. For three days, fires spread across the city. Soldiers and firefighters blew up buildings with dynamite to make firebreaks, but at first, they used the wrong explosives and started even more fires.",
+      "When the fires finally burned out, more than 28,000 buildings and most of the city center were destroyed. Thousands of people died, and more than half the city’s people lost their homes. They camped in tents in parks, like Golden Gate Park, and cooked on stoves in the street, because indoor cooking was banned until chimneys could be checked. Friends who had lost each other left messages at a fountain on Market Street, Lotta’s Fountain, which survived, and people still gather there every April 18.",
+      "The famous opera singer Enrico Caruso was in town and was so frightened that he swore he would never come back, and he never did.",
+      "San Francisco rebuilt quickly, and in 1915 it held a great World’s Fair to show it was back. Scientists studying the 1906 earthquake worked out how faults build up strain and release it, which is still how we understand earthquakes today. Modern buildings in California are designed to sway without falling down."
     ],
     "connectsTo": [
       "plate-tectonics-wegener-tharp",
@@ -5982,6 +6117,26 @@ window.STORIES = [
     ],
     "imageArticles": [
       "1906 San Francisco earthquake"
+    ],
+    "kidPictures": [
+      [
+        "File:Sanfranciscoearthquake1906.jpg"
+      ],
+      [
+        "File:Aerial-SanAndreas-CarrizoPlain.jpg"
+      ],
+      [
+        "File:San Francisco Earthquake of 1906, Burning of San Francisco. Mission District - NARA - 524395.tif"
+      ],
+      [
+        "File:Camp in Golden Gate Park Under Military Control After the 1906 San Francisco Earthquake.jpg"
+      ],
+      [
+        "File:Palace of Fine Arts (16794p).jpg"
+      ],
+      [
+        "File:SF Transamerica full CA.jpg"
+      ]
     ]
   },
   {
@@ -5990,11 +6145,21 @@ window.STORIES = [
     "chapter": "Disasters and Rescues",
     "year": 1912,
     "when": "1911–1916",
-    "kids": [],
+    "kids": [
+      "Workers in Belfast built three giant sister ships.",
+      "The first, Olympic, sailed for many years.",
+      "The second was the Titanic.",
+      "On its first trip, it hit an iceberg and sank.",
+      "After that, every ship had to carry enough lifeboats for everyone.",
+      "The third sister, Britannic, became a hospital ship."
+    ],
     "story": [
-      "In a shipyard in Belfast, workers built three enormous sister ships for the White Star Line, one after another: Olympic, Titanic, and Britannic. They were among the biggest moving objects people had ever made.",
-      "Olympic went to sea first, in 1911, and carried passengers across the Atlantic for twenty-four years, earning the nickname \"Old Reliable.\" Titanic was next. On its very first voyage, late on the night of April 14, 1912, it struck an iceberg in the North Atlantic and sank early the next morning. There were not enough lifeboats for everyone, and more than 1,500 people died.",
-      "Britannic was finished during the First World War and became a hospital ship. In 1916 it hit a mine in the Aegean Sea and sank in under an hour, but this time there were plenty of lifeboats, and almost everyone aboard was rescued. One stewardess, Violet Jessop, was on Olympic when it collided with a warship, survived Titanic, and survived Britannic too."
+      "In a shipyard in Belfast, in Ireland, workers built three giant sister ships for the White Star Line, one after another: Olympic, Titanic and Britannic. They were the biggest moving objects people had ever made, longer than three football fields, with grand staircases, restaurants and even a swimming pool. Their hulls were divided into compartments with watertight walls, so many people believed they were practically unsinkable.",
+      "Olympic went to sea first, in 1911. It crossed the Atlantic hundreds of times over twenty-four years, earning the nickname \"Old Reliable\".",
+      "Titanic was next. On April 10, 1912, it left Southampton, England, on its first voyage, to New York, with more than 2,200 passengers and crew. Late at night on April 14, in the icy North Atlantic, the lookouts spotted an iceberg straight ahead. The ship turned, but not fast enough. The iceberg scraped along its side, opening up too many of the compartments, and seawater poured in.",
+      "The ship carried only twenty lifeboats, enough for about half the people on board. The rules at the time hadn’t kept up with how big ships had become. The radio operators sent out calls for help, and the ship Carpathia raced through the night toward them. Titanic sank about two hours and forty minutes after hitting the iceberg. When Carpathia arrived, it rescued about 700 people from the lifeboats. More than 1,500 people did not survive.",
+      "The disaster changed the rules of the sea. New laws said that every ship must carry enough lifeboats for everyone, hold lifeboat drills, and keep someone listening to the radio day and night. Countries set up the International Ice Patrol, which still watches for icebergs in the North Atlantic today.",
+      "Britannic was finished during the First World War and became a hospital ship. In 1916 it hit a sea mine and sank in under an hour, but this time there were plenty of lifeboats and help came quickly, and almost everyone was saved. One stewardess, Violet Jessop, was on board Olympic when it collided with another ship in 1911, survived the sinking of Titanic in 1912, and survived Britannic too."
     ],
     "connectsTo": [
       "marconi-radio-and-titanic",
@@ -6013,6 +6178,26 @@ window.STORIES = [
     ],
     "imageArticles": [
       "Olympic-class ocean liner"
+    ],
+    "kidPictures": [
+      [
+        "File:Olympic Titanic Belfast.jpg"
+      ],
+      [
+        "File:RMS Olympic arriving Jarrow for scrapping.jpg"
+      ],
+      [
+        "File:Titanic leaving Southampton.png"
+      ],
+      [
+        "File:North Atlantic iceberg 1912.jpg"
+      ],
+      [
+        "File:Lifeboat on davits.JPG"
+      ],
+      [
+        "File:HMHS Britannic.jpg"
+      ]
     ]
   },
   {
@@ -6021,11 +6206,21 @@ window.STORIES = [
     "chapter": "Disasters and Rescues",
     "year": 1914,
     "when": "1914",
-    "kids": [],
+    "kids": [
+      "A ship called Endurance sailed to Antarctica.",
+      "The sea froze around it, and the ship was stuck in the ice.",
+      "The ice crushed the ship, and the men camped on the ice.",
+      "They rowed little boats to a rocky island.",
+      "A few men sailed a tiny boat across a stormy sea to get help.",
+      "They came back for their friends, and everyone was saved!"
+    ],
     "story": [
-      "In 1914, the explorer Ernest Shackleton sailed for Antarctica aboard a wooden ship called Endurance. His plan was to be the first to cross the whole continent on foot. But before his crew could even land, the sea froze around the ship and held it tight in the ice of the Weddell Sea.",
-      "For months the ice drifted and squeezed, until in November 1915 it crushed Endurance and the ship sank. The 28 men camped on floating ice, then rowed three small lifeboats to a rocky, empty place called Elephant Island.",
-      "Nobody would ever look for them there, so Shackleton and five others set off in one lifeboat, the James Caird, across about 800 miles of the stormiest ocean on Earth to the island of South Georgia. They then hiked over its icy mountains to a whaling station. In August 1916, Shackleton came back for the men on Elephant Island, and every member of the Endurance crew survived. In 2022, explorers found the wreck of Endurance nearly 10,000 feet down, still remarkably whole."
+      "In August 1914, the explorer Ernest Shackleton sailed for Antarctica on a strong wooden ship called Endurance, with a crew of twenty-seven men. His plan was to be the first to cross the whole frozen continent on foot. In Buenos Aires, a young stowaway, Perce Blackborow, hid on board; when he was discovered, Shackleton told him that if anyone had to be eaten, he would be first, then made him a steward.",
+      "In January 1915, in the Weddell Sea, the sea froze around Endurance and trapped it, long before they could reach land. The ship drifted with the ice through the long, dark Antarctic winter, while the men played football on the ice, trained the sled dogs and put on concerts. Then the ice began to squeeze. In October 1915, it crushed the ship’s timbers, and the men moved onto the ice. A month later, Endurance sank.",
+      "The 28 men camped on the floating ice for five months, with three small lifeboats they had saved, living in tents and eating seals and penguins. When the ice finally broke up in April 1916, they rowed through freezing seas for a week to a rocky, empty place called Elephant Island. It was the first time they had stood on solid ground in 497 days.",
+      "Nobody would ever look for them there. So Shackleton and five others set off in one of the lifeboats, the James Caird, less than seven meters long, across about 1,300 kilometers of the stormiest ocean on Earth, toward the island of South Georgia, where there were whaling stations. Their navigator, Frank Worsley, could see the Sun only four times on the whole journey to work out their position with his sextant. Waves soaked them constantly, and ice formed on the boat. After sixteen days, they landed on South Georgia.",
+      "But they had landed on the wrong side, and their boat was too battered to sail around. So Shackleton, Worsley and Tom Crean walked across the island’s unmapped, icy mountains, for 36 hours without stopping, with screws from the boat stuck through their boots for grip. At last they heard the whistle of the whaling station and stumbled in, filthy and bearded. The station manager didn’t recognize them.",
+      "It took four tries to break through the ice to Elephant Island. On August 30, 1916, a Chilean ship, the Yelcho, finally got through. Shackleton called out, \"Are you all well?\" and the reply came back: \"All safe, all well!\" Every one of the 22 men left there had survived. In 2022, explorers found the wreck of Endurance, three kilometers deep in the Weddell Sea, still remarkably whole, with its name still clear on the stern."
     ],
     "connectsTo": [
       "race-to-the-south-pole-amundsen-scott",
@@ -6043,6 +6238,26 @@ window.STORIES = [
     ],
     "imageArticles": [
       "Endurance (1912 ship)"
+    ],
+    "kidPictures": [
+      [
+        "File:Endurance night 1915 SLNSW.jpg"
+      ],
+      [
+        "File:Endurance trapped in pack ice.jpg"
+      ],
+      [
+        "File:South - the story of Shackleton's last expedition, 1914-1917 - Ocean Camp.jpg"
+      ],
+      [
+        "File:Elephant Island with Iceberg.jpg"
+      ],
+      [
+        "File:InSightOfOurGoal-NearingSouthGeorgia.jpg"
+      ],
+      [
+        "File:Yelcho-1906.png"
+      ]
     ]
   },
   {
@@ -6051,10 +6266,21 @@ window.STORIES = [
     "chapter": "Disasters and Rescues",
     "year": 1980,
     "when": "1980",
-    "kids": [],
+    "kids": [
+      "Mount St. Helens was a snowy mountain with a lake at its foot.",
+      "In 1980, it started to rumble and bulge.",
+      "Then its side slid away, and it exploded!",
+      "The blast knocked down whole forests.",
+      "But soon, flowers grew back in the ash.",
+      "Today, plants and animals are coming back to the mountain."
+    ],
     "story": [
-      "In the spring of 1980, scientists monitoring Mount St. Helens in Washington state saw a huge bulge swelling on the mountain's north side as magma pushed upward, accompanied by earthquakes and small steam puffs.",
-      "On the morning of May 18, 1980, a magnitude 5.1 earthquake sent the weakened north face sliding away in a giant landslide, uncorking a sideways blast that leveled forests and sending a towering ash plume into the sky. In the decades since, ecologists have watched hardy plants, burrowing creatures, and streams slowly return to the reshaped slopes."
+      "Mount St. Helens was a beautiful snow-capped mountain in Washington State, with a clear lake, Spirit Lake, at its foot, surrounded by thick forests. It hadn’t erupted for more than a hundred years. In March 1980, it began to wake up: small earthquakes shook it, and steam blasted out of new holes at the top.",
+      "Scientists rushed to study it. They noticed something alarming: the north side of the mountain was bulging outward, growing about a meter and a half every day, as melted rock, called magma, pushed up inside. They warned that the bulge could collapse. The government closed the area around the volcano, and people living nearby were told to leave.",
+      "At 8:32 on Sunday morning, May 18, 1980, a small earthquake shook the mountain. The whole bulging north side slid away in the largest landslide ever recorded. With the side of the mountain gone, the gas and magma trapped inside exploded sideways, like a shaken bottle of soda when the cap comes off.",
+      "The blast flattened the forests for miles around, laying huge trees down like matchsticks. A cloud of ash rose more than twenty kilometers into the sky, and the wind carried it across eleven states; in some towns, it was dark at noon. Melted snow and ash made rivers of mud that rushed down the valleys. The mountain lost about 400 meters of height and now has a huge horseshoe-shaped crater. Fifty-seven people died, but scientists believe the closures saved thousands of lives.",
+      "Many thought the land would be dead for a very long time. But life came back faster than expected. Pocket gophers and some frogs and fish had survived under the ground and under ice. Seeds blew in. Bright pink fireweed and purple lupine flowers grew in the gray ash, and their roots made the soil richer. Elk and deer returned, and floating logs still cover part of Spirit Lake.",
+      "Today, the area is a National Volcanic Monument, a giant outdoor laboratory where scientists study how nature recovers. The mountain is still active, and it’s one of the most closely watched volcanoes in the world."
     ],
     "connectsTo": [
       "plate-tectonics-wegener-tharp",
@@ -6068,6 +6294,26 @@ window.STORIES = [
     ],
     "imageArticles": [
       "1980 eruption of Mount St. Helens"
+    ],
+    "kidPictures": [
+      [
+        "File:St Helens before 1980 eruption.jpg"
+      ],
+      [
+        "File:Steam Plume, Mount St Helens (4939).jpg"
+      ],
+      [
+        "File:MSH80 st helens eruption plume 07-22-80.jpg"
+      ],
+      [
+        "File:800604-2-17 Blowdown, Mount St Helens, May 1980 - Hughes (21851831898).jpg"
+      ],
+      [
+        "File:061 Fireweed and MSH resize (21851945358).jpg"
+      ],
+      [
+        "File:Mt St Helens 8985.jpg"
+      ]
     ]
   },
   {
@@ -6076,10 +6322,21 @@ window.STORIES = [
     "chapter": "Disasters and Rescues",
     "year": 2004,
     "when": "2004",
-    "kids": [],
+    "kids": [
+      "A girl named Tilly was on holiday at the beach.",
+      "Suddenly, the sea pulled far back, and the water bubbled.",
+      "Tilly had just learned about tsunamis in school.",
+      "She knew: a giant wave was coming!",
+      "Her family warned everyone, and they got off the beach just in time.",
+      "Now, kids everywhere learn the signs of a tsunami."
+    ],
     "story": [
-      "On December 26, 2004, a huge undersea earthquake off Sumatra sent powerful tsunami waves racing across the Indian Ocean.",
-      "On Maikhao Beach in Thailand, ten-year-old Tilly Smith noticed the ocean water drawing way back and bubbling strangely with foam. She had just learned in a school geography class how undersea earthquakes can cause the sea to pull back before a tsunami arrives—and telling her parents and beach staff helped clear people away from the shore in time."
+      "On the morning of December 26, 2004, a huge earthquake shook the floor of the Indian Ocean, off the coast of the island of Sumatra in Indonesia. It was one of the strongest earthquakes ever recorded. The sea floor jumped up by several meters along a line more than a thousand kilometers long, pushing up the water above it and sending giant waves, called tsunamis, racing across the ocean as fast as a jet plane.",
+      "Far away, on Maikhao Beach in Thailand, a ten-year-old English girl named Tilly Smith was on holiday with her family. It was a sunny morning, and the beach was full of people.",
+      "Tilly noticed something strange. The sea was pulling back, far out from the beach, and the water was frothing and bubbling, like the foam on a milkshake. Boats out on the water were bobbing oddly. People walked out onto the wet sand to look.",
+      "Just two weeks before, in her geography class at school, her teacher had shown a video about tsunamis. He had explained that before a tsunami arrives, the sea often draws back suddenly from the shore, and that you have only minutes to get to high ground. Tilly recognized the signs. She told her mother, \"Mummy, we must get off the beach now. I think there’s going to be a tsunami.\" At first her mother didn’t understand, but Tilly kept insisting, becoming more and more upset. Her father listened, and told the hotel staff and a guard, who cleared the beach.",
+      "Minutes later, a wall of water swept over the beach and into the hotel grounds. Thanks to Tilly, about a hundred people on that beach got away in time, and no one there was killed. Elsewhere around the Indian Ocean, a great many people lost their lives, because there was no warning system and few people knew the signs.",
+      "After the disaster, countries around the Indian Ocean built a tsunami warning system, with sensors in the ocean and sirens on the coasts. Today, schools in many countries teach children what Tilly learned: if the sea suddenly pulls back, run to high ground."
     ],
     "connectsTo": [
       "plate-tectonics-wegener-tharp",
@@ -6095,7 +6352,27 @@ window.STORIES = [
         "url": "https://en.wikipedia.org/wiki/2004_Indian_Ocean_earthquake_and_tsunami"
       }
     ],
-    "imageArticles": []
+    "imageArticles": [],
+    "kidPictures": [
+      [
+        "File:Banana beach Phuket 2017 - 06.jpg"
+      ],
+      [
+        "File:Beach, Lydd on Sea - geograph.org.uk - 449281.jpg"
+      ],
+      [
+        "File:Tsunami run-up, height, and inundation.png"
+      ],
+      [
+        "File:Big wave breaking in Santa Cruz.jpg"
+      ],
+      [
+        "File:Leaving Tsunami Hazard Zone Sign SBCA.jpg"
+      ],
+      [
+        "File:Semporna Sabah Tsunami-Early-Warning-System-03.jpg"
+      ]
+    ]
   },
   {
     "id": "miracle-on-the-hudson-2009",
@@ -6103,10 +6380,21 @@ window.STORIES = [
     "chapter": "Disasters and Rescues",
     "year": 2009,
     "when": "2009",
-    "kids": [],
+    "kids": [
+      "A plane took off from New York with 155 people on board.",
+      "It flew into a flock of geese, and both engines stopped!",
+      "The pilots couldn’t reach an airport. So they landed on a river!",
+      "The plane floated, and everyone climbed out onto the wings.",
+      "Boats came quickly to pick them up.",
+      "Everyone was safe!"
+    ],
     "story": [
-      "Just minutes after taking off from New York's LaGuardia Airport on January 15, 2009, US Airways Flight 1549 flew into a flock of large birds that knocked out thrust in both jet engines.",
-      "With the plane losing altitude over busy neighborhoods and lacking enough energy to reach a nearby airport runway, Captain Chesley 'Sully' Sullenberger and First Officer Jeffrey Skiles aimed for the wide Hudson River. They set the airliner down smoothly on the water, and nearby ferries and boats quickly pulled all 155 passengers and crew to safety."
+      "On the afternoon of January 15, 2009, US Airways Flight 1549 took off from LaGuardia Airport in New York, heading for Charlotte, North Carolina, with 155 people on board. The captain was Chesley Sullenberger, called Sully, a pilot with more than forty years of experience who also flew gliders. His first officer was Jeff Skiles.",
+      "Less than two minutes after takeoff, about 850 meters up, the plane flew straight into a flock of big Canada geese. Several hit the engines with loud bangs, and both engines lost power. The plane was over one of the most crowded cities in the world, with no engines.",
+      "Sully took the controls, while Skiles worked through the emergency checklist to try to restart the engines. Sully radioed air traffic control. They offered him runways at LaGuardia and at another nearby airport, but he quickly worked out that the plane was too low and slow to reach either one. \"We’re gonna be in the Hudson,\" he said: the wide river running along the side of Manhattan.",
+      "He glided the plane down over the George Washington Bridge and touched down on the cold river, keeping the wings level and the nose up, so the plane skimmed along the water and stayed in one piece. It was about three and a half minutes after the birds hit.",
+      "The flight attendants got everyone out through the doors and onto the wings and inflatable slides, standing in icy water as the plane slowly sank. Within minutes, ferry boats and rescue boats arrived and pulled everyone aboard. Before he left, Sully walked through the cabin twice to make sure no one was left inside. All 155 people survived.",
+      "People called it the \"Miracle on the Hudson\". The pilots said it wasn’t a miracle but training, teamwork, and everyone doing their job, from the cabin crew to the ferry captains. The plane is now in a museum in Charlotte, the city it was flying to."
     ],
     "connectsTo": [
       "chilean-mine-rescue-2010"
@@ -6119,6 +6407,26 @@ window.STORIES = [
     ],
     "imageArticles": [
       "US Airways Flight 1549"
+    ],
+    "kidPictures": [
+      [
+        "File:N672AW Airbus A320 US Airways (8904141517).jpg"
+      ],
+      [
+        "File:A flock of Canada Geese in Mechelen.jpg"
+      ],
+      [
+        "File:George Washington Bridge from Ross Point NJ1.jpg"
+      ],
+      [
+        "File:US Airways Flight 1549 (N106US) after crashing into the Hudson River (crop 1).jpg"
+      ],
+      [
+        "File:US Air Flight 1549 rescue efforts.jpg"
+      ],
+      [
+        "File:N106US aviation museum.jpg"
+      ]
     ]
   },
   {
@@ -6127,10 +6435,21 @@ window.STORIES = [
     "chapter": "Disasters and Rescues",
     "year": 2010,
     "when": "2010",
-    "kids": [],
+    "kids": [
+      "Deep under a desert in Chile, miners were digging for copper and gold.",
+      "The mine collapsed, and 33 miners were trapped deep underground.",
+      "Rescuers drilled little holes, looking for them.",
+      "After 17 days, a note came up: \"We are well, the 33!\"",
+      "Engineers built a capsule to pull the miners up, one by one.",
+      "After 69 days, all 33 miners came out safely!"
+    ],
     "story": [
-      "On August 5, 2010, a cave-in at the San José mine in Chile's Atacama Desert trapped thirty-three miners roughly 2,300 feet underground.",
-      "For seventeen tense days, families and crews waited while narrow boreholes were drilled toward an underground refuge room; when a small drill bit broke through and was pulled up, a note taped to it read that all thirty-three men were well inside. Over the next weeks, engineers sent food and supplies down a narrow pipe and drilled a wide escape shaft to lift every miner to the surface."
+      "The San José mine is in the Atacama Desert in Chile, one of the driest places on Earth. Miners there dug for copper and gold deep inside the mountain, along a tunnel that spiraled down for kilometers.",
+      "On August 5, 2010, a huge part of the mountain collapsed inside the mine, blocking the tunnel. Thirty-three miners were trapped about 700 meters underground, deeper than two Eiffel Towers stacked on top of each other. They gathered in a small emergency shelter. It had food for only two or three days.",
+      "Above ground, nobody knew if they were alive. Rescue teams began drilling narrow holes, each about as wide as a grapefruit, trying to hit the shelter. Families camped by the mine and called their camp \"Camp Hope\". Down below, the miners shared out their food: every two days, each man got a spoonful of tuna, a sip of milk and a bite of biscuit. They organized themselves, took turns keeping watch, and prayed together.",
+      "On the seventeenth day, August 22, a drill broke through into a tunnel near the shelter. The miners banged on it and tied notes to it. When the drill was pulled up, rescuers found a note written in red: \"Estamos bien en el refugio los 33\", \"We are well in the shelter, the 33.\" The whole country celebrated.",
+      "Through that narrow hole, rescuers sent down food, water, medicine, letters from their families and a camera, in long tubes the miners called \"palomas\", or doves. But getting the men out would take a much bigger hole. Three different teams drilled at the same time. Engineers from Chile’s navy, with advice from NASA, built a narrow steel capsule, painted red, white and blue, called the Fénix, just wide enough for one man.",
+      "On October 9, a drill broke through. On October 12 and 13, the Fénix went down and came up again and again, carrying the miners one at a time, each ride taking about fifteen minutes. More than a billion people watched on television. After 69 days underground, all thirty-three miners came out alive. The last one out was their shift leader, Luis Urzúa, who had helped keep them organized."
     ],
     "connectsTo": [
       "miracle-on-the-hudson-2009",
@@ -6144,6 +6463,26 @@ window.STORIES = [
     ],
     "imageArticles": [
       "2010 Copiapó mining accident"
+    ],
+    "kidPictures": [
+      [
+        "File:San Jose Mine, Chile.jpg"
+      ],
+      [
+        "File:Mine tunnel wall.jpg"
+      ],
+      [
+        "File:Geotechnical Drilling Rig at Desert - By Eng. Fadi Fayyadh Al Toubeh - panoramio.jpg"
+      ],
+      [
+        "File:Paisaje cerca de la mina de Collahuasi, Chile, 2016-02-10, DD 16-21 PAN.JPG"
+      ],
+      [
+        "File:Replica of the Fénix 2 Chilean Mine Rescue Capsule in Canberra.jpg"
+      ],
+      [
+        "File:Chile Mine Rescue (5075430391).jpg"
+      ]
     ]
   },
   {
@@ -6152,10 +6491,21 @@ window.STORIES = [
     "chapter": "Disasters and Rescues",
     "year": 2018,
     "when": "2018",
-    "kids": [],
+    "kids": [
+      "Twelve boys from a soccer team and their coach went into a big cave.",
+      "Heavy rain flooded the cave, and they were trapped inside.",
+      "Divers from all over the world came to help find them.",
+      "After nine days, divers found them all, alive!",
+      "The divers carried them out through the flooded tunnels, one by one.",
+      "Everyone came home safe!"
+    ],
     "story": [
-      "In June 2018, twelve boys from a local soccer team and their 25-year-old coach went into the Tham Luang cave in northern Thailand, and a sudden heavy monsoon rainstorm flooded the tunnels behind them.",
-      "Water blocked their path out, sending the group deeper into a dry shelf inside the mountain as divers from Thailand and around the world searched muddy, zero-visibility passages. After more than a week, two British cave divers surfaced to find all thirteen alive—followed by a carefully planned operation that guided every boy and the coach out through flooded caves."
+      "On June 23, 2018, twelve boys from a soccer team called the Wild Boars, aged eleven to sixteen, and their 25-year-old coach went to explore the Tham Luang cave in northern Thailand after practice. While they were inside, heavy monsoon rain began to pour, and water rushed into the cave, flooding the tunnels behind them. They retreated deeper and deeper into the mountain, until they found a dry, muddy ledge, about four kilometers from the entrance.",
+      "When the boys didn’t come home, their families raised the alarm. Thai Navy divers began searching, and soon volunteers and experts came from all over the world: cave divers from Britain, Australia, Europe and elsewhere, engineers, doctors and soldiers. The cave passages were narrow, full of muddy water, with no visibility at all, and fast currents.",
+      "Inside, the coach, who had once trained as a Buddhist monk, taught the boys to meditate to stay calm and save energy. They drank water dripping from the cave walls and dug at the rock, hoping to find a way out.",
+      "After nine days, on July 2, two British cave divers, Rick Stanton and John Volanthen, came up out of the water near the ledge, and saw thirteen thin, muddy faces in the light of their headlamps. \"How many of you?\" Volanthen asked. \"Thirteen.\" \"Brilliant.\" All of them were alive.",
+      "But getting them out seemed almost impossible. The boys couldn’t swim, let alone dive through kilometers of flooded, pitch-black tunnels. More rain was coming, and the oxygen in the cave was getting low. A former Thai Navy SEAL, Saman Kunan, died while placing air tanks along the route, showing how dangerous it was. Meanwhile, workers pumped millions of liters of water out of the cave, and farmers let their fields be flooded so the water could go somewhere.",
+      "The divers made a daring plan. An Australian doctor and cave diver, Richard Harris, gave each boy medicine to make him sleep calmly. Then the divers, each guiding one boy in a full-face mask, swam and carried them through the flooded passages, passing them from team to team along a rope. Over three days, July 8 to 10, all twelve boys and their coach were brought out alive. Thousands of people from many countries had worked together to save them."
     ],
     "connectsTo": [
       "chilean-mine-rescue-2010"
@@ -6168,6 +6518,26 @@ window.STORIES = [
     ],
     "imageArticles": [
       "Tham Luang cave rescue"
+    ],
+    "kidPictures": [
+      [
+        "File:Tham Luang Nang Non, cave mouth.jpg"
+      ],
+      [
+        "File:Monsoon rain in Yangon, Myanmar, 20160812 082637.jpg"
+      ],
+      [
+        "File:Cave Diver.png"
+      ],
+      [
+        "File:Divers in Suhadolca 2021.jpg"
+      ],
+      [
+        "File:Full face diving mask - ocean reef.JPG"
+      ],
+      [
+        "File:Tham Luang - monument2.jpg"
+      ]
     ]
   },
   {
