@@ -2336,6 +2336,228 @@ window.PAGE_IMAGES = {
       "width": 1268
     }
   ],
+  "apollo-11-first-moon-landing-1969": [
+    {
+      "article": "File:Apollo 11 Launch2.jpg",
+      "credit": "NASA; restored by Michel Vuijlsteke",
+      "description": "At 9:32 a.m. EDT, the swing arms move away and a plume of flame signals the liftoff of the Apollo 11 Saturn V space vehicle and astronauts Neil A. Armstrong, Michael Collins and Edwin E. Aldrin, Jr. f",
+      "file": "Apollo 11 Launch2.jpg",
+      "height": 3000,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Apollo_11_Launch2.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Apollo_11_Launch2.jpg/960px-Apollo_11_Launch2.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Apollo_11_Launch2.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2400
+    },
+    {
+      "article": "File:Eagle In Lunar Orbit - GPN-2000-001210.jpg",
+      "credit": "NASA Michael Collins",
+      "description": "The Apollo 11 Lunar Module (LM) \"Eagle\", in a landing configuration is photographed in lunar orbit from the Command and Service Modules (CSM) \"Columbia\". Inside the LM were Commander, Neil A. Armstron",
+      "file": "Eagle In Lunar Orbit - GPN-2000-001210.jpg",
+      "height": 3000,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eagle_In_Lunar_Orbit_-_GPN-2000-001210.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Eagle_In_Lunar_Orbit_-_GPN-2000-001210.jpg/960px-Eagle_In_Lunar_Orbit_-_GPN-2000-001210.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Eagle_In_Lunar_Orbit_-_GPN-2000-001210.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3011
+    },
+    {
+      "article": "File:Apollo 17 Harrison H. Schmitt and Tracy's Rock - AS17-140-21493+AS17-140-21497 2025.jpg",
+      "credit": "Eugene A. CernanPhotomontage by User:Grunpfnul",
+      "description": "\"Tracy's Rock\" (Split Rock), part of station 6 panorama by Apollo 17 commander Eugene A. Cernan on December 13, 1972 during the third EVA at the Taurus-Littrow landing site. Scientist-astronaut Harris",
+      "file": "Apollo 17 Harrison H. Schmitt and Tracy's Rock - AS17-140-21493+AS17-140-21497 2025.jpg",
+      "height": 8463,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Apollo_17_Harrison_H._Schmitt_and_Tracy%27s_Rock_-_AS17-140-21493%2BAS17-140-21497_2025.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Apollo_17_Harrison_H._Schmitt_and_Tracy%27s_Rock_-_AS17-140-21493%2BAS17-140-21497_2025.jpg/960px-Apollo_17_Harrison_H._Schmitt_and_Tracy%27s_Rock_-_AS17-140-21493%2BAS17-140-21497_2025.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Apollo_17_Harrison_H._Schmitt_and_Tracy%27s_Rock_-_AS17-140-21493%2BAS17-140-21497_2025.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 17758
+    },
+    {
+      "article": "File:Apollo 11 Lunar Lander - 5927 NASA.jpg",
+      "credit": "Neil Armstrong",
+      "description": "Buzz Aldrin removing the passive seismometer from a compartment in the SEQ bay of the Lunar Lander.",
+      "file": "Apollo 11 Lunar Lander - 5927 NASA.jpg",
+      "height": 2352,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Apollo_11_Lunar_Lander_-_5927_NASA.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Apollo_11_Lunar_Lander_-_5927_NASA.jpg/960px-Apollo_11_Lunar_Lander_-_5927_NASA.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/04/Apollo_11_Lunar_Lander_-_5927_NASA.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2336
+    },
+    {
+      "article": "File:Apollo 11 bootprint 2.jpg",
+      "credit": "NASA",
+      "description": "One of the first steps taken on the Moon, this is an image of Buzz Aldrin's bootprint from the Apollo 11 mission. Neil Armstrong and Buzz Aldrin walked on the Moon on July 20, 1969.",
+      "file": "Apollo 11 bootprint 2.jpg",
+      "height": 651,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Apollo_11_bootprint_2.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Apollo_11_bootprint_2.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Apollo_11_bootprint_2.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 699
+    },
+    {
+      "article": "File:Aldrin Apollo 11.jpg",
+      "credit": "Neil A. Armstrong",
+      "description": "Short description: Astronaut Buzz Aldrin on the Moon Full description: Astronaut Buzz Aldrin, Lunar Module pilot, walks on the surface of the Moon near the leg of the Lunar Module (LM) \"Eagle\" during ",
+      "file": "Aldrin Apollo 11.jpg",
+      "height": 2700,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aldrin_Apollo_11.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Aldrin_Apollo_11.jpg/960px-Aldrin_Apollo_11.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Aldrin_Apollo_11.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2700
+    }
+  ],
+  "apollo-13-1970": [
+    {
+      "article": "File:Apollo 13 liftoff-KSC-70PC-160HR.jpg",
+      "credit": "NASA",
+      "description": "Apollo 13 liftoff",
+      "file": "Apollo 13 liftoff-KSC-70PC-160HR.jpg",
+      "height": 1687,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Apollo_13_liftoff-KSC-70PC-160HR.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Apollo_13_liftoff-KSC-70PC-160HR.jpg/960px-Apollo_13_liftoff-KSC-70PC-160HR.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Apollo_13_liftoff-KSC-70PC-160HR.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1348
+    },
+    {
+      "article": "File:Apollo 13 Service Module - AS13-59-8500.jpg",
+      "credit": "NASAScan by Kipp Teague",
+      "description": "Apollo13 - view of the crippled Service Module after separation.",
+      "file": "Apollo 13 Service Module - AS13-59-8500.jpg",
+      "height": 2399,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Apollo_13_Service_Module_-_AS13-59-8500.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Apollo_13_Service_Module_-_AS13-59-8500.jpg/960px-Apollo_13_Service_Module_-_AS13-59-8500.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Apollo_13_Service_Module_-_AS13-59-8500.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2946
+    },
+    {
+      "article": "File:Apollo 13 Lunar Module.jpg",
+      "credit": "NASA",
+      "description": "The Apollo 13 Lunar Module Aquarius is jettisoned above the Earth after serving as a lifeboat for four days. It eventually reentered Earth's atmosphere over Fiji and burned up.",
+      "file": "Apollo 13 Lunar Module.jpg",
+      "height": 641,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Apollo_13_Lunar_Module.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/8/86/Apollo_13_Lunar_Module.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/86/Apollo_13_Lunar_Module.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 802
+    },
+    {
+      "article": "File:1970 Mission Control Apollo 13.jpg",
+      "credit": "NASA",
+      "description": "Overall view of the Mission Operations Control Room in the Mission Control Center at the Manned Spacecraft Center, during the fourth television transmission from the Apollo 13 spacecraft while en rout",
+      "file": "1970 Mission Control Apollo 13.jpg",
+      "height": 2603,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:1970_Mission_Control_Apollo_13.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/1970_Mission_Control_Apollo_13.jpg/960px-1970_Mission_Control_Apollo_13.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/1970_Mission_Control_Apollo_13.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3849
+    },
+    {
+      "article": "File:Apollo 13 LM with Mailbox.jpg",
+      "credit": "NASA Astronaut (either James A. Lovell, John L. Swigert, or Fred W. Haise)",
+      "description": "An interior view of the Apollo 13 Lunar Module and the \"mailbox.\" The \"mailbox\" was a jury-rigged arrangement which the Apollo 13 astronauts built to use the Command Module lithium hydroxide canisters",
+      "file": "Apollo 13 LM with Mailbox.jpg",
+      "height": 2362,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Apollo_13_LM_with_Mailbox.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Apollo_13_LM_with_Mailbox.jpg/960px-Apollo_13_LM_with_Mailbox.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Apollo_13_LM_with_Mailbox.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2734
+    },
+    {
+      "article": "File:Apollo 13 Recovery Area - GPN-2002-000052.jpg",
+      "credit": "NASA",
+      "description": "Astronaut John L. Swigert Jr., command module pilot, is lifted aboard a helicopter in a Billy Pugh helicopter rescue net while astronaut James A. Lovell Jr., commander, awaits his turn. Astronaut Fred",
+      "file": "Apollo 13 Recovery Area - GPN-2002-000052.jpg",
+      "height": 1721,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Apollo_13_Recovery_Area_-_GPN-2002-000052.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Apollo_13_Recovery_Area_-_GPN-2002-000052.jpg/960px-Apollo_13_Recovery_Area_-_GPN-2002-000052.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Apollo_13_Recovery_Area_-_GPN-2002-000052.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2671
+    }
+  ],
+  "apollo-8-and-earthrise-1968": [
+    {
+      "article": "File:Apollo 8 liftoff.jpg",
+      "credit": "NASA",
+      "description": "Apollo 8 liftoff",
+      "file": "Apollo 8 liftoff.jpg",
+      "height": 2352,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Apollo_8_liftoff.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Apollo_8_liftoff.jpg/960px-Apollo_8_liftoff.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/57/Apollo_8_liftoff.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2236
+    },
+    {
+      "article": "File:AS08-16-2593 remastered.jpg",
+      "credit": "NASA",
+      "description": "One of the first images taken by humans of the whole Earth. Photographed by the crew of Apollo 8 (probably by Bill Anders) the photo shows the Earth at a distance of about 30,000 km. North is at the t",
+      "file": "AS08-16-2593 remastered.jpg",
+      "height": 3390,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:AS08-16-2593_remastered.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/AS08-16-2593_remastered.jpg/960px-AS08-16-2593_remastered.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/AS08-16-2593_remastered.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3874
+    },
+    {
+      "article": "File:High altitude oblique view of lunar surface taken from Apollo 8 spacecraft (as08-12-2209).jpg",
+      "credit": "NASA Johnson Space Center",
+      "description": "AS08-12-2209 (21-27 Dec. 1968) --- High altitude oblique view of the lunar surface, looking northeastward, as seen from the Apollo 8 spacecraft. The crater Joliot-Curie, about 175 kilometers in diamet",
+      "file": "High altitude oblique view of lunar surface taken from Apollo 8 spacecraft (as08-12-2209).jpg",
+      "height": 3000,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:High_altitude_oblique_view_of_lunar_surface_taken_from_Apollo_8_spacecraft_(as08-12-2209).jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/High_altitude_oblique_view_of_lunar_surface_taken_from_Apollo_8_spacecraft_%28as08-12-2209%29.jpg/960px-High_altitude_oblique_view_of_lunar_surface_taken_from_Apollo_8_spacecraft_%28as08-12-2209%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/98/High_altitude_oblique_view_of_lunar_surface_taken_from_Apollo_8_spacecraft_%28as08-12-2209%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3000
+    },
+    {
+      "article": "File:AS08-13-2329.jpg",
+      "credit": "William Anders",
+      "description": "The first Earthrise photographed by humans",
+      "file": "AS08-13-2329.jpg",
+      "height": 2411,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:AS08-13-2329.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/AS08-13-2329.jpg/960px-AS08-13-2329.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/09/AS08-13-2329.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2457
+    },
+    {
+      "article": "File:Earthrise - Apollo 8 (39292646471).png",
+      "credit": "Justin Cowart",
+      "description": "Colorized and cropped version of AS08-13-2329, the first ever photo of Earth rising from behind another celestial body. AS08-14-2383 was used for the color data.",
+      "file": "Earthrise - Apollo 8 (39292646471).png",
+      "height": 2027,
+      "license": "CC BY 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Earthrise_-_Apollo_8_(39292646471).png",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Earthrise_-_Apollo_8_%2839292646471%29.png/960px-Earthrise_-_Apollo_8_%2839292646471%29.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/37/Earthrise_-_Apollo_8_%2839292646471%29.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2027
+    },
+    {
+      "article": "File:The Earth seen from Apollo 17.jpg",
+      "credit": "NASA/Apollo 17 crew; taken by either Harrison Schmitt or Ron Evans",
+      "description": "\"The Blue Marble\" is a famous photograph of the Earth taken on December 7, 1972, by the crew of the Apollo 17 spacecraft en route to the Moon at a distance of about 29,400 kilometres (18,300 mi). It s",
+      "file": "The Earth seen from Apollo 17.jpg",
+      "height": 3002,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Earth_seen_from_Apollo_17.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/The_Earth_seen_from_Apollo_17.jpg/960px-The_Earth_seen_from_Apollo_17.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/97/The_Earth_seen_from_Apollo_17.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3000
+    }
+  ],
   "archimedes-crown-buoyancy": [
     {
       "article": "File:Ancient Greek gold wreath at the Benaki Museum 03.jpg",
@@ -3532,6 +3754,154 @@ window.PAGE_IMAGES = {
       "width": 3600
     }
   ],
+  "first-animals-in-orbit-laika-and-enos": [
+    {
+      "article": "File:Space Shuttle Columbia launching.jpg",
+      "credit": "NASA",
+      "description": "The April 12 launch at Pad 39A of STS-1, just seconds past 7 a.m., carries astronauts John Young and Robert Crippen into an Earth orbital mission scheduled to last for 54 hours, ending with unpowered ",
+      "file": "Space Shuttle Columbia launching.jpg",
+      "height": 6084,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Space_Shuttle_Columbia_launching.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Space_Shuttle_Columbia_launching.jpg/960px-Space_Shuttle_Columbia_launching.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/41/Space_Shuttle_Columbia_launching.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 6084
+    },
+    {
+      "article": "File:Drosophila melanogaster 53362116.jpg",
+      "credit": "Alexis",
+      "description": "Common Fruit Fly (Drosophila melanogaster)",
+      "file": "Drosophila melanogaster 53362116.jpg",
+      "height": 1346,
+      "license": "CC BY 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Drosophila_melanogaster_53362116.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Drosophila_melanogaster_53362116.jpg/960px-Drosophila_melanogaster_53362116.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Drosophila_melanogaster_53362116.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1794
+    },
+    {
+      "article": "File:Albania-stamp-shqiperia-laika-dog.jpg",
+      "credit": "Post of Albania",
+      "description": "Post stamp of Albania featuring the soviet dog and cosmonaut Laika, 1957.",
+      "file": "Albania-stamp-shqiperia-laika-dog.jpg",
+      "height": 779,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Albania-stamp-shqiperia-laika-dog.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Albania-stamp-shqiperia-laika-dog.jpg/960px-Albania-stamp-shqiperia-laika-dog.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Albania-stamp-shqiperia-laika-dog.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1024
+    },
+    {
+      "article": "File:Belka and Strelka 2020 stamp of Transnistria.jpg",
+      "credit": "Unknown authorUnknown author",
+      "description": "Belka and Strelka",
+      "file": "Belka and Strelka 2020 stamp of Transnistria.jpg",
+      "height": 1011,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Belka_and_Strelka_2020_stamp_of_Transnistria.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Belka_and_Strelka_2020_stamp_of_Transnistria.jpg/960px-Belka_and_Strelka_2020_stamp_of_Transnistria.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/75/Belka_and_Strelka_2020_stamp_of_Transnistria.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1443
+    },
+    {
+      "article": "File:Chimpanzee Ham in Biopack Couch - cropped.jpg",
+      "credit": "NASA",
+      "description": "A three-year-old chimpanzee, named Ham, in the biopack couch for the MR-2 suborbital test flight. On January 31, 1961, a Mercury-Redstone launch from Cape Canaveral carried the chimpanzee \"Ham\" over 6",
+      "file": "Chimpanzee Ham in Biopack Couch - cropped.jpg",
+      "height": 801,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chimpanzee_Ham_in_Biopack_Couch_-_cropped.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Chimpanzee_Ham_in_Biopack_Couch_-_cropped.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Chimpanzee_Ham_in_Biopack_Couch_-_cropped.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 864
+    },
+    {
+      "article": "File:Vostok 6 capsule on display, 2016.jpg",
+      "credit": "Andrew Gray",
+      "description": "Vostok 6 capsule (flown 1963). Photographed at the Science Museum, London, March 2016.",
+      "file": "Vostok 6 capsule on display, 2016.jpg",
+      "height": 1836,
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vostok_6_capsule_on_display,_2016.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Vostok_6_capsule_on_display%2C_2016.jpg/960px-Vostok_6_capsule_on_display%2C_2016.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/49/Vostok_6_capsule_on_display%2C_2016.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3264
+    }
+  ],
+  "first-spacewalk-alexei-leonov-1965": [
+    {
+      "article": "File:1980 CPA 5064.jpg",
+      "credit": "USSR Post",
+      "description": "Sheet of 1",
+      "file": "1980 CPA 5064.jpg",
+      "height": 1711,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:1980_CPA_5064.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/1980_CPA_5064.jpg/960px-1980_CPA_5064.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/02/1980_CPA_5064.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2649
+    },
+    {
+      "article": "File:Soviet Union-1965-Stamp-0.10. Voskhod-2. First Spacewalk.jpg",
+      "credit": "Почта СССР",
+      "description": "1965 Soviet Union 10 kopeks stamp. Voskhod 2. First Spacewalk.",
+      "file": "Soviet Union-1965-Stamp-0.10. Voskhod-2. First Spacewalk.jpg",
+      "height": 1392,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Soviet_Union-1965-Stamp-0.10._Voskhod-2._First_Spacewalk.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Soviet_Union-1965-Stamp-0.10._Voskhod-2._First_Spacewalk.jpg/960px-Soviet_Union-1965-Stamp-0.10._Voskhod-2._First_Spacewalk.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Soviet_Union-1965-Stamp-0.10._Voskhod-2._First_Spacewalk.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3778
+    },
+    {
+      "article": "File:Bruce McCandless II during EVA in 1984.jpg",
+      "credit": "NASA",
+      "description": "Mission: STS-41-B Film Type: 70 mm Title: Views of the extravehicular activity during STS 41-B Description: Astronaut Bruce McCandless II, mission specialist, participates in a extra-vehicular activit",
+      "file": "Bruce McCandless II during EVA in 1984.jpg",
+      "height": 3072,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bruce_McCandless_II_during_EVA_in_1984.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Bruce_McCandless_II_during_EVA_in_1984.jpg/960px-Bruce_McCandless_II_during_EVA_in_1984.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/91/Bruce_McCandless_II_during_EVA_in_1984.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3072
+    },
+    {
+      "article": "File:Leonov suit.jpg",
+      "credit": "Nijuuf",
+      "description": "The space suit worn by Alexei Leonov on the first human space walk. On display at the Smithsonian National Air and Space Museum.",
+      "file": "Leonov suit.jpg",
+      "height": 768,
+      "license": "CC BY 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Leonov_suit.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Leonov_suit.jpg/960px-Leonov_suit.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/53/Leonov_suit.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1024
+    },
+    {
+      "article": "File:Voskhod-2 airlock and spacesuit.jpg",
+      "credit": "Kucharek",
+      "description": "Airlock and Berkut spacesuit like those used for Alexey Leonov's spacewalk on the Voskhod 2 mission. Memorial Museum of Cosmonautics, Moscow",
+      "file": "Voskhod-2 airlock and spacesuit.jpg",
+      "height": 2272,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Voskhod-2_airlock_and_spacesuit.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Voskhod-2_airlock_and_spacesuit.jpg/960px-Voskhod-2_airlock_and_spacesuit.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Voskhod-2_airlock_and_spacesuit.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1704
+    },
+    {
+      "article": "File:Sellers translating along truss during EVA-3 on STS-121.jpg",
+      "credit": "NASA",
+      "description": "Astronaut Piers J. Sellers, NASA's STS-121 mission specialist, translates along a truss on the International Space Station during the mission's third and final session of extravehicular activity (EVA)",
+      "file": "Sellers translating along truss during EVA-3 on STS-121.jpg",
+      "height": 2000,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sellers_translating_along_truss_during_EVA-3_on_STS-121.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Sellers_translating_along_truss_during_EVA-3_on_STS-121.jpg/960px-Sellers_translating_along_truss_during_EVA-3_on_STS-121.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Sellers_translating_along_truss_during_EVA-3_on_STS-121.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3024
+    }
+  ],
   "florence-nightingale-hospital-reform": [
     {
       "article": "File:The Crimean War 1854-1856 Q69792.jpg",
@@ -3914,6 +4284,80 @@ window.PAGE_IMAGES = {
       "width": 300
     }
   ],
+  "goddard-rocket-cabbage-field-1926": [
+    {
+      "article": "File:OSIRIS Mars true color.jpg",
+      "credit": "ESA & MPS for OSIRIS Team MPS/UPD/LAM/IAA/RSSD/INTA/UPM/DASP/IDA, CC BY-SA…",
+      "description": "True color image of Mars taken by the OSIRIS instrument on the ESA Rosetta spacecraft during its February 2007 flyby of the planet. The image was generated using the OSIRIS orange (red), green, and bl",
+      "file": "OSIRIS Mars true color.jpg",
+      "height": 2205,
+      "license": "CC BY-SA 3.0 igo",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:OSIRIS_Mars_true_color.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/OSIRIS_Mars_true_color.jpg/960px-OSIRIS_Mars_true_color.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/02/OSIRIS_Mars_true_color.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2205
+    },
+    {
+      "article": "File:Goddard Rocket Apparatus Patent.png",
+      "credit": "Robert H. Goddard",
+      "description": "Diagram from a copy of Robert Goddard's Rocket Apparatus Patent.",
+      "file": "Goddard Rocket Apparatus Patent.png",
+      "height": 606,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Goddard_Rocket_Apparatus_Patent.png",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/1/18/Goddard_Rocket_Apparatus_Patent.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/18/Goddard_Rocket_Apparatus_Patent.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 417
+    },
+    {
+      "article": "File:First Flight of a Liquid Propellant Rocket (GSFC 20171208 Archive e002224).jpg",
+      "credit": "NASA Goddard Space Flight Center",
+      "description": "Dr. Robert H. Goddard and a liquid oxygen-gasoline rocket in the frame from which it was fired on March 16, 1926, at Auburn, Massachusetts. From 1930 to 1941, Dr. Goddard made substantial progress in ",
+      "file": "First Flight of a Liquid Propellant Rocket (GSFC 20171208 Archive e002224).jpg",
+      "height": 4296,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:First_Flight_of_a_Liquid_Propellant_Rocket_(GSFC_20171208_Archive_e002224).jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/First_Flight_of_a_Liquid_Propellant_Rocket_%28GSFC_20171208_Archive_e002224%29.jpg/960px-First_Flight_of_a_Liquid_Propellant_Rocket_%28GSFC_20171208_Archive_e002224%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/53/First_Flight_of_a_Liquid_Propellant_Rocket_%28GSFC_20171208_Archive_e002224%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3297
+    },
+    {
+      "article": "File:Brassica oleracea 2011 G1.jpg",
+      "credit": "George Chernilevsky",
+      "description": "Cabbage (Brassica oleracea) in a kitchen garden.",
+      "file": "Brassica oleracea 2011 G1.jpg",
+      "height": 3450,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Brassica_oleracea_2011_G1.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Brassica_oleracea_2011_G1.jpg/960px-Brassica_oleracea_2011_G1.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Brassica_oleracea_2011_G1.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 4020
+    },
+    {
+      "article": "File:Dr. Goddard Transports Rocket - GPN-2000-001693.jpg",
+      "credit": "NASA",
+      "description": "Dr. Robert H. Goddard tows his rocket to the launching tower behind a Model A Ford truck, 15 miles northwest of Roswell. 1930-1932. Dr. Goddard has been recognized as the \"Father of American Rocketry\"",
+      "file": "Dr. Goddard Transports Rocket - GPN-2000-001693.jpg",
+      "height": 2293,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dr._Goddard_Transports_Rocket_-_GPN-2000-001693.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Dr._Goddard_Transports_Rocket_-_GPN-2000-001693.jpg/960px-Dr._Goddard_Transports_Rocket_-_GPN-2000-001693.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/55/Dr._Goddard_Transports_Rocket_-_GPN-2000-001693.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2952
+    },
+    {
+      "article": "File:Apollo 11 Launch - GPN-2000-000628.jpg",
+      "credit": "NASA",
+      "description": "The Apollo 11 Saturn V space vehicle climbs toward orbit after liftoff from Pad 39A at 9:32 a.m. EDT. In 2 1/2 minutes of powered flight, the S-IC booster lifts the vehicle to an altitude of about 39 ",
+      "file": "Apollo 11 Launch - GPN-2000-000628.jpg",
+      "height": 3000,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Apollo_11_Launch_-_GPN-2000-000628.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Apollo_11_Launch_-_GPN-2000-000628.jpg/960px-Apollo_11_Launch_-_GPN-2000-000628.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/09/Apollo_11_Launch_-_GPN-2000-000628.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2400
+    }
+  ],
   "gps-and-einsteins-clocks": [
     {
       "article": "File:Sputnik asm.jpg",
@@ -4210,6 +4654,80 @@ window.PAGE_IMAGES = {
       "width": 2856
     }
   ],
+  "hubble-space-telescope-repair-1993": [
+    {
+      "article": "File:SM2 Hubble in Free Orbit (44823156584).jpg",
+      "credit": "NASA/JSC",
+      "description": "The Hubble Space Telescope (HST) begins its separation from Discovery following its release. This view was taken with an Electronic Still Camera (ESC) during Servicing Mission 2 in 1997.",
+      "file": "SM2 Hubble in Free Orbit (44823156584).jpg",
+      "height": 2040,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:SM2_Hubble_in_Free_Orbit_(44823156584).jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/SM2_Hubble_in_Free_Orbit_%2844823156584%29.jpg/960px-SM2_Hubble_in_Free_Orbit_%2844823156584%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/39/SM2_Hubble_in_Free_Orbit_%2844823156584%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2802
+    },
+    {
+      "article": "File:Images of Spiral Galaxy M100 Before and After Hubble's First Servicing Mission (1995-49-376).jpg",
+      "credit": "NASA and STScI",
+      "description": "A majestic pinwheel formed by hundreds of billions of stars harbors rare pulsating stars that can yield clues to the size and age of the universe. The galaxy is so far away, Hubble sees it as it appea",
+      "file": "Images of Spiral Galaxy M100 Before and After Hubble's First Servicing Mission (1995-49-376).jpg",
+      "height": 768,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Images_of_Spiral_Galaxy_M100_Before_and_After_Hubble%27s_First_Servicing_Mission_(1995-49-376).jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Images_of_Spiral_Galaxy_M100_Before_and_After_Hubble%27s_First_Servicing_Mission_%281995-49-376%29.jpg/960px-Images_of_Spiral_Galaxy_M100_Before_and_After_Hubble%27s_First_Servicing_Mission_%281995-49-376%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/17/Images_of_Spiral_Galaxy_M100_Before_and_After_Hubble%27s_First_Servicing_Mission_%281995-49-376%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1060
+    },
+    {
+      "article": "File:The Hubble Space Telescope Mirror (stmirror).tiff",
+      "credit": "NASA/ESA",
+      "description": "In this image we see the Hubble Space Telescope Mirror. Notice the man at the right.",
+      "file": "The Hubble Space Telescope Mirror (stmirror).tiff",
+      "height": 416,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Hubble_Space_Telescope_Mirror_(stmirror).tiff",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/The_Hubble_Space_Telescope_Mirror_%28stmirror%29.tiff/lossy-page1-330px-The_Hubble_Space_Telescope_Mirror_%28stmirror%29.tiff.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/The_Hubble_Space_Telescope_Mirror_%28stmirror%29.tiff?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 438
+    },
+    {
+      "article": "File:Hubble at the Close of Servicing Mission 1 (1993) (4539).jpg",
+      "credit": "NASA",
+      "description": "Hubble, upon release from shuttle Endeavour at the completion of Servicing Mission 1 (SM1, STS-61) housed the new WFPC2 camera and second generation solar arrays.",
+      "file": "Hubble at the Close of Servicing Mission 1 (1993) (4539).jpg",
+      "height": 1940,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hubble_at_the_Close_of_Servicing_Mission_1_(1993)_(4539).jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Hubble_at_the_Close_of_Servicing_Mission_1_%281993%29_%284539%29.jpg/960px-Hubble_at_the_Close_of_Servicing_Mission_1_%281993%29_%284539%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Hubble_at_the_Close_of_Servicing_Mission_1_%281993%29_%284539%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1963
+    },
+    {
+      "article": "File:Astronauts Thornton and Akers during STS-61 Spacewalk (28051113551).jpg",
+      "credit": "NASA Hubble Space Telescope",
+      "description": "During her first extravehicular activity (EVA) session, Kathryn C. Thornton was photographed by one of her crewmates in the shirtsleeve environment inside the Space Shuttle Endeavour. Thomas D. Akers ",
+      "file": "Astronauts Thornton and Akers during STS-61 Spacewalk (28051113551).jpg",
+      "height": 4709,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Astronauts_Thornton_and_Akers_during_STS-61_Spacewalk_(28051113551).jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Astronauts_Thornton_and_Akers_during_STS-61_Spacewalk_%2828051113551%29.jpg/960px-Astronauts_Thornton_and_Akers_during_STS-61_Spacewalk_%2828051113551%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Astronauts_Thornton_and_Akers_during_STS-61_Spacewalk_%2828051113551%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 4698
+    },
+    {
+      "article": "File:Pillars of creation 2014 HST WFC3-UVIS full-res denoised.jpg",
+      "credit": "NASA, ESA, and the Hubble Heritage Team (STScI/AURA)",
+      "description": "NASA's Hubble Space Telescope has revisited the famous Pillars of Creation, originally photographed in 1995, revealing a sharper and wider view of the structures in this visible-light image. Astronome",
+      "file": "Pillars of creation 2014 HST WFC3-UVIS full-res denoised.jpg",
+      "height": 7071,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pillars_of_creation_2014_HST_WFC3-UVIS_full-res_denoised.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Pillars_of_creation_2014_HST_WFC3-UVIS_full-res_denoised.jpg/960px-Pillars_of_creation_2014_HST_WFC3-UVIS_full-res_denoised.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/68/Pillars_of_creation_2014_HST_WFC3-UVIS_full-res_denoised.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 6780
+    }
+  ],
   "james-lind-scurvy-1747": [
     {
       "article": "File:Lady Penrhyn (sailing ship).jpg",
@@ -4282,6 +4800,80 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/20241117_Fruit_Platter_anagoria.jpg/960px-20241117_Fruit_Platter_anagoria.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "url": "https://upload.wikimedia.org/wikipedia/commons/9/94/20241117_Fruit_Platter_anagoria.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 12000
+    }
+  ],
+  "james-webb-space-telescope-unfolding": [
+    {
+      "article": "File:JWST spacecraft model 2.png",
+      "credit": "NASA",
+      "description": "Illustration of the James Webb Space Telescope on a transparent background.",
+      "file": "JWST spacecraft model 2.png",
+      "height": 1735,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:JWST_spacecraft_model_2.png",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/JWST_spacecraft_model_2.png/960px-JWST_spacecraft_model_2.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/JWST_spacecraft_model_2.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1654
+    },
+    {
+      "article": "File:James Webb Primary Mirror.jpg",
+      "credit": "NASA/MSFC/David Higginbotham",
+      "description": "NASA engineer Ernie Wright looks on as the first six flight ready James Webb Space Telescope's primary mirror segments are prepped to begin final cryogenic testing at NASA's Marshall Space Flight Cent",
+      "file": "James Webb Primary Mirror.jpg",
+      "height": 2832,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:James_Webb_Primary_Mirror.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/James_Webb_Primary_Mirror.jpg/960px-James_Webb_Primary_Mirror.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/10/James_Webb_Primary_Mirror.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 4256
+    },
+    {
+      "article": "File:JWST's Golden Mirror Revealed (26629435941).jpg",
+      "credit": "Chris Gunn",
+      "description": "Here's a view from overhead of the golden James Webb Space Telescope, with its secondary mirror booms stowed. This is the position the secondary mirror will be in during launch. Preparations are being",
+      "file": "JWST's Golden Mirror Revealed (26629435941).jpg",
+      "height": 1309,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:JWST%27s_Golden_Mirror_Revealed_(26629435941).jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/JWST%27s_Golden_Mirror_Revealed_%2826629435941%29.jpg/960px-JWST%27s_Golden_Mirror_Revealed_%2826629435941%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b4/JWST%27s_Golden_Mirror_Revealed_%2826629435941%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1500
+    },
+    {
+      "article": "File:James Webb telescope sunshield.jpg",
+      "credit": "Chris Gunn",
+      "description": "NASA: The Sunshield on NASA's James Webb Space Telescope is the largest part of the observatory—five layers of thin membrane that must unfurl reliably in space to precise tolerances. Last week, for th",
+      "file": "James Webb telescope sunshield.jpg",
+      "height": 3280,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:James_Webb_telescope_sunshield.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/James_Webb_telescope_sunshield.jpg/960px-James_Webb_telescope_sunshield.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d9/James_Webb_telescope_sunshield.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 4928
+    },
+    {
+      "article": "File:James Webb Space Telescope (webb telescope-orig).jpg",
+      "credit": "NASA/dima_zel",
+      "description": "Artist’s rendering of James Webb Space Telescope in space near Earth",
+      "file": "James Webb Space Telescope (webb telescope-orig).jpg",
+      "height": 1810,
+      "license": "CC BY 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:James_Webb_Space_Telescope_(webb_telescope-orig).jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/James_Webb_Space_Telescope_%28webb_telescope-orig%29.jpg/960px-James_Webb_Space_Telescope_%28webb_telescope-orig%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/James_Webb_Space_Telescope_%28webb_telescope-orig%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3218
+    },
+    {
+      "article": "File:NASA’s Webb Reveals Cosmic Cliffs, Glittering Landscape of Star Birth - Flickr - James Webb Space Telescope (1).png",
+      "credit": "NASA's James Webb Space Telescope from Greenbelt, MD, USA",
+      "description": "A star is born! Behind the curtain of dust and gas in these “Cosmic Cliffs” are previously hidden baby stars, now uncovered by Webb. We know — this is a show-stopper. Just take a second to admire the ",
+      "file": "NASA’s Webb Reveals Cosmic Cliffs, Glittering Landscape of Star Birth - Flickr - James Webb Space Telescope (1).png",
+      "height": 1158,
+      "license": "CC BY 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:NASA%E2%80%99s_Webb_Reveals_Cosmic_Cliffs,_Glittering_Landscape_of_Star_Birth_-_Flickr_-_James_Webb_Space_Telescope_(1).png",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/NASA%E2%80%99s_Webb_Reveals_Cosmic_Cliffs%2C_Glittering_Landscape_of_Star_Birth_-_Flickr_-_James_Webb_Space_Telescope_%281%29.png/960px-NASA%E2%80%99s_Webb_Reveals_Cosmic_Cliffs%2C_Glittering_Landscape_of_Star_Birth_-_Flickr_-_James_Webb_Space_Telescope_%281%29.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/8c/NASA%E2%80%99s_Webb_Reveals_Cosmic_Cliffs%2C_Glittering_Landscape_of_Star_Birth_-_Flickr_-_James_Webb_Space_Telescope_%281%29.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2000
     }
   ],
   "jane-goodall-chimpanzees-gombe": [
@@ -4430,6 +5022,80 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Francis_Holman_-_The_Galley_Frigate_Jamaica_off_Dover.jpg/960px-Francis_Holman_-_The_Galley_Frigate_Jamaica_off_Dover.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "url": "https://upload.wikimedia.org/wikipedia/commons/0/08/Francis_Holman_-_The_Galley_Frigate_Jamaica_off_Dover.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 2048
+    }
+  ],
+  "katherine-johnson-and-john-glenn-1962": [
+    {
+      "article": "File:Math01.jpg",
+      "credit": "MathKnight ✡ (Talk) No machine-readable author provided. MathKnight assumed…",
+      "description": "Mathematics Blackboard in Tel Aviv University, Israel, showing lecture in algebraic topology.",
+      "file": "Math01.jpg",
+      "height": 1920,
+      "license": "CC BY 2.5",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Math01.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Math01.jpg/960px-Math01.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Math01.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2560
+    },
+    {
+      "article": "File:2023 Suwak logarytmiczny (1).jpg",
+      "credit": "Jacek Halicki",
+      "description": "Slide rule",
+      "file": "2023 Suwak logarytmiczny (1).jpg",
+      "height": 3028,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2023_Suwak_logarytmiczny_(1).jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/2023_Suwak_logarytmiczny_%281%29.jpg/960px-2023_Suwak_logarytmiczny_%281%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/53/2023_Suwak_logarytmiczny_%281%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 5038
+    },
+    {
+      "article": "File:Mercury Control Center during Mercury-Atlas 6 mission 1962.jpg",
+      "credit": "USN",
+      "description": "View of Mercury Control at Cape Canaveral Air Force Station, in Florida (USA) during the Mercury-Atlas 6 mission, in February 1962.",
+      "file": "Mercury Control Center during Mercury-Atlas 6 mission 1962.jpg",
+      "height": 628,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mercury_Control_Center_during_Mercury-Atlas_6_mission_1962.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Mercury_Control_Center_during_Mercury-Atlas_6_mission_1962.jpg/960px-Mercury_Control_Center_during_Mercury-Atlas_6_mission_1962.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Mercury_Control_Center_during_Mercury-Atlas_6_mission_1962.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1115
+    },
+    {
+      "article": "File:IBM 7090 computer.jpg",
+      "credit": "NASA Ames Research Center / Emerson Shaw",
+      "description": "IBM 7090 computer and personnel: L-R: R Smith, IBM; Smith DeFrance, Ames; H Funk, IBM; Marcie Chartz Smith, Ames; D Swartz, IBM; discuss installation of computer at Ames.",
+      "file": "IBM 7090 computer.jpg",
+      "height": 2009,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:IBM_7090_computer.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/IBM_7090_computer.jpg/960px-IBM_7090_computer.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/94/IBM_7090_computer.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2566
+    },
+    {
+      "article": "File:Launch of Friendship 7 - GPN-2000-000686.jpg",
+      "credit": "NASA/photographer unknown",
+      "description": "Launch of Friendship 7, the first American manned orbital space flight. Astronaut John Glenn aboard, the Mercury-Atlas rocket is launched from Pad 14.",
+      "file": "Launch of Friendship 7 - GPN-2000-000686.jpg",
+      "height": 3000,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Launch_of_Friendship_7_-_GPN-2000-000686.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Launch_of_Friendship_7_-_GPN-2000-000686.jpg/960px-Launch_of_Friendship_7_-_GPN-2000-000686.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/36/Launch_of_Friendship_7_-_GPN-2000-000686.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2400
+    },
+    {
+      "article": "File:MERCURY CAPSULE - WATER EGRESS TRAINING (s61-03256).jpg",
+      "credit": "NASA Johnson Space Center",
+      "description": "S61-03256 (13 Sept. 1961) --- Recovery of Mercury spacecraft at end of the Mercury-Atlas 4 (MA-4) mission. Notice the extended antenna on top of the capsule. Photo credit: NASA",
+      "file": "MERCURY CAPSULE - WATER EGRESS TRAINING (s61-03256).jpg",
+      "height": 3521,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:MERCURY_CAPSULE_-_WATER_EGRESS_TRAINING_(s61-03256).jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/MERCURY_CAPSULE_-_WATER_EGRESS_TRAINING_%28s61-03256%29.jpg/960px-MERCURY_CAPSULE_-_WATER_EGRESS_TRAINING_%28s61-03256%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/MERCURY_CAPSULE_-_WATER_EGRESS_TRAINING_%28s61-03256%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 4555
     }
   ],
   "leeuwenhoek-microorganisms": [
@@ -4874,6 +5540,80 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/RMS_Carpathia.jpg/960px-RMS_Carpathia.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "url": "https://upload.wikimedia.org/wikipedia/commons/9/96/RMS_Carpathia.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 3241
+    }
+  ],
+  "mars-rovers-and-ingenuity-helicopter": [
+    {
+      "article": "File:OSIRIS Mars true color.jpg",
+      "credit": "ESA & MPS for OSIRIS Team MPS/UPD/LAM/IAA/RSSD/INTA/UPM/DASP/IDA, CC BY-SA…",
+      "description": "True color image of Mars taken by the OSIRIS instrument on the ESA Rosetta spacecraft during its February 2007 flyby of the planet. The image was generated using the OSIRIS orange (red), green, and bl",
+      "file": "OSIRIS Mars true color.jpg",
+      "height": 2205,
+      "license": "CC BY-SA 3.0 igo",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:OSIRIS_Mars_true_color.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/OSIRIS_Mars_true_color.jpg/960px-OSIRIS_Mars_true_color.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/02/OSIRIS_Mars_true_color.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2205
+    },
+    {
+      "article": "File:NASA Mars Rover.jpg",
+      "credit": "NASA/JPL/Cornell University, Maas Digital LLC",
+      "description": "An artist's concept portrays a NASA Mars Exploration Rover on the surface of Mars. Rovers Opportunity and Spirit were launched a few weeks apart in 2003 and landed in January 2004 at two sites on Mars",
+      "file": "NASA Mars Rover.jpg",
+      "height": 2400,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:NASA_Mars_Rover.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/NASA_Mars_Rover.jpg/960px-NASA_Mars_Rover.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/NASA_Mars_Rover.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3000
+    },
+    {
+      "article": "File:PIA22928-MarsOpportunityRover-BackTrackView-20100804.jpg",
+      "credit": "NASA/JPL-Caltech",
+      "description": "PIA22928: Looking Back on a Golden Opportunity https://photojournal.jpl.nasa.gov/catalog/PIA22928 In this navigation camera raw image, NASA's Opportunity Rover looks back over its own tracks on Aug. 4",
+      "file": "PIA22928-MarsOpportunityRover-BackTrackView-20100804.jpg",
+      "height": 1024,
+      "license": "",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:PIA22928-MarsOpportunityRover-BackTrackView-20100804.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/PIA22928-MarsOpportunityRover-BackTrackView-20100804.jpg/960px-PIA22928-MarsOpportunityRover-BackTrackView-20100804.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/PIA22928-MarsOpportunityRover-BackTrackView-20100804.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1024
+    },
+    {
+      "article": "File:Blueberries eagle.gif",
+      "credit": "NASA/JPL/Cornell/USGS; modified from original by Tablizer at en.wikipedia",
+      "description": "\"Blueberries\" (Hematite Spheres) at Eagle Crater on Mars. Microscopic Imager Non-linearized Full frame EDR acquired on Sol 46 of Opportunity's mission to Meridiani Planum at approximately at approxima",
+      "file": "Blueberries eagle.gif",
+      "height": 521,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Blueberries_eagle.gif",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Blueberries_eagle.gif?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Blueberries_eagle.gif?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 600
+    },
+    {
+      "article": "File:Mars 2020 selfie containing both perseverance rover and ingenuity.gif",
+      "credit": "NASA",
+      "description": "Mars 2020 selfie containing both perseverance rover and ingenuity",
+      "file": "Mars 2020 selfie containing both perseverance rover and ingenuity.gif",
+      "height": 675,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mars_2020_selfie_containing_both_perseverance_rover_and_ingenuity.gif",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Mars_2020_selfie_containing_both_perseverance_rover_and_ingenuity.gif/960px-Mars_2020_selfie_containing_both_perseverance_rover_and_ingenuity.gif?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Mars_2020_selfie_containing_both_perseverance_rover_and_ingenuity.gif?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1200
+    },
+    {
+      "article": "File:Ingenuity's First Black-and-White Image From the Air.jpg",
+      "credit": "NASA/JPL-Caltech",
+      "description": "NASA’s Ingenuity Mars Helicopter took this shot while hovering over the Martian surface on April 19, 2021, during the first instance of powered, controlled flight on another planet. It used its naviga",
+      "file": "Ingenuity's First Black-and-White Image From the Air.jpg",
+      "height": 480,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ingenuity%27s_First_Black-and-White_Image_From_the_Air.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Ingenuity%27s_First_Black-and-White_Image_From_the_Air.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Ingenuity%27s_First_Black-and-White_Image_From_the_Air.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 640
     }
   ],
   "martha-last-passenger-pigeon": [
@@ -6270,6 +7010,154 @@ window.PAGE_IMAGES = {
       "width": 384
     }
   ],
+  "rockets-that-land-booster-recovery": [
+    {
+      "article": "File:CRS-9 mission (28348649546).jpg",
+      "credit": "SpaceX",
+      "description": "The starting and landing CRS-9 Falcon 9 rocket is seen in this long exposure.",
+      "file": "CRS-9 mission (28348649546).jpg",
+      "height": 2000,
+      "license": "CC0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:CRS-9_mission_(28348649546).jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/CRS-9_mission_%2828348649546%29.jpg/960px-CRS-9_mission_%2828348649546%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/0e/CRS-9_mission_%2828348649546%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3000
+    },
+    {
+      "article": "File:2016 Falcon 9 at Vandenberg Air Force Base.jpg",
+      "credit": "SpaceX",
+      "description": "Falcon 9 Vertical At Vandenberg Air Force Base",
+      "file": "2016 Falcon 9 at Vandenberg Air Force Base.jpg",
+      "height": 2000,
+      "license": "CC0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2016_Falcon_9_at_Vandenberg_Air_Force_Base.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/2016_Falcon_9_at_Vandenberg_Air_Force_Base.jpg/960px-2016_Falcon_9_at_Vandenberg_Air_Force_Base.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/72/2016_Falcon_9_at_Vandenberg_Air_Force_Base.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3000
+    },
+    {
+      "article": "File:Launch of Falcon 9 carrying CRS-6 Dragon (17170624642).jpg",
+      "credit": "SpaceX",
+      "description": "Launch of the Falcon 9 rocket carrying the SpaceX CRS-6 Dragon spacecraft bound for the International Space Station.",
+      "file": "Launch of Falcon 9 carrying CRS-6 Dragon (17170624642).jpg",
+      "height": 3000,
+      "license": "CC0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Launch_of_Falcon_9_carrying_CRS-6_Dragon_(17170624642).jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Launch_of_Falcon_9_carrying_CRS-6_Dragon_%2817170624642%29.jpg/960px-Launch_of_Falcon_9_carrying_CRS-6_Dragon_%2817170624642%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/24/Launch_of_Falcon_9_carrying_CRS-6_Dragon_%2817170624642%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2000
+    },
+    {
+      "article": "File:Falcon 9 first stage attempts landing on ASDS after CRS-6 (17170624412).jpg",
+      "credit": "SpaceX",
+      "description": "Falcon 9 first stage attempts landing on autonomous spaceport drone ship Just Read the Instructions after launch of CRS-6 Dragon.",
+      "file": "Falcon 9 first stage attempts landing on ASDS after CRS-6 (17170624412).jpg",
+      "height": 1080,
+      "license": "CC0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Falcon_9_first_stage_attempts_landing_on_ASDS_after_CRS-6_(17170624412).jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Falcon_9_first_stage_attempts_landing_on_ASDS_after_CRS-6_%2817170624412%29.jpg/960px-Falcon_9_first_stage_attempts_landing_on_ASDS_after_CRS-6_%2817170624412%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Falcon_9_first_stage_attempts_landing_on_ASDS_after_CRS-6_%2817170624412%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1920
+    },
+    {
+      "article": "File:CRS-6 first stage booster landing attempt.jpg",
+      "credit": "SpaceX",
+      "description": "Falcon 9 v1.1 first stage approaches Autonomous spaceport drone ship Just Read the Instructions in the Atlantic Ocean after successfully launching SpaceX CRS-6 to the International Space Station.",
+      "file": "CRS-6 first stage booster landing attempt.jpg",
+      "height": 4752,
+      "license": "CC0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:CRS-6_first_stage_booster_landing_attempt.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/CRS-6_first_stage_booster_landing_attempt.jpg/960px-CRS-6_first_stage_booster_landing_attempt.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/91/CRS-6_first_stage_booster_landing_attempt.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3168
+    },
+    {
+      "article": "File:Falcon Heavy Side Boosters landing on LZ1 and LZ2 - 2018 (25254688767).jpg",
+      "credit": "SpaceX",
+      "description": "Falcon Heavy Side Boosters landing on LZ1 and LZ2",
+      "file": "Falcon Heavy Side Boosters landing on LZ1 and LZ2 - 2018 (25254688767).jpg",
+      "height": 2000,
+      "license": "CC0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Falcon_Heavy_Side_Boosters_landing_on_LZ1_and_LZ2_-_2018_(25254688767).jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Falcon_Heavy_Side_Boosters_landing_on_LZ1_and_LZ2_-_2018_%2825254688767%29.jpg/960px-Falcon_Heavy_Side_Boosters_landing_on_LZ1_and_LZ2_-_2018_%2825254688767%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/52/Falcon_Heavy_Side_Boosters_landing_on_LZ1_and_LZ2_-_2018_%2825254688767%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3000
+    }
+  ],
+  "rosetta-and-philae-comet-landing-2014": [
+    {
+      "article": "File:Comet Hale-Bopp 1995O1.jpg",
+      "credit": "E. Kolmhofer, H. Raab; Johannes-Kepler-Observatory, Linz, Austria…",
+      "description": "An image of comet C/1995 O1 (Hale-Bopp), taken on April 04, 1997 with a 225mm f/2.0 Schmidt Camera (focal length 450mm) on Kodak Panther 400 color slide film with an exposure time of 10 minutes; the f",
+      "file": "Comet Hale-Bopp 1995O1.jpg",
+      "height": 1500,
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Comet_Hale-Bopp_1995O1.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Comet_Hale-Bopp_1995O1.jpg/960px-Comet_Hale-Bopp_1995O1.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Comet_Hale-Bopp_1995O1.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1500
+    },
+    {
+      "article": "File:Rosetta spacecraft (transparent bg, rotated).png",
+      "credit": "ESA / ATG medialab",
+      "description": "Artist's rendering of the Rosetta orbiter on a transparent background",
+      "file": "Rosetta spacecraft (transparent bg, rotated).png",
+      "height": 1350,
+      "license": "CC BY-SA 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rosetta_spacecraft_(transparent_bg,_rotated).png",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Rosetta_spacecraft_%28transparent_bg%2C_rotated%29.png/960px-Rosetta_spacecraft_%28transparent_bg%2C_rotated%29.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Rosetta_spacecraft_%28transparent_bg%2C_rotated%29.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1500
+    },
+    {
+      "article": "File:Rosetta view of comet 67P-Churyumov–Gerasimenko (eso2001c).tiff",
+      "credit": "ESA/Rosetta/NAVCAM, . CC BY-SA 3.0 IGO",
+      "description": "Mosaic of comet 67P/Churyumov–Gerasimenko, created using images taken on 10 September 2014 when ESA’s Rosetta spacecraft was 27.8 km from the comet.",
+      "file": "Rosetta view of comet 67P-Churyumov–Gerasimenko (eso2001c).tiff",
+      "height": 5766,
+      "license": "CC BY 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rosetta_view_of_comet_67P-Churyumov%E2%80%93Gerasimenko_(eso2001c).tiff",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Rosetta_view_of_comet_67P-Churyumov%E2%80%93Gerasimenko_%28eso2001c%29.tiff/lossy-page1-960px-Rosetta_view_of_comet_67P-Churyumov%E2%80%93Gerasimenko_%28eso2001c%29.tiff.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Rosetta_view_of_comet_67P-Churyumov%E2%80%93Gerasimenko_%28eso2001c%29.tiff?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 6284
+    },
+    {
+      "article": "File:Rosetta and Philae at comet (11206755953).jpg",
+      "credit": "European Space Agency",
+      "description": "Artist’s impression of the Rosetta orbiter deploying the Philae lander to comet 67P/Churyumov–Gerasimenko. After an extensive mapping phase by the orbiter in August–September 2014, a landing site will",
+      "file": "Rosetta and Philae at comet (11206755953).jpg",
+      "height": 1440,
+      "license": "CC BY-SA 3.0 igo",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rosetta_and_Philae_at_comet_(11206755953).jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Rosetta_and_Philae_at_comet_%2811206755953%29.jpg/960px-Rosetta_and_Philae_at_comet_%2811206755953%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Rosetta_and_Philae_at_comet_%2811206755953%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1920
+    },
+    {
+      "article": "File:Philae’s primary landing site (15222687716).png",
+      "credit": "europeanspaceagency",
+      "description": "Philae’s primary landing site will target Site J, the centre of which is indicated by the cross in this OSIRIS narrow-angle image. Site J is located on the head of Comet 67P/Churyumov–Gerasimenko and ",
+      "file": "Philae’s primary landing site (15222687716).png",
+      "height": 1122,
+      "license": "CC BY-SA 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Philae%E2%80%99s_primary_landing_site_(15222687716).png",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Philae%E2%80%99s_primary_landing_site_%2815222687716%29.png/960px-Philae%E2%80%99s_primary_landing_site_%2815222687716%29.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Philae%E2%80%99s_primary_landing_site_%2815222687716%29.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1122
+    },
+    {
+      "article": "File:Philae s first touchdown seen by Rosetta s NavCam.gif",
+      "credit": "ESA/Rosetta/NavCam – CC BY-SA IGO 3.0",
+      "description": "These animated images provide strong evidence that Rosetta’s Philae lander touched down for the first time almost precisely where intended. The animation comprises images recorded by Rosetta’s navigat",
+      "file": "Philae s first touchdown seen by Rosetta s NavCam.gif",
+      "height": 500,
+      "license": "CC BY-SA 3.0 igo",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Philae_s_first_touchdown_seen_by_Rosetta_s_NavCam.gif",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/8/87/Philae_s_first_touchdown_seen_by_Rosetta_s_NavCam.gif?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/87/Philae_s_first_touchdown_seen_by_Rosetta_s_NavCam.gif?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 500
+    }
+  ],
   "rutherford-gold-foil-nucleus-1909": [
     {
       "article": "File:Atom cartoon.png",
@@ -6712,6 +7600,80 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/De_Molen_%28windmill%29_and_the_nuclear_power_plant_cooling_tower_in_Doel%2C_Belgium_%28DSCF3859%29.jpg/960px-De_Molen_%28windmill%29_and_the_nuclear_power_plant_cooling_tower_in_Doel%2C_Belgium_%28DSCF3859%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "url": "https://upload.wikimedia.org/wikipedia/commons/5/54/De_Molen_%28windmill%29_and_the_nuclear_power_plant_cooling_tower_in_Doel%2C_Belgium_%28DSCF3859%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 4821
+    }
+  ],
+  "sputnik-1957": [
+    {
+      "article": "File:Sputnik rocket.jpg",
+      "credit": "SoM33",
+      "description": "Sputnik Rocket",
+      "file": "Sputnik rocket.jpg",
+      "height": 986,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sputnik_rocket.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Sputnik_rocket.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Sputnik_rocket.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 382
+    },
+    {
+      "article": "File:Sputnik-1 full scale model.jpg",
+      "credit": "Steve Jurvetson",
+      "description": "Released from a Russian museum, it will hang nicely from the rafters at our space museum at work. Manufactured by the Soviet Academy of Sciences — the group that held responsibility for the general sc",
+      "file": "Sputnik-1 full scale model.jpg",
+      "height": 1333,
+      "license": "CC BY 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sputnik-1_full_scale_model.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Sputnik-1_full_scale_model.jpg/960px-Sputnik-1_full_scale_model.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Sputnik-1_full_scale_model.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2000
+    },
+    {
+      "article": "File:The Earth seen from Apollo 17.jpg",
+      "credit": "NASA/Apollo 17 crew; taken by either Harrison Schmitt or Ron Evans",
+      "description": "\"The Blue Marble\" is a famous photograph of the Earth taken on December 7, 1972, by the crew of the Apollo 17 spacecraft en route to the Moon at a distance of about 29,400 kilometres (18,300 mi). It s",
+      "file": "The Earth seen from Apollo 17.jpg",
+      "height": 3002,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Earth_seen_from_Apollo_17.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/The_Earth_seen_from_Apollo_17.jpg/960px-The_Earth_seen_from_Apollo_17.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/97/The_Earth_seen_from_Apollo_17.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3000
+    },
+    {
+      "article": "File:Radio amateurs 1950 (262; JOKAVN4A1A49-1).tif",
+      "credit": "Bror Brandt",
+      "description": "Radio amateurs in Tammisaari December 1950. Harry Holmström, Ove Flinck, Harry Hänninen and Börje Werner.",
+      "file": "Radio amateurs 1950 (262; JOKAVN4A1A49-1).tif",
+      "height": 4698,
+      "license": "CC BY 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Radio_amateurs_1950_(262;_JOKAVN4A1A49-1).tif",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Radio_amateurs_1950_%28262%3B_JOKAVN4A1A49-1%29.tif/lossy-page1-960px-Radio_amateurs_1950_%28262%3B_JOKAVN4A1A49-1%29.tif.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Radio_amateurs_1950_%28262%3B_JOKAVN4A1A49-1%29.tif?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 6059
+    },
+    {
+      "article": "File:Satellite tracks over Germany 2018 (ann19035b).jpg",
+      "credit": "Eckhard Slawik",
+      "description": "Already before the recent increase in Satellite constellations, many satellites were visible in the night sky on any given night. This image is composed of 300 short 13-second exposures taken within 7",
+      "file": "Satellite tracks over Germany 2018 (ann19035b).jpg",
+      "height": 2002,
+      "license": "CC BY 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Satellite_tracks_over_Germany_2018_(ann19035b).jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Satellite_tracks_over_Germany_2018_%28ann19035b%29.jpg/960px-Satellite_tracks_over_Germany_2018_%28ann19035b%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Satellite_tracks_over_Germany_2018_%28ann19035b%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2999
+    },
+    {
+      "article": "File:STS-134 International Space Station after undocking.jpg",
+      "credit": "NASA",
+      "description": "The International Space Station is featured in this image photographed by an STS-134 crew member on the space shuttle Endeavour after the station and shuttle began their post-undocking relative separa",
+      "file": "STS-134 International Space Station after undocking.jpg",
+      "height": 2848,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:STS-134_International_Space_Station_after_undocking.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/STS-134_International_Space_Station_after_undocking.jpg/960px-STS-134_International_Space_Station_after_undocking.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c9/STS-134_International_Space_Station_after_undocking.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 4288
     }
   ],
   "steam-engine-watt-and-rainhill-trials": [
@@ -7380,6 +8342,80 @@ window.PAGE_IMAGES = {
       "width": 3839
     }
   ],
+  "voyager-missions-grand-tour": [
+    {
+      "article": "File:Quartet of Ringed Giants - Jupiter, Saturn, Uranus and Neptune - NASA-ESA JWST Webb Space Telescope (53100897700).png",
+      "credit": "Andrea Luck",
+      "description": "Credit: NASA/ESA/CSA/STScI/AndreaLuck (See license below) Download full size image: (7140 × 4017) www.flickr.com/photos/192271236@N03/53100897700/sizes/o/ Colourised images created processing data fro",
+      "file": "Quartet of Ringed Giants - Jupiter, Saturn, Uranus and Neptune - NASA-ESA JWST Webb Space Telescope (53100897700).png",
+      "height": 4017,
+      "license": "CC BY 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Quartet_of_Ringed_Giants_-_Jupiter,_Saturn,_Uranus_and_Neptune_-_NASA-ESA_JWST_Webb_Space_Telescope_(53100897700).png",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Quartet_of_Ringed_Giants_-_Jupiter%2C_Saturn%2C_Uranus_and_Neptune_-_NASA-ESA_JWST_Webb_Space_Telescope_%2853100897700%29.png/960px-Quartet_of_Ringed_Giants_-_Jupiter%2C_Saturn%2C_Uranus_and_Neptune_-_NASA-ESA_JWST_Webb_Space_Telescope_%2853100897700%29.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Quartet_of_Ringed_Giants_-_Jupiter%2C_Saturn%2C_Uranus_and_Neptune_-_NASA-ESA_JWST_Webb_Space_Telescope_%2853100897700%29.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 7140
+    },
+    {
+      "article": "File:Voyager spacecraft.jpg",
+      "credit": "NASA/JPL",
+      "description": "Artist's concept of Voyager in flight",
+      "file": "Voyager spacecraft.jpg",
+      "height": 2494,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Voyager_spacecraft.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Voyager_spacecraft.jpg/960px-Voyager_spacecraft.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/29/Voyager_spacecraft.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3017
+    },
+    {
+      "article": "File:Great Red Spot From Voyager 1.jpg",
+      "credit": "NASA",
+      "description": "The Great Red Spot as seen from Voyager 1 This dramatic view of Jupiter's Great Red Spot and its surroundings was obtained by Voyager 1 on February 25, 1979, when the spacecraft was 5.7 million miles ",
+      "file": "Great Red Spot From Voyager 1.jpg",
+      "height": 848,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Great_Red_Spot_From_Voyager_1.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Great_Red_Spot_From_Voyager_1.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Great_Red_Spot_From_Voyager_1.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 895
+    },
+    {
+      "article": "File:Saturn during Equinox.jpg",
+      "credit": "NASA / JPL / Space Science Institute",
+      "description": "This natural color view of the planet Saturn was created from images collected shortly after Cassini began its extended Equinox Mission in July 2008. (Saturn actually reached equinox on August 11, 200",
+      "file": "Saturn during Equinox.jpg",
+      "height": 2233,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Saturn_during_Equinox.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Saturn_during_Equinox.jpg/960px-Saturn_during_Equinox.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Saturn_during_Equinox.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 4613
+    },
+    {
+      "article": "File:Neptune Full.jpg",
+      "credit": "NASA",
+      "description": "This enhanced-color picture of Neptune was produced from the last whole planet images taken through the green and orange filters on the Voyager 2 narrow angle camera. The images were taken at a range ",
+      "file": "Neptune Full.jpg",
+      "height": 2200,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Neptune_Full.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Neptune_Full.jpg/960px-Neptune_Full.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/56/Neptune_Full.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2200
+    },
+    {
+      "article": "File:The Sounds of Earth Record Cover - GPN-2000-001978.jpg",
+      "credit": "NASA/JPL",
+      "description": "Voyager Golden Record This gold aluminium cover was designed to protect the Voyager 1 and 2 \"Sounds of Earth\" gold-plated records from micrometeorite bombardment, but also serves a double purpose in p",
+      "file": "The Sounds of Earth Record Cover - GPN-2000-001978.jpg",
+      "height": 2215,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Sounds_of_Earth_Record_Cover_-_GPN-2000-001978.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/The_Sounds_of_Earth_Record_Cover_-_GPN-2000-001978.jpg/960px-The_Sounds_of_Earth_Record_Cover_-_GPN-2000-001978.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/56/The_Sounds_of_Earth_Record_Cover_-_GPN-2000-001978.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2215
+    }
+  ],
   "wolves-return-to-yellowstone-1995": [
     {
       "article": "File:Hayden Valley Yellowstone River 01.jpg",
@@ -7526,6 +8562,80 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Sky_from_United_airliner_%28Orlando_-_NYC%29_May_2023.JPG/960px-Sky_from_United_airliner_%28Orlando_-_NYC%29_May_2023.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "url": "https://upload.wikimedia.org/wikipedia/commons/5/55/Sky_from_United_airliner_%28Orlando_-_NYC%29_May_2023.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 4032
+    }
+  ],
+  "yuri-gagarin-vostok-1-1961": [
+    {
+      "article": "File:Cosmonaut training at Star City.jpg",
+      "credit": "Christopher Michel",
+      "description": "Cosmonaut training at Star City",
+      "file": "Cosmonaut training at Star City.jpg",
+      "height": 1367,
+      "license": "CC BY 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cosmonaut_training_at_Star_City.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Cosmonaut_training_at_Star_City.jpg/960px-Cosmonaut_training_at_Star_City.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/32/Cosmonaut_training_at_Star_City.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2048
+    },
+    {
+      "article": "File:Vostok spacecraft replica2.jpg",
+      "credit": "R. J. Mathar",
+      "description": "Wostok model tech museum Speyer (Germany)",
+      "file": "Vostok spacecraft replica2.jpg",
+      "height": 6016,
+      "license": "CC0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vostok_spacecraft_replica2.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Vostok_spacecraft_replica2.jpg/960px-Vostok_spacecraft_replica2.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/60/Vostok_spacecraft_replica2.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 4016
+    },
+    {
+      "article": "File:Vostok 8K72K in VDNKh (1).jpg",
+      "credit": "Dmitry Ivanov.",
+      "description": "Moscow. VDNKh (the Exhibition of Achievements of the National Economy). The full-scale model of the Vostok 8K72K carrier rocket installed before Pavilion No. 32 Cosmos. A photo from the user collectio",
+      "file": "Vostok 8K72K in VDNKh (1).jpg",
+      "height": 3345,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vostok_8K72K_in_VDNKh_(1).jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Vostok_8K72K_in_VDNKh_%281%29.jpg/960px-Vostok_8K72K_in_VDNKh_%281%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/da/Vostok_8K72K_in_VDNKh_%281%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2049
+    },
+    {
+      "article": "File:Top of Atmosphere.jpg",
+      "credit": "NASA Earth Observatory",
+      "description": "View of the crescent moon through the top of the Earth's atmosphere. Photographed above 21.5°N, 113.3°E by International Space Station crew Expedition 13 over the South China Sea, just south of Macau ",
+      "file": "Top of Atmosphere.jpg",
+      "height": 2010,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Top_of_Atmosphere.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Top_of_Atmosphere.jpg/960px-Top_of_Atmosphere.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/be/Top_of_Atmosphere.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3027
+    },
+    {
+      "article": "File:Vostok 1 orbit english.png",
+      "credit": "Reubenbarton",
+      "description": "World Map from CIA World Fact Book. Reubenbarton added the orbital path info.",
+      "file": "Vostok 1 orbit english.png",
+      "height": 300,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vostok_1_orbit_english.png",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Vostok_1_orbit_english.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Vostok_1_orbit_english.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 540
+    },
+    {
+      "article": "File:Капсула в мемориале на месте приземления первого в мире космонавта Гагарина Ю. А.JPG",
+      "credit": "Insider",
+      "description": "Мемориал на месте приземления первого в мире космонавта Гагарина Ю.А.: с-з \"Ленинский путь\" (бывш.), Энгельсский район, Саратовская область",
+      "file": "Капсула в мемориале на месте приземления первого в мире космонавта Гагарина Ю. А.JPG",
+      "height": 3456,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%9A%D0%B0%D0%BF%D1%81%D1%83%D0%BB%D0%B0_%D0%B2_%D0%BC%D0%B5%D0%BC%D0%BE%D1%80%D0%B8%D0%B0%D0%BB%D0%B5_%D0%BD%D0%B0_%D0%BC%D0%B5%D1%81%D1%82%D0%B5_%D0%BF%D1%80%D0%B8%D0%B7%D0%B5%D0%BC%D0%BB%D0%B5%D0%BD%D0%B8%D1%8F_%D0%BF%D0%B5%D1%80%D0%B2%D0%BE%D0%B3%D0%BE_%D0%B2_%D0%BC%D0%B8%D1%80%D0%B5_%D0%BA%D0%BE%D1%81%D0%BC%D0%BE%D0%BD%D0%B0%D0%B2%D1%82%D0%B0_%D0%93%D0%B0%D0%B3%D0%B0%D1%80%D0%B8%D0%BD%D0%B0_%D0%AE._%D0%90.JPG",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/%D0%9A%D0%B0%D0%BF%D1%81%D1%83%D0%BB%D0%B0_%D0%B2_%D0%BC%D0%B5%D0%BC%D0%BE%D1%80%D0%B8%D0%B0%D0%BB%D0%B5_%D0%BD%D0%B0_%D0%BC%D0%B5%D1%81%D1%82%D0%B5_%D0%BF%D1%80%D0%B8%D0%B7%D0%B5%D0%BC%D0%BB%D0%B5%D0%BD%D0%B8%D1%8F_%D0%BF%D0%B5%D1%80%D0%B2%D0%BE%D0%B3%D0%BE_%D0%B2_%D0%BC%D0%B8%D1%80%D0%B5_%D0%BA%D0%BE%D1%81%D0%BC%D0%BE%D0%BD%D0%B0%D0%B2%D1%82%D0%B0_%D0%93%D0%B0%D0%B3%D0%B0%D1%80%D0%B8%D0%BD%D0%B0_%D0%AE._%D0%90.JPG/960px-%D0%9A%D0%B0%D0%BF%D1%81%D1%83%D0%BB%D0%B0_%D0%B2_%D0%BC%D0%B5%D0%BC%D0%BE%D1%80%D0%B8%D0%B0%D0%BB%D0%B5_%D0%BD%D0%B0_%D0%BC%D0%B5%D1%81%D1%82%D0%B5_%D0%BF%D1%80%D0%B8%D0%B7%D0%B5%D0%BC%D0%BB%D0%B5%D0%BD%D0%B8%D1%8F_%D0%BF%D0%B5%D1%80%D0%B2%D0%BE%D0%B3%D0%BE_%D0%B2_%D0%BC%D0%B8%D1%80%D0%B5_%D0%BA%D0%BE%D1%81%D0%BC%D0%BE%D0%BD%D0%B0%D0%B2%D1%82%D0%B0_%D0%93%D0%B0%D0%B3%D0%B0%D1%80%D0%B8%D0%BD%D0%B0_%D0%AE._%D0%90.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/2d/%D0%9A%D0%B0%D0%BF%D1%81%D1%83%D0%BB%D0%B0_%D0%B2_%D0%BC%D0%B5%D0%BC%D0%BE%D1%80%D0%B8%D0%B0%D0%BB%D0%B5_%D0%BD%D0%B0_%D0%BC%D0%B5%D1%81%D1%82%D0%B5_%D0%BF%D1%80%D0%B8%D0%B7%D0%B5%D0%BC%D0%BB%D0%B5%D0%BD%D0%B8%D1%8F_%D0%BF%D0%B5%D1%80%D0%B2%D0%BE%D0%B3%D0%BE_%D0%B2_%D0%BC%D0%B8%D1%80%D0%B5_%D0%BA%D0%BE%D1%81%D0%BC%D0%BE%D0%BD%D0%B0%D0%B2%D1%82%D0%B0_%D0%93%D0%B0%D0%B3%D0%B0%D1%80%D0%B8%D0%BD%D0%B0_%D0%AE._%D0%90.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 5184
     }
   ]
 };
