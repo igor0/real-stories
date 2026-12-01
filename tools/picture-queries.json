@@ -1,451 +1,751 @@
 {
-  "punch-cards-jacquard-and-hollerith": [
+  "goddard-rocket-cabbage-field-1926": [
     {
-      "line": "Long ago, weaving a pattern into cloth was slow work.",
+      "line": "A boy named Robert Goddard dreamed of flying to Mars.",
       "queries": [
-        "handloom weaving",
-        "traditional loom weaving",
-        "weaver at loom"
+        "Mars planet",
+        "Mars Hubble",
+        "cherry tree blossom"
       ]
     },
     {
-      "line": "Joseph Jacquard made cards with holes, to tell a loom what to weave.",
+      "line": "He grew up and built rockets that burned liquid fuel.",
       "queries": [
-        "Jacquard loom punched cards",
-        "Jacquard loom",
-        "Jacquard punch cards"
+        "Goddard rocket diagram",
+        "Goddard liquid fuel rocket",
+        "Goddard 1926 rocket replica"
       ]
     },
     {
-      "line": "Holes in different places made different patterns!",
+      "line": "In 1926, on a snowy farm, he lit his rocket.",
       "queries": [
-        "Jacquard woven pattern",
-        "brocade fabric pattern",
-        "woven silk pattern"
+        "Goddard rocket 1926 launch",
+        "Goddard 1926 rocket frame",
+        "Goddard rocket Auburn"
       ]
     },
     {
-      "line": "Later, people counted everyone in America using cards with holes.",
+      "line": "It flew for just two seconds, and landed in a cabbage field!",
       "queries": [
-        "Hollerith punched card",
-        "Hollerith census machine",
-        "Hollerith tabulator"
+        "cabbage field",
+        "cabbages",
+        "snowy farm field"
       ]
     },
     {
-      "line": "A machine read the holes and counted, very fast.",
+      "line": "People laughed at his ideas.",
       "queries": [
-        "Hollerith tabulating machine",
-        "Hollerith 1890 census tabulator",
-        "tabulating machine"
+        "Goddard rocket Roswell",
+        "Goddard rockets New Mexico",
+        "Goddard Roswell 1930s"
       ]
     },
     {
-      "line": "Early computers used cards with holes too!",
+      "line": "But rockets like his later took people to the Moon!",
       "queries": [
-        "IBM punch card",
-        "punched card computer",
-        "punch card stack"
+        "Saturn V launch",
+        "Apollo 11 launch",
+        "Saturn V"
       ]
     }
   ],
-  "shannon-binary-logic-1s-and-0s": [
+  "sputnik-1957": [
     {
-      "line": "We count with ten numbers, 0 to 9, maybe because we have ten fingers.",
+      "line": "In 1957, a rocket blasted off with a shiny ball on top.",
       "queries": [
-        "counting fingers hands",
-        "number blocks 0-9",
-        "digits 0 to 9"
+        "Sputnik rocket R-7",
+        "R-7 rocket",
+        "Sputnik launch"
       ]
     },
     {
-      "line": "But you can count with just two: 0 and 1!",
-      "queries": [
-        "binary code",
-        "binary numbers",
-        "binary counting"
-      ]
-    },
-    {
-      "line": "A switch is either off or on. That’s like 0 and 1.",
-      "queries": [
-        "light switch",
-        "toggle switch",
-        "electric switch"
-      ]
-    },
-    {
-      "line": "Claude Shannon showed that switches can do math and logic.",
-      "queries": [
-        "relay switch",
-        "electromechanical relay",
-        "relays telephone exchange"
-      ]
-    },
-    {
-      "line": "Computers are made of billions of tiny switches.",
-      "queries": [
-        "computer chip close up",
-        "microchip",
-        "integrated circuit macro"
-      ]
-    },
-    {
-      "line": "Pictures, songs, and words are all stored as 0s and 1s!",
-      "queries": [
-        "pixel art",
-        "pixels close up screen",
-        "binary data"
-      ]
-    }
-  ],
-  "turing-and-enigma-code": [
-    {
-      "line": "In a war long ago, armies sent secret messages by radio.",
-      "queries": [
-        "military radio World War II",
-        "radio operator 1940",
-        "Morse code radio"
-      ]
-    },
-    {
-      "line": "A machine called Enigma scrambled the messages into code.",
-      "queries": [
-        "Enigma machine",
-        "Enigma machine rotors",
-        "Enigma cipher machine"
-      ]
-    },
-    {
-      "line": "Polish mathematicians figured out how it worked.",
-      "queries": [
-        "Polish Cipher Bureau",
-        "Enigma double Polish",
-        "Rejewski Rozycki Zygalski memorial"
-      ]
-    },
-    {
-      "line": "In Britain, codebreakers worked in a secret country house.",
-      "queries": [
-        "Bletchley Park mansion",
-        "Bletchley Park",
-        "Bletchley Park huts"
-      ]
-    },
-    {
-      "line": "Alan Turing helped build a big machine to find the secret settings.",
-      "queries": [
-        "Bombe Bletchley Park",
-        "Turing Bombe rebuild",
-        "Bombe machine"
-      ]
-    },
-    {
-      "line": "Turing’s ideas helped lead to computers.",
-      "queries": [
-        "Alan Turing statue Bletchley",
-        "Turing slate statue",
-        "early computer"
-      ]
-    }
-  ],
-  "vacuum-tubes-to-silicon-chip": [
-    {
-      "line": "The first computers were so big they filled a whole room!",
-      "queries": [
-        "ENIAC",
-        "ENIAC computer room",
-        "ENIAC 1946"
-      ]
-    },
-    {
-      "line": "They used thousands of glowing glass tubes.",
-      "queries": [
-        "vacuum tube",
-        "vacuum tubes glowing",
-        "electron tube"
-      ]
-    },
-    {
-      "line": "Once, a moth got stuck inside a computer. It was a real bug!",
-      "queries": [
-        "first computer bug moth 1947",
-        "Harvard Mark II bug",
-        "moth logbook bug"
-      ]
-    },
-    {
-      "line": "Then scientists invented the tiny transistor.",
-      "queries": [
-        "first transistor replica",
-        "transistor 1947",
-        "transistors"
-      ]
-    },
-    {
-      "line": "Later, they put many transistors together on one little chip.",
-      "queries": [
-        "first integrated circuit Kilby",
-        "integrated circuit",
-        "microchip"
-      ]
-    },
-    {
-      "line": "Today, a tiny chip has billions of switches!",
-      "queries": [
-        "computer chip wafer",
-        "silicon wafer",
-        "microprocessor die"
-      ]
-    }
-  ],
-  "packet-switching-lo-message-1969": [
-    {
-      "line": "Long ago, computers couldn’t talk to each other.",
-      "queries": [
-        "1960s computer room",
-        "mainframe computer 1960s",
-        "IBM System 360"
-      ]
-    },
-    {
-      "line": "Engineers had an idea: cut messages into little pieces, called packets.",
-      "queries": [
-        "packet switching diagram",
-        "envelopes letters mail",
-        "network diagram"
-      ]
-    },
-    {
-      "line": "Each piece can travel along a different path.",
-      "queries": [
-        "ARPANET map 1969",
-        "ARPANET logical map",
-        "network map"
-      ]
-    },
-    {
-      "line": "In 1969, one computer tried to send the word LOGIN to another.",
-      "queries": [
-        "Interface Message Processor",
-        "IMP ARPANET",
-        "Kleinrock IMP UCLA"
-      ]
-    },
-    {
-      "line": "It sent \"L\" and \"O\", and then the computer crashed!",
-      "queries": [
-        "Boelter Hall UCLA 3420",
-        "ARPANET first message logbook",
-        "UCLA Boelter Hall"
-      ]
-    },
-    {
-      "line": "That was the start of the internet!",
-      "queries": [
-        "internet map",
-        "Internet map 1024",
-        "world internet connections"
-      ]
-    }
-  ],
-  "a-computer-in-every-home": [
-    {
-      "line": "Long ago, computers were huge machines that only experts used.",
-      "queries": [
-        "mainframe computer room 1970s",
-        "IBM mainframe",
-        "computer operator 1970s"
-      ]
-    },
-    {
-      "line": "Then the main part of a computer was squeezed onto one tiny chip.",
-      "queries": [
-        "Intel 4004",
-        "microprocessor chip",
-        "Intel 8080"
-      ]
-    },
-    {
-      "line": "People built little computers at home, with switches and blinking lights.",
-      "queries": [
-        "Altair 8800",
-        "Altair 8800 computer",
-        "MITS Altair"
-      ]
-    },
-    {
-      "line": "Soon, families could buy a computer with a keyboard and a screen.",
-      "queries": [
-        "Apple II",
-        "Commodore 64",
-        "TRS-80"
-      ]
-    },
-    {
-      "line": "A mouse let people point and click!",
-      "queries": [
-        "first computer mouse Engelbart",
-        "computer mouse",
-        "Macintosh 128K"
-      ]
-    },
-    {
-      "line": "Today, almost every home has a computer.",
-      "queries": [
-        "laptop computer",
-        "smartphone",
-        "home computer desk"
-      ]
-    }
-  ],
-  "gps-and-einsteins-clocks": [
-    {
-      "line": "In 1957, the first satellite beeped as it flew around the Earth.",
+      "line": "The ball was called Sputnik. It had four long antennas.",
       "queries": [
         "Sputnik 1",
-        "Sputnik replica",
-        "Sputnik 1 satellite"
+        "Sputnik 1 replica",
+        "Sputnik model"
       ]
     },
     {
-      "line": "Scientists listened to the beeps to work out where it was.",
+      "line": "It flew around and around the Earth!",
       "queries": [
-        "radio antenna dish",
-        "satellite tracking antenna",
+        "Earth from space",
+        "Sputnik orbit Earth illustration",
+        "Earth orbit"
+      ]
+    },
+    {
+      "line": "It went \"beep, beep, beep\" on the radio.",
+      "queries": [
+        "amateur radio 1950s",
+        "shortwave radio receiver",
         "radio receiver 1950s"
       ]
     },
     {
-      "line": "Then they turned the idea around: satellites could tell you where YOU are!",
+      "line": "People looked up at night to see it go by.",
       "queries": [
-        "GPS satellite",
-        "GPS Block IIF",
-        "Navstar GPS satellite"
+        "night sky stars",
+        "satellite trail night sky",
+        "starry sky"
       ]
     },
     {
-      "line": "Today, about thirty GPS satellites circle the Earth.",
+      "line": "Today, thousands of satellites circle the Earth.",
       "queries": [
-        "GPS constellation",
-        "GPS satellite constellation animation",
-        "satellites orbit Earth"
-      ]
-    },
-    {
-      "line": "Each one has a super-accurate clock.",
-      "queries": [
-        "atomic clock",
-        "cesium atomic clock",
-        "atomic clock NIST"
-      ]
-    },
-    {
-      "line": "A phone listens to several satellites, and knows where it is!",
-      "queries": [
-        "smartphone map navigation",
-        "GPS navigation device",
-        "GPS receiver"
+        "International Space Station",
+        "satellite over Earth",
+        "communications satellite"
       ]
     }
   ],
-  "undersea-fiber-optic-cables": [
+  "first-animals-in-orbit-laika-and-enos": [
     {
-      "line": "Most of the internet travels under the sea!",
+      "line": "Before people went to space, animals went first.",
       "queries": [
-        "submarine cable map",
-        "undersea cable map world",
-        "submarine communications cable"
+        "rocket launch 1950s",
+        "V-2 rocket launch",
+        "early rocket launch"
       ]
     },
     {
-      "line": "It goes through cables lying on the ocean floor.",
+      "line": "The first were tiny fruit flies!",
       "queries": [
-        "submarine cable seabed",
-        "undersea cable ocean floor",
-        "cable on seabed"
+        "fruit fly Drosophila",
+        "Drosophila melanogaster",
+        "fruit fly"
       ]
     },
     {
-      "line": "Inside are glass threads, thin as a hair, that carry flashes of light.",
+      "line": "A dog named Laika was the first animal to go around the Earth.",
       "queries": [
-        "optical fiber light",
-        "fiber optic strands",
-        "fibre optic glow"
+        "Laika stamp",
+        "Laika monument Moscow",
+        "Laika dog stamp"
       ]
     },
     {
-      "line": "Special ships lay the cables across the ocean.",
+      "line": "Two dogs, Belka and Strelka, flew around the Earth and came home safely.",
       "queries": [
-        "cable ship",
-        "cable laying ship",
-        "cable layer vessel"
+        "Belka and Strelka",
+        "Belka Strelka museum",
+        "Belka and Strelka stamp"
       ]
     },
     {
-      "line": "If a cable breaks, a ship pulls it up and fixes it.",
+      "line": "A chimpanzee named Ham flew into space too, and pulled levers on command.",
       "queries": [
-        "cable repair ship",
-        "submarine cable repair",
-        "cable ship crew"
+        "Ham chimpanzee",
+        "Ham space chimp",
+        "chimpanzee"
       ]
     },
     {
-      "line": "Messages cross the ocean in less than a blink!",
+      "line": "Animals showed that it was safe for people to go to space.",
       "queries": [
-        "submarine cable landing",
-        "world map internet cables",
-        "network cables light"
+        "Vostok capsule",
+        "Mercury capsule",
+        "Earth from orbit"
       ]
     }
   ],
-  "how-ai-learns-pretraining-posttraining": [
+  "yuri-gagarin-vostok-1-1961": [
     {
-      "line": "Computers used to follow rules that people wrote, step by step.",
+      "line": "A pilot named Yuri Gagarin trained very hard to go to space.",
       "queries": [
-        "computer code screen",
-        "source code",
-        "programming code"
+        "Star City cosmonaut training",
+        "cosmonaut training centrifuge",
+        "Vostok training capsule"
       ]
     },
     {
-      "line": "But some things are too hard to write rules for, like spotting a dog in a photo.",
+      "line": "In 1961, he climbed into a little round spaceship on top of a rocket.",
       "queries": [
-        "dog photo",
-        "dog portrait",
-        "puppy"
+        "Vostok capsule",
+        "Vostok 1 replica",
+        "Vostok spacecraft"
       ]
     },
     {
-      "line": "So scientists let computers learn from lots and lots of examples.",
+      "line": "\"Let’s go!\" he called, as the rocket lifted off.",
       "queries": [
-        "library books shelves",
-        "neural network diagram",
-        "artificial neural network"
+        "Vostok rocket launch",
+        "Vostok rocket",
+        "Baikonur launch pad Gagarin's Start"
       ]
     },
     {
-      "line": "A computer learned the game of Go by playing millions of games.",
+      "line": "He was the first person ever to go to space!",
       "queries": [
-        "Go board game",
-        "Go game stones",
-        "Go board"
+        "Earth from space blue",
+        "Earth horizon from orbit",
+        "Earth limb atmosphere"
       ]
     },
     {
-      "line": "In 2016, it beat one of the best players in the world.",
+      "line": "He flew all the way around the Earth.",
       "queries": [
-        "Go board game stones close",
-        "Go game Korea",
-        "Go match"
+        "Vostok 1 orbit map",
+        "Earth from orbit night",
+        "Earth from space"
       ]
     },
     {
-      "line": "Today, computers can learn to talk, draw, and help people.",
+      "line": "He landed by parachute in a field.",
       "queries": [
-        "robot toy",
-        "computer laptop",
-        "data center"
+        "Gagarin landing site monument",
+        "parachute landing field",
+        "Vostok 1 descent capsule museum"
+      ]
+    }
+  ],
+  "katherine-johnson-and-john-glenn-1962": [
+    {
+      "line": "Katherine Johnson loved numbers, and counted everything.",
+      "queries": [
+        "numbers chalkboard math",
+        "mathematics chalkboard",
+        "math equations blackboard"
+      ]
+    },
+    {
+      "line": "She did math for flights into space, by hand.",
+      "queries": [
+        "NASA Langley 1950s",
+        "human computers NACA",
+        "slide rule"
+      ]
+    },
+    {
+      "line": "Getting a spaceship around the Earth takes very careful math.",
+      "queries": [
+        "orbit diagram",
+        "Friendship 7 orbit",
+        "Mercury orbit map"
+      ]
+    },
+    {
+      "line": "An astronaut said: \"Have her check the computer’s numbers.\"",
+      "queries": [
+        "IBM 7090",
+        "IBM 7090 computer",
+        "IBM computer 1960s"
+      ]
+    },
+    {
+      "line": "She checked them, and they were right!",
+      "queries": [
+        "Friendship 7 launch",
+        "Mercury-Atlas 6 launch",
+        "Atlas rocket launch 1962"
+      ]
+    },
+    {
+      "line": "The spaceship went around the Earth three times, and came home safely.",
+      "queries": [
+        "Friendship 7 capsule",
+        "Friendship 7 Smithsonian",
+        "Mercury capsule recovery"
+      ]
+    }
+  ],
+  "first-spacewalk-alexei-leonov-1965": [
+    {
+      "line": "Alexei Leonov wanted to do something no one had ever done.",
+      "queries": [
+        "Voskhod 2",
+        "Voskhod 2 spacecraft model",
+        "Voskhod 2 stamp"
+      ]
+    },
+    {
+      "line": "In 1965, he floated out of his spaceship, into space!",
+      "queries": [
+        "first spacewalk Leonov",
+        "Leonov spacewalk painting",
+        "Leonov spacewalk stamp"
+      ]
+    },
+    {
+      "line": "He was the first person ever to take a spacewalk.",
+      "queries": [
+        "spacewalk Earth",
+        "astronaut spacewalk",
+        "EVA Earth background"
+      ]
+    },
+    {
+      "line": "But his spacesuit puffed up like a balloon, and he couldn’t get back in!",
+      "queries": [
+        "Leonov Berkut spacesuit",
+        "Berkut spacesuit",
+        "Soviet spacesuit museum"
+      ]
+    },
+    {
+      "line": "He let some air out of his suit, and squeezed back inside.",
+      "queries": [
+        "Voskhod airlock",
+        "Voskhod 2 airlock",
+        "spacecraft hatch"
+      ]
+    },
+    {
+      "line": "Today, astronauts take spacewalks to fix the space station.",
+      "queries": [
+        "ISS spacewalk",
+        "spacewalk International Space Station",
+        "astronaut EVA ISS"
+      ]
+    }
+  ],
+  "apollo-8-and-earthrise-1968": [
+    {
+      "line": "In 1968, three astronauts flew to the Moon for the first time.",
+      "queries": [
+        "Apollo 8 launch",
+        "Saturn V Apollo 8",
+        "Apollo 8 liftoff"
+      ]
+    },
+    {
+      "line": "They were the first people to see the whole Earth, round like a ball.",
+      "queries": [
+        "Apollo 8 Earth photo",
+        "Earth from Apollo 8",
+        "whole Earth Apollo"
+      ]
+    },
+    {
+      "line": "They flew around and around the Moon.",
+      "queries": [
+        "Moon surface Apollo 8",
+        "lunar surface craters Apollo 8",
+        "Moon from Apollo 8"
+      ]
+    },
+    {
+      "line": "Then they saw the Earth rising over the Moon!",
+      "queries": [
+        "Earthrise",
+        "Earthrise Apollo 8",
+        "Earthrise color"
+      ]
+    },
+    {
+      "line": "One of them took a picture. It’s one of the most famous pictures ever.",
+      "queries": [
+        "Earthrise Apollo 8 1968",
+        "Apollo 8 Earthrise photo",
+        "Earth over Moon horizon"
+      ]
+    },
+    {
+      "line": "It showed how small and beautiful our Earth is.",
+      "queries": [
+        "Blue Marble",
+        "The Blue Marble Earth",
+        "Earth from space"
+      ]
+    }
+  ],
+  "apollo-11-first-moon-landing-1969": [
+    {
+      "line": "In 1969, a giant rocket blasted off for the Moon.",
+      "queries": [
+        "Apollo 11 launch",
+        "Saturn V Apollo 11 liftoff",
+        "Apollo 11 Saturn V"
+      ]
+    },
+    {
+      "line": "Two astronauts flew down to the Moon in a little lander called Eagle.",
+      "queries": [
+        "Apollo 11 lunar module Eagle",
+        "Eagle lunar module orbit",
+        "Apollo 11 LM"
+      ]
+    },
+    {
+      "line": "There were big rocks, so they had to find a flat place to land.",
+      "queries": [
+        "Apollo 11 landing site",
+        "Sea of Tranquility",
+        "lunar surface boulders"
+      ]
+    },
+    {
+      "line": "\"The Eagle has landed!\"",
+      "queries": [
+        "Eagle lunar module on Moon",
+        "Apollo 11 lunar module surface",
+        "Apollo 11 LM Moon"
+      ]
+    },
+    {
+      "line": "Then they took the first steps on the Moon!",
+      "queries": [
+        "Apollo 11 bootprint",
+        "Buzz Aldrin bootprint",
+        "Apollo 11 footprint"
+      ]
+    },
+    {
+      "line": "Their footprints are still there today.",
+      "queries": [
+        "Apollo 11 astronaut on Moon",
+        "Aldrin Apollo 11 flag",
+        "Apollo 11 flag Moon"
+      ]
+    }
+  ],
+  "apollo-13-1970": [
+    {
+      "line": "Three astronauts were flying to the Moon in Apollo 13.",
+      "queries": [
+        "Apollo 13 launch",
+        "Apollo 13 liftoff",
+        "Apollo 13 Saturn V"
+      ]
+    },
+    {
+      "line": "Bang! An oxygen tank broke. \"Houston, we’ve had a problem.\"",
+      "queries": [
+        "Apollo 13 service module damage",
+        "Apollo 13 damaged service module",
+        "Apollo 13 service module"
+      ]
+    },
+    {
+      "line": "They moved into the small Moon lander, and turned almost everything off.",
+      "queries": [
+        "Apollo 13 lunar module Aquarius",
+        "Aquarius lunar module",
+        "Apollo lunar module"
+      ]
+    },
+    {
+      "line": "The air was going bad, and the air filters didn’t fit!",
+      "queries": [
+        "Apollo 13 Mission Control",
+        "Mission Control Houston Apollo 13",
+        "Apollo 13 lithium hydroxide"
+      ]
+    },
+    {
+      "line": "Engineers made a fix with a bag, cardboard, and tape.",
+      "queries": [
+        "Apollo 13 mailbox",
+        "Apollo 13 CO2 scrubber adapter",
+        "Apollo 13 improvised scrubber"
+      ]
+    },
+    {
+      "line": "It worked, and they splashed down safely!",
+      "queries": [
+        "Apollo 13 splashdown",
+        "Apollo 13 recovery",
+        "Apollo 13 capsule ocean"
+      ]
+    }
+  ],
+  "voyager-missions-grand-tour": [
+    {
+      "line": "Once in a long, long time, the giant planets line up.",
+      "queries": [
+        "outer planets",
+        "solar system planets",
+        "Jupiter Saturn Uranus Neptune"
+      ]
+    },
+    {
+      "line": "In 1977, two spacecraft called Voyager set off to visit them.",
+      "queries": [
+        "Voyager spacecraft",
+        "Voyager probe illustration",
+        "Voyager 2 launch"
+      ]
+    },
+    {
+      "line": "They saw Jupiter’s giant storm, and volcanoes on its moon!",
+      "queries": [
+        "Jupiter Great Red Spot Voyager",
+        "Io volcano Voyager",
+        "Jupiter Voyager 1"
+      ]
+    },
+    {
+      "line": "They flew past Saturn and its rings.",
+      "queries": [
+        "Saturn Voyager",
+        "Saturn rings Voyager 2",
+        "Saturn"
+      ]
+    },
+    {
+      "line": "Voyager 2 visited blue Uranus and Neptune too.",
+      "queries": [
+        "Neptune Voyager 2",
+        "Uranus Voyager 2",
+        "Neptune"
+      ]
+    },
+    {
+      "line": "They carry a golden record with sounds and music from Earth.",
+      "queries": [
+        "Voyager Golden Record",
+        "Golden Record cover",
+        "Voyager golden record"
+      ]
+    }
+  ],
+  "hubble-space-telescope-repair-1993": [
+    {
+      "line": "Stars look blurry through the air, so people put a telescope in space.",
+      "queries": [
+        "Hubble Space Telescope",
+        "Hubble in orbit",
+        "Hubble Space Telescope Earth"
+      ]
+    },
+    {
+      "line": "But Hubble’s first pictures were blurry!",
+      "queries": [
+        "Hubble before after correction",
+        "Hubble spherical aberration",
+        "M100 Hubble before and after"
+      ]
+    },
+    {
+      "line": "Its big mirror was the wrong shape, by a tiny bit.",
+      "queries": [
+        "Hubble primary mirror",
+        "Hubble mirror polishing",
+        "Hubble mirror"
+      ]
+    },
+    {
+      "line": "Astronauts flew up to give it \"glasses.\"",
+      "queries": [
+        "STS-61",
+        "STS-61 Hubble servicing",
+        "Hubble servicing mission 1993"
+      ]
+    },
+    {
+      "line": "They fixed it on long spacewalks.",
+      "queries": [
+        "STS-61 spacewalk",
+        "Hubble repair spacewalk",
+        "astronaut Hubble repair"
+      ]
+    },
+    {
+      "line": "Now Hubble takes amazing pictures of space!",
+      "queries": [
+        "Pillars of Creation",
+        "Hubble Deep Field",
+        "Hubble galaxy image"
+      ]
+    }
+  ],
+  "mars-rovers-and-ingenuity-helicopter": [
+    {
+      "line": "Mars is a cold, red, dusty planet.",
+      "queries": [
+        "Mars planet",
+        "Mars true color",
+        "Mars globe"
+      ]
+    },
+    {
+      "line": "People sent robots with wheels, called rovers, to explore it.",
+      "queries": [
+        "Mars Exploration Rover",
+        "Opportunity rover illustration",
+        "Spirit rover"
+      ]
+    },
+    {
+      "line": "One rover, Opportunity, was meant to last 90 days. It kept going for 14 years!",
+      "queries": [
+        "Opportunity rover tracks Mars",
+        "Opportunity Mars panorama",
+        "Mars rover tracks"
+      ]
+    },
+    {
+      "line": "It found rocks that showed Mars once had water.",
+      "queries": [
+        "Mars blueberries hematite",
+        "Opportunity blueberries",
+        "Mars rocks Opportunity"
+      ]
+    },
+    {
+      "line": "A newer rover brought a tiny helicopter called Ingenuity.",
+      "queries": [
+        "Perseverance rover selfie",
+        "Perseverance rover Ingenuity",
+        "Ingenuity helicopter"
+      ]
+    },
+    {
+      "line": "Ingenuity was the first helicopter to fly on another planet!",
+      "queries": [
+        "Ingenuity helicopter Mars",
+        "Ingenuity first flight",
+        "Ingenuity Mars helicopter"
+      ]
+    }
+  ],
+  "rosetta-and-philae-comet-landing-2014": [
+    {
+      "line": "Comets are big balls of ice and dust flying through space.",
+      "queries": [
+        "comet tail",
+        "Comet Hale-Bopp",
+        "comet night sky"
+      ]
+    },
+    {
+      "line": "A spacecraft called Rosetta flew for ten years to reach one.",
+      "queries": [
+        "Rosetta spacecraft",
+        "Rosetta spacecraft illustration",
+        "Rosetta ESA"
+      ]
+    },
+    {
+      "line": "The comet was shaped like a giant rubber duck!",
+      "queries": [
+        "Comet 67P",
+        "67P Churyumov-Gerasimenko",
+        "Comet 67P Rosetta image"
+      ]
+    },
+    {
+      "line": "Rosetta dropped a little lander called Philae onto the comet.",
+      "queries": [
+        "Philae lander",
+        "Philae lander model",
+        "Philae on comet illustration"
+      ]
+    },
+    {
+      "line": "Philae bounced, and landed in the shadow of a cliff.",
+      "queries": [
+        "Philae landing site",
+        "Philae found",
+        "Comet 67P surface"
+      ]
+    },
+    {
+      "line": "It sent back pictures from the surface of a comet!",
+      "queries": [
+        "Philae first image comet surface",
+        "Comet 67P surface Philae",
+        "comet surface"
+      ]
+    }
+  ],
+  "rockets-that-land-booster-recovery": [
+    {
+      "line": "Rockets used to be thrown away after just one flight.",
+      "queries": [
+        "rocket launch",
+        "Space Shuttle solid rocket booster ocean",
+        "rocket booster separation"
+      ]
+    },
+    {
+      "line": "Engineers wondered: could a rocket land and fly again?",
+      "queries": [
+        "Falcon 9 launch",
+        "Falcon 9 rocket",
+        "rocket on launch pad"
+      ]
+    },
+    {
+      "line": "Landing a rocket is like balancing a giant broomstick!",
+      "queries": [
+        "Falcon 9 booster grid fins",
+        "grid fins",
+        "Falcon 9 landing legs"
+      ]
+    },
+    {
+      "line": "The first tries ended in crashes.",
+      "queries": [
+        "Falcon 9 landing attempt",
+        "rocket landing test",
+        "Grasshopper rocket"
+      ]
+    },
+    {
+      "line": "In 2015, a rocket came down and landed standing up!",
+      "queries": [
+        "Falcon 9 landing",
+        "Falcon 9 first stage landing",
+        "Falcon 9 landing zone 1"
+      ]
+    },
+    {
+      "line": "Now rockets land and fly again and again.",
+      "queries": [
+        "Falcon 9 droneship landing",
+        "Falcon 9 booster drone ship",
+        "Falcon Heavy side boosters landing"
+      ]
+    }
+  ],
+  "james-webb-space-telescope-unfolding": [
+    {
+      "line": "Scientists wanted a giant telescope to see the very first stars.",
+      "queries": [
+        "James Webb Space Telescope",
+        "JWST illustration",
+        "James Webb Space Telescope model"
+      ]
+    },
+    {
+      "line": "Its gold mirror was too big to fit in a rocket!",
+      "queries": [
+        "James Webb mirror",
+        "JWST primary mirror gold",
+        "JWST mirror segments"
+      ]
+    },
+    {
+      "line": "So it was folded up, like paper.",
+      "queries": [
+        "JWST folded",
+        "James Webb Space Telescope folded",
+        "JWST stowed"
+      ]
+    },
+    {
+      "line": "In space, it unfolded itself, one piece at a time.",
+      "queries": [
+        "JWST deployment",
+        "James Webb sunshield deployment",
+        "JWST sunshield"
+      ]
+    },
+    {
+      "line": "Everything worked!",
+      "queries": [
+        "JWST in space",
+        "James Webb Space Telescope illustration space",
+        "JWST artist"
+      ]
+    },
+    {
+      "line": "Now it takes amazing pictures of faraway space.",
+      "queries": [
+        "Cosmic Cliffs Carina JWST",
+        "JWST Carina Nebula",
+        "Webb first deep field"
       ]
     }
   ]
