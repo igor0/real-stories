@@ -30,6 +30,21 @@
   var chapterByName = {};
   chapterList.forEach(function (c) { chapterBySlug[c.slug] = c; chapterByName[c.name] = c; });
 
+  var shelfList = shelves
+    .map(function (shelf) {
+      return {
+        name: shelf.name,
+        slug: slugify(shelf.name),
+        chapters: shelf.chapters.map(function (name) { return chapterByName[name]; }).filter(Boolean),
+      };
+    })
+    .filter(function (sh) { return sh.chapters.length > 0; });
+  var shelfBySlug = {};
+  shelfList.forEach(function (sh) {
+    shelfBySlug[sh.slug] = sh;
+    sh.chapters.forEach(function (c) { c.shelf = sh; });
+  });
+
   function esc(value) {
     return String(value == null ? '' : value)
       .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
@@ -38,6 +53,7 @@
 
   function storyLink(s) { return '#/story/' + encodeURIComponent(s.id); }
   function chapterLink(c) { return '#/chapter/' + c.slug; }
+  function shelfLink(sh) { return '#/shelf/' + sh.slug; }
 
   function show(html, title, wide) {
     app.className = 'page' + (wide ? ' wide' : '');
@@ -69,6 +85,30 @@
     '</a>';
   }
 
+  // A shelf tile shows four of its chapters' pictures in a grid.
+  function shelfTile(sh) {
+    var pics = sh.chapters.slice(0, 4).map(chapterCover);
+    // Shelves with fewer than four chapters borrow pictures from their stories.
+    var used = pics.map(function (p) { return p && p.url; });
+    sh.chapters.forEach(function (c) {
+      c.stories.forEach(function (st) {
+        var p = coverPicture(st);
+        if (pics.length < 4 && p && used.indexOf(p.url) < 0) { pics.push(p); used.push(p.url); }
+      });
+    });
+    var n = 0;
+    sh.chapters.forEach(function (c) { n += c.stories.length; });
+    return '<a class="tile tile-shelf" href="' + shelfLink(sh) + '">' +
+      '<span class="tile-picture tile-mosaic">' +
+        pics.map(function (p) {
+          return '<span>' + (p ? '<img src="' + esc(p.thumbUrl || p.url) + '" alt="" loading="lazy" />' : '') + '</span>';
+        }).join('') +
+      '</span>' +
+      '<span class="tile-text"><span class="tile-title">' + esc(sh.name) + '</span>' +
+      '<span class="tile-note">' + sh.chapters.length + ' chapters · ' + n + ' stories</span></span>' +
+    '</a>';
+  }
+
   // ---------- Contents ----------
   function renderContents() {
     show(
@@ -76,25 +116,31 @@
         '<h1>Real Stories</h1>' +
         '<p class="lede">' + stories.length + ' true stories from history and science.</p>' +
       '</header>' +
-      shelves.map(function (shelf) {
-        var cs = shelf.chapters.map(function (name) { return chapterByName[name]; }).filter(Boolean);
-        if (!cs.length) return '';
-        return '<section class="shelf"><h2 class="shelf-title">' + esc(shelf.name) + '</h2>' +
-          '<div class="tiles">' +
-            cs.map(function (c) {
-              var n = c.stories.length;
-              return tile(chapterLink(c), chapterCover(c), c.name, n + (n === 1 ? ' story' : ' stories'));
-            }).join('') +
-          '</div></section>';
-      }).join(''),
+      '<div class="tiles tiles-shelves">' + shelfList.map(shelfTile).join('') + '</div>',
       '', true
+    );
+  }
+
+  // ---------- Shelf ----------
+  function renderShelf(sh) {
+    show(
+      '<nav class="topbar"><a href="#/">← All shelves</a></nav>' +
+      '<header class="chapter-title"><h1>' + esc(sh.name) + '</h1></header>' +
+      '<div class="tiles">' +
+        sh.chapters.map(function (c) {
+          var n = c.stories.length;
+          return tile(chapterLink(c), chapterCover(c), c.name, n + (n === 1 ? ' story' : ' stories'));
+        }).join('') +
+      '</div>',
+      sh.name, true
     );
   }
 
   // ---------- Chapter ----------
   function renderChapter(c) {
+    var back = c.shelf ? '<a href="' + shelfLink(c.shelf) + '">← ' + esc(c.shelf.name) + '</a>' : '<a href="#/">← Contents</a>';
     show(
-      '<nav class="topbar"><a href="#/">← Contents</a></nav>' +
+      '<nav class="topbar">' + back + '</nav>' +
       '<header class="chapter-title">' +
         '<h1>' + esc(c.name) + '</h1>' +
       '</header>' +
@@ -258,6 +304,8 @@
     var m;
     if ((m = hash.match(/^#\/story\/(.+)$/)) && byId[decodeURIComponent(m[1])]) {
       renderStory(byId[decodeURIComponent(m[1])]);
+    } else if ((m = hash.match(/^#\/shelf\/(.+)$/)) && shelfBySlug[m[1]]) {
+      renderShelf(shelfBySlug[m[1]]);
     } else if ((m = hash.match(/^#\/chapter\/(.+)$/)) && chapterBySlug[m[1]]) {
       renderChapter(chapterBySlug[m[1]]);
     } else {

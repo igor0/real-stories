@@ -10,15 +10,16 @@ window.COVERS = {
     'Inventions': ['wright-brothers-first-powered-flights-1903', 5],
     'Computers': ['vacuum-tubes-to-silicon-chip', 2],
     'Space Travel': ['apollo-8-and-earthrise-1968', 5],
-    'Everyday Things': ['the-postage-stamp-rowland-hill-1840', 4],
     'Explorers': ['race-to-the-south-pole-amundsen-scott', 3],
     'Disasters and Rescues': ['shackleton-endurance-expedition-1914', 1],
+    'Lost and Found': ['tutankhamuns-tomb-1922', 6],
     'Ancient World': ['building-great-pyramid-merer-logbook', 1],
     'Middle Ages': ['mansa-musa-pilgrimage-to-mecca-1324', 2],
-    'Wars': ['evacuation-of-dunkirk-1940', 3],
-    'Freedom and Fairness': ['american-independence-and-statue-of-liberty', 6],
-    'Archaeology': ['tutankhamuns-tomb-1922', 6],
-    'Arts and Sport': ['olympic-games-ancient-and-modern', 2]
+    'Renaissance and Discovery': ['fall-of-constantinople-1453', 4],
+    'Age of Revolutions': ['american-independence-and-statue-of-liberty', 6],
+    'The Modern World': ['fall-of-the-berlin-wall-1989', 5],
+    'Everyday Things': ['chocolate-cacao-to-chocolate-bar', 1],
+    'Art, Music, and Words': ['michelangelo-and-sistine-ceiling', 5]
   },
   stories: {
     // Medicine
@@ -49,16 +50,11 @@ window.COVERS = {
     'galileo-falling-objects-apollo-15': 5,
     'magdeburg-hemispheres-1650s': 5,
     'newton-gravity-apple-and-moon': 2,
-    'speed-of-light-ole-romer-1676': 2,
     'franklin-kite-and-lightning-rod': 4,
     'priestley-lavoisier-and-oxygen': 3,
     'galvani-frog-legs-volta-battery': 5,
     'michael-faraday-electromagnetic-induction-1831': 5,
-    'mendeleev-periodic-table-gallium': 6,
     'discovery-of-x-rays-rontgen-1895': 4,
-    'discovery-of-radioactivity-becquerel-curies': 6,
-    'rutherford-gold-foil-nucleus-1909': 5,
-    'splitting-the-atom-meitner-frisch-1938': 5,
     // Living Things
     'leeuwenhoek-microorganisms': 1,
     'mary-anning-ichthyosaur': 6,
@@ -83,7 +79,6 @@ window.COVERS = {
     'the-telephone-sound-to-wire-1876': 6,
     'muybridge-horse-in-motion-1878': 4,
     'light-bulb-and-war-of-the-currents': 3,
-    'bertha-benz-road-trip-1888': 2,
     'eiffel-tower-1889-survival': 6,
     'marconi-radio-and-titanic': 3,
     'wright-brothers-first-powered-flights-1903': 5,
@@ -103,7 +98,6 @@ window.COVERS = {
     'sputnik-1957': 2,
     'first-animals-in-orbit-laika-and-enos': 4,
     'yuri-gagarin-vostok-1-1961': 2,
-    'katherine-johnson-and-john-glenn-1962': 5,
     'first-spacewalk-alexei-leonov-1965': 2,
     'apollo-8-and-earthrise-1968': 5,
     'apollo-11-first-moon-landing-1969': 5,
@@ -122,12 +116,9 @@ window.COVERS = {
     'chocolate-cacao-to-chocolate-bar': 1,
     'the-potato-andes-to-europe-and-ireland': 2,
     'calendar-and-missing-days-1582': 3,
-    'the-metre-french-revolution-measurement': 5,
     'food-in-cans-appert-and-can-opener': 6,
     'the-bicycle-karl-drais-1817': 3,
-    'the-postage-stamp-rowland-hill-1840': 4,
     'great-stink-london-sewers-1858': 2,
-    'time-zones-1883-railroads': 6,
     'the-teddy-bear-1902': 5,
     'velcro-george-de-mestral-1941': 2,
     // Explorers
@@ -223,9 +214,6 @@ window.COVERS = {
     'beethovens-ninth-symphony-1824': 3,
     'louis-braille-and-raised-dot-writing': 5,
     'edisons-phonograph-1877': 2,
-    'theft-of-the-mona-lisa-1911': 1,
-    'jesse-owens-1936-berlin-olympics': 4,
-    'jackie-robinson-breaking-baseball-color-barrier-1947': 4,
-    'four-minute-mile-roger-bannister-1954': 5
+    'theft-of-the-mona-lisa-1911': 1
   }
 };
