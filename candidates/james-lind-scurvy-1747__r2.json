@@ -1,0 +1,61 @@
+[
+  {
+    "line": "p5 The sailors who ate oranges and lemons got better fast!",
+    "candidates": [
+      {
+        "file": "Citrus fruits.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Citrus_fruits.jpg/960px-Citrus_fruits.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 2700,
+        "height": 1779,
+        "description": "Citrus fruits More than 70 percent of all citrus fruits grown in the United States are varieties developed by the ARS citrus breeding program. In Florida, the A",
+        "license": "Public domain",
+        "query": "oranges and lemons fruit"
+      },
+      {
+        "file": "Citrus paradisi (Grapefruit, pink) white bg.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Citrus_paradisi_%28Grapefruit%2C_pink%29_white_bg.jpg/960px-Citrus_paradisi_%28Grapefruit%2C_pink%29_white_bg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 3000,
+        "height": 2000,
+        "description": "Diese Fotografie zeigt zwei Grapefruits (Citrus ×paradisi) mit rotem Fruchtfleisch, eine davon in Stücke geschnitten.",
+        "license": "CC BY-SA 2.5",
+        "query": "citrus fruits"
+      },
+      {
+        "file": "Fresh Oranges.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Fresh_Oranges.jpg/960px-Fresh_Oranges.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 2448,
+        "height": 3264,
+        "description": "Five Fresh Oranges for consumption.",
+        "license": "CC BY-SA 4.0",
+        "query": "fresh oranges"
+      },
+      {
+        "file": "Mandarin Oranges (Citrus Reticulata).jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Mandarin_Oranges_%28Citrus_Reticulata%29.jpg/960px-Mandarin_Oranges_%28Citrus_Reticulata%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 2986,
+        "height": 1991,
+        "description": "Mandarin oranges (Citrus Reticulata).",
+        "license": "CC BY-SA 3.0",
+        "query": "oranges and lemons fruit"
+      },
+      {
+        "file": "Unripe fruits of Citrus limon.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Unripe_fruits_of_Citrus_limon.jpg/960px-Unripe_fruits_of_Citrus_limon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 4644,
+        "height": 5260,
+        "description": "Citrus limon",
+        "license": "CC BY-SA 4.0",
+        "query": "citrus fruits"
+      },
+      {
+        "file": "Fresh oranges.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Fresh_oranges.jpg/960px-Fresh_oranges.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 2560,
+        "height": 1440,
+        "description": "Fresh oranges",
+        "license": "CC BY-SA 4.0",
+        "query": "fresh oranges"
+      }
+    ]
+  }
+]

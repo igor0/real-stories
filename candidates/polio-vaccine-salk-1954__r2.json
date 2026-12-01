@@ -1,0 +1,43 @@
+[
+  {
+    "line": "p3 A scientist named Jonas Salk made a vaccine.",
+    "candidates": [
+      {
+        "file": "SalkatPitt.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/c/ca/SalkatPitt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 250,
+        "height": 309,
+        "description": "Jonas Salk at the University of Pittsburgh where he developed the first polio vaccine.",
+        "license": "Public domain",
+        "query": "Salk vaccine bottle"
+      },
+      {
+        "file": "NFB Photostory 003 - Canada Will Start Trials of Polio Vaccine April 18.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/NFB_Photostory_003_-_Canada_Will_Start_Trials_of_Polio_Vaccine_April_18.jpg/960px-NFB_Photostory_003_-_Canada_Will_Start_Trials_of_Polio_Vaccine_April_18.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 6577,
+        "height": 4616,
+        "description": "Behind front-line polio treatment facilities lies a two-way research program now under way at the Institute of Microbiology and Hygiene at Montreal and at Toron",
+        "license": "Public domain",
+        "query": "Connaught polio vaccine"
+      },
+      {
+        "file": "SalkatPitt (cropped).jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/6/61/SalkatPitt_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 250,
+        "height": 188,
+        "description": "Jonas Salk at the University of Pittsburgh where he developed the first polio vaccine.",
+        "license": "Public domain",
+        "query": "Salk vaccine bottle"
+      },
+      {
+        "file": "CLRV Rounds the Connaught Laboratories 0612 (4519144617).jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/CLRV_Rounds_the_Connaught_Laboratories_0612_%284519144617%29.jpg/960px-CLRV_Rounds_the_Connaught_Laboratories_0612_%284519144617%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 3456,
+        "height": 2304,
+        "description": "The University of Toronto Connaught Laboratories sit smack in the middle of Spadina Avenue. So southbound streetcars such as this circle around the west side of",
+        "license": "CC BY 2.0",
+        "query": "Connaught polio vaccine"
+      }
+    ]
+  }
+]

@@ -1,0 +1,61 @@
+[
+  {
+    "line": "p4 A boy named Leonard got the very first shot.",
+    "candidates": [
+      {
+        "file": "Toronto General Hospital circa 1909.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Toronto_General_Hospital_circa_1909.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 934,
+        "height": 593,
+        "description": "Toronto General Hospital on Gerrard Street, Toronto, Canada. In 1913, the hospital relocated to a site at University Avenue and College Street.",
+        "license": "Public domain",
+        "query": "Toronto General Hospital 1920s"
+      },
+      {
+        "file": "CLRV Rounds the Connaught Laboratories 0612 (4519144617).jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/CLRV_Rounds_the_Connaught_Laboratories_0612_%284519144617%29.jpg/960px-CLRV_Rounds_the_Connaught_Laboratories_0612_%284519144617%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 3456,
+        "height": 2304,
+        "description": "The University of Toronto Connaught Laboratories sit smack in the middle of Spadina Avenue. So southbound streetcars such as this circle around the west side of",
+        "license": "CC BY 2.0",
+        "query": "Connaught Laboratories insulin"
+      },
+      {
+        "file": "Toronto General Hospital at Gerrard and Sumach.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Toronto_General_Hospital_at_Gerrard_and_Sumach.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 949,
+        "height": 594,
+        "description": "The Toronto General Hospital at Gerrard and Sumach Streets in Toronto, Ontario, Canada. The hospital was built on this site in 1856, and relocated to University",
+        "license": "Public domain",
+        "query": "Toronto General Hospital 1920s"
+      },
+      {
+        "file": "School of Hygiene plaque location - Fitzgerald Building 150 College Street Toronto ON M5S 3E2 Canada.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/School_of_Hygiene_plaque_location_-_Fitzgerald_Building_150_College_Street_Toronto_ON_M5S_3E2_Canada.jpg/960px-School_of_Hygiene_plaque_location_-_Fitzgerald_Building_150_College_Street_Toronto_ON_M5S_3E2_Canada.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 3000,
+        "height": 4000,
+        "description": "\"School of Hygiene 1927 Located in this building for more than 50 years, the University of Toronto's School of Hygiene was a vital centre for teaching and resea",
+        "license": "CC0",
+        "query": "Connaught Laboratories insulin"
+      },
+      {
+        "file": "Toronto General Hospital in 1868.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Toronto_General_Hospital_in_1868.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 561,
+        "height": 643,
+        "description": "Toronto General Hospital, then located at Gerrard and Sumach Streets (Toronto, Canada)",
+        "license": "Public domain",
+        "query": "Toronto General Hospital 1920s"
+      },
+      {
+        "file": "School of Hygiene plaque - Fitzgerald Building 150 College Street Toronto ON M5S 3E2 Canada.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/School_of_Hygiene_plaque_-_Fitzgerald_Building_150_College_Street_Toronto_ON_M5S_3E2_Canada.jpg/960px-School_of_Hygiene_plaque_-_Fitzgerald_Building_150_College_Street_Toronto_ON_M5S_3E2_Canada.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 4000,
+        "height": 3000,
+        "description": "\"School of Hygiene 1927 Located in this building for more than 50 years, the University of Toronto's School of Hygiene was a vital centre for teaching and resea",
+        "license": "CC0",
+        "query": "Connaught Laboratories insulin"
+      }
+    ]
+  }
+]
