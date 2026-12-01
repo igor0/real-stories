@@ -1,0 +1,356 @@
+[
+  {
+    "line": "Long ago, there were no fridges. In hot places, nobody had ever had ice!",
+    "candidates": [
+      {
+        "file": "Tropical Beach Shells 0136.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Tropical_Beach_Shells_0136.jpg/960px-Tropical_Beach_Shells_0136.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 5184,
+        "height": 3456,
+        "description": "Taken somewhere in the Caribbean",
+        "license": "CC BY-SA 4.0",
+        "query": "tropical beach Caribbean"
+      },
+      {
+        "file": "Martinique-Anse-Couleuvre-Luc-Viatour.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Martinique-Anse-Couleuvre-Luc-Viatour.jpg/960px-Martinique-Anse-Couleuvre-Luc-Viatour.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 3267,
+        "height": 3267,
+        "description": "Martinique Anse Couleuvre",
+        "license": "CC BY-SA 3.0",
+        "query": "Martinique"
+      },
+      {
+        "file": "Three palm trees during the sunset, Ayia Marina Chrysochous, Paphos District, Cyprus 02.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Three_palm_trees_during_the_sunset%2C_Ayia_Marina_Chrysochous%2C_Paphos_District%2C_Cyprus_02.jpg/960px-Three_palm_trees_during_the_sunset%2C_Ayia_Marina_Chrysochous%2C_Paphos_District%2C_Cyprus_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 4631,
+        "height": 3150,
+        "description": "Three palm trees during the sunset, Ayia Marina Chrysochous, Paphos District, Cyprus",
+        "license": "CC BY-SA 4.0",
+        "query": "palm trees beach"
+      },
+      {
+        "file": "Tropical Beach Shells 0146.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Tropical_Beach_Shells_0146.jpg/960px-Tropical_Beach_Shells_0146.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 5184,
+        "height": 3456,
+        "description": "Taken somewhere in the Caribbean",
+        "license": "CC BY-SA 4.0",
+        "query": "tropical beach Caribbean"
+      },
+      {
+        "file": "Martinique 14.6346N 61.0051W Landsat7.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Martinique_14.6346N_61.0051W_Landsat7.jpg/960px-Martinique_14.6346N_61.0051W_Landsat7.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 3568,
+        "height": 3918,
+        "description": "",
+        "license": "Public domain",
+        "query": "Martinique"
+      },
+      {
+        "file": "Koh Mak (island), Thailand, Palm trees on the beach.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Koh_Mak_%28island%29%2C_Thailand%2C_Palm_trees_on_the_beach.jpg/960px-Koh_Mak_%28island%29%2C_Thailand%2C_Palm_trees_on_the_beach.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 4032,
+        "height": 2688,
+        "description": "Palm trees on the beach. Koh Mak, beautiful and unspoiled tropical location in the Gulf of Thailand with white sand beaches, clear blue water, coconut palm tree",
+        "license": "CC BY 4.0",
+        "query": "palm trees beach"
+      }
+    ]
+  },
+  {
+    "line": "A man named Frederic Tudor said: let’s take ice from frozen ponds to hot places!",
+    "candidates": [
+      {
+        "file": "Frozen Pond - geograph.org.uk - 1109072.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Frozen_Pond_-_geograph.org.uk_-_1109072.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 640,
+        "height": 480,
+        "description": "Frozen Pond This pond was used in time gone by for curling and skating -providing the ice was thick enough for these purposes.",
+        "license": "CC BY-SA 2.0",
+        "query": "frozen pond"
+      },
+      {
+        "file": "Peyto Lake in winter.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Peyto_Lake_in_winter.jpg/960px-Peyto_Lake_in_winter.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 8001,
+        "height": 2892,
+        "description": "Peyto Lake in winter, Banff National Park, Alberta, Canada",
+        "license": "CC BY-SA 4.0",
+        "query": "frozen lake winter"
+      },
+      {
+        "file": "Fresh Pond, Cambridge, MA 08.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Fresh_Pond%2C_Cambridge%2C_MA_08.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 640,
+        "height": 480,
+        "description": "Reservoir at the Fresh Pond Reservation, Cambridge, Massachusetts. As seen from the hilltop at Kingsley Park.",
+        "license": "Public domain",
+        "query": "Fresh Pond Cambridge"
+      },
+      {
+        "file": "A frozen pond - geograph.org.uk - 1110851.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/5/59/A_frozen_pond_-_geograph.org.uk_-_1110851.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 640,
+        "height": 553,
+        "description": "A frozen pond Beside Prince of Wales Road. Cargate farmhouse can be seen beyond.",
+        "license": "CC BY-SA 2.0",
+        "query": "frozen pond"
+      },
+      {
+        "file": "Lake Tavon frozen in winter.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Lake_Tavon_frozen_in_winter.jpg/960px-Lake_Tavon_frozen_in_winter.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 5456,
+        "height": 3632,
+        "description": "Lake Tavon (Coredo, Non Valley, Trentino), partially frozen in winter. Northward view.",
+        "license": "CC BY-SA 4.0",
+        "query": "frozen lake winter"
+      },
+      {
+        "file": "Map of Fresh Pond (Cambridge, Mass.), 1841.tif",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Map_of_Fresh_Pond_%28Cambridge%2C_Mass.%29%2C_1841.tif/lossy-page1-960px-Map_of_Fresh_Pond_%28Cambridge%2C_Mass.%29%2C_1841.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 8507,
+        "height": 6705,
+        "description": "Map of Fresh Pond : showing the division lines of the proprietors extended into the pond and defining their right to the same as decided by Simon Greenleaf &amp",
+        "license": "Public domain",
+        "query": "Fresh Pond Cambridge"
+      }
+    ]
+  },
+  {
+    "line": "People laughed. His first ice melted!",
+    "candidates": [
+      {
+        "file": "Ice-melting hg.gif",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Ice-melting_hg.gif/960px-Ice-melting_hg.gif?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1080,
+        "height": 608,
+        "description": "Melting ice - difference of ice in the ocean or ice on land",
+        "license": "CC BY-SA 4.0",
+        "query": "melting ice"
+      },
+      {
+        "file": "Ice melting in Pahalgam, Kashmir.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Ice_melting_in_Pahalgam%2C_Kashmir.jpg/960px-Ice_melting_in_Pahalgam%2C_Kashmir.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1080,
+        "height": 1920,
+        "description": "The last of ice melting in Pahalgam during summer in kashmir.",
+        "license": "CC BY-SA 4.0",
+        "query": "ice melting"
+      },
+      {
+        "file": "Melting icecubes.gif",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/1/16/Melting_icecubes.gif?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 280,
+        "height": 450,
+        "description": "A time-lapse animation of icecubes melting in a glass (50 minutes).",
+        "license": "Public domain",
+        "query": "melting ice cubes"
+      },
+      {
+        "file": "Melting ice thermometer.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Melting_ice_thermometer.jpg/960px-Melting_ice_thermometer.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 2536,
+        "height": 2204,
+        "description": "A thermometer put into a glass of ice and water showing that the temperature is 0 °C.",
+        "license": "CC0",
+        "query": "melting ice"
+      },
+      {
+        "file": "Eiswürfel auf Stein.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Eisw%C3%BCrfel_auf_Stein.jpg/960px-Eisw%C3%BCrfel_auf_Stein.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 3798,
+        "height": 3798,
+        "description": "melting ice cube on hot Stone",
+        "license": "CC BY 4.0",
+        "query": "melting ice cubes"
+      },
+      {
+        "file": "Melting ice cream.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/9/96/Melting_ice_cream.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 720,
+        "height": 960,
+        "description": "Melting ice cream",
+        "license": "CC BY-SA 4.0",
+        "query": "melting ice"
+      }
+    ]
+  },
+  {
+    "line": "He learned to pack the ice in sawdust, so it stayed frozen.",
+    "candidates": [
+      {
+        "file": "Saw dust (Zaagsel).jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Saw_dust_%28Zaagsel%29.jpg/960px-Saw_dust_%28Zaagsel%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1844,
+        "height": 2301,
+        "description": "Saw dust with hand saw",
+        "license": "CC BY-SA 3.0",
+        "query": "sawdust"
+      },
+      {
+        "file": "NSRW Ice Harvesting - ice elevator.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/NSRW_Ice_Harvesting_-_ice_elevator.jpg/960px-NSRW_Ice_Harvesting_-_ice_elevator.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1489,
+        "height": 877,
+        "description": "This picture gives a rear view of the ice elevator which you see at the side of the ice house in the first picture. The cakes of ice are floated to the foot of ",
+        "license": "Public domain",
+        "query": "ice blocks sawdust icehouse"
+      },
+      {
+        "file": "Icehouse 2012.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Icehouse_2012.jpg/960px-Icehouse_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 2592,
+        "height": 1944,
+        "description": "Australian band Icehouse performing in Auckland, New Zealand, in 2012",
+        "license": "CC BY-SA 2.0",
+        "query": "icehouse"
+      },
+      {
+        "file": "Saw dust pit.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Saw_dust_pit.jpg/960px-Saw_dust_pit.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 4032,
+        "height": 3024,
+        "description": "A land covered by sawdust and surrounded by plants",
+        "license": "CC BY-SA 4.0",
+        "query": "sawdust"
+      },
+      {
+        "file": "Landaff, Grafton County, New Hampshire. This usual ice-house is operated by Mrs. Henry Gordon who pe . . . - NARA - 521525.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Landaff%2C_Grafton_County%2C_New_Hampshire._This_usual_ice-house_is_operated_by_Mrs._Henry_Gordon_who_pe_._._._-_NARA_-_521525.jpg/960px-Landaff%2C_Grafton_County%2C_New_Hampshire._This_usual_ice-house_is_operated_by_Mrs._Henry_Gordon_who_pe_._._._-_NARA_-_521525.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 3000,
+        "height": 2483,
+        "description": "Scope and content: Full caption reads as follows: Landaff, Grafton County, New Hampshire. This usual ice-house is operated by Mrs. Henry Gordon who peddles ice ",
+        "license": "Public domain",
+        "query": "ice blocks sawdust icehouse"
+      },
+      {
+        "file": "Ijskelders.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Ijskelders.jpg/960px-Ijskelders.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 4032,
+        "height": 3024,
+        "description": "de ijskelders op Hof Ter Saksen",
+        "license": "CC BY-SA 4.0",
+        "query": "icehouse"
+      }
+    ]
+  },
+  {
+    "line": "Workers cut giant blocks of ice from frozen ponds every winter.",
+    "candidates": [
+      {
+        "file": "Cutting Ice on the river.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/2/28/Cutting_Ice_on_the_river.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 792,
+        "height": 528,
+        "description": "Cutting ice from the river, Toronto, Canada",
+        "license": "Public domain",
+        "query": "ice harvesting"
+      },
+      {
+        "file": "Ice Cutting at Fresh Pond, Scribners Monthly, August 1875 - reprinted in Fresh Pond, The History of a Cambridge Landscape, by Jill Sinclair, 2009 - Fresh Pond, MA - DSC02564.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Ice_Cutting_at_Fresh_Pond%2C_Scribners_Monthly%2C_August_1875_-_reprinted_in_Fresh_Pond%2C_The_History_of_a_Cambridge_Landscape%2C_by_Jill_Sinclair%2C_2009_-_Fresh_Pond%2C_MA_-_DSC02564.jpg/960px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 5036,
+        "height": 3270,
+        "description": "Ice Cutting at Fresh Pond, Scribners Monthly, August 1875 - reprinted in Fresh Pond, The History of a Cambridge Landscape, by Jill Sinclair, 2009 - Fresh Pond, ",
+        "license": "Public domain",
+        "query": "ice cutting pond"
+      },
+      {
+        "file": "Chair (AM 1998.81.1-8).jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Chair_%28AM_1998.81.1-8%29.jpg/960px-Chair_%28AM_1998.81.1-8%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 2592,
+        "height": 1944,
+        "description": "Chair, whale vertebra (whalebone), handmade, painted with white enamel paint, cut so that it forms a backrest. Three legs sawn from long bones and inserted into",
+        "license": "CC BY 4.0",
+        "query": "ice harvest 19th century"
+      },
+      {
+        "file": "Cutting ice in Norway using an ice plough c.1910.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Cutting_ice_in_Norway_using_an_ice_plough_c.1910.jpg/960px-Cutting_ice_in_Norway_using_an_ice_plough_c.1910.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 3088,
+        "height": 2056,
+        "description": "Cutting ice in Norway using an ice plough c.1910",
+        "license": "Public domain",
+        "query": "ice harvesting"
+      },
+      {
+        "file": "EVERY FEBRUARY ON BROOKFIELD POND AREA THERE IS A TRADITIONAL ICE-CUTTING FESTIVAL WHERE FREE RIDES ARE OFFERED IN A... - NARA - 555539.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/EVERY_FEBRUARY_ON_BROOKFIELD_POND_AREA_THERE_IS_A_TRADITIONAL_ICE-CUTTING_FESTIVAL_WHERE_FREE_RIDES_ARE_OFFERED_IN_A..._-_NARA_-_555539.jpg/960px-EVERY_FEBRUARY_ON_BROOKFIELD_POND_AREA_THERE_IS_A_TRADITIONAL_ICE-CUTTING_FESTIVAL_WHERE_FREE_RIDES_ARE_OFFERED_IN_A..._-_NARA_-_555539.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 2000,
+        "height": 1355,
+        "description": "",
+        "license": "Public domain",
+        "query": "ice cutting pond"
+      },
+      {
+        "file": "Chair (AM 1998.81.1-3).jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Chair_%28AM_1998.81.1-3%29.jpg/960px-Chair_%28AM_1998.81.1-3%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1944,
+        "height": 2592,
+        "description": "Chair, whale vertebra (whalebone), handmade, painted with white enamel paint, cut so that it forms a backrest. Three legs sawn from long bones and inserted into",
+        "license": "CC BY 4.0",
+        "query": "ice harvest 19th century"
+      }
+    ]
+  },
+  {
+    "line": "People kept food cold in iceboxes. Later came the fridge!",
+    "candidates": [
+      {
+        "file": "Insulated plastic fish boxes (or ice cooler containers) sitting in an alleyway of the Toledo City Public Market.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Insulated_plastic_fish_boxes_%28or_ice_cooler_containers%29_sitting_in_an_alleyway_of_the_Toledo_City_Public_Market.jpg/960px-Insulated_plastic_fish_boxes_%28or_ice_cooler_containers%29_sitting_in_an_alleyway_of_the_Toledo_City_Public_Market.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 4032,
+        "height": 2268,
+        "description": "heavy-duty insulated plastic fish boxes sit stacked in an alleyway of the Toledo City Public Market. These robust, double-walled coolers are essential to the lo",
+        "license": "CC BY-SA 4.0",
+        "query": "ice box wooden"
+      },
+      {
+        "file": "New York Central Wooden Caboose No. 19322 displayed at the Danbury Railway Museum - April 2017.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/New_York_Central_Wooden_Caboose_No._19322_displayed_at_the_Danbury_Railway_Museum_-_April_2017.jpg/960px-New_York_Central_Wooden_Caboose_No._19322_displayed_at_the_Danbury_Railway_Museum_-_April_2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 2555,
+        "height": 1675,
+        "description": "This standard 34’ wood caboose was refitted several times at Oswego, NY and various other New York Central shops. Typical of its era, it ran on the New York Cen",
+        "license": "CC BY-SA 2.0",
+        "query": "ice box wooden"
+      },
+      {
+        "file": "Peoples Ice and Cold Storage, Co., Omaha, Nebraska (Architect and engineer, 1909).jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Peoples_Ice_and_Cold_Storage%2C_Co.%2C_Omaha%2C_Nebraska_%28Architect_and_engineer%2C_1909%29.jpg/960px-Peoples_Ice_and_Cold_Storage%2C_Co.%2C_Omaha%2C_Nebraska_%28Architect_and_engineer%2C_1909%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1202,
+        "height": 1378,
+        "description": "Peoples Ice and Cold Storage, Co., Omaha, Nebraska Identifier: architectenginee0910sanf (find matches) Title: The Architect &amp; engineer of California and the",
+        "license": "No restrictions",
+        "query": "ice box wooden"
+      },
+      {
+        "file": "Polar bear hair snare (33331826923).jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Polar_bear_hair_snare_%2833331826923%29.jpg/960px-Polar_bear_hair_snare_%2833331826923%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 3456,
+        "height": 4608,
+        "description": "A wooden box standing upright on the Arctic ice used to collect polar bear hair for the Polar Bear Hair Collection Project. Photo credit: Ryan Wilson/USFWS",
+        "license": "Public domain",
+        "query": "ice box wooden"
+      },
+      {
+        "file": "Pagoda circle and nathan frank memorial bandstand (31640520630).jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Pagoda_circle_and_nathan_frank_memorial_bandstand_%2831640520630%29.jpg/960px-Pagoda_circle_and_nathan_frank_memorial_bandstand_%2831640520630%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 4765,
+        "height": 3177,
+        "description": "There was originally an ornate wooden pagoda built at this site in 1876 that was renovated for the Saint Louis Worlds Fair in 1904. In 1911 it was destroyed by ",
+        "license": "CC BY-SA 2.0",
+        "query": "ice box wooden"
+      },
+      {
+        "file": "Farthest north; being the record of a voyage of exploration of the ship \"Fram\" 1893-96, and of a fifteen months' sleigh journey by Dr. Nansen and Lieut. Johansen (1897) (14775843794).jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Farthest_north%3B_being_the_record_of_a_voyage_of_exploration_of_the_ship_%22Fram%22_1893-96%2C_and_of_a_fifteen_months%27_sleigh_journey_by_Dr._Nansen_and_Lieut._Johansen_%281897%29_%2814775843794%29.jpg/960px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 3030,
+        "height": 2144,
+        "description": "Identifier: farthestnorthbei21897nans (find matches) Title: Farthest north; being the record of a voyage of exploration of the ship \"Fram\" 1893-96, and of a fif",
+        "license": "No restrictions",
+        "query": "ice box wooden"
+      }
+    ]
+  }
+]

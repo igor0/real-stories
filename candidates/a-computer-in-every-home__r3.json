@@ -1,0 +1,84 @@
+[
+  {
+    "line": "Two friends, both named Steve, used chips like this to build a little computer by hand.",
+    "candidates": [
+      {
+        "file": "Red Apple.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Red_Apple.jpg/960px-Red_Apple.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 2418,
+        "height": 2192,
+        "description": "Red Apple. Used white paper behind apple and above apple and bounced SB-600 at 1/4th power.",
+        "license": "CC BY 2.0",
+        "query": "Apple I"
+      },
+      {
+        "file": "Apple-1, 1976, Computer History Museum.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Apple-1%2C_1976%2C_Computer_History_Museum.jpg/960px-Apple-1%2C_1976%2C_Computer_History_Museum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 4941,
+        "height": 2779,
+        "description": "Apple-1, 1976, Computer History Museum",
+        "license": "CC BY-SA 4.0",
+        "query": "Apple I computer"
+      },
+      {
+        "file": "Apple Headquarters in Cupertino.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Apple_Headquarters_in_Cupertino.jpg/960px-Apple_Headquarters_in_Cupertino.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 2885,
+        "height": 2008,
+        "description": "Apple's headquarters at Infinite Loop in Cupertino, California, USA.",
+        "license": "CC BY-SA 3.0",
+        "query": "Apple-1"
+      },
+      {
+        "file": "Apple II at Musée Bolo.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Apple_II_at_Mus%C3%A9e_Bolo.jpg/960px-Apple_II_at_Mus%C3%A9e_Bolo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 5616,
+        "height": 5616,
+        "description": "Apple II computer. On display at the Musée Bolo, EPFL, Lausanne.",
+        "license": "CC BY-SA 2.0 fr",
+        "query": "Apple I"
+      },
+      {
+        "file": "Apple II, 1977, Computer History Museum.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Apple_II%2C_1977%2C_Computer_History_Museum.jpg/960px-Apple_II%2C_1977%2C_Computer_History_Museum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 2819,
+        "height": 1879,
+        "description": "Apple II, 1977, Computer History Museum",
+        "license": "CC BY-SA 4.0",
+        "query": "Apple I computer"
+      },
+      {
+        "file": "Pink lady and cross section.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Pink_lady_and_cross_section.jpg/960px-Pink_lady_and_cross_section.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 2800,
+        "height": 950,
+        "description": "Pink Lady apple and its cross section isolated on a white background",
+        "license": "GFDL 1.2",
+        "query": "Apple-1"
+      }
+    ]
+  },
+  {
+    "line": "A shop ordered fifty! They built them at home, partly in the garage.",
+    "candidates": [
+      {
+        "file": "Richard E. Lindauer (1905-1979) in The Mercury of Pottstown, Pennsylvania on February 12, 1958.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Richard_E._Lindauer_%281905-1979%29_in_The_Mercury_of_Pottstown%2C_Pennsylvania_on_February_12%2C_1958.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 819,
+        "height": 907,
+        "description": "Richard E. Lindauer (1905-1979) in The Mercury of Pottstown, Pennsylvania on February 12, 1958",
+        "license": "Public domain",
+        "query": "Steve Jobs family home garage"
+      },
+      {
+        "file": "Jobsmovie Los Altos.JPG",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Jobsmovie_Los_Altos.JPG/960px-Jobsmovie_Los_Altos.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 3648,
+        "height": 2736,
+        "description": "Filming at Steve Jobs' childhood home at 2066 Crist Drive, Los Altos.",
+        "license": "CC BY-SA 3.0",
+        "query": "2066 Crist Drive"
+      }
+    ]
+  }
+]

@@ -1,0 +1,61 @@
+[
+  {
+    "line": "People noticed: milkmaids who had had cowpox never caught smallpox!",
+    "candidates": [
+      {
+        "file": "\"The milkmaid\".jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/%22The_milkmaid%22.jpg/960px-%22The_milkmaid%22.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 2568,
+        "height": 3192,
+        "description": "\"The milkmaid\"",
+        "license": "CC BY-SA 4.0",
+        "query": "milkmaid painting"
+      },
+      {
+        "file": "Johann Georg Pforr - A landscape with a young woman milking a cow.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Johann_Georg_Pforr_-_A_landscape_with_a_young_woman_milking_a_cow.jpg/960px-Johann_Georg_Pforr_-_A_landscape_with_a_young_woman_milking_a_cow.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 3607,
+        "height": 2641,
+        "description": "",
+        "license": "Public domain",
+        "query": "milking cow painting 18th century"
+      },
+      {
+        "file": "CH cow 2.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/CH_cow_2.jpg/960px-CH_cow_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 2912,
+        "height": 4368,
+        "description": "Cow (Swiss Braunvieh breed), below Fuorcla Sesvenna in the Engadin, Switzerland.",
+        "license": "CC BY-SA 3.0",
+        "query": "dairy cow"
+      },
+      {
+        "file": "George Morland (1763-1804) - Cowherd and Milkmaid - N02640 - National Gallery.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/George_Morland_%281763-1804%29_-_Cowherd_and_Milkmaid_-_N02640_-_National_Gallery.jpg/960px-George_Morland_%281763-1804%29_-_Cowherd_and_Milkmaid_-_N02640_-_National_Gallery.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1078,
+        "height": 832,
+        "description": "",
+        "license": "Public domain",
+        "query": "milkmaid painting"
+      },
+      {
+        "file": "Francesco Zuccarelli (Pitigliano 1702-Florence 1788) - Landscape with a Woman Milking a Cow and a Child Begging for Milk - RCIN 401269 - Royal Collection.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/7/73/Francesco_Zuccarelli_%28Pitigliano_1702-Florence_1788%29_-_Landscape_with_a_Woman_Milking_a_Cow_and_a_Child_Begging_for_Milk_-_RCIN_401269_-_Royal_Collection.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 566,
+        "height": 768,
+        "description": "",
+        "license": "Public domain",
+        "query": "milking cow painting 18th century"
+      },
+      {
+        "file": "Dairy Cow Silhouette (NIH BioArt 100 - 628685).png",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Dairy_Cow_Silhouette_%28NIH_BioArt_100_-_628685%29.png/960px-Dairy_Cow_Silhouette_%28NIH_BioArt_100_-_628685%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1608,
+        "height": 1258,
+        "description": "Dairy cow silhouette",
+        "license": "Public domain",
+        "query": "dairy cow"
+      }
+    ]
+  }
+]

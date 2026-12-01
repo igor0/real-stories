@@ -1,0 +1,61 @@
+[
+  {
+    "line": "Today, the Eiffel Tower is one of the most famous buildings in the world!",
+    "candidates": [
+      {
+        "file": "Eiffel Tower and Pont Alexandre III at night.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Eiffel_Tower_and_Pont_Alexandre_III_at_night.jpg/960px-Eiffel_Tower_and_Pont_Alexandre_III_at_night.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 4288,
+        "height": 2748,
+        "description": "Eiffel Tower and Pont Alexandre III at night.",
+        "license": "CC BY 2.0",
+        "query": "Eiffel Tower night"
+      },
+      {
+        "file": "Champ de Mars from the Eiffel Tower - July 2006 edit.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Champ_de_Mars_from_the_Eiffel_Tower_-_July_2006_edit.jpg/960px-Champ_de_Mars_from_the_Eiffel_Tower_-_July_2006_edit.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1900,
+        "height": 1871,
+        "description": "A two segment panorama of Champ de Mars from the Eiffel Tower. In the distance is Tour Montparnasse and the dome on the left is Les Invalides. This photo taken ",
+        "license": "CC BY 2.5",
+        "query": "Eiffel Tower Champ de Mars"
+      },
+      {
+        "file": "Eiffel Tower, full-view looking toward the Trocadero, Exposition Universal, 1900, Paris, France.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Eiffel_Tower%2C_full-view_looking_toward_the_Trocadero%2C_Exposition_Universal%2C_1900%2C_Paris%2C_France.jpg/960px-Eiffel_Tower%2C_full-view_looking_toward_the_Trocadero%2C_Exposition_Universal%2C_1900%2C_Paris%2C_France.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 2334,
+        "height": 3301,
+        "description": "Eiffel Tower, full-view looking toward the Trocadero, Exposition Universal, 1900, Paris, France",
+        "license": "Public domain",
+        "query": "Eiffel Tower Trocadero"
+      },
+      {
+        "file": "Reflet-tour-Eiffel-Paris-Luc-Viatour.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Reflet-tour-Eiffel-Paris-Luc-Viatour.jpg/960px-Reflet-tour-Eiffel-Paris-Luc-Viatour.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 2608,
+        "height": 3880,
+        "description": "Reflection of the Eiffel tower in a water puddle. Paris, France.",
+        "license": "CC BY-SA 3.0",
+        "query": "Eiffel Tower night"
+      },
+      {
+        "file": "Louis-Emile Durandelle, The Eiffel Tower - State of the Construction, 1888.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Louis-Emile_Durandelle%2C_The_Eiffel_Tower_-_State_of_the_Construction%2C_1888.jpg/960px-Louis-Emile_Durandelle%2C_The_Eiffel_Tower_-_State_of_the_Construction%2C_1888.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 3277,
+        "height": 4169,
+        "description": "The Centennial Exposition of 1889 was organized by the French government to commemorate the French Revolution. Bridge engineer Gustave Eiffel's 984-foot (300-me",
+        "license": "Public domain",
+        "query": "Eiffel Tower Champ de Mars"
+      },
+      {
+        "file": "Vedettes de Paris from the Eiffel Tower, April 2011.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Vedettes_de_Paris_from_the_Eiffel_Tower%2C_April_2011.jpg/960px-Vedettes_de_Paris_from_the_Eiffel_Tower%2C_April_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 4752,
+        "height": 3168,
+        "description": "Le Paris Trocadéro of Vedettes de Paris from the Eiffel Tower.",
+        "license": "CC BY 2.0",
+        "query": "Eiffel Tower Trocadero"
+      }
+    ]
+  }
+]

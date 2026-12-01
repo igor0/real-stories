@@ -1,0 +1,61 @@
+[
+  {
+    "line": "Today, batteries power toys, flashlights, phones, and even cars.",
+    "candidates": [
+      {
+        "file": "AA VARTA battery-side PNr°0782.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/AA_VARTA_battery-side_PNr%C2%B00782.jpg/960px-AA_VARTA_battery-side_PNr%C2%B00782.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1467,
+        "height": 3876,
+        "description": "A AA battery by VARTA",
+        "license": "CC BY-SA 4.0",
+        "query": "AA batteries"
+      },
+      {
+        "file": "Electric batteries.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Electric_batteries.jpg/960px-Electric_batteries.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1600,
+        "height": 1200,
+        "description": "Electric batteries.",
+        "license": "CC BY 2.0",
+        "query": "batteries assorted"
+      },
+      {
+        "file": "Batteries.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Batteries.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 300,
+        "height": 214,
+        "description": "Various batteries: two 9-volt, two \"AAA\", two \"AA\", and one each of \"C\", \"D\", a cordless phone battery, a camcorder battery, and a 2-meter handheld ham radio ba",
+        "license": "Public domain",
+        "query": "battery cells"
+      },
+      {
+        "file": "02 - Single Energizer Battery.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/02_-_Single_Energizer_Battery.jpg/960px-02_-_Single_Energizer_Battery.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 2993,
+        "height": 2003,
+        "description": "Image of a single Energizer AA Battery",
+        "license": "CC BY 3.0",
+        "query": "AA batteries"
+      },
+      {
+        "file": "Pilas electricas usadas.JPG",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Pilas_electricas_usadas.JPG/960px-Pilas_electricas_usadas.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 2048,
+        "height": 1536,
+        "description": "Used electric batteries",
+        "license": "CC BY-SA 3.0",
+        "query": "batteries assorted"
+      },
+      {
+        "file": "Battery compartment with three button cells of HP10C (Voyager) calculator series from 1980s.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Battery_compartment_with_three_button_cells_of_HP10C_%28Voyager%29_calculator_series_from_1980s.jpg/960px-Battery_compartment_with_three_button_cells_of_HP10C_%28Voyager%29_calculator_series_from_1980s.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 2293,
+        "height": 1599,
+        "description": "Battery compartment with three button cells of HP10C (Voyager) calculator series from 1980s. The shown device is an HP12C built in 1988.",
+        "license": "CC0",
+        "query": "battery cells"
+      }
+    ]
+  }
+]
