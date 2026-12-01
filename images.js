@@ -2262,6 +2262,80 @@ window.PAGE_IMAGES = {
       "width": 1268
     }
   ],
+  "archimedes-crown-buoyancy": [
+    {
+      "article": "File:Ancient Greek gold wreath at the Benaki Museum 03.jpg",
+      "credit": "Deiadameian",
+      "description": "Ancient Greek wreath made of gold, kept in the Benaki Museum, Athens Greece.",
+      "file": "Ancient Greek gold wreath at the Benaki Museum 03.jpg",
+      "height": 3060,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ancient_Greek_gold_wreath_at_the_Benaki_Museum_03.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Ancient_Greek_gold_wreath_at_the_Benaki_Museum_03.jpg/960px-Ancient_Greek_gold_wreath_at_the_Benaki_Museum_03.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Ancient_Greek_gold_wreath_at_the_Benaki_Museum_03.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 4080
+    },
+    {
+      "article": "File:Gold-silver-quartz mass (17035579292).jpg",
+      "credit": "James St. John",
+      "description": "Gold-silver-quartz mass (public display, Carnegie Museum of Natural History, Pittsburgh, Pennsylvania, USA) A mineral is a naturally-occurring, solid, inorganic, crystalline substrance having a fairly",
+      "file": "Gold-silver-quartz mass (17035579292).jpg",
+      "height": 2291,
+      "license": "CC BY 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gold-silver-quartz_mass_(17035579292).jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Gold-silver-quartz_mass_%2817035579292%29.jpg/960px-Gold-silver-quartz_mass_%2817035579292%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/db/Gold-silver-quartz_mass_%2817035579292%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3205
+    },
+    {
+      "article": "File:Domenico-Fetti Archimedes 1620.jpg",
+      "credit": "Domenico Fetti",
+      "description": "",
+      "file": "Domenico-Fetti Archimedes 1620.jpg",
+      "height": 1818,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Domenico-Fetti_Archimedes_1620.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Domenico-Fetti_Archimedes_1620.jpg/960px-Domenico-Fetti_Archimedes_1620.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Domenico-Fetti_Archimedes_1620.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1364
+    },
+    {
+      "article": "File:Eurêka - Archimède.jpg",
+      "credit": "Giammaria Mazzucchelli / Pietro Scalvini / Carlo Orsolini",
+      "description": "Archimedes's excitement at having had the idea for the experiment of Figure 33. A testament to his love of experimental science. Frontispiece of Gian-Maria Mazzuchelli, Notizie istoriche e critiche in",
+      "file": "Eurêka - Archimède.jpg",
+      "height": 508,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eur%C3%AAka_-_Archim%C3%A8de.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Eur%C3%AAka_-_Archim%C3%A8de.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Eur%C3%AAka_-_Archim%C3%A8de.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 850
+    },
+    {
+      "article": "File:Fotothek df tg 0001216 Mechanik ^ Kraft ^ Auftrieb ^ Gewicht.jpg",
+      "credit": "",
+      "description": "Original image description from the Deutsche FotothekMechanik & Kraft & Auftrieb & Gewicht",
+      "file": "Fotothek df tg 0001216 Mechanik ^ Kraft ^ Auftrieb ^ Gewicht.jpg",
+      "height": 705,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fotothek_df_tg_0001216_Mechanik_%5E_Kraft_%5E_Auftrieb_%5E_Gewicht.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Fotothek_df_tg_0001216_Mechanik_%5E_Kraft_%5E_Auftrieb_%5E_Gewicht.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Fotothek_df_tg_0001216_Mechanik_%5E_Kraft_%5E_Auftrieb_%5E_Gewicht.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 800
+    },
+    {
+      "article": "File:Arashmidos Test.png",
+      "credit": "شمهقثظش شائشیه",
+      "description": "Archimedes test",
+      "file": "Arashmidos Test.png",
+      "height": 363,
+      "license": "FAL",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Arashmidos_Test.png",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/9/97/Arashmidos_Test.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/97/Arashmidos_Test.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 224
+    }
+  ],
   "chicxulub-impact-iridium-crater": [
     {
       "article": "File:Naturalis-Trix-Trex-1.jpg",
@@ -2656,6 +2730,154 @@ window.PAGE_IMAGES = {
       "width": 2200
     }
   ],
+  "discovery-of-radioactivity-becquerel-curies": [
+    {
+      "article": "File:Pichblende.jpg",
+      "credit": "Template:Farhan",
+      "description": "Author is Joachimsthal,Bohemia,Czechoslovakia Creative commons http://minerals.no-ip.com/Minerals/html/Pichblende1.html",
+      "file": "Pichblende.jpg",
+      "height": 279,
+      "license": "CC BY-SA 2.5",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pichblende.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Pichblende.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Pichblende.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 320
+    },
+    {
+      "article": "File:Drilled tenon (perhaps used to close the drawer of gameboard S 8451-01), wood - Museo Egizio (Turin) S 8451 03 p03.jpg",
+      "credit": "",
+      "description": "",
+      "file": "Drilled tenon (perhaps used to close the drawer of gameboard S 8451-01), wood - Museo Egizio (Turin) S 8451 03 p03.jpg",
+      "height": 2848,
+      "license": "CC0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Drilled_tenon_(perhaps_used_to_close_the_drawer_of_gameboard_S_8451-01),_wood_-_Museo_Egizio_(Turin)_S_8451_03_p03.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Drilled_tenon_%28perhaps_used_to_close_the_drawer_of_gameboard_S_8451-01%29%2C_wood_-_Museo_Egizio_%28Turin%29_S_8451_03_p03.jpg/960px-Drilled_tenon_%28perhaps_used_to_close_the_drawer_of_gameboard_S_8451-01%29%2C_wood_-_Museo_Egizio_%28Turin%29_S_8451_03_p03.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/37/Drilled_tenon_%28perhaps_used_to_close_the_drawer_of_gameboard_S_8451-01%29%2C_wood_-_Museo_Egizio_%28Turin%29_S_8451_03_p03.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 4288
+    },
+    {
+      "article": "File:Becquerel plate.jpg",
+      "credit": "Henri Becquerel",
+      "description": "Photographic plate made by Henri Becquerel showing effects of exposure to radioactivity.",
+      "file": "Becquerel plate.jpg",
+      "height": 397,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Becquerel_plate.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Becquerel_plate.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Becquerel_plate.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 492
+    },
+    {
+      "article": "File:Marie Curie's chemistry lab, Musée Curie.jpg",
+      "credit": "The wub",
+      "description": "Marie Curie's chemistry lab, Musée Curie",
+      "file": "Marie Curie's chemistry lab, Musée Curie.jpg",
+      "height": 3072,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Marie_Curie%27s_chemistry_lab,_Mus%C3%A9e_Curie.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Marie_Curie%27s_chemistry_lab%2C_Mus%C3%A9e_Curie.jpg/960px-Marie_Curie%27s_chemistry_lab%2C_Mus%C3%A9e_Curie.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Marie_Curie%27s_chemistry_lab%2C_Mus%C3%A9e_Curie.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 4080
+    },
+    {
+      "article": "File:Pitchblende schlema-alberoda.JPG",
+      "credit": "Geomartin",
+      "description": "Pitchblende from Niederschlema-Alberoda deposit, Saxony, Germany.",
+      "file": "Pitchblende schlema-alberoda.JPG",
+      "height": 1947,
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pitchblende_schlema-alberoda.JPG",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Pitchblende_schlema-alberoda.JPG/960px-Pitchblende_schlema-alberoda.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Pitchblende_schlema-alberoda.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2617
+    },
+    {
+      "article": "File:Radium Dial.jpg",
+      "credit": "Arma95",
+      "description": "Radioluminescence. A 50's Radium Dial, previously exposed tu UV-A light",
+      "file": "Radium Dial.jpg",
+      "height": 340,
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Radium_Dial.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/8/88/Radium_Dial.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/88/Radium_Dial.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 340
+    }
+  ],
+  "discovery-of-x-rays-rontgen-1895": [
+    {
+      "article": "File:Crookes tube-in use-lateral view-2 prPNr°09.jpg",
+      "credit": "D-Kuru",
+      "description": "Lateral view of a sort of a Crookes tube described in the german Wikipedia (in use)",
+      "file": "Crookes tube-in use-lateral view-2 prPNr°09.jpg",
+      "height": 1532,
+      "license": "CC BY-SA 3.0 at",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Crookes_tube-in_use-lateral_view-2_prPNr%C2%B009.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Crookes_tube-in_use-lateral_view-2_prPNr%C2%B009.jpg/960px-Crookes_tube-in_use-lateral_view-2_prPNr%C2%B009.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Crookes_tube-in_use-lateral_view-2_prPNr%C2%B009.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1841
+    },
+    {
+      "article": "File:Fluoroscopy procedure 1909.jpg",
+      "credit": "Edwin J. Houston",
+      "description": "Woman having a fluoroscopy of the spine in 1909, using the earliest type of x-ray apparatus. The early Crookes x-ray tube supported by the pole is covered with a lead shield so it only emits a beam to",
+      "file": "Fluoroscopy procedure 1909.jpg",
+      "height": 1196,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fluoroscopy_procedure_1909.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Fluoroscopy_procedure_1909.jpg/960px-Fluoroscopy_procedure_1909.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/01/Fluoroscopy_procedure_1909.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1510
+    },
+    {
+      "article": "File:Typical \"Roentgen\" equipments (1905) (14571414038).jpg",
+      "credit": "Internet Archive Book Images",
+      "description": "Identifier: typicalroentgene00jame (find matches) Title: Typical \"Roentgen\" equipments .. Year: 1905 (1900s) Authors: James G. Biddle Company Subjects: X-rays Radiography Publisher: Philadelphia : Jam",
+      "file": "Typical \"Roentgen\" equipments (1905) (14571414038).jpg",
+      "height": 2372,
+      "license": "No restrictions",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Typical_%22Roentgen%22_equipments_(1905)_(14571414038).jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Typical_%22Roentgen%22_equipments_%281905%29_%2814571414038%29.jpg/960px-Typical_%22Roentgen%22_equipments_%281905%29_%2814571414038%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Typical_%22Roentgen%22_equipments_%281905%29_%2814571414038%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1924
+    },
+    {
+      "article": "File:First medical X-ray by Wilhelm Röntgen of his wife Anna Bertha Ludwig's hand - 18951222.jpg",
+      "credit": "Wilhelm Röntgen",
+      "description": "Hand mit Ringen (Hand with Rings): a print of one of the first X-rays by Wilhelm Röntgen (1845–1923) of the left hand of his wife Anna Bertha Ludwig. It was presented to Professor Ludwig Zehnder of th",
+      "file": "First medical X-ray by Wilhelm Röntgen of his wife Anna Bertha Ludwig's hand - 18951222.jpg",
+      "height": 4876,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:First_medical_X-ray_by_Wilhelm_R%C3%B6ntgen_of_his_wife_Anna_Bertha_Ludwig%27s_hand_-_18951222.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/First_medical_X-ray_by_Wilhelm_R%C3%B6ntgen_of_his_wife_Anna_Bertha_Ludwig%27s_hand_-_18951222.jpg/960px-First_medical_X-ray_by_Wilhelm_R%C3%B6ntgen_of_his_wife_Anna_Bertha_Ludwig%27s_hand_-_18951222.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/79/First_medical_X-ray_by_Wilhelm_R%C3%B6ntgen_of_his_wife_Anna_Bertha_Ludwig%27s_hand_-_18951222.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3391
+    },
+    {
+      "article": "File:Jaccoud arthropathy hand x-ray front.jpg",
+      "credit": "User:Prashanthsaddala",
+      "description": "Front X-Ray of a hand affected by en:Jaccoud arthropathy.",
+      "file": "Jaccoud arthropathy hand x-ray front.jpg",
+      "height": 600,
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jaccoud_arthropathy_hand_x-ray_front.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/7/71/Jaccoud_arthropathy_hand_x-ray_front.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/71/Jaccoud_arthropathy_hand_x-ray_front.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 462
+    },
+    {
+      "article": "File:Anteroposterior ankle radiograph showing the comminuted Salter-Harris three distal tibia fracture, with a depressed articular ‘die-punch’fragment.jpg",
+      "credit": "Kennedy et al.",
+      "description": "Figure 5 Anteroposterior ankle radiograph showing the comminuted Salter-Harris three distal tibia fracture, with a depressed articular ‘die-punch’fragment.",
+      "file": "Anteroposterior ankle radiograph showing the comminuted Salter-Harris three distal tibia fracture, with a depressed articular ‘die-punch’fragment.jpg",
+      "height": 846,
+      "license": "CC BY 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Anteroposterior_ankle_radiograph_showing_the_comminuted_Salter-Harris_three_distal_tibia_fracture,_with_a_depressed_articular_%E2%80%98die-punch%E2%80%99fragment.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Anteroposterior_ankle_radiograph_showing_the_comminuted_Salter-Harris_three_distal_tibia_fracture%2C_with_a_depressed_articular_%E2%80%98die-punch%E2%80%99fragment.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Anteroposterior_ankle_radiograph_showing_the_comminuted_Salter-Harris_three_distal_tibia_fracture%2C_with_a_depressed_articular_%E2%80%98die-punch%E2%80%99fragment.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 682
+    }
+  ],
   "eddington-1919-eclipse-einstein": [
     {
       "article": "File:Gravitational Lensing Diagram (2018-23-4149-Image).png",
@@ -2952,6 +3174,154 @@ window.PAGE_IMAGES = {
       "width": 1655
     }
   ],
+  "franklin-kite-and-lightning-rod": [
+    {
+      "article": "File:Lightning striking the Eiffel Tower - NOAA.jpg",
+      "credit": "Gabriel Loppé",
+      "description": "Lightning striking the Eiffel Tower, June 3, 1902, at 9:20 P.M. This is one of the earliest photographs of lightning in an urban setting In: \"Thunder and Lightning\", Camille Flammarion, translated by ",
+      "file": "Lightning striking the Eiffel Tower - NOAA.jpg",
+      "height": 1624,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lightning_striking_the_Eiffel_Tower_-_NOAA.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Lightning_striking_the_Eiffel_Tower_-_NOAA.jpg/960px-Lightning_striking_the_Eiffel_Tower_-_NOAA.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Lightning_striking_the_Eiffel_Tower_-_NOAA.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1072
+    },
+    {
+      "article": "File:Joseph Siffrein Duplessis - Benjamin Franklin - Google Art Project.jpg",
+      "credit": "Joseph-Siffred Duplessis",
+      "description": "A painting of Benjamin Franklin ca. 1785",
+      "file": "Joseph Siffrein Duplessis - Benjamin Franklin - Google Art Project.jpg",
+      "height": 4000,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Joseph_Siffrein_Duplessis_-_Benjamin_Franklin_-_Google_Art_Project.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Joseph_Siffrein_Duplessis_-_Benjamin_Franklin_-_Google_Art_Project.jpg/960px-Joseph_Siffrein_Duplessis_-_Benjamin_Franklin_-_Google_Art_Project.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/87/Joseph_Siffrein_Duplessis_-_Benjamin_Franklin_-_Google_Art_Project.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3249
+    },
+    {
+      "article": "File:Benjamin Franklin Lightning Experiment 1752.jpg",
+      "credit": "Currier & Ives, New York",
+      "description": "Franklin's Experiment, June 1752Demonstrating the identity of Lightning and Electricity, from which he invented the Lightning Rod.",
+      "file": "Benjamin Franklin Lightning Experiment 1752.jpg",
+      "height": 1076,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Benjamin_Franklin_Lightning_Experiment_1752.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Benjamin_Franklin_Lightning_Experiment_1752.jpg/960px-Benjamin_Franklin_Lightning_Experiment_1752.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/78/Benjamin_Franklin_Lightning_Experiment_1752.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1536
+    },
+    {
+      "article": "File:Benjamin West, English (born America) - Benjamin Franklin Drawing Electricity from the Sky - Google Art Project.jpg",
+      "credit": "Benjamin West",
+      "description": "",
+      "file": "Benjamin West, English (born America) - Benjamin Franklin Drawing Electricity from the Sky - Google Art Project.jpg",
+      "height": 5413,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Benjamin_West,_English_(born_America)_-_Benjamin_Franklin_Drawing_Electricity_from_the_Sky_-_Google_Art_Project.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Benjamin_West%2C_English_%28born_America%29_-_Benjamin_Franklin_Drawing_Electricity_from_the_Sky_-_Google_Art_Project.jpg/960px-Benjamin_West%2C_English_%28born_America%29_-_Benjamin_Franklin_Drawing_Electricity_from_the_Sky_-_Google_Art_Project.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Benjamin_West%2C_English_%28born_America%29_-_Benjamin_Franklin_Drawing_Electricity_from_the_Sky_-_Google_Art_Project.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 4039
+    },
+    {
+      "article": "File:Cloud cumulonimbus at baltic sea(1).jpg",
+      "credit": "Arnold Paul",
+      "description": "Cumulonimbus cloud at the Baltic Sea near island of Öland, Sweden.",
+      "file": "Cloud cumulonimbus at baltic sea(1).jpg",
+      "height": 2448,
+      "license": "CC BY-SA 2.5",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cloud_cumulonimbus_at_baltic_sea(1).jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Cloud_cumulonimbus_at_baltic_sea%281%29.jpg/960px-Cloud_cumulonimbus_at_baltic_sea%281%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Cloud_cumulonimbus_at_baltic_sea%281%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3264
+    },
+    {
+      "article": "File:Lightning rod, Woodland Plantation House, LaPlace, Louisiana.jpg",
+      "credit": "Infrogmation of New Orleans",
+      "description": "Lightning rod, Woodland Plantation House, LaPlace, Louisiana",
+      "file": "Lightning rod, Woodland Plantation House, LaPlace, Louisiana.jpg",
+      "height": 3888,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lightning_rod,_Woodland_Plantation_House,_LaPlace,_Louisiana.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Lightning_rod%2C_Woodland_Plantation_House%2C_LaPlace%2C_Louisiana.jpg/960px-Lightning_rod%2C_Woodland_Plantation_House%2C_LaPlace%2C_Louisiana.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Lightning_rod%2C_Woodland_Plantation_House%2C_LaPlace%2C_Louisiana.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 5184
+    }
+  ],
+  "galileo-falling-objects-apollo-15": [
+    {
+      "article": "File:Aristotle Altemps Inv8575.jpg",
+      "credit": "After Lysippos",
+      "description": "Bust of Aristotle. Marble, Roman copy after a Greek bronze original by Lysippos from 330 BC; the alabaster mantle is a modern addition.",
+      "file": "Aristotle Altemps Inv8575.jpg",
+      "height": 2275,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aristotle_Altemps_Inv8575.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Aristotle_Altemps_Inv8575.jpg/960px-Aristotle_Altemps_Inv8575.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Aristotle_Altemps_Inv8575.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1700
+    },
+    {
+      "article": "File:Justus Sustermans - Portrait of Galileo Galilei (Uffizi).jpg",
+      "credit": "Justus Sustermans",
+      "description": "",
+      "file": "Justus Sustermans - Portrait of Galileo Galilei (Uffizi).jpg",
+      "height": 2500,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Justus_Sustermans_-_Portrait_of_Galileo_Galilei_(Uffizi).jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Justus_Sustermans_-_Portrait_of_Galileo_Galilei_%28Uffizi%29.jpg/960px-Justus_Sustermans_-_Portrait_of_Galileo_Galilei_%28Uffizi%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Justus_Sustermans_-_Portrait_of_Galileo_Galilei_%28Uffizi%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2113
+    },
+    {
+      "article": "File:Piano inclinato, Museo Galileo, Florence, Inv. 104, 224108.jpg",
+      "credit": "Zde",
+      "description": "Inclined plane, anonymous, early 19th century. Wood, iron, brass, 5440 x 390 x 1240 mm. Museo Galileo, Florence, Inv. 1041.",
+      "file": "Piano inclinato, Museo Galileo, Florence, Inv. 104, 224108.jpg",
+      "height": 4024,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Piano_inclinato,_Museo_Galileo,_Florence,_Inv._104,_224108.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Piano_inclinato%2C_Museo_Galileo%2C_Florence%2C_Inv._104%2C_224108.jpg/960px-Piano_inclinato%2C_Museo_Galileo%2C_Florence%2C_Inv._104%2C_224108.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Piano_inclinato%2C_Museo_Galileo%2C_Florence%2C_Inv._104%2C_224108.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 6048
+    },
+    {
+      "article": "File:The Leaning Tower of Pisa SB.jpeg",
+      "credit": "Saffron Blaze",
+      "description": "The Leaning Tower of Pisa",
+      "file": "The Leaning Tower of Pisa SB.jpeg",
+      "height": 3875,
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Leaning_Tower_of_Pisa_SB.jpeg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/The_Leaning_Tower_of_Pisa_SB.jpeg/960px-The_Leaning_Tower_of_Pisa_SB.jpeg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/66/The_Leaning_Tower_of_Pisa_SB.jpeg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2544
+    },
+    {
+      "article": "File:Apollo 15 F&H.jpg",
+      "credit": "NASA",
+      "description": "The feather and the hammer on the lunar surface after Galileo experiment",
+      "file": "Apollo 15 F&H.jpg",
+      "height": 2359,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Apollo_15_F%26H.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Apollo_15_F%26H.jpg/960px-Apollo_15_F%26H.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Apollo_15_F%26H.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2340
+    },
+    {
+      "article": "File:A single white feather closeup.jpg",
+      "credit": "Joao Estevao Andrade de Freitas",
+      "description": "A single white feather closeup.",
+      "file": "A single white feather closeup.jpg",
+      "height": 1365,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_single_white_feather_closeup.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/A_single_white_feather_closeup.jpg/960px-A_single_white_feather_closeup.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/48/A_single_white_feather_closeup.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1024
+    }
+  ],
   "galileo-moons-of-jupiter-1610": [
     {
       "article": "File:Galileo telescope replica.jpg",
@@ -3024,6 +3394,80 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/2020_Lornetka_Baigish_8x30.jpg/960px-2020_Lornetka_Baigish_8x30.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/2020_Lornetka_Baigish_8x30.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 4670
+    }
+  ],
+  "galvani-frog-legs-volta-battery": [
+    {
+      "article": "File:GALVANI; DE VIRIBUS ELECTRICITATIS Wellcome L0032018.jpg",
+      "credit": "",
+      "description": "Galvani, Luigi 1737-1798. L. Galvani, De viribus electricitatis in motu musculari commentarius, cum J. Aldini dissertatione et notis. Acc. epistolae ad animalis electricitatis theoriam pertinentes. Mu",
+      "file": "GALVANI; DE VIRIBUS ELECTRICITATIS Wellcome L0032018.jpg",
+      "height": 3672,
+      "license": "CC BY 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:GALVANI;_DE_VIRIBUS_ELECTRICITATIS_Wellcome_L0032018.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/GALVANI%3B_DE_VIRIBUS_ELECTRICITATIS_Wellcome_L0032018.jpg/960px-GALVANI%3B_DE_VIRIBUS_ELECTRICITATIS_Wellcome_L0032018.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/20/GALVANI%3B_DE_VIRIBUS_ELECTRICITATIS_Wellcome_L0032018.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 4978
+    },
+    {
+      "article": "File:Luigi Galvani Experiment.jpeg",
+      "credit": "Luigi Galvani",
+      "description": "Luigi Galvani experiment on frogs legs. Original link (no more available): http://www.ieee-virtual-museum.org/collection/people.php?id=1234675&lid=1",
+      "file": "Luigi Galvani Experiment.jpeg",
+      "height": 2018,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Luigi_Galvani_Experiment.jpeg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Luigi_Galvani_Experiment.jpeg/960px-Luigi_Galvani_Experiment.jpeg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/29/Luigi_Galvani_Experiment.jpeg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2808
+    },
+    {
+      "article": "File:Green Frog Rana clamitans Facing Left 3008px.jpg",
+      "credit": "Photo by and (c)2007 Derek Ramsey (Ram-Man)",
+      "description": "Photograph of a Green Frogen (Rana clamitans en ). Photo taken at the Tyler Arboretum.",
+      "file": "Green Frog Rana clamitans Facing Left 3008px.jpg",
+      "height": 2000,
+      "license": "GFDL 1.2",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Green_Frog_Rana_clamitans_Facing_Left_3008px.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Green_Frog_Rana_clamitans_Facing_Left_3008px.jpg/960px-Green_Frog_Rana_clamitans_Facing_Left_3008px.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/50/Green_Frog_Rana_clamitans_Facing_Left_3008px.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3008
+    },
+    {
+      "article": "File:ETH-BIB-Volta, Alessandro (1745-1827)-Portrait-Portr 02303.tif",
+      "credit": "Unbekannt",
+      "description": "",
+      "file": "ETH-BIB-Volta, Alessandro (1745-1827)-Portrait-Portr 02303.tif",
+      "height": 2111,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:ETH-BIB-Volta,_Alessandro_(1745-1827)-Portrait-Portr_02303.tif",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/ETH-BIB-Volta%2C_Alessandro_%281745-1827%29-Portrait-Portr_02303.tif/lossy-page1-960px-ETH-BIB-Volta%2C_Alessandro_%281745-1827%29-Portrait-Portr_02303.tif.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/ETH-BIB-Volta%2C_Alessandro_%281745-1827%29-Portrait-Portr_02303.tif?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1572
+    },
+    {
+      "article": "File:Voltaic pile 2.jpg",
+      "credit": "Tiia Monto",
+      "description": "Voltaic pile, first chemical storage battery in Deutsches Museum, Munich.",
+      "file": "Voltaic pile 2.jpg",
+      "height": 3961,
+      "license": "CC BY 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Voltaic_pile_2.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Voltaic_pile_2.jpg/960px-Voltaic_pile_2.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/84/Voltaic_pile_2.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1620
+    },
+    {
+      "article": "File:Batteries.jpg",
+      "credit": "en:User:Brianiac",
+      "description": "Various batteries: two 9-volt, two \"AAA\", two \"AA\", and one each of \"C\", \"D\", a cordless phone battery, a camcorder battery, and a 2-meter handheld ham radio battery",
+      "file": "Batteries.jpg",
+      "height": 214,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Batteries.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Batteries.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Batteries.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 300
     }
   ],
   "halleys-comet-prediction": [
@@ -3246,6 +3690,302 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Providing_clean%2C_safe_water_%287179618715%29.jpg/960px-Providing_clean%2C_safe_water_%287179618715%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "url": "https://upload.wikimedia.org/wikipedia/commons/9/93/Providing_clean%2C_safe_water_%287179618715%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 4032
+    }
+  ],
+  "magdeburg-hemispheres-1650s": [
+    {
+      "article": "File:Top of Atmosphere.jpg",
+      "credit": "NASA Earth Observatory",
+      "description": "View of the crescent moon through the top of the Earth's atmosphere. Photographed above 21.5°N, 113.3°E by International Space Station crew Expedition 13 over the South China Sea, just south of Macau ",
+      "file": "Top of Atmosphere.jpg",
+      "height": 2010,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Top_of_Atmosphere.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Top_of_Atmosphere.jpg/960px-Top_of_Atmosphere.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/be/Top_of_Atmosphere.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3027
+    },
+    {
+      "article": "File:VGuericke1stAirPump.jpg",
+      "credit": "Ottonis de Guericke",
+      "description": "von Guericke's 1st Air Pump, Experimenta Nova (ut vocantur) De Vacuo Spatio (1672) Fig. 1, p. 74.",
+      "file": "VGuericke1stAirPump.jpg",
+      "height": 676,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:VGuericke1stAirPump.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/e/eb/VGuericke1stAirPump.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/eb/VGuericke1stAirPump.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 916
+    },
+    {
+      "article": "File:Magdeburg Hemispheres.jpg",
+      "credit": "University of Dundee Museum Services",
+      "description": "Magdeburg Hemispheres, from the University of Dundee Museum Collections.",
+      "file": "Magdeburg Hemispheres.jpg",
+      "height": 359,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Magdeburg_Hemispheres.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/1/16/Magdeburg_Hemispheres.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/16/Magdeburg_Hemispheres.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 500
+    },
+    {
+      "article": "File:Teams of horses trying unsuccessfully to pull apart vacuum-filled copper spheres, also depicted in detail above, in Magdeburg demonstration for Emperor Ferdinand III LCCN92518531.tif",
+      "credit": "Guericke, Otto von, 1602-1686.",
+      "description": "Title: Teams of horses trying unsuccessfully to pull apart vacuum-filled copper spheres, also depicted in detail above, in Magdeburg demonstration for Emperor Ferdinand III Abstract/medium: 1 print : ",
+      "file": "Teams of horses trying unsuccessfully to pull apart vacuum-filled copper spheres, also depicted in detail above, in Magdeburg demonstration for Emperor Ferdinand III LCCN92518531.tif",
+      "height": 1148,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Teams_of_horses_trying_unsuccessfully_to_pull_apart_vacuum-filled_copper_spheres,_also_depicted_in_detail_above,_in_Magdeburg_demonstration_for_Emperor_Ferdinand_III_LCCN92518531.tif",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Teams_of_horses_trying_unsuccessfully_to_pull_apart_vacuum-filled_copper_spheres%2C_also_depicted_in_detail_above%2C_in_Magdeburg_demonstration_for_Emperor_Ferdinand_III_LCCN92518531.tif/lossy-page1-960px-thumbnail.tif.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Teams_of_horses_trying_unsuccessfully_to_pull_apart_vacuum-filled_copper_spheres%2C_also_depicted_in_detail_above%2C_in_Magdeburg_demonstration_for_Emperor_Ferdinand_III_LCCN92518531.tif?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1536
+    },
+    {
+      "article": "File:Pranishnikoff Flammarion Experience des hemispheres de Magdeburg.jpg",
+      "credit": "Ivan Pranishnikoff",
+      "description": "The Magdeburg hemispheres experiment, 1650. Drawing published in Camille Flammarion \"L' atmosphère météorologie populaire. Paris: Librairie Hachette et Cie, 1888\". Digitized and published in ETH Züric",
+      "file": "Pranishnikoff Flammarion Experience des hemispheres de Magdeburg.jpg",
+      "height": 1504,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pranishnikoff_Flammarion_Experience_des_hemispheres_de_Magdeburg.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Pranishnikoff_Flammarion_Experience_des_hemispheres_de_Magdeburg.jpg/960px-Pranishnikoff_Flammarion_Experience_des_hemispheres_de_Magdeburg.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Pranishnikoff_Flammarion_Experience_des_hemispheres_de_Magdeburg.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1992
+    },
+    {
+      "article": "File:Magdeburg hemispheres small.png",
+      "credit": "Adolphe Ganot",
+      "description": "Drawing of a small pair of Magdeburg hemispheres from 1870s, used for demonstrating atmospheric pressure in natural philosophy classes. About 4-5 inches diameter. Magdeburg hemispheres were invented b",
+      "file": "Magdeburg hemispheres small.png",
+      "height": 431,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Magdeburg_hemispheres_small.png",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Magdeburg_hemispheres_small.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Magdeburg_hemispheres_small.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 245
+    }
+  ],
+  "mendeleev-periodic-table-gallium": [
+    {
+      "article": "File:The Elements Sampled light.jpg",
+      "credit": "Pablo Carlos Budassi",
+      "description": "This table of elements shows examples of everyday objects that contain each element. The boxes also display the year of discovery and some icons marking known properties. Besides the standard elements",
+      "file": "The Elements Sampled light.jpg",
+      "height": 1900,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Elements_Sampled_light.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/The_Elements_Sampled_light.jpg/960px-The_Elements_Sampled_light.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/The_Elements_Sampled_light.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2800
+    },
+    {
+      "article": "File:Mendeleev law.jpg",
+      "credit": "Serge Lachinov (обработка для wiki)",
+      "description": "Handwritten version of elements system (Mendeleev's periodic law), based on atomic weight and chemical resemblance. D.Mendeleev 17.02.1869",
+      "file": "Mendeleev law.jpg",
+      "height": 1616,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mendeleev_law.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Mendeleev_law.jpg/960px-Mendeleev_law.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/91/Mendeleev_law.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1120
+    },
+    {
+      "article": "File:First Version of the Periodic Table.gif",
+      "credit": "GArthurL Montreal",
+      "description": "The first organization of the elements that was designed by Dimitri Mendeleev.",
+      "file": "First Version of the Periodic Table.gif",
+      "height": 256,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:First_Version_of_the_Periodic_Table.gif",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ec/First_Version_of_the_Periodic_Table.gif?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/First_Version_of_the_Periodic_Table.gif?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 436
+    },
+    {
+      "article": "File:Mendeleev's periodic table (1869 year).jpg",
+      "credit": "Dmitri Mendeleev",
+      "description": "Mendeleev's рeriodic table (1869 year, the first edition)",
+      "file": "Mendeleev's periodic table (1869 year).jpg",
+      "height": 784,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mendeleev%27s_periodic_table_(1869_year).jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Mendeleev%27s_periodic_table_%281869_year%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Mendeleev%27s_periodic_table_%281869_year%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 619
+    },
+    {
+      "article": "File:Gallium crystals 1.JPG",
+      "credit": "Maxim Bilovitskiy",
+      "description": "Crystals of gallium metal obtained from gallium supersaturated solution. Made in home conditions",
+      "file": "Gallium crystals 1.JPG",
+      "height": 1681,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gallium_crystals_1.JPG",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Gallium_crystals_1.JPG/960px-Gallium_crystals_1.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Gallium_crystals_1.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2438
+    },
+    {
+      "article": "File:Periodic table HMNS.jpg",
+      "credit": "Ed Uthman, Houston, Texas, USA",
+      "description": "Display of the periodic table of the elements, complete with samples of many of them, in the Houston (Texas, USA) Museum of Natural Science, photographed on 26 June 2010.",
+      "file": "Periodic table HMNS.jpg",
+      "height": 4032,
+      "license": "CC BY 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Periodic_table_HMNS.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Periodic_table_HMNS.jpg/960px-Periodic_table_HMNS.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Periodic_table_HMNS.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 6048
+    }
+  ],
+  "michael-faraday-electromagnetic-induction-1831": [
+    {
+      "article": "File:Bookbinding of repeat foliate pattern MET DP-14636-043.jpg",
+      "credit": "Creator:William Sheldon",
+      "description": "British, possibly Barcheston or Bordesley; Bookbinding; Textiles-Tapestries",
+      "file": "Bookbinding of repeat foliate pattern MET DP-14636-043.jpg",
+      "height": 4000,
+      "license": "CC0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bookbinding_of_repeat_foliate_pattern_MET_DP-14636-043.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Bookbinding_of_repeat_foliate_pattern_MET_DP-14636-043.jpg/960px-Bookbinding_of_repeat_foliate_pattern_MET_DP-14636-043.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Bookbinding_of_repeat_foliate_pattern_MET_DP-14636-043.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3200
+    },
+    {
+      "article": "File:Antique-books-woodward.jpg",
+      "credit": "Liam Quin",
+      "description": "Woodward’s History of Wales is shown open to the title page. It’s propped up by an old Latin-English dictionary.",
+      "file": "Antique-books-woodward.jpg",
+      "height": 1017,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Antique-books-woodward.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Antique-books-woodward.jpg/960px-Antique-books-woodward.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Antique-books-woodward.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 981
+    },
+    {
+      "article": "File:M Faraday Lab H Moore.jpg",
+      "credit": "Harriet Jane Moore",
+      "description": "Michael Faraday in his lab, by Harriet Moore",
+      "file": "M Faraday Lab H Moore.jpg",
+      "height": 917,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:M_Faraday_Lab_H_Moore.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/M_Faraday_Lab_H_Moore.jpg/960px-M_Faraday_Lab_H_Moore.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/M_Faraday_Lab_H_Moore.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1361
+    },
+    {
+      "article": "File:Horseshoe magnet metal shavings.jpg",
+      "credit": "Maciej J. Mrowinski",
+      "description": "Horseshoe magnet with metal shavings.",
+      "file": "Horseshoe magnet metal shavings.jpg",
+      "height": 3697,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Horseshoe_magnet_metal_shavings.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Horseshoe_magnet_metal_shavings.jpg/960px-Horseshoe_magnet_metal_shavings.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Horseshoe_magnet_metal_shavings.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 5546
+    },
+    {
+      "article": "File:Induction experiment.png",
+      "credit": "J. Lambert",
+      "description": "Drawing of Michael Faraday's 1831 experiment showing electromagnetic induction between coils of wire, using 19th century apparatus, from an 1892 textbook on electricity. On the right is a liquid batte",
+      "file": "Induction experiment.png",
+      "height": 625,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Induction_experiment.png",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Induction_experiment.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Induction_experiment.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 826
+    },
+    {
+      "article": "File:2013-10-03 Fierza Hydroelectric Power Station, Albania 0632.jpg",
+      "credit": "You may re-use this image under the terms of the license using the following…",
+      "description": "Fierza Hydroelectric Power Station in Albania",
+      "file": "2013-10-03 Fierza Hydroelectric Power Station, Albania 0632.jpg",
+      "height": 3648,
+      "license": "CC BY 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2013-10-03_Fierza_Hydroelectric_Power_Station,_Albania_0632.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/2013-10-03_Fierza_Hydroelectric_Power_Station%2C_Albania_0632.jpg/960px-2013-10-03_Fierza_Hydroelectric_Power_Station%2C_Albania_0632.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/0a/2013-10-03_Fierza_Hydroelectric_Power_Station%2C_Albania_0632.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 5472
+    }
+  ],
+  "newton-gravity-apple-and-moon": [
+    {
+      "article": "File:Woolsthorpe Manor - west facade.jpg",
+      "credit": "DeFacto",
+      "description": "Woolsthorpe Manor, Woolsthorpe-by-Colsterworth, Lincolnshire, England. This house was the birthplace and the family home of Sir Isaac Newton.",
+      "file": "Woolsthorpe Manor - west facade.jpg",
+      "height": 2129,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Woolsthorpe_Manor_-_west_facade.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Woolsthorpe_Manor_-_west_facade.jpg/960px-Woolsthorpe_Manor_-_west_facade.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Woolsthorpe_Manor_-_west_facade.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2769
+    },
+    {
+      "article": "File:Newtons apple tree at Woolsthorpe Manor.jpg",
+      "credit": "Arthurmarris",
+      "description": "This is a photo of Isaac Newton's apple tree, with the house where he was born in the back ground.",
+      "file": "Newtons apple tree at Woolsthorpe Manor.jpg",
+      "height": 480,
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Newtons_apple_tree_at_Woolsthorpe_Manor.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Newtons_apple_tree_at_Woolsthorpe_Manor.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Newtons_apple_tree_at_Woolsthorpe_Manor.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 640
+    },
+    {
+      "article": "File:Full Moon Luc Viatour.jpg",
+      "credit": "Luc Viatour",
+      "description": "Nearly Full Moon view from earth in Belgium (Hamois).",
+      "file": "Full Moon Luc Viatour.jpg",
+      "height": 1424,
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Full_Moon_Luc_Viatour.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Full_Moon_Luc_Viatour.jpg/960px-Full_Moon_Luc_Viatour.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Full_Moon_Luc_Viatour.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1411
+    },
+    {
+      "article": "File:Newtonsmountainv=5000.gif",
+      "credit": "Lookang many thanks to author of original simulation = Todd Timberlake…",
+      "description": "In this experiment Newton visualizes a cannon on top of a very high mountain. If there were no forces of gravitation or air resistance, then the cannonball should follow a straight line away from Eart",
+      "file": "Newtonsmountainv=5000.gif",
+      "height": 248,
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Newtonsmountainv%3D5000.gif",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/6/65/Newtonsmountainv%3D5000.gif?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/65/Newtonsmountainv%3D5000.gif?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 298
+    },
+    {
+      "article": "File:Newtonsmountainv=7300.gif",
+      "credit": "Lookang many thanks to author of original simulation = Todd Timberlake…",
+      "description": "In this experiment Newton visualizes a cannon on top of a very high mountain. If there were no forces of gravitation or air resistance, then the cannonball should follow a straight line away from Eart",
+      "file": "Newtonsmountainv=7300.gif",
+      "height": 248,
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Newtonsmountainv%3D7300.gif",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/1/12/Newtonsmountainv%3D7300.gif?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/12/Newtonsmountainv%3D7300.gif?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 298
+    },
+    {
+      "article": "File:NASA-Apollo8-Dec24-Earthrise.jpg",
+      "credit": "NASA/Bill Anders",
+      "description": "Taken by Apollo 8 crewmember Bill Anders on December 24, 1968, at mission time 075:49:07 [8] (16:40 UTC), while in orbit around the Moon, showing the Earth rising for the third time above the lunar ho",
+      "file": "NASA-Apollo8-Dec24-Earthrise.jpg",
+      "height": 2400,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:NASA-Apollo8-Dec24-Earthrise.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/NASA-Apollo8-Dec24-Earthrise.jpg/960px-NASA-Apollo8-Dec24-Earthrise.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/NASA-Apollo8-Dec24-Earthrise.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2400
     }
   ],
   "nome-serum-run-1925": [
@@ -3680,6 +4420,154 @@ window.PAGE_IMAGES = {
       "width": 2309
     }
   ],
+  "priestley-lavoisier-and-oxygen": [
+    {
+      "article": "File:Bernières' immense burning glass - DPLA - 4faca3a5c46791b9c5d493eca2258a0d.jpg",
+      "credit": "Cazin, Achille, 1832-1877; Laplante, C; Jahandier, A",
+      "description": "Engraved plate illustrates M. de Bernières' immense burning glass, capable of causing combustion through the use of lenses and sunlight. Sunlight passes through two lenses projected onto a combustible",
+      "file": "Bernières' immense burning glass - DPLA - 4faca3a5c46791b9c5d493eca2258a0d.jpg",
+      "height": 3414,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Berni%C3%A8res%27_immense_burning_glass_-_DPLA_-_4faca3a5c46791b9c5d493eca2258a0d.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Berni%C3%A8res%27_immense_burning_glass_-_DPLA_-_4faca3a5c46791b9c5d493eca2258a0d.jpg/960px-Berni%C3%A8res%27_immense_burning_glass_-_DPLA_-_4faca3a5c46791b9c5d493eca2258a0d.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/46/Berni%C3%A8res%27_immense_burning_glass_-_DPLA_-_4faca3a5c46791b9c5d493eca2258a0d.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 4523
+    },
+    {
+      "article": "File:HgOpowder.jpg",
+      "credit": "Materialscientist (talk)",
+      "description": "HgO powder",
+      "file": "HgOpowder.jpg",
+      "height": 330,
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:HgOpowder.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b4/HgOpowder.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b4/HgOpowder.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 500
+    },
+    {
+      "article": "File:2006-02-25 candle-flame with colour-shift B.jpg",
+      "credit": "",
+      "description": "",
+      "file": "2006-02-25 candle-flame with colour-shift B.jpg",
+      "height": 1728,
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2006-02-25_candle-flame_with_colour-shift_B.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/2006-02-25_candle-flame_with_colour-shift_B.jpg/960px-2006-02-25_candle-flame_with_colour-shift_B.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/56/2006-02-25_candle-flame_with_colour-shift_B.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1144
+    },
+    {
+      "article": "File:Домовая мышь (Mus musculus), Москва.jpg",
+      "credit": "Dion Art",
+      "description": "Mus musculus",
+      "file": "Домовая мышь (Mus musculus), Москва.jpg",
+      "height": 1902,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%94%D0%BE%D0%BC%D0%BE%D0%B2%D0%B0%D1%8F_%D0%BC%D1%8B%D1%88%D1%8C_(Mus_musculus),_%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/%D0%94%D0%BE%D0%BC%D0%BE%D0%B2%D0%B0%D1%8F_%D0%BC%D1%8B%D1%88%D1%8C_%28Mus_musculus%29%2C_%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0.jpg/960px-%D0%94%D0%BE%D0%BC%D0%BE%D0%B2%D0%B0%D1%8F_%D0%BC%D1%8B%D1%88%D1%8C_%28Mus_musculus%29%2C_%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e5/%D0%94%D0%BE%D0%BC%D0%BE%D0%B2%D0%B0%D1%8F_%D0%BC%D1%8B%D1%88%D1%8C_%28Mus_musculus%29%2C_%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3166
+    },
+    {
+      "article": "File:Portrait of Antoine-Laurent Lavoisier and his wife.jpg",
+      "credit": "Jacques-Louis David",
+      "description": "Portrait of Monsieur de Lavoisier and his Wife, chemist Marie-Anne Pierrette Paulze",
+      "file": "Portrait of Antoine-Laurent Lavoisier and his wife.jpg",
+      "height": 3630,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Portrait_of_Antoine-Laurent_Lavoisier_and_his_wife.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Portrait_of_Antoine-Laurent_Lavoisier_and_his_wife.jpg/960px-Portrait_of_Antoine-Laurent_Lavoisier_and_his_wife.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Portrait_of_Antoine-Laurent_Lavoisier_and_his_wife.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2755
+    },
+    {
+      "article": "File:Forest and river, air and water.jpg",
+      "credit": "Misdi ketambe",
+      "description": "",
+      "file": "Forest and river, air and water.jpg",
+      "height": 2819,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Forest_and_river,_air_and_water.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Forest_and_river%2C_air_and_water.jpg/960px-Forest_and_river%2C_air_and_water.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Forest_and_river%2C_air_and_water.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 5184
+    }
+  ],
+  "rutherford-gold-foil-nucleus-1909": [
+    {
+      "article": "File:Atom cartoon.png",
+      "credit": "Orswan",
+      "description": "A conventional cartoon diagram of an atom.",
+      "file": "Atom cartoon.png",
+      "height": 170,
+      "license": "CC0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Atom_cartoon.png",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Atom_cartoon.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Atom_cartoon.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 190
+    },
+    {
+      "article": "File:Pure Gold Foil (Talai Warq or Sonay Ka Warq).JPG",
+      "credit": "Miansari66",
+      "description": "Sonay Ka Warq/ Pure Gold Foil",
+      "file": "Pure Gold Foil (Talai Warq or Sonay Ka Warq).JPG",
+      "height": 2112,
+      "license": "CC0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pure_Gold_Foil_(Talai_Warq_or_Sonay_Ka_Warq).JPG",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Pure_Gold_Foil_%28Talai_Warq_or_Sonay_Ka_Warq%29.JPG/960px-Pure_Gold_Foil_%28Talai_Warq_or_Sonay_Ka_Warq%29.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/16/Pure_Gold_Foil_%28Talai_Warq_or_Sonay_Ka_Warq%29.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2816
+    },
+    {
+      "article": "File:Geiger-Marsden apparatus 2 CGI mock-up.jpg",
+      "credit": "Kurzon",
+      "description": "In 1913, Hans Geiger and Ernest Marsden performed a scientific experiment by which they proved the existence of the atomic nucleus by measuring how a metal foil scatters a beam of alpha particles. Thi",
+      "file": "Geiger-Marsden apparatus 2 CGI mock-up.jpg",
+      "height": 1080,
+      "license": "CC BY 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Geiger-Marsden_apparatus_2_CGI_mock-up.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/5/57/Geiger-Marsden_apparatus_2_CGI_mock-up.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/57/Geiger-Marsden_apparatus_2_CGI_mock-up.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 940
+    },
+    {
+      "article": "File:Geiger-Marsden experiment expectation and result.svg - (Indonesia).png",
+      "credit": "Kurzon",
+      "description": "A simple diagram illustrating the Geiger-Marsden experiment. The left column shows the scattering pattern that the experimenters expected to see, given the plum pudding model of the atom. The right co",
+      "file": "Geiger-Marsden experiment expectation and result.svg - (Indonesia).png",
+      "height": 1034,
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Geiger-Marsden_experiment_expectation_and_result.svg_-_(Indonesia).png",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Geiger-Marsden_experiment_expectation_and_result.svg_-_%28Indonesia%29.png/960px-Geiger-Marsden_experiment_expectation_and_result.svg_-_%28Indonesia%29.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Geiger-Marsden_experiment_expectation_and_result.svg_-_%28Indonesia%29.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1109
+    },
+    {
+      "article": "File:Rutherford-atom-for-carbon lg.jpg",
+      "credit": "Ernest Rutherford",
+      "description": "Rutherford's model for a carbon atom",
+      "file": "Rutherford-atom-for-carbon lg.jpg",
+      "height": 562,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rutherford-atom-for-carbon_lg.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Rutherford-atom-for-carbon_lg.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Rutherford-atom-for-carbon_lg.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 800
+    },
+    {
+      "article": "File:National Stadium Warsaw aerial view 2.jpg",
+      "credit": "Arne Müseler",
+      "description": "National Stadium Warsaw",
+      "file": "National Stadium Warsaw aerial view 2.jpg",
+      "height": 2349,
+      "license": "CC BY-SA 3.0 de",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:National_Stadium_Warsaw_aerial_view_2.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/National_Stadium_Warsaw_aerial_view_2.jpg/960px-National_Stadium_Warsaw_aerial_view_2.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f8/National_Stadium_Warsaw_aerial_view_2.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 4180
+    }
+  ],
   "semmelweis-handwashing-childbed-fever": [
     {
       "article": "File:Wiener AKH zur Zeit der Eroffnung im Jahre 1784.jpg",
@@ -3826,6 +4714,154 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/United_Nations_1978_Postage_Stamp_-_Global_Smallpox_Eradication.png/960px-United_Nations_1978_Postage_Stamp_-_Global_Smallpox_Eradication.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "url": "https://upload.wikimedia.org/wikipedia/commons/2/29/United_Nations_1978_Postage_Stamp_-_Global_Smallpox_Eradication.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 4815
+    }
+  ],
+  "speed-of-light-ole-romer-1676": [
+    {
+      "article": "File:Sonca Flashlight (51879369250).jpg",
+      "credit": "Joost J. Bakker IJmuiden",
+      "description": "Sonca Flashlight",
+      "file": "Sonca Flashlight (51879369250).jpg",
+      "height": 3576,
+      "license": "CC BY 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sonca_Flashlight_(51879369250).jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Sonca_Flashlight_%2851879369250%29.jpg/960px-Sonca_Flashlight_%2851879369250%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Sonca_Flashlight_%2851879369250%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 5004
+    },
+    {
+      "article": "File:Jupiter & Io - December 7 2000 (49770251337).png",
+      "credit": "Kevin M. Gill",
+      "description": "Processed using calibrated far-red (CB2) and blue filtered images of Jupiter and Io taken by Cassini on December 7 2000. NASA/JPL-Caltech/SSI/CICLOPS/Kevin M. Gill",
+      "file": "Jupiter & Io - December 7 2000 (49770251337).png",
+      "height": 1219,
+      "license": "CC BY 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jupiter_%26_Io_-_December_7_2000_(49770251337).png",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Jupiter_%26_Io_-_December_7_2000_%2849770251337%29.png/960px-Jupiter_%26_Io_-_December_7_2000_%2849770251337%29.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/18/Jupiter_%26_Io_-_December_7_2000_%2849770251337%29.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1516
+    },
+    {
+      "article": "File:Huygens Aerial telescope, 1684.jpg",
+      "credit": "Christiaan Huygens",
+      "description": "Tubeless Aerial telescope of Christiaan Huygens (1629-1695).",
+      "file": "Huygens Aerial telescope, 1684.jpg",
+      "height": 1273,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Huygens_Aerial_telescope,_1684.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Huygens_Aerial_telescope%2C_1684.jpg/960px-Huygens_Aerial_telescope%2C_1684.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Huygens_Aerial_telescope%2C_1684.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1003
+    },
+    {
+      "article": "File:Rømer original.jpg",
+      "credit": "Anonymous, based on a work by Ole Rømer (1644–1710)",
+      "description": "A diagram illustrating Rømer's determination of the speed of light. A: The Sun B: Jupiter C: immersion of Io into Jupiter's shadow at the start of an eclipse D: emergence of Io from Jupiter's shadow a",
+      "file": "Rømer original.jpg",
+      "height": 925,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:R%C3%B8mer_original.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f1/R%C3%B8mer_original.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/R%C3%B8mer_original.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 521
+    },
+    {
+      "article": "File:Laser Towards Milky Ways Centre.jpg",
+      "credit": "ESO/Yuri Beletsky (ybialets at eso.org)",
+      "description": "In mid-August 2010 ESO Photo Ambassador Yuri Beletsky snapped this photo at ESO’s Paranal Observatory, Chile. A group of astronomers were observing the centre of the Milky Way using the laser guide st",
+      "file": "Laser Towards Milky Ways Centre.jpg",
+      "height": 3631,
+      "license": "CC BY 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Laser_Towards_Milky_Ways_Centre.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Laser_Towards_Milky_Ways_Centre.jpg/960px-Laser_Towards_Milky_Ways_Centre.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Laser_Towards_Milky_Ways_Centre.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 4000
+    },
+    {
+      "article": "File:Globe of Earth, signed J Blaen, 1602, City of Prague Museum, 200489.jpg",
+      "credit": "Zde",
+      "description": "Globe of Earth, signed J Blaen, 1602. The City of Prague Museum.",
+      "file": "Globe of Earth, signed J Blaen, 1602, City of Prague Museum, 200489.jpg",
+      "height": 3411,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Globe_of_Earth,_signed_J_Blaen,_1602,_City_of_Prague_Museum,_200489.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Globe_of_Earth%2C_signed_J_Blaen%2C_1602%2C_City_of_Prague_Museum%2C_200489.jpg/960px-Globe_of_Earth%2C_signed_J_Blaen%2C_1602%2C_City_of_Prague_Museum%2C_200489.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/db/Globe_of_Earth%2C_signed_J_Blaen%2C_1602%2C_City_of_Prague_Museum%2C_200489.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 4548
+    }
+  ],
+  "splitting-the-atom-meitner-frisch-1938": [
+    {
+      "article": "File:Hospital laboratory 1930s.tif",
+      "credit": "Unknown authorUnknown author",
+      "description": "Image 672 Hospital laboratory",
+      "file": "Hospital laboratory 1930s.tif",
+      "height": 2294,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hospital_laboratory_1930s.tif",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Hospital_laboratory_1930s.tif/lossy-page1-960px-Hospital_laboratory_1930s.tif.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Hospital_laboratory_1930s.tif?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3307
+    },
+    {
+      "article": "File:Belber Suitcase.jpg",
+      "credit": "Sandrine Z",
+      "description": "Belber vintage suitcase with original stickers",
+      "file": "Belber Suitcase.jpg",
+      "height": 2813,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Belber_Suitcase.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Belber_Suitcase.jpg/960px-Belber_Suitcase.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/11/Belber_Suitcase.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 4063
+    },
+    {
+      "article": "File:Letter in Fanny Longfellow's handwriting signed by Santa Claus to Ernest Longfellow, 24 December 1854 (ec3f701e-b2ce-4035-984d-092dd69f79ac).jpg",
+      "credit": "Fanny (Appleton) Longfellow (1817-1861)",
+      "description": "Manuscript letter Archives Number: 1011/002.001-024#012 Merry Xmas! Dear Erny, In my hurry I have begun on the wrong side of the paper – no matter. You must care to hear much from me now as I have wri",
+      "file": "Letter in Fanny Longfellow's handwriting signed by Santa Claus to Ernest Longfellow, 24 December 1854 (ec3f701e-b2ce-4035-984d-092dd69f79ac).jpg",
+      "height": 2125,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Letter_in_Fanny_Longfellow%27s_handwriting_signed_by_Santa_Claus_to_Ernest_Longfellow,_24_December_1854_(ec3f701e-b2ce-4035-984d-092dd69f79ac).jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Letter_in_Fanny_Longfellow%27s_handwriting_signed_by_Santa_Claus_to_Ernest_Longfellow%2C_24_December_1854_%28ec3f701e-b2ce-4035-984d-092dd69f79ac%29.jpg/960px-Letter_in_Fanny_Longfellow%27s_handwriting_signed_by_Santa_Claus_to_Ernest_Longfellow%2C_24_December_1854_%28ec3f701e-b2ce-4035-984d-092dd69f79ac%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Letter_in_Fanny_Longfellow%27s_handwriting_signed_by_Santa_Claus_to_Ernest_Longfellow%2C_24_December_1854_%28ec3f701e-b2ce-4035-984d-092dd69f79ac%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2705
+    },
+    {
+      "article": "File:Small footpath in the snowy forest in Tuntorp 2.jpg",
+      "credit": "W.carter",
+      "description": "Small footpath in the snowy forest in Tuntorp, Brastad, Lysekil Municipality, Sweden.",
+      "file": "Small footpath in the snowy forest in Tuntorp 2.jpg",
+      "height": 5184,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Small_footpath_in_the_snowy_forest_in_Tuntorp_2.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Small_footpath_in_the_snowy_forest_in_Tuntorp_2.jpg/960px-Small_footpath_in_the_snowy_forest_in_Tuntorp_2.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/83/Small_footpath_in_the_snowy_forest_in_Tuntorp_2.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3456
+    },
+    {
+      "article": "File:Water drop 001.jpg",
+      "credit": "José Manuel Suárez from Spain",
+      "description": "A globule of liquid water, and the concave depression and rebound in water caused by something dropping through the water surface.Splash!",
+      "file": "Water drop 001.jpg",
+      "height": 2475,
+      "license": "CC BY 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Water_drop_001.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Water_drop_001.jpg/960px-Water_drop_001.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Water_drop_001.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3714
+    },
+    {
+      "article": "File:De Molen (windmill) and the nuclear power plant cooling tower in Doel, Belgium (DSCF3859).jpg",
+      "credit": "Trougnouf",
+      "description": "De Molen (windmill) and the nuclear power plant cooling tower in Doel, Belgium",
+      "file": "De Molen (windmill) and the nuclear power plant cooling tower in Doel, Belgium (DSCF3859).jpg",
+      "height": 3295,
+      "license": "CC BY 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:De_Molen_(windmill)_and_the_nuclear_power_plant_cooling_tower_in_Doel,_Belgium_(DSCF3859).jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/De_Molen_%28windmill%29_and_the_nuclear_power_plant_cooling_tower_in_Doel%2C_Belgium_%28DSCF3859%29.jpg/960px-De_Molen_%28windmill%29_and_the_nuclear_power_plant_cooling_tower_in_Doel%2C_Belgium_%28DSCF3859%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/54/De_Molen_%28windmill%29_and_the_nuclear_power_plant_cooling_tower_in_Doel%2C_Belgium_%28DSCF3859%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 4821
     }
   ]
 };
