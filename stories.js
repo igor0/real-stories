@@ -2066,10 +2066,21 @@ window.STORIES = [
     "chapter": "The Living World",
     "year": 1676,
     "when": "1670s",
-    "kids": [],
+    "kids": [
+      "Antonie van Leeuwenhoek made tiny, tiny glass lenses.",
+      "He looked through them at a drop of lake water.",
+      "It was full of tiny swimming creatures!",
+      "He found them in rain, in pepper water, and even on his teeth.",
+      "Scientists in London didn’t believe him, until they saw them too.",
+      "Today we call them microbes. They are everywhere!"
+    ],
     "story": [
-      "Working as a cloth merchant and official in Delft in the 1670s, Antonie van Leeuwenhoek crafted small, carefully shaped glass lenses that magnified far better than most microscopes of his day.",
-      "He looked at drops of pond and canal water, pepper water, and scrapings from his own teeth, discovering tiny moving organisms he called 'animalcules'—the first clear look at bacteria and single-celled microbes, shared in long letters to the Royal Society."
+      "In the 1670s, in the Dutch town of Delft, there lived a cloth merchant named Antonie van Leeuwenhoek. Cloth sellers used small magnifying glasses to count the threads in fabric, and Leeuwenhoek became fascinated by lenses. He taught himself to make tiny ones, little beads of glass no bigger than a lentil, which he mounted between two small metal plates. You held one right up to your eye, almost touching it. His best lenses made things look more than two hundred times bigger, far better than any other microscope of his time.",
+      "He looked at everything: the eye of a bee, a strand of hair, a drop of blood. One day in 1674 he collected some cloudy water from a lake near Delft and looked at a drop. It was full of life. Tiny creatures were swimming, spinning and wriggling everywhere, so small that thousands of them could fit in a grain of sand. Nobody had ever seen anything like them. He called them \"animalcules,\" which means little animals.",
+      "He kept looking. He found them in rainwater that had stood in a pot, in water with crushed pepper soaked in it, and in the white stuff he scraped from between his own teeth. \"There are more animals living in the scum on the teeth in a man’s mouth,\" he wrote, \"than there are men in a whole kingdom.\" Some of what he saw were bacteria, which no person had ever seen before.",
+      "He wrote long, chatty letters about his discoveries to the Royal Society, the group of scientists in London. In 1676 he described the tiny animals in pepper water. The scientists didn’t believe him. Their own microscopes showed nothing of the kind, and Leeuwenhoek kept his lens-making methods secret. So he asked eight respectable people in Delft, including ministers and a lawyer, to look through his lenses and sign letters saying they had seen the creatures with their own eyes.",
+      "Finally, in November 1677, the scientist Robert Hooke built a microscope strong enough and showed the members of the Royal Society the little animals swimming in pepper water. They were convinced. A few years later they made Leeuwenhoek, the cloth seller who had never been to university, one of their members.",
+      "Leeuwenhoek kept looking through his lenses until he died at ninety, writing hundreds of letters. He had opened a door into a hidden world. Two hundred years later, scientists like Louis Pasteur showed that some of those tiny living things cause diseases, and that many others are helpful and keep us alive."
     ],
     "connectsTo": [
       "pasteur-rabies-joseph-meister-1885",
@@ -2083,6 +2094,26 @@ window.STORIES = [
     ],
     "imageArticles": [
       "Antonie van Leeuwenhoek"
+    ],
+    "kidPictures": [
+      [
+        "File:Réplica del microscopio de Leeuwenhoek.jpg"
+      ],
+      [
+        "File:Delft lake in febr..JPG"
+      ],
+      [
+        "File:Mikrofoto.de-Vorticella 4.jpg"
+      ],
+      [
+        "File:Plate XXVIII - Illustrations to Leeuwenhoeks Letter on the animalcules found on Duckweed.jpg"
+      ],
+      [
+        "File:Gresham College from Record of RS.jpg"
+      ],
+      [
+        "File:Diatoms through the microscope.jpg"
+      ]
     ]
   },
   {
@@ -2091,10 +2122,21 @@ window.STORIES = [
     "chapter": "The Living World",
     "year": 1811,
     "when": "1811",
-    "kids": [],
+    "kids": [
+      "Mary Anning lived by the sea, under cliffs full of fossils.",
+      "After storms, she searched the beach for stony shells and bones.",
+      "Her brother found a strange skull with a long, toothy snout.",
+      "Mary, who was about twelve, found the rest of the skeleton!",
+      "It was a sea reptile from the time of the dinosaurs.",
+      "Mary became one of the greatest fossil hunters ever."
+    ],
     "story": [
-      "Along the crumbly cliffs and beaches of Lyme Regis in Dorset, England, storms constantly knocked loose rock layers rich with ancient fossils.",
-      "In the early 1810s, Joseph Anning spotted an ichthyosaur skull and his sister Mary Anning helped excavate a long stretch of the skeleton—a streamlined, dolphin-like reptile from the age of dinosaurs. Mary Anning went on to unearth major prehistoric skeletons, including plesiosaurs and a pterosaur, while working in a field where women were often left out of scientific societies."
+      "Mary Anning was born in 1799 in Lyme Regis, a small seaside town in the south of England. The cliffs there are made of soft grey rock full of fossils: curly ammonite shells, stony \"devil’s fingers\" and bones. Every winter storms tore at the cliffs, and chunks fell onto the beach, uncovering new fossils. Mary’s father, a carpenter, collected them with his children and sold them to tourists as curiosities.",
+      "When Mary was eleven, her father died and left the family poor and in debt. Hunting fossils became the way they earned money. It was hard and dangerous work. The best time to look was right after a storm, before the sea washed the new finds away, and the cliffs could collapse without warning.",
+      "In 1811 Mary’s older brother Joseph found a strange skull in the cliff, about four feet long, with a long snout full of teeth and a huge eye socket. It looked a bit like a crocodile’s. A year later, Mary, who was about twelve, found the rest of the skeleton, and the family hired workers to dig it out of the rock. It was a long, sleek animal with paddles instead of legs. Nobody had seen anything like it. It was later named Ichthyosaurus, \"fish lizard\": a sea reptile that lived at the same time as the dinosaurs, around two hundred million years ago.",
+      "Mary kept searching for the rest of her life, and she became one of the best fossil hunters in the world. In 1823 she found the first complete skeleton of a plesiosaur, a sea reptile with a tiny head on a very long neck. Some experts were so surprised they thought it was a fake, until they checked it and agreed she was right. In 1828 she found the first flying reptile ever discovered in Britain.",
+      "Famous scientists came to Lyme Regis to walk the beach with her and to learn from her. But as a woman, she was not allowed to join the scientific societies, and the men who bought her fossils usually wrote about them without mentioning her name. Mary didn’t stop. She read everything she could, cut open modern fish and animals to understand the bones she found, and knew more than many of the experts.",
+      "Her discoveries helped convince people that the Earth is very old, and that whole kinds of animals had lived and then disappeared long before people. Today her fossils are in the Natural History Museum in London, and there is a statue of her in Lyme Regis, with her hammer and her dog. Some people say the tongue twister \"She sells seashells by the seashore\" was written about her, but nobody knows if that is true."
     ],
     "connectsTo": [
       "the-bone-wars-cope-and-marsh",
@@ -2108,6 +2150,26 @@ window.STORIES = [
     ],
     "imageArticles": [
       "Mary Anning"
+    ],
+    "kidPictures": [
+      [
+        "File:Lias Cliff, West of Lyme Regis - geograph.org.uk - 771487.jpg"
+      ],
+      [
+        "File:Ammonite Fossil at Lyme Regis in England.jpg"
+      ],
+      [
+        "File:Ichthyosaurus sp. skull.jpg"
+      ],
+      [
+        "File:Ichthyosaurus sp 2.jpg"
+      ],
+      [
+        "File:Ichthyosaur hharder.png"
+      ],
+      [
+        "File:Mary Anning painting.jpg"
+      ]
     ]
   },
   {
@@ -2116,10 +2178,21 @@ window.STORIES = [
     "chapter": "The Living World",
     "year": 1835,
     "when": "1835–1859",
-    "kids": [],
+    "kids": [
+      "Charles Darwin sailed around the world on a ship called the Beagle.",
+      "On the Galápagos Islands, he saw giant tortoises.",
+      "Each island had its own kinds of birds, with different beaks.",
+      "He wondered: do living things slowly change?",
+      "Another explorer, Alfred Russel Wallace, had the same idea!",
+      "Their idea explains how all living things are related."
+    ],
     "story": [
-      "During his voyage aboard HMS Beagle in the 1830s, Charles Darwin saw species adapted to specific habitats—including subtle differences among finches and giant tortoises across the Galápagos Islands.",
-      "For more than twenty years afterward, he collected evidence on how traits passed from parents to offspring could spread when they helped individuals survive and leave more descendants. In 1858, naturalist Alfred Russel Wallace sent a paper from Southeast Asia describing the same idea of natural selection, leading to a joint presentation and On the Origin of Species in 1859."
+      "In 1831, a young Englishman named Charles Darwin set off on a ship called HMS Beagle. He was twenty-two. The ship was going to map the coasts of South America, and Darwin went along as a naturalist, collecting rocks, plants, insects, birds and fossils. The voyage was supposed to take two years. It took nearly five, and went all the way around the world.",
+      "In 1835 the Beagle stopped at the Galápagos Islands, far out in the Pacific Ocean. There were giant tortoises, lizards that swam in the sea, and birds so tame they let people walk right up to them. A local official told Darwin he could tell which island a tortoise came from just by the shape of its shell. Darwin noticed that the mockingbirds were different from island to island too. Back home, a bird expert showed him that the plain little birds he had collected there were many different kinds of finches, each with a beak suited to a different food.",
+      "Why would each island have its own kind? Darwin began to think that living things change over many generations. Animals have many more babies than can survive. Each one is a little different. The ones whose differences help them, like a beak just right for the seeds on their island, are more likely to survive and pass those differences to their young. Over a very long time, this can make new kinds of animals. He called it natural selection. In his notebook he drew a little branching tree, and above it wrote: \"I think.\"",
+      "But Darwin knew his idea would upset many people, and he wanted to be sure. For twenty years he gathered evidence. He bred pigeons, studied barnacles, and wrote to experts all over the world, but he didn’t publish.",
+      "Then, in June 1858, a letter arrived from Alfred Russel Wallace, a naturalist collecting animals on the islands of Southeast Asia. Wallace had worked out the very same idea, while lying sick with fever. Darwin was stunned. Friends arranged for both men’s ideas to be presented together at a meeting in London that July. Wallace was gracious about it for the rest of his life, and the two men respected each other.",
+      "The next year, 1859, Darwin finally published his book, On the Origin of Species. It was a sensation and caused fierce arguments. Today the idea that living things change over time, and are all related, like twigs on one enormous tree, is the foundation of modern biology."
     ],
     "connectsTo": [
       "mary-anning-ichthyosaur",
@@ -2142,6 +2215,26 @@ window.STORIES = [
     ],
     "imageArticles": [
       "HMS Beagle"
+    ],
+    "kidPictures": [
+      [
+        "File:HMS Beagle by Conrad Martens.jpg"
+      ],
+      [
+        "File:Galápagos tortoise (Chelonoidis nigra) Santa Cruz.jpg"
+      ],
+      [
+        "File:Darwin's finches by Gould.jpg"
+      ],
+      [
+        "File:Darwin tree cut.png"
+      ],
+      [
+        "File:Magnificent Bird of Paradise Mivart.png"
+      ],
+      [
+        "File:Tree of life by Haeckel.jpg"
+      ]
     ]
   },
   {
@@ -2150,10 +2243,21 @@ window.STORIES = [
     "chapter": "The Living World",
     "year": 1872,
     "when": "1870s–1890s",
-    "kids": [],
+    "kids": [
+      "Two fossil hunters, Cope and Marsh, started out as friends.",
+      "Cope put a sea reptile’s head on the end of its tail. Oops!",
+      "Marsh pointed out the mistake, and they became enemies.",
+      "They raced to dig up dinosaur bones in the American West.",
+      "They found Stegosaurus, Triceratops, and many more!",
+      "Their dinosaurs are still in museums today."
+    ],
     "story": [
-      "What started as friendly correspondence between two ambitious American fossil hunters, Edward Drinker Cope and Othniel Charles Marsh, soured into a decades-long feud known as the Bone Wars.",
-      "From the 1870s into the 1890s, each man hired crews in the American West, spied on rival digs, insulted the other in print, and raced to publish dinosaur names first. Between them they brought famous dinosaurs like Stegosaurus, Triceratops, Allosaurus, and Diplodocus to light—even while occasionally putting the wrong skull on a skeleton in their rush."
+      "In the 1860s, two American scientists named Edward Drinker Cope and Othniel Charles Marsh were friends. Both loved fossils, and they even named animals after each other. But they were also both proud and competitive, and the friendship soured.",
+      "One famous quarrel began with a sea reptile called Elasmosaurus, with a very long neck. When Cope put its skeleton together, he put the head on the end of the tail. Marsh noticed the mistake and made sure people knew about it. Cope was so embarrassed he tried to buy back every copy of the article showing his error. After that, the two men were enemies.",
+      "In the 1870s, railways opened up the American West, and huge fossil beds were found in places like Colorado and Wyoming. Cope and Marsh both rushed to claim them. They hired teams of diggers, bribed each other’s workers, spied on each other’s quarries, and were said to have smashed fossils to keep them away from the other. They raced to name new dinosaurs first, sometimes sending descriptions by telegram.",
+      "Their race caused mistakes. Marsh put the wrong head on a big long-necked dinosaur he called Brontosaurus, and for decades museums showed it with a head that belonged to a different animal.",
+      "But the race also found an amazing number of dinosaurs. Between them, Cope and Marsh named more than a hundred and thirty new kinds of prehistoric animals, including Stegosaurus, Triceratops, Allosaurus and Diplodocus. Before them, only a handful of dinosaurs were known in America.",
+      "The feud ruined them both. In 1890 they attacked each other in the newspapers, and both spent their fortunes. But their fossils filled museums, and the dinosaurs they found are the ones children love today."
     ],
     "connectsTo": [
       "chicxulub-impact-iridium-crater",
@@ -2167,6 +2271,26 @@ window.STORIES = [
     ],
     "imageArticles": [
       "Stegosaurus"
+    ],
+    "kidPictures": [
+      [
+        "File:Washakie Badlands, Wyoming - NARA - 519556.jpg"
+      ],
+      [
+        "File:Cope Elasmosaurus.jpg"
+      ],
+      [
+        "File:Elasmosaurus skeletal.png"
+      ],
+      [
+        "File:Como Bluff.jpg"
+      ],
+      [
+        "File:Stegosaurus skeleton at National Museum of Scotland.jpg"
+      ],
+      [
+        "File:Peabody Museum of Natural History - Triceratops and Friends.jpg"
+      ]
     ]
   },
   {
@@ -2175,10 +2299,21 @@ window.STORIES = [
     "chapter": "The Living World",
     "year": 1914,
     "when": "1914",
-    "kids": [],
+    "kids": [
+      "Long ago, flocks of passenger pigeons filled the sky.",
+      "There were billions of them. People thought they could never run out.",
+      "But too many were caught, and their forests were cut down.",
+      "Soon, only a few were left, living in zoos.",
+      "The very last one was named Martha.",
+      "Her story taught people to protect wild animals."
+    ],
     "story": [
-      "In the 1800s, a single flock of passenger pigeons in North America could stretch for miles and pass overhead for hours, sounding like thunder as millions of wings beat together.",
-      "Because there seemed to be endless birds, hunters netted and shot them by the wagonload for market while forests were cut down. Within just a few decades, the billions were gone—ending with a single bird named Martha, who died in the Cincinnati Zoo on September 1, 1914."
+      "Two hundred years ago, the passenger pigeon was probably the most common bird in North America, and maybe in the whole world. There were billions of them. They traveled in enormous flocks that could take hours, or even days, to pass overhead. The bird artist John James Audubon wrote that in 1813 a flock darkened the sky like an eclipse, and the beating of their wings sounded like thunder.",
+      "People thought there were so many that they could never run out. In the 1800s, as cities grew and railways spread, hunters followed the flocks and caught them by the million, packing them into barrels and sending them by train to be sold as cheap food. At the same time, the great forests where the pigeons nested and fed were being cut down for farms.",
+      "Passenger pigeons needed to live in huge crowds. When the flocks became small, they stopped nesting successfully. The numbers fell faster than anyone expected. By the 1890s, wild passenger pigeons were rare. The last confirmed wild one was shot in 1900.",
+      "A few lived on in zoos. One of them, at the Cincinnati Zoo in Ohio, was a female named Martha, after Martha Washington. By 1910 she was the only passenger pigeon left in the world. The zoo offered a reward to anyone who could find her a mate, but no one ever did. Visitors came to see her, and she became famous.",
+      "On September 1, 1914, at about one o’clock in the afternoon, Martha died of old age. She was around twenty-nine. A whole kind of bird, once so many that they filled the sky, was gone forever. Her body was sent to the Smithsonian museum in Washington, where she can still be seen.",
+      "Martha’s story changed how people thought about nature. It showed that even something there seems to be endless of can disappear, and it helped lead to new laws to protect wild birds. Since then, people have saved many animals that were in trouble, like the bald eagle and the American bison."
     ],
     "connectsTo": [
       "wolves-return-to-yellowstone-1995",
@@ -2196,6 +2331,26 @@ window.STORIES = [
     ],
     "imageArticles": [
       "Passenger pigeon"
+    ],
+    "kidPictures": [
+      [
+        "File:Flock of passenger pigeons.jpg"
+      ],
+      [
+        "File:John J. Audubon - Passenger Pigeon - Google Art Project.jpg"
+      ],
+      [
+        "File:Passenger pigeon shoot.jpg"
+      ],
+      [
+        "File:Lake at the Zoo, Cincinnati, Ohio (NYPL b12647398-69529).tiff"
+      ],
+      [
+        "File:Martha last passenger pigeon 1912.jpg"
+      ],
+      [
+        "File:Weisskopf Seeadler haliaeetus leucocephalus 8 amk.jpg"
+      ]
     ]
   },
   {
@@ -2204,10 +2359,21 @@ window.STORIES = [
     "chapter": "The Living World",
     "year": 1938,
     "when": "1938",
-    "kids": [],
+    "kids": [
+      "Scientists thought coelacanth fish had died out with the dinosaurs.",
+      "Then, in 1938, a fishing boat came into a harbor in South Africa.",
+      "A museum curator found a strange blue fish in the catch.",
+      "It had fins that stuck out almost like little legs.",
+      "It was a living coelacanth! A fish from the age of dinosaurs.",
+      "They still live today, deep in the ocean."
+    ],
     "story": [
-      "For sixty-six million years—since the disappearance of the non-avian dinosaurs—scientists thought coelacanths had vanished completely, known only from fossils in stone.",
-      "Then on December 22, 1938, Marjorie Courtenay-Latimer, curator of a small museum in East London, South Africa, checked a local fishing boat's catch and found a strange, heavy fish with fleshy, limb-like fins. With help from ichthyologist J. L. B. Smith, it was identified as a living coelacanth—a 'living fossil' lineage still swimming in deep ocean waters."
+      "Coelacanths are an ancient kind of fish. Scientists knew them from fossils in rocks hundreds of millions of years old, but the youngest fossils were about sixty-six million years old, from the time of the last dinosaurs. Everyone thought coelacanths had died out then.",
+      "In 1938, Marjorie Courtenay-Latimer was the curator of a small museum in East London, a port town in South Africa. She was thirty-two, loved nature, and had asked the local fishermen to call her whenever they caught something unusual. On December 22, 1938, Captain Hendrik Goosen’s fishing boat came in, and she went down to the dock to look at the catch.",
+      "Under a pile of fish, she saw a blue fin. She pulled out a big fish, about five feet long, steel blue with shining white spots. It had heavy scales like armor and strange fins that stuck out on stalks, almost like little legs. She had never seen anything like it. She loaded it into a taxi, after arguing with the driver, and took it back to the museum.",
+      "It was summer in South Africa, and the fish was starting to rot. She couldn’t find a fridge big enough, so she had it stuffed to save what she could. She made a sketch and sent it to a fish expert named James Leonard Brierley Smith, a chemistry teacher who studied fish. He was away on holiday and didn’t get her letter until January.",
+      "When Smith saw the drawing, he could hardly believe it. When he finally saw the fish in February, he said he would not have been more amazed if he had met a dinosaur walking down the street. It was a living coelacanth, a \"living fossil\" from a family everyone thought had vanished sixty-six million years earlier. He named it Latimeria, after Marjorie.",
+      "For fourteen years, no one could find another. Smith put up reward posters around the Indian Ocean, and in 1952 a second coelacanth was caught near the Comoro Islands. Today we know they live in deep, dark water and hide in underwater caves during the day. Some of them can live for about a hundred years."
     ],
     "connectsTo": [
       "chicxulub-impact-iridium-crater",
@@ -2226,6 +2392,26 @@ window.STORIES = [
     ],
     "imageArticles": [
       "Coelacanth"
+    ],
+    "kidPictures": [
+      [
+        "File:Coelacanth from Painten.jpg"
+      ],
+      [
+        "File:'Trawlers' c.1935 (RAHS-Osborne Photograph Collection) (22171006342).jpg"
+      ],
+      [
+        "File:Latimeria chalumnae (model) (coelacanth) 1 (15695435636).jpg"
+      ],
+      [
+        "File:Coelacanth model, Devonian - Houston Museum of Natural Science - DSC01709.JPG"
+      ],
+      [
+        "File:Coelacanth off Pumula on the KwaZulu-Natal South Coast, South Africa, on 22 November 2019.png"
+      ],
+      [
+        "File:LightningVolt Deep Blue Sea.jpg"
+      ]
     ]
   },
   {
@@ -2234,10 +2420,21 @@ window.STORIES = [
     "chapter": "The Living World",
     "year": 1960,
     "when": "1960",
-    "kids": [],
+    "kids": [
+      "Jane Goodall went to an African forest to watch wild chimpanzees.",
+      "At first, the chimps ran away from her.",
+      "She waited patiently, day after day, until they trusted her.",
+      "She saw a chimp poke a stick into a termite mound.",
+      "He pulled it out covered in termites, and ate them!",
+      "People had thought only humans could make tools."
+    ],
     "story": [
-      "In July 1960, Jane Goodall arrived at Gombe Stream on the shore of Lake Tanganyika in Tanzania to study wild chimpanzees, starting with few formal credentials and plenty of patience.",
-      "Over months of quiet observation, wild chimps grew used to her presence, and she saw a male she called David Greybeard shape a grass stem or twig by stripping off leaves and poke it into a termite mound to 'fish' for termites. Showing that wild animals made and modified tools changed how researchers studied animal behavior."
+      "In 1960, a twenty-six-year-old Englishwoman named Jane Goodall arrived at Gombe, a forest on the shore of Lake Tanganyika, in what is now Tanzania. She had no university degree. She had loved animals since she was a little girl and had saved money to travel to Africa, where the famous scientist Louis Leakey hired her to study wild chimpanzees. The authorities would not let a young woman live in the forest alone, so for the first months her mother came with her.",
+      "At first the chimpanzees ran away whenever they saw her. For months she climbed the steep hills every day and sat quietly, watching through binoculars from far away. Slowly, the chimps got used to her and let her come a little closer.",
+      "The first one to trust her was an older male with a grey chin. She named him David Greybeard. Most scientists gave the animals they studied numbers, not names, but Jane saw each chimpanzee as an individual with its own personality.",
+      "One day in late 1960, she watched David Greybeard crouching by a termite mound. He picked a long stem of grass, poked it into a hole in the mound, and pulled it out covered with termites, which he ate. Then she saw him pick a leafy twig and strip off the leaves to make it into a tool. Scientists had believed that only humans made tools. Here was a wild animal doing it.",
+      "She sent a telegram to Louis Leakey with the news. He replied that now they would have to change the meaning of \"tool\", or change the meaning of \"human\", or accept chimpanzees as humans.",
+      "Jane Goodall kept studying the Gombe chimpanzees for decades, and scientists still study them today, making it one of the longest studies of wild animals ever. She discovered that chimpanzees hunt, hug, kiss, comfort each other and have families and friendships. Later she spent her life traveling the world, teaching people to protect chimpanzees and their forests."
     ],
     "connectsTo": [
       "lucy-and-laetoli-footprints"
@@ -2250,6 +2447,26 @@ window.STORIES = [
     ],
     "imageArticles": [
       "Gombe Stream National Park"
+    ],
+    "kidPictures": [
+      [
+        "File:Lake Tanganyika shores.jpg"
+      ],
+      [
+        "File:Chimpanzee Tree.jpg"
+      ],
+      [
+        "File:Jos Schippers - Portrait of a chimpanzee.jpg"
+      ],
+      [
+        "File:Termite mound-Tanzania.jpg"
+      ],
+      [
+        "File:Stick tool use by chimpanzees.png"
+      ],
+      [
+        "File:Chimpanzee mother with baby.jpg"
+      ]
     ]
   },
   {
@@ -2258,10 +2475,21 @@ window.STORIES = [
     "chapter": "The Living World",
     "year": 1974,
     "when": "1974",
-    "kids": [],
+    "kids": [
+      "How long ago did our ancestors start walking on two legs?",
+      "In 1974, scientists spotted a small bone in the dusty ground.",
+      "They found much of a skeleton, and named her Lucy.",
+      "Lucy lived more than three million years ago, and walked upright!",
+      "Later, scientists found footprints pressed into old volcano ash.",
+      "They look a lot like your footprints!"
+    ],
     "story": [
-      "How can scientists tell whether an ancient ancestor walked upright on two legs or moved mostly on all fours? Two famous East African discoveries answered that from different angles.",
-      "In 1974 in Ethiopia's Afar region, researchers found the partial skeleton nicknamed 'Lucy,' showing hip, knee, and leg features built for upright walking more than three million years ago. A few years later, at Laetoli in Tanzania, Mary Leakey's team uncovered sets of ancient footprints pressed into wet volcanic ash and hardened into stone—literally freezing steps taken by early hominins."
+      "People walk on two legs. Chimpanzees and gorillas, our closest animal relatives, mostly walk on all fours. Scientists wondered: when did our ancient ancestors first start walking upright? Did they first grow big brains, and then stand up? Or the other way around? Two discoveries in East Africa helped answer it.",
+      "On November 24, 1974, scientists Donald Johanson and Tom Gray were searching a dry, crumbly gully near Hadar, in Ethiopia. It was hot, and they were about to head back to their camp when Johanson spotted a small piece of arm bone on the ground. Then they saw more: a bit of skull, a thigh bone, ribs, part of a hip.",
+      "Over the next weeks, the team gathered several hundred pieces, about forty percent of one skeleton. That was very rare: most ancient human-like fossils are just a tooth or a bit of jaw. That night in camp, everyone was celebrating, and a Beatles song, \"Lucy in the Sky with Diamonds\", kept playing. So they called the skeleton Lucy. In Ethiopia she is also called Dinkinesh, which means \"you are marvelous.\"",
+      "Lucy lived about 3.2 million years ago. She was small, about three and a half feet tall, with a small brain like a chimpanzee’s. But the shape of her hip and her knee showed that she walked upright on two legs.",
+      "A few years later, at Laetoli in Tanzania, Mary Leakey’s team made another amazing find. In 1976 some of the scientists were joking around, throwing dried elephant dung at each other. One of them, dodging, fell to the ground and noticed that the rock was full of fossil animal footprints. In 1978 the team found a trail of about seventy footprints made by upright walkers like Lucy. About 3.66 million years ago, they had walked across wet ash from a volcano. More ash covered their tracks, and they turned to stone.",
+      "The footprints look surprisingly like ours, with a heel and a big toe in line with the others. Together, Lucy and the Laetoli footprints showed that our ancestors walked upright long before they had big brains."
     ],
     "connectsTo": [
       "jane-goodall-chimpanzees-gombe",
@@ -2279,6 +2507,26 @@ window.STORIES = [
     ],
     "imageArticles": [
       "Lucy (Australopithecus)"
+    ],
+    "kidPictures": [
+      [
+        "File:Fonds Raymonde Bonnefille - Ethiopie, Hadar - Mission 1973 - Paysage Hadar avec voiture (MédiHAL 5354623).jpg"
+      ],
+      [
+        "File:Excavation of a large animal fossil bone at Nesher Ramla.jpg"
+      ],
+      [
+        "File:Reconstruction of the fossil skeleton of \"Lucy\" the Australopithecus afarensis.jpg"
+      ],
+      [
+        "File:\"Lucy\" Australopithecus.jpg"
+      ],
+      [
+        "File:NHM - Laetoli Fußspuren.jpg"
+      ],
+      [
+        "File:Footprints to follow at the beach of Gopalpur on the sea.jpg"
+      ]
     ]
   },
   {
@@ -2287,10 +2535,21 @@ window.STORIES = [
     "chapter": "The Living World",
     "year": 1975,
     "when": "1975",
-    "kids": [],
+    "kids": [
+      "Every autumn, monarch butterflies fly south. But where to?",
+      "Scientists put tiny tags on butterfly wings.",
+      "Thousands of helpers tagged butterflies and looked for them.",
+      "After many years, two explorers climbed a mountain in Mexico.",
+      "They found millions of butterflies covering the trees!",
+      "Each winter, the monarchs still fly to the same mountains."
+    ],
     "story": [
-      "Each autumn, fragile monarch butterflies weighing less than a gram travel thousands of miles south across eastern North America, while no one knew where the whole crowd spent the winter.",
-      "Zoologists Fred and Norah Urquhart recruited thousands of volunteers to stick tiny paper tags onto monarch wings and report recoveries. After decades of searching, tag recoveries and mountain exploration in 1975 led to the overwintering groves high in the oyamel fir forests of Michoacán, Mexico, where millions of monarchs cloak the trees."
+      "Every autumn, monarch butterflies, orange and black and lighter than a paperclip, fly south from Canada and the United States. Some travel more than four thousand kilometers. But for a long time, nobody knew where the eastern monarchs went for the winter. They seemed to vanish.",
+      "A Canadian scientist named Fred Urquhart had wondered about it since he was a boy. In the 1940s he and his wife Norah began sticking tiny paper tags on the wings of monarchs, each one asking whoever found it to send it back to the University of Toronto. They asked the public for help, and thousands of volunteers, many of them children and teachers, tagged butterflies and reported where tagged ones turned up. Year by year, the reports pointed south and southwest, toward Texas and then Mexico. But there the trail went cold.",
+      "In 1972 the Urquharts put an advertisement in Mexican newspapers asking for helpers. It was answered by Ken Brugger, an American living in Mexico City. He and Catalina Aguado, a young Mexican woman who had grown up in the state of Michoacán, spent two years driving the mountains in a camper, asking local people and following butterflies.",
+      "On January 2, 1975, they climbed a mountain called Cerro Pelón, more than three thousand meters high. Catalina got there first. In a forest of tall fir trees, she found millions of monarch butterflies. They covered the branches and trunks so thickly that the trees looked orange, and branches bent under their weight. People who lived nearby had known about them, but scientists had never seen it.",
+      "A year later, the Urquharts finally made the trip themselves. While they were there, a branch heavy with butterflies broke and fell, and one of the monarchs on it had a tag. It had been tagged the summer before by a volunteer in Minnesota. It was the proof they had searched for.",
+      "Here is the most amazing part. The butterflies that fly to Mexico have never been there before. They are the great-great-grandchildren of the monarchs that left the year before. Scientists are still trying to work out exactly how they find their way. Today the forests are protected, and every winter, millions of monarchs return to the same mountains."
     ],
     "connectsTo": [
       "martha-last-passenger-pigeon"
@@ -2307,6 +2566,26 @@ window.STORIES = [
     ],
     "imageArticles": [
       "Monarch butterfly migration"
+    ],
+    "kidPictures": [
+      [
+        "File:Monarch Butterfly Danaus plexippus on Milkweed Hybrid 2800px.jpg"
+      ],
+      [
+        "File:Monarch Tagging - Summer of 2019 (e627dbc5-0e5c-45b8-a30e-792d63175c98).jpg"
+      ],
+      [
+        "File:Monarch Migration map.jpg"
+      ],
+      [
+        "File:Cerro Pelón (San Luis de la Paz, Guanajuato).jpg"
+      ],
+      [
+        "File:Monarch butterfly rush 2.jpg"
+      ],
+      [
+        "File:Monarch butterflies cluster in SC 3.jpg"
+      ]
     ]
   },
   {
@@ -2315,10 +2594,21 @@ window.STORIES = [
     "chapter": "The Living World",
     "year": 1995,
     "when": "1995",
-    "kids": [],
+    "kids": [
+      "Long ago, people got rid of all the wolves in Yellowstone Park.",
+      "Without wolves, elk nibbled the young trees in the valleys.",
+      "In 1995, people brought wolves back to the park.",
+      "The wolves made families and spread through the park.",
+      "The elk moved around more, and some trees grew tall again.",
+      "Beavers and birds came back too. Everything in nature is connected!"
+    ],
     "story": [
-      "By the 1920s, hunting and trapping had eliminated gray wolves from Yellowstone National Park. Without wolves, large elk herds grazed heavily in certain valleys, keeping young willow and aspen trees from growing tall.",
-      "In 1995, biologists brought wolves back to the park. As wolves hunted elk and changed where herds lingered, streamside trees began rebounding in places, helping stabilize banks and creating habitat for beavers, songbirds, and other species in a complex web of ecological change."
+      "Yellowstone, in the western United States, became the world’s first national park in 1872. It has geysers, hot springs, bison, bears and elk. Wolves used to live there too. But for many years, people saw wolves as dangerous pests that killed cattle and sheep, and government hunters were paid to get rid of them. By 1926, the last wolves in Yellowstone were gone.",
+      "Without wolves, the elk had nothing to fear except people and the winter. The herds grew large and spent a lot of time in the river valleys, nibbling the young willow and aspen trees. In some places, the trees could hardly grow.",
+      "Over the years, scientists came to understand that predators like wolves are an important part of nature. After long arguments, the government decided to bring wolves back. In January 1995, fourteen wolves were caught in Canada and driven to Yellowstone in big metal crates. They were kept in large fenced pens for a few weeks to get used to their new home, and then, in March, the gates were opened. More wolves came the next year.",
+      "The wolves did well. They formed packs, had pups, and spread through the park. They hunted elk, and the elk herds got smaller and began to move around more, staying away from places where wolves could easily catch them.",
+      "In some valleys, willows and aspens began to grow taller again. More beavers made their homes along the streams, and songbirds came back to the trees. Scavengers like ravens, eagles and bears fed on what the wolves left behind. Scientists still argue about how much of this was caused by the wolves and how much by other things, like weather, bears, and people hunting elk outside the park.",
+      "What everyone agrees is that bringing wolves back helped people understand that in nature, everything is connected. Today about a hundred wolves live in Yellowstone, and visitors come from around the world hoping to see them."
     ],
     "connectsTo": [
       "martha-last-passenger-pigeon",
@@ -2332,6 +2622,26 @@ window.STORIES = [
     ],
     "imageArticles": [
       "History of wolves in Yellowstone"
+    ],
+    "kidPictures": [
+      [
+        "File:Hayden Valley Yellowstone River 01.jpg"
+      ],
+      [
+        "File:Elk herd (7545398724).jpg"
+      ],
+      [
+        "File:Reintroduced wolves being carried to acclimation pens, Yellowstone National Park, January, 1995.jpg"
+      ],
+      [
+        "File:Yellowstone Delta Pack wolf (15273417887).jpg"
+      ],
+      [
+        "File:Fig. 1 -Riparian willow recovery (26485120926).jpg"
+      ],
+      [
+        "File:Beaver, Yellowstone River (32977426504).jpg"
+      ]
     ]
   },
   {
@@ -2340,10 +2650,21 @@ window.STORIES = [
     "chapter": "The Living World",
     "year": 2004,
     "when": "2004",
-    "kids": [],
+    "kids": [
+      "Long ago, some fish began to crawl out of the water.",
+      "Scientists went looking for one of those fish in the Arctic.",
+      "It was very cold, and they had to watch out for polar bears.",
+      "After four summers, they found a fossil snout poking out of the rock!",
+      "They named it Tiktaalik. It had fins, but also a neck and strong arm bones.",
+      "Your arm bones are a bit like Tiktaalik’s fin bones!"
+    ],
     "story": [
-      "To find a fossil showing how vertebrates began moving from water onto land, paleontologists Neil Shubin, Ted Daeschler, and Farish Jenkins used geology like a treasure map—hunting for exposed rock layers about 375 million years old formed in ancient river deltas.",
-      "That search took them to Ellesmere Island in the far Canadian Arctic, where summer field seasons are short and cold. In 2004 they found Tiktaalik, an animal with fins and scales like a fish, yet a flattened crocodile-like head, eyes on top, a neck that could turn, and sturdy limb-like bones inside its fins."
+      "Long ago, all animals with backbones lived in water. Then, about 375 million years ago, some fish began crawling out onto land. All land animals with backbones, from frogs to dinosaurs to people, came from them. Scientists wanted to find a fossil of an animal from right in the middle of that change: part fish, part land animal.",
+      "Paleontologists Neil Shubin, Ted Daeschler and Farish Jenkins worked out where to look. They needed rocks of exactly the right age, about 375 million years old. They needed rocks that had formed in shallow rivers and streams, where such animals would have lived. And they needed those rocks to be exposed at the surface, not covered by soil, cities or forests. A geology map showed them a place that fit: Ellesmere Island, in the far north of Canada, near the North Pole.",
+      "Getting there wasn’t easy. The team could only work for a few weeks each summer, flown in by small plane. It was freezing, windy and snowy even in July, and they carried rifles in case of polar bears. They searched for four summers. They found some fish fossils, but not the one they were looking for.",
+      "Then, in July 2004, on their fourth expedition, they spotted a flat snout sticking out of the rock in a cliff. They cut out the block and took it home, and spent many months carefully chipping away the stone. Inside was the animal they had been hoping for.",
+      "It had scales and fins like a fish. But it also had a flat head like a crocodile, eyes on top of its head, and a neck, which fish don’t have. Inside its front fins were bones like the bones of an arm, with an elbow and a wrist. It could probably prop itself up in shallow water and even poke its head out to breathe air.",
+      "The team asked the elders of the Inuit people of Nunavut to name it. They chose Tiktaalik, which means \"large freshwater fish\" in their language. Inside your own arm, you have the same pattern of bones that Tiktaalik had in its fin."
     ],
     "connectsTo": [
       "darwin-wallace-natural-selection",
@@ -2357,6 +2678,26 @@ window.STORIES = [
     ],
     "imageArticles": [
       "Tiktaalik"
+    ],
+    "kidPictures": [
+      [
+        "File:Ichthyostega BW (flipped).jpg"
+      ],
+      [
+        "File:Ellesmere Island 03.jpg"
+      ],
+      [
+        "File:Polar Bear - Alaska.jpg"
+      ],
+      [
+        "File:Tiktaalik fossil.JPG"
+      ],
+      [
+        "File:Tiktaalik roseae life restor.jpg"
+      ],
+      [
+        "File:Fins to hands.png"
+      ]
     ]
   },
   {
@@ -2365,10 +2706,21 @@ window.STORIES = [
     "chapter": "The Living World",
     "year": 2008,
     "when": "2008–2015",
-    "kids": [],
+    "kids": [
+      "All the food we eat started as a seed.",
+      "People keep seeds in safe, cold places called seed banks.",
+      "There is a backup seed vault deep inside a frozen mountain!",
+      "When war came to Syria, a seed bank there had to close.",
+      "The seeds they had sent to the vault were sent back to them.",
+      "They planted them and grew new seeds, saving their crops!"
+    ],
     "story": [
-      "Across farms and research labs around the world, thousands of varieties of wheat, rice, barley, beans, and other crops are kept safe in seed banks in case disease, drought, or conflict threatens local collections.",
-      "Deep inside a cold mountain on Svalbard in Norway, the Global Seed Vault acts as a backup vault for those collections. When war in Syria made it hard to reach a major crop gene bank near Aleppo, researchers requested seed samples from Svalbard in 2015 to grow out replacement seeds and replenish the collection."
+      "Every food we eat started as a seed. Over thousands of years, farmers all over the world grew many different kinds of each crop: wheats that survive drought, rices that grow in floods, beans that resist disease. If one kind is lost, it can never be brought back. So countries keep collections of seeds, called seed banks, in cold storage.",
+      "But seed banks can be destroyed by floods, fires, power cuts or war. So in 2008, Norway opened a backup for all of them: the Svalbard Global Seed Vault. It is dug about 120 meters deep into a mountain on Svalbard, a group of icy islands far north of Norway, about 1,300 kilometers from the North Pole.",
+      "Inside, the seeds are sealed in foil packets in boxes on shelves, kept at minus eighteen degrees Celsius. Even if the power failed, the frozen ground of the mountain would keep them cold. Countries and seed banks send copies of their seeds there, like keeping a spare key with a friend. They still own them, and only they can take them back. Today it holds more than a million seed samples from almost every country in the world.",
+      "One of the important seed banks was in Aleppo, in Syria. It held seeds of wheat, barley, lentils and chickpeas that grow well in hot, dry places. When war came to Syria, the scientists had to leave, and they couldn’t look after the seeds.",
+      "Luckily, they had sent copies to Svalbard. In 2015, they asked for some of them back. It was the first time anyone had taken seeds out of the vault. They planted the seeds in fields in Lebanon and Morocco, grew new plants, collected fresh seeds, and rebuilt their collection. Then they sent new copies back to Svalbard.",
+      "The seed vault is a gift to the future. Even if something terrible happens, the seeds of the world’s crops will be waiting, frozen and safe inside the mountain."
     ],
     "connectsTo": [
       "the-potato-andes-to-europe-and-ireland"
@@ -2381,6 +2733,26 @@ window.STORIES = [
     ],
     "imageArticles": [
       "Svalbard Global Seed Vault"
+    ],
+    "kidPictures": [
+      [
+        "File:Seed variety.jpg"
+      ],
+      [
+        "File:Beans in gene bank, with closeup.jpg"
+      ],
+      [
+        "File:Entrance to the Seed Vault (cropped).jpg"
+      ],
+      [
+        "File:Beshindlaye (بشندلايا), Syria - Wheat field - PHBZ024 2016 5278 - Dumbarton Oaks.jpg"
+      ],
+      [
+        "File:Svalbard Global Seed Vault, inside the vault - panoramio - Dag Endresen.jpg"
+      ],
+      [
+        "File:Sunset-over-the-wheat-field-featured.jpg"
+      ]
     ]
   },
   {

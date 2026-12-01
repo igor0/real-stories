@@ -4,7 +4,8 @@ window.COVERS = {
   chapters: {
     'Medicine and Public Health': ['smallpox-jenner-to-1977', 3],
     'Sky and Earth': ['halleys-comet-prediction', 6],
-    'Matter, Forces, and Energy': ['magdeburg-hemispheres-1650s', 5]
+    'Matter, Forces, and Energy': ['magdeburg-hemispheres-1650s', 5],
+    'The Living World': ['monarch-butterfly-migration-urquhart', 5]
   },
   stories: {
     // Medicine and Public Health
@@ -44,6 +45,19 @@ window.COVERS = {
     'discovery-of-x-rays-rontgen-1895': 4,
     'discovery-of-radioactivity-becquerel-curies': 6,
     'rutherford-gold-foil-nucleus-1909': 5,
-    'splitting-the-atom-meitner-frisch-1938': 5
+    'splitting-the-atom-meitner-frisch-1938': 5,
+    // The Living World
+    'leeuwenhoek-microorganisms': 1,
+    'mary-anning-ichthyosaur': 6,
+    'darwin-wallace-natural-selection': 2,
+    'the-bone-wars-cope-and-marsh': 5,
+    'martha-last-passenger-pigeon': 2,
+    'rediscovery-of-the-coelacanth-1938': 5,
+    'jane-goodall-chimpanzees-gombe': 6,
+    'lucy-and-laetoli-footprints': 4,
+    'monarch-butterfly-migration-urquhart': 5,
+    'wolves-return-to-yellowstone-1995': 4,
+    'tiktaalik-discovery-2004': 5,
+    'svalbard-global-seed-vault': 3
   }
 };
