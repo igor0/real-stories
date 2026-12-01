@@ -6,6 +6,7 @@
   var stories = window.STORIES || [];
   var chapters = window.CHAPTERS || [];
   var pictures = window.STORY_IMAGES || {};
+  var pagePictures = window.PAGE_IMAGES || {};
   var app = document.getElementById('app');
 
   var byId = {};
@@ -126,14 +127,22 @@
     var pic = pictureFor(s);
     var kids = s.kids || [];
 
+    // Each children's page gets its own picture; without those, the story picture goes on page 1.
+    var pagePics = kids.map(function (_, i) {
+      var own = (pagePictures[s.id] || [])[i];
+      return own || (i === 0 && !pagePictures[s.id] ? pic : null);
+    });
+
     var kidsHtml = '';
     if (kids.length) {
       kidsHtml =
         '<section class="kids" aria-label="Pages for children">' +
           '<div class="kid-book" id="kidBook">' +
             kids.map(function (line, i) {
+              var p = pagePics[i];
               return '<div class="kid-page" data-page="' + i + '"' + (i ? ' hidden' : '') + '>' +
-                (i === 0 && pic ? '<img class="kid-picture" src="' + esc(pic.thumbUrl || pic.url) + '" alt="" />' : '') +
+                (p ? '<img class="kid-picture" src="' + esc(p.thumbUrl || p.url) + '" alt="' + esc(p.description || '') + '"' +
+                  (i ? ' loading="lazy"' : '') + ' />' : '') +
                 '<p>' + esc(line) + '</p>' +
               '</div>';
             }).join('') +
@@ -143,7 +152,7 @@
             '<span class="kid-count" id="kidCount">1 / ' + kids.length + '</span>' +
             '<button type="button" class="kid-turn" id="kidNext" aria-label="Next page">›</button>' +
           '</div>' +
-          (pic ? '<p class="kid-credit">' + pictureCredit(pic) + '</p>' : '') +
+          '<p class="kid-credit" id="kidCredit"></p>' +
         '</section>';
     }
 
@@ -186,14 +195,15 @@
       s.title
     );
 
-    if (kids.length) setUpKidBook(kids.length);
+    if (kids.length) setUpKidBook(kids.length, pagePics);
   }
 
-  function setUpKidBook(count) {
+  function setUpKidBook(count, pagePics) {
     var book = document.getElementById('kidBook');
     var prev = document.getElementById('kidPrev');
     var next = document.getElementById('kidNext');
     var counter = document.getElementById('kidCount');
+    var credit = document.getElementById('kidCredit');
     var pages = book.querySelectorAll('.kid-page');
     var current = 0;
 
@@ -203,6 +213,7 @@
       counter.textContent = (current + 1) + ' / ' + count;
       prev.disabled = current === 0;
       next.disabled = current === count - 1;
+      credit.innerHTML = pagePics[current] ? pictureCredit(pagePics[current]) : '';
     }
 
     prev.addEventListener('click', function () { go(current - 1); });

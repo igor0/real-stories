@@ -1,6 +1,6 @@
 // Real Stories: the book's contents.
 // Each story: id, title, chapter, year (for ordering; negative = BC), when (shown under the title),
-// kids (one short sentence per page), story (paragraphs for a grown-up to read or retell),
+// kids (one short sentence per page), kidPictures (for each page, Wikipedia articles to take its picture from), story (paragraphs for a grown-up to read or retell),
 // connectsTo (related story ids), sources, imageArticles (Wikipedia articles to take a picture from),
 // images (optional hand-picked pictures).
 window.CHAPTERS = [
@@ -34,6 +34,26 @@ window.STORIES = [
       "A ship’s doctor tried giving sick sailors different foods.",
       "The sailors who ate oranges and lemons got better fast!",
       "Today we know fruit has vitamin C, which keeps us healthy."
+    ],
+    "kidPictures": [
+      [
+        "Ship of the line",
+        "Sailing ship"
+      ],
+      [
+        "Hardtack"
+      ],
+      [
+        "James Lind"
+      ],
+      [
+        "Orange (fruit)",
+        "Lemon"
+      ],
+      [
+        "Fruit",
+        "Citrus"
+      ]
     ],
     "story": [
       "Three hundred years ago, the most dangerous thing about a long sea voyage was not storms or battles. It was a sickness called scurvy. After a few months without fresh food, sailors grew tired and weak, their gums bled, and old wounds opened up again. On some voyages, more than half the crew died of it.",
@@ -73,6 +93,32 @@ window.STORIES = [
       "Health workers carried the vaccine to every country.",
       "In 1977, the last person caught smallpox. Now it is gone."
     ],
+    "kidPictures": [
+      [
+        "Variola virus",
+        "Smallpox virus"
+      ],
+      [
+        "The Milkmaid (Vermeer)",
+        "Milkmaid",
+        "Dairy cattle"
+      ],
+      [
+        "James Phipps",
+        "Edward Jenner"
+      ],
+      [
+        "Edward Jenner"
+      ],
+      [
+        "Bifurcated needle",
+        "Smallpox vaccine"
+      ],
+      [
+        "Merca",
+        "Somalia"
+      ]
+    ],
     "story": [
       "For thousands of years, smallpox was one of the most feared sicknesses on Earth. It spread from person to person, covered the body in painful spots, and killed about three out of every ten people who caught it. Those who survived were often left with scars.",
       "In the English countryside, people had noticed something curious. Milkmaids often caught cowpox, a mild sickness, from the cows they milked, and afterwards they never seemed to get smallpox. A country doctor named Edward Jenner decided to test this. In May 1796, he took a little material from a cowpox sore on the hand of a milkmaid named Sarah Nelmes and scratched it into the arm of James Phipps, the eight-year-old son of his gardener. James had a slight fever and recovered.",
@@ -111,6 +157,24 @@ window.STORIES = [
       "The patient fell into a deep sleep.",
       "The doctor did the operation, and the patient felt nothing!"
     ],
+    "kidPictures": [
+      [
+        "Massachusetts General Hospital"
+      ],
+      [
+        "Diethyl ether"
+      ],
+      [
+        "Ether Dome"
+      ],
+      [
+        "Sleep"
+      ],
+      [
+        "Anesthesia",
+        "General anaesthesia"
+      ]
+    ],
     "story": [
       "Imagine needing an operation and being wide awake for it. Before 1846, that is how surgery worked. Patients were held down, and the best surgeons were the fastest ones, because every second hurt. Many people chose to stay sick rather than face the knife.",
       "A Boston dentist named William Morton had been experimenting with ether, a liquid whose vapour could make people unconscious. He asked to show it in front of the doctors at Massachusetts General Hospital. On October 16, 1846, in a round operating room under a high dome, a young man named Edward Gilbert Abbott waited to have a lump removed from his neck. Morton arrived late, still fixing the glass flask he would use.",
@@ -148,6 +212,27 @@ window.STORIES = [
       "He made all the doctors wash their hands.",
       "After that, far fewer mothers got sick."
     ],
+    "kidPictures": [
+      [
+        "Vienna General Hospital"
+      ],
+      [
+        "Midwife"
+      ],
+      [
+        "Magnifying glass"
+      ],
+      [
+        "Bacteria"
+      ],
+      [
+        "Hand washing"
+      ],
+      [
+        "Infant",
+        "Mother"
+      ]
+    ],
     "story": [
       "In the 1840s, the big hospital in Vienna had two rooms where mothers gave birth. In one, the babies were delivered by midwives. In the other, they were delivered by doctors and medical students. Strangely, in the doctors’ room, about one mother in ten caught a deadly fever, far more than in the midwives’ room. Women begged not to be sent there.",
       "A young doctor named Ignaz Semmelweis was determined to find out why. He checked everything: the beds, the food, even the way the priest walked through the wards. Nothing explained it.",
@@ -183,6 +268,26 @@ window.STORIES = [
       "He found the sick families all drank from one street pump.",
       "The town took the handle off the pump.",
       "Doctor Snow was right. It was the water!"
+    ],
+    "kidPictures": [
+      [
+        "Soho"
+      ],
+      [
+        "Odor"
+      ],
+      [
+        "Drinking water"
+      ],
+      [
+        "1854 Broad Street cholera outbreak"
+      ],
+      [
+        "Hand pump"
+      ],
+      [
+        "Tap water"
+      ]
     ],
     "story": [
       "At the end of August 1854, a terrible sickness called cholera swept through Soho, a crowded part of London. People who felt fine in the morning were dangerously ill by the afternoon, and within days hundreds of people living near Broad Street had died.",
@@ -232,6 +337,26 @@ window.STORIES = [
       "She drew pictures with numbers to show that dirt was the real danger.",
       "Hospitals everywhere began to keep clean."
     ],
+    "kidPictures": [
+      [
+        "Black Sea"
+      ],
+      [
+        "Selimiye Barracks"
+      ],
+      [
+        "Nursing"
+      ],
+      [
+        "Lantern"
+      ],
+      [
+        "Pie chart"
+      ],
+      [
+        "Hospital"
+      ]
+    ],
     "story": [
       "In 1854, Britain was fighting a war in a place called Crimea, near the Black Sea. Wounded and sick soldiers were shipped across the sea to a huge army hospital at Scutari, in what is now Istanbul. Newspapers back home reported that it was a terrible place: crowded, filthy, short of food and blankets, with broken drains and rats.",
       "Florence Nightingale, a nurse from a wealthy family, arrived that November with thirty-eight nurses. They scrubbed the wards, washed linen, cooked proper meals, and cared for the men day and night. Nightingale walked the long corridors after dark with a lamp, and the soldiers called her \"the Lady with the Lamp.\"",
@@ -264,6 +389,27 @@ window.STORIES = [
       "He had never tried it on a person.",
       "Joseph got many small shots over ten days.",
       "He never got sick, and he grew up healthy."
+    ],
+    "kidPictures": [
+      [
+        "Dog"
+      ],
+      [
+        "Rabies virus",
+        "Rabies lyssavirus"
+      ],
+      [
+        "Laboratory"
+      ],
+      [
+        "Microscope"
+      ],
+      [
+        "Syringe"
+      ],
+      [
+        "Pasteur Institute"
+      ]
     ],
     "story": [
       "In the 1880s, the French scientist Louis Pasteur was busy proving an idea that changed medicine: that many diseases are caused by germs too small to see. He had also learned how to make vaccines by weakening germs, and he was working on one for rabies, a disease spread by bites from infected animals. Once someone showed signs of rabies, it was almost always fatal.",
@@ -305,6 +451,24 @@ window.STORIES = [
       "A boy named Leonard got the very first shot.",
       "He got stronger, and children with diabetes could grow up."
     ],
+    "kidPictures": [
+      [
+        "Blood glucose monitoring",
+        "Glucose meter"
+      ],
+      [
+        "Sugar"
+      ],
+      [
+        "University of Toronto"
+      ],
+      [
+        "Toronto General Hospital"
+      ],
+      [
+        "Insulin (medication)"
+      ]
+    ],
     "story": [
       "A hundred years ago, a child who got the most serious kind of diabetes did not usually live long. Their bodies had stopped making insulin, which lets us use the sugar in our food. The only treatment was a strict, near-starvation diet, which bought a little time but left children terribly thin and weak.",
       "Scientists suspected that insulin came from a small organ called the pancreas, but no one had managed to collect it. In 1921, in Toronto, Canada, a young surgeon named Frederick Banting set out to try, with a student helper named Charles Best, in the laboratory of Professor John Macleod. They worked through a hot summer, testing their extracts on dogs. A chemist named James Collip joined the team to make the extract purer.",
@@ -342,6 +506,27 @@ window.STORIES = [
       "A dog named Balto led the last team into town.",
       "The medicine arrived in time!"
     ],
+    "kidPictures": [
+      [
+        "Nome, Alaska"
+      ],
+      [
+        "Blizzard"
+      ],
+      [
+        "Sled dog",
+        "Dog sled"
+      ],
+      [
+        "Togo (dog)"
+      ],
+      [
+        "Balto"
+      ],
+      [
+        "Iditarod Trail Sled Dog Race"
+      ]
+    ],
     "story": [
       "In January 1925, a doctor in Nome, a small town on the frozen coast of Alaska, realised that a dangerous throat sickness called diphtheria was spreading among the children. There was a medicine that could stop it, but the town’s supply was old and almost gone.",
       "The nearest medicine was in Anchorage, about a thousand miles away. The sea was frozen, so no ship could reach Nome, and in the bitter winter storms the few small planes of the time could not fly safely. The medicine went by train as far as the tracks went, to a town called Nenana. That still left 674 miles of snow and ice.",
@@ -376,6 +561,26 @@ window.STORIES = [
       "Years later, scientists in Oxford learned to make lots of it.",
       "Penicillin has saved millions of lives."
     ],
+    "kidPictures": [
+      [
+        "Petri dish"
+      ],
+      [
+        "Penicillium"
+      ],
+      [
+        "Antibiotic"
+      ],
+      [
+        "History of penicillin"
+      ],
+      [
+        "University of Oxford"
+      ],
+      [
+        "Penicillin"
+      ]
+    ],
     "story": [
       "In September 1928, a scientist in London named Alexander Fleming came back from a holiday and began sorting through a pile of glass dishes he had left in his lab. He had been growing bacteria in them, the kind that cause infections. On one dish, a blob of greenish mould had grown, and all around it, the bacteria had vanished.",
       "Fleming realised the mould was making something that killed bacteria. He called it penicillin. But it was very hard to collect in any useful amount, and for years it was mostly a curiosity.",
@@ -409,6 +614,27 @@ window.STORIES = [
       "More than a million children helped test it. They were called Polio Pioneers.",
       "In 1955, the news came: the vaccine worked!",
       "Today, polio is almost gone from the world."
+    ],
+    "kidPictures": [
+      [
+        "Swimming pool"
+      ],
+      [
+        "Iron lung"
+      ],
+      [
+        "Polio vaccine"
+      ],
+      [
+        "Classroom"
+      ],
+      [
+        "Newspaper"
+      ],
+      [
+        "Global Polio Eradication Initiative",
+        "Polio eradication"
+      ]
     ],
     "story": [
       "In the 1940s and early 1950s, summer was a worrying time for American parents. That was when polio spread, a sickness that could paralyse children’s legs, or even the muscles they used to breathe. Some children had to live inside machines called iron lungs that breathed for them. Swimming pools and summer camps closed, and families kept children at home.",
@@ -2628,6 +2854,26 @@ window.STORIES = [
       "He thought he could sail west to reach Asia.",
       "After five weeks at sea, his sailors saw land!",
       "But it was not Asia. It was a land Europe did not know: America."
+    ],
+    "kidPictures": [
+      [
+        "Earth"
+      ],
+      [
+        "Globe"
+      ],
+      [
+        "Christopher Columbus"
+      ],
+      [
+        "Santa María (ship)"
+      ],
+      [
+        "San Salvador Island"
+      ],
+      [
+        "Americas"
+      ]
     ],
     "story": [
       "More than five hundred years ago, a sailor named Christopher Columbus had a big idea. Ships from Europe reached the riches of Asia, its spices and silks, by long and dangerous routes to the east. Columbus wondered: if the Earth is round, why not sail west instead, and come around to Asia from the other side?",
