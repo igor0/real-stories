@@ -3669,10 +3669,21 @@ window.STORIES = [
     "chapter": "Computers",
     "year": 1804,
     "when": "1804–1890",
-    "kids": [],
+    "kids": [
+      "Long ago, weaving a pattern into cloth was slow work.",
+      "Joseph Jacquard made cards with holes, to tell a loom what to weave.",
+      "Holes in different places made different patterns!",
+      "Later, people counted everyone in America using cards with holes.",
+      "A machine read the holes and counted, very fast.",
+      "Early computers used cards with holes too!"
+    ],
     "story": [
-      "Long before computers had screens or microchips, people stored instructions as holes punched in stiff paper cards.",
-      "In the early 1800s, Joseph Marie Jacquard's loom attachment used chains of punched cards to lift specific threads automatically, letting weavers repeat complex patterns without making mistakes. Decades later, Herman Hollerith used punched cards and electrical contacts to sort and tally data for the 1890 U.S. Census far faster than hand-counting."
+      "Two hundred years ago, weaving cloth with a fancy pattern, like flowers or birds, was slow, careful work. For every row of the pattern, a helper had to lift exactly the right threads on the loom by hand, thousands of times, without making a mistake.",
+      "In 1804, a French weaver named Joseph Marie Jacquard invented a better way. He made a chain of stiff cards with holes punched in them and fixed it to the top of the loom. For each row, the next card came into place. Where there was a hole, a rod could pass through and lift a thread; where there was no hole, the thread stayed down. The pattern was stored in the holes. Change the cards, and the same loom wove a completely different picture. One famous woven portrait of Jacquard himself took about 24,000 cards.",
+      "Not everyone was happy. Some weavers feared the machines would take their jobs, and a few attacked the new looms. But within years, thousands of them were working in France.",
+      "The idea of storing instructions as holes inspired the English mathematician Charles Babbage, who designed a giant mechanical calculating machine that would be programmed with punched cards. It was never finished. But his friend Ada Lovelace, who wrote about it, said the machine would weave patterns of numbers the way the Jacquard loom weaves flowers and leaves.",
+      "Eighty years later, the United States had a different problem. Every ten years the government counts everyone in the country, called the census. Counting the 1880 census by hand took about eight years. With the country growing fast, the next count might not be finished before it was time to start the one after that.",
+      "A young engineer named Herman Hollerith had an idea, inspired, people say, by train conductors punching holes in tickets. Each person’s answers were punched as holes in a card. His machine pressed metal pins against the card; wherever a pin went through a hole and touched a cup of mercury underneath, it completed an electric circuit and moved a counting dial forward. The 1890 census was counted in about a year. Hollerith’s company later grew into IBM, and punched cards were used to feed programs into computers until the 1970s."
     ],
     "connectsTo": [
       "shannon-binary-logic-1s-and-0s"
@@ -3689,6 +3700,26 @@ window.STORIES = [
     ],
     "imageArticles": [
       "Jacquard machine"
+    ],
+    "kidPictures": [
+      [
+        "File:Weaver at the loom, Kröller-Müller Museum.jpg"
+      ],
+      [
+        "File:Jacquard loom, 6 of 6.jpg"
+      ],
+      [
+        "File:Panel of lace-patterned silk MET DP266807.jpg"
+      ],
+      [
+        "File:Hollerith punched card.jpg"
+      ],
+      [
+        "File:The Hollerith census tabulator (2585340347).jpg"
+      ],
+      [
+        "File:IBM card storage.NARA.jpg"
+      ]
     ]
   },
   {
@@ -3697,10 +3728,21 @@ window.STORIES = [
     "chapter": "Computers",
     "year": 1937,
     "when": "1937",
-    "kids": [],
+    "kids": [
+      "We count with ten numbers, 0 to 9, maybe because we have ten fingers.",
+      "But you can count with just two: 0 and 1!",
+      "A switch is either off or on. That’s like 0 and 1.",
+      "Claude Shannon showed that switches can do math and logic.",
+      "Computers are made of billions of tiny switches.",
+      "Pictures, songs, and words are all stored as 0s and 1s!"
+    ],
     "story": [
-      "Humans have ten fingers, which is one reason we count in tens—but a light switch or a tiny transistor is happiest with just two states: on or off, high voltage or low voltage.",
-      "In 1937, 21-year-old Claude Shannon showed in his master's thesis that electrical switches wired together could carry out true-or-false logic—the building blocks of computation. Once you agree on a code for letters, colors, and sounds using 1s and 0s, a machine can store and manipulate all of them with switches."
+      "We count with ten digits, 0 to 9, probably because we have ten fingers. But you can count with just two: 0 and 1. That is called binary. One is 1, two is 10, three is 11, four is 100, and so on. More than three hundred years ago, the German thinker Gottfried Leibniz wrote about binary numbers and thought they were beautiful.",
+      "In the 1850s, an English teacher named George Boole showed that logic, the rules of true and false, could be written like algebra: something can be TRUE AND TRUE, or TRUE OR FALSE, or NOT TRUE. Few people thought it had any practical use.",
+      "In 1937, a 21-year-old student named Claude Shannon was working at the Massachusetts Institute of Technology on a giant machine full of electric switches called relays. Each switch was either on or off. Shannon realized that on and off are just like true and false, or 1 and 0. Wire two switches one after the other, and current flows only if the first AND the second are on. Wire them side by side, and current flows if one OR the other is on.",
+      "In his master’s thesis, a long paper for his degree, he showed that circuits of switches could do any logic that Boole had written down, and so could add, compare and calculate with binary numbers. People have called it one of the most important master’s theses ever written.",
+      "This is how every computer works. A computer is made of billions of tiny switches. Anything can be written in 1s and 0s if we agree on a code: the letter A is 01000001, a color is a few numbers, and a song is millions of numbers measuring the sound.",
+      "Shannon kept inventing all his life. He later worked out the mathematics of sending information, and he made popular the word \"bit\", short for binary digit, for a single 1 or 0. He also built a mechanical mouse that could learn its way through a maze, and he liked to ride a unicycle down the hallways while juggling."
     ],
     "connectsTo": [
       "punch-cards-jacquard-and-hollerith",
@@ -3720,6 +3762,26 @@ window.STORIES = [
     "imageArticles": [
       "Relay",
       "Binary number"
+    ],
+    "kidPictures": [
+      [
+        "File:Finger-counting to 15.png"
+      ],
+      [
+        "File:Binary number table.png"
+      ],
+      [
+        "File:A double toggle light switch.jpg"
+      ],
+      [
+        "File:Delta Electronics DPS-350FB A - board 1 - OEG SDT-SS-112M - case removed-3045.jpg"
+      ],
+      [
+        "File:Macro photograph of the RP2350 microcontroller on a Raspberry Pi Pico 2 board.jpg"
+      ],
+      [
+        "File:Landscape pixel art.png"
+      ]
     ]
   },
   {
@@ -3728,10 +3790,21 @@ window.STORIES = [
     "chapter": "Computers",
     "year": 1940,
     "when": "1940",
-    "kids": [],
+    "kids": [
+      "In a war long ago, armies sent secret messages by radio.",
+      "A machine called Enigma scrambled the messages into code.",
+      "Polish mathematicians figured out how it worked.",
+      "In Britain, codebreakers worked in a secret country house.",
+      "Alan Turing helped build a big machine to find the secret settings.",
+      "Turing’s ideas helped lead to computers."
+    ],
     "story": [
-      "During World War II, German forces sent radio messages scrambled by Enigma machines, where spinning rotors and plugboard cables changed the letter substitution with every keystroke and reset daily.",
-      "Before the war, Polish mathematicians—Marian Rejewski, Jerzy Różycki, and Henryk Zygalski—had already worked out key parts of Enigma's wiring and shared their findings with British and French allies. At Bletchley Park in Britain, Alan Turing helped develop electromechanical 'bombe' machines that searched through possible rotor positions at high speed, giving Allied leaders crucial intelligence."
+      "In the Second World War, the German army and navy sent their orders by radio, using a machine called Enigma to scramble them into secret code. Enigma looked like a typewriter in a wooden box. Every time a key was pressed, wheels inside turned, so the same letter came out differently each time. The settings changed every day. There were so many possible settings that the Germans believed no one could ever break it.",
+      "The first people to crack it were three young Polish mathematicians: Marian Rejewski, Jerzy Różycki and Henryk Zygalski. Using clever mathematics, they worked out how the machine was wired and built machines of their own to help find the daily settings. In July 1939, just weeks before the war began, they shared everything with the British and French.",
+      "In Britain, the codebreakers worked in secret at a country house called Bletchley Park. One of them was a brilliant, shy mathematician named Alan Turing. The Germans had made Enigma harder by then, so Turing, with another mathematician, Gordon Welchman, designed a big electric machine called the Bombe. It whirred through thousands of possible settings, looking for ones that could fit.",
+      "The trick was to guess a few words that a message probably contained. German weather reports, for example, often began the same way every morning. The Bombe tested which settings could turn the scrambled letters into those words. Once it found the day’s settings, the codebreakers could read that day’s messages.",
+      "By the end of the war, about ten thousand people worked at Bletchley Park, and most of them were women, running the machines, sorting messages and translating. Everyone had to keep it secret, even from their families, for about thirty years. Reading the enemy’s messages helped the Allies protect ships crossing the Atlantic, and historians think it helped shorten the war.",
+      "Alan Turing had already imagined, before the war, a machine that could carry out any calculation if given the right instructions. Today we call that idea a computer, and Turing is often called the father of computer science."
     ],
     "connectsTo": [
       "vacuum-tubes-to-silicon-chip",
@@ -3751,6 +3824,26 @@ window.STORIES = [
     ],
     "imageArticles": [
       "Enigma machine"
+    ],
+    "kidPictures": [
+      [
+        "File:A Sergeant Wireless Operator (1940).jpg"
+      ],
+      [
+        "File:Enigma-IMG 0487-black.jpg"
+      ],
+      [
+        "File:Polish Enigma double.jpg"
+      ],
+      [
+        "File:Bletchley Park Mansion.jpg"
+      ],
+      [
+        "File:The Bombe in Bletchley Park in 2022.jpg"
+      ],
+      [
+        "File:Statue of Alan Turing, Bletchley Park, Milton Keynes, Buckinghamshire - geograph.org.uk - 4407971.jpg"
+      ]
     ]
   },
   {
@@ -3759,10 +3852,21 @@ window.STORIES = [
     "chapter": "Computers",
     "year": 1946,
     "when": "1946–1958",
-    "kids": [],
+    "kids": [
+      "The first computers were so big they filled a whole room!",
+      "They used thousands of glowing glass tubes.",
+      "Once, a moth got stuck inside a computer. It was a real bug!",
+      "Then scientists invented the tiny transistor.",
+      "Later, they put many transistors together on one little chip.",
+      "Today, a tiny chip has billions of switches!"
+    ],
     "story": [
-      "Early electronic computers like ENIAC in the 1940s filled entire rooms and relied on roughly 18,000 glass vacuum tubes—components that acted like tiny glowing light bulbs, generating heat and needing replacement whenever one failed.",
-      "In late 1947 at Bell Labs, John Bardeen, Walter Brattain, and William Shockley demonstrated the transistor, a compact solid-state amplifier and switch. Putting multiple components onto one piece of silicon—the integrated circuit—let engineers pack millions, and eventually billions, of switches onto a tiny chip."
+      "One of the first electronic computers, called ENIAC, was switched on in the United States in 1945. It was enormous: it filled a big room, weighed about thirty tons, and used about eighteen thousand vacuum tubes, glass tubes that worked like electric switches and glowed like small light bulbs. It got so hot that the room needed special cooling, and tubes burned out so often that people had to keep replacing them.",
+      "ENIAC could do five thousand additions a second, far faster than any person. It didn’t have a keyboard or a screen. To give it a new job, people had to plug hundreds of cables and set thousands of switches by hand. The first programmers were six young women, mathematicians who worked out how to do it without any instructions, because nobody had ever programmed such a machine before.",
+      "In 1947, a team at another early computer found a moth stuck in one of its switches, which had stopped it working. They taped the moth into their logbook with a note: \"First actual case of bug being found.\" Engineers already called problems \"bugs\", but the story made the word famous.",
+      "That same year, at Bell Labs in New Jersey, three scientists, John Bardeen, Walter Brattain and William Shockley, invented the transistor. It did the same job as a vacuum tube, switching electricity on and off, but it was made from a solid crystal, was much smaller, used far less power and didn’t burn out.",
+      "In 1958, an engineer named Jack Kilby had another idea: instead of wiring separate parts together, why not make all of them, transistors and wires, on one single piece of material? A few months later Robert Noyce found a way to do it on a flat chip of silicon, a material made from sand. This was the integrated circuit, or microchip.",
+      "Since then, engineers have made transistors smaller and smaller. A chip the size of your fingernail can now hold billions of them, each far too small to see. The phone in a grown-up’s pocket is millions of times more powerful than ENIAC, which filled a room."
     ],
     "connectsTo": [
       "shannon-binary-logic-1s-and-0s",
@@ -3786,6 +3890,26 @@ window.STORIES = [
     ],
     "imageArticles": [
       "ENIAC"
+    ],
+    "kidPictures": [
+      [
+        "File:Two women operating ENIAC.gif"
+      ],
+      [
+        "File:Glowing vacuum tubes of Reussenzehn tube audio amplifier c. from 1990s (cropped).jpg"
+      ],
+      [
+        "File:First Computer Bug, 1947.jpg"
+      ],
+      [
+        "File:A replica of the first working transistor 02.jpg"
+      ],
+      [
+        "File:Replica IC.png"
+      ],
+      [
+        "File:Hot off the press — the latest D-Wave wafer of quantum processors and TIME cover story.jpg"
+      ]
     ]
   },
   {
@@ -3794,13 +3918,21 @@ window.STORIES = [
     "chapter": "Computers",
     "year": 1969,
     "when": "1969",
-    "kids": [],
+    "kids": [
+      "Long ago, computers couldn’t talk to each other.",
+      "Engineers had an idea: cut messages into little pieces, called packets.",
+      "Each piece can travel along a different path.",
+      "In 1969, one computer tried to send the word LOGIN to another.",
+      "It sent \"L\" and \"O\", and then the computer crashed!",
+      "That was the start of the internet!"
+    ],
     "story": [
-      "In the 1960s, if two computers wanted to share information, they usually needed one dedicated telephone line connecting them from end to end. If a storm knocked down one wire along the path, the entire link broke.",
-      "Engineers Paul Baran in the United States and Donald Davies in Britain came up with a cleverer design called packet switching. Instead of sending a message in one long stream, the sending computer chops it into tiny pieces, wraps each piece in a digital envelope with a destination address and a sequence number, and sends them into a network of routers.",
-      "Each packet can hop along whichever route is fastest or uncongested, and when all the packets reach the destination, the receiving computer puts them back in number order.",
-      "On the night of October 29, 1969, UCLA student programmer Charley Kline sat down to test the first link of ARPANET—the ancestor of today's internet—connecting UCLA to a computer hundreds of miles north at Stanford Research Institute.",
-      "Talking to a colleague at Stanford on a regular telephone headset, Kline typed the letter L and asked if they saw it. 'We see the L,' came the reply. He typed O. 'We see the O.' He typed G—and the Stanford computer crashed. The very first message ever sent across the future internet was simply 'LO.'"
+      "In the 1960s, if two computers wanted to share information, they usually needed one telephone line connecting them all the way from end to end. If one wire along the path was broken, the whole connection failed.",
+      "Engineers Paul Baran in the United States and Donald Davies in Britain came up with a cleverer design called packet switching. Instead of sending a message in one long stream, the sending computer chops it into small pieces, called packets. It wraps each piece in a digital envelope with an address and a number, and sends them into a network of computers that pass them along, like a relay of mail carriers.",
+      "Each packet can travel by whichever path is free. If one road is blocked, it takes another. When all the packets arrive, the receiving computer puts them back in order, using the numbers.",
+      "In 1969, the United States government paid for a network to try this out, called ARPANET. Its first two computers were at the University of California, Los Angeles, and at the Stanford Research Institute, about 350 miles away.",
+      "On the night of October 29, 1969, a UCLA student programmer named Charley Kline sat down to send the first message: the word LOGIN. He talked to a programmer at Stanford on an ordinary telephone at the same time. He typed L. \"Did you get the L?\" \"We got the L.\" He typed O. \"We got the O.\" He typed G, and the Stanford computer crashed.",
+      "So the very first message sent on the network that grew into the internet was just \"LO\", as in \"lo and behold.\" About an hour later they fixed it and sent the whole word. Within a few years, the network linked computers across the country, and later across the world. Today the internet still sends everything, videos, messages and games, as little packets, just as Baran and Davies imagined."
     ],
     "connectsTo": [
       "a-computer-in-every-home",
@@ -3823,6 +3955,26 @@ window.STORIES = [
     ],
     "imageArticles": [
       "ARPANET"
+    ],
+    "kidPictures": [
+      [
+        "File:NASAComputerRoom7090.NARA.jpg"
+      ],
+      [
+        "File:Packet Switching.gif"
+      ],
+      [
+        "File:A sketch of the ARPANET in December 1969.png"
+      ],
+      [
+        "File:BBN IMP connected computers to Arpanet (7995221220).jpg"
+      ],
+      [
+        "File:First-arpanet-imp-log.jpg"
+      ],
+      [
+        "File:Internet map 1024 - transparent, inverted.png"
+      ]
     ]
   },
   {
@@ -3831,10 +3983,21 @@ window.STORIES = [
     "chapter": "Computers",
     "year": 1977,
     "when": "1970s–1980s",
-    "kids": [],
+    "kids": [
+      "Long ago, computers were huge machines that only experts used.",
+      "Then the main part of a computer was squeezed onto one tiny chip.",
+      "People built little computers at home, with switches and blinking lights.",
+      "Soon, families could buy a computer with a keyboard and a screen.",
+      "A mouse let people point and click!",
+      "Today, almost every home has a computer."
+    ],
     "story": [
-      "For decades after computers were invented, they were giant, expensive machines kept in air-conditioned rooms and run by specialists for banks, labs, or governments—not something a family had in the house.",
-      "Once microprocessors put a computer's central processor on a single chip in the 1970s, hobbyists built early kits and companies released personal computers like the Apple II (1977) and IBM PC (1981). As keyboards, screens, and simpler programs improved over the 1980s and 1990s, computers moved steadily into homes."
+      "For thirty years after computers were invented, they were giant, expensive machines kept in special rooms and run by experts for big companies, universities and governments. Most people never touched one.",
+      "In 1971, engineers at a company called Intel put the main thinking part of a computer, the processor, onto a single small chip, called a microprocessor. Suddenly, a computer could be small and cheap.",
+      "In 1975, a magazine showed the Altair 8800, a computer kit you could build yourself. It had no screen and no keyboard, only a row of switches on the front to put in numbers and little lights that blinked to show the answers. Hobbyists loved it anyway. They formed clubs to swap ideas, and two young friends in California, Steve Wozniak and Steve Jobs, built their own computer and started a company called Apple.",
+      "Their Apple II, in 1977, came ready to use, with a keyboard and color pictures on a TV screen. Families bought it, and the Commodore PET and Radio Shack TRS-80 too. In 1981 IBM made its personal computer, the PC, and the Commodore 64 became the best-selling single computer model ever. In 1983 Time magazine, which every year names a \"Person of the Year,\" named the computer \"Machine of the Year\" instead.",
+      "At first you had to type commands to use a computer. In 1968 an engineer named Douglas Engelbart had shown off a wooden box with wheels that you rolled on the table to point at things on a screen: the first mouse. In 1984 the Apple Macintosh made the mouse and little pictures, called icons, popular, so you could point and click instead of typing commands.",
+      "People used their home computers to write letters, keep track of money, draw pictures, learn to program and, of course, play games. Today, many homes have several computers, and the phone in your pocket is a computer far more powerful than those first machines."
     ],
     "connectsTo": [
       "vacuum-tubes-to-silicon-chip",
@@ -3848,6 +4011,26 @@ window.STORIES = [
     ],
     "imageArticles": [
       "Apple II"
+    ],
+    "kidPictures": [
+      [
+        "File:No original caption. (African-American woman computer operator) - NARA - 558656.tif"
+      ],
+      [
+        "File:Intel 8080 1.jpg"
+      ],
+      [
+        "File:Altair 8800 computer in Intel Museum.jpg"
+      ],
+      [
+        "File:Apple II at Musée Bolo.jpg"
+      ],
+      [
+        "File:The First Mouse, 1964 - prototype, invented by Douglas Engelbart and built by Bill English at the Stanford Research Institute (SRI) - National Museum of American History (2015-10-13 by Kazuhisa OTSUBO).jpg"
+      ],
+      [
+        "File:IBM Thinkpad R51.jpg"
+      ]
     ]
   },
   {
@@ -3856,10 +4039,21 @@ window.STORIES = [
     "chapter": "Computers",
     "year": 1978,
     "when": "1978",
-    "kids": [],
+    "kids": [
+      "In 1957, the first satellite beeped as it flew around the Earth.",
+      "Scientists listened to the beeps to work out where it was.",
+      "Then they turned the idea around: satellites could tell you where YOU are!",
+      "Today, about thirty GPS satellites circle the Earth.",
+      "Each one has a super-accurate clock.",
+      "A phone listens to several satellites, and knows where it is!"
+    ],
     "story": [
-      "Your phone's map can pinpoint where you're standing within a few meters by listening to signals from GPS satellites orbiting high above Earth.",
-      "Each satellite carries ultra-accurate atomic clocks and broadcasts the exact time its signal leaves; your receiver compares arrival times from several satellites to calculate distances. Because light moves so fast, a tiny clock error of just a billionth of a second equals about a foot—so engineers account for Einstein's relativity, where speed and weaker gravity in orbit change how fast clocks tick compared to clocks on the ground."
+      "In October 1957, the Soviet Union launched Sputnik, the first satellite. It sent out a steady beep-beep-beep by radio. At a lab in Maryland, two young scientists, William Guier and George Weiffenbach, listened to it. As Sputnik raced toward them, the beeps sounded slightly higher, and as it moved away, slightly lower, just like the siren of a passing ambulance. By measuring that change, they could work out exactly where the satellite was.",
+      "Then their boss asked a clever question: if you know where the satellite is, could you turn it around, and use the beeps to work out where you are? That idea led to the first satellite navigation system, used by the United States Navy to help ships and submarines find their position.",
+      "In 1978 the first satellite of a new system, the Global Positioning System, or GPS, was launched. Today about thirty GPS satellites circle the Earth, about 20,000 kilometers up. Each one carries extremely accurate atomic clocks, and constantly broadcasts the exact time and its own position.",
+      "A GPS receiver, like the one in a phone, listens to several satellites at once. Because the signals travel at the speed of light, they take a tiny moment to arrive, and each one arrives at a slightly different time. From those tiny differences, the receiver works out how far away each satellite is, and so exactly where you are, usually to within a few meters.",
+      "Timing is everything. Light travels about thirty centimeters, about a foot, in a billionth of a second, so the clocks must be incredibly precise. And here Albert Einstein comes in. His theories of relativity say that clocks moving fast tick a little slower, and clocks where gravity is weaker tick a little faster. Up in orbit, the satellites’ clocks gain about 38 millionths of a second every day compared with clocks on the ground. That sounds tiny, but if engineers didn’t correct for it, GPS positions would drift by about ten kilometers every day.",
+      "GPS was built for the military, but since the 1980s it has been free for everyone to use. Today it helps planes, ships, farmers, delivery drivers, and families finding their way, and it is proof that Einstein was right."
     ],
     "connectsTo": [
       "eddington-1919-eclipse-einstein",
@@ -3878,6 +4072,26 @@ window.STORIES = [
     ],
     "imageArticles": [
       "Global Positioning System"
+    ],
+    "kidPictures": [
+      [
+        "File:Sputnik asm.jpg"
+      ],
+      [
+        "File:Erdfunkstelle Raisting 2.jpg"
+      ],
+      [
+        "File:Navstar-2F.jpg"
+      ],
+      [
+        "File:GPS-constellation-3D-NOAA.jpg"
+      ],
+      [
+        "File:Ytterbium Optical Lattice Clock purple and green light.png"
+      ],
+      [
+        "File:Olkhon Island, GPS navigation, Smartphone, Lake Baikal, Russia.jpg"
+      ]
     ]
   },
   {
@@ -3886,10 +4100,21 @@ window.STORIES = [
     "chapter": "Computers",
     "year": 1988,
     "when": "Since 1988",
-    "kids": [],
+    "kids": [
+      "Most of the internet travels under the sea!",
+      "It goes through cables lying on the ocean floor.",
+      "Inside are glass threads, thin as a hair, that carry flashes of light.",
+      "Special ships lay the cables across the ocean.",
+      "If a cable breaks, a ship pulls it up and fixes it.",
+      "Messages cross the ocean in less than a blink!"
+    ],
     "story": [
-      "When you video-call someone across an ocean or stream a show from another continent, the signal usually doesn't bounce off a satellite—it flashes as pulses of light inside a glass fiber no thicker than a human hair.",
-      "Cable-laying ships slowly unspool thick, armored fiber-optic cables across the ocean floor, linking continents beneath miles of water. Repeaters along the line boost the light signals so data can zip across oceans in fractions of a second."
+      "When you video-call someone across the ocean, or watch a show stored on a computer on another continent, the signal almost always travels along the bottom of the sea. Satellites carry only a small part of the world’s internet. The rest runs through cables lying on the ocean floor.",
+      "Inside each cable are fibers of extremely clear glass, each about as thin as a hair. Messages travel along them as flashes of laser light, millions of times a second. The light bounces along inside the fiber, trapped like a ball in a long tube, even around gentle bends.",
+      "The first telephone cable using optical fibers to cross the Atlantic, called TAT-8, began working in 1988. It could carry about forty thousand phone calls at once. Today’s cables carry many thousands of times more.",
+      "Laying a cable is a huge job. Special ships carry thousands of kilometers of cable coiled in giant tanks, and slowly unroll it as they cross the ocean, following a route mapped in advance to avoid underwater cliffs and volcanoes. Near the coast, the cable is buried in the seabed and wrapped in steel armor to protect it from fishing nets and ships’ anchors. In the deep ocean, it can be as thin as a garden hose. Every so often along the line, a repeater boosts the light so it can keep going.",
+      "Sometimes cables break, from earthquakes, landslides under the sea, or anchors. Then a repair ship goes out, hooks the cable from the sea floor, pulls it up to fix it, and lowers it again, just like the crew of the Great Eastern did in 1866. Sharks have even been seen biting cables, perhaps because they sense their tiny electric fields.",
+      "Today there are more than five hundred undersea cables, stretching well over a million kilometers, enough to wrap around the Earth more than thirty times. Together, they carry almost all the internet traffic between continents."
     ],
     "connectsTo": [
       "transatlantic-telegraph-cable-1858-1866",
@@ -3903,6 +4128,26 @@ window.STORIES = [
     ],
     "imageArticles": [
       "Submarine communications cable"
+    ],
+    "kidPictures": [
+      [
+        "File:Submarine cable map umap.png"
+      ],
+      [
+        "File:A steelworker works on an underwater cable. (14836087892).jpg"
+      ],
+      [
+        "File:Optical patchcord.jpg"
+      ],
+      [
+        "File:2024-10-22 01 CABLE INNOVATOR - IMO 9101132 – Victoria, BC CAN.jpg"
+      ],
+      [
+        "File:20140311 Cable-Layer SUBARU at Port of Keelung.jpg"
+      ],
+      [
+        "File:Network equipment and cables organized in a server rack at a modern office environment during the afternoon.jpg"
+      ]
     ]
   },
   {
@@ -3911,14 +4156,21 @@ window.STORIES = [
     "chapter": "Computers",
     "year": 2016,
     "when": "2016",
-    "kids": [],
+    "kids": [
+      "Computers used to follow rules that people wrote, step by step.",
+      "But some things are too hard to write rules for, like spotting a dog in a photo.",
+      "So scientists let computers learn from lots and lots of examples.",
+      "A computer learned the game of Go by playing millions of games.",
+      "In 2016, it beat one of the best players in the world.",
+      "Today, computers can learn to talk, draw, and help people."
+    ],
     "story": [
-      "For decades, programmers tried to teach computers to be smart by writing step-by-step instructions for every situation: if you see X, do Y. That worked great for calculators, but it fell apart when trying to get a computer to hold a conversation or recognize a dog in a photo—there are simply too many rules to write by hand.",
-      "Modern artificial intelligence flips that approach upside down in two big stages.",
-      "The first stage is called pretraining. Engineers build a giant digital network inspired loosely by brain connections and feed it billions of sentences from books, encyclopedias, and the internet. Over and over, the computer hides the next word in a sentence and tries to guess what comes next. At first it guesses complete nonsense, and each mistake nudges its internal numbers slightly. After trillions of guesses, patterns of grammar, facts, and reasoning emerge.",
-      "Reading a whole library gives an AI broad knowledge, but knowing facts isn't the same as solving hard multi-step puzzles. That leads to the second stage: post-training.",
-      "Here, engineers put the AI into practice environments—almost like digital gyms—where it tries tasks and gets a reward signal when it succeeds. A famous example happened in the ancient board game Go, which has more possible board positions than atoms in the universe. DeepMind's program AlphaGo studied human games first, then played millions of games against itself, learning from every win and loss.",
-      "In 2016, AlphaGo faced world champion Lee Sedol and played 'Move 37'—a move so unusual that human commentators initially thought the computer had made a mistake, until they realized it had set up a winning trap dozens of moves later. Today's AI systems use that same two-step recipe: first read the library to learn the language, then practice in gyms to learn how to solve problems."
+      "For decades, programmers tried to make computers smart by writing step-by-step instructions for every situation: if you see this, do that. That worked well for calculators, but it fell apart when they tried to get a computer to hold a conversation or recognize a dog in a photo. There are simply too many rules to write by hand.",
+      "Modern artificial intelligence, or AI, works differently. Instead of being given rules, it learns from examples, in two big stages.",
+      "The first stage is called pretraining. Engineers build a giant network of numbers, loosely inspired by the connections in a brain, and feed it billions of sentences from books, encyclopedias and the internet. Over and over, the computer hides the next word in a sentence and tries to guess it. At first it guesses nonsense, and each mistake nudges its numbers slightly. After trillions of guesses, it has picked up grammar, facts and patterns of reasoning.",
+      "Reading a whole library gives an AI broad knowledge, but knowing facts isn’t the same as being good at solving problems. So the second stage is post-training. Engineers set the AI tasks to practice, almost like a gym, and give it a reward when it does well, so it gets better and better. People also check its answers and teach it to be helpful and careful.",
+      "A famous example of learning by practice came from the ancient board game Go, which has more possible positions than there are atoms in the universe. A company called DeepMind built a program named AlphaGo. It studied games played by people, then played millions of games against itself, learning from every win and loss. In March 2016, in Seoul, it played Lee Sedol, one of the best Go players in the world. In the second game, AlphaGo made a move, move 37, so unusual that experts watching thought it was a mistake. It turned out to be brilliant. AlphaGo won the match four games to one, though Lee Sedol won one game with a brilliant surprise move of his own.",
+      "Today’s AI systems, including ones that can talk with people, use a similar recipe: first read a library to learn the language, then practice to learn how to solve problems. They are powerful tools, and they still make mistakes, so people check their work."
     ],
     "connectsTo": [
       "turing-and-enigma-code",
@@ -3940,6 +4192,26 @@ window.STORIES = [
     ],
     "imageArticles": [
       "Go (game)"
+    ],
+    "kidPictures": [
+      [
+        "File:Code on computer monitor (Unsplash).jpg"
+      ],
+      [
+        "File:DSC09611a Search and Rescue Dog, Austrian Red Cross Perchtoldsdorf, 2024-10.jpg"
+      ],
+      [
+        "File:Artificial Neural Network with Chip.png"
+      ],
+      [
+        "File:Go (13×13) -- 2021 -- 6737.jpg"
+      ],
+      [
+        "File:Go match (2449562795).jpg"
+      ],
+      [
+        "File:Toy Robot, large.jpg"
+      ]
     ]
   },
   {

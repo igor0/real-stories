@@ -7,7 +7,8 @@ window.COVERS = {
     'Planet Earth': ['chicxulub-impact-iridium-crater', 1],
     'Physics and Chemistry': ['magdeburg-hemispheres-1650s', 5],
     'Living Things': ['monarch-butterfly-migration-urquhart', 5],
-    'Inventions': ['wright-brothers-first-powered-flights-1903', 5]
+    'Inventions': ['wright-brothers-first-powered-flights-1903', 5],
+    'Computers': ['vacuum-tubes-to-silicon-chip', 2]
   },
   stories: {
     // Medicine
@@ -76,6 +77,16 @@ window.COVERS = {
     'eiffel-tower-1889-survival': 6,
     'marconi-radio-and-titanic': 3,
     'wright-brothers-first-powered-flights-1903': 5,
-    'panama-canal-construction': 5
+    'panama-canal-construction': 5,
+    // Computers
+    'punch-cards-jacquard-and-hollerith': 2,
+    'shannon-binary-logic-1s-and-0s': 6,
+    'turing-and-enigma-code': 2,
+    'vacuum-tubes-to-silicon-chip': 2,
+    'packet-switching-lo-message-1969': 6,
+    'a-computer-in-every-home': 4,
+    'gps-and-einsteins-clocks': 3,
+    'undersea-fiber-optic-cables': 4,
+    'how-ai-learns-pretraining-posttraining': 4
   }
 };
