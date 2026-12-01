@@ -2412,6 +2412,18 @@ window.PAGE_IMAGES = {
   ],
   "florence-nightingale-hospital-reform": [
     {
+      "article": "File:The Crimean War 1854-1856 Q69792.jpg",
+      "credit": "Robertson James",
+      "description": "The Crimean War 1854-1856 British Army camp at Sevastopol.",
+      "file": "The Crimean War 1854-1856 Q69792.jpg",
+      "height": 586,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Crimean_War_1854-1856_Q69792.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a3/The_Crimean_War_1854-1856_Q69792.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a3/The_Crimean_War_1854-1856_Q69792.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 800
+    },
+    {
       "article": "File:'One of the wards in the hospital at Scutari'. Wellcome M0007724 - restoration, cropped.jpg",
       "credit": "William Simpson (artist, 1823–1899) E. Walker (lithographer, lifespan…",
       "description": "Iconographic Collections. Keywords: E. Walker; Florence Nightingale; W.J. Simpson",
@@ -2422,18 +2434,6 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/%27One_of_the_wards_in_the_hospital_at_Scutari%27._Wellcome_M0007724_-_restoration%2C_cropped.jpg/960px-%27One_of_the_wards_in_the_hospital_at_Scutari%27._Wellcome_M0007724_-_restoration%2C_cropped.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "url": "https://upload.wikimedia.org/wikipedia/commons/9/97/%27One_of_the_wards_in_the_hospital_at_Scutari%27._Wellcome_M0007724_-_restoration%2C_cropped.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 3970
-    },
-    {
-      "article": "File:Crimean War, Turkey; A.B. Soyer's Barrack Hospital kitchens Wellcome V0015396.jpg",
-      "credit": "The Illustrated London News",
-      "description": "Crimean War, Turkey: A.B. Soyer's Barrack Hospital kitchens in Scutari. Wood engraving. Illustration for The Illustrated London News, 12 May 1855. Iconographic Collections Keywords: Alexis Benoît Soye",
-      "file": "Crimean War, Turkey; A.B. Soyer's Barrack Hospital kitchens Wellcome V0015396.jpg",
-      "height": 2343,
-      "license": "CC BY 4.0",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Crimean_War,_Turkey;_A.B._Soyer%27s_Barrack_Hospital_kitchens_Wellcome_V0015396.jpg",
-      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Crimean_War%2C_Turkey%3B_A.B._Soyer%27s_Barrack_Hospital_kitchens_Wellcome_V0015396.jpg/960px-Crimean_War%2C_Turkey%3B_A.B._Soyer%27s_Barrack_Hospital_kitchens_Wellcome_V0015396.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Crimean_War%2C_Turkey%3B_A.B._Soyer%27s_Barrack_Hospital_kitchens_Wellcome_V0015396.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-      "width": 3523
     },
     {
       "article": "File:Florence Nightingale. Coloured lithograph. Wellcome V0006579.jpg",
