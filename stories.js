@@ -159,10 +159,12 @@ window.STORIES = [
     ],
     "kidPictures": [
       [
+        "Bulfinch Building",
         "Massachusetts General Hospital"
       ],
       [
-        "Diethyl ether"
+        "Dentist",
+        "Dentistry"
       ],
       [
         "Ether Dome"
@@ -171,8 +173,8 @@ window.STORIES = [
         "Sleep"
       ],
       [
-        "Anesthesia",
-        "General anaesthesia"
+        "Operating theater",
+        "Surgery"
       ]
     ],
     "story": [
@@ -342,6 +344,7 @@ window.STORIES = [
         "Black Sea"
       ],
       [
+        "Scutari",
         "Selimiye Barracks"
       ],
       [
@@ -460,7 +463,7 @@ window.STORIES = [
         "Sugar"
       ],
       [
-        "University of Toronto"
+        "Toronto"
       ],
       [
         "Toronto General Hospital"
@@ -575,10 +578,12 @@ window.STORIES = [
         "History of penicillin"
       ],
       [
+        "Radcliffe Camera",
         "University of Oxford"
       ],
       [
-        "Penicillin"
+        "Tablet (pharmacy)",
+        "Medication"
       ]
     ],
     "story": [
@@ -629,7 +634,8 @@ window.STORIES = [
         "Classroom"
       ],
       [
-        "Newspaper"
+        "Church bell",
+        "Bell"
       ],
       [
         "Global Polio Eradication Initiative",
