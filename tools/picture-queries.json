@@ -1,519 +1,78 @@
 {
-  "james-lind-scurvy-1747": [
+  "james-lind-scurvy-1747__r2": [
     {
-      "line": "Long ago, sailors spent months and months at sea.",
+      "line": "p5 The sailors who ate oranges and lemons got better fast!",
       "queries": [
-        "18th century sailing ship painting",
-        "ship of the line 1740s painting",
-        "sailors on deck 18th century"
-      ]
-    },
-    {
-      "line": "There was no fresh food, only hard, dry biscuits.",
-      "queries": [
-        "hardtack",
-        "ship biscuit"
-      ]
-    },
-    {
-      "line": "Many sailors got sick with scurvy.",
-      "queries": [
-        "sick sailor hammock below deck",
-        "ship sick bay 18th century",
-        "sailors below deck 18th century"
-      ]
-    },
-    {
-      "line": "A ship’s doctor tried giving them different foods.",
-      "queries": [
-        "File:James_Lind_by_Chalmers.jpg",
-        "James Lind scurvy",
-        "HMS Salisbury 1747"
-      ]
-    },
-    {
-      "line": "The sailors who ate oranges and lemons got better fast!",
-      "queries": [
-        "oranges and lemons",
-        "citrus fruit basket"
-      ]
-    },
-    {
-      "line": "Fruit has vitamin C, which keeps us healthy.",
-      "queries": [
-        "fruit platter",
-        "bowl of fruit"
+        "oranges and lemons fruit",
+        "citrus fruits",
+        "fresh oranges"
       ]
     }
   ],
-  "smallpox-jenner-to-1977": [
+  "smallpox-jenner-to-1977__r2": [
     {
-      "line": "Smallpox was a terrible sickness all over the world.",
+      "line": "p6 Since 1977, no one has caught smallpox again.",
       "queries": [
-        "smallpox virus electron micrograph",
-        "old world map 18th century"
-      ]
-    },
-    {
-      "line": "Milkmaids who caught cowpox from cows did not get smallpox.",
-      "queries": [
-        "milkmaid painting",
-        "milkmaid cow 18th century"
-      ]
-    },
-    {
-      "line": "Doctor Jenner gave cowpox to a boy named James.",
-      "queries": [
-        "Jenner vaccinating James Phipps",
-        "Jenner first vaccination painting"
-      ]
-    },
-    {
-      "line": "James never got smallpox. It was the first vaccine!",
-      "queries": [
-        "Edward Jenner statue",
-        "Jenner's House Berkeley",
-        "Gloucester cow"
-      ]
-    },
-    {
-      "line": "Health workers took the vaccine to every country.",
-      "queries": [
-        "smallpox eradication vaccinator",
-        "smallpox vaccination campaign Africa"
-      ]
-    },
-    {
-      "line": "Since 1977, no one has caught smallpox again.",
-      "queries": [
-        "smallpox eradication certificate",
-        "smallpox eradication 1980"
+        "smallpox eradication postage stamp",
+        "WHO smallpox eradication stamp",
+        "smallpox eradication 1980 stamp"
       ]
     }
   ],
-  "ether-day-1846": [
+  "semmelweis-handwashing-childbed-fever__r2": [
     {
-      "line": "Long ago, people were wide awake during operations.",
+      "line": "p1 In a big hospital in Vienna, many new mothers got sick.",
       "queries": [
-        "19th century operating theatre",
-        "old operating theatre London"
+        "Allgemeines Krankenhaus Wien",
+        "Altes AKH Wien",
+        "Vienna General Hospital engraving"
       ]
     },
     {
-      "line": "A dentist named William Morton tried a gas called ether.",
+      "line": "p4 The doctors didn't wash their hands between patients.",
       "queries": [
-        "Morton ether inhaler",
-        "antique ether bottle"
-      ]
-    },
-    {
-      "line": "A patient breathed the ether from a glass jar.",
-      "queries": [
-        "first operation under ether painting",
-        "Ether Day 1846"
-      ]
-    },
-    {
-      "line": "He fell into a deep sleep.",
-      "queries": [
-        "sleeping man painting",
-        "sleeping man 19th century"
-      ]
-    },
-    {
-      "line": "The doctors operated, and he didn’t feel a thing!",
-      "queries": [
-        "Ether Dome Massachusetts General Hospital",
-        "Bulfinch Building Massachusetts General"
+        "Staphylococcus aureus colorized micrograph",
+        "bacteria colorized scanning electron micrograph"
       ]
     }
   ],
-  "semmelweis-handwashing-childbed-fever": [
+  "florence-nightingale-hospital-reform__r2": [
     {
-      "line": "In a big hospital in Vienna, many new mothers got sick.",
+      "line": "p6 Hospitals everywhere began to keep clean.",
       "queries": [
-        "Vienna General Hospital 19th century",
-        "Allgemeines Krankenhaus Wien historisch"
-      ]
-    },
-    {
-      "line": "In one room, far more mothers got sick than in the other.",
-      "queries": [
-        "19th century hospital ward",
-        "maternity ward 19th century"
-      ]
-    },
-    {
-      "line": "Doctor Semmelweis wanted to find out why.",
-      "queries": [
-        "Semmelweis statue",
-        "Semmelweis monument"
-      ]
-    },
-    {
-      "line": "The doctors didn’t wash their hands between patients.",
-      "queries": [
-        "bacteria micrograph",
-        "germs on hands"
-      ]
-    },
-    {
-      "line": "He made every doctor wash their hands.",
-      "queries": [
-        "washing hands with soap",
-        "hand washing"
-      ]
-    },
-    {
-      "line": "After that, far fewer mothers got sick.",
-      "queries": [
-        "mother and baby painting",
-        "newborn baby sleeping"
+        "Nightingale ward",
+        "St Thomas Hospital 1871 ward",
+        "clean hospital ward"
       ]
     }
   ],
-  "london-cholera-1854": [
+  "pasteur-rabies-joseph-meister-1885__r2": [
     {
-      "line": "One summer in London, many people suddenly got very sick.",
+      "line": "p1 A boy named Joseph was bitten by a sick dog.",
       "queries": [
-        "Victorian London street 1850s",
-        "Soho London 19th century"
-      ]
-    },
-    {
-      "line": "Most doctors thought bad smells made people sick.",
-      "queries": [
-        "Victorian London slum",
-        "Thames 1850s pollution"
-      ]
-    },
-    {
-      "line": "Doctor John Snow thought it was the water.",
-      "queries": [
-        "Victorian water pump London",
-        "glass of water"
-      ]
-    },
-    {
-      "line": "He found that the sick families drank from one pump.",
-      "queries": [
-        "File:Snow-cholera-map-1.jpg",
-        "John Snow cholera map"
-      ]
-    },
-    {
-      "line": "The town took the handle off the pump.",
-      "queries": [
-        "John Snow memorial pump Broadwick Street",
-        "Broad Street pump replica"
-      ]
-    },
-    {
-      "line": "Doctor Snow was right. It was the water!",
-      "queries": [
-        "John Snow pub Broadwick Street",
-        "clean drinking water tap"
+        "dog painting 19th century",
+        "Alsace village 19th century painting"
       ]
     }
   ],
-  "florence-nightingale-hospital-reform": [
+  "discovery-of-insulin-1921-1922__r2": [
     {
-      "line": "Soldiers were fighting in a war far from home.",
+      "line": "p4 A boy named Leonard got the very first shot.",
       "queries": [
-        "Crimean War Roger Fenton camp",
-        "Crimean War camp photograph"
-      ]
-    },
-    {
-      "line": "Their hospital was dirty and crowded.",
-      "queries": [
-        "Scutari hospital ward lithograph",
-        "Scutari barrack hospital 1855"
-      ]
-    },
-    {
-      "line": "A nurse named Florence Nightingale came to help.",
-      "queries": [
-        "Florence Nightingale nurses Scutari",
-        "Florence Nightingale statue"
-      ]
-    },
-    {
-      "line": "She walked the wards at night carrying a lamp.",
-      "queries": [
-        "Lady with the Lamp Scutari",
-        "Florence Nightingale lamp"
-      ]
-    },
-    {
-      "line": "She drew pictures with numbers to show the danger was dirt.",
-      "queries": [
-        "Nightingale mortality diagram",
-        "Nightingale rose diagram"
-      ]
-    },
-    {
-      "line": "Hospitals everywhere began to keep clean.",
-      "queries": [
-        "St Thomas' Hospital London",
-        "Nightingale School of Nursing"
+        "Toronto General Hospital 1920s",
+        "insulin syringe 1920s",
+        "Connaught Laboratories insulin"
       ]
     }
   ],
-  "pasteur-rabies-joseph-meister-1885": [
+  "polio-vaccine-salk-1954__r2": [
     {
-      "line": "A boy named Joseph was bitten by a sick dog.",
+      "line": "p3 A scientist named Jonas Salk made a vaccine.",
       "queries": [
-        "Joseph Meister",
-        "Joseph Meister statue Pasteur"
-      ]
-    },
-    {
-      "line": "The dog had rabies, a very dangerous sickness.",
-      "queries": [
-        "rabies virus micrograph"
-      ]
-    },
-    {
-      "line": "Louis Pasteur had a medicine he had tested on dogs.",
-      "queries": [
-        "Edelfelt Pasteur laboratory painting",
-        "Louis Pasteur laboratory"
-      ]
-    },
-    {
-      "line": "He had never tried it on a person before.",
-      "queries": [
-        "Pasteur rabies vaccination engraving",
-        "Pasteur rage vaccination 1885"
-      ]
-    },
-    {
-      "line": "Joseph got thirteen small shots in ten days.",
-      "queries": [
-        "antique syringe",
-        "19th century syringe"
-      ]
-    },
-    {
-      "line": "He never got sick, and he grew up healthy.",
-      "queries": [
-        "Institut Pasteur Paris",
-        "Pasteur Institute building"
-      ]
-    }
-  ],
-  "discovery-of-insulin-1921-1922": [
-    {
-      "line": "Some children had a sickness called diabetes.",
-      "queries": [
-        "blood glucose meter",
-        "diabetes test finger"
-      ]
-    },
-    {
-      "line": "Their bodies couldn’t use the sugar in their food.",
-      "queries": [
-        "sugar cubes",
-        "sugar bowl"
-      ]
-    },
-    {
-      "line": "Doctors in Toronto learned to make a medicine called insulin.",
-      "queries": [
-        "Banting Best insulin",
-        "insulin discovery Toronto"
-      ]
-    },
-    {
-      "line": "A boy named Leonard got the very first shot.",
-      "queries": [
-        "Toronto General Hospital historic",
-        "insulin 1922"
-      ]
-    },
-    {
-      "line": "He grew stronger. Children with diabetes could grow up!",
-      "queries": [
-        "insulin vial",
-        "insulin pen"
-      ]
-    }
-  ],
-  "nome-serum-run-1925": [
-    {
-      "line": "In a snowy town in Alaska, children were getting sick.",
-      "queries": [
-        "Nome Alaska 1920s",
-        "Nome Alaska winter"
-      ]
-    },
-    {
-      "line": "The medicine was far away, and planes couldn’t fly in the storm.",
-      "queries": [
-        "Alaska blizzard",
-        "serum run 1925 map"
-      ]
-    },
-    {
-      "line": "Twenty dog sled teams raced it across the snow.",
-      "queries": [
-        "dog sled team Alaska historic",
-        "sled dog team snow"
-      ]
-    },
-    {
-      "line": "A dog named Togo ran the longest, hardest part.",
-      "queries": [
-        "Togo sled dog",
-        "Leonhard Seppala dogs"
-      ]
-    },
-    {
-      "line": "A dog named Balto led the last team into town.",
-      "queries": [
-        "Balto 1925",
-        "Balto sled dog"
-      ]
-    },
-    {
-      "line": "The medicine arrived in time, and Balto got a statue!",
-      "queries": [
-        "Balto statue Central Park"
-      ]
-    }
-  ],
-  "penicillin-fleming-and-oxford": [
-    {
-      "line": "Alexander Fleming came back from holiday to a messy lab.",
-      "queries": [
-        "Fleming laboratory St Mary",
-        "petri dishes laboratory"
-      ]
-    },
-    {
-      "line": "Mould had grown on one of his dishes of germs.",
-      "queries": [
-        "Penicillium mould petri dish",
-        "Penicillium"
-      ]
-    },
-    {
-      "line": "Around the mould, the germs had disappeared!",
-      "queries": [
-        "Fleming penicillin plate",
-        "antibiotic zone of inhibition"
-      ]
-    },
-    {
-      "line": "He called the germ-killer penicillin.",
-      "queries": [
-        "penicillin vial 1940s",
-        "penicillin bottle"
-      ]
-    },
-    {
-      "line": "Years later, scientists learned to make lots of it.",
-      "queries": [
-        "penicillin production 1940s",
-        "penicillin fermentation tank"
-      ]
-    },
-    {
-      "line": "Penicillin has saved millions of lives.",
-      "queries": [
-        "penicillin poster World War II",
-        "penicillin poster"
-      ]
-    }
-  ],
-  "polio-vaccine-salk-1954": [
-    {
-      "line": "Every summer, parents worried about a sickness called polio.",
-      "queries": [
-        "1950s swimming pool",
-        "polio 1950s summer"
-      ]
-    },
-    {
-      "line": "Polio could make it hard for children to walk.",
-      "queries": [
-        "iron lung",
-        "polio rehabilitation 1950s"
-      ]
-    },
-    {
-      "line": "A scientist named Jonas Salk made a vaccine.",
-      "queries": [
-        "Salk polio vaccine laboratory",
-        "polio vaccine vial 1955"
-      ]
-    },
-    {
-      "line": "More than a million children helped test it.",
-      "queries": [
-        "Polio Pioneers 1954",
-        "polio vaccine trial 1954"
-      ]
-    },
-    {
-      "line": "In 1955, the news came: the vaccine worked!",
-      "queries": [
-        "polio vaccine 1955 newspaper",
-        "Salk vaccine announcement 1955"
-      ]
-    },
-    {
-      "line": "Today, polio is almost gone from the world.",
-      "queries": [
-        "oral polio vaccine drops",
-        "polio vaccination campaign"
-      ]
-    }
-  ],
-  "columbus-size-of-the-world-1492": [
-    {
-      "line": "Long ago, people already knew the Earth was round.",
-      "queries": [
-        "Behaim Erdapfel globe",
-        "medieval globe"
-      ]
-    },
-    {
-      "line": "But nobody knew how big it was.",
-      "queries": [
-        "Earth from space Blue Marble",
-        "Earth full disk"
-      ]
-    },
-    {
-      "line": "Columbus thought the Earth was small, so Asia must be close.",
-      "queries": [
-        "Columbus portrait painting",
-        "Toscanelli map"
-      ]
-    },
-    {
-      "line": "He sailed west with three small ships.",
-      "queries": [
-        "Columbus three ships painting",
-        "Santa Maria Pinta Nina"
-      ]
-    },
-    {
-      "line": "After five weeks at sea, his sailors saw land!",
-      "queries": [
-        "Columbus landing 1492 painting",
-        "San Salvador Bahamas beach"
-      ]
-    },
-    {
-      "line": "It was not Asia. It was a land Europe did not know: America.",
-      "queries": [
-        "Waldseemuller map 1507",
-        "Americas from space"
+        "polio vaccine vial",
+        "Salk vaccine bottle",
+        "Connaught polio vaccine"
       ]
     }
   ]
 }
-
