@@ -666,10 +666,21 @@ window.STORIES = [
     "chapter": "Sky and Earth",
     "year": -240,
     "when": "About 240 BC",
-    "kids": [],
+    "kids": [
+      "Long ago in Alexandria, Egypt, a man named Eratosthenes ran a giant library.",
+      "He wondered: how big is the whole Earth?",
+      "In a town far to the south, the noon Sun shone straight down a deep well.",
+      "In his city, on the same day, a stick still made a shadow.",
+      "That meant the ground curved between the two cities.",
+      "He measured the shadow and worked out the size of the Earth. He was almost right!"
+    ],
     "story": [
-      "More than two thousand years ago in Egypt, Greek scholar Eratosthenes compared shadows at noon on the summer solstice in two cities—Syene (near modern Aswan) and Alexandria farther north.",
-      "In Syene, the Sun stood nearly overhead, lighting the bottom of a deep well, while in Alexandria a vertical post cast a shadow at an angle of about 7.2 degrees—roughly one-fiftieth of a 360-degree circle. Multiplying the north-south distance between the cities by fifty gave a remarkably close estimate of how far it is around the entire planet."
+      "About 2,200 years ago, in the Egyptian city of Alexandria, there was a library so big that scholars came from all over the world to read in it. Its chief librarian was a Greek man named Eratosthenes, and he wondered about something nobody had ever measured: how big is the whole Earth?",
+      "Greek thinkers already knew the Earth was round. They had seen its curved shadow on the Moon during eclipses, and they had watched ships disappear hull-first over the horizon. But walking all the way around it was impossible.",
+      "Eratosthenes heard a curious report from Syene, a town far to the south, near today’s Aswan. At noon on the longest day of the year, the Sun shone straight down to the bottom of a deep well there, and upright posts cast no shadow at all. The Sun was directly overhead.",
+      "On that same day and hour, Eratosthenes looked at a tall upright stick in Alexandria. It did cast a short shadow. If the Earth were flat, the Sun would shine down the same way everywhere, and both places would have the same shadows. The only explanation was that the ground curved between the two cities.",
+      "He measured the angle of the shadow. It was about one-fiftieth of a full circle. That meant the distance from Alexandria to Syene must be one-fiftieth of the way around the whole Earth. Travellers said the two cities were about 5,000 stadia apart, so he multiplied by fifty and got about 250,000 stadia.",
+      "Nobody is quite sure how long his stadion was, but his answer was probably within a few thousand miles of the true distance around the Earth, about 25,000 miles. With a stick, a shadow and some clever thinking, he had measured the planet without leaving home. Seventeen centuries later, sailors were still arguing about his number, including a man named Christopher Columbus."
     ],
     "connectsTo": [
       "columbus-size-of-the-world-1492",
@@ -683,6 +694,26 @@ window.STORIES = [
     ],
     "imageArticles": [
       "Eratosthenes"
+    ],
+    "kidPictures": [
+      [
+        "File:Illustration showing the coast at Alexandria Wellcome L0051909.jpg"
+      ],
+      [
+        "File:Le Globe Terrestre presenté d'une maniere nouvelle.jpg"
+      ],
+      [
+        "File:Aswan Nile R23.jpg"
+      ],
+      [
+        "File:Extending Shadow by using a hat on a stick.jpg"
+      ],
+      [
+        "File:Eratosthenes.png"
+      ],
+      [
+        "File:The Earth seen from Apollo 17.jpg"
+      ]
     ]
   },
   {
@@ -691,10 +722,20 @@ window.STORIES = [
     "chapter": "Sky and Earth",
     "year": 1543,
     "when": "1543–1609",
-    "kids": [],
+    "kids": [
+      "Long ago, people thought the Sun and planets went around the Earth.",
+      "Copernicus said: no, the Earth goes around the Sun!",
+      "Tycho Brahe, a man with a metal nose, measured the planets every night.",
+      "He built giant measuring tools on his own island.",
+      "Kepler used Tycho’s numbers to study Mars for years and years.",
+      "He found that planets move in stretched circles called ellipses."
+    ],
     "story": [
-      "For centuries, most astronomers placed Earth at the center of the heavens with planets moving in circles and smaller loops. In 1543, Nicolaus Copernicus published a model putting the Sun near the center instead.",
-      "Decades later, Tycho Brahe built huge sighting instruments and recorded years of careful measurements of the stars and planets before telescopes were used in astronomy. After Tycho's death, Johannes Kepler studied his Mars data and realized planetary orbits aren't circles at all—they are ellipses, with the Sun at one focus."
+      "For thousands of years, the sky had a puzzle in it. The stars wheeled smoothly around the Earth every night, but the planets didn’t. Mars, for example, would drift one way across the stars for months, then slow down, go backwards for a while, and then turn forward again.",
+      "Most astronomers believed everything circled the Earth, so to explain those backwards loops they added smaller circles on top of bigger circles, until the whole system was a tangle. In 1543, a Polish astronomer named Nicolaus Copernicus published a book with a bold idea: what if the Sun is in the middle, and the Earth is just one of the planets going around it? Then the backwards loops are simply what you see when the Earth overtakes a slower planet, the way a car you pass on a highway seems to slip backwards.",
+      "It was a simpler idea, but it still didn’t predict the planets very well, and many people didn’t believe it. Someone had to measure the sky more carefully than ever before. That person was Tycho Brahe, a Danish nobleman with a metal nose: he had lost part of his real one in a sword fight as a young man. The king gave him an entire island, and there Tycho built an observatory with giant measuring instruments, years before telescopes were invented. For twenty years, he and his assistants measured the planets night after night, more accurately than anyone in history.",
+      "Near the end of his life, Tycho hired a brilliant young mathematician named Johannes Kepler. When Tycho died in 1601, Kepler got his precious records. He set out to find the path of Mars, and it took him years. Every time he tried a circle, his predictions missed Tycho’s measurements by a tiny amount, less than the width of a thumbnail held at arm’s length. Kepler trusted Tycho’s numbers, so he kept going.",
+      "At last he found the answer: planets travel around the Sun in ellipses, stretched-out circles, moving faster when they are close to the Sun and slower when they are far away. Suddenly everything fitted. Copernicus had moved the Sun to the middle, Tycho had measured the sky, and Kepler had found the shape of the planets’ paths. A few decades later, Isaac Newton would explain why."
     ],
     "connectsTo": [
       "galileo-moons-of-jupiter-1610",
@@ -712,6 +753,26 @@ window.STORIES = [
     ],
     "imageArticles": [
       "Copernican heliocentrism"
+    ],
+    "kidPictures": [
+      [
+        "File:1660 illustration of Claudius Ptolemy's geocentric model of the Universe.jpg"
+      ],
+      [
+        "File:Copernican heliocentrism diagram-2.jpg"
+      ],
+      [
+        "File:Tycho Brahe.JPG"
+      ],
+      [
+        "File:Tycho-Brahe-Mural-Quadrant.jpg"
+      ],
+      [
+        "File:OSIRIS Mars true color.jpg"
+      ],
+      [
+        "File:EllipticalOrbits.jpg"
+      ]
     ]
   },
   {
@@ -720,10 +781,21 @@ window.STORIES = [
     "chapter": "Sky and Earth",
     "year": 1610,
     "when": "1610",
-    "kids": [],
+    "kids": [
+      "Galileo built a telescope and pointed it at the night sky.",
+      "He looked at Jupiter, a big, bright planet.",
+      "Next to Jupiter he saw three tiny stars in a line.",
+      "The next night, the little stars had moved!",
+      "They were moons going around Jupiter!",
+      "You can see them too, with binoculars!"
+    ],
     "story": [
-      "When Galileo Galilei turned an improved telescope toward Jupiter in January 1610, he spotted three small, bright points of light lined up near the planet, and a few nights later he spotted a fourth.",
-      "Watching night after night, he saw them move back and forth and vanish when passing behind Jupiter or into its shadow. They weren't distant fixed stars—they were moons circling Jupiter, proving there were centers of motion in the universe other than Earth."
+      "In 1609, an Italian professor named Galileo Galilei heard about a Dutch invention: a tube with glass lenses that made faraway things look close. He worked out how it must work and built his own, then better ones, until he had a telescope that made things look twenty times closer. Then he did something new: he pointed it at the night sky.",
+      "He saw mountains and craters on the Moon, and thousands of stars nobody had ever seen. On January 7, 1610, he looked at Jupiter, the brightest planet in the evening sky. Next to it were three tiny points of light, in a neat line. He assumed they were faraway stars.",
+      "The next night, he looked again, and the three little stars were on the other side of Jupiter. That made no sense for stars. Night after night he drew what he saw. Sometimes there were two, sometimes three, and a few nights later he spotted a fourth. They were always in a line, and they always stayed close to Jupiter as it moved across the sky.",
+      "Galileo realised what was happening: these were four moons, circling around Jupiter, just as our Moon circles the Earth. That was a big deal. Most people believed that everything in the heavens went around the Earth. Here were four worlds that clearly went around something else.",
+      "Galileo rushed out a little book about his discoveries in March 1610, and it made him famous. Some scholars refused even to look through his telescope. His support for the idea that the Earth moves around the Sun later got him into serious trouble with the Church, and he spent his last years confined to his house.",
+      "Today the four moons are called the Galilean moons: Io, Europa, Ganymede and Callisto. And here is the best part: you can see them yourself. On a clear night, hold a pair of binoculars very steady and point them at Jupiter. You will see the same little line of lights that Galileo drew more than 400 years ago."
     ],
     "connectsTo": [
       "copernicus-tycho-and-kepler",
@@ -738,6 +810,26 @@ window.STORIES = [
     ],
     "imageArticles": [
       "Galilean moons"
+    ],
+    "kidPictures": [
+      [
+        "File:Galileo telescope replica.jpg"
+      ],
+      [
+        "File:Jupiter OPAL 2024.png"
+      ],
+      [
+        "File:Medicean Stars.png"
+      ],
+      [
+        "File:Jupiter-and-its-moons-amateur.jpg"
+      ],
+      [
+        "File:Jupiter Family of Moons by Juno.png"
+      ],
+      [
+        "File:2020 Lornetka Baigish 8x30.jpg"
+      ]
     ]
   },
   {
@@ -746,10 +838,20 @@ window.STORIES = [
     "chapter": "Sky and Earth",
     "year": 1705,
     "when": "1705–1758",
-    "kids": [],
+    "kids": [
+      "Long ago, people were scared when a comet appeared in the sky.",
+      "Edmond Halley studied old records of comets.",
+      "He found that one comet came back about every 76 years!",
+      "He said: it will come back in 1758.",
+      "Halley didn’t live to see it, but on Christmas night 1758, the comet came back!",
+      "It will come again in 2061. Maybe you will see it!"
+    ],
     "story": [
-      "For most of history, comets seemed like sudden, unpredictable visitors streaking across the sky. In the early 1700s, astronomer Edmond Halley studied records of comets from 1531, 1607, and 1682 and noticed their paths matched.",
-      "Applying Isaac Newton's new laws of motion and gravity, Halley calculated that a single comet was looping around the Sun every 75 to 76 years and predicted it would return in late 1758. Astronomers spotted it on schedule in December 1758—sixteen years after Halley's death."
+      "For most of history, comets were frightening. They appeared without warning, glowing with long tails, and people took them as signs of disaster. In 1066, a comet blazed in the sky just before the Normans conquered England, and it was even stitched into the famous Bayeux Tapestry.",
+      "In the early 1700s, an English astronomer named Edmond Halley had a new tool for thinking about comets. His friend Isaac Newton had worked out the law of gravity, and Halley had helped him publish it, even paying for the printing himself. If gravity pulled on comets the same way it pulled on planets, then comets should follow paths around the Sun too, and maybe some of them came back.",
+      "Halley collected old records of comets and worked out their paths. Three of them, seen in 1531, 1607 and 1682, followed almost exactly the same path through space. He had seen the 1682 one himself. They were about 76 years apart. Halley decided they weren’t three comets at all. They were the same comet, coming back again and again.",
+      "He made a daring prediction: the comet would return around the end of 1758. Halley knew he would not live to see it; he died in 1742. As 1758 went by, astronomers all over Europe watched the sky. On Christmas night, a German farmer who studied the stars, Johann Palitzsch, spotted a faint smudge right where it should be. Halley was right.",
+      "For the first time, people understood that comets were not random omens but icy visitors on long, regular journeys around the Sun. The comet was named after Halley. It has come back every 75 or 76 years since. When it returned in 1910, some people panicked that its tail would poison the air, and salesmen sold \"comet pills.\" It came again in 1986, and its next visit is in 2061. A child today might well see it."
     ],
     "connectsTo": [
       "newton-gravity-apple-and-moon",
@@ -763,6 +865,26 @@ window.STORIES = [
     ],
     "imageArticles": [
       "Halley's Comet"
+    ],
+    "kidPictures": [
+      [
+        "File:Bayeux Tapestry 32-33 comet Halley Harold.jpg"
+      ],
+      [
+        "File:Edmond Halley 072 old version.jpg"
+      ],
+      [
+        "File:PSM V76 D021 Orbit of the planets and halley comet.png"
+      ],
+      [
+        "File:Komeet, RP-P-OB-103.449.jpg"
+      ],
+      [
+        "File:Smyth Daylight View over Table Bay Showing the Great Comet of 1843.jpg"
+      ],
+      [
+        "File:Lspn comet halley.jpg"
+      ]
     ]
   },
   {
@@ -771,10 +893,20 @@ window.STORIES = [
     "chapter": "Sky and Earth",
     "year": 1846,
     "when": "1846",
-    "kids": [],
+    "kids": [
+      "Astronomers watched the planet Uranus move around the Sun.",
+      "But Uranus kept going the wrong way, as if something was pulling it.",
+      "Le Verrier did huge sums to find the hidden planet.",
+      "He wrote a letter: look right here!",
+      "That night, astronomers in Berlin used this telescope to find a new planet!",
+      "It was Neptune, the blue planet, found with math!"
+    ],
     "story": [
-      "Even after William Herschel discovered Uranus in 1781, the seventh planet didn't quite follow the path astronomers calculated from the Sun and known planets alone.",
-      "French mathematician Urbain Le Verrier (working independently of Britain's John Couch Adams) did grueling calculations to figure out where a hidden eighth planet must be tugging on Uranus. He sent the coordinates to Berlin Observatory, where Johann Galle and Heinrich d'Arrest looked at that patch of sky in September 1846 and spotted Neptune right near the predicted spot."
+      "In 1781, the astronomer William Herschel found a new planet, Uranus, the first ever discovered with a telescope. Astronomers used Newton’s law of gravity to work out exactly where Uranus should be, year after year.",
+      "But Uranus wouldn’t behave. Over the following decades it drifted ahead of where it should have been, then started falling behind. The difference was tiny, but it was real. Some people wondered if Newton’s law of gravity was wrong. Others had a different idea: maybe an unknown planet, even farther out, was tugging on Uranus.",
+      "If so, where was it? Finding out meant working backwards: from the small wobbles in Uranus’s path, calculate the position of a planet nobody had ever seen. It was a huge job, with months of calculation by hand. In France, a young mathematician named Urbain Le Verrier took it on. In England, a student named John Couch Adams worked on it too.",
+      "By the summer of 1846, Le Verrier knew where to look. But French astronomers weren’t interested in searching, so he wrote to Johann Galle at the Berlin Observatory, which had new, detailed star maps. The letter arrived on September 23. That very night, Galle and his student Heinrich d’Arrest pointed their telescope at the spot. D’Arrest read out the stars on the map while Galle called out what he saw. Within an hour, Galle found a \"star\" that wasn’t on the map. The next night, it had moved. It was a planet, almost exactly where Le Verrier had said.",
+      "The new planet was named Neptune. A French scientist said Le Verrier had discovered it \"with the point of his pen.\" In England, an astronomer had actually seen it twice while searching with Adams’s figures, but didn’t check his notes in time to notice. And long before, in 1612, Galileo had drawn Neptune in his notebook while watching Jupiter, without realising it was a planet. It took mathematics to know where to look."
     ],
     "connectsTo": [
       "pluto-discovery-and-flyby",
@@ -788,6 +920,26 @@ window.STORIES = [
     ],
     "imageArticles": [
       "Neptune"
+    ],
+    "kidPictures": [
+      [
+        "File:Uranus - Voyager 2.jpg"
+      ],
+      [
+        "File:22. Orbits of outer planets, with their positions (22722062366).jpg"
+      ],
+      [
+        "File:Urbain Jean Joseph Leverrier. Line engraving. Wellcome V0003533.jpg"
+      ],
+      [
+        "File:NHP 1879 Berlin Sternwarte Nordseite Tafel VI.jpg"
+      ],
+      [
+        "File:Deutsches Museum München - 15803973590.jpg"
+      ],
+      [
+        "File:Neptune Full.jpg"
+      ]
     ]
   },
   {
@@ -796,10 +948,21 @@ window.STORIES = [
     "chapter": "Sky and Earth",
     "year": 1912,
     "when": "1912–1960s",
-    "kids": [],
+    "kids": [
+      "Look at a map: South America and Africa fit like puzzle pieces!",
+      "Alfred Wegener found the same fossils on both sides of the ocean.",
+      "He said the continents were once joined, then drifted apart.",
+      "Most scientists laughed. Wegener kept looking for proof, even in icy Greenland.",
+      "Years later, Marie Tharp mapped the ocean floor and found a giant crack running through it.",
+      "Now we know the land moves, as slowly as your fingernails grow!"
+    ],
     "story": [
-      "Look at a world map and the eastern edge of South America seems to fit toward western Africa like a puzzle piece. In 1912, Alfred Wegener argued that continents once formed a single supercontinent (Pangaea) before drifting apart, backing it up with matching fossils and rock belts.",
-      "Many scientists pushed back until mid-century ocean exploration—including Marie Tharp's detailed maps of underwater mountain ranges and discovery of symmetrical magnetic stripes in ocean rock—showed new crust forming at mid-ocean ridges and moving tectonic plates across Earth."
+      "Look at a map of the world. The bulge of South America looks as if it would fit neatly into the curve of Africa, like two pieces of a jigsaw puzzle. People had noticed this for centuries, but it seemed like a coincidence. Continents are giant slabs of rock. They can’t move.",
+      "A German scientist named Alfred Wegener didn’t think it was a coincidence. He collected clues. Fossils of the same small freshwater reptile, called Mesosaurus, turned up in Brazil and in southern Africa, with a whole ocean between them. Mountain ranges and rock layers seemed to continue from one continent to the next. In 1912, he proposed that all the continents had once been joined in a single giant landmass, which he later called Pangaea, and had slowly drifted apart.",
+      "Most geologists laughed at him. Wegener couldn’t explain what force could push whole continents through the solid rock of the ocean floor. He kept searching for evidence for the rest of his life, and in 1930 he died during an expedition across the ice of Greenland. His idea seemed to have died with him.",
+      "The answer came from the bottom of the sea. After the Second World War, ships criss-crossed the oceans measuring the depth with echoes. In New York, a scientist named Marie Tharp turned the measurements into maps. As a woman she wasn’t allowed on the research ships at first, so she worked from the numbers. In the middle of the Atlantic she found a long mountain range with a deep valley running down its centre, like a giant crack. When she showed her colleague, he dismissed it at first as \"girl talk.\" But the crack was real.",
+      "In the 1960s, scientists discovered stripes of magnetism in the rock on either side of these ocean ridges, matching like mirror images. New sea floor was forming at the cracks and spreading outwards, carrying the continents with it. Wegener had been right about the movement, even if he had guessed wrong about how it worked.",
+      "Today we know the Earth’s surface is broken into giant plates that move a few centimetres a year, about as fast as your fingernails grow. Where they push, pull and grind past each other, we get mountains, earthquakes and volcanoes."
     ],
     "connectsTo": [
       "mount-st-helens-eruption-1980",
@@ -818,6 +981,26 @@ window.STORIES = [
     ],
     "imageArticles": [
       "Plate tectonics"
+    ],
+    "kidPictures": [
+      [
+        "File:Political Map of South America and Africa Adapted to Woodbridge's Geography.jpg"
+      ],
+      [
+        "File:Mesosaurus fossil (Cropped).jpg"
+      ],
+      [
+        "File:Pangaea Breakup.gif"
+      ],
+      [
+        "File:Wegener Expedition-1929 10.jpg"
+      ],
+      [
+        "File:Iceland's Mid-Atlantic Ridge during snow.jpg"
+      ],
+      [
+        "File:Tectonic plates.png"
+      ]
     ]
   },
   {
@@ -826,10 +1009,20 @@ window.STORIES = [
     "chapter": "Sky and Earth",
     "year": 1919,
     "when": "1919",
-    "kids": [],
+    "kids": [
+      "Einstein had a strange idea: the Sun can bend starlight.",
+      "But stars next to the Sun are too hard to see.",
+      "Except during a total eclipse, when the Moon covers the Sun!",
+      "In 1919, scientists sailed to an island near Africa to watch one.",
+      "Clouds covered the sky! Then, just in time, they began to clear.",
+      "The photos showed the stars had moved. Einstein was right!"
+    ],
     "story": [
-      "Albert Einstein's general theory of relativity predicted something surprising: massive objects warp space and time, so light from a distant star passing close to the Sun should bend slightly.",
-      "You can't easily see faint stars next to the blinding Sun on a normal day, so astronomers planned to measure stars during the total solar eclipse of May 29, 1919. Arthur Eddington's team on Príncipe and Andrew Crommelin's team in Brazil photographed the darkened sky, finding shifts matching Einstein's prediction and turning him into a household name."
+      "In 1915, Albert Einstein published a new theory of gravity. It said that heavy objects like the Sun bend the space around them, and so a ray of starlight passing close to the Sun should be bent a tiny bit off course. It was a strange idea, and it made a prediction that could be checked.",
+      "The trouble is that you can’t see stars next to the Sun; its glare drowns them out. There is only one time you can: during a total solar eclipse, when the Moon covers the Sun completely and the sky goes dark in the middle of the day. If Einstein was right, stars near the edge of the darkened Sun would appear very slightly out of place, compared with photos of the same stars taken at night months later.",
+      "A total eclipse was coming on May 29, 1919. The British astronomer Arthur Eddington organised two expeditions: one to the island of Príncipe, off the west coast of Africa, and one to Sobral, in Brazil. It was a remarkable thing to do. The First World War had only just ended, and British scientists were going to great lengths to test the idea of a German-born scientist.",
+      "On Príncipe, the morning of the eclipse brought heavy rain and clouds. As the Moon slid in front of the Sun, Eddington could see almost nothing. He kept changing photographic plates anyway. Partway through the few minutes of darkness, the clouds began to thin, and a few of his photos caught stars beside the darkened Sun.",
+      "Back in England, the teams spent months measuring the tiny shifts on their plates. In November 1919, the results were announced: starlight really did bend by about the amount Einstein had predicted. Newspapers around the world reported the news, and Einstein went from a respected physicist to the most famous scientist on Earth."
     ],
     "connectsTo": [
       "newton-gravity-apple-and-moon",
@@ -843,6 +1036,26 @@ window.STORIES = [
     ],
     "imageArticles": [
       "Eddington experiment"
+    ],
+    "kidPictures": [
+      [
+        "File:Gravitational Lensing Diagram (2018-23-4149-Image).png"
+      ],
+      [
+        "File:Glare (166534597).jpeg"
+      ],
+      [
+        "File:Solar eclipse 1999 4.jpg"
+      ],
+      [
+        "File:Principe.jpeg"
+      ],
+      [
+        "File:Sun breaking through clouds over ocean.jpg"
+      ],
+      [
+        "File:Highest resolution image of the 1919 solar eclipse.tif"
+      ]
     ]
   },
   {
@@ -851,10 +1064,20 @@ window.STORIES = [
     "chapter": "Sky and Earth",
     "year": 1930,
     "when": "1930",
-    "kids": [],
+    "kids": [
+      "Astronomers wondered: is there another planet past Neptune?",
+      "A farm boy named Clyde, who built his own telescopes, came to work here.",
+      "He compared photos of stars, looking for a dot that moved.",
+      "In 1930 he found it! A girl named Venetia, age 11, named it Pluto.",
+      "In 2015, a spacecraft flew all the way to Pluto.",
+      "Pluto has a giant heart on it!"
+    ],
     "story": [
-      "Searching for a 'Planet X' beyond Neptune, 24-year-old astronomer Clyde Tombaugh at Lowell Observatory in Arizona compared pairs of sky photographs taken a few days apart in 1930, looking for a tiny dot that shifted against the background stars.",
-      "He found Pluto, and eleven-year-old schoolgirl Venetia Burney suggested naming it after the god of the underworld. Decades later, after finding many icy bodies in the outer Kuiper Belt, astronomers classified Pluto as a dwarf planet in 2006—just before New Horizons revealed its icy mountains and heart-shaped glacier in 2015."
+      "After Neptune was found, some astronomers suspected there might be yet another planet, even farther out. An American named Percival Lowell called it \"Planet X\" and built an observatory in Arizona partly to search for it. He died in 1916 without finding it.",
+      "In 1929, the observatory hired a young man named Clyde Tombaugh. He had grown up on a farm in Kansas, where hail had ruined his family’s crops and he couldn’t afford to go to college. He built his own telescopes out of farm machinery parts and old car pieces, and he sent drawings of Jupiter and Mars to the observatory. They were so good that he got the job.",
+      "His task was slow and lonely. He photographed the same small patches of sky a few nights apart, then put each pair of photos in a machine that flicked back and forth between them. Stars stay still; a planet moves. Each pair of plates had hundreds of thousands of tiny dots, and Tombaugh checked them one patch at a time, for months.",
+      "On February 18, 1930, he saw a faint dot jumping back and forth. He had found it. The observatory received more than a thousand suggestions for a name. The winner came from an eleven-year-old girl in England, Venetia Burney, who suggested Pluto, the Roman god of the cold, dark underworld. Her grandfather passed the idea on to an astronomer, and it was chosen.",
+      "Pluto turned out to be much smaller than anyone expected, smaller than our own Moon. Later, astronomers found many other icy worlds out beyond Neptune, and in 2006 they decided Pluto should be called a dwarf planet. But Pluto had one more surprise. In July 2015, the spacecraft New Horizons flew past it after a nine-year journey and sent back the first close-up pictures: icy mountains, glaciers of frozen nitrogen, and a giant pale heart on its surface. Aboard the spacecraft was a small portion of Clyde Tombaugh’s ashes, travelling past the world he discovered."
     ],
     "connectsTo": [
       "discovery-of-neptune-1846"
@@ -867,6 +1090,26 @@ window.STORIES = [
     ],
     "imageArticles": [
       "Pluto"
+    ],
+    "kidPictures": [
+      [
+        "File:Flagstaff-Lowell Observatory-1894-McAllister Dome-1995.jpg"
+      ],
+      [
+        "File:The Telescope that Discovered Pluto.jpg"
+      ],
+      [
+        "File:Pluto discovery plates.png"
+      ],
+      [
+        "File:Pluto in True Color - High-Res.jpg"
+      ],
+      [
+        "File:PIA19703-PlutoFlyby-NewHorizons-ArtistConcept-20150709.jpg"
+      ],
+      [
+        "File:Pluto-01 Stern 03 Pluto Color TXT.jpg"
+      ]
     ]
   },
   {
@@ -875,10 +1118,22 @@ window.STORIES = [
     "chapter": "Sky and Earth",
     "year": 1953,
     "when": "1953",
-    "kids": [],
+    "kids": [
+      "How old is the Earth? A scientist named Clair Patterson wanted to find out.",
+      "He studied a rock from space: a meteorite.",
+      "But tiny bits of lead dust kept getting into his tests.",
+      "So he built the cleanest lab in the world.",
+      "The answer: the Earth is about four and a half billion years old!",
+      "He found the lead came from car fuel, and fought to take it out.",
+      "Today, gasoline has no lead, and children are healthier."
+    ],
     "story": [
-      "In the early 1950s, geochemist Clair Patterson set out to measure the true age of Earth using ratios of uranium and lead in ancient meteorites—which formed at the same time as the solar system and hadn't been remelted like surface rocks.",
-      "His biggest headache wasn't the math; it was stray lead dust everywhere in his lab and air. After building an ultra-clean lab and finding Earth's age is about 4.55 billion years, Patterson turned his attention to the lead pollution itself, helping push for the removal of lead from gasoline."
+      "How old is the Earth? For a long time, nobody could say. Some people guessed a few thousand years; others guessed hundreds of millions. In the late 1940s, a young American scientist named Clair Patterson was given a job that would answer the question: measure the different kinds of lead inside very old rocks.",
+      "Some kinds of lead are made slowly by uranium, which breaks down at a steady rate, like a clock that has been ticking since the rock formed. Count the right kinds of lead, and you can work out the time. The best rocks to test were meteorites, chunks of space rock left over from when the planets formed, which had never been melted and changed the way rocks on Earth have.",
+      "But Patterson had a problem. Every time he measured, he found far too much lead, and the answers were nonsense. Lead was everywhere: in the air, in the dust, on the lab benches, even on his own skin and hair. It kept getting into his samples. So he built one of the cleanest laboratories in the world, scrubbing every surface, filtering the air and boiling his chemicals clean.",
+      "In 1953 he finally measured lead from a meteorite that had crashed in Arizona. The answer was that the Earth is about 4.55 billion years old. Patterson later said he was so excited that he drove to his mother’s house, and she thought he was having a heart attack. His number is still accepted today.",
+      "But Patterson couldn’t stop thinking about all that lead. Where was it coming from? He measured lead in deep ocean water, in snow from the middle of Greenland and in ancient ice, and found that the amount had shot up in recent decades. Most of it came from car exhaust: oil companies were adding lead to gasoline to make engines run smoothly. It was in the air children breathed.",
+      "The industry fought him hard, and he lost funding and was kept off a government committee on air pollution. He kept going anyway. In the 1970s the United States began removing lead from gasoline, and by 1996 it was banned for cars. The amount of lead in American children’s blood dropped by more than three-quarters. A scientist who set out to measure the age of the Earth ended up protecting millions of children."
     ],
     "connectsTo": [
       "discovery-of-radioactivity-becquerel-curies"
@@ -895,6 +1150,29 @@ window.STORIES = [
     ],
     "imageArticles": [
       "Canyon Diablo (meteorite)"
+    ],
+    "kidPictures": [
+      [
+        "File:Hadean.png"
+      ],
+      [
+        "File:Canyon-diablo-meteorite.jpg"
+      ],
+      [
+        "File:Dust storm in Black Rocks Desert nn.jpg"
+      ],
+      [
+        "File:Cleanroom suit.jpg"
+      ],
+      [
+        "File:Earth imaged by DSCOVR in 2021.png"
+      ],
+      [
+        "File:EthylCorporationSign.jpg"
+      ],
+      [
+        "File:UK Imperial gallon petrol pump C.1989.png"
+      ]
     ]
   },
   {
@@ -903,10 +1181,21 @@ window.STORIES = [
     "chapter": "Sky and Earth",
     "year": 1980,
     "when": "1980",
-    "kids": [],
+    "kids": [
+      "Dinosaurs lived for millions of years, and then they disappeared.",
+      "Scientists found a thin layer of clay in the rocks, from just when the dinosaurs vanished.",
+      "It was full of iridium, a metal that comes from space rocks.",
+      "A giant asteroid must have hit the Earth!",
+      "The crater is buried under Mexico. Pools like this one dot its edge.",
+      "Some dinosaurs survived. Today we call them birds!"
+    ],
     "story": [
-      "High up in rock cliffs around the world, geologists noticed a thin boundary line separating rock layers from the age of dinosaurs from younger layers above it.",
-      "In 1980, Luis and Walter Alvarez and their team found unusually high levels of iridium—rare on Earth's surface but found in meteorites—right at that boundary, arguing a huge asteroid strike had thrown dust and debris worldwide. Years of geological and gravity clues pointed to the Chicxulub crater, over a hundred miles wide, centered near Mexico's Yucatán Peninsula."
+      "For 165 million years, dinosaurs ruled the Earth. Then, about 66 million years ago, they vanished, along with about three-quarters of all kinds of living things. For a long time, nobody knew why.",
+      "In the 1970s, a geologist named Walter Alvarez was studying rock layers in a gorge near the town of Gubbio, in Italy. Rock builds up in layers over millions of years, so going up the cliff is like going forward in time. Right at the point where the dinosaur-age fossils stopped, there was a thin layer of clay, about as thick as a finger.",
+      "Walter asked his father, Luis Alvarez, a Nobel-prize-winning physicist, to help him figure out how long that clay had taken to form. They decided to measure a rare metal called iridium, which falls to Earth slowly in space dust. To their surprise, the clay had far more iridium than it should, around thirty times the normal amount. On Earth’s surface iridium is rare, but it is common in asteroids. In 1980 they announced a startling idea: a giant asteroid, around six miles wide, had smashed into the Earth.",
+      "Many scientists doubted it. If an asteroid that big had hit, where was the crater? It turned out that part of the answer was already known. In 1978, two geophysicists working for Mexico’s state oil company, Glen Penfield and Antonio Camargo, had found a huge buried ring under the Yucatán Peninsula while searching for oil. Hardly anyone outside the oil industry noticed. It wasn’t until around 1990 that scientists connected the dots.",
+      "The crater, named Chicxulub after a nearby village, is about 110 miles wide, buried under more than half a mile of later rock. The impact set off fires and giant waves and threw so much dust and gas into the sky that the Sun was dimmed and the climate turned cold. Many plants died, and the animals that ate them starved.",
+      "Not everything died. Small mammals survived, and over millions of years their descendants grew into all kinds of animals, including us. Some dinosaurs survived too, the small feathered ones. Their descendants are still here today: they are called birds."
     ],
     "connectsTo": [
       "the-bone-wars-cope-and-marsh",
@@ -924,6 +1213,26 @@ window.STORIES = [
     ],
     "imageArticles": [
       "Chicxulub crater"
+    ],
+    "kidPictures": [
+      [
+        "File:Naturalis-Trix-Trex-1.jpg"
+      ],
+      [
+        "File:Stevns Klint, Cretaceous-Paleogene boundary.jpg"
+      ],
+      [
+        "File:BennuAsteroid.jpg"
+      ],
+      [
+        "File:Chicxulub impact - artist impression.jpg"
+      ],
+      [
+        "File:Cenote Zaci Yucatan 2008.jpg"
+      ],
+      [
+        "File:Erithacus rubecula with cocked head.jpg"
+      ]
     ]
   },
   {
