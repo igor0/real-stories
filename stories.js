@@ -323,8 +323,8 @@ window.STORIES = [
     "year": 1854,
     "when": "1854",
     "kids": [
-      "Soldiers hurt in a war were sent to a big hospital to get better.",
-      "But the hospital was so dirty that many soldiers got even sicker.",
+      "Soldiers were hurt and sick in a war far from home.",
+      "They were sent to a big hospital, but it was so dirty that many got even sicker.",
       "Florence Nightingale and her nurses cleaned and cared for them, day and night.",
       "But the real danger was hidden under the hospital: broken drains.",
       "Workers fixed the drains and let in fresh air. Soon, far fewer soldiers died.",
@@ -333,10 +333,10 @@ window.STORIES = [
     ],
     "kidPictures": [
       [
-        "File:'One of the wards in the hospital at Scutari'. Wellcome M0007724 - restoration, cropped.jpg"
+        "File:The Crimean War 1854-1856 Q69792.jpg"
       ],
       [
-        "File:Crimean War, Turkey; A.B. Soyer's Barrack Hospital kitchens Wellcome V0015396.jpg"
+        "File:'One of the wards in the hospital at Scutari'. Wellcome M0007724 - restoration, cropped.jpg"
       ],
       [
         "File:Florence Nightingale. Coloured lithograph. Wellcome V0006579.jpg"
