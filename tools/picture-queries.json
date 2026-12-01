@@ -1,51 +1,450 @@
 {
-  "florence-nightingale-hospital-reform__r3": [
+  "eratosthenes-measuring-earth": [
     {
-      "line": "Under the hospital, the drains were broken and overflowing.",
+      "line": "Long ago in Egypt, a man named Eratosthenes ran a giant library.",
       "queries": [
-        "Selimiye Barracks Istanbul",
-        "Scutari barracks 1854 lithograph",
-        "Barrack Hospital Scutari"
+        "Library of Alexandria illustration",
+        "Great Library of Alexandria engraving"
       ]
     },
     {
-      "line": "Workers cleaned out the drains and let in fresh air.",
+      "line": "He wondered: how big is the whole Earth?",
       "queries": [
-        "Victorian sewer construction workers",
-        "sewer workers 19th century engraving"
+        "Earth globe antique",
+        "Earth from space"
+      ]
+    },
+    {
+      "line": "In a town to the south, the noon Sun shone straight down a deep well.",
+      "queries": [
+        "Aswan Nile",
+        "old stone well",
+        "Eratosthenes well Aswan"
+      ]
+    },
+    {
+      "line": "In his city, on the same day, a stick still made a shadow.",
+      "queries": [
+        "gnomon shadow",
+        "stick shadow sun",
+        "obelisk shadow"
+      ]
+    },
+    {
+      "line": "That meant the ground curved between the two cities.",
+      "queries": [
+        "Eratosthenes measure of Earth circumference diagram",
+        "Eratosthenes experiment"
+      ]
+    },
+    {
+      "line": "He measured the shadow and worked out the size of the Earth. He was almost right!",
+      "queries": [
+        "Blue Marble Earth",
+        "Earth seen from space Apollo"
       ]
     }
   ],
-  "discovery-of-insulin-1921-1922__r3": [
+  "copernicus-tycho-and-kepler": [
     {
-      "line": "Doctors could only give them a tiny bit of food.",
+      "line": "Long ago, people thought the Sun and planets went around the Earth.",
       "queries": [
-        "Starvation treatment of diabetes 1915",
-        "small meal plate",
-        "empty plate"
+        "geocentric model illustration",
+        "Ptolemaic system diagram"
       ]
     },
     {
-      "line": "Teddy and his mother took the train to Toronto.",
+      "line": "Copernicus said: no, the Earth goes around the Sun!",
       "queries": [
-        "1920s passenger train Canada",
-        "Union Station Toronto 1920s",
-        "steam passenger train 1920s"
+        "Copernican heliocentric system",
+        "Copernicus De revolutionibus diagram"
       ]
     },
     {
-      "line": "He got his first shot of insulin.",
+      "line": "Tycho Brahe, a man with a metal nose, measured the planets every night.",
       "queries": [
-        "Iletin insulin Lilly 1923",
-        "insulin bottle 1920s",
-        "early insulin vial"
+        "Tycho Brahe portrait",
+        "Tycho Brahe painting"
       ]
     },
     {
-      "line": "A year later he wrote: I can climb a tree!",
+      "line": "He built giant measuring tools on his own island.",
       "queries": [
-        "boy climbing a tree",
-        "children climbing tree painting"
+        "Tycho Brahe mural quadrant",
+        "Uraniborg"
+      ]
+    },
+    {
+      "line": "Kepler used Tycho’s numbers to study Mars for years and years.",
+      "queries": [
+        "Mars planet",
+        "Johannes Kepler portrait"
+      ]
+    },
+    {
+      "line": "He found that planets move in stretched circles called ellipses.",
+      "queries": [
+        "Kepler first law ellipse diagram",
+        "elliptical orbit diagram"
+      ]
+    }
+  ],
+  "galileo-moons-of-jupiter-1610": [
+    {
+      "line": "Galileo built a telescope and pointed it at the night sky.",
+      "queries": [
+        "Galileo telescope museum",
+        "Galileo Galilei telescope replica"
+      ]
+    },
+    {
+      "line": "He looked at Jupiter, a big, bright planet.",
+      "queries": [
+        "Jupiter planet Cassini",
+        "Jupiter true color"
+      ]
+    },
+    {
+      "line": "Next to Jupiter he saw three tiny stars in a line.",
+      "queries": [
+        "Sidereus Nuncius Jupiter moons sketches",
+        "Galileo Medicean stars drawing"
+      ]
+    },
+    {
+      "line": "The next night, the little stars had moved!",
+      "queries": [
+        "Jupiter and moons through telescope",
+        "Jupiter with Galilean moons amateur"
+      ]
+    },
+    {
+      "line": "They were moons going around Jupiter!",
+      "queries": [
+        "Galilean moons montage",
+        "Io Europa Ganymede Callisto"
+      ]
+    },
+    {
+      "line": "You can see them too, with binoculars!",
+      "queries": [
+        "binoculars",
+        "child stargazing binoculars"
+      ]
+    }
+  ],
+  "halleys-comet-prediction": [
+    {
+      "line": "Long ago, people were scared when a comet appeared in the sky.",
+      "queries": [
+        "Bayeux Tapestry Halley comet",
+        "comet medieval illustration"
+      ]
+    },
+    {
+      "line": "Edmond Halley studied old records of comets.",
+      "queries": [
+        "Edmond Halley portrait",
+        "Halley painting"
+      ]
+    },
+    {
+      "line": "He found that one comet came back about every 76 years!",
+      "queries": [
+        "Halley comet orbit diagram",
+        "comet orbit animation"
+      ]
+    },
+    {
+      "line": "He said: it will come back in 1758.",
+      "queries": [
+        "1758 comet return",
+        "comet 18th century engraving"
+      ]
+    },
+    {
+      "line": "Halley didn’t live to see it, but on Christmas night 1758, the comet came back!",
+      "queries": [
+        "comet painting night sky",
+        "Great Comet painting"
+      ]
+    },
+    {
+      "line": "It will come again in 2061. Maybe you will see it!",
+      "queries": [
+        "Halley comet 1986 photo",
+        "Halley comet Liller"
+      ]
+    }
+  ],
+  "discovery-of-neptune-1846": [
+    {
+      "line": "Astronomers watched the planet Uranus move around the Sun.",
+      "queries": [
+        "Uranus planet Voyager",
+        "Uranus true color"
+      ]
+    },
+    {
+      "line": "But Uranus kept going the wrong way, as if something was pulling it.",
+      "queries": [
+        "Uranus orbit diagram",
+        "solar system outer planets orbits"
+      ]
+    },
+    {
+      "line": "Le Verrier did huge sums to find the hidden planet.",
+      "queries": [
+        "Urbain Le Verrier portrait",
+        "Le Verrier statue Paris Observatory"
+      ]
+    },
+    {
+      "line": "He wrote a letter: look right here!",
+      "queries": [
+        "Berlin Observatory 1846",
+        "old Berlin Observatory"
+      ]
+    },
+    {
+      "line": "That night, astronomers in Berlin found a new planet!",
+      "queries": [
+        "Fraunhofer refractor Berlin",
+        "historic refracting telescope"
+      ]
+    },
+    {
+      "line": "It was Neptune, the blue planet, found with math!",
+      "queries": [
+        "Neptune Voyager 2",
+        "Neptune planet"
+      ]
+    }
+  ],
+  "plate-tectonics-wegener-tharp": [
+    {
+      "line": "Look at a map: South America and Africa fit like puzzle pieces!",
+      "queries": [
+        "South America Africa map",
+        "Atlantic Ocean map continents"
+      ]
+    },
+    {
+      "line": "Alfred Wegener found the same fossils on both sides of the ocean.",
+      "queries": [
+        "Mesosaurus fossil",
+        "Glossopteris fossil"
+      ]
+    },
+    {
+      "line": "He said the continents were once joined, then drifted apart.",
+      "queries": [
+        "Pangaea map",
+        "Pangaea animation"
+      ]
+    },
+    {
+      "line": "Most scientists laughed. Continents can’t move!",
+      "queries": [
+        "Alfred Wegener Greenland",
+        "Alfred Wegener expedition"
+      ]
+    },
+    {
+      "line": "Years later, Marie Tharp mapped the ocean floor and found a giant crack.",
+      "queries": [
+        "Mid-Atlantic Ridge map",
+        "ocean floor bathymetry Atlantic"
+      ]
+    },
+    {
+      "line": "Now we know the land moves, as slowly as your fingernails grow!",
+      "queries": [
+        "tectonic plates map",
+        "Iceland rift Thingvellir"
+      ]
+    }
+  ],
+  "eddington-1919-eclipse-einstein": [
+    {
+      "line": "Einstein had a strange idea: the Sun can bend starlight.",
+      "queries": [
+        "gravitational lensing diagram",
+        "light bending sun diagram"
+      ]
+    },
+    {
+      "line": "But stars next to the Sun are too hard to see.",
+      "queries": [
+        "Sun glare sky",
+        "the Sun"
+      ]
+    },
+    {
+      "line": "Except during a total eclipse, when the Moon covers the Sun!",
+      "queries": [
+        "total solar eclipse corona",
+        "total eclipse 2017"
+      ]
+    },
+    {
+      "line": "In 1919, scientists sailed to an island near Africa to watch one.",
+      "queries": [
+        "Príncipe island",
+        "Sao Tome and Principe coast"
+      ]
+    },
+    {
+      "line": "Clouds covered the sky! Then, just in time, they began to clear.",
+      "queries": [
+        "clouds sun breaking through",
+        "eclipse through clouds"
+      ]
+    },
+    {
+      "line": "The photos showed the stars had moved. Einstein was right!",
+      "queries": [
+        "1919 eclipse Eddington photograph",
+        "1919 solar eclipse plate"
+      ]
+    }
+  ],
+  "pluto-discovery-and-flyby": [
+    {
+      "line": "Astronomers wondered: is there another planet past Neptune?",
+      "queries": [
+        "Lowell Observatory",
+        "Lowell Observatory dome"
+      ]
+    },
+    {
+      "line": "A farm boy named Clyde built his own telescopes and got a job looking for it.",
+      "queries": [
+        "Clyde Tombaugh telescope",
+        "homemade telescope"
+      ]
+    },
+    {
+      "line": "He compared photos of stars, looking for a dot that moved.",
+      "queries": [
+        "Pluto discovery plates",
+        "blink comparator"
+      ]
+    },
+    {
+      "line": "In 1930 he found it! A girl named Venetia, age 11, named it Pluto.",
+      "queries": [
+        "Pluto Hubble",
+        "Pluto discovery 1930"
+      ]
+    },
+    {
+      "line": "In 2015, a spacecraft flew all the way to Pluto.",
+      "queries": [
+        "New Horizons spacecraft",
+        "New Horizons Pluto flyby artist"
+      ]
+    },
+    {
+      "line": "Pluto has a giant heart on it!",
+      "queries": [
+        "Pluto true color heart",
+        "Pluto New Horizons"
+      ]
+    }
+  ],
+  "age-of-earth-clair-patterson-lead": [
+    {
+      "line": "How old is the Earth? A scientist named Clair Patterson wanted to find out.",
+      "queries": [
+        "early Earth illustration",
+        "Hadean Earth artist"
+      ]
+    },
+    {
+      "line": "He studied a rock from space: a meteorite.",
+      "queries": [
+        "Canyon Diablo meteorite",
+        "iron meteorite"
+      ]
+    },
+    {
+      "line": "But tiny bits of lead dust kept getting into his tests.",
+      "queries": [
+        "laboratory glassware 1950s",
+        "dust particles"
+      ]
+    },
+    {
+      "line": "So he built the cleanest lab in the world.",
+      "queries": [
+        "clean room laboratory",
+        "cleanroom suit"
+      ]
+    },
+    {
+      "line": "The answer: the Earth is about four and a half billion years old!",
+      "queries": [
+        "Earth from space Blue Marble",
+        "Earth DSCOVR"
+      ]
+    },
+    {
+      "line": "He found the lead came from car fuel, and fought to take it out.",
+      "queries": [
+        "Ethyl gasoline pump antique",
+        "leaded gasoline sign"
+      ]
+    },
+    {
+      "line": "Today, gasoline has no lead, and children are healthier.",
+      "queries": [
+        "unleaded petrol pump",
+        "gas station pump"
+      ]
+    }
+  ],
+  "chicxulub-impact-iridium-crater": [
+    {
+      "line": "Dinosaurs lived for millions of years, and then they disappeared.",
+      "queries": [
+        "Tyrannosaurus skeleton museum",
+        "dinosaur skeleton"
+      ]
+    },
+    {
+      "line": "Scientists found a thin layer of clay in rocks in Italy.",
+      "queries": [
+        "Gubbio K-T boundary",
+        "Cretaceous Paleogene boundary layer"
+      ]
+    },
+    {
+      "line": "It was full of iridium, a metal that comes from space rocks.",
+      "queries": [
+        "asteroid",
+        "asteroid Bennu"
+      ]
+    },
+    {
+      "line": "A giant asteroid must have hit the Earth!",
+      "queries": [
+        "Chicxulub impact artist",
+        "asteroid impact painting Don Davis"
+      ]
+    },
+    {
+      "line": "The crater was found, buried under Mexico.",
+      "queries": [
+        "Chicxulub crater gravity map",
+        "Yucatan cenote"
+      ]
+    },
+    {
+      "line": "Some dinosaurs survived. Today we call them birds!",
+      "queries": [
+        "robin bird",
+        "colorful bird"
       ]
     }
   ]
