@@ -169,18 +169,6 @@ window.STORY_IMAGES = {
     "url": "https://upload.wikimedia.org/wikipedia/commons/9/92/C-54_landing_at_Tempelhof.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
     "width": 766
   },
-  "bertha-benz-road-trip-1888": {
-    "article": "Benz Patent-Motorwagen",
-    "credit": "supplied by Carl Benz to William Worby Beaumont",
-    "description": "The first practical motor car: Carl Benz's Patent-Motorwagen Nr. 2 of 1886",
-    "file": "Benz_Patent-Motorwagen_Nr_2.jpg",
-    "height": 3313,
-    "license": "Public domain",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Benz_Patent-Motorwagen_Nr_2.jpg",
-    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Benz_Patent-Motorwagen_Nr_2.jpg/960px-Benz_Patent-Motorwagen_Nr_2.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Benz_Patent-Motorwagen_Nr_2.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-    "width": 4932
-  },
   "brooklyn-bridge-emily-warren-roebling": {
     "article": "Brooklyn Bridge",
     "credit": "Christian David",
@@ -408,18 +396,6 @@ window.STORY_IMAGES = {
     "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Neptune_Voyager2_color_calibrated.png/960px-Neptune_Voyager2_color_calibrated.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Neptune_Voyager2_color_calibrated.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
     "width": 1200
-  },
-  "discovery-of-radioactivity-becquerel-curies": {
-    "article": "Uraninite",
-    "credit": "Geomartin",
-    "description": "Pitchblende from Niederschlema-Alberoda deposit, Saxony, Germany.",
-    "file": "Pitchblende_schlema-alberoda.JPG",
-    "height": 1947,
-    "license": "CC BY-SA 3.0",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pitchblende_schlema-alberoda.JPG",
-    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Pitchblende_schlema-alberoda.JPG/960px-Pitchblende_schlema-alberoda.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Pitchblende_schlema-alberoda.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-    "width": 2617
   },
   "discovery-of-x-rays-rontgen-1895": {
     "article": "Radiography",
@@ -949,18 +925,6 @@ window.STORY_IMAGES = {
     "url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/John_Harrison_%28Gem%C3%A4lde%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
     "width": 1600
   },
-  "katherine-johnson-and-john-glenn-1962": {
-    "article": "Mercury spacecraft",
-    "credit": "NASA",
-    "description": "The NASA insignia. Element RGB color values as defined on NASA's website on the NASA Brand Guidelines page.",
-    "file": "NASA_logo_(2023_colors).svg",
-    "height": 92,
-    "license": "Public domain",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:NASA_logo_(2023_colors).svg",
-    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/NASA_logo_%282023_colors%29.svg/960px-NASA_logo_%282023_colors%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/4/46/NASA_logo_%282023_colors%29.svg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-    "width": 110
-  },
   "king-under-the-car-park-richard-iii-2012": {
     "article": "Richard III of England",
     "credit": "Barthel ii",
@@ -1176,18 +1140,6 @@ window.STORY_IMAGES = {
     "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Mary_Anning_painting.jpg/960px-Mary_Anning_painting.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "url": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Mary_Anning_painting.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
     "width": 5633
-  },
-  "mendeleev-periodic-table-gallium": {
-    "article": "Mendeleev's predicted elements",
-    "credit": "Double sharp, Own work based on: Simple Periodic Table Chart-en.svg by Offnfopt",
-    "description": "Periodic table, coloured by blocks",
-    "file": "Simple_Periodic_Table_Chart-blocks.svg",
-    "height": 638,
-    "license": "CC BY-SA 4.0",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Simple_Periodic_Table_Chart-blocks.svg",
-    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Simple_Periodic_Table_Chart-blocks.svg/960px-Simple_Periodic_Table_Chart-blocks.svg.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/0/03/Simple_Periodic_Table_Chart-blocks.svg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-    "width": 1205
   },
   "michael-faraday-electromagnetic-induction-1831": {
     "article": "Electromagnetic induction",
@@ -1573,18 +1525,6 @@ window.STORY_IMAGES = {
     "url": "https://upload.wikimedia.org/wikipedia/commons/2/23/Rosetta_Stone.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
     "width": 3665
   },
-  "rutherford-gold-foil-nucleus-1909": {
-    "article": "Atomic nucleus",
-    "credit": "Marekich",
-    "description": "Schematic representation of a nucleus as an ensemble of neutrons and protons (the protons are red and the neutrons are blue)",
-    "file": "Nucleus_drawing.svg",
-    "height": 370,
-    "license": "CC BY-SA 3.0",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nucleus_drawing.svg",
-    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Nucleus_drawing.svg/960px-Nucleus_drawing.svg.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Nucleus_drawing.svg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-    "width": 370
-  },
   "san-francisco-earthquake-1906": {
     "article": "1906 San Francisco earthquake",
     "credit": "Chadwick, H. D",
@@ -1741,30 +1681,6 @@ window.STORY_IMAGES = {
     "url": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Armadaroute.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
     "width": 1330
   },
-  "speed-of-light-ole-romer-1676": {
-    "article": "Rømer's determination of the speed of light",
-    "credit": "Johann Georg Wolfgang",
-    "description": "Ole Rømer (1644–1710), Danish astronomer",
-    "file": "Ole_Rømer.jpg",
-    "height": 389,
-    "license": "Public domain",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ole_R%C3%B8mer.jpg",
-    "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Ole_R%C3%B8mer.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Ole_R%C3%B8mer.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-    "width": 336
-  },
-  "splitting-the-atom-meitner-frisch-1938": {
-    "article": "Nuclear fission",
-    "credit": "Created by Fastfission in Illustrator. The SVG code is valid. This vector…",
-    "description": "Simple diagram of nuclear fission. In the first frame, a neutron is about to be captured by the nucleus of a U-235 atom. In the second frame, the neutron has been absorbed and briefly turned the nucle",
-    "file": "Nuclear_fission.svg",
-    "height": 482,
-    "license": "Public domain",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nuclear_fission.svg",
-    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Nuclear_fission.svg/960px-Nuclear_fission.svg.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/1/15/Nuclear_fission.svg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-    "width": 309
-  },
   "sputnik-1957": {
     "article": "Sputnik 1",
     "credit": "Andrey Butko",
@@ -1885,30 +1801,6 @@ window.STORY_IMAGES = {
     "url": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Journal.pone.0138352.g001A.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
     "width": 1956
   },
-  "the-metre-french-revolution-measurement": {
-    "article": "History of the metre",
-    "credit": "Yerpo",
-    "description": "Historic Dutch replicas of metric standards in the collection of Rijksmuseum, Amsterdam: iron metre with case (constructed by Étienne Lenoir, 1799; catalog number NG-2001-16-C-8), copper grave kilogra",
-    "file": "Metric_standards_Rijksmuseum.jpg",
-    "height": 2769,
-    "license": "CC BY-SA 4.0",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Metric_standards_Rijksmuseum.jpg",
-    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Metric_standards_Rijksmuseum.jpg/960px-Metric_standards_Rijksmuseum.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Metric_standards_Rijksmuseum.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-    "width": 5382
-  },
-  "the-postage-stamp-rowland-hill-1840": {
-    "article": "Penny Black",
-    "credit": "General Post Office of the United Kingdom of Great Britain and Ireland",
-    "description": "First world postal stamp ever issued : the Penny Black, Great Britain, 1840.",
-    "file": "Penny_black.jpg",
-    "height": 570,
-    "license": "Public domain",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Penny_black.jpg",
-    "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/3/36/Penny_black.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/3/36/Penny_black.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-    "width": 490
-  },
   "the-potato-andes-to-europe-and-ireland": {
     "article": "History of the potato",
     "credit": "Pattych",
@@ -1980,18 +1872,6 @@ window.STORY_IMAGES = {
     "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Tiktaalik_Chicago.JPG/960px-Tiktaalik_Chicago.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Tiktaalik_Chicago.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
     "width": 3171
-  },
-  "time-zones-1883-railroads": {
-    "article": "Time zone",
-    "credit": "Heitordp",
-    "description": "Map of current de facto time zones. The map reflects the time actually observed in each location, regardless of legality.",
-    "file": "World_Time_Zones_Map.svg",
-    "height": 970,
-    "license": "Public domain",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:World_Time_Zones_Map.svg",
-    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/World_Time_Zones_Map.svg/960px-World_Time_Zones_Map.svg.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/World_Time_Zones_Map.svg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-    "width": 1789
   },
   "titanic-and-its-sister-ships": {
     "article": "Olympic-class ocean liner",
@@ -3222,80 +3102,6 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Berlin_Airlift_Memorial_-_geograph.org.uk_-_847867.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
       "url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Berlin_Airlift_Memorial_-_geograph.org.uk_-_847867.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 480
-    }
-  ],
-  "bertha-benz-road-trip-1888": [
-    {
-      "article": "File:Patent-Motorwagen Nr.1 Benz 2.jpg",
-      "credit": "DaimlerChrysler AG",
-      "description": "كارل بنز باتينت موتورڤاگن",
-      "file": "Patent-Motorwagen Nr.1 Benz 2.jpg",
-      "height": 1005,
-      "license": "CC BY-SA 3.0",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Patent-Motorwagen_Nr.1_Benz_2.jpg",
-      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Patent-Motorwagen_Nr.1_Benz_2.jpg/960px-Patent-Motorwagen_Nr.1_Benz_2.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Patent-Motorwagen_Nr.1_Benz_2.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-      "width": 1491
-    },
-    {
-      "article": "File:Benz-Patent-Motorwagen - Illustrirte Zeitung 1888.jpg",
-      "credit": "G. Franz",
-      "description": "Zeichnung von G. Franz, Illustration zum Artikel: Patent-Motorwagen mit Gasbetrieb, in: Illustrirte Zeitung vom 1. Dezember 1888, S. 574 (Digitalisat)",
-      "file": "Benz-Patent-Motorwagen - Illustrirte Zeitung 1888.jpg",
-      "height": 1605,
-      "license": "Public domain",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Benz-Patent-Motorwagen_-_Illustrirte_Zeitung_1888.jpg",
-      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Benz-Patent-Motorwagen_-_Illustrirte_Zeitung_1888.jpg/960px-Benz-Patent-Motorwagen_-_Illustrirte_Zeitung_1888.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/6/60/Benz-Patent-Motorwagen_-_Illustrirte_Zeitung_1888.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-      "width": 1947
-    },
-    {
-      "article": "File:Wiesloch Stadtapotheke Erste Tankstelle 20100620.jpg",
-      "credit": "Rudolf Stricker",
-      "description": "Stadtapotheke (City Pharmacy) in Wiesloch, Baden-Württemberg, Germany, the first filling station in the world. A Bertha Benz memorial is in the foreground.",
-      "file": "Wiesloch Stadtapotheke Erste Tankstelle 20100620.jpg",
-      "height": 2461,
-      "license": "Attribution",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wiesloch_Stadtapotheke_Erste_Tankstelle_20100620.jpg",
-      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Wiesloch_Stadtapotheke_Erste_Tankstelle_20100620.jpg/960px-Wiesloch_Stadtapotheke_Erste_Tankstelle_20100620.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Wiesloch_Stadtapotheke_Erste_Tankstelle_20100620.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-      "width": 3505
-    },
-    {
-      "article": "File:Hatpin.jpg",
-      "credit": "David Ring",
-      "description": "The description of the concept in this drawing is: Long, straight pins with a large head, which is usually ornamented, intended to be worn on a hat as a fastening device or decoration. (AAT)",
-      "file": "Hatpin.jpg",
-      "height": 1026,
-      "license": "CC0",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hatpin.jpg",
-      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/1/16/Hatpin.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/1/16/Hatpin.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-      "width": 734
-    },
-    {
-      "article": "File:Black Forest- Road (10561950824).jpg",
-      "credit": "Roman Boed from The Netherlands",
-      "description": "Black Forest: Road near Baiersbronn",
-      "file": "Black Forest- Road (10561950824).jpg",
-      "height": 3000,
-      "license": "CC BY 2.0",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Black_Forest-_Road_(10561950824).jpg",
-      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Black_Forest-_Road_%2810561950824%29.jpg/960px-Black_Forest-_Road_%2810561950824%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/1/17/Black_Forest-_Road_%2810561950824%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-      "width": 4000
-    },
-    {
-      "article": "File:Bertha Benz Memorial Route in Nußloch.JPG",
-      "credit": "4028mdk09",
-      "description": "Hinweisschild auf die \"Bertha Benz Memorial Route\", fotografiert in Nußloch (Baden-Württemberg, Deutschland)",
-      "file": "Bertha Benz Memorial Route in Nußloch.JPG",
-      "height": 2736,
-      "license": "CC BY-SA 3.0",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bertha_Benz_Memorial_Route_in_Nu%C3%9Floch.JPG",
-      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Bertha_Benz_Memorial_Route_in_Nu%C3%9Floch.JPG/960px-Bertha_Benz_Memorial_Route_in_Nu%C3%9Floch.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/4/49/Bertha_Benz_Memorial_Route_in_Nu%C3%9Floch.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-      "width": 3648
     }
   ],
   "brooklyn-bridge-emily-warren-roebling": [
@@ -4728,80 +4534,6 @@ window.PAGE_IMAGES = {
       "width": 2200
     }
   ],
-  "discovery-of-radioactivity-becquerel-curies": [
-    {
-      "article": "File:Pichblende.jpg",
-      "credit": "Template:Farhan",
-      "description": "Author is Joachimsthal,Bohemia,Czechoslovakia Creative commons http://minerals.no-ip.com/Minerals/html/Pichblende1.html",
-      "file": "Pichblende.jpg",
-      "height": 279,
-      "license": "CC BY-SA 2.5",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pichblende.jpg",
-      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Pichblende.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Pichblende.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-      "width": 320
-    },
-    {
-      "article": "File:Drilled tenon (perhaps used to close the drawer of gameboard S 8451-01), wood - Museo Egizio (Turin) S 8451 03 p03.jpg",
-      "credit": "",
-      "description": "",
-      "file": "Drilled tenon (perhaps used to close the drawer of gameboard S 8451-01), wood - Museo Egizio (Turin) S 8451 03 p03.jpg",
-      "height": 2848,
-      "license": "CC0",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Drilled_tenon_(perhaps_used_to_close_the_drawer_of_gameboard_S_8451-01),_wood_-_Museo_Egizio_(Turin)_S_8451_03_p03.jpg",
-      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Drilled_tenon_%28perhaps_used_to_close_the_drawer_of_gameboard_S_8451-01%29%2C_wood_-_Museo_Egizio_%28Turin%29_S_8451_03_p03.jpg/960px-Drilled_tenon_%28perhaps_used_to_close_the_drawer_of_gameboard_S_8451-01%29%2C_wood_-_Museo_Egizio_%28Turin%29_S_8451_03_p03.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/3/37/Drilled_tenon_%28perhaps_used_to_close_the_drawer_of_gameboard_S_8451-01%29%2C_wood_-_Museo_Egizio_%28Turin%29_S_8451_03_p03.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-      "width": 4288
-    },
-    {
-      "article": "File:Becquerel plate.jpg",
-      "credit": "Henri Becquerel",
-      "description": "Photographic plate made by Henri Becquerel showing effects of exposure to radioactivity.",
-      "file": "Becquerel plate.jpg",
-      "height": 397,
-      "license": "Public domain",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Becquerel_plate.jpg",
-      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Becquerel_plate.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Becquerel_plate.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-      "width": 492
-    },
-    {
-      "article": "File:Marie Curie's chemistry lab, Musée Curie.jpg",
-      "credit": "The wub",
-      "description": "Marie Curie's chemistry lab, Musée Curie",
-      "file": "Marie Curie's chemistry lab, Musée Curie.jpg",
-      "height": 3072,
-      "license": "CC BY-SA 4.0",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Marie_Curie%27s_chemistry_lab,_Mus%C3%A9e_Curie.jpg",
-      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Marie_Curie%27s_chemistry_lab%2C_Mus%C3%A9e_Curie.jpg/960px-Marie_Curie%27s_chemistry_lab%2C_Mus%C3%A9e_Curie.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Marie_Curie%27s_chemistry_lab%2C_Mus%C3%A9e_Curie.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-      "width": 4080
-    },
-    {
-      "article": "File:Pitchblende schlema-alberoda.JPG",
-      "credit": "Geomartin",
-      "description": "Pitchblende from Niederschlema-Alberoda deposit, Saxony, Germany.",
-      "file": "Pitchblende schlema-alberoda.JPG",
-      "height": 1947,
-      "license": "CC BY-SA 3.0",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pitchblende_schlema-alberoda.JPG",
-      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Pitchblende_schlema-alberoda.JPG/960px-Pitchblende_schlema-alberoda.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Pitchblende_schlema-alberoda.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-      "width": 2617
-    },
-    {
-      "article": "File:Radium Dial.jpg",
-      "credit": "Arma95",
-      "description": "Radioluminescence. A 50's Radium Dial, previously exposed tu UV-A light",
-      "file": "Radium Dial.jpg",
-      "height": 340,
-      "license": "CC BY-SA 3.0",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Radium_Dial.jpg",
-      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/8/88/Radium_Dial.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/8/88/Radium_Dial.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-      "width": 340
-    }
-  ],
   "discovery-of-x-rays-rontgen-1895": [
     {
       "article": "File:Crookes tube-in use-lateral view-2 prPNr°09.jpg",
@@ -6132,80 +5864,6 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/GuLong_canned_food_on_the_shelf.jpg/960px-GuLong_canned_food_on_the_shelf.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "url": "https://upload.wikimedia.org/wikipedia/commons/0/06/GuLong_canned_food_on_the_shelf.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 4624
-    }
-  ],
-  "four-minute-mile-roger-bannister-1954": [
-    {
-      "article": "File:All-weather running track.jpg",
-      "credit": "Mk2010",
-      "description": "An all-weather running track (photo taken at the Dalin Sports Park, Chiayi, Taiwan)",
-      "file": "All-weather running track.jpg",
-      "height": 3371,
-      "license": "CC BY-SA 4.0",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:All-weather_running_track.jpg",
-      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/All-weather_running_track.jpg/960px-All-weather_running_track.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/All-weather_running_track.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-      "width": 5056
-    },
-    {
-      "article": "File:Minerva Stopwatch, 1810191305, ako.jpg",
-      "credit": "Ansgar Koreng",
-      "description": "Focus stack of a vintage Minerva stopwatch. The dirt and dust is all inside the watch so cleaning wasn't possible. I apologize for that. Focus stack of 25 pictures with Helicon Focus.",
-      "file": "Minerva Stopwatch, 1810191305, ako.jpg",
-      "height": 3648,
-      "license": "CC BY-SA 4.0",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Minerva_Stopwatch,_1810191305,_ako.jpg",
-      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Minerva_Stopwatch%2C_1810191305%2C_ako.jpg/960px-Minerva_Stopwatch%2C_1810191305%2C_ako.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Minerva_Stopwatch%2C_1810191305%2C_ako.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-      "width": 5472
-    },
-    {
-      "article": "File:The Grandstand at the Sir Roger Bannister running track.jpg",
-      "credit": "Steve Daniels",
-      "description": "The Grandstand at the Roger Bannister running track, Oxford, England.",
-      "file": "The Grandstand at the Sir Roger Bannister running track.jpg",
-      "height": 427,
-      "license": "CC BY-SA 2.0",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Grandstand_at_the_Sir_Roger_Bannister_running_track.jpg",
-      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ae/The_Grandstand_at_the_Sir_Roger_Bannister_running_track.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/The_Grandstand_at_the_Sir_Roger_Bannister_running_track.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-      "width": 640
-    },
-    {
-      "article": "File:Runners in a race (Unsplash).jpg",
-      "credit": "Braden Collum bradencollum",
-      "description": "Braden Collum 2016",
-      "file": "Runners in a race (Unsplash).jpg",
-      "height": 2295,
-      "license": "CC0",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Runners_in_a_race_(Unsplash).jpg",
-      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Runners_in_a_race_%28Unsplash%29.jpg/960px-Runners_in_a_race_%28Unsplash%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/6/62/Runners_in_a_race_%28Unsplash%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-      "width": 3442
-    },
-    {
-      "article": "File:Iffley Road Track, Oxford - blue plaque.JPG",
-      "credit": "Photograph by user:Jonathan Bowen",
-      "description": "Blue plaque at Iffley Road Track, Oxford, England.",
-      "file": "Iffley Road Track, Oxford - blue plaque.JPG",
-      "height": 1944,
-      "license": "CC BY-SA 3.0",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Iffley_Road_Track,_Oxford_-_blue_plaque.JPG",
-      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Iffley_Road_Track%2C_Oxford_-_blue_plaque.JPG/960px-Iffley_Road_Track%2C_Oxford_-_blue_plaque.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/7/79/Iffley_Road_Track%2C_Oxford_-_blue_plaque.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-      "width": 2592
-    },
-    {
-      "article": "File:Hyde 7 Road Race, A group of runners - geograph.org.uk - 5008986.jpg",
-      "credit": "Gerald England",
-      "description": "Hyde 7 Road Race: A group of runners",
-      "file": "Hyde 7 Road Race, A group of runners - geograph.org.uk - 5008986.jpg",
-      "height": 727,
-      "license": "CC BY-SA 2.0",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hyde_7_Road_Race,_A_group_of_runners_-_geograph.org.uk_-_5008986.jpg",
-      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Hyde_7_Road_Race%2C_A_group_of_runners_-_geograph.org.uk_-_5008986.jpg/960px-Hyde_7_Road_Race%2C_A_group_of_runners_-_geograph.org.uk_-_5008986.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/7/72/Hyde_7_Road_Race%2C_A_group_of_runners_-_geograph.org.uk_-_5008986.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-      "width": 1000
     }
   ],
   "franklin-kite-and-lightning-rod": [
@@ -7910,80 +7568,6 @@ window.PAGE_IMAGES = {
       "width": 8669
     }
   ],
-  "jackie-robinson-breaking-baseball-color-barrier-1947": [
-    {
-      "article": "File:Vintage Leather Baseball Glove.jpg",
-      "credit": "Tessa Bury",
-      "description": "Dwier Brown, wearing a pinstriped shirt, holding a vintage leather baseball glove.",
-      "file": "Vintage Leather Baseball Glove.jpg",
-      "height": 3622,
-      "license": "CC BY 4.0",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vintage_Leather_Baseball_Glove.jpg",
-      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Vintage_Leather_Baseball_Glove.jpg/960px-Vintage_Leather_Baseball_Glove.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/1/13/Vintage_Leather_Baseball_Glove.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-      "width": 4527
-    },
-    {
-      "article": "File:Negro League emblem.jpg",
-      "credit": "dbking",
-      "description": "Negro League emblem [1]",
-      "file": "Negro League emblem.jpg",
-      "height": 1269,
-      "license": "CC BY 2.0",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Negro_League_emblem.jpg",
-      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Negro_League_emblem.jpg/960px-Negro_League_emblem.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Negro_League_emblem.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-      "width": 1408
-    },
-    {
-      "article": "File:Ebbets1913OpeningDay.jpg",
-      "credit": "",
-      "description": "20:59, 6 April 2006 . . SportsMasterESPN . . 1753×1275 (258,386 bytes)",
-      "file": "Ebbets1913OpeningDay.jpg",
-      "height": 1275,
-      "license": "Public domain",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ebbets1913OpeningDay.jpg",
-      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Ebbets1913OpeningDay.jpg/960px-Ebbets1913OpeningDay.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/7/78/Ebbets1913OpeningDay.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-      "width": 1753
-    },
-    {
-      "article": "File:Jackie Robinson Statue.png",
-      "credit": "UCLAwikiuser612",
-      "description": "Jackie Robinson Statue",
-      "file": "Jackie Robinson Statue.png",
-      "height": 798,
-      "license": "CC BY-SA 4.0",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jackie_Robinson_Statue.png",
-      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Jackie_Robinson_Statue.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Jackie_Robinson_Statue.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-      "width": 560
-    },
-    {
-      "article": "File:Anthony Rendon base running (14194435936).jpg",
-      "credit": "Alan Kotok from Arlington, VA, USA",
-      "description": "Third baseman Anthony Rendon got on base 4 times in the game and scored a run. New York Mets at Washington Nationals, 18 May 2014. Final score: Nationals 6, Mets 3.",
-      "file": "Anthony Rendon base running (14194435936).jpg",
-      "height": 1429,
-      "license": "CC BY 2.0",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Anthony_Rendon_base_running_(14194435936).jpg",
-      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Anthony_Rendon_base_running_%2814194435936%29.jpg/960px-Anthony_Rendon_base_running_%2814194435936%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Anthony_Rendon_base_running_%2814194435936%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-      "width": 2143
-    },
-    {
-      "article": "File:2018-10-03 11 52 29 View north along New Jersey State Route 42 (North-South Freeway) between Exit 7 and Exit 7B in Gloucester Township, Camden County, New Jersey.jpg",
-      "credit": "Famartin",
-      "description": "View north along New Jersey State Route 42 (North-South Freeway) between Exit 7 and Exit 7B in Gloucester Township, Camden County, New Jersey",
-      "file": "2018-10-03 11 52 29 View north along New Jersey State Route 42 (North-South Freeway) between Exit 7 and Exit 7B in Gloucester Township, Camden County, New Jersey.jpg",
-      "height": 3024,
-      "license": "CC BY-SA 4.0",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2018-10-03_11_52_29_View_north_along_New_Jersey_State_Route_42_(North-South_Freeway)_between_Exit_7_and_Exit_7B_in_Gloucester_Township,_Camden_County,_New_Jersey.jpg",
-      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/2018-10-03_11_52_29_View_north_along_New_Jersey_State_Route_42_%28North-South_Freeway%29_between_Exit_7_and_Exit_7B_in_Gloucester_Township%2C_Camden_County%2C_New_Jersey.jpg/960px-thumbnail.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/7/78/2018-10-03_11_52_29_View_north_along_New_Jersey_State_Route_42_%28North-South_Freeway%29_between_Exit_7_and_Exit_7B_in_Gloucester_Township%2C_Camden_County%2C_New_Jersey.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-      "width": 4032
-    }
-  ],
   "james-lind-scurvy-1747": [
     {
       "article": "File:Lady Penrhyn (sailing ship).jpg",
@@ -8206,80 +7790,6 @@ window.PAGE_IMAGES = {
       "width": 528
     }
   ],
-  "jesse-owens-1936-berlin-olympics": [
-    {
-      "article": "File:All-weather running track.jpg",
-      "credit": "Mk2010",
-      "description": "An all-weather running track (photo taken at the Dalin Sports Park, Chiayi, Taiwan)",
-      "file": "All-weather running track.jpg",
-      "height": 3371,
-      "license": "CC BY-SA 4.0",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:All-weather_running_track.jpg",
-      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/All-weather_running_track.jpg/960px-All-weather_running_track.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/All-weather_running_track.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-      "width": 5056
-    },
-    {
-      "article": "File:Berliner Olympiastadion night.jpg",
-      "credit": "Tobi 87",
-      "description": "Panoramic view of the olympic stadium of Berlin during the 12th IAAF World Championships in Athletics",
-      "file": "Berliner Olympiastadion night.jpg",
-      "height": 3920,
-      "license": "CC BY 3.0",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Berliner_Olympiastadion_night.jpg",
-      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Berliner_Olympiastadion_night.jpg/960px-Berliner_Olympiastadion_night.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Berliner_Olympiastadion_night.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-      "width": 7149
-    },
-    {
-      "article": "File:Olympiaglocke 1936 Berlin 06.jpg",
-      "credit": "Olaf Tausch",
-      "description": "Olympiaglocke der Olympischen Spiele von 1936, Berlin, Deutschland",
-      "file": "Olympiaglocke 1936 Berlin 06.jpg",
-      "height": 3197,
-      "license": "CC BY 3.0",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Olympiaglocke_1936_Berlin_06.jpg",
-      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Olympiaglocke_1936_Berlin_06.jpg/960px-Olympiaglocke_1936_Berlin_06.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/6/67/Olympiaglocke_1936_Berlin_06.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-      "width": 4258
-    },
-    {
-      "article": "File:Olympic Gold Medal 1936.png",
-      "credit": "Grant Zahajko Auctions",
-      "description": "Front view of an Olympic Gold Medal from the 1936 Olympics in Berlin, Germany",
-      "file": "Olympic Gold Medal 1936.png",
-      "height": 3752,
-      "license": "Public domain",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Olympic_Gold_Medal_1936.png",
-      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Olympic_Gold_Medal_1936.png/960px-Olympic_Gold_Medal_1936.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Olympic_Gold_Medal_1936.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-      "width": 3840
-    },
-    {
-      "article": "File:Army Athletics Long Jumper at The Inter Corps Athletics Competition at Tidworth, Wiltshire MOD 45152793 (cropped).jpg",
-      "credit": "Sergeant Ian Forsyth RLC",
-      "description": "An Army long jump athlete lands in the sand at the Inter-Corps Athletics Competition, Tidworth Oval athletics stadium in Tidworth, Wiltshire. Organisation: British Army Object name: LAND-2011-087 Inte",
-      "file": "Army Athletics Long Jumper at The Inter Corps Athletics Competition at Tidworth, Wiltshire MOD 45152793 (cropped).jpg",
-      "height": 1388,
-      "license": "OGL v1.0",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Army_Athletics_Long_Jumper_at_The_Inter_Corps_Athletics_Competition_at_Tidworth,_Wiltshire_MOD_45152793_(cropped).jpg",
-      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Army_Athletics_Long_Jumper_at_The_Inter_Corps_Athletics_Competition_at_Tidworth%2C_Wiltshire_MOD_45152793_%28cropped%29.jpg/960px-Army_Athletics_Long_Jumper_at_The_Inter_Corps_Athletics_Competition_at_Tidworth%2C_Wiltshire_MOD_45152793_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Army_Athletics_Long_Jumper_at_The_Inter_Corps_Athletics_Competition_at_Tidworth%2C_Wiltshire_MOD_45152793_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-      "width": 2406
-    },
-    {
-      "article": "File:Jesse-Owens-Allee - geo.hlipp.de - 3481.jpg",
-      "credit": "Sebastian und Kari on geo.hlipp.de",
-      "description": "Jesse-Owens-Allee",
-      "file": "Jesse-Owens-Allee - geo.hlipp.de - 3481.jpg",
-      "height": 480,
-      "license": "CC BY-SA 2.0",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jesse-Owens-Allee_-_geo.hlipp.de_-_3481.jpg",
-      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Jesse-Owens-Allee_-_geo.hlipp.de_-_3481.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Jesse-Owens-Allee_-_geo.hlipp.de_-_3481.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-      "width": 640
-    }
-  ],
   "joan-of-arc-1429-1431": [
     {
       "article": "File:Battle of crecy froissart.jpg",
@@ -8426,80 +7936,6 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Francis_Holman_-_The_Galley_Frigate_Jamaica_off_Dover.jpg/960px-Francis_Holman_-_The_Galley_Frigate_Jamaica_off_Dover.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "url": "https://upload.wikimedia.org/wikipedia/commons/0/08/Francis_Holman_-_The_Galley_Frigate_Jamaica_off_Dover.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 2048
-    }
-  ],
-  "katherine-johnson-and-john-glenn-1962": [
-    {
-      "article": "File:Math01.jpg",
-      "credit": "MathKnight ✡ (Talk) No machine-readable author provided. MathKnight assumed…",
-      "description": "Mathematics Blackboard in Tel Aviv University, Israel, showing lecture in algebraic topology.",
-      "file": "Math01.jpg",
-      "height": 1920,
-      "license": "CC BY 2.5",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Math01.jpg",
-      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Math01.jpg/960px-Math01.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Math01.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-      "width": 2560
-    },
-    {
-      "article": "File:2023 Suwak logarytmiczny (1).jpg",
-      "credit": "Jacek Halicki",
-      "description": "Slide rule",
-      "file": "2023 Suwak logarytmiczny (1).jpg",
-      "height": 3028,
-      "license": "CC BY-SA 4.0",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2023_Suwak_logarytmiczny_(1).jpg",
-      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/2023_Suwak_logarytmiczny_%281%29.jpg/960px-2023_Suwak_logarytmiczny_%281%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/5/53/2023_Suwak_logarytmiczny_%281%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-      "width": 5038
-    },
-    {
-      "article": "File:Mercury Control Center during Mercury-Atlas 6 mission 1962.jpg",
-      "credit": "USN",
-      "description": "View of Mercury Control at Cape Canaveral Air Force Station, in Florida (USA) during the Mercury-Atlas 6 mission, in February 1962.",
-      "file": "Mercury Control Center during Mercury-Atlas 6 mission 1962.jpg",
-      "height": 628,
-      "license": "Public domain",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mercury_Control_Center_during_Mercury-Atlas_6_mission_1962.jpg",
-      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Mercury_Control_Center_during_Mercury-Atlas_6_mission_1962.jpg/960px-Mercury_Control_Center_during_Mercury-Atlas_6_mission_1962.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Mercury_Control_Center_during_Mercury-Atlas_6_mission_1962.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-      "width": 1115
-    },
-    {
-      "article": "File:IBM 7090 computer.jpg",
-      "credit": "NASA Ames Research Center / Emerson Shaw",
-      "description": "IBM 7090 computer and personnel: L-R: R Smith, IBM; Smith DeFrance, Ames; H Funk, IBM; Marcie Chartz Smith, Ames; D Swartz, IBM; discuss installation of computer at Ames.",
-      "file": "IBM 7090 computer.jpg",
-      "height": 2009,
-      "license": "Public domain",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:IBM_7090_computer.jpg",
-      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/IBM_7090_computer.jpg/960px-IBM_7090_computer.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/9/94/IBM_7090_computer.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-      "width": 2566
-    },
-    {
-      "article": "File:Launch of Friendship 7 - GPN-2000-000686.jpg",
-      "credit": "NASA/photographer unknown",
-      "description": "Launch of Friendship 7, the first American manned orbital space flight. Astronaut John Glenn aboard, the Mercury-Atlas rocket is launched from Pad 14.",
-      "file": "Launch of Friendship 7 - GPN-2000-000686.jpg",
-      "height": 3000,
-      "license": "Public domain",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Launch_of_Friendship_7_-_GPN-2000-000686.jpg",
-      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Launch_of_Friendship_7_-_GPN-2000-000686.jpg/960px-Launch_of_Friendship_7_-_GPN-2000-000686.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/3/36/Launch_of_Friendship_7_-_GPN-2000-000686.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-      "width": 2400
-    },
-    {
-      "article": "File:MERCURY CAPSULE - WATER EGRESS TRAINING (s61-03256).jpg",
-      "credit": "NASA Johnson Space Center",
-      "description": "S61-03256 (13 Sept. 1961) --- Recovery of Mercury spacecraft at end of the Mercury-Atlas 4 (MA-4) mission. Notice the extended antenna on top of the capsule. Photo credit: NASA",
-      "file": "MERCURY CAPSULE - WATER EGRESS TRAINING (s61-03256).jpg",
-      "height": 3521,
-      "license": "Public domain",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:MERCURY_CAPSULE_-_WATER_EGRESS_TRAINING_(s61-03256).jpg",
-      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/MERCURY_CAPSULE_-_WATER_EGRESS_TRAINING_%28s61-03256%29.jpg/960px-MERCURY_CAPSULE_-_WATER_EGRESS_TRAINING_%28s61-03256%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/MERCURY_CAPSULE_-_WATER_EGRESS_TRAINING_%28s61-03256%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-      "width": 4555
     }
   ],
   "king-under-the-car-park-richard-iii-2012": [
@@ -9980,80 +9416,6 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Mary_Anning_painting.jpg/960px-Mary_Anning_painting.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "url": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Mary_Anning_painting.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 5633
-    }
-  ],
-  "mendeleev-periodic-table-gallium": [
-    {
-      "article": "File:The Elements Sampled light.jpg",
-      "credit": "Pablo Carlos Budassi",
-      "description": "This table of elements shows examples of everyday objects that contain each element. The boxes also display the year of discovery and some icons marking known properties. Besides the standard elements",
-      "file": "The Elements Sampled light.jpg",
-      "height": 1900,
-      "license": "CC BY-SA 4.0",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Elements_Sampled_light.jpg",
-      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/The_Elements_Sampled_light.jpg/960px-The_Elements_Sampled_light.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/The_Elements_Sampled_light.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-      "width": 2800
-    },
-    {
-      "article": "File:Mendeleev law.jpg",
-      "credit": "Serge Lachinov (обработка для wiki)",
-      "description": "Handwritten version of elements system (Mendeleev's periodic law), based on atomic weight and chemical resemblance. D.Mendeleev 17.02.1869",
-      "file": "Mendeleev law.jpg",
-      "height": 1616,
-      "license": "Public domain",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mendeleev_law.jpg",
-      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Mendeleev_law.jpg/960px-Mendeleev_law.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/9/91/Mendeleev_law.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-      "width": 1120
-    },
-    {
-      "article": "File:First Version of the Periodic Table.gif",
-      "credit": "GArthurL Montreal",
-      "description": "The first organization of the elements that was designed by Dimitri Mendeleev.",
-      "file": "First Version of the Periodic Table.gif",
-      "height": 256,
-      "license": "CC BY-SA 4.0",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:First_Version_of_the_Periodic_Table.gif",
-      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ec/First_Version_of_the_Periodic_Table.gif?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/First_Version_of_the_Periodic_Table.gif?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-      "width": 436
-    },
-    {
-      "article": "File:Mendeleev's periodic table (1869 year).jpg",
-      "credit": "Dmitri Mendeleev",
-      "description": "Mendeleev's рeriodic table (1869 year, the first edition)",
-      "file": "Mendeleev's periodic table (1869 year).jpg",
-      "height": 784,
-      "license": "Public domain",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mendeleev%27s_periodic_table_(1869_year).jpg",
-      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Mendeleev%27s_periodic_table_%281869_year%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Mendeleev%27s_periodic_table_%281869_year%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-      "width": 619
-    },
-    {
-      "article": "File:Gallium crystals 1.JPG",
-      "credit": "Maxim Bilovitskiy",
-      "description": "Crystals of gallium metal obtained from gallium supersaturated solution. Made in home conditions",
-      "file": "Gallium crystals 1.JPG",
-      "height": 1681,
-      "license": "CC BY-SA 4.0",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gallium_crystals_1.JPG",
-      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Gallium_crystals_1.JPG/960px-Gallium_crystals_1.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Gallium_crystals_1.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-      "width": 2438
-    },
-    {
-      "article": "File:Periodic table HMNS.jpg",
-      "credit": "Ed Uthman, Houston, Texas, USA",
-      "description": "Display of the periodic table of the elements, complete with samples of many of them, in the Houston (Texas, USA) Museum of Natural Science, photographed on 26 June 2010.",
-      "file": "Periodic table HMNS.jpg",
-      "height": 4032,
-      "license": "CC BY 3.0",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Periodic_table_HMNS.jpg",
-      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Periodic_table_HMNS.jpg/960px-Periodic_table_HMNS.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Periodic_table_HMNS.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-      "width": 6048
     }
   ],
   "michael-faraday-electromagnetic-induction-1831": [
@@ -12486,80 +11848,6 @@ window.PAGE_IMAGES = {
       "width": 2473
     }
   ],
-  "rutherford-gold-foil-nucleus-1909": [
-    {
-      "article": "File:Atom cartoon.png",
-      "credit": "Orswan",
-      "description": "A conventional cartoon diagram of an atom.",
-      "file": "Atom cartoon.png",
-      "height": 170,
-      "license": "CC0",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Atom_cartoon.png",
-      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Atom_cartoon.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Atom_cartoon.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-      "width": 190
-    },
-    {
-      "article": "File:Pure Gold Foil (Talai Warq or Sonay Ka Warq).JPG",
-      "credit": "Miansari66",
-      "description": "Sonay Ka Warq/ Pure Gold Foil",
-      "file": "Pure Gold Foil (Talai Warq or Sonay Ka Warq).JPG",
-      "height": 2112,
-      "license": "CC0",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pure_Gold_Foil_(Talai_Warq_or_Sonay_Ka_Warq).JPG",
-      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Pure_Gold_Foil_%28Talai_Warq_or_Sonay_Ka_Warq%29.JPG/960px-Pure_Gold_Foil_%28Talai_Warq_or_Sonay_Ka_Warq%29.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/1/16/Pure_Gold_Foil_%28Talai_Warq_or_Sonay_Ka_Warq%29.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-      "width": 2816
-    },
-    {
-      "article": "File:Geiger-Marsden apparatus 2 CGI mock-up.jpg",
-      "credit": "Kurzon",
-      "description": "In 1913, Hans Geiger and Ernest Marsden performed a scientific experiment by which they proved the existence of the atomic nucleus by measuring how a metal foil scatters a beam of alpha particles. Thi",
-      "file": "Geiger-Marsden apparatus 2 CGI mock-up.jpg",
-      "height": 1080,
-      "license": "CC BY 4.0",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Geiger-Marsden_apparatus_2_CGI_mock-up.jpg",
-      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/5/57/Geiger-Marsden_apparatus_2_CGI_mock-up.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/5/57/Geiger-Marsden_apparatus_2_CGI_mock-up.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-      "width": 940
-    },
-    {
-      "article": "File:Geiger-Marsden experiment expectation and result.svg - (Indonesia).png",
-      "credit": "Kurzon",
-      "description": "A simple diagram illustrating the Geiger-Marsden experiment. The left column shows the scattering pattern that the experimenters expected to see, given the plum pudding model of the atom. The right co",
-      "file": "Geiger-Marsden experiment expectation and result.svg - (Indonesia).png",
-      "height": 1034,
-      "license": "CC BY-SA 3.0",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Geiger-Marsden_experiment_expectation_and_result.svg_-_(Indonesia).png",
-      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Geiger-Marsden_experiment_expectation_and_result.svg_-_%28Indonesia%29.png/960px-Geiger-Marsden_experiment_expectation_and_result.svg_-_%28Indonesia%29.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Geiger-Marsden_experiment_expectation_and_result.svg_-_%28Indonesia%29.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-      "width": 1109
-    },
-    {
-      "article": "File:Rutherford-atom-for-carbon lg.jpg",
-      "credit": "Ernest Rutherford",
-      "description": "Rutherford's model for a carbon atom",
-      "file": "Rutherford-atom-for-carbon lg.jpg",
-      "height": 562,
-      "license": "Public domain",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rutherford-atom-for-carbon_lg.jpg",
-      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Rutherford-atom-for-carbon_lg.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Rutherford-atom-for-carbon_lg.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-      "width": 800
-    },
-    {
-      "article": "File:National Stadium Warsaw aerial view 2.jpg",
-      "credit": "Arne Müseler",
-      "description": "National Stadium Warsaw",
-      "file": "National Stadium Warsaw aerial view 2.jpg",
-      "height": 2349,
-      "license": "CC BY-SA 3.0 de",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:National_Stadium_Warsaw_aerial_view_2.jpg",
-      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/National_Stadium_Warsaw_aerial_view_2.jpg/960px-National_Stadium_Warsaw_aerial_view_2.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f8/National_Stadium_Warsaw_aerial_view_2.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-      "width": 4180
-    }
-  ],
   "san-francisco-earthquake-1906": [
     {
       "article": "File:Sanfranciscoearthquake1906.jpg",
@@ -13596,154 +12884,6 @@ window.PAGE_IMAGES = {
       "width": 1440
     }
   ],
-  "speed-of-light-ole-romer-1676": [
-    {
-      "article": "File:Sonca Flashlight (51879369250).jpg",
-      "credit": "Joost J. Bakker IJmuiden",
-      "description": "Sonca Flashlight",
-      "file": "Sonca Flashlight (51879369250).jpg",
-      "height": 3576,
-      "license": "CC BY 2.0",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sonca_Flashlight_(51879369250).jpg",
-      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Sonca_Flashlight_%2851879369250%29.jpg/960px-Sonca_Flashlight_%2851879369250%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Sonca_Flashlight_%2851879369250%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-      "width": 5004
-    },
-    {
-      "article": "File:Jupiter & Io - December 7 2000 (49770251337).png",
-      "credit": "Kevin M. Gill",
-      "description": "Processed using calibrated far-red (CB2) and blue filtered images of Jupiter and Io taken by Cassini on December 7 2000. NASA/JPL-Caltech/SSI/CICLOPS/Kevin M. Gill",
-      "file": "Jupiter & Io - December 7 2000 (49770251337).png",
-      "height": 1219,
-      "license": "CC BY 2.0",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jupiter_%26_Io_-_December_7_2000_(49770251337).png",
-      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Jupiter_%26_Io_-_December_7_2000_%2849770251337%29.png/960px-Jupiter_%26_Io_-_December_7_2000_%2849770251337%29.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/1/18/Jupiter_%26_Io_-_December_7_2000_%2849770251337%29.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-      "width": 1516
-    },
-    {
-      "article": "File:Huygens Aerial telescope, 1684.jpg",
-      "credit": "Christiaan Huygens",
-      "description": "Tubeless Aerial telescope of Christiaan Huygens (1629-1695).",
-      "file": "Huygens Aerial telescope, 1684.jpg",
-      "height": 1273,
-      "license": "Public domain",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Huygens_Aerial_telescope,_1684.jpg",
-      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Huygens_Aerial_telescope%2C_1684.jpg/960px-Huygens_Aerial_telescope%2C_1684.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Huygens_Aerial_telescope%2C_1684.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-      "width": 1003
-    },
-    {
-      "article": "File:Rømer original.jpg",
-      "credit": "Anonymous, based on a work by Ole Rømer (1644–1710)",
-      "description": "A diagram illustrating Rømer's determination of the speed of light. A: The Sun B: Jupiter C: immersion of Io into Jupiter's shadow at the start of an eclipse D: emergence of Io from Jupiter's shadow a",
-      "file": "Rømer original.jpg",
-      "height": 925,
-      "license": "Public domain",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:R%C3%B8mer_original.jpg",
-      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f1/R%C3%B8mer_original.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/R%C3%B8mer_original.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-      "width": 521
-    },
-    {
-      "article": "File:Laser Towards Milky Ways Centre.jpg",
-      "credit": "ESO/Yuri Beletsky (ybialets at eso.org)",
-      "description": "In mid-August 2010 ESO Photo Ambassador Yuri Beletsky snapped this photo at ESO’s Paranal Observatory, Chile. A group of astronomers were observing the centre of the Milky Way using the laser guide st",
-      "file": "Laser Towards Milky Ways Centre.jpg",
-      "height": 3631,
-      "license": "CC BY 4.0",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Laser_Towards_Milky_Ways_Centre.jpg",
-      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Laser_Towards_Milky_Ways_Centre.jpg/960px-Laser_Towards_Milky_Ways_Centre.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Laser_Towards_Milky_Ways_Centre.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-      "width": 4000
-    },
-    {
-      "article": "File:Globe of Earth, signed J Blaen, 1602, City of Prague Museum, 200489.jpg",
-      "credit": "Zde",
-      "description": "Globe of Earth, signed J Blaen, 1602. The City of Prague Museum.",
-      "file": "Globe of Earth, signed J Blaen, 1602, City of Prague Museum, 200489.jpg",
-      "height": 3411,
-      "license": "CC BY-SA 4.0",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Globe_of_Earth,_signed_J_Blaen,_1602,_City_of_Prague_Museum,_200489.jpg",
-      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Globe_of_Earth%2C_signed_J_Blaen%2C_1602%2C_City_of_Prague_Museum%2C_200489.jpg/960px-Globe_of_Earth%2C_signed_J_Blaen%2C_1602%2C_City_of_Prague_Museum%2C_200489.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/d/db/Globe_of_Earth%2C_signed_J_Blaen%2C_1602%2C_City_of_Prague_Museum%2C_200489.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-      "width": 4548
-    }
-  ],
-  "splitting-the-atom-meitner-frisch-1938": [
-    {
-      "article": "File:Hospital laboratory 1930s.tif",
-      "credit": "Unknown authorUnknown author",
-      "description": "Image 672 Hospital laboratory",
-      "file": "Hospital laboratory 1930s.tif",
-      "height": 2294,
-      "license": "Public domain",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hospital_laboratory_1930s.tif",
-      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Hospital_laboratory_1930s.tif/lossy-page1-960px-Hospital_laboratory_1930s.tif.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Hospital_laboratory_1930s.tif?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-      "width": 3307
-    },
-    {
-      "article": "File:Belber Suitcase.jpg",
-      "credit": "Sandrine Z",
-      "description": "Belber vintage suitcase with original stickers",
-      "file": "Belber Suitcase.jpg",
-      "height": 2813,
-      "license": "CC BY-SA 4.0",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Belber_Suitcase.jpg",
-      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Belber_Suitcase.jpg/960px-Belber_Suitcase.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/1/11/Belber_Suitcase.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-      "width": 4063
-    },
-    {
-      "article": "File:Letter in Fanny Longfellow's handwriting signed by Santa Claus to Ernest Longfellow, 24 December 1854 (ec3f701e-b2ce-4035-984d-092dd69f79ac).jpg",
-      "credit": "Fanny (Appleton) Longfellow (1817-1861)",
-      "description": "Manuscript letter Archives Number: 1011/002.001-024#012 Merry Xmas! Dear Erny, In my hurry I have begun on the wrong side of the paper – no matter. You must care to hear much from me now as I have wri",
-      "file": "Letter in Fanny Longfellow's handwriting signed by Santa Claus to Ernest Longfellow, 24 December 1854 (ec3f701e-b2ce-4035-984d-092dd69f79ac).jpg",
-      "height": 2125,
-      "license": "Public domain",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Letter_in_Fanny_Longfellow%27s_handwriting_signed_by_Santa_Claus_to_Ernest_Longfellow,_24_December_1854_(ec3f701e-b2ce-4035-984d-092dd69f79ac).jpg",
-      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Letter_in_Fanny_Longfellow%27s_handwriting_signed_by_Santa_Claus_to_Ernest_Longfellow%2C_24_December_1854_%28ec3f701e-b2ce-4035-984d-092dd69f79ac%29.jpg/960px-Letter_in_Fanny_Longfellow%27s_handwriting_signed_by_Santa_Claus_to_Ernest_Longfellow%2C_24_December_1854_%28ec3f701e-b2ce-4035-984d-092dd69f79ac%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Letter_in_Fanny_Longfellow%27s_handwriting_signed_by_Santa_Claus_to_Ernest_Longfellow%2C_24_December_1854_%28ec3f701e-b2ce-4035-984d-092dd69f79ac%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-      "width": 2705
-    },
-    {
-      "article": "File:Small footpath in the snowy forest in Tuntorp 2.jpg",
-      "credit": "W.carter",
-      "description": "Small footpath in the snowy forest in Tuntorp, Brastad, Lysekil Municipality, Sweden.",
-      "file": "Small footpath in the snowy forest in Tuntorp 2.jpg",
-      "height": 5184,
-      "license": "CC BY-SA 4.0",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Small_footpath_in_the_snowy_forest_in_Tuntorp_2.jpg",
-      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Small_footpath_in_the_snowy_forest_in_Tuntorp_2.jpg/960px-Small_footpath_in_the_snowy_forest_in_Tuntorp_2.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/8/83/Small_footpath_in_the_snowy_forest_in_Tuntorp_2.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-      "width": 3456
-    },
-    {
-      "article": "File:Water drop 001.jpg",
-      "credit": "José Manuel Suárez from Spain",
-      "description": "A globule of liquid water, and the concave depression and rebound in water caused by something dropping through the water surface.Splash!",
-      "file": "Water drop 001.jpg",
-      "height": 2475,
-      "license": "CC BY 2.0",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Water_drop_001.jpg",
-      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Water_drop_001.jpg/960px-Water_drop_001.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Water_drop_001.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-      "width": 3714
-    },
-    {
-      "article": "File:De Molen (windmill) and the nuclear power plant cooling tower in Doel, Belgium (DSCF3859).jpg",
-      "credit": "Trougnouf",
-      "description": "De Molen (windmill) and the nuclear power plant cooling tower in Doel, Belgium",
-      "file": "De Molen (windmill) and the nuclear power plant cooling tower in Doel, Belgium (DSCF3859).jpg",
-      "height": 3295,
-      "license": "CC BY 4.0",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:De_Molen_(windmill)_and_the_nuclear_power_plant_cooling_tower_in_Doel,_Belgium_(DSCF3859).jpg",
-      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/De_Molen_%28windmill%29_and_the_nuclear_power_plant_cooling_tower_in_Doel%2C_Belgium_%28DSCF3859%29.jpg/960px-De_Molen_%28windmill%29_and_the_nuclear_power_plant_cooling_tower_in_Doel%2C_Belgium_%28DSCF3859%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/5/54/De_Molen_%28windmill%29_and_the_nuclear_power_plant_cooling_tower_in_Doel%2C_Belgium_%28DSCF3859%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-      "width": 4821
-    }
-  ],
   "sputnik-1957": [
     {
       "article": "File:Sputnik rocket.jpg",
@@ -14484,154 +13624,6 @@ window.PAGE_IMAGES = {
       "width": 6240
     }
   ],
-  "the-metre-french-revolution-measurement": [
-    {
-      "article": "File:Älterer Gliedermassstab.jpg",
-      "credit": "ThomasLendt",
-      "description": "Älterer Gliedermassstab; gut für weitere 60 jahre",
-      "file": "Älterer Gliedermassstab.jpg",
-      "height": 4125,
-      "license": "CC BY-SA 4.0",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%C3%84lterer_Gliedermassstab.jpg",
-      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/%C3%84lterer_Gliedermassstab.jpg/960px-%C3%84lterer_Gliedermassstab.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/a/ac/%C3%84lterer_Gliedermassstab.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-      "width": 6191
-    },
-    {
-      "article": "File:11-french revolution 1789.jpg",
-      "credit": "Unknown authorUnknown author",
-      "description": "French Revolution, 1789 Painting; French Revolution, 1789 Art Print for sale",
-      "file": "11-french revolution 1789.jpg",
-      "height": 700,
-      "license": "CC BY-SA 2.5",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:11-french_revolution_1789.jpg",
-      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d9/11-french_revolution_1789.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d9/11-french_revolution_1789.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-      "width": 960
-    },
-    {
-      "article": "File:Obs-Paris-meridienne.jpg",
-      "credit": "FredA",
-      "description": "Salle Méridienne (dite salle Cassini), Observatoire de Paris, XIVe arrondissement",
-      "file": "Obs-Paris-meridienne.jpg",
-      "height": 1290,
-      "license": "CC BY-SA 3.0",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Obs-Paris-meridienne.jpg",
-      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Obs-Paris-meridienne.jpg/960px-Obs-Paris-meridienne.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Obs-Paris-meridienne.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-      "width": 973
-    },
-    {
-      "article": "File:Repeating circle belonging to Dumont d'Urville-MnM 11 NA 25-IMG 5946.JPG",
-      "credit": "Rama",
-      "description": "",
-      "file": "Repeating circle belonging to Dumont d'Urville-MnM 11 NA 25-IMG 5946.JPG",
-      "height": 2910,
-      "license": "CC BY-SA 3.0 fr",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Repeating_circle_belonging_to_Dumont_d%27Urville-MnM_11_NA_25-IMG_5946.JPG",
-      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Repeating_circle_belonging_to_Dumont_d%27Urville-MnM_11_NA_25-IMG_5946.JPG/960px-Repeating_circle_belonging_to_Dumont_d%27Urville-MnM_11_NA_25-IMG_5946.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Repeating_circle_belonging_to_Dumont_d%27Urville-MnM_11_NA_25-IMG_5946.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-      "width": 4365
-    },
-    {
-      "article": "File:Mètre-étalon Paris.JPG",
-      "credit": "LPLT",
-      "description": "One of the historical (18th century), standard-meter (mètre-étalon) by Chalgrin located at 36, rue de Vaugirard in Paris",
-      "file": "Mètre-étalon Paris.JPG",
-      "height": 2304,
-      "license": "CC BY-SA 3.0",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:M%C3%A8tre-%C3%A9talon_Paris.JPG",
-      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/M%C3%A8tre-%C3%A9talon_Paris.JPG/960px-M%C3%A8tre-%C3%A9talon_Paris.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/2/22/M%C3%A8tre-%C3%A9talon_Paris.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-      "width": 3072
-    },
-    {
-      "article": "File:Gliedermaßstäbe.jpg",
-      "credit": "Fst76",
-      "description": "v.l.n.r.: 1-m-Kunststoff-Stab, 2-m-Kunststoff-Stab mit zusätzlicher, rückwärts laufender Skala, 2-m-Holz-Stab mit Scharnieren klassischer Bauform, 2-m-Holz-Stab mit verdeckten Scharnieren",
-      "file": "Gliedermaßstäbe.jpg",
-      "height": 1671,
-      "license": "CC BY-SA 3.0",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gliederma%C3%9Fst%C3%A4be.jpg",
-      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Gliederma%C3%9Fst%C3%A4be.jpg/960px-Gliederma%C3%9Fst%C3%A4be.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/b/be/Gliederma%C3%9Fst%C3%A4be.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-      "width": 2313
-    }
-  ],
-  "the-postage-stamp-rowland-hill-1840": [
-    {
-      "article": "File:Frances (Appleton) Longfellow to Emmeline (Austin) Wadsworth, 1837 (822ad329-47bc-4854-8fc1-0a9a61106c34).jpg",
-      "credit": "Fanny (Appleton) Longfellow (1817-1861)",
-      "description": "Manuscript letter Archives Number: 1011/002.001-007#001 [p. 3?] th. I cannot let my envelope go most sweet Bruin without enuchong) I with such a discussion of my visit to Court as 3 minutes & a half-s",
-      "file": "Frances (Appleton) Longfellow to Emmeline (Austin) Wadsworth, 1837 (822ad329-47bc-4854-8fc1-0a9a61106c34).jpg",
-      "height": 2543,
-      "license": "Public domain",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Frances_(Appleton)_Longfellow_to_Emmeline_(Austin)_Wadsworth,_1837_(822ad329-47bc-4854-8fc1-0a9a61106c34).jpg",
-      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Frances_%28Appleton%29_Longfellow_to_Emmeline_%28Austin%29_Wadsworth%2C_1837_%28822ad329-47bc-4854-8fc1-0a9a61106c34%29.jpg/960px-Frances_%28Appleton%29_Longfellow_to_Emmeline_%28Austin%29_Wadsworth%2C_1837_%28822ad329-47bc-4854-8fc1-0a9a61106c34%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/4/48/Frances_%28Appleton%29_Longfellow_to_Emmeline_%28Austin%29_Wadsworth%2C_1837_%28822ad329-47bc-4854-8fc1-0a9a61106c34%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-      "width": 3503
-    },
-    {
-      "article": "File:Royal Mail Coach c1820.jpg",
-      "credit": "Martinvl",
-      "description": "A three-quarter rear view of a Royal Mail Coach on exhibition at the Science Museum, London. A note alongside the exhibit states that this coach is believed to have been built in about 1820. However t",
-      "file": "Royal Mail Coach c1820.jpg",
-      "height": 3220,
-      "license": "CC BY-SA 4.0",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Royal_Mail_Coach_c1820.jpg",
-      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Royal_Mail_Coach_c1820.jpg/960px-Royal_Mail_Coach_c1820.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Royal_Mail_Coach_c1820.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-      "width": 4215
-    },
-    {
-      "article": "File:Rowland Hill statue, London.JPG",
-      "credit": "Eluveitie",
-      "description": "Statue of Sir Rowland Hill outside King Edward Building, City of London",
-      "file": "Rowland Hill statue, London.JPG",
-      "height": 1790,
-      "license": "CC BY-SA 3.0",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rowland_Hill_statue,_London.JPG",
-      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Rowland_Hill_statue%2C_London.JPG/960px-Rowland_Hill_statue%2C_London.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Rowland_Hill_statue%2C_London.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-      "width": 1188
-    },
-    {
-      "article": "File:Penny black.jpg",
-      "credit": "General Post Office of the United Kingdom of Great Britain and Ireland",
-      "description": "First world postal stamp ever issued : the Penny Black, Great Britain, 1840.",
-      "file": "Penny black.jpg",
-      "height": 570,
-      "license": "Public domain",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Penny_black.jpg",
-      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/3/36/Penny_black.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/3/36/Penny_black.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-      "width": 490
-    },
-    {
-      "article": "File:Penny Black sheet.jpg",
-      "credit": "UK Post Office",
-      "description": "UK Postage stamps, sheet of Penny Black",
-      "file": "Penny Black sheet.jpg",
-      "height": 524,
-      "license": "Public domain",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Penny_Black_sheet.jpg",
-      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Penny_Black_sheet.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Penny_Black_sheet.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-      "width": 699
-    },
-    {
-      "article": "File:Music collection, Postage stamps, Rostov-on-Don, Russia.jpg",
-      "credit": "Vyacheslav Argenberg",
-      "description": "Music collection and postage stamps. Rostov-on-Don, Russia.",
-      "file": "Music collection, Postage stamps, Rostov-on-Don, Russia.jpg",
-      "height": 3264,
-      "license": "CC BY 4.0",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Music_collection,_Postage_stamps,_Rostov-on-Don,_Russia.jpg",
-      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Music_collection%2C_Postage_stamps%2C_Rostov-on-Don%2C_Russia.jpg/960px-Music_collection%2C_Postage_stamps%2C_Rostov-on-Don%2C_Russia.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Music_collection%2C_Postage_stamps%2C_Rostov-on-Don%2C_Russia.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-      "width": 4912
-    }
-  ],
   "the-potato-andes-to-europe-and-ireland": [
     {
       "article": "File:Peru terrace farming.JPG",
@@ -15148,80 +14140,6 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Semporna_Sabah_Tsunami-Early-Warning-System-03.jpg/960px-Semporna_Sabah_Tsunami-Early-Warning-System-03.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Semporna_Sabah_Tsunami-Early-Warning-System-03.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 3728
-    }
-  ],
-  "time-zones-1883-railroads": [
-    {
-      "article": "File:Sundial on the porch of St. Giles Church, Chesterton.jpg",
-      "credit": "DeFacto",
-      "description": "Sundial on the porch of St. Giles Church, Chesterton, Warwickshire.",
-      "file": "Sundial on the porch of St. Giles Church, Chesterton.jpg",
-      "height": 3098,
-      "license": "CC BY-SA 4.0",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sundial_on_the_porch_of_St._Giles_Church,_Chesterton.jpg",
-      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Sundial_on_the_porch_of_St._Giles_Church%2C_Chesterton.jpg/960px-Sundial_on_the_porch_of_St._Giles_Church%2C_Chesterton.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/5/58/Sundial_on_the_porch_of_St._Giles_Church%2C_Chesterton.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-      "width": 4398
-    },
-    {
-      "article": "File:Pendulum clock by Jacob Kock, antique furniture photography, IMG 0931 edit.jpg",
-      "credit": "Christoph Braun",
-      "description": "A gilded Gustavian style pendulum clock by Jacob Kock, Stockholm (Swedish watchmaker, 1737–1805).",
-      "file": "Pendulum clock by Jacob Kock, antique furniture photography, IMG 0931 edit.jpg",
-      "height": 4622,
-      "license": "CC0",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pendulum_clock_by_Jacob_Kock,_antique_furniture_photography,_IMG_0931_edit.jpg",
-      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Pendulum_clock_by_Jacob_Kock%2C_antique_furniture_photography%2C_IMG_0931_edit.jpg/960px-Pendulum_clock_by_Jacob_Kock%2C_antique_furniture_photography%2C_IMG_0931_edit.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Pendulum_clock_by_Jacob_Kock%2C_antique_furniture_photography%2C_IMG_0931_edit.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-      "width": 3378
-    },
-    {
-      "article": "File:January 1883 Eastern Railroad timetable for Salem - inside.jpg",
-      "credit": "Eastern Railroad",
-      "description": "Inside of an 1883 Eastern Railroad schedule showing service to Salem",
-      "file": "January 1883 Eastern Railroad timetable for Salem - inside.jpg",
-      "height": 2196,
-      "license": "Public domain",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:January_1883_Eastern_Railroad_timetable_for_Salem_-_inside.jpg",
-      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/January_1883_Eastern_Railroad_timetable_for_Salem_-_inside.jpg/960px-January_1883_Eastern_Railroad_timetable_for_Salem_-_inside.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/January_1883_Eastern_Railroad_timetable_for_Salem_-_inside.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-      "width": 2694
-    },
-    {
-      "article": "File:North American Time Zones 2026.png",
-      "credit": "CIA World Factbook",
-      "description": "English (en): Map showing the Standard Time Zones of the North America UTC-9 UTC-8 UTC-7 UTC-6 UTC-5 UTC-4 Outside of North America",
-      "file": "North American Time Zones 2026.png",
-      "height": 1113,
-      "license": "Public domain",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:North_American_Time_Zones_2026.png",
-      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/North_American_Time_Zones_2026.png/960px-North_American_Time_Zones_2026.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/d/de/North_American_Time_Zones_2026.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-      "width": 1337
-    },
-    {
-      "article": "File:Clock by the railroad station of Cartagena.jpg",
-      "credit": "Øyvind Holmstad",
-      "description": "Clock by the railroad station of Cartagena.",
-      "file": "Clock by the railroad station of Cartagena.jpg",
-      "height": 3648,
-      "license": "CC BY-SA 4.0",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Clock_by_the_railroad_station_of_Cartagena.jpg",
-      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Clock_by_the_railroad_station_of_Cartagena.jpg/960px-Clock_by_the_railroad_station_of_Cartagena.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/6/66/Clock_by_the_railroad_station_of_Cartagena.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-      "width": 5472
-    },
-    {
-      "article": "File:World Time Zones Map(1).png",
-      "credit": "UnaitxuGV, Heitordp and others",
-      "description": "Map of current de facto time zones.",
-      "file": "World Time Zones Map(1).png",
-      "height": 2157,
-      "license": "Public domain",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:World_Time_Zones_Map(1).png",
-      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/World_Time_Zones_Map%281%29.png/960px-World_Time_Zones_Map%281%29.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/9/95/World_Time_Zones_Map%281%29.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-      "width": 4000
     }
   ],
   "titanic-and-its-sister-ships": [
