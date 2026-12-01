@@ -288,6 +288,7 @@ window.STORIES = [
       }
     ],
     "imageArticles": [
+      "Pasteur Institute",
       "Rabies vaccine"
     ]
   },
@@ -357,6 +358,7 @@ window.STORIES = [
       }
     ],
     "imageArticles": [
+      "Balto",
       "1925 serum run to Nome"
     ]
   },
@@ -722,7 +724,7 @@ window.STORIES = [
       }
     ],
     "imageArticles": [
-      "Archimedes' principle"
+      "Archimedes"
     ]
   },
   {
@@ -1004,7 +1006,8 @@ window.STORIES = [
       }
     ],
     "imageArticles": [
-      "X-ray"
+      "Radiography",
+      "Projectional radiography"
     ]
   },
   {
@@ -1039,7 +1042,7 @@ window.STORIES = [
       }
     ],
     "imageArticles": [
-      "Radioactive decay"
+      "Uraninite"
     ]
   },
   {
@@ -1064,7 +1067,8 @@ window.STORIES = [
       }
     ],
     "imageArticles": [
-      "Geiger–Marsden experiments"
+      "Rutherford model",
+      "Atomic nucleus"
     ]
   },
   {
@@ -1531,6 +1535,7 @@ window.STORIES = [
       }
     ],
     "imageArticles": [
+      "Aerostat Réveillon",
       "Montgolfier brothers"
     ]
   },
@@ -1638,7 +1643,8 @@ window.STORIES = [
       }
     ],
     "imageArticles": [
-      "Invention of the telephone"
+      "Elisha Gray and Alexander Bell telephone controversy",
+      "Telephone"
     ]
   },
   {
@@ -1776,7 +1782,8 @@ window.STORIES = [
       }
     ],
     "imageArticles": [
-      "Wireless telegraphy"
+      "Cabot Tower (St. John's)",
+      "Signal Hill, St. John's"
     ]
   },
   {
@@ -1889,6 +1896,7 @@ window.STORIES = [
       }
     ],
     "imageArticles": [
+      "Relay",
       "Binary number"
     ]
   },
@@ -2216,7 +2224,7 @@ window.STORIES = [
       }
     ],
     "imageArticles": [
-      "Vostok 1"
+      "Vostok (spacecraft)"
     ]
   },
   {
@@ -2245,7 +2253,7 @@ window.STORIES = [
       }
     ],
     "imageArticles": [
-      "Friendship 7"
+      "Mercury spacecraft"
     ]
   },
   {
@@ -2270,7 +2278,7 @@ window.STORIES = [
       }
     ],
     "imageArticles": [
-      "Voskhod 2"
+      "Voskhod (spacecraft)"
     ]
   },
   {
@@ -2497,7 +2505,8 @@ window.STORIES = [
       }
     ],
     "imageArticles": [
-      "Falcon 9"
+      "Falcon 9 booster B1019",
+      "Falcon 9 Full Thrust"
     ]
   },
   {
@@ -3474,7 +3483,8 @@ window.STORIES = [
       }
     ],
     "imageArticles": [
-      "Assassination of Julius Caesar"
+      "Curia Julia",
+      "Roman Forum"
     ]
   },
   {
@@ -3772,7 +3782,7 @@ window.STORIES = [
       }
     ],
     "imageArticles": [
-      "Assassination of Archduke Franz Ferdinand"
+      "Latin Bridge"
     ]
   },
   {
@@ -3903,6 +3913,7 @@ window.STORIES = [
       }
     ],
     "imageArticles": [
+      "Ghost Army",
       "Operation Fortitude"
     ]
   },
@@ -3993,7 +4004,8 @@ window.STORIES = [
       }
     ],
     "imageArticles": [
-      "Ostracism"
+      "Ostracon",
+      "Pnyx"
     ]
   },
   {
@@ -4106,7 +4118,7 @@ window.STORIES = [
       }
     ],
     "imageArticles": [
-      "Haitian Revolution"
+      "Citadelle Laferrière"
     ]
   },
   {
@@ -4135,7 +4147,7 @@ window.STORIES = [
       }
     ],
     "imageArticles": [
-      "Thirteenth Amendment to the United States Constitution"
+      "Underground Railroad"
     ]
   },
   {
@@ -4512,7 +4524,8 @@ window.STORIES = [
       }
     ],
     "imageArticles": [
-      "Dead Sea Scrolls"
+      "Qumran Caves",
+      "Qumran"
     ]
   },
   {
@@ -4837,6 +4850,7 @@ window.STORIES = [
       }
     ],
     "imageArticles": [
+      "Phonograph cylinder",
       "Phonograph"
     ]
   },
@@ -4973,7 +4987,8 @@ window.STORIES = [
       }
     ],
     "imageArticles": [
-      "Phoenician alphabet"
+      "Alphabet",
+      "Proto-Sinaitic script"
     ]
   },
   {
@@ -5004,7 +5019,8 @@ window.STORIES = [
       }
     ],
     "imageArticles": [
-      "History of money"
+      "Electrum",
+      "Lydia"
     ]
   },
   {
@@ -5144,6 +5160,7 @@ window.STORIES = [
       }
     ],
     "imageArticles": [
+      "Inter gravissimas",
       "Gregorian calendar"
     ]
   },
@@ -5292,7 +5309,8 @@ window.STORIES = [
       }
     ],
     "imageArticles": [
-      "Great Stink"
+      "Crossness Pumping Station",
+      "Abbey Mills Pumping Station"
     ]
   },
   {
