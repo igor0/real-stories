@@ -323,25 +323,29 @@ window.STORIES = [
     "year": 1854,
     "when": "1854",
     "kids": [
-      "Soldiers were fighting in a war far from home.",
-      "Their hospital was dirty and crowded.",
-      "A nurse named Florence Nightingale came to help.",
-      "She walked the wards at night carrying a lamp.",
-      "She drew pictures with numbers to show the real danger was dirt.",
-      "Hospitals everywhere began to keep clean."
+      "Soldiers hurt in a war were sent to a big hospital to get better.",
+      "But the hospital was so dirty that many soldiers got even sicker.",
+      "Florence Nightingale and her nurses cleaned and cared for them, day and night.",
+      "But the real danger was hidden under the hospital: broken drains.",
+      "Workers fixed the drains and let in fresh air. Soon, far fewer soldiers died.",
+      "Florence’s chart showed that dirt had killed more soldiers than battles.",
+      "Since then, hospitals everywhere have worked hard to stay clean."
     ],
     "kidPictures": [
-      [
-        "File:The Crimean War 1854-1856 Q69792.jpg"
-      ],
       [
         "File:'One of the wards in the hospital at Scutari'. Wellcome M0007724 - restoration, cropped.jpg"
       ],
       [
-        "File:Florence Nightingale attending the wounded at Scutari. Wellcome M0003255.jpg"
+        "File:Crimean War, Turkey; A.B. Soyer's Barrack Hospital kitchens Wellcome V0015396.jpg"
       ],
       [
         "File:Florence Nightingale. Coloured lithograph. Wellcome V0006579.jpg"
+      ],
+      [
+        "File:Sketch of the Barrack Hospital, Scutari Wellcome L0017911.jpg"
+      ],
+      [
+        "File:New Barrack-Hospital at Scutari. Wellcome L0000970.jpg"
       ],
       [
         "File:Nightingale-mortality.jpg"
@@ -351,10 +355,12 @@ window.STORIES = [
       ]
     ],
     "story": [
-      "In 1854, Britain was fighting a war in a place called Crimea, near the Black Sea. Wounded and sick soldiers were shipped across the sea to a huge army hospital at Scutari, in what is now Istanbul. Newspapers back home reported that it was a terrible place: crowded, filthy, short of food and blankets, with broken drains and rats.",
-      "Florence Nightingale, a nurse from a wealthy family, arrived that November with thirty-eight nurses. They scrubbed the wards, washed linen, cooked proper meals, and cared for the men day and night. Nightingale walked the long corridors after dark with a lamp, and the soldiers called her \"the Lady with the Lamp.\"",
-      "In the spring of 1855, a team sent by the government flushed out the sewers and let fresh air into the wards, and the number of deaths dropped sharply. When the war was over, Nightingale wanted to make sure the army learned the right lesson. She was very good at mathematics, and she turned the hospital’s records into colourful circle diagrams, with one slice for each month. The diagrams showed at a glance that far more soldiers had died from diseases caused by dirty conditions than from their wounds in battle.",
-      "Her diagrams helped persuade the army and the government to make hospitals cleaner. She also started a school to train nurses, and nursing became a respected profession. Many hospitals today still follow the rules she fought for: clean wards, fresh air, and careful records."
+      "In 1854, Britain was at war in Crimea, on the far side of the Black Sea. Wounded and sick soldiers were shipped across the sea to a huge army hospital at Scutari, in what is now Istanbul. They were sent there to get better. Instead, the hospital was one of the most dangerous places they could be.",
+      "The building sat on top of broken, clogged sewers, and the smell filled the wards. Men lay in their filthy uniforms, crawling with lice, often without blankets or proper food. Sicknesses like cholera and dysentery spread from bed to bed. In the worst month of that winter, about four in every ten soldiers brought to the hospital died there.",
+      "Florence Nightingale arrived that November with thirty-eight nurses. The army doctors didn’t want them at first, but soon there were far too many patients to turn help away. The nurses scrubbed floors, set up a laundry and a kitchen, and bought shirts, blankets and food with money sent from home. At night Nightingale walked the long, dark corridors with a lamp, checking on the men, and the soldiers called her \"the Lady with the Lamp.\"",
+      "Even so, soldiers kept dying all that winter. The real killer was hidden in the building itself. In March 1855, a team of engineers sent by the government arrived. They flushed out the sewers, cleaned up the water supply, whitewashed the walls and opened up the wards to fresh air. Within a few months, deaths at the hospital fell to a small fraction of what they had been.",
+      "After the war, Nightingale studied the army’s records with a statistician named William Farr, and the numbers told a shocking story. Far more soldiers had died from diseases spread by dirt than from wounds in battle, including many in her own hospital. She turned the numbers into colourful circle diagrams so that anyone could see it at a glance, and used them to persuade the Queen and the government to change how army hospitals were built and run.",
+      "She also founded a school to train nurses, and nursing became a respected profession. Her rules sound simple now: fresh air, clean water, working drains, cleanliness and light. In her time, they saved thousands of lives, and hospitals still follow them today."
     ],
     "connectsTo": [
       "semmelweis-handwashing-childbed-fever"
@@ -438,33 +444,43 @@ window.STORIES = [
     "when": "1921–1922",
     "kids": [
       "Some children had a sickness called diabetes.",
-      "Their bodies couldn’t use the sugar in their food.",
-      "Doctors in Toronto learned to make a medicine called insulin.",
-      "In this hospital, a boy named Leonard got the very first shot.",
-      "He grew stronger. Children with diabetes could grow up!"
+      "Doctors could only give them a tiny bit of food, so they got very thin.",
+      "Then doctors in Toronto made a new medicine called insulin.",
+      "A very sick five-year-old named Teddy took the train to Toronto to get it.",
+      "Insulin worked! Teddy could eat real meals again and grew strong.",
+      "A year later, he wrote: I can climb a tree!",
+      "Today, insulin helps millions of people."
     ],
     "kidPictures": [
       [
         "File:Blausen 0301 Diabetes GlucoseMonitoring.png"
       ],
       [
-        "File:Würfelzucker -- 2018 -- 3582.jpg"
+        "File:Empty plate with fork.jpg"
       ],
       [
         "File:InsulinMultimediaExhibit.jpg"
       ],
       [
-        "File:Toronto General Hospital circa 1909.jpg"
+        "File:Steam locomotive hauling a passenger train ATLIB 340453.png"
+      ],
+      [
+        "File:NCI Visuals Food Meal Dinner.jpg"
+      ],
+      [
+        "File:Muchachos trepando a un árbol.jpg"
       ],
       [
         "File:Inzulínová pera.jpg"
       ]
     ],
     "story": [
-      "A hundred years ago, a child who got the most serious kind of diabetes did not usually live long. Their bodies had stopped making insulin, which lets us use the sugar in our food. The only treatment was a strict, near-starvation diet, which bought a little time but left children terribly thin and weak.",
-      "Scientists suspected that insulin came from a small organ called the pancreas, but no one had managed to collect it. In 1921, in Toronto, Canada, a young surgeon named Frederick Banting set out to try, with a student helper named Charles Best, in the laboratory of Professor John Macleod. They worked through a hot summer, testing their extracts on dogs. A chemist named James Collip joined the team to make the extract purer.",
-      "In January 1922, fourteen-year-old Leonard Thompson lay very ill in Toronto General Hospital. He became the first person to receive insulin. The first injection was not pure enough, and it caused a reaction without helping much. Twelve days later, he was given Collip’s purer version, and his blood sugar dropped almost to normal. He began to get stronger.",
-      "Within a year, insulin was being made in large amounts. The discoverers sold their patent rights to the University of Toronto for one dollar, so that the medicine could reach as many people as possible. People with diabetes still use insulin today."
+      "A hundred years ago, a child who got the most serious kind of diabetes had little hope. Their body had stopped making insulin, which lets us use the sugar in our food. Without it, the sugar built up in the blood while the body slowly starved. The only treatment was a diet with barely any food, which bought a little time but left children terribly thin and weak.",
+      "In 1921, in Toronto, a young surgeon named Frederick Banting and a student named Charles Best set out to collect insulin from the pancreas, working in the laboratory of Professor John Macleod. A chemist named James Collip joined the team to make the extract pure enough to use. In January 1922, fourteen-year-old Leonard Thompson, who weighed only 65 pounds, became the first person treated. With a purer second dose twelve days later, his blood sugar fell almost to normal and he began to recover.",
+      "News spread fast, and desperate families wrote to Toronto. One of them was the family of Teddy Ryder from New Jersey. Teddy was five years old. He had been on a near-starvation diet for more than a year, weighed only 26 pounds, and could barely take a few steps on his own. Banting replied that there wasn’t enough insulin yet and asked them to come in September. Teddy’s uncle, a doctor, wrote back: \"He won’t be alive in September.\"",
+      "Banting agreed to treat him. Teddy and his mother took the train to Toronto, and on July 10, 1922, he had his first injection of insulin. He could eat real meals again. By the autumn he was strong enough to go home, and the next year he sent Banting a letter: \"I am a fat boy now and I feel fine. I can climb a tree.\"",
+      "Teddy Ryder lived with diabetes for more than seventy years and died in 1993, at the age of seventy-six. The discoverers sold their patent rights to the University of Toronto for one dollar, so that insulin could be made for everyone who needed it. Millions of people with diabetes use it today.",
+      "You may hear a famous story about doctors walking down a hospital ward of children in comas, giving each one insulin, and the first children waking up before the doctors reached the last bed. It’s a lovely story, but there is no record that it happened. Teddy’s story is true."
     ],
     "connectsTo": [
       "penicillin-fleming-and-oxford"
