@@ -1,0 +1,356 @@
+[
+  {
+    "line": "Long ago, mines kept filling up with water.",
+    "candidates": [
+      {
+        "file": "Newcomen atmospheric engine animation.gif",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/1/16/Newcomen_atmospheric_engine_animation.gif?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 364,
+        "height": 525,
+        "description": "Animation showing the operation of a Newcomen atmospheric engine",
+        "license": "CC BY 2.5",
+        "query": "Newcomen engine"
+      },
+      {
+        "file": "Ruined \"Cornish\" engine house at Shilton, near Blanchland - geograph.org.uk - 593441.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/9/93/Ruined_%22Cornish%22_engine_house_at_Shilton%2C_near_Blanchland_-_geograph.org.uk_-_593441.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 480,
+        "height": 640,
+        "description": "Ruined \"Cornish\" engine house at Shilton, near Blanchland",
+        "license": "CC BY-SA 2.0",
+        "query": "Cornish engine house"
+      },
+      {
+        "file": "Unity Wood Mine Magors Pumping Engine House Plaque.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Unity_Wood_Mine_Magors_Pumping_Engine_House_Plaque.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 800,
+        "height": 600,
+        "description": "This plaque gives the history of the Magors Pumping Engine House at Unity Wood Mine",
+        "license": "CC BY-SA 4.0",
+        "query": "mine pumping engine"
+      },
+      {
+        "file": "Dartmouth Newcomen engine.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Dartmouth_Newcomen_engine.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 480,
+        "height": 640,
+        "description": "Dartmouth Newcomen engine",
+        "license": "CC BY-SA 2.0",
+        "query": "Newcomen engine"
+      },
+      {
+        "file": "Shildon Engine House - geograph.org.uk - 5647859.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Shildon_Engine_House_-_geograph.org.uk_-_5647859.jpg/960px-Shildon_Engine_House_-_geograph.org.uk_-_5647859.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1024,
+        "height": 758,
+        "description": "Shildon Engine House",
+        "license": "CC BY-SA 2.0",
+        "query": "Cornish engine house"
+      },
+      {
+        "file": "Pumping engine house at Florence United Mine - geograph.org.uk - 2396445.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Pumping_engine_house_at_Florence_United_Mine_-_geograph.org.uk_-_2396445.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 427,
+        "height": 640,
+        "description": "Pumping engine house at Florence United Mine",
+        "license": "CC BY-SA 2.0",
+        "query": "mine pumping engine"
+      }
+    ]
+  },
+  {
+    "line": "Steam engines were built to pump the water out.",
+    "candidates": [
+      {
+        "file": "Maquina vapor Watt ETSIIM.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Maquina_vapor_Watt_ETSIIM.jpg/960px-Maquina_vapor_Watt_ETSIIM.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1024,
+        "height": 760,
+        "description": "A beam engine of the Watt type, built by D. Napier &amp; Son (London) in 1832. It drove the coining presses of the Royal Spanish Mint from 1861 to 1891. In 1914",
+        "license": "CC BY-SA 3.0",
+        "query": "Watt steam engine"
+      },
+      {
+        "file": "Thinktank Birmingham - James Watt & Co.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Thinktank_Birmingham_-_James_Watt_%26_Co.jpg/960px-Thinktank_Birmingham_-_James_Watt_%26_Co.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1024,
+        "height": 520,
+        "description": "Advertisement for James Watt &amp; Co. pumping engines.",
+        "license": "Public domain",
+        "query": "James Watt engine Science Museum"
+      },
+      {
+        "file": "Old bess beam engine may 2015.JPG",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Old_bess_beam_engine_may_2015.JPG/960px-Old_bess_beam_engine_may_2015.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 4568,
+        "height": 3448,
+        "description": "Watt's beam engine Old Bess, dating from 1777 and built by Boulton and Watt",
+        "license": "CC BY-SA 4.0",
+        "query": "beam engine"
+      },
+      {
+        "file": "Boulton & Watt steam engine, Sydney Powerhouse Museum, 2014 (15243331353).jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Boulton_%26_Watt_steam_engine%2C_Sydney_Powerhouse_Museum%2C_2014_%2815243331353%29.jpg/960px-Boulton_%26_Watt_steam_engine%2C_Sydney_Powerhouse_Museum%2C_2014_%2815243331353%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1205,
+        "height": 1800,
+        "description": "Boulton &amp; Watt steam engine built in 1785 and decommissioned in 1887 - Powerhouse Museum - 14/10/2014",
+        "license": "CC BY 2.0",
+        "query": "Watt steam engine"
+      },
+      {
+        "file": "Power Up - Thinktank Birmingham Science Museum - Smethwick Engine (8622087247).jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Power_Up_-_Thinktank_Birmingham_Science_Museum_-_Smethwick_Engine_%288622087247%29.jpg/960px-Power_Up_-_Thinktank_Birmingham_Science_Museum_-_Smethwick_Engine_%288622087247%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 4288,
+        "height": 3216,
+        "description": "A collection of old machines / engines on Level 0 of Thinktank Birmingham Science Museum. The area called \"Power Up\" These were previously on display at the old",
+        "license": "CC BY-SA 2.0",
+        "query": "James Watt engine Science Museum"
+      },
+      {
+        "file": "Wanlockhead Beam Engine, Straight steps, Dumfries & Galloway. View north.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Wanlockhead_Beam_Engine%2C_Straight_steps%2C_Dumfries_%26_Galloway._View_north.jpg/960px-Wanlockhead_Beam_Engine%2C_Straight_steps%2C_Dumfries_%26_Galloway._View_north.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1920,
+        "height": 1080,
+        "description": "Wanlockhead Beam Engine, Straight steps, Dumfries &amp; Galloway. View north. Only in situ water powered water pump in the UK.",
+        "license": "CC BY-SA 4.0",
+        "query": "beam engine"
+      }
+    ]
+  },
+  {
+    "line": "Then people put steam engines on wheels. Trains!",
+    "candidates": [
+      {
+        "file": "Locomotion No. 1 New Bridge.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Locomotion_No._1_New_Bridge.jpg/960px-Locomotion_No._1_New_Bridge.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 5510,
+        "height": 3401,
+        "description": "1975 replica of Locomotion No. 1 owned by the National Railway Museum running between New Bridge and Pickering on the North Yorkshire Moors Railway, UK.",
+        "license": "CC BY-SA 4.0",
+        "query": "early steam locomotive"
+      },
+      {
+        "file": "Replica of 'Locomotion No 1' at 'Head of Steam' - geograph.org.uk - 6981433.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Replica_of_%27Locomotion_No_1%27_at_%27Head_of_Steam%27_-_geograph.org.uk_-_6981433.jpg/960px-Replica_of_%27Locomotion_No_1%27_at_%27Head_of_Steam%27_-_geograph.org.uk_-_6981433.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1024,
+        "height": 771,
+        "description": "Replica of 'Locomotion No 1' at 'Head of Steam'",
+        "license": "CC BY-SA 2.0",
+        "query": "Locomotion No 1"
+      },
+      {
+        "file": "Puffing Billy 1862.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/0/01/Puffing_Billy_1862.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 720,
+        "height": 456,
+        "description": "Steam locomotive Puffing Billy shortly before it was handed over to the museum in 1862",
+        "license": "Public domain",
+        "query": "Puffing Billy locomotive"
+      },
+      {
+        "file": "Stockton & Darlington Railway 0-4-0 No. 1 'Locomotion' (1825) Head of Steam, Darlington 30.06.2009 P6300119 (10192855826).jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Stockton_%26_Darlington_Railway_0-4-0_No._1_%27Locomotion%27_%281825%29_Head_of_Steam%2C_Darlington_30.06.2009_P6300119_%2810192855826%29.jpg/960px-Stockton_%26_Darlington_Railway_0-4-0_No._1_%27Locomotion%27_%281825%29_Head_of_Steam%2C_Darlington_30.06.2009_P6300119_%2810192855826%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 2048,
+        "height": 1536,
+        "description": "Locomotion No. 1 built 1825 by George Stephenson for Stockton and Darlington Railway; hauled first train on the line 27 September 1825. On display for many year",
+        "license": "CC BY 2.0",
+        "query": "early steam locomotive"
+      },
+      {
+        "file": "Puffing Billy locomotive.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Puffing_Billy_locomotive.jpg/960px-Puffing_Billy_locomotive.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 3024,
+        "height": 2268,
+        "description": "Picture from backward angle of Puffing Billy locomotive taken at Belgrave railway station.",
+        "license": "CC BY-SA 4.0",
+        "query": "Puffing Billy locomotive"
+      },
+      {
+        "file": "Locomotion No 1 (Hugh Llewelyn).jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Locomotion_No_1_%28Hugh_Llewelyn%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 817,
+        "height": 593,
+        "description": "Original description reads \"George &amp; Robert Stephenson 0-4-0 \"Locomotion No1\" (originally named \"Active\") built by Robert Stephenson &amp; Co. 1825 for the ",
+        "license": "CC BY-SA 2.0",
+        "query": "early steam locomotive"
+      }
+    ]
+  },
+  {
+    "line": "In 1829, steam trains had a race to win a prize.",
+    "candidates": [
+      {
+        "file": "Rainhill Trials in the Illustrated London News.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/7/79/Rainhill_Trials_in_the_Illustrated_London_News.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 960,
+        "height": 520,
+        "description": "Rainhill Trials from the Illustrated London News. In the foreground is Rocket and in the background are Sans Pareil (right) and Novelty.",
+        "license": "Public domain",
+        "query": "Rainhill Trials"
+      },
+      {
+        "file": "Cycloped horse-powered locomotive.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/0/02/Cycloped_horse-powered_locomotive.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 839,
+        "height": 517,
+        "description": "The horse-powered locomotive \"Cycloped\", built by Thomas Shaw Brandreth in 1829 and entered in the Rainhill Trials",
+        "license": "Public domain",
+        "query": "Rainhill trials 1829"
+      },
+      {
+        "file": "Novelty locomotive.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Novelty_locomotive.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 502,
+        "height": 341,
+        "description": "",
+        "license": "Public domain",
+        "query": "Novelty locomotive"
+      },
+      {
+        "file": "Locomotive Parade, Rainhill 1980 , 25296 - geograph.org.uk - 1599949.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/5/56/Locomotive_Parade%2C_Rainhill_1980_%2C_25296_-_geograph.org.uk_-_1599949.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 640,
+        "height": 427,
+        "description": "Locomotive Parade, Rainhill 1980 : 25296 May 1980 was the 150th anniversary of the original Rainhill Trials which was won by the \"Rocket\". In May 1980 British R",
+        "license": "CC BY-SA 2.0",
+        "query": "Rainhill Trials"
+      },
+      {
+        "file": "The Rocket 1829 (16585369773).jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/The_Rocket_1829_%2816585369773%29.jpg/960px-The_Rocket_1829_%2816585369773%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 3672,
+        "height": 4896,
+        "description": "No.1 named \"Rocket\" built by Robert Stephenson and Company in Newcastle upon Tyne in 1829 (modified throughout the time it worked). Rocket was built for the Rai",
+        "license": "CC BY-SA 2.0",
+        "query": "Rainhill trials 1829"
+      },
+      {
+        "file": "Novelty Locomotive - Cassier's 1894-12.png",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Novelty_Locomotive_-_Cassier%27s_1894-12.png/960px-Novelty_Locomotive_-_Cassier%27s_1894-12.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 2467,
+        "height": 1590,
+        "description": "Cassier's Magazine of December 1894 had an article on page 163-176, titled John Ericsson, the engineer. Among the illustrations was this, showing Ericsson's Nov",
+        "license": "Public domain",
+        "query": "Novelty locomotive"
+      }
+    ]
+  },
+  {
+    "line": "A train called Rocket won!",
+    "candidates": [
+      {
+        "file": "First NASA ISINGLASS rocket launch.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/First_NASA_ISINGLASS_rocket_launch.jpg/960px-First_NASA_ISINGLASS_rocket_launch.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1600,
+        "height": 2400,
+        "description": "A Black Brant IX sounding rocket launches from the Poker Flat Research Range in Alaska at 5:14 a.m. EST, Feb. 22, 2017. This is the first of two launches planne",
+        "license": "Public domain",
+        "query": "Stephenson Rocket"
+      },
+      {
+        "file": "Replica of the Rocket of China steam locomotive (20250926160408).jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Replica_of_the_Rocket_of_China_steam_locomotive_%2820250926160408%29.jpg/960px-Replica_of_the_Rocket_of_China_steam_locomotive_%2820250926160408%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 6669,
+        "height": 4446,
+        "description": "Celebrating the bicentennial of rail transport (1825-09-27 ~ 2025-09-27).",
+        "license": "CC BY-SA 4.0",
+        "query": "Rocket locomotive replica"
+      },
+      {
+        "file": "Stephenson's Rocket Science Museum 2017-02-27.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Stephenson%27s_Rocket_Science_Museum_2017-02-27.jpg/960px-Stephenson%27s_Rocket_Science_Museum_2017-02-27.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 5264,
+        "height": 3508,
+        "description": "Stephensons Rocket In its later form with a smokebox and re sited cylinders. .",
+        "license": "CC BY 2.0",
+        "query": "Stephenson Rocket Science Museum"
+      },
+      {
+        "file": "Stephenson's Rocket drawing.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Stephenson%27s_Rocket_drawing.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 531,
+        "height": 371,
+        "description": "",
+        "license": "Public domain",
+        "query": "Stephenson Rocket"
+      },
+      {
+        "file": "Rocket (locomotive) close up of the boiler lagging.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Rocket_%28locomotive%29_close_up_of_the_boiler_lagging.jpg/960px-Rocket_%28locomotive%29_close_up_of_the_boiler_lagging.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1565,
+        "height": 948,
+        "description": "Close up of the boiler covered with wooden staves (lagging), on the steam locomotive, Rocket. This is from a replica of Stephenson's 1829 Rocket.",
+        "license": "CC BY-SA 4.0",
+        "query": "Rocket locomotive replica"
+      },
+      {
+        "file": "Rocket at the Science and Industry Museum in Manchester - geograph.org.uk - 5949398.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Rocket_at_the_Science_and_Industry_Museum_in_Manchester_-_geograph.org.uk_-_5949398.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 600,
+        "height": 800,
+        "description": "Rocket at the Science and Industry Museum in Manchester",
+        "license": "CC BY-SA 2.0",
+        "query": "Stephenson Rocket Science Museum"
+      }
+    ]
+  },
+  {
+    "line": "Soon, trains carried people everywhere.",
+    "candidates": [
+      {
+        "file": "Opening Liverpool and Manchester Railway.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Opening_Liverpool_and_Manchester_Railway.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 741,
+        "height": 599,
+        "description": "",
+        "license": "Public domain",
+        "query": "Liverpool and Manchester Railway"
+      },
+      {
+        "file": "Railway Office, Liverpool, from Bury's Liverpool and Manchester Railway, 1831 - artfinder 267569.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Railway_Office%2C_Liverpool%2C_from_Bury%27s_Liverpool_and_Manchester_Railway%2C_1831_-_artfinder_267569.jpg/960px-Railway_Office%2C_Liverpool%2C_from_Bury%27s_Liverpool_and_Manchester_Railway%2C_1831_-_artfinder_267569.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1024,
+        "height": 841,
+        "description": "A view of Crown Street station in Liverpool, the original passenger terminus of the Liverpool and Manchester Railway.",
+        "license": "Public domain",
+        "query": "Liverpool and Manchester Railway 1831 train"
+      },
+      {
+        "file": "International & Great Northern Railroad Passenger Depot -- Rockdale, Texas.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/International_%26_Great_Northern_Railroad_Passenger_Depot_--_Rockdale%2C_Texas.jpg/960px-International_%26_Great_Northern_Railroad_Passenger_Depot_--_Rockdale%2C_Texas.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 3248,
+        "height": 2632,
+        "description": "Three rail lines largely contributed to Rockdale's early commercial development, and of the three, the International &amp; Great Northern (I&amp;GN) made the bi",
+        "license": "CC BY-SA 4.0",
+        "query": "early passenger train"
+      },
+      {
+        "file": "Liverpool Manchester Railway in Liverpool.png",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Liverpool_Manchester_Railway_in_Liverpool.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 704,
+        "height": 297,
+        "description": "West end of the Liverpool and Manchester Railway in Liverpool marked on a map",
+        "license": "Public domain",
+        "query": "Liverpool and Manchester Railway"
+      },
+      {
+        "file": "The Tunnel, from Bury's Liverpool and Manchester Railway, 1831 - artfinder 267574.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/The_Tunnel%2C_from_Bury%27s_Liverpool_and_Manchester_Railway%2C_1831_-_artfinder_267574.jpg/960px-The_Tunnel%2C_from_Bury%27s_Liverpool_and_Manchester_Railway%2C_1831_-_artfinder_267574.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1024,
+        "height": 823,
+        "description": "The Wapping tunnel connecting the Liverpool and Manchester Railway with the Wapping dock in Liverpool, as it was in the 1830s.",
+        "license": "Public domain",
+        "query": "Liverpool and Manchester Railway 1831 train"
+      },
+      {
+        "file": "Ellen Street station and passenger train headed by SAR loco 522, Port Pirie, early 1950s (NRM AZ04913).jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Ellen_Street_station_and_passenger_train_headed_by_SAR_loco_522%2C_Port_Pirie%2C_early_1950s_%28NRM_AZ04913%29.jpg/960px-Ellen_Street_station_and_passenger_train_headed_by_SAR_loco_522%2C_Port_Pirie%2C_early_1950s_%28NRM_AZ04913%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 2874,
+        "height": 1632,
+        "description": "A steamlined South Australian Railways 520 class steam locomotive (no. 522), ahead of four steel passenger cars and a 'Long Tom' 12-wheeled brak van is in the c",
+        "license": "Public domain",
+        "query": "early passenger train"
+      }
+    ]
+  }
+]
