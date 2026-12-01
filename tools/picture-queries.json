@@ -1,1701 +1,2751 @@
 {
-  "vikings-in-america-lanse-aux-meadows": [
+  "secret-of-silk-silkworm-eggs": [
     {
-      "line": "Long ago, Viking sailors crossed the ocean in wooden ships.",
+      "line": "Silk is a smooth, shiny cloth. Long ago, only China knew how to make it.",
       "queries": [
-        "Viking ship",
-        "Oseberg ship",
-        "Viking longship replica"
+        "silk fabric",
+        "silk cloth colorful",
+        "Chinese silk"
       ]
     },
     {
-      "line": "They settled icy Greenland.",
+      "line": "It comes from caterpillars called silkworms!",
       "queries": [
-        "Greenland coast",
-        "Greenland Norse ruins Hvalsey",
-        "Greenland fjord"
+        "silkworm",
+        "silkworm mulberry leaf",
+        "Bombyx mori caterpillar"
       ]
     },
     {
-      "line": "A Viking named Leif Erikson sailed even farther west.",
+      "line": "Each silkworm spins a cocoon from one long, long thread.",
       "queries": [
-        "Leif Erikson discovers America painting",
-        "Leif Erikson statue",
-        "Viking ship sailing painting"
+        "silkworm cocoons",
+        "silk cocoon",
+        "Bombyx mori cocoon"
       ]
     },
     {
-      "line": "He found a land with forests and meadows. He called it Vinland.",
+      "line": "Traders carried silk across deserts on the Silk Road.",
       "queries": [
-        "Newfoundland coast",
-        "L'Anse aux Meadows landscape",
-        "Newfoundland meadow"
+        "Silk Road camel caravan",
+        "Silk Road map",
+        "Taklamakan desert camels"
       ]
     },
     {
-      "line": "Old stories said so, but was it true?",
+      "line": "A story says monks hid silkworm eggs in hollow walking sticks.",
       "queries": [
-        "Flateyjarbók",
-        "Icelandic saga manuscript",
-        "Codex Regius"
+        "bamboo cane",
+        "bamboo stalks",
+        "Byzantine monks mosaic"
       ]
     },
     {
-      "line": "In 1960, explorers found the Vikings’ houses in Canada!",
+      "line": "Then people far from China learned to make silk too.",
       "queries": [
-        "L'Anse aux Meadows",
-        "L'Anse aux Meadows sod houses",
-        "L'Anse aux Meadows reconstruction"
+        "silk weaving loom",
+        "silk thread spools",
+        "Byzantine silk"
       ]
     }
   ],
-  "ibn-battuta-thirty-year-journeys": [
+  "muhammad-and-the-hijra-622": [
     {
-      "line": "A young man named Ibn Battuta set out on a long journey.",
+      "line": "Long ago, Mecca was a busy desert town where camel caravans came and went.",
       "queries": [
-        "Tangier",
-        "Tangier medina",
-        "Tangier old city"
+        "camel caravan desert Arabia",
+        "Arabian desert",
+        "camel caravan"
       ]
     },
     {
-      "line": "He crossed deserts with camel caravans.",
+      "line": "A man named Muhammad lived there. People said he was honest and trustworthy.",
       "queries": [
-        "camel caravan desert",
+        "Mecca old photograph",
+        "Hejaz mountains",
+        "Jabal al-Nour"
+      ]
+    },
+    {
+      "line": "He taught that there is one God, and that people should care for the poor.",
+      "queries": [
+        "Quran manuscript",
+        "early Quran manuscript",
+        "Quran calligraphy"
+      ]
+    },
+    {
+      "line": "Some powerful people didn’t like it, and his followers were in danger.",
+      "queries": [
+        "Arabian desert mountains",
+        "desert rocky mountains Arabia",
+        "Hejaz desert"
+      ]
+    },
+    {
+      "line": "So they made a long journey to the city of Medina.",
+      "queries": [
+        "Medina oasis",
+        "Medina palm trees",
+        "date palm oasis"
+      ]
+    },
+    {
+      "line": "That journey began the Islamic calendar.",
+      "queries": [
+        "Prophet's Mosque Medina",
+        "Al-Masjid an-Nabawi",
+        "Masjid an-Nabawi"
+      ]
+    }
+  ],
+  "genghis-khan-and-mongol-empire": [
+    {
+      "line": "On the wide grasslands of Mongolia, people lived in round tents and rode horses.",
+      "queries": [
+        "Mongolian steppe ger",
+        "Mongolia yurt grassland",
+        "Mongolian steppe horses"
+      ]
+    },
+    {
+      "line": "A boy named Temüjin grew up there, in hard times.",
+      "queries": [
+        "Mongolian horse herd",
+        "Mongolia landscape",
+        "Mongolian horses"
+      ]
+    },
+    {
+      "line": "He brought all the tribes together and became Genghis Khan.",
+      "queries": [
+        "Genghis Khan portrait",
+        "Genghis Khan Yuan portrait",
+        "Genghis Khan statue"
+      ]
+    },
+    {
+      "line": "His riders could travel very far and fast on their horses.",
+      "queries": [
+        "Mongol horseman",
+        "Mongolian horse rider",
+        "Naadam horse race"
+      ]
+    },
+    {
+      "line": "The Mongols built the biggest empire of its time.",
+      "queries": [
+        "Mongol Empire map",
+        "Mongol Empire largest extent",
+        "Mongol Empire 1279 map"
+      ]
+    },
+    {
+      "line": "Merchants could travel safely across Asia.",
+      "queries": [
+        "Silk Road caravan",
+        "Marco Polo caravan Catalan Atlas",
+        "Catalan Atlas caravan"
+      ]
+    }
+  ],
+  "mansa-musa-pilgrimage-to-mecca-1324": [
+    {
+      "line": "Long ago, the kingdom of Mali in Africa was rich in gold.",
+      "queries": [
+        "gold nuggets",
+        "Niger River Mali",
+        "gold nugget"
+      ]
+    },
+    {
+      "line": "Its king was named Mansa Musa.",
+      "queries": [
+        "Catalan Atlas Mansa Musa",
+        "Mansa Musa Catalan Atlas",
+        "Catalan Atlas Africa"
+      ]
+    },
+    {
+      "line": "He made a long trip across the desert, with camels carrying gold.",
+      "queries": [
         "camel caravan Sahara",
-        "caravan painting"
+        "Sahara camels",
+        "Tuareg caravan"
       ]
     },
     {
-      "line": "He sailed on trading ships to Africa and India.",
+      "line": "He gave away so much gold that it became less valuable!",
       "queries": [
-        "dhow sailing",
-        "dhow boat",
-        "Arab dhow"
+        "Cairo old city",
+        "Cairo minarets",
+        "medieval Cairo"
       ]
     },
     {
-      "line": "He saw great cities, mosques, and markets.",
+      "line": "He built a great mosque of mud in Timbuktu.",
       "queries": [
-        "Cairo old mosque",
-        "Delhi Qutb Minar",
-        "Great Mosque of Djenné"
+        "Djinguereber Mosque",
+        "Djinguereber Timbuktu",
+        "Timbuktu mosque"
       ]
     },
     {
-      "line": "He traveled for almost thirty years!",
+      "line": "Timbuktu became a city of books and learning.",
       "queries": [
-        "Ibn Battuta travels map",
-        "Ibn Battuta route map",
-        "Catalan Atlas"
-      ]
-    },
-    {
-      "line": "He wrote a book about everything he saw.",
-      "queries": [
-        "Rihla manuscript",
-        "Ibn Battuta Rihla manuscript",
-        "Arabic manuscript"
+        "Timbuktu manuscripts",
+        "Timbuktu manuscript",
+        "Timbuktu library"
       ]
     }
   ],
-  "zheng-he-treasure-fleets-1400s": [
+  "joan-of-arc-1429-1431": [
     {
-      "line": "Long ago, an emperor of China sent out a giant fleet of ships.",
+      "line": "Long ago, France and England fought a war that lasted a hundred years.",
       "queries": [
-        "Chinese treasure ship",
-        "Zheng He fleet",
-        "Chinese junk ship"
+        "Hundred Years War miniature",
+        "medieval battle manuscript",
+        "Hundred Years War map"
       ]
     },
     {
-      "line": "It was led by an admiral named Zheng He.",
+      "line": "A farm girl named Joan said that voices told her to help France.",
       "queries": [
-        "Zheng He statue",
-        "Zheng He",
-        "Zheng He monument"
+        "Domrémy",
+        "Joan of Arc birthplace Domrémy",
+        "Domremy-la-Pucelle"
       ]
     },
     {
-      "line": "His biggest ships were huge, much bigger than other ships of the time.",
+      "line": "She went to the prince and asked to join the army.",
       "queries": [
-        "Zheng He treasure ship replica",
-        "treasure ship Nanjing",
-        "Zheng He ship model"
+        "Joan of Arc Chinon",
+        "Château de Chinon",
+        "Joan of Arc meeting Charles painting"
       ]
     },
     {
-      "line": "They sailed all the way to India, Arabia, and Africa.",
+      "line": "Carrying a white banner, she led the soldiers to save the city of Orléans.",
       "queries": [
-        "Zheng He voyages map",
-        "Indian Ocean map",
-        "Mao Kun map"
+        "Joan of Arc Orléans painting",
+        "Joan of Arc statue Orléans",
+        "Lenepveu Joan of Arc Orleans"
       ]
     },
     {
-      "line": "They brought back amazing animals, like a giraffe!",
+      "line": "The prince was crowned King of France.",
       "queries": [
-        "Tribute Giraffe with Attendant",
-        "giraffe Ming painting",
-        "qilin giraffe painting"
+        "Joan of Arc coronation Charles VII Ingres",
+        "Reims Cathedral",
+        "Joan of Arc Ingres"
       ]
     },
     {
-      "line": "People had never seen anything like it!",
+      "line": "Joan became one of France’s greatest heroes.",
       "queries": [
-        "giraffe",
-        "giraffe portrait",
-        "giraffe Africa"
-      ]
-    }
-  ],
-  "magellan-voyage-1519": [
-    {
-      "line": "In 1519, five ships set out to sail around the world.",
-      "queries": [
-        "Victoria ship Magellan",
-        "Nao Victoria replica",
-        "Magellan ship painting"
-      ]
-    },
-    {
-      "line": "They looked for a way through South America, in icy waters.",
-      "queries": [
-        "Strait of Magellan",
-        "Patagonia coast",
-        "Strait of Magellan glacier"
-      ]
-    },
-    {
-      "line": "They found a narrow passage, and came out in a huge, calm ocean.",
-      "queries": [
-        "Pacific Ocean calm",
-        "Pacific Ocean",
-        "calm ocean horizon"
-      ]
-    },
-    {
-      "line": "The ocean was so big, they ran out of food!",
-      "queries": [
-        "ship biscuit hardtack",
-        "old ship at sea painting",
-        "sailing ship ocean painting"
-      ]
-    },
-    {
-      "line": "Only one ship, the Victoria, made it all the way around.",
-      "queries": [
-        "Nao Victoria",
-        "Victoria Magellan map Ortelius",
-        "Nao Victoria replica sailing"
-      ]
-    },
-    {
-      "line": "They were the first people to sail around the whole world!",
-      "queries": [
-        "Magellan voyage map",
-        "Magellan Elcano circumnavigation map",
-        "globe"
+        "Joan of Arc statue Paris",
+        "Jeanne d'Arc statue Frémiet",
+        "Joan of Arc golden statue"
       ]
     }
   ],
-  "captain-cook-transit-of-venus-and-tupaia": [
+  "fall-of-constantinople-1453": [
     {
-      "line": "Sometimes, the planet Venus passes right in front of the Sun.",
+      "line": "Constantinople was a great city with huge walls.",
       "queries": [
-        "transit of Venus",
-        "transit of Venus 2012",
-        "Venus transit Sun"
+        "Walls of Constantinople",
+        "Theodosian Walls",
+        "Theodosian Walls Istanbul"
       ]
     },
     {
-      "line": "It looks like a little black dot crossing the Sun.",
+      "line": "A giant chain across the harbor kept enemy ships out.",
       "queries": [
-        "transit of Venus 2004",
-        "Venus transit SDO",
-        "transit of Venus black dot"
+        "Golden Horn chain",
+        "Golden Horn Istanbul",
+        "chain Golden Horn museum"
       ]
     },
     {
-      "line": "In 1769, Captain Cook sailed to Tahiti to watch it.",
+      "line": "A young sultan named Mehmed came with enormous cannons.",
       "queries": [
-        "HMS Endeavour",
-        "Endeavour replica",
-        "HMS Endeavour painting"
+        "Dardanelles Gun",
+        "Great Turkish Bombard",
+        "Ottoman bombard cannon"
       ]
     },
     {
-      "line": "By measuring it, people learned how far away the Sun is.",
+      "line": "He had his ships pulled over a hill on greased logs!",
       "queries": [
-        "Point Venus Tahiti",
-        "Tahiti",
-        "Point Venus lighthouse"
+        "Ottoman ships overland Golden Horn painting",
+        "Fall of Constantinople ships over land",
+        "Ottoman fleet Golden Horn painting"
       ]
     },
     {
-      "line": "A Tahitian navigator named Tupaia sailed with him.",
+      "line": "After seven weeks, his army got into the city.",
       "queries": [
-        "Tupaia map",
-        "Tupaia painting",
-        "Polynesian canoe painting"
+        "Fall of Constantinople painting",
+        "Siege of Constantinople 1453 painting",
+        "Entry of Mehmed II into Constantinople"
       ]
     },
     {
-      "line": "Tupaia drew a map of dozens of islands, from memory!",
+      "line": "The city became the capital of the Ottoman Empire. Today, it’s called Istanbul.",
       "queries": [
-        "Tupaia chart",
-        "Tupaia's map",
-        "Pacific islands map"
-      ]
-    }
-  ],
-  "lewis-and-clark-and-sacagawea": [
-    {
-      "line": "Two explorers set out to cross America, all the way to the Pacific Ocean.",
-      "queries": [
-        "Missouri River",
-        "Lewis and Clark keelboat",
-        "Missouri River Montana"
-      ]
-    },
-    {
-      "line": "They paddled boats up a long river.",
-      "queries": [
-        "Lewis and Clark keelboat replica",
-        "keelboat",
-        "canoes river"
-      ]
-    },
-    {
-      "line": "A Shoshone woman named Sacagawea helped them, with her baby on her back.",
-      "queries": [
-        "Sacagawea statue",
-        "Sacagawea dollar",
-        "Sacagawea statue Bismarck"
-      ]
-    },
-    {
-      "line": "She found her brother, who gave them horses to cross the mountains.",
-      "queries": [
-        "Lemhi Pass",
-        "Bitterroot Mountains",
-        "Rocky Mountains Montana"
-      ]
-    },
-    {
-      "line": "At last, they saw the Pacific Ocean!",
-      "queries": [
-        "Columbia River mouth",
-        "Cape Disappointment",
-        "Pacific Ocean Oregon coast"
-      ]
-    },
-    {
-      "line": "They drew maps and wrote about hundreds of plants and animals.",
-      "queries": [
-        "Lewis and Clark map",
-        "Lewis and Clark journal",
-        "Lewis and Clark Clark map 1814"
+        "Hagia Sophia",
+        "Istanbul skyline",
+        "Hagia Sophia Istanbul"
       ]
     }
   ],
-  "search-for-franklin-expedition-erebus-terror": [
+  "tenochtitlan-and-cortes-1519-1521": [
     {
-      "line": "In 1845, two ships sailed into the icy Arctic.",
+      "line": "A legend said: build your city where an eagle sits on a cactus.",
       "queries": [
-        "HMS Erebus Terror",
-        "HMS Terror ice painting",
-        "Erebus and Terror Antarctic"
+        "eagle cactus Mexico coat of arms",
+        "Codex Mendoza Tenochtitlan",
+        "flag of Mexico eagle"
       ]
     },
     {
-      "line": "They were looking for a way through the ice to the Pacific Ocean.",
+      "line": "The Aztecs built a great city in the middle of a lake.",
       "queries": [
-        "Northwest Passage map",
-        "Arctic sea ice",
-        "Canadian Arctic ice"
+        "Tenochtitlan model",
+        "Tenochtitlan mural Rivera",
+        "Tenochtitlan reconstruction"
       ]
     },
     {
-      "line": "The ships got stuck in the ice, and never came home.",
+      "line": "They grew food on floating gardens, and paddled canoes on canals.",
       "queries": [
-        "ship trapped in ice painting",
-        "HMS Terror in ice",
-        "ship in ice"
+        "chinampas Xochimilco",
+        "Xochimilco canals",
+        "chinampa"
       ]
     },
     {
-      "line": "For many years, people searched for them.",
+      "line": "Spanish soldiers came, and were amazed by the city.",
       "queries": [
-        "Franklin search expedition",
-        "Franklin search ship ice",
-        "search for Franklin painting"
+        "Spanish conquistador armor",
+        "conquistador helmet",
+        "Lienzo de Tlaxcala"
       ]
     },
     {
-      "line": "Inuit people remembered stories about the ships.",
+      "line": "After a long war, and a terrible sickness, the city fell.",
       "queries": [
-        "Inuit kayak",
-        "Inuit Nunavut",
-        "Gjoa Haven"
+        "Lienzo de Tlaxcala battle",
+        "Florentine Codex",
+        "Templo Mayor ruins"
       ]
     },
     {
-      "line": "Using their clues, divers finally found the ships under the sea!",
+      "line": "Mexico City was built on top. Today, people dig up the old temple.",
       "queries": [
-        "HMS Erebus wreck",
-        "HMS Terror wreck",
-        "Erebus bell"
-      ]
-    }
-  ],
-  "nellie-bly-72-day-race-1889": [
-    {
-      "line": "A famous book told about a trip around the world in 80 days.",
-      "queries": [
-        "Around the World in Eighty Days illustration",
-        "Around the World in 80 Days Verne",
-        "Jules Verne book"
-      ]
-    },
-    {
-      "line": "A reporter named Nellie Bly said: I can do it faster!",
-      "queries": [
-        "Nellie Bly game",
-        "Nellie Bly board game",
-        "steamship 1889"
-      ]
-    },
-    {
-      "line": "She set off in 1889 with just one small bag.",
-      "queries": [
-        "Victorian travel bag",
-        "gladstone bag",
-        "steamship Augusta Victoria"
-      ]
-    },
-    {
-      "line": "She traveled by ship and train, all the way around the world.",
-      "queries": [
-        "steamship 1880s",
-        "steamship painting 1889",
-        "Suez Canal 1880s"
-      ]
-    },
-    {
-      "line": "She even bought a monkey on the way!",
-      "queries": [
-        "monkey",
-        "macaque",
-        "monkey Singapore"
-      ]
-    },
-    {
-      "line": "She made it in just 72 days!",
-      "queries": [
-        "Round the World with Nellie Bly game",
-        "Nellie Bly 1890",
-        "New York World 1890"
+        "Templo Mayor",
+        "Templo Mayor Mexico City",
+        "Coyolxauhqui stone"
       ]
     }
   ],
-  "race-to-the-south-pole-amundsen-scott": [
+  "inca-empire-chasquis-and-atahualpa": [
     {
-      "line": "Two teams raced to be first to reach the South Pole.",
+      "line": "The Incas ruled a huge empire, high in the mountains of South America.",
       "queries": [
-        "Antarctica ice",
-        "Antarctic plateau",
-        "Ross Ice Shelf"
+        "Andes mountains Peru",
+        "Inca Empire map",
+        "Sacred Valley Peru"
       ]
     },
     {
-      "line": "The South Pole is in the middle of icy Antarctica.",
+      "line": "They built long stone roads, and bridges woven from grass.",
       "queries": [
-        "Antarctica map",
-        "Antarctica from space",
-        "Antarctica satellite"
+        "Q'eswachaka bridge",
+        "Inca rope bridge",
+        "Qhapaq Ñan road"
       ]
     },
     {
-      "line": "The Norwegian team used skis and sled dogs.",
+      "line": "Runners raced along the roads to carry messages, like a relay race!",
       "queries": [
-        "sled dogs Antarctica",
-        "Amundsen sled dogs",
-        "Greenland sled dogs"
+        "Inca road",
+        "Inca trail stone steps",
+        "chasqui Guaman Poma"
       ]
     },
     {
-      "line": "They got there first, and put up a tent with their flag.",
+      "line": "They kept records with knots tied in colorful strings.",
       "queries": [
-        "Polheim Amundsen tent",
-        "Amundsen South Pole 1911",
-        "Polheim"
+        "quipu",
+        "Inca quipu",
+        "khipu"
       ]
     },
     {
-      "line": "The British team arrived a month later.",
+      "line": "Their stone walls fit together perfectly, with no glue!",
       "queries": [
-        "Terra Nova expedition",
-        "Terra Nova Antarctica",
-        "Scott hut Cape Evans"
+        "Inca stone wall Cusco",
+        "Sacsayhuaman",
+        "twelve-angled stone Cusco"
       ]
     },
     {
-      "line": "Today, scientists live and work at the South Pole.",
+      "line": "High on a mountain, they built Machu Picchu.",
       "queries": [
-        "Amundsen-Scott South Pole Station",
-        "South Pole station",
-        "ceremonial South Pole"
-      ]
-    }
-  ],
-  "everest-1953-hillary-and-tenzing": [
-    {
-      "line": "Mount Everest is the highest mountain in the world.",
-      "queries": [
-        "Mount Everest",
-        "Everest north face",
-        "Mount Everest from Kala Patthar"
-      ]
-    },
-    {
-      "line": "At the top, the air is thin and freezing cold.",
-      "queries": [
-        "Everest summit ridge",
-        "Everest summit",
-        "Himalaya snow ridge"
-      ]
-    },
-    {
-      "line": "In 1953, a big team set out to climb it.",
-      "queries": [
-        "Everest base camp",
-        "Khumbu Glacier",
-        "Everest base camp tents"
-      ]
-    },
-    {
-      "line": "They crossed giant cracks in the ice on ladders.",
-      "queries": [
-        "Khumbu Icefall",
-        "Khumbu Icefall ladder",
-        "crevasse ladder"
-      ]
-    },
-    {
-      "line": "Two climbers, Edmund Hillary and Tenzing Norgay, kept going.",
-      "queries": [
-        "Everest southeast ridge",
-        "Hillary Step",
-        "Everest South Col"
-      ]
-    },
-    {
-      "line": "They were the first to reach the top of the world!",
-      "queries": [
-        "Mount Everest summit view",
-        "Everest summit sunrise",
-        "Everest peak"
+        "Machu Picchu",
+        "Machu Picchu view",
+        "Machu Picchu panorama"
       ]
     }
   ],
-  "deepest-place-in-the-ocean-trieste-1960": [
+  "spanish-armada-1588": [
     {
-      "line": "The deepest place in the ocean is almost seven miles down!",
+      "line": "Long ago, the King of Spain sent a giant fleet of ships to attack England.",
       "queries": [
-        "Mariana Trench map",
-        "Mariana Trench",
-        "ocean depth diagram"
+        "Spanish Armada painting",
+        "Spanish Armada",
+        "Armada painting"
       ]
     },
     {
-      "line": "The water there presses down super hard.",
+      "line": "The Spanish ships sailed in a big curved shape, like a crescent moon.",
       "queries": [
-        "deep ocean dark blue",
-        "deep sea",
-        "ocean depths"
+        "Spanish Armada crescent formation",
+        "Armada map",
+        "Armada chart engraving"
       ]
     },
     {
-      "line": "In 1960, two men climbed into a strong steel ball called Trieste.",
+      "line": "The English ships were smaller and faster.",
       "queries": [
-        "bathyscaphe Trieste",
-        "Trieste bathyscaphe 1960",
-        "Trieste bathyscaphe museum"
+        "English galleon painting",
+        "Golden Hind replica",
+        "Elizabethan ship painting"
       ]
     },
     {
-      "line": "They sank down, down, down, into the dark.",
+      "line": "At night, the English sent burning ships drifting toward the Spanish fleet!",
       "queries": [
-        "bathyscaphe Trieste sphere",
-        "Trieste gondola",
-        "Trieste diving"
+        "Armada fireships",
+        "fireships Calais painting",
+        "Armada fire ships Calais"
       ]
     },
     {
-      "line": "They reached the very bottom!",
+      "line": "The wind blew the Spanish ships away, into stormy seas.",
       "queries": [
-        "Challenger Deep",
-        "deep sea floor",
-        "Challenger Deep sediment"
+        "ship storm painting",
+        "Armada storm",
+        "stormy sea painting ship"
       ]
     },
     {
-      "line": "Even down there, scientists have found tiny creatures.",
+      "line": "Queen Elizabeth said: \"The wind blew, and they were scattered.\"",
       "queries": [
-        "amphipod deep sea",
-        "deep sea creature",
-        "snailfish"
-      ]
-    }
-  ],
-  "polynesian-navigators-and-hokulea": [
-    {
-      "line": "The Pacific Ocean has thousands of tiny islands, very far apart.",
-      "queries": [
-        "Pacific islands aerial",
-        "Polynesia map",
-        "Pacific atoll"
-      ]
-    },
-    {
-      "line": "Long ago, people sailed canoes to find them all.",
-      "queries": [
-        "Polynesian voyaging canoe",
-        "double hulled canoe",
-        "Polynesian canoe painting"
-      ]
-    },
-    {
-      "line": "In 1976, people built a big canoe called Hōkūleʻa.",
-      "queries": [
-        "Hōkūleʻa",
-        "Hokule'a canoe",
-        "Hokulea sailing"
-      ]
-    },
-    {
-      "line": "A master navigator guided it, with no map or compass.",
-      "queries": [
-        "Hawaiian star compass",
-        "star compass",
-        "stars over ocean night"
-      ]
-    },
-    {
-      "line": "He read the stars, the waves, and the birds.",
-      "queries": [
-        "seabirds over ocean",
-        "ocean swell",
-        "frigatebird"
-      ]
-    },
-    {
-      "line": "After 34 days, they reached Tahiti!",
-      "queries": [
-        "Tahiti coast",
-        "Tahiti",
-        "Papeete harbor"
+        "Armada Portrait Elizabeth",
+        "Armada portrait",
+        "Elizabeth I Armada portrait"
       ]
     }
   ],
-  "eruption-of-vesuvius-ad-79-pliny": [
+  "napoleon-march-to-moscow-1812": [
     {
-      "line": "Long ago, Pompeii was a busy Roman town near a big mountain.",
+      "line": "Long ago, an emperor of France named Napoleon ruled much of Europe.",
       "queries": [
-        "Pompeii Vesuvius",
-        "Pompeii forum Vesuvius",
-        "Pompeii street"
+        "Napoleon painting",
+        "Napoleon Crossing the Alps",
+        "Napoleon portrait"
       ]
     },
     {
-      "line": "People didn’t know the mountain was a volcano.",
+      "line": "He marched a huge army into Russia.",
       "queries": [
-        "Mount Vesuvius",
-        "Vesuvius Bay of Naples",
-        "Vesuvius from Naples"
+        "Grande Armée crossing Neman",
+        "Napoleon army Russia painting",
+        "Napoleon Neman crossing"
       ]
     },
     {
-      "line": "One day, it exploded, with a giant cloud of ash!",
+      "line": "The Russians kept moving back, deeper into their big country.",
       "queries": [
-        "Vesuvius eruption painting",
-        "eruption of Vesuvius painting",
-        "Vesuvius erupting 1822"
+        "Russian landscape birch",
+        "Russian countryside",
+        "Russian forest road"
       ]
     },
     {
-      "line": "A boy named Pliny watched from across the bay, and later wrote about it.",
+      "line": "Napoleon reached Moscow, but it was empty, and much of it burned.",
       "queries": [
-        "Bay of Naples",
-        "Misenum",
-        "Pliny the Younger letters"
+        "Moscow fire 1812",
+        "Napoleon in burning Moscow",
+        "Moscow 1812 fire painting"
       ]
     },
     {
-      "line": "The ash buried the town for almost 1,700 years.",
+      "line": "Then winter came. It was freezing cold, and they had no food.",
       "queries": [
-        "Pompeii ruins",
-        "Pompeii excavations",
-        "Pompeii houses"
+        "Napoleon retreat from Moscow",
+        "retreat from Russia painting",
+        "Napoleon retreat winter painting"
       ]
     },
     {
-      "line": "Today, people dig it out and see how Romans lived!",
+      "line": "Only a few of his soldiers made it home.",
       "queries": [
-        "Cave canem mosaic",
-        "Pompeii fresco",
-        "Pompeii bakery oven"
-      ]
-    }
-  ],
-  "sinking-and-recovery-of-the-vasa": [
-    {
-      "line": "A king of Sweden ordered the grandest warship ever.",
-      "queries": [
-        "Vasa ship",
-        "Vasa warship",
-        "Vasa museum ship"
-      ]
-    },
-    {
-      "line": "It was covered in carved and painted statues.",
-      "queries": [
-        "Vasa sculptures",
-        "Vasa stern carvings",
-        "Vasa ship carvings painted"
-      ]
-    },
-    {
-      "line": "But it was too tall and too heavy on top.",
-      "queries": [
-        "Vasa model",
-        "Vasa ship model",
-        "Vasa scale model"
-      ]
-    },
-    {
-      "line": "On its very first trip, a gust of wind tipped it over, and it sank!",
-      "queries": [
-        "Stockholm harbor",
-        "Stockholm Skeppsholmen",
-        "Stockholm waterfront"
-      ]
-    },
-    {
-      "line": "333 years later, divers found it and lifted it up.",
-      "queries": [
-        "Vasa salvage 1961",
-        "Vasa raised 1961",
-        "Vasa salvage"
-      ]
-    },
-    {
-      "line": "Now you can visit it in a museum!",
-      "queries": [
-        "Vasa museum",
-        "Vasamuseet",
-        "Vasa museum interior"
+        "snowy forest winter Russia",
+        "winter snow Russia",
+        "snowy field winter"
       ]
     }
   ],
-  "great-fire-of-london-1666": [
+  "how-first-world-war-began-1914": [
     {
-      "line": "Long ago, London’s houses were made of wood, packed close together.",
+      "line": "In 1914, the big countries of Europe were rivals, with big armies.",
       "queries": [
-        "old London timber houses",
-        "Tudor houses London",
-        "Old London Bridge houses"
+        "Europe 1914 map",
+        "Europe map 1914 alliances",
+        "Triple Entente Triple Alliance map"
       ]
     },
     {
-      "line": "One night, a fire started in a bakery on Pudding Lane.",
+      "line": "A prince from Austria visited the city of Sarajevo.",
       "queries": [
-        "Pudding Lane plaque",
-        "Pudding Lane London",
-        "bakery oven old"
+        "Sarajevo",
+        "Latin Bridge Sarajevo",
+        "Sarajevo old town"
       ]
     },
     {
-      "line": "The wind blew the flames from house to house.",
+      "line": "His driver took a wrong turn, and stopped in the wrong place.",
       "queries": [
-        "Great Fire of London painting",
-        "Great Fire of London 1666 painting",
-        "Great Fire London Lieve Verschuier"
+        "Franz Ferdinand car",
+        "Gräf & Stift Franz Ferdinand car",
+        "Franz Ferdinand automobile museum"
       ]
     },
     {
-      "line": "A man named Samuel Pepys buried his cheese in the garden to save it!",
+      "line": "A young man there attacked him, and the prince died.",
       "queries": [
-        "Parmesan cheese wheel",
-        "Parmigiano Reggiano",
-        "Samuel Pepys diary"
+        "Latin Bridge Sarajevo assassination site",
+        "Sarajevo 1914 street",
+        "Sarajevo Latin Bridge corner"
       ]
     },
     {
-      "line": "After four days, the fire was finally stopped.",
+      "line": "Then country after country joined in a war, like falling dominoes.",
       "queries": [
-        "Old St Paul's Cathedral",
-        "London after Great Fire map",
-        "Great Fire burnt area map"
+        "dominoes falling",
+        "domino effect",
+        "dominoes"
       ]
     },
     {
-      "line": "London was rebuilt with brick and stone, and a new St Paul’s.",
+      "line": "It became one of the biggest wars ever: the First World War.",
       "queries": [
-        "St Paul's Cathedral",
-        "St Paul's Cathedral dome",
-        "Monument to the Great Fire of London"
+        "World War I memorial",
+        "poppies field",
+        "poppy remembrance"
       ]
     }
   ],
-  "krakatoa-eruption-1883": [
+  "christmas-truce-1914": [
     {
-      "line": "Krakatoa was a volcano on an island in the sea.",
+      "line": "During a war, soldiers lived in muddy ditches called trenches.",
       "queries": [
-        "Krakatoa",
-        "Krakatoa 1883 lithograph",
-        "Krakatoa island map"
+        "World War I trench",
+        "trench First World War",
+        "WWI trench reconstruction"
       ]
     },
     {
-      "line": "In 1883, it exploded with an enormous BANG!",
+      "line": "On Christmas Eve, they heard the other side singing carols.",
       "queries": [
-        "Krakatoa eruption lithograph",
-        "Krakatoa eruption 1883",
-        "Krakatoa eruption painting"
+        "Christmas candles night",
+        "candle Christmas tree",
+        "Christmas carol singing"
       ]
     },
     {
-      "line": "It was the loudest sound ever heard, thousands of miles away!",
+      "line": "In the morning, soldiers climbed out and shook hands.",
       "queries": [
-        "Krakatoa sound map",
-        "Indian Ocean map",
-        "Rodrigues island"
+        "Christmas truce 1914",
+        "Christmas Truce memorial",
+        "Christmas truce Illustrated London News"
       ]
     },
     {
-      "line": "Ash rose high into the sky and spread around the Earth.",
+      "line": "They swapped chocolate, cake, and buttons.",
       "queries": [
-        "volcanic ash plume",
-        "ash column eruption",
-        "eruption plume"
+        "chocolate bar",
+        "uniform buttons",
+        "Princess Mary gift box 1914"
       ]
     },
     {
-      "line": "For months, sunsets all over the world glowed bright red!",
+      "line": "Some even kicked a ball around together!",
       "queries": [
-        "red sunset",
-        "Krakatoa sunset Ascroft",
-        "vivid sunset sky"
+        "old leather football",
+        "vintage football",
+        "leather football"
       ]
     },
     {
-      "line": "Today, a new volcano, the Child of Krakatoa, grows there.",
+      "line": "For one day, there was peace.",
       "queries": [
-        "Anak Krakatau",
-        "Anak Krakatau eruption",
-        "Anak Krakatau island"
+        "Christmas truce memorial Messines",
+        "Christmas Truce memorial Frelinghien",
+        "Christmas truce monument football"
       ]
     }
   ],
-  "san-francisco-earthquake-1906": [
+  "evacuation-of-dunkirk-1940": [
     {
-      "line": "In 1906, a huge earthquake shook San Francisco.",
+      "line": "In a war, many soldiers were trapped on a beach in France.",
       "queries": [
-        "1906 San Francisco earthquake",
-        "San Francisco 1906 earthquake damage street",
-        "San Francisco earthquake 1906 photo"
+        "Dunkirk beach",
+        "Dunkirk beach 1940",
+        "Malo-les-Bains beach"
       ]
     },
     {
-      "line": "The ground moved along a giant crack, called a fault.",
+      "line": "Big ships couldn’t get close to the shallow beach.",
       "queries": [
-        "San Andreas Fault",
-        "San Andreas Fault Carrizo Plain",
-        "fault line aerial"
+        "Royal Navy destroyer 1940",
+        "destroyer WWII",
+        "Dunkirk Mole"
       ]
     },
     {
-      "line": "Then fires started, and there was no water to put them out.",
+      "line": "So hundreds of little boats came to help.",
       "queries": [
-        "San Francisco 1906 fire",
-        "San Francisco burning 1906",
-        "San Francisco fire 1906 Sacramento Street"
+        "Dunkirk little ships",
+        "Association of Dunkirk Little Ships",
+        "Dunkirk little ships Thames"
       ]
     },
     {
-      "line": "Many people camped in tents in the parks.",
+      "line": "Fishing boats, ferries, and sailboats crossed the sea.",
       "queries": [
-        "San Francisco 1906 refugee camp",
-        "Golden Gate Park 1906 tents",
-        "earthquake refugees 1906 tents"
+        "fishing boat English Channel",
+        "paddle steamer Medway Queen",
+        "motor yacht vintage"
       ]
     },
     {
-      "line": "They rebuilt the city, better than before.",
+      "line": "They carried the soldiers home to England, again and again.",
       "queries": [
-        "Palace of Fine Arts",
-        "Panama-Pacific Exposition 1915",
-        "San Francisco 1915 Exposition"
+        "white cliffs of Dover",
+        "Dover cliffs",
+        "Dover harbour"
       ]
     },
     {
-      "line": "Today, buildings are made to sway without falling down.",
+      "line": "Some of the little ships still sail today!",
       "queries": [
-        "San Francisco skyline",
-        "Transamerica Pyramid",
-        "San Francisco city"
+        "Dunkirk little ship",
+        "little ships Dunkirk 75th anniversary",
+        "vintage motor boat"
       ]
     }
   ],
-  "titanic-and-its-sisters": [
+  "navajo-code-talkers-wwii": [
     {
-      "line": "Workers in Belfast built three giant sister ships.",
+      "line": "In a big war, soldiers sent secret messages by radio.",
       "queries": [
-        "Olympic and Titanic Belfast",
-        "Titanic construction Belfast",
-        "Olympic Titanic gantry"
+        "World War II radio",
+        "military field radio WWII",
+        "SCR-300 radio"
       ]
     },
     {
-      "line": "The first, Olympic, sailed for many years.",
+      "line": "The enemy was always listening, and trying to break the code.",
       "queries": [
-        "RMS Olympic",
-        "RMS Olympic dazzle",
-        "Olympic ship 1911"
+        "radio headset vintage",
+        "radio receiver 1940s",
+        "WWII radio set"
       ]
     },
     {
-      "line": "The second was the Titanic.",
+      "line": "Navajo soldiers made a code from their own language.",
       "queries": [
-        "RMS Titanic",
-        "Titanic leaving Southampton",
-        "Titanic 1912"
+        "Navajo Nation landscape",
+        "Monument Valley",
+        "Navajo Nation"
       ]
     },
     {
-      "line": "On its first trip, it hit an iceberg and sank.",
+      "line": "A submarine was an \"iron fish.\" A tank was a \"turtle\"!",
       "queries": [
-        "iceberg North Atlantic",
-        "iceberg",
-        "iceberg ocean"
+        "turtle",
+        "hummingbird",
+        "tortoise"
       ]
     },
     {
-      "line": "After that, every ship had to carry enough lifeboats for everyone.",
+      "line": "Nobody could ever break their code.",
       "queries": [
-        "lifeboats ship",
-        "lifeboat davit",
-        "Titanic lifeboat Carpathia"
+        "Navajo Code Talkers memorial",
+        "Code Talkers statue",
+        "Navajo Code Talker monument"
       ]
     },
     {
-      "line": "The third sister, Britannic, became a hospital ship.",
+      "line": "Today, the code talkers are honored as heroes.",
       "queries": [
-        "HMHS Britannic",
-        "Britannic hospital ship",
-        "Britannic 1915"
+        "Congressional Gold Medal Navajo Code Talkers",
+        "Navajo Code Talkers medal",
+        "Window Rock Navajo"
       ]
     }
   ],
-  "shackleton-endurance-expedition-1914": [
+  "rescue-of-danish-jews-1943": [
     {
-      "line": "A ship called Endurance sailed to Antarctica.",
+      "line": "In a war long ago, Jewish families in Denmark were in danger.",
       "queries": [
-        "Endurance ship Antarctica",
-        "Endurance Hurley",
-        "Endurance under sail"
+        "Copenhagen old town",
+        "Copenhagen Nyhavn",
+        "Copenhagen Great Synagogue"
       ]
     },
     {
-      "line": "The sea froze around it, and the ship was stuck in the ice.",
+      "line": "A secret warning came: hide, quickly!",
       "queries": [
-        "Endurance trapped in ice",
-        "Endurance ice Weddell Sea",
-        "Endurance in pack ice"
+        "Copenhagen Synagogue",
+        "Copenhagen synagogue Krystalgade",
+        "old letter"
       ]
     },
     {
-      "line": "The ice crushed the ship, and the men camped on the ice.",
+      "line": "Neighbors hid them in their homes, churches, and hospitals.",
       "queries": [
-        "Endurance crushed",
-        "Ocean Camp Shackleton",
-        "Patience Camp"
+        "Danish village houses",
+        "Danish half-timbered house",
+        "Danish church village"
       ]
     },
     {
-      "line": "They rowed little boats to a rocky island.",
+      "line": "At night, fishermen took them across the sea to Sweden.",
       "queries": [
-        "Elephant Island",
-        "Elephant Island Point Wild",
-        "Elephant Island landing"
+        "Danish fishing boat",
+        "Øresund",
+        "fishing boat night"
       ]
     },
     {
-      "line": "A few men sailed a tiny boat across a stormy sea to get help.",
+      "line": "Sweden welcomed them, and they were safe.",
       "queries": [
-        "James Caird",
-        "James Caird boat",
-        "Launching the James Caird"
+        "Øresund Sweden coast",
+        "Helsingborg harbour",
+        "Swedish coast"
       ]
     },
     {
-      "line": "They came back for their friends, and everyone was saved!",
+      "line": "Almost all of them were saved by their neighbors.",
       "queries": [
-        "Yelcho Elephant Island",
-        "Yelcho rescue",
-        "South Georgia mountains"
+        "Danish rescue boat Holocaust museum",
+        "rescue boat US Holocaust Memorial Museum",
+        "Danish fishing boat museum"
       ]
     }
   ],
-  "mount-st-helens-eruption-1980": [
+  "d-day-weather-forecast-and-inflatable-army-1944": [
     {
-      "line": "Mount St. Helens was a snowy mountain with a lake at its foot.",
+      "line": "In a big war, an army planned to cross the sea to France.",
       "queries": [
-        "Mount St. Helens before 1980",
-        "Mount St. Helens Spirit Lake 1970s",
-        "Mount St. Helens 1979"
+        "English Channel",
+        "Normandy beach",
+        "Omaha Beach today"
       ]
     },
     {
-      "line": "In 1980, it started to rumble and bulge.",
+      "line": "They needed to keep it a secret: where would they land?",
       "queries": [
-        "Mount St. Helens bulge 1980",
-        "Mount St. Helens April 1980",
-        "Mount St. Helens steam 1980"
+        "map English Channel Normandy",
+        "Normandy map",
+        "D-Day map"
       ]
     },
     {
-      "line": "Then its side slid away, and it exploded!",
+      "line": "So they made a fake army, with blow-up rubber tanks!",
       "queries": [
-        "Mount St. Helens eruption",
-        "Mount St. Helens May 18 1980",
-        "St Helens eruption plume"
+        "inflatable tank decoy",
+        "dummy tank WWII",
+        "Ghost Army inflatable tank"
       ]
     },
     {
-      "line": "The blast knocked down whole forests.",
+      "line": "A weather scientist warned: a big storm is coming!",
       "queries": [
-        "Mount St. Helens blown down trees",
-        "Mount St. Helens blowdown",
-        "St Helens downed trees"
+        "storm clouds sea",
+        "stormy English Channel",
+        "weather map 1944"
       ]
     },
     {
-      "line": "But soon, flowers grew back in the ash.",
+      "line": "He found a short break in the storm, just right for crossing.",
       "queries": [
-        "Mount St. Helens lupine",
-        "fireweed Mount St. Helens",
-        "lupine flowers volcanic"
+        "calm sea dawn",
+        "Normandy beach sunrise",
+        "sea sunrise"
       ]
     },
     {
-      "line": "Today, plants and animals are coming back to the mountain.",
+      "line": "They landed in France, and the fake army fooled the enemy.",
       "queries": [
-        "Mount St. Helens today",
-        "Mount St. Helens crater",
-        "Mount St. Helens elk"
+        "Normandy American Cemetery",
+        "Normandy beach memorial",
+        "Juno Beach"
       ]
     }
   ],
-  "tilly-smith-2004-tsunami": [
+  "berlin-airlift-1948-1949": [
     {
-      "line": "A girl named Tilly was on holiday at the beach.",
+      "line": "After a big war, the city of Berlin was cut off. No trucks or trains could get in.",
       "queries": [
-        "Maikhao Beach Phuket",
-        "Phuket beach",
-        "Thailand beach"
+        "Berlin 1948",
+        "Brandenburg Gate",
+        "Berlin ruins 1948"
       ]
     },
     {
-      "line": "Suddenly, the sea pulled far back, and the water bubbled.",
+      "line": "How would two million people get food?",
       "queries": [
-        "low tide beach",
-        "sea receding beach",
-        "tide out beach"
+        "Berlin Blockade map",
+        "Berlin air corridors map",
+        "Berlin sectors map"
       ]
     },
     {
-      "line": "Tilly had just learned about tsunamis in school.",
+      "line": "Airplanes flew in, day and night, carrying food and coal!",
       "queries": [
-        "tsunami diagram",
-        "tsunami wave diagram",
-        "classroom globe"
+        "Berlin Airlift",
+        "Berlin Airlift Tempelhof",
+        "C-54 Berlin Airlift"
       ]
     },
     {
-      "line": "She knew: a giant wave was coming!",
+      "line": "A plane landed about every minute!",
       "queries": [
-        "tsunami wave",
-        "tsunami 2004 wave",
-        "big ocean wave"
+        "Berlin Airlift plane landing",
+        "C-47 Tempelhof",
+        "Tempelhof airport 1948"
       ]
     },
     {
-      "line": "Her family warned everyone, and they got off the beach just in time.",
+      "line": "One pilot dropped candy to children on tiny parachutes.",
       "queries": [
-        "tsunami evacuation route sign",
-        "tsunami hazard zone sign",
-        "tsunami warning sign"
+        "Candy Bomber",
+        "Gail Halvorsen candy parachute",
+        "candy parachute Berlin"
       ]
     },
     {
-      "line": "Now, kids everywhere learn the signs of a tsunami.",
+      "line": "After almost a year, the city was open again!",
       "queries": [
-        "tsunami warning siren",
-        "tsunami warning tower",
-        "DART tsunami buoy"
+        "Berlin Airlift Memorial",
+        "Luftbrückendenkmal",
+        "Tempelhof Airlift memorial"
       ]
     }
   ],
-  "miracle-on-the-hudson-2009": [
+  "cuban-missile-crisis-arkhipov-1962": [
     {
-      "line": "A plane took off from New York with 155 people on board.",
+      "line": "Long ago, two big countries were rivals, and had very dangerous weapons.",
       "queries": [
-        "Airbus A320 US Airways",
-        "US Airways A320 takeoff",
-        "airplane takeoff"
+        "Cold War map",
+        "globe Earth",
+        "Cold War world map"
       ]
     },
     {
-      "line": "It flew into a flock of geese, and both engines stopped!",
+      "line": "In 1962, a spy plane spotted missiles on the island of Cuba.",
       "queries": [
-        "Canada geese flying",
-        "Canada geese flock",
-        "geese in flight"
+        "Cuban missile crisis photo",
+        "U-2 spy plane",
+        "Cuban Missile Crisis reconnaissance photo"
       ]
     },
     {
-      "line": "The pilots couldn’t reach an airport. So they landed on a river!",
+      "line": "Navy ships surrounded Cuba. Everyone was scared.",
       "queries": [
-        "Hudson River Manhattan",
-        "Hudson River aerial",
-        "Hudson River George Washington Bridge"
+        "US Navy destroyer 1962",
+        "Cuban missile crisis ships",
+        "navy destroyer"
       ]
     },
     {
-      "line": "The plane floated, and everyone climbed out onto the wings.",
+      "line": "Deep under the sea, a submarine was in trouble.",
       "queries": [
-        "US Airways Flight 1549 Hudson",
-        "Flight 1549 wings",
-        "Flight 1549 Hudson River"
+        "Foxtrot class submarine",
+        "B-59 submarine",
+        "Soviet submarine 1962"
       ]
     },
     {
-      "line": "Boats came quickly to pick them up.",
+      "line": "One officer, Vasili Arkhipov, said \"No,\" and stayed calm.",
       "queries": [
-        "New York ferry Hudson",
-        "NY Waterway ferry",
-        "Flight 1549 ferry rescue"
+        "submarine surfaced",
+        "Foxtrot submarine surfaced 1962",
+        "submarine at sea"
       ]
     },
     {
-      "line": "Everyone was safe!",
+      "line": "The leaders talked, and the danger passed.",
       "queries": [
-        "Flight 1549 Carolinas Aviation Museum",
-        "Flight 1549 museum",
-        "US Airways Flight 1549 aircraft museum"
+        "red telephone hotline",
+        "Moscow–Washington hotline",
+        "peace dove"
       ]
     }
   ],
-  "chilean-mine-rescue-2010": [
+  "democracy-in-athens-and-ostracism": [
     {
-      "line": "Deep under a desert in Chile, miners were digging for copper and gold.",
+      "line": "Long ago in Athens, the people decided things together.",
       "queries": [
-        "Atacama Desert",
-        "San José mine Chile",
-        "Atacama Desert mine"
+        "Acropolis Athens",
+        "Athens Acropolis view",
+        "Parthenon"
       ]
     },
     {
-      "line": "The mine collapsed, and 33 miners were trapped deep underground.",
+      "line": "They met on a hill to talk and vote.",
       "queries": [
-        "mine tunnel",
-        "underground mine tunnel",
-        "mine shaft"
+        "Pnyx",
+        "Pnyx Athens",
+        "Pnyx speaker platform"
       ]
     },
     {
-      "line": "Rescuers drilled little holes, looking for them.",
+      "line": "Anyone could stand up and say what he thought.",
       "queries": [
-        "drilling rig",
-        "drilling rig desert",
-        "San José mine rescue drill"
+        "Pericles funeral oration painting",
+        "Pnyx bema",
+        "ancient Greek orator"
       ]
     },
     {
-      "line": "After 17 days, a note came up: \"We are well, the 33!\"",
+      "line": "To stop anyone from becoming too powerful, they voted with bits of broken pottery!",
       "queries": [
-        "Estamos bien en el refugio los 33",
-        "San José mine note",
-        "Chile mine note"
+        "ostraca",
+        "ostracon Themistocles",
+        "ostraka Agora museum"
       ]
     },
     {
-      "line": "Engineers built a capsule to pull the miners up, one by one.",
+      "line": "Whoever got the most votes had to leave the city for ten years.",
       "queries": [
-        "Fénix capsule",
-        "Fenix capsule Chile",
-        "Fénix 2 capsule"
+        "ostracon",
+        "ostraka Athens",
+        "Agora Museum ostraka"
       ]
     },
     {
-      "line": "After 69 days, all 33 miners came out safely!",
+      "line": "We call it democracy: power of the people.",
       "queries": [
-        "Copiapó mining accident rescue",
-        "Chile mine rescue 2010",
-        "Chilean flag"
+        "ballot box",
+        "voting ballot box",
+        "voting"
       ]
     }
   ],
-  "tham-luang-cave-rescue-2018": [
+  "magna-carta-1215": [
     {
-      "line": "Twelve boys from a soccer team and their coach went into a big cave.",
+      "line": "Long ago, a king of England named John did whatever he wanted.",
       "queries": [
-        "Tham Luang cave entrance",
-        "Tham Luang Nang Non",
-        "cave entrance Thailand"
+        "King John effigy",
+        "King John Worcester Cathedral",
+        "King John manuscript"
       ]
     },
     {
-      "line": "Heavy rain flooded the cave, and they were trapped inside.",
+      "line": "He took people’s money and land, and put people in prison unfairly.",
       "queries": [
-        "monsoon rain",
-        "flooded cave",
-        "heavy rain tropical"
+        "medieval castle England",
+        "Tower of London",
+        "medieval prison"
       ]
     },
     {
-      "line": "Divers from all over the world came to help find them.",
+      "line": "The lords got angry, and made him meet them in a meadow.",
       "queries": [
-        "cave diver",
-        "cave diving",
-        "Tham Luang rescue"
+        "Runnymede",
+        "Runnymede meadow",
+        "River Thames Runnymede"
       ]
     },
     {
-      "line": "After nine days, divers found them all, alive!",
+      "line": "He had to agree to a list of promises called Magna Carta.",
       "queries": [
-        "cave diver light",
-        "cave diving underwater tunnel",
-        "cave diver headlamp"
+        "Magna Carta",
+        "Magna Carta British Library",
+        "Magna Carta 1215"
       ]
     },
     {
-      "line": "The divers carried them out through the flooded tunnels, one by one.",
+      "line": "It said that even the king has to follow the rules.",
       "queries": [
-        "diving mask full face",
-        "cave diving line",
-        "Tham Luang rescue divers"
+        "Magna Carta seal",
+        "King John seal",
+        "Magna Carta Salisbury"
       ]
     },
     {
-      "line": "Everyone came home safe!",
+      "line": "Its ideas still help keep people’s rights safe today.",
       "queries": [
-        "Tham Luang",
-        "Doi Nang Non mountain",
-        "Tham Luang Nang Non Forest Park"
+        "Magna Carta memorial Runnymede",
+        "Magna Carta memorial",
+        "Runnymede memorial"
       ]
     }
   ],
-  "building-great-pyramid-merer-logbook": [
+  "american-independence-and-statue-of-liberty": [
     {
-      "line": "Long ago in Egypt, people built a giant pyramid for their king.",
+      "line": "Long ago, America was made of colonies ruled by Britain.",
       "queries": [
-        "Great Pyramid of Giza",
-        "Pyramids of Giza",
-        "Khufu pyramid"
+        "thirteen colonies map",
+        "colonial America map",
+        "Boston Tea Party"
       ]
     },
     {
-      "line": "It has more than two million huge stone blocks!",
+      "line": "In 1776, they declared: we want to be free and rule ourselves!",
       "queries": [
-        "Great Pyramid blocks close up",
-        "pyramid stones Giza",
-        "Giza pyramid stone blocks"
+        "Declaration of Independence",
+        "Declaration of Independence Trumbull",
+        "Declaration of Independence document"
       ]
     },
     {
-      "line": "Workers lived in a town nearby, and ate bread and drank beer.",
+      "line": "France helped them win their independence.",
       "queries": [
-        "Egyptian bakers model",
-        "ancient Egyptian bread model",
-        "Egyptian brewery model"
+        "Siege of Yorktown painting",
+        "Surrender of Lord Cornwallis",
+        "Yorktown 1781"
       ]
     },
     {
-      "line": "A man named Merer wrote a diary about bringing stones on boats.",
+      "line": "To celebrate their friendship, France built a giant statue.",
       "queries": [
-        "Merer papyrus",
-        "Diary of Merer",
-        "Wadi al-Jarf papyri"
+        "Statue of Liberty construction Paris",
+        "Statue of Liberty head Paris 1878",
+        "Statue of Liberty under construction"
       ]
     },
     {
-      "line": "They floated the stones down the river Nile.",
+      "line": "It was shipped across the ocean in 214 boxes!",
       "queries": [
-        "Nile river felucca",
-        "Nile river",
-        "ancient Egyptian boat model"
+        "Statue of Liberty iron framework",
+        "Statue of Liberty interior structure",
+        "Statue of Liberty torch"
       ]
     },
     {
-      "line": "The Great Pyramid still stands today, after 4,500 years!",
+      "line": "The Statue of Liberty still welcomes people to America.",
       "queries": [
-        "Pyramids of Giza sunset",
-        "Giza pyramids",
-        "Great Pyramid Giza"
+        "Statue of Liberty",
+        "Statue of Liberty New York",
+        "Statue of Liberty harbor"
       ]
     }
   ],
-  "deir-el-medina-workers-strike": [
+  "french-revolution-1789-to-napoleon": [
     {
-      "line": "Kings of Egypt were buried in tombs in a desert valley.",
+      "line": "Long ago, the king and queen of France lived in a giant palace.",
+      "queries": [
+        "Palace of Versailles",
+        "Versailles Hall of Mirrors",
+        "Château de Versailles"
+      ]
+    },
+    {
+      "line": "But many people were poor and hungry, and bread cost too much.",
+      "queries": [
+        "bread loaves",
+        "French bread",
+        "baguettes"
+      ]
+    },
+    {
+      "line": "In 1789, the people of Paris captured a prison called the Bastille.",
+      "queries": [
+        "Storming of the Bastille",
+        "Prise de la Bastille",
+        "Bastille painting"
+      ]
+    },
+    {
+      "line": "They said: all people are born free and equal!",
+      "queries": [
+        "Declaration of the Rights of Man and of the Citizen",
+        "Déclaration des droits de l'homme",
+        "Rights of Man 1789"
+      ]
+    },
+    {
+      "line": "France became a country with no king.",
+      "queries": [
+        "Liberty Leading the People",
+        "Marianne France",
+        "French tricolour flag"
+      ]
+    },
+    {
+      "line": "Today, July 14 is France’s big holiday, with fireworks!",
+      "queries": [
+        "Bastille Day fireworks Eiffel Tower",
+        "Fête nationale fireworks",
+        "Bastille Day parade"
+      ]
+    }
+  ],
+  "haitian-revolution-1791-1804": [
+    {
+      "line": "Long ago, on an island in the Caribbean, many people were forced to work as slaves.",
+      "queries": [
+        "Haiti landscape",
+        "Haiti mountains",
+        "Hispaniola coast"
+      ]
+    },
+    {
+      "line": "In 1791, they rose up to win their freedom.",
+      "queries": [
+        "Haitian Revolution painting",
+        "Haitian Revolution",
+        "Bois Caïman"
+      ]
+    },
+    {
+      "line": "Their great leader was Toussaint Louverture.",
+      "queries": [
+        "Toussaint Louverture portrait",
+        "Toussaint Louverture",
+        "Toussaint Louverture engraving"
+      ]
+    },
+    {
+      "line": "They fought for many years, and won.",
+      "queries": [
+        "Battle of Vertières",
+        "Citadelle Laferrière",
+        "Haitian Revolution battle"
+      ]
+    },
+    {
+      "line": "In 1804, Haiti became a free country!",
+      "queries": [
+        "flag of Haiti",
+        "Haiti flag",
+        "Haitian independence"
+      ]
+    },
+    {
+      "line": "Every New Year’s Day, Haitians eat pumpkin soup to celebrate.",
+      "queries": [
+        "soup joumou",
+        "pumpkin soup",
+        "Haitian soup joumou"
+      ]
+    }
+  ],
+  "harriet-tubman-lincoln-and-end-of-slavery": [
+    {
+      "line": "Harriet Tubman was born a slave, but she dreamed of being free.",
+      "queries": [
+        "Maryland Eastern Shore",
+        "Dorchester County Maryland marsh",
+        "Harriet Tubman Underground Railroad National Historical Park"
+      ]
+    },
+    {
+      "line": "One night, she escaped, following the North Star.",
+      "queries": [
+        "North Star Polaris",
+        "night sky stars Big Dipper",
+        "Big Dipper North Star"
+      ]
+    },
+    {
+      "line": "She came back again and again to lead others to freedom.",
+      "queries": [
+        "Harriet Tubman statue",
+        "Harriet Tubman memorial",
+        "Harriet Tubman statue Boston"
+      ]
+    },
+    {
+      "line": "Secret helpers hid them along the way, on the \"Underground Railroad.\"",
+      "queries": [
+        "Underground Railroad safe house",
+        "Levi Coffin House",
+        "Underground Railroad station house"
+      ]
+    },
+    {
+      "line": "She never lost a single person!",
+      "queries": [
+        "Harriet Tubman woodcut",
+        "Harriet Tubman engraving Scenes",
+        "lantern night"
+      ]
+    },
+    {
+      "line": "Later, slavery ended in America.",
+      "queries": [
+        "Emancipation Proclamation",
+        "Thirteenth Amendment",
+        "Emancipation Proclamation document"
+      ]
+    }
+  ],
+  "last-emperor-of-china-puyi": [
+    {
+      "line": "For thousands of years, emperors ruled China.",
+      "queries": [
+        "Forbidden City",
+        "Forbidden City Beijing",
+        "Forbidden City aerial"
+      ]
+    },
+    {
+      "line": "In 1908, a little boy named Puyi became emperor. He was only two!",
+      "queries": [
+        "Dragon Throne",
+        "Qing imperial throne",
+        "Hall of Supreme Harmony throne"
+      ]
+    },
+    {
+      "line": "He lived in a giant palace called the Forbidden City.",
+      "queries": [
+        "Forbidden City roofs",
+        "Forbidden City hall",
+        "Forbidden City gate"
+      ]
+    },
+    {
+      "line": "Then people decided China should have no emperor.",
+      "queries": [
+        "Xinhai Revolution",
+        "Republic of China 1912 flag",
+        "Wuchang Uprising"
+      ]
+    },
+    {
+      "line": "Puyi grew up and lived as an ordinary man, working as a gardener.",
+      "queries": [
+        "Beijing Botanical Garden",
+        "Chinese garden",
+        "garden Beijing"
+      ]
+    },
+    {
+      "line": "Now, anyone can visit his palace!",
+      "queries": [
+        "Palace Museum Beijing visitors",
+        "Forbidden City tourists",
+        "Meridian Gate Forbidden City"
+      ]
+    }
+  ],
+  "gandhis-salt-march-1930": [
+    {
+      "line": "Long ago, India was ruled by Britain.",
+      "queries": [
+        "India map 1930",
+        "British Raj map",
+        "Indian village"
+      ]
+    },
+    {
+      "line": "Everyone needs salt, but Indians weren’t allowed to make their own.",
+      "queries": [
+        "salt pans India",
+        "sea salt crystals",
+        "salt"
+      ]
+    },
+    {
+      "line": "Mahatma Gandhi walked all the way to the sea, to protest peacefully.",
+      "queries": [
+        "Salt March",
+        "Gandhi Salt March",
+        "Dandi March"
+      ]
+    },
+    {
+      "line": "Thousands of people joined him on the way.",
+      "queries": [
+        "Salt March crowd",
+        "Dandi March sculpture",
+        "Gandhi Salt March statue"
+      ]
+    },
+    {
+      "line": "At the beach, he picked up a lump of salt. That broke the unfair law!",
+      "queries": [
+        "Dandi beach",
+        "Dandi Gandhi picking salt",
+        "National Salt Satyagraha Memorial"
+      ]
+    },
+    {
+      "line": "His peaceful protest inspired people all over the world.",
+      "queries": [
+        "Gandhi statue",
+        "Gandhi spinning wheel",
+        "charkha spinning wheel"
+      ]
+    }
+  ],
+  "from-enemies-to-european-union-coal-steel": [
+    {
+      "line": "France and Germany used to fight many wars.",
+      "queries": [
+        "France Germany map",
+        "Europe map",
+        "Rhine river"
+      ]
+    },
+    {
+      "line": "After a terrible war, many cities were in ruins.",
+      "queries": [
+        "Europe 1945 ruins",
+        "rebuilding Europe 1940s",
+        "Marshall Plan poster"
+      ]
+    },
+    {
+      "line": "A man had an idea: let’s share our coal and steel.",
+      "queries": [
+        "coal mine Europe",
+        "steel mill",
+        "steelworks 1950s"
+      ]
+    },
+    {
+      "line": "In 1951, six countries agreed to work together.",
+      "queries": [
+        "Treaty of Paris 1951",
+        "European Coal and Steel Community",
+        "ECSC flags"
+      ]
+    },
+    {
+      "line": "More and more countries joined, and became the European Union.",
+      "queries": [
+        "European Union map",
+        "EU member states map",
+        "flags of EU countries"
+      ]
+    },
+    {
+      "line": "Former enemies became friends!",
+      "queries": [
+        "flag of Europe",
+        "European flag",
+        "EU flag"
+      ]
+    }
+  ],
+  "montgomery-bus-boycott-1955-1956": [
+    {
+      "line": "Long ago, in some places, laws made Black people sit at the back of the bus.",
+      "queries": [
+        "Montgomery bus 1950s",
+        "Rosa Parks bus Henry Ford Museum",
+        "vintage city bus"
+      ]
+    },
+    {
+      "line": "One day, Rosa Parks was told to give her seat to a white man. She said no.",
+      "queries": [
+        "Rosa Parks bus seat",
+        "Rosa Parks bus museum",
+        "Rosa Parks statue"
+      ]
+    },
+    {
+      "line": "People decided to stop riding the buses until the rules were fair.",
+      "queries": [
+        "Montgomery bus boycott",
+        "Montgomery Alabama 1955",
+        "Dexter Avenue Baptist Church"
+      ]
+    },
+    {
+      "line": "They walked to work, and shared rides, for more than a year!",
+      "queries": [
+        "walking shoes",
+        "people walking city street",
+        "car pool station wagon 1950s"
+      ]
+    },
+    {
+      "line": "A young minister named Martin Luther King Jr. helped lead them.",
+      "queries": [
+        "Dexter Avenue King Memorial Baptist Church",
+        "Martin Luther King Jr. Memorial",
+        "Martin Luther King memorial statue"
+      ]
+    },
+    {
+      "line": "They won! Now everyone can sit anywhere on the bus.",
+      "queries": [
+        "Rosa Parks bus Henry Ford Museum",
+        "city bus",
+        "Rosa Parks Museum Montgomery"
+      ]
+    }
+  ],
+  "fall-of-the-berlin-wall-1989": [
+    {
+      "line": "Long ago, a wall was built right through the city of Berlin.",
+      "queries": [
+        "Berlin Wall",
+        "Berlin Wall 1961",
+        "Berlin Wall death strip"
+      ]
+    },
+    {
+      "line": "People on one side couldn’t visit their families on the other side.",
+      "queries": [
+        "Berlin Wall watchtower",
+        "Berlin Wall Bernauer Strasse",
+        "Berlin Wall memorial"
+      ]
+    },
+    {
+      "line": "Many people marched peacefully, carrying candles.",
+      "queries": [
+        "Leipzig Monday demonstrations",
+        "candles protest",
+        "candle light night"
+      ]
+    },
+    {
+      "line": "One night in 1989, by mistake, an official said: the gates are open!",
+      "queries": [
+        "Bornholmer Strasse checkpoint",
+        "Checkpoint Charlie",
+        "Berlin border crossing 1989"
+      ]
+    },
+    {
+      "line": "Crowds poured through, and climbed on the wall to celebrate!",
+      "queries": [
+        "fall of the Berlin Wall 1989",
+        "Berlin Wall Brandenburg Gate 1989",
+        "Berlin Wall November 1989"
+      ]
+    },
+    {
+      "line": "Germany became one country again.",
+      "queries": [
+        "East Side Gallery",
+        "Brandenburg Gate",
+        "Berlin Wall East Side Gallery"
+      ]
+    }
+  ],
+  "south-africa-1994-election": [
+    {
+      "line": "Long ago, in South Africa, unfair laws kept people apart by the color of their skin.",
+      "queries": [
+        "apartheid sign",
+        "whites only sign apartheid",
+        "apartheid museum"
+      ]
+    },
+    {
+      "line": "Most people weren’t allowed to vote.",
+      "queries": [
+        "South Africa map",
+        "Table Mountain Cape Town",
+        "Soweto"
+      ]
+    },
+    {
+      "line": "Nelson Mandela fought against it, and was put in prison for 27 years.",
+      "queries": [
+        "Robben Island",
+        "Robben Island prison",
+        "Mandela cell Robben Island"
+      ]
+    },
+    {
+      "line": "People all over the world said: free Nelson Mandela!",
+      "queries": [
+        "Nelson Mandela statue",
+        "Nelson Mandela statue Union Buildings",
+        "Mandela statue"
+      ]
+    },
+    {
+      "line": "In 1994, everyone could vote for the first time. The lines were very long!",
+      "queries": [
+        "South Africa 1994 election queue",
+        "voting queue South Africa",
+        "1994 South African general election"
+      ]
+    },
+    {
+      "line": "Mandela became president, and South Africa became the Rainbow Nation.",
+      "queries": [
+        "flag of South Africa",
+        "South Africa flag",
+        "Union Buildings Pretoria"
+      ]
+    }
+  ],
+  "malala-yousafzai-right-to-education": [
+    {
+      "line": "Malala lived in a beautiful valley in Pakistan, and loved going to school.",
+      "queries": [
+        "Swat Valley",
+        "Swat Valley Pakistan",
+        "Swat river valley"
+      ]
+    },
+    {
+      "line": "Then some people said that girls weren’t allowed to go to school.",
+      "queries": [
+        "school classroom empty",
+        "schoolbooks",
+        "school desk"
+      ]
+    },
+    {
+      "line": "Malala spoke up: every girl should be able to learn!",
+      "queries": [
+        "girls school Pakistan",
+        "schoolgirls reading",
+        "notebook pen"
+      ]
+    },
+    {
+      "line": "Some people tried to stop her, and she was badly hurt. But she got better.",
+      "queries": [
+        "hospital",
+        "get well cards",
+        "Birmingham Queen Elizabeth Hospital"
+      ]
+    },
+    {
+      "line": "She gave a speech: \"One child, one teacher, one book, one pen can change the world.\"",
+      "queries": [
+        "United Nations General Assembly hall",
+        "United Nations headquarters",
+        "pen and book"
+      ]
+    },
+    {
+      "line": "She won the Nobel Peace Prize, and helps girls everywhere go to school.",
+      "queries": [
+        "Nobel Peace Prize medal",
+        "Nobel Peace Center Oslo",
+        "girls going to school"
+      ]
+    }
+  ],
+  "rosetta-stone-and-hieroglyphs": [
+    {
+      "line": "Long ago, Egyptians wrote with little pictures called hieroglyphs.",
+      "queries": [
+        "Egyptian hieroglyphs",
+        "hieroglyphs temple wall",
+        "hieroglyphs Karnak"
+      ]
+    },
+    {
+      "line": "For many hundreds of years, nobody could read them.",
+      "queries": [
+        "hieroglyphs carving close up",
+        "hieroglyphs tomb",
+        "Egyptian temple wall carving"
+      ]
+    },
+    {
+      "line": "Then soldiers found a stone with writing in three kinds of script.",
+      "queries": [
+        "Rosetta Stone",
+        "Rosetta Stone British Museum",
+        "Rosetta Stone close up"
+      ]
+    },
+    {
+      "line": "One kind was Greek, which scholars could read!",
+      "queries": [
+        "Rosetta Stone Greek text",
+        "Rosetta Stone detail",
+        "Rosetta Stone inscription"
+      ]
+    },
+    {
+      "line": "A young man named Champollion worked on the puzzle for years.",
+      "queries": [
+        "Champollion portrait",
+        "Jean-François Champollion",
+        "Champollion Léon Cogniet"
+      ]
+    },
+    {
+      "line": "He figured it out! Now we can read hieroglyphs.",
+      "queries": [
+        "cartouche hieroglyphs",
+        "Ptolemy cartouche",
+        "hieroglyph cartouche Cleopatra"
+      ]
+    }
+  ],
+  "schliemann-and-troy": [
+    {
+      "line": "An old Greek poem told about a great city called Troy.",
+      "queries": [
+        "Iliad manuscript",
+        "Homer bust",
+        "Achilles vase painting"
+      ]
+    },
+    {
+      "line": "A story said soldiers hid inside a giant wooden horse!",
+      "queries": [
+        "Trojan horse",
+        "Trojan horse Troy replica",
+        "Trojan Horse Çanakkale"
+      ]
+    },
+    {
+      "line": "People wondered: was Troy real, or just a story?",
+      "queries": [
+        "Hisarlik mound",
+        "Troy archaeological site",
+        "Troy Turkey ruins"
+      ]
+    },
+    {
+      "line": "A man named Schliemann started digging in a big hill in Turkey.",
+      "queries": [
+        "Schliemann excavation Troy",
+        "Troy excavation trench",
+        "Schliemann trench Troy"
+      ]
+    },
+    {
+      "line": "He found many cities, one on top of another, like layers of a cake!",
+      "queries": [
+        "Troy walls",
+        "Troy VI walls",
+        "Troy ruins walls"
+      ]
+    },
+    {
+      "line": "Today, you can walk among the walls of Troy.",
+      "queries": [
+        "Troy ruins",
+        "Troy ramp",
+        "Troy archaeological site Turkey"
+      ]
+    }
+  ],
+  "antikythera-mechanism-1901": [
+    {
+      "line": "Long ago, divers looking for sponges found an old shipwreck.",
+      "queries": [
+        "Antikythera",
+        "Antikythera island",
+        "sponge diver helmet"
+      ]
+    },
+    {
+      "line": "They brought up statues from the bottom of the sea.",
+      "queries": [
+        "Antikythera Youth",
+        "Antikythera Ephebe",
+        "Antikythera wreck bronze statue"
+      ]
+    },
+    {
+      "line": "They also found a lumpy green rock.",
+      "queries": [
+        "Antikythera mechanism fragment",
+        "Antikythera mechanism",
+        "Antikythera mechanism fragment A"
+      ]
+    },
+    {
+      "line": "Inside were tiny gear wheels!",
+      "queries": [
+        "Antikythera mechanism gears",
+        "Antikythera mechanism fragment close up",
+        "Antikythera mechanism gear"
+      ]
+    },
+    {
+      "line": "It was a machine for showing the Sun, Moon, and stars.",
+      "queries": [
+        "Antikythera mechanism reconstruction",
+        "Antikythera mechanism model",
+        "Antikythera mechanism replica"
+      ]
+    },
+    {
+      "line": "It’s more than 2,000 years old, the oldest computer ever found!",
+      "queries": [
+        "National Archaeological Museum Athens",
+        "Antikythera mechanism museum",
+        "Antikythera mechanism display"
+      ]
+    }
+  ],
+  "machu-picchu-1911": [
+    {
+      "line": "High in the mountains of Peru, the Incas built a city on a mountaintop.",
+      "queries": [
+        "Machu Picchu",
+        "Machu Picchu panorama",
+        "Machu Picchu view"
+      ]
+    },
+    {
+      "line": "Their stone walls fit together perfectly.",
+      "queries": [
+        "Machu Picchu stone wall",
+        "Inca stonework Machu Picchu",
+        "Machu Picchu Temple of the Sun"
+      ]
+    },
+    {
+      "line": "Later, people left, and the jungle grew over it.",
+      "queries": [
+        "Machu Picchu cloud forest",
+        "Machu Picchu clouds",
+        "Urubamba valley jungle"
+      ]
+    },
+    {
+      "line": "Local farmers knew it was there.",
+      "queries": [
+        "Machu Picchu terraces",
+        "Machu Picchu llamas",
+        "Andean farmers"
+      ]
+    },
+    {
+      "line": "In 1911, a boy led an explorer up to see it.",
+      "queries": [
+        "Machu Picchu 1911",
+        "Machu Picchu Bingham photograph 1912",
+        "Machu Picchu early photograph"
+      ]
+    },
+    {
+      "line": "Now, people from all over the world come to visit!",
+      "queries": [
+        "Machu Picchu tourists",
+        "Huayna Picchu",
+        "Machu Picchu sunrise"
+      ]
+    }
+  ],
+  "tutankhamuns-tomb-1922": [
+    {
+      "line": "Kings of Egypt were buried with treasures, in secret tombs.",
       "queries": [
         "Valley of the Kings",
-        "Valley of the Kings tomb entrance",
-        "Valley of the Kings Luxor"
+        "Valley of the Kings Luxor",
+        "Valley of the Kings entrance"
       ]
     },
     {
-      "line": "The workers who painted the tombs lived in a little village.",
+      "line": "Robbers found most of them. But one tomb was still hidden.",
       "queries": [
-        "Deir el-Medina",
-        "Deir el-Medina village",
-        "Deir el-Medina ruins"
+        "Tutankhamun tomb entrance KV62",
+        "KV62 entrance",
+        "KV62"
       ]
     },
     {
-      "line": "They wrote notes on pieces of broken pottery and stone.",
+      "line": "Workers found a stone step, then stairs going down.",
       "queries": [
-        "ostracon Deir el-Medina",
-        "ostraca hieratic",
-        "Egyptian ostracon"
+        "KV62 stairs",
+        "Tutankhamun tomb stairs",
+        "tomb staircase Egypt"
       ]
     },
     {
-      "line": "One man missed work because he was \"brewing beer\"!",
+      "line": "Howard Carter peeked in: \"I see wonderful things!\"",
       "queries": [
-        "Egyptian beer jar",
-        "ancient Egyptian brewing model",
-        "Egyptian pottery jars"
+        "Tutankhamun antechamber 1922",
+        "Tutankhamun tomb antechamber",
+        "Tutankhamun tomb treasures 1922"
       ]
     },
     {
-      "line": "They were paid with bread and food. One year, the food didn’t come.",
+      "line": "Inside were golden treasures for a young king named Tutankhamun.",
       "queries": [
-        "Egyptian bread basket",
-        "ancient Egyptian granary model",
-        "Egyptian wall painting harvest"
+        "Tutankhamun throne",
+        "Tutankhamun golden throne",
+        "Tutankhamun treasures"
       ]
     },
     {
-      "line": "So they stopped work, until they got their food!",
+      "line": "His beautiful golden mask is in a museum today.",
       "queries": [
-        "Deir el-Medina tomb painting",
-        "Tomb of Sennedjem",
-        "Sennedjem painting"
+        "Tutankhamun mask",
+        "mask of Tutankhamun",
+        "Tutankhamun golden mask"
       ]
     }
   ],
-  "siddhartha-gautama-turning-point": [
+  "sutton-hoo-ship-burial-1939": [
     {
-      "line": "Long ago, a prince named Siddhartha lived in a beautiful palace.",
+      "line": "A woman wondered what was inside the grassy hills on her land.",
       "queries": [
-        "Siddhartha palace painting",
-        "Lumbini",
-        "Buddha life painting palace"
+        "Sutton Hoo mounds",
+        "Sutton Hoo burial mounds",
+        "Sutton Hoo"
       ]
     },
     {
-      "line": "One day, he went outside and saw that people grow old and sick.",
+      "line": "A digger named Basil Brown found rows of old iron rivets.",
       "queries": [
-        "Four sights Buddha painting",
-        "Buddha Four Sights",
-        "Siddhartha chariot painting"
+        "ship rivets",
+        "Sutton Hoo ship rivets",
+        "iron rivets"
       ]
     },
     {
-      "line": "He left the palace to find out why people are sad, and how to help.",
+      "line": "It was the shape of a giant ship, buried in the sand!",
       "queries": [
-        "Great Departure Buddha",
-        "Siddhartha Great Departure relief",
-        "Great Departure painting"
+        "Sutton Hoo ship excavation 1939",
+        "Sutton Hoo ship impression",
+        "Sutton Hoo ship"
       ]
     },
     {
-      "line": "He sat under a tree and thought for a long, long time.",
+      "line": "Inside were treasures for a king.",
       "queries": [
-        "Bodhi Tree Bodh Gaya",
-        "Mahabodhi Temple Bodhi tree",
-        "Bodhi tree"
+        "Sutton Hoo belt buckle",
+        "Sutton Hoo shoulder clasp",
+        "Sutton Hoo purse lid"
       ]
     },
     {
-      "line": "He became known as the Buddha, \"the one who woke up.\"",
+      "line": "There was even a helmet with a face mask!",
       "queries": [
-        "Buddha statue meditation",
-        "seated Buddha statue",
-        "Buddha Gandhara"
+        "Sutton Hoo helmet",
+        "Sutton Hoo helmet replica",
+        "Sutton Hoo helmet British Museum"
       ]
     },
     {
-      "line": "He taught people to be kind and calm.",
+      "line": "Today, you can see the treasures in a museum.",
       "queries": [
-        "Buddhist monks walking",
-        "Buddhist temple",
-        "Mahabodhi Temple"
+        "British Museum",
+        "British Museum Great Court",
+        "Sutton Hoo British Museum"
       ]
     }
   ],
-  "battle-of-marathon-490-bc": [
+  "lascaux-cave-paintings-1940": [
     {
-      "line": "Long ago, a huge army sailed across the sea to attack the Greek city of Athens.",
+      "line": "Four teenagers and a dog found a hole in the woods.",
       "queries": [
-        "Persian ships",
-        "Aegean Sea",
-        "ancient Greek trireme"
+        "Lascaux hill forest",
+        "Montignac Vézère",
+        "Dordogne forest"
       ]
     },
     {
-      "line": "They landed at a beach called Marathon.",
+      "line": "They crawled down into a dark cave, with a little lamp.",
       "queries": [
-        "Marathon bay Greece",
-        "Marathon plain Greece",
-        "Marathon beach Attica"
+        "cave entrance dark",
+        "Lascaux entrance",
+        "cave tunnel"
       ]
     },
     {
-      "line": "The Athenians were outnumbered, but they were brave and clever.",
+      "line": "The walls were covered with paintings of animals!",
       "queries": [
-        "Greek hoplite",
-        "hoplite helmet",
-        "Corinthian helmet"
+        "Lascaux painting",
+        "Lascaux cave paintings",
+        "Lascaux Hall of the Bulls"
       ]
     },
     {
-      "line": "They won, and saved their city!",
+      "line": "People painted them more than 17,000 years ago!",
       "queries": [
-        "Tumulus of Marathon",
-        "Marathon tomb Athenians",
-        "Soros Marathon"
+        "Lascaux horse",
+        "Lascaux painting horse",
+        "Lascaux aurochs"
       ]
     },
     {
-      "line": "A story says a runner raced all the way to Athens to tell the news.",
+      "line": "They used colors made from rocks, and their fingers.",
       "queries": [
-        "Marathon runner statue",
-        "Pheidippides statue",
-        "runner statue Greece"
+        "ochre pigment",
+        "red ochre",
+        "Lascaux deer painting"
       ]
     },
     {
-      "line": "That’s why a long race today is called a marathon!",
+      "line": "To keep the paintings safe, people now visit a copy of the cave.",
       "queries": [
-        "marathon race runners",
-        "marathon runners",
-        "Athens marathon"
+        "Lascaux IV",
+        "Lascaux II",
+        "Lascaux replica"
       ]
     }
   ],
-  "thermopylae-and-salamis-480-bc": [
+  "dead-sea-scrolls-1947": [
     {
-      "line": "Ten years later, an even bigger army came to conquer Greece.",
+      "line": "Near the Dead Sea, there are dry cliffs full of caves.",
       "queries": [
-        "Xerxes army",
-        "Persian Immortals relief",
-        "Persepolis soldiers relief"
+        "Qumran caves",
+        "Qumran cliffs",
+        "Dead Sea"
       ]
     },
     {
-      "line": "A few Greeks blocked a narrow pass between the mountains and the sea.",
+      "line": "A young shepherd threw a stone into a cave, and heard something break.",
       "queries": [
-        "Thermopylae",
-        "Thermopylae pass",
-        "Thermopylae landscape"
+        "Qumran Cave 1",
+        "Qumran cave opening",
+        "shepherd goats desert"
       ]
     },
     {
-      "line": "A king named Leonidas and 300 Spartans fought bravely.",
+      "line": "Inside were old clay jars, with scrolls inside them!",
       "queries": [
-        "Leonidas statue Thermopylae",
-        "Leonidas monument",
-        "Spartan helmet"
+        "Qumran jar",
+        "Dead Sea Scrolls jar",
+        "Qumran scroll jar"
       ]
     },
     {
-      "line": "Then the Greeks fought at sea, in a narrow strait.",
+      "line": "The scrolls were about 2,000 years old.",
       "queries": [
-        "Salamis strait",
-        "Salamis island",
-        "Battle of Salamis painting"
+        "Dead Sea Scrolls",
+        "Great Isaiah Scroll",
+        "Dead Sea Scroll fragment"
       ]
     },
     {
-      "line": "Their fast ships, called triremes, won the battle!",
+      "line": "They had copies of very old books, written very carefully.",
       "queries": [
-        "trireme",
-        "Olympias trireme",
-        "trireme replica"
+        "Dead Sea Scrolls Isaiah",
+        "Isaiah Scroll",
+        "Psalms Scroll"
       ]
     },
     {
-      "line": "Greece was saved, and Athens built the Parthenon.",
+      "line": "Today, they are kept in a museum with a roof shaped like a jar lid.",
       "queries": [
-        "Parthenon",
-        "Parthenon Athens",
-        "Acropolis Athens"
+        "Shrine of the Book",
+        "Shrine of the Book Jerusalem",
+        "Shrine of the Book roof"
       ]
     }
   ],
-  "alexander-the-great-conquests": [
+  "terracotta-army-1974": [
     {
-      "line": "A boy named Alexander tamed a wild horse no one else could ride.",
+      "line": "Farmers in China were digging a well to find water.",
       "queries": [
-        "Alexander Bucephalus statue",
-        "Alexander taming Bucephalus",
-        "Bucephalus painting"
+        "Lintong farm",
+        "Chinese farmland",
+        "Shaanxi countryside"
       ]
     },
     {
-      "line": "He grew up to be king, when he was only twenty.",
+      "line": "Instead, they found pieces of a clay man!",
       "queries": [
-        "Alexander the Great bust",
-        "Alexander mosaic",
-        "Alexander Great coin"
+        "terracotta warrior head",
+        "Terracotta Army head",
+        "terracotta warrior face"
       ]
     },
     {
-      "line": "He led his army across mountains and deserts, all the way to India.",
-      "queries": [
-        "Alexander empire map",
-        "Alexander the Great route map",
-        "Hindu Kush mountains"
-      ]
-    },
-    {
-      "line": "In Egypt, he started a great city named after himself: Alexandria.",
-      "queries": [
-        "Alexandria Egypt",
-        "Pharos lighthouse Alexandria illustration",
-        "Lighthouse of Alexandria"
-      ]
-    },
-    {
-      "line": "His tired soldiers wanted to go home, so he turned back.",
-      "queries": [
-        "Macedonian phalanx",
-        "ancient soldiers relief",
-        "Alexander Sarcophagus"
-      ]
-    },
-    {
-      "line": "He built the biggest empire the world had ever seen.",
-      "queries": [
-        "Alexander empire map",
-        "Macedonian Empire map",
-        "Hellenistic world map"
-      ]
-    }
-  ],
-  "ashoka-kalinga-and-rock-edicts": [
-    {
-      "line": "Long ago, an emperor of India named Ashoka fought a big war.",
-      "queries": [
-        "Maurya Empire map",
-        "Ashoka empire map",
-        "Kalinga Dhauli"
-      ]
-    },
-    {
-      "line": "When he saw how much sadness it caused, he was very sorry.",
-      "queries": [
-        "Dhauli Shanti Stupa",
-        "Dhauli hill",
-        "Daya river Dhauli"
-      ]
-    },
-    {
-      "line": "He decided never to make war again, and to rule with kindness.",
-      "queries": [
-        "Sanchi Stupa",
-        "Great Stupa Sanchi",
-        "Sanchi gateway"
-      ]
-    },
-    {
-      "line": "He carved messages on rocks and pillars, telling people to be kind.",
-      "queries": [
-        "Ashoka pillar",
-        "Edicts of Ashoka rock",
-        "Ashoka pillar Vaishali"
-      ]
-    },
-    {
-      "line": "He built hospitals for people and even for animals.",
-      "queries": [
-        "Ashoka rock edict Girnar",
-        "Brahmi inscription Ashoka",
-        "Ashoka edict Brahmi"
-      ]
-    },
-    {
-      "line": "Today, his lions and wheel are on India’s flag and money.",
-      "queries": [
-        "Lion Capital of Ashoka",
-        "Ashoka Chakra",
-        "flag of India"
-      ]
-    }
-  ],
-  "first-emperor-of-china": [
-    {
-      "line": "Long ago, China was split into kingdoms that fought each other.",
-      "queries": [
-        "Warring States map",
-        "Warring States period map",
-        "ancient Chinese bronze"
-      ]
-    },
-    {
-      "line": "A king named Qin Shi Huang joined them all together.",
-      "queries": [
-        "Qin Shi Huang",
-        "Qin Shi Huang statue",
-        "Qin dynasty map"
-      ]
-    },
-    {
-      "line": "He made everyone use the same writing and the same coins.",
-      "queries": [
-        "Qin banliang coin",
-        "banliang coin",
-        "Chinese seal script"
-      ]
-    },
-    {
-      "line": "He built roads, and long walls to protect his land.",
-      "queries": [
-        "Great Wall of China",
-        "Great Wall",
-        "Qin wall ruins"
-      ]
-    },
-    {
-      "line": "He wanted to live forever, and searched for a magic potion.",
-      "queries": [
-        "Qin Shi Huang mausoleum mound",
-        "Mausoleum of the First Qin Emperor",
-        "Lishan mausoleum"
-      ]
-    },
-    {
-      "line": "He was buried with an army of clay soldiers!",
+      "line": "It was part of a huge army of clay soldiers, buried long ago.",
       "queries": [
         "Terracotta Army",
-        "Terracotta warriors",
-        "Terracotta Army pit"
+        "Terracotta Army pit 1",
+        "Terracotta warriors rows"
+      ]
+    },
+    {
+      "line": "They were made to guard the First Emperor of China.",
+      "queries": [
+        "Terracotta Army general",
+        "terracotta warrior",
+        "terracotta warriors close"
+      ]
+    },
+    {
+      "line": "Every soldier has a different face!",
+      "queries": [
+        "Terracotta Army faces",
+        "terracotta warriors faces",
+        "terracotta warrior kneeling archer"
+      ]
+    },
+    {
+      "line": "There are even clay horses and chariots!",
+      "queries": [
+        "Terracotta Army horses",
+        "terracotta horses",
+        "bronze chariot Qin"
       ]
     }
   ],
-  "hannibal-war-elephants-alps-218-bc": [
+  "finding-the-titanic-robert-ballard-1985": [
     {
-      "line": "Long ago, Carthage and Rome were enemies.",
+      "line": "The Titanic sank long ago, deep in the ocean.",
       "queries": [
-        "Carthage ruins",
-        "Carthage Tunisia",
-        "Punic Carthage ruins"
+        "RMS Titanic",
+        "Titanic 1912",
+        "Titanic leaving Southampton"
       ]
     },
     {
-      "line": "A general named Hannibal had a surprising plan.",
+      "line": "Nobody knew exactly where it was.",
       "queries": [
-        "Hannibal bust",
-        "Hannibal coin",
-        "Hannibal Barca"
+        "North Atlantic Ocean",
+        "Atlantic Ocean waves",
+        "deep ocean blue"
       ]
     },
     {
-      "line": "He led an army, with elephants, toward Italy.",
+      "line": "Scientists towed a camera sled close to the sea floor.",
       "queries": [
-        "Hannibal elephants painting",
-        "war elephant",
-        "Hannibal crossing Rhone elephants"
+        "Argo sled Woods Hole",
+        "deep sea camera sled",
+        "R/V Knorr"
       ]
     },
     {
-      "line": "They crossed the snowy Alps mountains!",
+      "line": "In 1985, a giant round boiler appeared on the screen. They found it!",
       "queries": [
-        "Hannibal crossing the Alps painting",
-        "Alps snow pass",
-        "Hannibal Alps Turner"
+        "Titanic wreck boiler",
+        "Titanic boiler",
+        "Titanic wreck"
       ]
     },
     {
-      "line": "It was very hard, and many animals didn’t make it.",
+      "line": "A little submarine went down to look.",
       "queries": [
-        "Alps mountains",
-        "Col de la Traversette",
-        "mountain pass snow"
+        "DSV Alvin",
+        "Alvin submarine",
+        "Alvin submersible"
       ]
     },
     {
-      "line": "People still talk about Hannibal’s march over the Alps.",
+      "line": "Now the Titanic is slowly turning to rust on the sea floor.",
       "queries": [
-        "African elephant",
-        "elephant",
-        "Alps mountains panorama"
+        "Titanic wreck bow",
+        "Titanic bow wreck",
+        "rusticles Titanic"
       ]
     }
   ],
-  "assassination-of-julius-caesar-44-bc": [
+  "otzi-the-iceman-1991": [
     {
-      "line": "Long ago, Rome had no king. The Senate helped rule.",
+      "line": "Two hikers were walking high in the snowy mountains.",
       "queries": [
-        "Roman Forum",
-        "Curia Julia",
-        "Roman Senate painting"
+        "Ötztal Alps",
+        "Ötztal Alps glacier",
+        "Tisenjoch"
       ]
     },
     {
-      "line": "Julius Caesar was a famous general, and very powerful.",
+      "line": "They saw someone frozen in the melting ice.",
       "queries": [
-        "Julius Caesar bust",
-        "Tusculum portrait Caesar",
-        "Caesar bust Naples"
+        "glacier ice melting",
+        "glacier Alps",
+        "Similaun glacier"
       ]
     },
     {
-      "line": "Some senators were afraid he wanted to be king.",
+      "line": "He was more than 5,000 years old! People called him Ötzi.",
       "queries": [
-        "Roman senators relief",
-        "toga statue Roman",
-        "Roman senator statue"
+        "Ötzi find site",
+        "Ötzi monument Tisenjoch",
+        "Tisenjoch Ötzi pyramid"
       ]
     },
     {
-      "line": "A fortune-teller warned him: beware the Ides of March!",
+      "line": "He had a coat of animal skin, and shoes stuffed with grass.",
       "queries": [
-        "Ides of March coin",
-        "EID MAR denarius",
-        "Roman calendar fasti"
+        "Ötzi clothing reconstruction",
+        "Ötzi shoes replica",
+        "Ötzi coat replica"
       ]
     },
     {
-      "line": "On March 15, the senators turned against him.",
+      "line": "He carried a copper axe, a bow, and arrows.",
       "queries": [
-        "Largo di Torre Argentina",
-        "Theatre of Pompey ruins",
-        "Torre Argentina Rome"
+        "Ötzi copper axe",
+        "Ötzi axe replica",
+        "Ötzi equipment"
       ]
     },
     {
-      "line": "Soon after, Rome got its first emperor.",
+      "line": "Today, scientists study him in a museum, kept as cold as ice.",
       "queries": [
-        "Augustus of Prima Porta",
-        "Augustus statue",
-        "Augustus bust"
+        "South Tyrol Museum of Archaeology",
+        "Ötzi reconstruction museum Bolzano",
+        "Bolzano museum"
+      ]
+    }
+  ],
+  "king-under-the-car-park-richard-iii-2012": [
+    {
+      "line": "Long ago, a king named Richard was killed in a battle.",
+      "queries": [
+        "Richard III portrait",
+        "Richard III painting",
+        "Bosworth battlefield"
+      ]
+    },
+    {
+      "line": "He was buried in a church, but later the church was knocked down.",
+      "queries": [
+        "Greyfriars Leicester",
+        "Leicester old map",
+        "medieval friary ruins"
+      ]
+    },
+    {
+      "line": "Over time, everyone forgot where he was buried.",
+      "queries": [
+        "Leicester",
+        "Leicester city",
+        "Leicester street"
+      ]
+    },
+    {
+      "line": "In 2012, people dug in a parking lot to look for him.",
+      "queries": [
+        "Leicester car park Richard III",
+        "Greyfriars car park",
+        "parking lot"
+      ]
+    },
+    {
+      "line": "They found his bones! Scientists checked his DNA to be sure.",
+      "queries": [
+        "DNA double helix",
+        "DNA model",
+        "DNA"
+      ]
+    },
+    {
+      "line": "Now he is buried in a grand church, with a proper funeral.",
+      "queries": [
+        "Richard III tomb Leicester Cathedral",
+        "Leicester Cathedral",
+        "Richard III tomb"
+      ]
+    }
+  ],
+  "hidden-city-of-angkor-lidar": [
+    {
+      "line": "In Cambodia, there is a giant temple called Angkor Wat.",
+      "queries": [
+        "Angkor Wat",
+        "Angkor Wat sunrise",
+        "Angkor Wat reflection"
+      ]
+    },
+    {
+      "line": "Around it, there was once a huge city.",
+      "queries": [
+        "Angkor Thom",
+        "Bayon temple",
+        "Angkor temples aerial"
+      ]
+    },
+    {
+      "line": "But the jungle grew over it, and hid it.",
+      "queries": [
+        "Ta Prohm",
+        "Ta Prohm tree roots",
+        "Angkor jungle temple"
+      ]
+    },
+    {
+      "line": "Scientists flew over it, shining lasers down through the trees.",
+      "queries": [
+        "lidar helicopter",
+        "airborne lidar",
+        "helicopter over forest"
+      ]
+    },
+    {
+      "line": "The lasers made a map of the ground under the jungle!",
+      "queries": [
+        "lidar map",
+        "lidar terrain",
+        "lidar ground model"
+      ]
+    },
+    {
+      "line": "They found streets, ponds, and canals of a lost city!",
+      "queries": [
+        "Angkor Wat moat",
+        "Angkor baray",
+        "West Baray Angkor"
+      ]
+    }
+  ],
+  "olympic-games-ancient-and-modern": [
+    {
+      "line": "Long ago in Greece, people held races at a place called Olympia.",
+      "queries": [
+        "Olympia stadium",
+        "Ancient Olympia stadium",
+        "Olympia Greece ruins"
+      ]
+    },
+    {
+      "line": "Athletes ran, wrestled, and threw the discus.",
+      "queries": [
+        "Discobolus",
+        "Discobolus Myron",
+        "Greek vase runners"
+      ]
+    },
+    {
+      "line": "Winners got a crown made of olive leaves.",
+      "queries": [
+        "olive wreath",
+        "olive branch",
+        "kotinos olive wreath"
+      ]
+    },
+    {
+      "line": "Much later, the Olympic Games started again, in 1896.",
+      "queries": [
+        "Panathenaic Stadium",
+        "Panathenaic Stadium Athens",
+        "1896 Olympics Athens stadium"
+      ]
+    },
+    {
+      "line": "Now athletes come from all over the world.",
+      "queries": [
+        "Olympic rings",
+        "Olympic flag",
+        "Olympic rings flag"
+      ]
+    },
+    {
+      "line": "The Olympic flame is still lit in Olympia, by the Sun!",
+      "queries": [
+        "Olympic flame lighting Olympia",
+        "Olympic torch",
+        "Olympic flame"
+      ]
+    }
+  ],
+  "michelangelo-and-sistine-ceiling": [
+    {
+      "line": "Michelangelo was a great artist who carved statues out of marble.",
+      "queries": [
+        "Michelangelo David",
+        "David Michelangelo",
+        "Michelangelo Pietà"
+      ]
+    },
+    {
+      "line": "The Pope asked him to paint a giant ceiling.",
+      "queries": [
+        "Sistine Chapel ceiling",
+        "Sistine Chapel",
+        "Sistine Chapel interior"
+      ]
+    },
+    {
+      "line": "He stood on tall wooden scaffolding, looking up, for four years!",
+      "queries": [
+        "scaffolding",
+        "Sistine Chapel ceiling detail",
+        "Sistine ceiling prophets"
+      ]
+    },
+    {
+      "line": "He painted on wet plaster, before it dried.",
+      "queries": [
+        "Sistine Chapel ceiling Jonah",
+        "Delphic Sibyl",
+        "Sistine Chapel sibyl"
+      ]
+    },
+    {
+      "line": "He painted more than 300 people, and stories from the Bible.",
+      "queries": [
+        "Creation of Adam",
+        "The Creation of Adam Michelangelo",
+        "Michelangelo Creation of Adam"
+      ]
+    },
+    {
+      "line": "Today, millions of people come to look up at it.",
+      "queries": [
+        "Sistine Chapel ceiling full",
+        "Sistine Chapel looking up",
+        "Sistine Chapel 2013"
+      ]
+    }
+  ],
+  "shakespeare-globe-and-first-folio-1623": [
+    {
+      "line": "William Shakespeare wrote famous plays, long ago in England.",
+      "queries": [
+        "Shakespeare birthplace Stratford",
+        "Shakespeare Chandos portrait",
+        "Shakespeare's Birthplace"
+      ]
+    },
+    {
+      "line": "They were performed in a round theater called the Globe.",
+      "queries": [
+        "Shakespeare's Globe",
+        "Globe Theatre London",
+        "Globe theatre interior"
+      ]
+    },
+    {
+      "line": "One day, a stage cannon set the roof on fire, and it burned down!",
+      "queries": [
+        "thatched roof",
+        "Globe Theatre thatched roof",
+        "thatch roof"
+      ]
+    },
+    {
+      "line": "Many of his plays had never been printed in a book.",
+      "queries": [
+        "old manuscript quill",
+        "quill pen ink",
+        "old book pages"
+      ]
+    },
+    {
+      "line": "After he died, his friends collected his plays into one big book.",
+      "queries": [
+        "First Folio",
+        "Shakespeare First Folio",
+        "First Folio title page"
+      ]
+    },
+    {
+      "line": "Thanks to them, we can still read and watch his plays today!",
+      "queries": [
+        "Shakespeare's Globe stage",
+        "Globe theatre performance",
+        "Shakespeare's Globe interior"
+      ]
+    }
+  ],
+  "sequoyah-and-cherokee-writing-system": [
+    {
+      "line": "Sequoyah was a Cherokee silversmith. His language had never been written down.",
+      "queries": [
+        "Cherokee silver",
+        "Great Smoky Mountains",
+        "Cherokee Nation"
+      ]
+    },
+    {
+      "line": "He saw others use \"talking leaves,\" marks on paper, to send messages.",
+      "queries": [
+        "old letter handwriting",
+        "old paper writing",
+        "letter quill"
+      ]
+    },
+    {
+      "line": "He made a symbol for each sound in the Cherokee language.",
+      "queries": [
+        "Cherokee syllabary",
+        "Cherokee syllabary chart",
+        "Sequoyah syllabary"
+      ]
+    },
+    {
+      "line": "His daughter read out a secret message. It worked!",
+      "queries": [
+        "Cherokee syllabary 1830s",
+        "Cherokee writing",
+        "Cherokee language book"
+      ]
+    },
+    {
+      "line": "Soon, thousands of Cherokee people could read and write.",
+      "queries": [
+        "Cherokee Phoenix",
+        "Cherokee Phoenix newspaper",
+        "Cherokee Phoenix 1828"
+      ]
+    },
+    {
+      "line": "Giant sequoia trees may be named after him!",
+      "queries": [
+        "giant sequoia",
+        "General Sherman tree",
+        "sequoia trees"
+      ]
+    }
+  ],
+  "beethovens-ninth-symphony-1824": [
+    {
+      "line": "Beethoven was a great composer and pianist.",
+      "queries": [
+        "Beethoven portrait Stieler",
+        "Beethoven painting",
+        "Beethoven Bonn monument"
+      ]
+    },
+    {
+      "line": "But as he grew older, he slowly went deaf.",
+      "queries": [
+        "Beethoven ear trumpet",
+        "ear trumpet",
+        "Beethoven-Haus Bonn"
+      ]
+    },
+    {
+      "line": "He could still hear the music in his head, and wrote it down.",
+      "queries": [
+        "Beethoven manuscript",
+        "Beethoven Ninth Symphony manuscript",
+        "Beethoven autograph score"
+      ]
+    },
+    {
+      "line": "His Ninth Symphony had a choir singing a song called \"Ode to Joy.\"",
+      "queries": [
+        "choir singing",
+        "orchestra and choir concert",
+        "choir orchestra"
+      ]
+    },
+    {
+      "line": "At the end, he couldn’t hear the audience cheering, so a singer turned him around to see.",
+      "queries": [
+        "Theater am Kärntnertor",
+        "concert hall applause",
+        "Vienna concert hall"
+      ]
+    },
+    {
+      "line": "Today, people all over the world sing his \"Ode to Joy.\"",
+      "queries": [
+        "orchestra concert",
+        "symphony orchestra",
+        "Vienna Musikverein"
+      ]
+    }
+  ],
+  "louis-braille-and-raised-dot-writing": [
+    {
+      "line": "When Louis Braille was little, he had an accident and became blind.",
+      "queries": [
+        "Coupvray",
+        "Louis Braille house Coupvray",
+        "Maison natale de Louis Braille"
+      ]
+    },
+    {
+      "line": "At school, books for blind children had big bumpy letters. They were hard to read.",
+      "queries": [
+        "embossed book blind",
+        "raised letter book",
+        "old book embossed"
+      ]
+    },
+    {
+      "line": "A soldier showed him a code of raised dots, for reading in the dark.",
+      "queries": [
+        "night writing Barbier",
+        "Barbier code",
+        "raised dots"
+      ]
+    },
+    {
+      "line": "Louis made it simpler: just six dots for each letter.",
+      "queries": [
+        "braille alphabet",
+        "braille cell",
+        "braille letters"
+      ]
+    },
+    {
+      "line": "Blind people could read by feeling the dots with their fingertips!",
+      "queries": [
+        "braille reading fingers",
+        "braille book",
+        "reading braille"
+      ]
+    },
+    {
+      "line": "Today, braille is everywhere, even on elevator buttons.",
+      "queries": [
+        "braille elevator buttons",
+        "braille sign",
+        "braille elevator"
+      ]
+    }
+  ],
+  "edisons-phonograph-1877": [
+    {
+      "line": "Long ago, sounds disappeared as soon as they were made.",
+      "queries": [
+        "sound waves",
+        "sound wave",
+        "phonautograph"
+      ]
+    },
+    {
+      "line": "Thomas Edison built a machine with a cylinder wrapped in tinfoil.",
+      "queries": [
+        "Edison tinfoil phonograph",
+        "tinfoil phonograph",
+        "Edison phonograph 1877"
+      ]
+    },
+    {
+      "line": "He shouted, \"Mary had a little lamb!\" into it.",
+      "queries": [
+        "lamb",
+        "sheep lamb",
+        "little lamb"
+      ]
+    },
+    {
+      "line": "Then the machine played his voice back!",
+      "queries": [
+        "Edison phonograph",
+        "phonograph cylinder",
+        "Edison cylinder phonograph"
+      ]
+    },
+    {
+      "line": "Later, people listened to music at home on records.",
+      "queries": [
+        "gramophone",
+        "gramophone record",
+        "Berliner gramophone"
+      ]
+    },
+    {
+      "line": "Now we can listen to recorded music everywhere!",
+      "queries": [
+        "vinyl record",
+        "headphones",
+        "record player"
+      ]
+    }
+  ],
+  "theft-of-the-mona-lisa-1911": [
+    {
+      "line": "Long ago, Leonardo da Vinci painted the Mona Lisa.",
+      "queries": [
+        "Mona Lisa",
+        "Mona Lisa Louvre",
+        "Leonardo Mona Lisa"
+      ]
+    },
+    {
+      "line": "It hung in a big museum in Paris, called the Louvre.",
+      "queries": [
+        "Louvre",
+        "Louvre Museum",
+        "Louvre pyramid"
+      ]
+    },
+    {
+      "line": "One morning in 1911, a man dressed as a worker walked out with it under his coat!",
+      "queries": [
+        "Louvre Salon Carré",
+        "Louvre gallery",
+        "Louvre stairs"
+      ]
+    },
+    {
+      "line": "When people noticed, there were only four hooks on the wall.",
+      "queries": [
+        "Mona Lisa empty wall 1911",
+        "Mona Lisa stolen 1911",
+        "Louvre 1911 empty wall"
+      ]
+    },
+    {
+      "line": "Two years later, it was found in Italy.",
+      "queries": [
+        "Florence",
+        "Uffizi Gallery",
+        "Florence Ponte Vecchio"
+      ]
+    },
+    {
+      "line": "Now it’s the most famous painting in the world!",
+      "queries": [
+        "Mona Lisa crowd",
+        "Mona Lisa visitors",
+        "Mona Lisa Louvre crowd"
+      ]
+    }
+  ],
+  "jesse-owens-1936-berlin-olympics": [
+    {
+      "line": "Jesse Owens loved to run, faster than anyone.",
+      "queries": [
+        "running track",
+        "athletics track",
+        "sprinters starting blocks"
+      ]
+    },
+    {
+      "line": "In 1936, he went to the Olympic Games in Germany.",
+      "queries": [
+        "Olympiastadion Berlin",
+        "Berlin Olympic Stadium",
+        "Olympiastadion Berlin 1936"
+      ]
+    },
+    {
+      "line": "The country’s rulers said some people were better than others because of their race. That was wrong.",
+      "queries": [
+        "Berlin Olympic Stadium 1936",
+        "Olympic Stadium Berlin bell tower",
+        "Olympic bell 1936"
+      ]
+    },
+    {
+      "line": "Jesse won four gold medals!",
+      "queries": [
+        "Olympic gold medal",
+        "1936 Olympic gold medal",
+        "gold medal"
+      ]
+    },
+    {
+      "line": "A German jumper, Luz Long, became his friend.",
+      "queries": [
+        "long jump",
+        "long jump pit",
+        "long jumper"
+      ]
+    },
+    {
+      "line": "Today, a street in Berlin is named after Jesse Owens.",
+      "queries": [
+        "Jesse-Owens-Allee",
+        "Jesse Owens Allee Berlin sign",
+        "Berlin street sign"
+      ]
+    }
+  ],
+  "jackie-robinson-breaking-baseball-color-barrier-1947": [
+    {
+      "line": "Long ago, Black players weren’t allowed in Major League Baseball.",
+      "queries": [
+        "baseball",
+        "vintage baseball glove",
+        "baseball diamond"
+      ]
+    },
+    {
+      "line": "They played in their own leagues, and many were amazing players.",
+      "queries": [
+        "Negro leagues",
+        "Negro Leagues Baseball Museum",
+        "Kansas City Monarchs"
+      ]
+    },
+    {
+      "line": "A team owner chose Jackie Robinson to change that.",
+      "queries": [
+        "Ebbets Field",
+        "Ebbets Field Brooklyn",
+        "Brooklyn Dodgers"
+      ]
+    },
+    {
+      "line": "In 1947, he played for the Brooklyn Dodgers.",
+      "queries": [
+        "Jackie Robinson statue",
+        "Jackie Robinson Pee Wee Reese statue",
+        "Jackie Robinson Rotunda"
+      ]
+    },
+    {
+      "line": "Some people were mean, but he stayed strong and played great.",
+      "queries": [
+        "stealing home baseball",
+        "baseball base running",
+        "home plate"
+      ]
+    },
+    {
+      "line": "Now every year, every player wears his number: 42.",
+      "queries": [
+        "number 42 baseball",
+        "Jackie Robinson 42",
+        "42 jersey"
+      ]
+    }
+  ],
+  "four-minute-mile-roger-bannister-1954": [
+    {
+      "line": "A mile is four laps around a running track.",
+      "queries": [
+        "running track",
+        "athletics track aerial",
+        "running track lanes"
+      ]
+    },
+    {
+      "line": "People thought running it in less than four minutes was impossible!",
+      "queries": [
+        "stopwatch",
+        "old stopwatch",
+        "vintage stopwatch"
+      ]
+    },
+    {
+      "line": "Roger Bannister was a doctor-in-training who trained in his lunch break.",
+      "queries": [
+        "Iffley Road track",
+        "Iffley Road Oxford",
+        "Oxford University running track"
+      ]
+    },
+    {
+      "line": "In 1954, two friends ran with him, to help him keep a fast pace.",
+      "queries": [
+        "runners on track",
+        "middle distance runners",
+        "track race runners"
+      ]
+    },
+    {
+      "line": "He crossed the finish line in 3 minutes, 59 seconds!",
+      "queries": [
+        "finish line",
+        "running finish line",
+        "Roger Bannister plaque Iffley Road"
+      ]
+    },
+    {
+      "line": "Once he did it, many more runners did too.",
+      "queries": [
+        "track race",
+        "runners race",
+        "1500 metres race"
       ]
     }
   ]
