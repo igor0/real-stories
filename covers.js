@@ -4,7 +4,7 @@ window.COVERS = {
   chapters: {
     'Medicine': ['smallpox-jenner-to-1977', 3],
     'Stars and Planets': ['halleys-comet-prediction', 6],
-    'Planet Earth': ['chicxulub-impact-iridium-crater', 1],
+    'Planet Earth': ['plate-tectonics-wegener-tharp', 3],
     'Physics and Chemistry': ['magdeburg-hemispheres-1650s', 5],
     'Living Things': ['monarch-butterfly-migration-urquhart', 5],
     'Inventions': ['wright-brothers-first-powered-flights-1903', 5],
