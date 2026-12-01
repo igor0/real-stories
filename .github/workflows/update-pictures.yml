@@ -1,0 +1,55 @@
+name: Update pictures
+
+# Looks up one freely licensed Wikipedia picture per story and saves the result in images.js.
+on:
+  push:
+    branches: [main]
+    paths:
+      - stories.js
+      - tools/resolve_images.py
+      - .github/workflows/update-pictures.yml
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: update-pictures
+  cancel-in-progress: true
+
+jobs:
+  pictures:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Look up pictures
+        run: python3 tools/resolve_images.py
+
+      - name: Save images.js if it changed
+        id: save
+        run: |
+          if git diff --quiet -- images.js; then
+            echo "No picture changes."
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+          else
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add images.js
+            git commit -m "Update pictures"
+            git push
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      # Commits made by this workflow don't start a Pages build on their own, so ask for one.
+      - name: Rebuild the site
+        if: steps.save.outputs.changed == 'true'
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X POST "repos/${{ github.repository }}/pages/builds"

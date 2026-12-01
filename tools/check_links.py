@@ -3,7 +3,7 @@
 Check every Wikipedia link and picture article in stories.js.
 
 Run from the site folder:
-  python3 check_links.py
+  python3 tools/check_links.py
 
 It reports:
   - source links whose Wikipedia article does not exist

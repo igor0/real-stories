@@ -1,42 +1,36 @@
 # Real Stories
 
-A phone-friendly reader of 191 true stories from history, science, and how things work, written to be retold at bedtime. Plain HTML, CSS and JavaScript, with no build step.
+**[Open the book →](https://igor0.github.io/real-stories/)**
 
-## Files
-- `index.html`, `style.css`, `app.js`: the site.
-- `stories.js`: all stories and the category order.
-- `check_links.py`: checks that every Wikipedia link and picture article exists. Run `python3 check_links.py` after editing stories.
-- `fetch_wikimedia_meta.py`: looks up exact details for a hand-picked Wikimedia Commons picture (see "Pictures" below).
+Some children don't want fairy tales at bedtime. They want to know what *really* happened.
 
-## Deploy on GitHub Pages
-1. Put these files in the root of a GitHub repository.
-2. In **Settings → Pages**, set **Source** to **Deploy from a branch**, pick `main` and `/ (root)`, and save.
+This is a book of 191 true stories from history and science, written for exactly that child and the grown-up beside them. A doctor who solved an outbreak by following the water. A dog team racing medicine across frozen Alaska. A ship that sank in front of a cheering crowd and came back up 333 years later. Three astronauts fixing their air supply with tape and a book cover.
 
-## How it works
-- **Told marks** are saved in the browser. On a first visit, stories marked `alreadyTold` count as told. Use **Export progress** and **Import progress** at the bottom of the page to move them between devices.
-- **Links**: each story has its own address (`#story=<id>`), so you can bookmark or share it, and the phone's Back button returns to the list where you left it.
-- **Previous / Next** follow the current category, search and "Untold only" filter.
-- **Connects to** links related stories. Connections are listed both ways in `stories.js`.
+## Why true stories?
 
-## Pictures
-Each story lists `imageArticles`: English Wikipedia article titles. When a story opens, the site shows the lead picture of the first article that has a freely licensed (Wikimedia Commons) one, with the photographer and licence credit. Pictures are cached in the browser for 30 days.
+Young children are natural detectives. Give them a real puzzle, with real people and a real answer, and they will ask for it again and again. Each story is a small, true adventure, and together they become a map of how the world came to be the way it is: why we wash our hands, why the calendar works the way it does, how we know the Earth is round, and how people have been brave, clever, wrong and kind.
 
-- To change a picture, change the article title. To remove it, set `imageArticles` to `[]`.
-- Stories centred on a modern person have no automatic picture, to avoid showing photos of real people.
-- For a specific picture, add it to `images`. Hand-picked pictures are shown first. Get the exact URL, size and credit with `python3 fetch_wikimedia_meta.py "File:Name.jpg"`.
+Many stories connect to others. Columbus picks up from the Greek who measured the Earth with shadows, and the Titanic leads to the deep-sea explorer who found it. So one bedtime question can turn into a week of them.
 
-Wikipedia can change an article's lead picture at any time, so skim the pictures before telling a story.
+## How each story works
 
-## Story fields
-| Field | Meaning |
-| --- | --- |
-| `id` | Stable identifier, used in links and saved progress. Don't rename it. |
-| `title`, `category` | Shown in the list. Categories must match `CATEGORY_ORDER`. |
-| `playlistOrder` | Order in the list. |
-| `alreadyTold` | Optional. Counts as told on a first visit. |
-| `connectsTo` | Ids of related stories. |
-| `sources` | `{label, url}` reference links. |
-| `imageArticles` | Wikipedia titles for the automatic picture. |
-| `images` | Optional hand-picked pictures. |
-| `summary` | Cue-card bullets. |
-| `story` | The story paragraphs. |
+Every story comes in two parts:
+
+1. **Pages for your child.** Five or six short pages, one simple sentence on each, with a picture. Turn the pages together, and as your child learns to read, let them read them to you.
+2. **The story for you.** A fuller version, about five minutes long, to read aloud or retell in your own words. It fills in the people, the clues and the surprises, and gives you answers for the questions that follow.
+
+The stories are grouped into 15 chapters, including medicine, space, inventions, ancient worlds, voyages, disasters and rescues, and why everyday things are the way they are. Within each chapter they run in the order they happened.
+
+## A note on accuracy
+
+The stories were drafted with help from AI and checked against sources, and each one links to where you can read more. History is full of good stories that turn out to be legends, so where a famous detail is uncertain (Archimedes in the bath, the runner from Marathon), the story says so. Some stories touch on war, sickness and loss. They are told gently, but they are true, so you may want to read the grown-up version first.
+
+Pictures come from Wikipedia and Wikimedia Commons, under free licences, with credits shown beside each one.
+
+## Status
+
+The book is being rewritten one chapter at a time into the two-part format. Medicine is done. The other chapters still have only the grown-up version for now.
+
+## For the curious
+
+It's a plain website with no accounts, tracking or ads. The stories live in `stories.js`, and a small GitHub Action fetches the pictures (`tools/resolve_images.py`).
