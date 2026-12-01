@@ -1,0 +1,356 @@
+[
+  {
+    "line": "Long ago, computers were huge machines that only experts used.",
+    "candidates": [
+      {
+        "file": "Hollerith card.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/8/84/Hollerith_card.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 600,
+        "height": 268,
+        "description": "",
+        "license": "Public domain",
+        "query": "mainframe computer room 1970s"
+      },
+      {
+        "file": "IBM System360 Mainframe teletype.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/IBM_System360_Mainframe_teletype.jpg/960px-IBM_System360_Mainframe_teletype.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 2049,
+        "height": 2732,
+        "description": "w:IBM 1050 teleprinter machine interface for use with System/360 model 30 mainframe.",
+        "license": "CC BY 2.0",
+        "query": "IBM mainframe"
+      },
+      {
+        "file": "No original caption. (African-American woman computer operator) - NARA - 558656.tif",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/No_original_caption._%28African-American_woman_computer_operator%29_-_NARA_-_558656.tif/lossy-page1-960px-No_original_caption._%28African-American_woman_computer_operator%29_-_NARA_-_558656.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 3000,
+        "height": 1951,
+        "description": "",
+        "license": "Public domain",
+        "query": "computer operator 1970s"
+      },
+      {
+        "file": "IBM Mainframe Server Mounted on THK Seismic Isolation Table TSD.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/5/52/IBM_Mainframe_Server_Mounted_on_THK_Seismic_Isolation_Table_TSD.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 445,
+        "height": 567,
+        "description": "Mainframe Server mit seismischen Isolationstisch TSD",
+        "license": "CC BY-SA 4.0",
+        "query": "IBM mainframe"
+      },
+      {
+        "file": "ON-Line System (NLS), SRI (1960-1970s) - three-button mouse and chord keyboard - Computer History Museum.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/ON-Line_System_%28NLS%29%2C_SRI_%281960-1970s%29_-_three-button_mouse_and_chord_keyboard_-_Computer_History_Museum.jpg/960px-ON-Line_System_%28NLS%29%2C_SRI_%281960-1970s%29_-_three-button_mouse_and_chord_keyboard_-_Computer_History_Museum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 5184,
+        "height": 3456,
+        "description": "Three-button mouse and chord keyboard apparently from later versions of the from the NLS (oNLine System) previously made famous in Doug Engelbart's \"Mother of a",
+        "license": "CC BY 2.0",
+        "query": "computer operator 1970s"
+      },
+      {
+        "file": "IBM System360 Mainframe.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/IBM_System360_Mainframe.jpg/960px-IBM_System360_Mainframe.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 2816,
+        "height": 2112,
+        "description": "w:IBM System/360 at the Computer History Museum.",
+        "license": "CC BY 2.0",
+        "query": "IBM mainframe"
+      }
+    ]
+  },
+  {
+    "line": "Then the main part of a computer was squeezed onto one tiny chip.",
+    "candidates": [
+      {
+        "file": "Intel 4004 open.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/3/30/Intel_4004_open.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 827,
+        "height": 333,
+        "description": "Intel 4004 processor (open), manufactured by the Intel Corporation, United States, 1971.",
+        "license": "CC BY 4.0",
+        "query": "Intel 4004"
+      },
+      {
+        "file": "Intel SB80486DX2-50.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Intel_SB80486DX2-50.jpg/960px-Intel_SB80486DX2-50.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 5260,
+        "height": 4636,
+        "description": "Intel - SB80486DX2-50, a fourth-generation x86 microprocessor introduced by Intel in 1992. This chip, which is based on the 80486 microarchitecture, had a clock",
+        "license": "CC BY-SA 4.0",
+        "query": "microprocessor chip"
+      },
+      {
+        "file": "Intel 8080 1.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Intel_8080_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 640,
+        "height": 453,
+        "description": "Intel 8080 microprocessor in white ceramic 40-pin dual in-line package with gold heat-spreader top. This appears to be a very early 8080 example (possibly datin",
+        "license": "CC BY-SA 4.0",
+        "query": "Intel 8080"
+      },
+      {
+        "file": "Intel 4004 on Busicom calculator circuit board.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Intel_4004_on_Busicom_calculator_circuit_board.jpg/960px-Intel_4004_on_Busicom_calculator_circuit_board.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1636,
+        "height": 1420,
+        "description": "Intel 4004 cpu and associated chips on the circuit board from a Busicom calculator. This also shows the 4001, 256-byte 4-bit ROM; the 4002, DRAM with four 20-ni",
+        "license": "CC BY-SA 4.0",
+        "query": "Intel 4004"
+      },
+      {
+        "file": "C65cpu.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/C65cpu.jpg/960px-C65cpu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 3072,
+        "height": 2304,
+        "description": "MOS Technology 4510.",
+        "license": "CC BY-SA 3.0",
+        "query": "microprocessor chip"
+      },
+      {
+        "file": "Intel 8080 Advertisement May 1974.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Intel_8080_Advertisement_May_1974.jpg/960px-Intel_8080_Advertisement_May_1974.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 4950,
+        "height": 3300,
+        "description": "The Intel 8080 8-bit microprocessor was announced in April 1974. This introductory advertisement is from the May 2, 1974 issue of Electronics magazine (publishe",
+        "license": "Public domain",
+        "query": "Intel 8080"
+      }
+    ]
+  },
+  {
+    "line": "People built little computers at home, with switches and blinking lights.",
+    "candidates": [
+      {
+        "file": "Altair 8800 and Model 33 ASR Teletype.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Altair_8800_and_Model_33_ASR_Teletype.jpg/960px-Altair_8800_and_Model_33_ASR_Teletype.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 4032,
+        "height": 3024,
+        "description": "An original kit-built 1975 Altair 8800 computer with the popular Model 33 ASR (Automatic Send and Receive) Teletype as terminal. This particular unit is Altair ",
+        "license": "CC BY-SA 4.0",
+        "query": "Altair 8800"
+      },
+      {
+        "file": "Altair 8800 computer in Intel Museum.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Altair_8800_computer_in_Intel_Museum.jpg/960px-Altair_8800_computer_in_Intel_Museum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 4032,
+        "height": 3024,
+        "description": "Altair 8800 computer in Intel Museum",
+        "license": "CC BY-SA 4.0",
+        "query": "Altair 8800 computer"
+      },
+      {
+        "file": "2019-08-04 Altair 8800 computer.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/2019-08-04_Altair_8800_computer.jpg/960px-2019-08-04_Altair_8800_computer.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 4182,
+        "height": 2025,
+        "description": "Altair 8800 computer",
+        "license": "CC BY-SA 4.0",
+        "query": "Altair 8800"
+      },
+      {
+        "file": "Altair 8800 computer at CHM.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Altair_8800_computer_at_CHM.jpg/960px-Altair_8800_computer_at_CHM.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1342,
+        "height": 1154,
+        "description": "Altair 8800 computer, 1975, on display at the Computer History Museum, established in 1996 in Mountain View, California, USA, and dedicated to preserving and pr",
+        "license": "CC0",
+        "query": "Altair 8800 computer"
+      },
+      {
+        "file": "2019-08-04 Altair 8800 Computer.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/2019-08-04_Altair_8800_Computer.jpg/960px-2019-08-04_Altair_8800_Computer.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 4182,
+        "height": 2025,
+        "description": "Altair 8800 Computer",
+        "license": "CC BY-SA 4.0",
+        "query": "Altair 8800"
+      },
+      {
+        "file": "CPU Altair 8800.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/CPU_Altair_8800.jpg/960px-CPU_Altair_8800.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1120,
+        "height": 486,
+        "description": "",
+        "license": "CC BY-SA 3.0",
+        "query": "Altair 8800"
+      }
+    ]
+  },
+  {
+    "line": "Soon, families could buy a computer with a keyboard and a screen.",
+    "candidates": [
+      {
+        "file": "Apple II at Musée Bolo.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Apple_II_at_Mus%C3%A9e_Bolo.jpg/960px-Apple_II_at_Mus%C3%A9e_Bolo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 5616,
+        "height": 5616,
+        "description": "Apple II computer. On display at the Musée Bolo, EPFL, Lausanne.",
+        "license": "CC BY-SA 2.0 fr",
+        "query": "Apple II"
+      },
+      {
+        "file": "Commodore-64-Computer-FL.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Commodore-64-Computer-FL.jpg/960px-Commodore-64-Computer-FL.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 4600,
+        "height": 2600,
+        "description": "A Commodore 64, an 8-bit home computer introduced in 1982 by Commodore International. Its low retail price and easy availability led to the system becoming the ",
+        "license": "Public domain",
+        "query": "Commodore 64"
+      },
+      {
+        "file": "Tandy TRS-80 Model I.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Tandy_TRS-80_Model_I.jpg/960px-Tandy_TRS-80_Model_I.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 4032,
+        "height": 3024,
+        "description": "Tandy TRS-80 Model 1",
+        "license": "CC0",
+        "query": "TRS-80"
+      },
+      {
+        "file": "Apple II IMG 4218-black.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Apple_II_IMG_4218-black.jpg/960px-Apple_II_IMG_4218-black.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 5000,
+        "height": 5000,
+        "description": "Apple II computer. On display at the Musée Bolo, EPFL, Lausanne.",
+        "license": "CC BY-SA 2.0 fr",
+        "query": "Apple II"
+      },
+      {
+        "file": "Commodore-64-Computer-BL.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Commodore-64-Computer-BL.jpg/960px-Commodore-64-Computer-BL.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 4600,
+        "height": 2600,
+        "description": "A Commodore 64, an 8-bit home computer introduced in 1982 by Commodore International. Its low retail price and easy availability led to the system becoming the ",
+        "license": "Public domain",
+        "query": "Commodore 64"
+      },
+      {
+        "file": "Radio Shack Tandy TRS-80 Model I.JPG",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Radio_Shack_Tandy_TRS-80_Model_I.JPG/960px-Radio_Shack_Tandy_TRS-80_Model_I.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 3618,
+        "height": 2141,
+        "description": "Radio Shack Tandy TRS-80 Model I",
+        "license": "CC BY-SA 4.0",
+        "query": "TRS-80"
+      }
+    ]
+  },
+  {
+    "line": "A mouse let people point and click!",
+    "candidates": [
+      {
+        "file": "The First Mouse, 1964 - prototype, invented by Douglas Engelbart and built by Bill English at the Stanford Research Institute (SRI) - National Museum of American History (2015-10-13 by Kazuhisa OTSUBO).jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/The_First_Mouse%2C_1964_-_prototype%2C_invented_by_Douglas_Engelbart_and_built_by_Bill_English_at_the_Stanford_Research_Institute_%28SRI%29_-_National_Museum_of_American_History_%282015-10-13_by_Kazuhisa_OTSUBO%29.jpg/960px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1080,
+        "height": 722,
+        "description": "The First Mouse, 1964 国立アメリカ歴史博物館 ワシントンDC",
+        "license": "CC BY 2.0",
+        "query": "first computer mouse Engelbart"
+      },
+      {
+        "file": "Amiga500 system.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Amiga500_system.jpg/960px-Amiga500_system.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 2531,
+        "height": 1965,
+        "description": "Commodore Amiga 500, 16-bit computer (1987)Post Processing: BG, B/C, spot, composite picture.The Amiga 500 personal computer system, pictured with a monitor, a ",
+        "license": "CC BY-SA 2.5",
+        "query": "computer mouse"
+      },
+      {
+        "file": "Steve Jobs and Macintosh computer, January 1984, by Bernard Gotfryd - edited.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Steve_Jobs_and_Macintosh_computer%2C_January_1984%2C_by_Bernard_Gotfryd_-_edited.jpg/960px-Steve_Jobs_and_Macintosh_computer%2C_January_1984%2C_by_Bernard_Gotfryd_-_edited.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 3340,
+        "height": 4918,
+        "description": "Steve Jobs and Macintosh computer, January 1984, by Bernard Gotfryd.The image on the computer screen is 髪梳ける女 (A Woman Combing Her Hair) [media], by Hashiguchi ",
+        "license": "Public domain",
+        "query": "Macintosh 128K"
+      },
+      {
+        "file": "SRI Douglas Engelbart 2008.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/f/f0/SRI_Douglas_Engelbart_2008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 600,
+        "height": 774,
+        "description": "SRI’s Douglas Engelbart with the first computer mouse prototype",
+        "license": "CC BY-SA 3.0",
+        "query": "first computer mouse Engelbart"
+      },
+      {
+        "file": "Silicon chip from a computer laser mouse under a microscope 50х.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Silicon_chip_from_a_computer_laser_mouse_under_a_microscope_50%D1%85.jpg/960px-Silicon_chip_from_a_computer_laser_mouse_under_a_microscope_50%D1%85.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 5384,
+        "height": 3580,
+        "description": "Silicon chip from a computer laser mouse under a microscope. Differential-interference contrast of reflected light. 50x magnification",
+        "license": "CC BY-SA 4.0",
+        "query": "computer mouse"
+      },
+      {
+        "file": "Macintosh 128k transparency.png",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Macintosh_128k_transparency.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 533,
+        "height": 625,
+        "description": "A Macintosh 128K (that has apparently been upgraded to 512K, see window) running Finder 4.1 American transparent background. Note the add-on \"Programmer's Switc",
+        "license": "CC BY-SA 3.0",
+        "query": "Macintosh 128K"
+      }
+    ]
+  },
+  {
+    "line": "Today, almost every home has a computer.",
+    "candidates": [
+      {
+        "file": "IBM Thinkpad R51.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/IBM_Thinkpad_R51.jpg/960px-IBM_Thinkpad_R51.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1291,
+        "height": 1200,
+        "description": "IBM Thinkpad R51. The logos shown in this picture are copyright.",
+        "license": "CC BY-SA 4.0",
+        "query": "laptop computer"
+      },
+      {
+        "file": "Smartphone display screen.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Smartphone_display_screen.jpg/960px-Smartphone_display_screen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 3798,
+        "height": 2407,
+        "description": "Smartphone display screen with time and icons",
+        "license": "CC0",
+        "query": "smartphone"
+      },
+      {
+        "file": "HomeComputerMuseum, August 2023 43.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/HomeComputerMuseum%2C_August_2023_43.jpg/960px-HomeComputerMuseum%2C_August_2023_43.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 3744,
+        "height": 2636,
+        "description": "Sargon II chess running on a Commodore PET 2001. HomeComputerMuseum, August 2023",
+        "license": "CC0",
+        "query": "home computer desk"
+      },
+      {
+        "file": "Laptop der Marke exone go 20240203 HOF06886 RAW-Export 000276.png",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Laptop_der_Marke_exone_go_20240203_HOF06886_RAW-Export_000276.png/960px-Laptop_der_Marke_exone_go_20240203_HOF06886_RAW-Export_000276.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 4761,
+        "height": 4633,
+        "description": "Oblique view of a work laptop of the laptop brand \"exone go\" from \"EXTRA Computer GmbH\". It is a mid-range laptop with hardware from around 2022.",
+        "license": "CC BY 4.0",
+        "query": "laptop computer"
+      },
+      {
+        "file": "Smartphone ownership in 2013.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Smartphone_ownership_in_2013.jpg/960px-Smartphone_ownership_in_2013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1414,
+        "height": 1590,
+        "description": "Countries where more than 50 percent of population owned a smartphone",
+        "license": "CC BY 4.0",
+        "query": "smartphone"
+      },
+      {
+        "file": "Russian stand up computer table.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Russian_stand_up_computer_table.jpg/960px-Russian_stand_up_computer_table.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 3264,
+        "height": 2448,
+        "description": "Russian lifehack stand up computer table",
+        "license": "CC BY-SA 4.0",
+        "query": "home computer desk"
+      }
+    ]
+  }
+]

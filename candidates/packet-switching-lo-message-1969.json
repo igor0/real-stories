@@ -1,0 +1,347 @@
+[
+  {
+    "line": "Long ago, computers couldn’t talk to each other.",
+    "candidates": [
+      {
+        "file": "NASAComputerRoom7090.NARA.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/b/b9/NASAComputerRoom7090.NARA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 600,
+        "height": 484,
+        "description": "NASA mission control computer room with dual IBM 7090's, apparently taken around the time of the Mercury Atlas 6 (MA-6) mission in 1962. From US National Archiv",
+        "license": "Public domain",
+        "query": "1960s computer room"
+      },
+      {
+        "file": "ICT-Model-1301.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/2/2b/ICT-Model-1301.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 900,
+        "height": 506,
+        "description": "Example of an ICT 1301 installation. Located in the Toitū Otago Settlers Museum, Dunedin, New Zealand.",
+        "license": "CC BY-SA 3.0",
+        "query": "mainframe computer 1960s"
+      },
+      {
+        "file": "IBM System 360 model 30 profile.agr.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/IBM_System_360_model_30_profile.agr.jpg/960px-IBM_System_360_model_30_profile.agr.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 4032,
+        "height": 3024,
+        "description": "IBM System 360/30 at the Computer History Museum.",
+        "license": "CC BY-SA 3.0",
+        "query": "IBM System 360"
+      },
+      {
+        "file": "Kranz on Console - GPN-2000-001406.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Kranz_on_Console_-_GPN-2000-001406.jpg/960px-Kranz_on_Console_-_GPN-2000-001406.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 3000,
+        "height": 2000,
+        "description": "View of the Flight Directors console in the Mission Control Center (MCC), Houston, Texas, during the Gemini 5 flight. Seated at the console are Eugene F. Kranz ",
+        "license": "Public domain",
+        "query": "1960s computer room"
+      },
+      {
+        "file": "ICT 1301 Gothenburg 1962.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/ICT_1301_Gothenburg_1962.jpg/960px-ICT_1301_Gothenburg_1962.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 2048,
+        "height": 1108,
+        "description": "Female computer operator at an ICT 1301 installed at Skandinaviska banken in Gothenburg, 1962.",
+        "license": "Public domain",
+        "query": "mainframe computer 1960s"
+      },
+      {
+        "file": "IBM System 360 Model 40 with open gates.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/IBM_System_360_Model_40_with_open_gates.jpg/960px-IBM_System_360_Model_40_with_open_gates.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 2816,
+        "height": 2112,
+        "description": "IBM System/360 Model 40 with circuit gates open",
+        "license": "CC BY-SA 2.0",
+        "query": "IBM System 360"
+      }
+    ]
+  },
+  {
+    "line": "Engineers had an idea: cut messages into little pieces, called packets.",
+    "candidates": [
+      {
+        "file": "Packet Switching.gif",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Packet_Switching.gif/960px-Packet_Switching.gif?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1111,
+        "height": 625,
+        "description": "A simplified animation demonstrating data packet switching.",
+        "license": "CC BY-SA 3.0",
+        "query": "packet switching diagram"
+      },
+      {
+        "file": "Tokyoship Mail icon.png",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Tokyoship_Mail_icon.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 200,
+        "height": 200,
+        "description": "png version to accomodate site which does not render svg files directly",
+        "license": "CC BY-SA 3.0",
+        "query": "envelopes letters mail"
+      },
+      {
+        "file": "Social Network Analysis Visualization.png",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Social_Network_Analysis_Visualization.png/960px-Social_Network_Analysis_Visualization.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1184,
+        "height": 882,
+        "description": "Graph representing the metadata of thousands of archive documents, documenting the social network of hundreds of League of Nations personals. Grandjean, Martin ",
+        "license": "CC BY-SA 3.0",
+        "query": "network diagram"
+      },
+      {
+        "file": "PK Switched Vs Circuit Switched.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/f/fe/PK_Switched_Vs_Circuit_Switched.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 692,
+        "height": 840,
+        "description": "Packet Switched Vs Circuit Switched networks",
+        "license": "CC BY-SA 3.0",
+        "query": "packet switching diagram"
+      },
+      {
+        "file": "PO Notice discontinue green envelopes for reg letters 1856.jpeg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/PO_Notice_discontinue_green_envelopes_for_reg_letters_1856.jpeg/960px-PO_Notice_discontinue_green_envelopes_for_reg_letters_1856.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1555,
+        "height": 2500,
+        "description": "Post Office Notice re discontinuance of using green envelopes for registered letters from 1st November 1856",
+        "license": "Public domain",
+        "query": "envelopes letters mail"
+      },
+      {
+        "file": "DMZ network diagram 2.png",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/d/d6/DMZ_network_diagram_2.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 669,
+        "height": 414,
+        "description": "DMZ network diagram",
+        "license": "Public domain",
+        "query": "network diagram"
+      }
+    ]
+  },
+  {
+    "line": "Each piece can travel along a different path.",
+    "candidates": [
+      {
+        "file": "A sketch of the ARPANET in December 1969.png",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/A_sketch_of_the_ARPANET_in_December_1969.png/960px-A_sketch_of_the_ARPANET_in_December_1969.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 2057,
+        "height": 3003,
+        "description": "A sketch of the ARPANET in December 1969. The nodes at UCLA and the Stanford Research Institute (SRI) are among those depicted.",
+        "license": "Public domain",
+        "query": "ARPANET map 1969"
+      },
+      {
+        "file": "Arpanet logical map, march 1977.png",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Arpanet_logical_map%2C_march_1977.png/960px-Arpanet_logical_map%2C_march_1977.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1000,
+        "height": 716,
+        "description": "ARPANET logical map circa 1977",
+        "license": "Public domain",
+        "query": "ARPANET logical map"
+      },
+      {
+        "file": "Goa Bus Network Map 2025.png",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Goa_Bus_Network_Map_2025.png/960px-Goa_Bus_Network_Map_2025.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 2480,
+        "height": 3507,
+        "description": "Map showing the bus route network of Goa using public data. Bus route lines are scaled by trip count.",
+        "license": "CC BY-SA 4.0",
+        "query": "network map"
+      },
+      {
+        "file": "Map of the 4 node arpanet, of 1969, drawn on a napkin.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/7/76/Map_of_the_4_node_arpanet%2C_of_1969%2C_drawn_on_a_napkin.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 653,
+        "height": 474,
+        "description": "Map of the 4 node arpanet, of 1969, drawn on a napkin",
+        "license": "Public domain",
+        "query": "ARPANET map 1969"
+      },
+      {
+        "file": "Arpanet logical map, march 1977 PDP-10.png",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Arpanet_logical_map%2C_march_1977_PDP-10.png/960px-Arpanet_logical_map%2C_march_1977_PDP-10.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1000,
+        "height": 716,
+        "description": "ARPANET logical map circa 1977, with PDP-10 systems highlighted.",
+        "license": "CC0",
+        "query": "ARPANET logical map"
+      },
+      {
+        "file": "Transit Network Map of Tangerang.png",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Transit_Network_Map_of_Tangerang.png/960px-Transit_Network_Map_of_Tangerang.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 10524,
+        "height": 7441,
+        "description": "Peta jaringan transportasi pusat kota Tangerang, memuat informasi mengenai Trans Tangerang, Si Benteng, serta layanan kereta api. Dibuat oleh saya untuk PT Tang",
+        "license": "CC BY 4.0",
+        "query": "network map"
+      }
+    ]
+  },
+  {
+    "line": "In 1969, one computer tried to send the word LOGIN to another.",
+    "candidates": [
+      {
+        "file": "Interface Message Processor (\"IMP\") (2586235502).jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Interface_Message_Processor_%28%22IMP%22%29_%282586235502%29.jpg/960px-Interface_Message_Processor_%28%22IMP%22%29_%282586235502%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1937,
+        "height": 2583,
+        "description": "The first Internet Protocol router and backbone of ARPAnet, created by Bolt, Beranek &amp; Newman in 1977. More info: &lt;a href=\"http://www.bbn.com/about/timel",
+        "license": "CC BY 2.0",
+        "query": "Interface Message Processor"
+      },
+      {
+        "file": "BBN IMP connected computers to Arpanet (7995221220).jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/BBN_IMP_connected_computers_to_Arpanet_%287995221220%29.jpg/960px-BBN_IMP_connected_computers_to_Arpanet_%287995221220%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 4000,
+        "height": 3000,
+        "description": "BBN IMP connected computers to Arpanet",
+        "license": "CC BY 2.0",
+        "query": "IMP ARPANET"
+      },
+      {
+        "file": "Magnetic tapes of the SDS Sigma 7 mainframe computer - UCLA Boelter 3420 laboratory - 2011.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Magnetic_tapes_of_the_SDS_Sigma_7_mainframe_computer_-_UCLA_Boelter_3420_laboratory_-_2011.jpg/960px-Magnetic_tapes_of_the_SDS_Sigma_7_mainframe_computer_-_UCLA_Boelter_3420_laboratory_-_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 3872,
+        "height": 2592,
+        "description": "These are tapes for the SDS Sigma 7 computer used by the UCLA Boelter 3420 lab, the birthplace of the Internet. The Sigma-7 used the Interface Message Processor",
+        "license": "CC BY-SA 2.0",
+        "query": "Kleinrock IMP UCLA"
+      },
+      {
+        "file": "Interface Message Processor Front Panel.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Interface_Message_Processor_Front_Panel.jpg/960px-Interface_Message_Processor_Front_Panel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 3872,
+        "height": 2592,
+        "description": "This is a photo of the front panel of the very first Interface Message Processor (IMP). This one was used at the UCLA Boelter 3420 lab to transmit the first mes",
+        "license": "CC BY-SA 3.0",
+        "query": "Interface Message Processor"
+      },
+      {
+        "file": "First-arpanet-imp-log.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/e/e4/First-arpanet-imp-log.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 504,
+        "height": 281,
+        "description": "First ARPANET IMP log. The initials \"CSK\" in the log stand for Charles S. Kline. Charley was the first person to ever login to a remote host via the ARPANET. Hi",
+        "license": "Public domain",
+        "query": "IMP ARPANET"
+      },
+      {
+        "file": "The IMP Log The Very First Message Sent on the Internet (6293913865).jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/The_IMP_Log_The_Very_First_Message_Sent_on_the_Internet_%286293913865%29.jpg/960px-The_IMP_Log_The_Very_First_Message_Sent_on_the_Internet_%286293913865%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 3872,
+        "height": 2592,
+        "description": "Today, 29 October 2011, is the 42nd birthday of the Internet. This page from the IMP (Interface Message Processor) log from 29 October 1969 records the date and",
+        "license": "CC BY-SA 2.0",
+        "query": "Kleinrock IMP UCLA"
+      }
+    ]
+  },
+  {
+    "line": "It sent \"L\" and \"O\", and then the computer crashed!",
+    "candidates": [
+      {
+        "file": "The IMP Log The Very First Message Sent on the Internet (6293913865).jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/The_IMP_Log_The_Very_First_Message_Sent_on_the_Internet_%286293913865%29.jpg/960px-The_IMP_Log_The_Very_First_Message_Sent_on_the_Internet_%286293913865%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 3872,
+        "height": 2592,
+        "description": "Today, 29 October 2011, is the 42nd birthday of the Internet. This page from the IMP (Interface Message Processor) log from 29 October 1969 records the date and",
+        "license": "CC BY-SA 2.0",
+        "query": "Boelter Hall UCLA 3420"
+      },
+      {
+        "file": "First-arpanet-imp-log.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/e/e4/First-arpanet-imp-log.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 504,
+        "height": 281,
+        "description": "First ARPANET IMP log. The initials \"CSK\" in the log stand for Charles S. Kline. Charley was the first person to ever login to a remote host via the ARPANET. Hi",
+        "license": "Public domain",
+        "query": "ARPANET first message logbook"
+      },
+      {
+        "file": "Boelter Hall, UCLA.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Boelter_Hall%2C_UCLA.jpg/960px-Boelter_Hall%2C_UCLA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 2580,
+        "height": 1932,
+        "description": "Boelter Hall, UCLA",
+        "license": "CC BY 2.0",
+        "query": "UCLA Boelter Hall"
+      },
+      {
+        "file": "Solar eclipse viewing @ ucla court of sciences (39462093861).jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Solar_eclipse_viewing_%40_ucla_court_of_sciences_%2839462093861%29.jpg/960px-Solar_eclipse_viewing_%40_ucla_court_of_sciences_%2839462093861%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 2048,
+        "height": 1152,
+        "description": "had to fight my way through this crowd to get to class yay",
+        "license": "CC BY-SA 2.0",
+        "query": "UCLA Boelter Hall"
+      },
+      {
+        "file": "Wazzan Tree Dedication and Plaque.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Wazzan_Tree_Dedication_and_Plaque.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 579,
+        "height": 471,
+        "description": "Wazzan Tree Dedication and Plaque Mounted On Stone Outside Boelter Hall, UCLA",
+        "license": "CC BY-SA 4.0",
+        "query": "UCLA Boelter Hall"
+      }
+    ]
+  },
+  {
+    "line": "That was the start of the internet!",
+    "candidates": [
+      {
+        "file": "Internet map 1024 - transparent, inverted.png",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Internet_map_1024_-_transparent%2C_inverted.png/960px-Internet_map_1024_-_transparent%2C_inverted.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1280,
+        "height": 1280,
+        "description": "Partial map of the Internet based on the January 15, 2005 data found on opte.org. Each line is drawn between two nodes, representing two IP addresses. The lengt",
+        "license": "CC BY 2.5",
+        "query": "internet map"
+      },
+      {
+        "file": "Internet map 1024.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Internet_map_1024.jpg/960px-Internet_map_1024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1280,
+        "height": 1280,
+        "description": "Partial map of the Internet based on the January 15, 2005 data found on opte.org. Each line is drawn between two nodes, representing two IP addresses. The lengt",
+        "license": "CC BY 2.5",
+        "query": "Internet map 1024"
+      },
+      {
+        "file": "Internet connection rate 2000.png",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Internet_connection_rate_2000.png/960px-Internet_connection_rate_2000.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1427,
+        "height": 628,
+        "description": "Map shows the extension of internet connections based on data from the World Bank's World Development Report 2000 and the Internet Software Consortium ISC",
+        "license": "CC BY-SA 2.5",
+        "query": "world internet connections"
+      },
+      {
+        "file": "Internet map in February 82.png",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/6/60/Internet_map_in_February_82.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 832,
+        "height": 1093,
+        "description": "Contemporary map of the entire Internet in semi-production phase (many hosts attached to the ARPANET were still using NCP at this point) in February 1982. The o",
+        "license": "Public domain",
+        "query": "internet map"
+      },
+      {
+        "file": "M-38 1024, MTV-82 1215 and other MTV-82 trams in Bauman depot.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/M-38_1024%2C_MTV-82_1215_and_other_MTV-82_trams_in_Bauman_depot.jpg/960px-M-38_1024%2C_MTV-82_1215_and_other_MTV-82_trams_in_Bauman_depot.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1600,
+        "height": 1067,
+        "description": "Trams M-38 1024, MTV-82A 1085 and other MTV82 inside Bauman tram depot, Moscow",
+        "license": "CC BY 4.0",
+        "query": "Internet map 1024"
+      },
+      {
+        "file": "Internet VS Scientology 2008.png",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Internet_VS_Scientology_2008.png/960px-Internet_VS_Scientology_2008.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1427,
+        "height": 628,
+        "description": "'The internet VS. Scientology' used to describe the war which begun between the internet and the Church on January 19. 2008. Map details internet coverage in co",
+        "license": "CC BY-SA 2.5",
+        "query": "world internet connections"
+      }
+    ]
+  }
+]

@@ -1,0 +1,356 @@
+[
+  {
+    "line": "In a war long ago, armies sent secret messages by radio.",
+    "candidates": [
+      {
+        "file": "Radio maintenance building during World War II (3857232440).jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Radio_maintenance_building_during_World_War_II_%283857232440%29.jpg/960px-Radio_maintenance_building_during_World_War_II_%283857232440%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 5316,
+        "height": 4101,
+        "description": "From a mostly uncaptioned World War II album. Possibly from West or North Africa, c. 1943",
+        "license": "CC BY-SA 2.0",
+        "query": "military radio World War II"
+      },
+      {
+        "file": "A Sergeant Wireless Operator (1940).jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/1/18/A_Sergeant_Wireless_Operator_%281940%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 907,
+        "height": 1300,
+        "description": "A wireless operator inside an aircraft is shown writing in a ledger.",
+        "license": "Public domain",
+        "query": "radio operator 1940"
+      },
+      {
+        "file": "Beat frequency oscillator board.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Beat_frequency_oscillator_board.jpg/960px-Beat_frequency_oscillator_board.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1288,
+        "height": 1024,
+        "description": "Simple BFO unit for SSB reception. Schematic, PCB design and more details are available at http://elect.wikispaces.com/BFO+for+SSB+Reception .",
+        "license": "CC BY-SA 2.0",
+        "query": "Morse code radio"
+      },
+      {
+        "file": "Museum of World War II Boston Natick Massachusetts 2015. Feldfu.c German VHF backpack radio with acc. Feldfunksprecher infantry radio. Feind hört mit.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Museum_of_World_War_II_Boston_Natick_Massachusetts_2015._Feldfu.c_German_VHF_backpack_radio_with_acc._Feldfunksprecher_infantry_radio._Feind_h%C3%B6rt_mit.jpg/960px-Museum_of_World_War_II_Boston_Natick_Massachusetts_2015._Feldfu.c_German_VHF_backpack_radio_with_acc._Feldfunksprecher_infantry_radio._Feind_h%C3%B6rt_mit.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 2232,
+        "height": 3968,
+        "description": "Wireless Communications of the German Army in World War II: Feldfu.c German VHF backpack radio with acc., Wehrmacht Feldfunksprecher C infantry radio (transport",
+        "license": "CC BY 2.0",
+        "query": "military radio World War II"
+      },
+      {
+        "file": "Museum of Radio, Pereslavl-Zalessky - Philips 990X radio, 1940 (18619562018).jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Museum_of_Radio%2C_Pereslavl-Zalessky_-_Philips_990X_radio%2C_1940_%2818619562018%29.jpg/960px-Museum_of_Radio%2C_Pereslavl-Zalessky_-_Philips_990X_radio%2C_1940_%2818619562018%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 5472,
+        "height": 3080,
+        "description": "Музей радио в Переславле-Залесском. Приёмник Philips 990X выпускался в 1940-1941, но насколько современно выглядит его чёрный \"центр управления\". Нет ли в нём д",
+        "license": "CC BY-SA 2.0",
+        "query": "radio operator 1940"
+      },
+      {
+        "file": "Beat frequency oscillator \"STI 4032\" from German company Rohde und Schwarz (1944).jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Beat_frequency_oscillator_%22STI_4032%22_from_German_company_Rohde_und_Schwarz_%281944%29.jpg/960px-Beat_frequency_oscillator_%22STI_4032%22_from_German_company_Rohde_und_Schwarz_%281944%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 2500,
+        "height": 1500,
+        "description": "Rohde und Schwarz Beat Frequency Oscillator STI 4032 manufactured in 1944. Unit in operation, magic eye is not on. The unit has 7 tubes: AH1; RL12P10; AZ11; STV",
+        "license": "CC BY-SA 3.0",
+        "query": "Morse code radio"
+      }
+    ]
+  },
+  {
+    "line": "A machine called Enigma scrambled the messages into code.",
+    "candidates": [
+      {
+        "file": "Enigma rotor exploded view.png",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Enigma_rotor_exploded_view.png/960px-Enigma_rotor_exploded_view.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1200,
+        "height": 1428,
+        "description": "Exploded view of an Enigma machine rotor. Labeled components are as follows: Notched ring, used to \"carry\" the rotation of one rotor to another via a ratchet me",
+        "license": "CC BY-SA 3.0",
+        "query": "Enigma machine"
+      },
+      {
+        "file": "M4 Enigma machine, 2 of 2, U-505 - Museum of Science and Industry (Chicago) - DSC06769.JPG",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/M4_Enigma_machine%2C_2_of_2%2C_U-505_-_Museum_of_Science_and_Industry_%28Chicago%29_-_DSC06769.JPG/960px-M4_Enigma_machine%2C_2_of_2%2C_U-505_-_Museum_of_Science_and_Industry_%28Chicago%29_-_DSC06769.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 3594,
+        "height": 4935,
+        "description": "Four-rotor Naval Enigma with printer. Exhibit in the Museum of Science and Industry, Chicago, Illinois, USA. Photography was permitted in the museum without res",
+        "license": "CC0",
+        "query": "Enigma machine rotors"
+      },
+      {
+        "file": "Enigma I cipher machine Museum of Communication Berlin cropped.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/2/24/Enigma_I_cipher_machine_Museum_of_Communication_Berlin_cropped.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 655,
+        "height": 524,
+        "description": "Enigma I",
+        "license": "CC BY 4.0",
+        "query": "Enigma cipher machine"
+      },
+      {
+        "file": "Enigma-IMG 0487-black.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Enigma-IMG_0487-black.jpg/960px-Enigma-IMG_0487-black.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 5616,
+        "height": 3744,
+        "description": "Enigma-K machine of the Swiss Army. Cryptography collection of the Swiss Army headquarters The making of this document was supported by Wikimedia CH. (Submit yo",
+        "license": "CC BY-SA 2.0 fr",
+        "query": "Enigma machine"
+      },
+      {
+        "file": "M4 Enigma machine, 1 of 2, U-505 - Museum of Science and Industry (Chicago) - DSC06773.JPG",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/M4_Enigma_machine%2C_1_of_2%2C_U-505_-_Museum_of_Science_and_Industry_%28Chicago%29_-_DSC06773.JPG/960px-M4_Enigma_machine%2C_1_of_2%2C_U-505_-_Museum_of_Science_and_Industry_%28Chicago%29_-_DSC06773.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 3648,
+        "height": 5472,
+        "description": "Four-rotor Naval Enigma with remote display. Exhibit in the Museum of Science and Industry, Chicago, Illinois, USA. Photography was permitted in the museum with",
+        "license": "CC0",
+        "query": "Enigma machine rotors"
+      },
+      {
+        "file": "Enigma keyboard at MITflea.agr.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Enigma_keyboard_at_MITflea.agr.jpg/960px-Enigma_keyboard_at_MITflea.agr.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 3264,
+        "height": 2448,
+        "description": "Item on display at the MIT Flea Market, held monthly from April to October on the MIT campus.",
+        "license": "CC BY-SA 4.0",
+        "query": "Enigma cipher machine"
+      }
+    ]
+  },
+  {
+    "line": "Polish mathematicians figured out how it worked.",
+    "candidates": [
+      {
+        "file": "Biuro Szyfrów.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Biuro_Szyfr%C3%B3w.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 716,
+        "height": 464,
+        "description": "Officers of the Biuro Szyfrów (Cipher Bureau) - Polish General Staff's Second Department's organizational unit charged with SIGINT and both cryptography (the us",
+        "license": "Public domain",
+        "query": "Polish Cipher Bureau"
+      },
+      {
+        "file": "Polish Enigma double.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Polish_Enigma_double.jpg/960px-Polish_Enigma_double.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 3216,
+        "height": 2136,
+        "description": "One of the four machines assembled in France in 1940, held in the Jozef Pilsudski Institute in London.",
+        "license": "CC BY-SA 4.0",
+        "query": "Enigma double Polish"
+      },
+      {
+        "file": "Tablica kryptologów dom bez kantów.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/8/88/Tablica_kryptolog%C3%B3w_dom_bez_kant%C3%B3w.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 909,
+        "height": 751,
+        "description": "\"This plaque commemorates the work of Marian Rejewski, Jerzy Rozycki and Henryk Zygalski, mathematicians of the Polish intelligence service, in first breaking t",
+        "license": "CC BY-SA 4.0",
+        "query": "Rejewski Rozycki Zygalski memorial"
+      },
+      {
+        "file": "Polish copy of Enigma made by Biuro Szyfrow.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Polish_copy_of_Enigma_made_by_Biuro_Szyfrow.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 403,
+        "height": 583,
+        "description": "Polish copy of Enigma made by Biuro Szyfrow",
+        "license": "Public domain",
+        "query": "Polish Cipher Bureau"
+      },
+      {
+        "file": "Enigma double in the Jozef Pilsudski Institute.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Enigma_double_in_the_Jozef_Pilsudski_Institute.jpg/960px-Enigma_double_in_the_Jozef_Pilsudski_Institute.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1068,
+        "height": 1608,
+        "description": "A rare Polish Enigma double assembled in France in 1940. The machine is on display in the Jozef Pilsudski Institute in London as a part of the 'Enigma Relay' ex",
+        "license": "CC BY-SA 4.0",
+        "query": "Enigma double Polish"
+      },
+      {
+        "file": "Pomnik Kryptologów RB2.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Pomnik_Kryptolog%C3%B3w_RB2.jpg/960px-Pomnik_Kryptolog%C3%B3w_RB2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1536,
+        "height": 2048,
+        "description": "Monument of Cryptologists: Marian Rejewski, Jerzy Różycki and Henryk Zygalski in Poznań - Detail",
+        "license": "GFDL 1.2",
+        "query": "Rejewski Rozycki Zygalski memorial"
+      }
+    ]
+  },
+  {
+    "line": "In Britain, codebreakers worked in a secret country house.",
+    "candidates": [
+      {
+        "file": "Bletchley Park Mansion.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Bletchley_Park_Mansion.jpg/960px-Bletchley_Park_Mansion.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 4248,
+        "height": 2502,
+        "description": "Bletchley Park Mansion. This house was the headquarters for British codebreakers during World War II. The mansion is a Grade II Listed Building in England.",
+        "license": "CC BY-SA 4.0",
+        "query": "Bletchley Park mansion"
+      },
+      {
+        "file": "SIXTA team at Bletchley Park screenshot.png",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/SIXTA_team_at_Bletchley_Park_screenshot.png/960px-SIXTA_team_at_Bletchley_Park_screenshot.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1015,
+        "height": 706,
+        "description": "SIXTA team at Bletchley Park screenshot - maybe 1943 - The SIXTA team's work provided complete and accurate information about the German signals organisation an",
+        "license": "Public domain",
+        "query": "Bletchley Park"
+      },
+      {
+        "file": "Hut 8, Bletchley Park - geograph.org.uk - 956566.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Hut_8%2C_Bletchley_Park_-_geograph.org.uk_-_956566.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 640,
+        "height": 480,
+        "description": "Hut 8, Bletchley Park One of the historic buildings at the National Codes Centre Museum near Milton Keynes, where Alan Turing worked, and now a special exhibiti",
+        "license": "CC BY-SA 2.0",
+        "query": "Bletchley Park huts"
+      },
+      {
+        "file": "Bletchley Park House home of the World War Two Codebreakers,.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Bletchley_Park_House_home_of_the_World_War_Two_Codebreakers%2C.jpg/960px-Bletchley_Park_House_home_of_the_World_War_Two_Codebreakers%2C.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 4928,
+        "height": 3264,
+        "description": "Bletchley Park House home of the World War Two Codebreakers, .mw-parser-output .messagebox{margin:4px 0;width:auto;border-collapse:collapse;border:2px solid var",
+        "license": "CC BY-SA 4.0",
+        "query": "Bletchley Park mansion"
+      },
+      {
+        "file": "Bletchley Park Entrance to Hut 8.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Bletchley_Park_Entrance_to_Hut_8.jpg/960px-Bletchley_Park_Entrance_to_Hut_8.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 2592,
+        "height": 1944,
+        "description": "Bletchley Park Entrance to Hut 8",
+        "license": "CC BY-SA 4.0",
+        "query": "Bletchley Park"
+      },
+      {
+        "file": "Bletchley Park Entrance to Hut 8. Image 2.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Bletchley_Park_Entrance_to_Hut_8._Image_2.jpg/960px-Bletchley_Park_Entrance_to_Hut_8._Image_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 2592,
+        "height": 1944,
+        "description": "Bletchley Park Entrance to Hut 8",
+        "license": "CC BY-SA 4.0",
+        "query": "Bletchley Park huts"
+      }
+    ]
+  },
+  {
+    "line": "Alan Turing helped build a big machine to find the secret settings.",
+    "candidates": [
+      {
+        "file": "TuringBombeBletchleyPark.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/2/23/TuringBombeBletchleyPark.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 531,
+        "height": 369,
+        "description": "Author: Sarah Hartwell. Mockup of a bombe machine at Bletchley Park. Photographed &amp; uploaded by self. (Copied from 'Bombe.jpg' to 'TuringBombeBletchleyPark.",
+        "license": "CC BY 2.5",
+        "query": "Bombe Bletchley Park"
+      },
+      {
+        "file": "The Turing Bombe Rebuild Project, Bletchley Park, Milton Keynes, Buckinghamshire - geograph.org.uk - 4407962.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/The_Turing_Bombe_Rebuild_Project%2C_Bletchley_Park%2C_Milton_Keynes%2C_Buckinghamshire_-_geograph.org.uk_-_4407962.jpg/960px-The_Turing_Bombe_Rebuild_Project%2C_Bletchley_Park%2C_Milton_Keynes%2C_Buckinghamshire_-_geograph.org.uk_-_4407962.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1167,
+        "height": 875,
+        "description": "The Turing Bombe Rebuild Project, Bletchley Park, Milton Keynes, Buckinghamshire",
+        "license": "CC BY-SA 2.0",
+        "query": "Turing Bombe rebuild"
+      },
+      {
+        "file": "Bombe Checking Machine Original Pieces on display in Bletchley Park Museum.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Bombe_Checking_Machine_Original_Pieces_on_display_in_Bletchley_Park_Museum.jpg/960px-Bombe_Checking_Machine_Original_Pieces_on_display_in_Bletchley_Park_Museum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 2592,
+        "height": 1944,
+        "description": "Bombe Checking Machine Original Pieces on display in Bletchley Park Museum",
+        "license": "CC BY-SA 4.0",
+        "query": "Bombe machine"
+      },
+      {
+        "file": "The Bombe in Bletchley Park in 2022.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/The_Bombe_in_Bletchley_Park_in_2022.jpg/960px-The_Bombe_in_Bletchley_Park_in_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 2592,
+        "height": 1944,
+        "description": "The Bombe in Bletchley Park in 2022.",
+        "license": "CC BY-SA 4.0",
+        "query": "Bombe Bletchley Park"
+      },
+      {
+        "file": "The Turing Bombe Rebuild Project, Bletchley Park, Milton Keynes, Buckinghamshire - geograph.org.uk - 4407963.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/The_Turing_Bombe_Rebuild_Project%2C_Bletchley_Park%2C_Milton_Keynes%2C_Buckinghamshire_-_geograph.org.uk_-_4407963.jpg/960px-The_Turing_Bombe_Rebuild_Project%2C_Bletchley_Park%2C_Milton_Keynes%2C_Buckinghamshire_-_geograph.org.uk_-_4407963.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1005,
+        "height": 875,
+        "description": "The Turing Bombe Rebuild Project, Bletchley Park, Milton Keynes, Buckinghamshire",
+        "license": "CC BY-SA 2.0",
+        "query": "Turing Bombe rebuild"
+      },
+      {
+        "file": "M9 bombe checking machine at NCM.agr.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/M9_bombe_checking_machine_at_NCM.agr.jpg/960px-M9_bombe_checking_machine_at_NCM.agr.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 4032,
+        "height": 3024,
+        "description": "Cipher machine on display at the U.S. National Cryptologic Museum",
+        "license": "CC BY-SA 4.0",
+        "query": "Bombe machine"
+      }
+    ]
+  },
+  {
+    "line": "Turing’s ideas helped lead to computers.",
+    "candidates": [
+      {
+        "file": "Alan Turing by Stephen Kettle 2007.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Alan_Turing_by_Stephen_Kettle_2007.jpg/960px-Alan_Turing_by_Stephen_Kettle_2007.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 2544,
+        "height": 3264,
+        "description": "Sculpture in slate of Alan Turing, the father of theoretical computer science and artificial intelligence, by Stephen Kettle (2007). Located in the Bletchley Pa",
+        "license": "CC BY-SA 4.0",
+        "query": "Alan Turing statue Bletchley"
+      },
+      {
+        "file": "Alan Turing in slate at Bletchley Park - geograph.org.uk - 8096764.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/4/47/Alan_Turing_in_slate_at_Bletchley_Park_-_geograph.org.uk_-_8096764.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 483,
+        "height": 640,
+        "description": "Alan Turing in slate at Bletchley Park",
+        "license": "CC BY-SA 2.0",
+        "query": "Turing slate statue"
+      },
+      {
+        "file": "CBBS S-100 Hardware.png",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/CBBS_S-100_Hardware.png/960px-CBBS_S-100_Hardware.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1397,
+        "height": 1163,
+        "description": "CBBS Hardware, S-100-Bus System",
+        "license": "CC BY-SA 3.0",
+        "query": "early computer"
+      },
+      {
+        "file": "Statue of Alan Turing, Bletchley Park, Milton Keynes, Buckinghamshire - geograph.org.uk - 4407971.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/3/37/Statue_of_Alan_Turing%2C_Bletchley_Park%2C_Milton_Keynes%2C_Buckinghamshire_-_geograph.org.uk_-_4407971.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 656,
+        "height": 875,
+        "description": "Statue of Alan Turing, Bletchley Park, Milton Keynes, Buckinghamshire",
+        "license": "CC BY-SA 2.0",
+        "query": "Alan Turing statue Bletchley"
+      },
+      {
+        "file": "Turing-statue-Bletchley 11.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Turing-statue-Bletchley_11.jpg/960px-Turing-statue-Bletchley_11.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 3264,
+        "height": 4928,
+        "description": "Turing statue at Bletchley Park (made with slates)",
+        "license": "CC BY-SA 3.0",
+        "query": "Turing slate statue"
+      },
+      {
+        "file": "Cromemco Blitz Bus.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Cromemco_Blitz_Bus.jpg/960px-Cromemco_Blitz_Bus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 3228,
+        "height": 1797,
+        "description": "Cromemco S-100 \"Blitz Bus\" Motherboard (Backplane for S-100 Bus)",
+        "license": "CC BY-SA 3.0",
+        "query": "early computer"
+      }
+    ]
+  }
+]

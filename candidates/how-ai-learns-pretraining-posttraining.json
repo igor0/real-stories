@@ -1,0 +1,356 @@
+[
+  {
+    "line": "Computers used to follow rules that people wrote, step by step.",
+    "candidates": [
+      {
+        "file": "Code on computer monitor (Unsplash).jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Code_on_computer_monitor_%28Unsplash%29.jpg/960px-Code_on_computer_monitor_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 5760,
+        "height": 3840,
+        "description": "Markus Spiske 2017-02-14",
+        "license": "CC0",
+        "query": "computer code screen"
+      },
+      {
+        "file": "Margaret Hamilton.gif",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Margaret_Hamilton.gif/960px-Margaret_Hamilton.gif?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 2294,
+        "height": 2856,
+        "description": "Margaret Hamilton standing next to the navigation software that she and her MIT team produced for the Apollo Project.",
+        "license": "Public domain",
+        "query": "source code"
+      },
+      {
+        "file": "Emacs+lsp-mode+psalm.png",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/1/12/Emacs%2Blsp-mode%2Bpsalm.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 419,
+        "height": 120,
+        "description": "popup for emacs + lsp-mode + psalm language server",
+        "license": "CC BY-SA 4.0",
+        "query": "programming code"
+      },
+      {
+        "file": "CSS code on a screen (Unsplash).jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/CSS_code_on_a_screen_%28Unsplash%29.jpg/960px-CSS_code_on_a_screen_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 6000,
+        "height": 4000,
+        "description": "Vijayawada, India",
+        "license": "CC0",
+        "query": "computer code screen"
+      },
+      {
+        "file": "Java code demonstrating source-code abilities.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/2/27/Java_code_demonstrating_source-code_abilities.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 899,
+        "height": 361,
+        "description": "Screenshot demonstrates the basic abilities of the source code redactor",
+        "license": "CC BY-SA 4.0",
+        "query": "source code"
+      },
+      {
+        "file": "AtariBasic.png",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/c/c9/AtariBasic.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 642,
+        "height": 385,
+        "description": "Usando Atari Basic",
+        "license": "Public domain",
+        "query": "programming code"
+      }
+    ]
+  },
+  {
+    "line": "But some things are too hard to write rules for, like spotting a dog in a photo.",
+    "candidates": [
+      {
+        "file": "2012 Surfing Dog Championships - photo 37.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/2012_Surfing_Dog_Championships_-_photo_37.jpg/960px-2012_Surfing_Dog_Championships_-_photo_37.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 5184,
+        "height": 3456,
+        "description": "Giaan Rooney and Chris de Aboitiz are pictured at the 2012 Surfing Dog Spectacular, sponsored by VetShopAustralia",
+        "license": "CC BY-SA 4.0",
+        "query": "dog photo"
+      },
+      {
+        "file": "Human–canine friendship - girl hugging her dog tightly at golden hour in Laos.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Human%E2%80%93canine_friendship_-_girl_hugging_her_dog_tightly_at_golden_hour_in_Laos.jpg/960px-Human%E2%80%93canine_friendship_-_girl_hugging_her_dog_tightly_at_golden_hour_in_Laos.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 3831,
+        "height": 5746,
+        "description": "Human–canine bond (interspecies friendship). Smiling two-year old girl hugging her dog tightly with closed eyes, at golden hour in the countryside of Don Det, S",
+        "license": "CC BY-SA 4.0",
+        "query": "dog portrait"
+      },
+      {
+        "file": "Puppy de Jeff Koons -- 2021 -- Bilbao, España.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Puppy_de_Jeff_Koons_--_2021_--_Bilbao%2C_Espa%C3%B1a.jpg/960px-Puppy_de_Jeff_Koons_--_2021_--_Bilbao%2C_Espa%C3%B1a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 5709,
+        "height": 4000,
+        "description": "Head of the \"Puppy\" topiary sculpture by Jeff Koons, on the outdoor terrace at Guggenheim Museum Bilbao, Spain.",
+        "license": "CC BY-SA 4.0",
+        "query": "puppy"
+      },
+      {
+        "file": "Big Dog, Big Dog Clothing Brand Mascot.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Big_Dog%2C_Big_Dog_Clothing_Brand_Mascot.jpg/960px-Big_Dog%2C_Big_Dog_Clothing_Brand_Mascot.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1194,
+        "height": 1238,
+        "description": "Big Dog, mascot for Big Dog Clothing Brand at a Parade",
+        "license": "CC BY 2.0",
+        "query": "dog photo"
+      },
+      {
+        "file": "DSC09611a Search and Rescue Dog, Austrian Red Cross Perchtoldsdorf, 2024-10.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/DSC09611a_Search_and_Rescue_Dog%2C_Austrian_Red_Cross_Perchtoldsdorf%2C_2024-10.jpg/960px-DSC09611a_Search_and_Rescue_Dog%2C_Austrian_Red_Cross_Perchtoldsdorf%2C_2024-10.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 3195,
+        "height": 4260,
+        "description": "A labrador of the Perchtoldsdorf district search and rescue dog unit.",
+        "license": "CC BY 4.0",
+        "query": "dog portrait"
+      },
+      {
+        "file": "White dog sleeping on the floor with puppies after nursing in Don Det Laos.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/White_dog_sleeping_on_the_floor_with_puppies_after_nursing_in_Don_Det_Laos.jpg/960px-White_dog_sleeping_on_the_floor_with_puppies_after_nursing_in_Don_Det_Laos.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 5034,
+        "height": 3356,
+        "description": "White dog resting on the floor with puppies after nursing, Don Det, Si Phan Don, Laos.",
+        "license": "CC BY-SA 4.0",
+        "query": "puppy"
+      }
+    ]
+  },
+  {
+    "line": "So scientists let computers learn from lots and lots of examples.",
+    "candidates": [
+      {
+        "file": "Books on shelves (121).jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Books_on_shelves_%28121%29.jpg/960px-Books_on_shelves_%28121%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 6000,
+        "height": 3376,
+        "description": "Books on shelves at the humanities section, KWARA state library board",
+        "license": "CC BY-SA 4.0",
+        "query": "library books shelves"
+      },
+      {
+        "file": "Convolutional Neural Network NeuralNetworkFilter.gif",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Convolutional_Neural_Network_NeuralNetworkFilter.gif?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 960,
+        "height": 720,
+        "description": "A filter (=kernel, neuron) in the first layer of a convolutional artificial neural network interpreting an image.",
+        "license": "CC BY-SA 4.0",
+        "query": "neural network diagram"
+      },
+      {
+        "file": "Artificial Neural Network with Chip.png",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Artificial_Neural_Network_with_Chip.png/960px-Artificial_Neural_Network_with_Chip.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1257,
+        "height": 943,
+        "description": "Common Visualization of Artificial Neural Network with Chip",
+        "license": "CC BY 2.0",
+        "query": "artificial neural network"
+      },
+      {
+        "file": "International books at Kent Library.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/International_books_at_Kent_Library.jpg/960px-International_books_at_Kent_Library.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 3024,
+        "height": 4032,
+        "description": "Shelves of international books at the Kent Library in the city of Kent, Washington.",
+        "license": "CC0",
+        "query": "library books shelves"
+      },
+      {
+        "file": "Convolutional Neural Network NeuralNetworkFeatureLayers.gif",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Convolutional_Neural_Network_NeuralNetworkFeatureLayers.gif?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 960,
+        "height": 720,
+        "description": "A filter (=kernel, neuron) in a convolutional artificial neural network. The input to the filter is three features thick. The three features come from three sep",
+        "license": "CC BY-SA 4.0",
+        "query": "neural network diagram"
+      },
+      {
+        "file": "Artificial neural network.png",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Artificial_neural_network.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 800,
+        "height": 380,
+        "description": "artificial neuron consisting of dendrites,axon and threshold function",
+        "license": "CC BY-SA 4.0",
+        "query": "artificial neural network"
+      }
+    ]
+  },
+  {
+    "line": "A computer learned the game of Go by playing millions of games.",
+    "candidates": [
+      {
+        "file": "Go game board.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Go_game_board.jpg/960px-Go_game_board.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 5184,
+        "height": 2920,
+        "description": "Go board, at a tournament in Toulouse, France, November 5 2022",
+        "license": "CC BY-SA 4.0",
+        "query": "Go board game"
+      },
+      {
+        "file": "Game of go - placing a white stone.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Game_of_go_-_placing_a_white_stone.jpg/960px-Game_of_go_-_placing_a_white_stone.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1024,
+        "height": 826,
+        "description": "go",
+        "license": "CC BY 2.0",
+        "query": "Go game stones"
+      },
+      {
+        "file": "Go (13×13) -- 2021 -- 6737.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Go_%2813%C3%9713%29_--_2021_--_6737.jpg/960px-Go_%2813%C3%9713%29_--_2021_--_6737.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 5973,
+        "height": 4480,
+        "description": "Go (game) with game piecesThe board with 13×13 nodes is suitable for short games or for training. A common game board is 19×19 in size.",
+        "license": "CC BY-SA 4.0",
+        "query": "Go board"
+      },
+      {
+        "file": "Go board diagram image.png",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/0/03/Go_board_diagram_image.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 20,
+        "height": 20,
+        "description": "Ponnuki",
+        "license": "CC BY-SA 4.0",
+        "query": "Go board game"
+      },
+      {
+        "file": "Go -- 2021 -- 6732.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Go_--_2021_--_6732.jpg/960px-Go_--_2021_--_6732.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 6720,
+        "height": 4480,
+        "description": "Go (game) with game pieces",
+        "license": "CC BY-SA 4.0",
+        "query": "Go game stones"
+      },
+      {
+        "file": "Go board.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Go_board.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 600,
+        "height": 317,
+        "description": "Go board, at a Go-weekend, Hoge Rielen, Belgium",
+        "license": "CC BY-SA 3.0",
+        "query": "Go board game"
+      }
+    ]
+  },
+  {
+    "line": "In 2016, it beat one of the best players in the world.",
+    "candidates": [
+      {
+        "file": "Go -- 2021 -- 6746.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Go_--_2021_--_6746.jpg/960px-Go_--_2021_--_6746.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 6608,
+        "height": 4405,
+        "description": "Go (game) with game pieces",
+        "license": "CC BY-SA 4.0",
+        "query": "Go board game stones close"
+      },
+      {
+        "file": "Pokemon Go League Logo.png",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Pokemon_Go_League_Logo.png/960px-Pokemon_Go_League_Logo.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 2048,
+        "height": 2048,
+        "description": "This is the cover logo for the Pokemon GO Battle League.",
+        "license": "Public domain",
+        "query": "Go game Korea"
+      },
+      {
+        "file": "Go match (2449562795).jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Go_match_%282449562795%29.jpg/960px-Go_match_%282449562795%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 3008,
+        "height": 2000,
+        "description": "Go match",
+        "license": "CC BY-SA 2.0",
+        "query": "Go match"
+      },
+      {
+        "file": "Go -- 2021 -- 6732.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Go_--_2021_--_6732.jpg/960px-Go_--_2021_--_6732.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 6720,
+        "height": 4480,
+        "description": "Go (game) with game pieces",
+        "license": "CC BY-SA 4.0",
+        "query": "Go board game stones close"
+      },
+      {
+        "file": "Callinstraße Ecke Hahnenstraße in Hannover, Pokémon Go-Spielende.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Callinstra%C3%9Fe_Ecke_Hahnenstra%C3%9Fe_in_Hannover%2C_Pok%C3%A9mon_Go-Spielende.jpg/960px-Callinstra%C3%9Fe_Ecke_Hahnenstra%C3%9Fe_in_Hannover%2C_Pok%C3%A9mon_Go-Spielende.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 4000,
+        "height": 2252,
+        "description": "Pokémon Go-Spielende an der Callinstraße Ecke Hahnenstraße in der Nordstadt von Hannover; die spontan gebildete Gruppe begab sich nach der Entdeckung eines im v",
+        "license": "CC BY-SA 4.0",
+        "query": "Go game Korea"
+      },
+      {
+        "file": "Going to The Match - geograph.org.uk - 4949906.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Going_to_The_Match_-_geograph.org.uk_-_4949906.jpg/960px-Going_to_The_Match_-_geograph.org.uk_-_4949906.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 4480,
+        "height": 3489,
+        "description": "Going to The Match",
+        "license": "CC BY-SA 2.0",
+        "query": "Go match"
+      }
+    ]
+  },
+  {
+    "line": "Today, computers can learn to talk, draw, and help people.",
+    "candidates": [
+      {
+        "file": "Hydraulic toy robot arm.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Hydraulic_toy_robot_arm.jpg/960px-Hydraulic_toy_robot_arm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 4000,
+        "height": 3000,
+        "description": "top view of a hydraulic toy robot arm",
+        "license": "CC BY-SA 4.0",
+        "query": "robot toy"
+      },
+      {
+        "file": "IBM Thinkpad R51.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/IBM_Thinkpad_R51.jpg/960px-IBM_Thinkpad_R51.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1291,
+        "height": 1200,
+        "description": "IBM Thinkpad R51. The logos shown in this picture are copyright.",
+        "license": "CC BY-SA 4.0",
+        "query": "computer laptop"
+      },
+      {
+        "file": "Virginia Tech - data center.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Virginia_Tech_-_data_center.jpg/960px-Virginia_Tech_-_data_center.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 3264,
+        "height": 2448,
+        "description": "Virginia Tech - data center",
+        "license": "CC BY-SA 2.0",
+        "query": "data center"
+      },
+      {
+        "file": "Toy Robot, large.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Toy_Robot%2C_large.jpg/960px-Toy_Robot%2C_large.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 2856,
+        "height": 4296,
+        "description": "At the V&amp;A Museum of Childhood. Fun exhibits, beautiful building and free entry! Bethnal Green, London Borough of Tower Hamlets. (CC-by-SA which means anyon",
+        "license": "CC BY-SA 2.0",
+        "query": "robot toy"
+      },
+      {
+        "file": "Laptop der Marke exone go 20240203 HOF06886 RAW-Export 000276.png",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Laptop_der_Marke_exone_go_20240203_HOF06886_RAW-Export_000276.png/960px-Laptop_der_Marke_exone_go_20240203_HOF06886_RAW-Export_000276.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 4761,
+        "height": 4633,
+        "description": "Oblique view of a work laptop of the laptop brand \"exone go\" from \"EXTRA Computer GmbH\". It is a mid-range laptop with hardware from around 2022.",
+        "license": "CC BY 4.0",
+        "query": "computer laptop"
+      },
+      {
+        "file": "Data Center 3 (UNC).jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Data_Center_3_%28UNC%29.jpg/960px-Data_Center_3_%28UNC%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 3000,
+        "height": 4000,
+        "description": "Fotografías tomadas un día domingo en la ciudad universitaria de la Universidad Nacional de Córdoba",
+        "license": "CC BY-SA 4.0",
+        "query": "data center"
+      }
+    ]
+  }
+]
