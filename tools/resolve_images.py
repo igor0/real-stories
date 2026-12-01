@@ -79,22 +79,25 @@ def strip_html(value):
     return re.sub(r"\s+", " ", html.unescape(text)).strip()
 
 
+def key(file_name):
+    """File names can be written with spaces or underscores; treat them the same."""
+    return file_name.replace("_", " ")
+
+
 def file_details(file_names):
     """file name -> picture details."""
     details = {}
-    for batch in chunks(sorted(set(file_names))):
+    for batch in chunks(sorted(set(key(n) for n in file_names))):
         q = api({
             "action": "query", "prop": "imageinfo",
             "iiprop": "url|size|extmetadata", "iiurlwidth": str(THUMB_WIDTH),
             "titles": "|".join("File:" + n for n in batch),
         })["query"]
-        norm = {s["to"]: s["from"] for s in q.get("normalized", [])}
         for page in q.get("pages", []):
             info = (page.get("imageinfo") or [None])[0]
             if not info:
                 continue
-            requested = norm.get(page["title"], page["title"])
-            name = requested.split(":", 1)[1]
+            name = key(page["title"].split(":", 1)[1])
             meta = info.get("extmetadata", {})
             artist = strip_html(meta.get("Artist", {}).get("value"))
             if len(artist) > 80:
@@ -153,7 +156,7 @@ def main():
 
     result = {}
     for sid, (article, file_name) in choice.items():
-        d = details.get(file_name)
+        d = details.get(key(file_name))
         if d:
             result[sid] = {"article": article, "file": file_name, **d}
 
@@ -162,7 +165,7 @@ def main():
     for sid, picks in page_choice.items():
         row = []
         for i, pick in enumerate(picks):
-            d = details.get(pick[1]) if pick else None
+            d = details.get(key(pick[1])) if pick else None
             row.append({"article": pick[0], "file": pick[1], **d} if d else None)
             if not d:
                 missing_pages.append(f"{sid} page {i + 1}")
