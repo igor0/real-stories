@@ -2276,16 +2276,16 @@ window.PAGE_IMAGES = {
       "width": 1024
     },
     {
-      "article": "File:Würfelzucker -- 2018 -- 3582.jpg",
-      "credit": "Dietmar Rabich",
-      "description": "Sugar cubes",
-      "file": "Würfelzucker -- 2018 -- 3582.jpg",
-      "height": 3648,
-      "license": "CC BY-SA 4.0",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:W%C3%BCrfelzucker_--_2018_--_3582.jpg",
-      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/W%C3%BCrfelzucker_--_2018_--_3582.jpg/960px-W%C3%BCrfelzucker_--_2018_--_3582.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/a/ac/W%C3%BCrfelzucker_--_2018_--_3582.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-      "width": 5472
+      "article": "File:Empty plate with fork.jpg",
+      "credit": "SWT666",
+      "description": "piatto vuoto con forchetta",
+      "file": "Empty plate with fork.jpg",
+      "height": 3456,
+      "license": "CC BY 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Empty_plate_with_fork.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Empty_plate_with_fork.jpg/960px-Empty_plate_with_fork.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Empty_plate_with_fork.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3456
     },
     {
       "article": "File:InsulinMultimediaExhibit.jpg",
@@ -2300,16 +2300,40 @@ window.PAGE_IMAGES = {
       "width": 4928
     },
     {
-      "article": "File:Toronto General Hospital circa 1909.jpg",
-      "credit": "Unknown authorUnknown author",
-      "description": "Toronto General Hospital on Gerrard Street, Toronto, Canada. In 1913, the hospital relocated to a site at University Avenue and College Street.",
-      "file": "Toronto General Hospital circa 1909.jpg",
-      "height": 593,
+      "article": "File:Steam locomotive hauling a passenger train ATLIB 340453.png",
+      "credit": "Godber, Albert Percy, 1875-1949",
+      "description": "Steam locomotive hauling a passenger train, location unidentified. Photographed by Albert Percy Godber, circa 1920s.",
+      "file": "Steam locomotive hauling a passenger train ATLIB 340453.png",
+      "height": 3714,
       "license": "Public domain",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toronto_General_Hospital_circa_1909.jpg",
-      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Toronto_General_Hospital_circa_1909.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Toronto_General_Hospital_circa_1909.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-      "width": 934
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Steam_locomotive_hauling_a_passenger_train_ATLIB_340453.png",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Steam_locomotive_hauling_a_passenger_train_ATLIB_340453.png/960px-Steam_locomotive_hauling_a_passenger_train_ATLIB_340453.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Steam_locomotive_hauling_a_passenger_train_ATLIB_340453.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 5261
+    },
+    {
+      "article": "File:NCI Visuals Food Meal Dinner.jpg",
+      "credit": "Unknown photographer/artist",
+      "description": "A dinner is set up on black, gold-rimmed dishes on a black tabletop. There is a mug, a bowl of cut strawberries, and a plate full of green beans, small potatoes and roast beef. A dark multicolored nap",
+      "file": "NCI Visuals Food Meal Dinner.jpg",
+      "height": 1800,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:NCI_Visuals_Food_Meal_Dinner.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/NCI_Visuals_Food_Meal_Dinner.jpg/960px-NCI_Visuals_Food_Meal_Dinner.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/9e/NCI_Visuals_Food_Meal_Dinner.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2700
+    },
+    {
+      "article": "File:Muchachos trepando a un árbol.jpg",
+      "credit": "Francisco Goya",
+      "description": "Serie Cartones para tapices.",
+      "file": "Muchachos trepando a un árbol.jpg",
+      "height": 2952,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Muchachos_trepando_a_un_%C3%A1rbol.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Muchachos_trepando_a_un_%C3%A1rbol.jpg/960px-Muchachos_trepando_a_un_%C3%A1rbol.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/62/Muchachos_trepando_a_un_%C3%A1rbol.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2301
     },
     {
       "article": "File:Inzulínová pera.jpg",
@@ -2388,18 +2412,6 @@ window.PAGE_IMAGES = {
   ],
   "florence-nightingale-hospital-reform": [
     {
-      "article": "File:The Crimean War 1854-1856 Q69792.jpg",
-      "credit": "Robertson James",
-      "description": "The Crimean War 1854-1856 British Army camp at Sevastopol.",
-      "file": "The Crimean War 1854-1856 Q69792.jpg",
-      "height": 586,
-      "license": "Public domain",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Crimean_War_1854-1856_Q69792.jpg",
-      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a3/The_Crimean_War_1854-1856_Q69792.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a3/The_Crimean_War_1854-1856_Q69792.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-      "width": 800
-    },
-    {
       "article": "File:'One of the wards in the hospital at Scutari'. Wellcome M0007724 - restoration, cropped.jpg",
       "credit": "William Simpson (artist, 1823–1899) E. Walker (lithographer, lifespan…",
       "description": "Iconographic Collections. Keywords: E. Walker; Florence Nightingale; W.J. Simpson",
@@ -2412,16 +2424,16 @@ window.PAGE_IMAGES = {
       "width": 3970
     },
     {
-      "article": "File:Florence Nightingale attending the wounded at Scutari. Wellcome M0003255.jpg",
-      "credit": "",
-      "description": "Florence Nightingale attending the wounded at Scutari. Wellcome Images Keywords: Florence Nightingale",
-      "file": "Florence Nightingale attending the wounded at Scutari. Wellcome M0003255.jpg",
-      "height": 2826,
+      "article": "File:Crimean War, Turkey; A.B. Soyer's Barrack Hospital kitchens Wellcome V0015396.jpg",
+      "credit": "The Illustrated London News",
+      "description": "Crimean War, Turkey: A.B. Soyer's Barrack Hospital kitchens in Scutari. Wood engraving. Illustration for The Illustrated London News, 12 May 1855. Iconographic Collections Keywords: Alexis Benoît Soye",
+      "file": "Crimean War, Turkey; A.B. Soyer's Barrack Hospital kitchens Wellcome V0015396.jpg",
+      "height": 2343,
       "license": "CC BY 4.0",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Florence_Nightingale_attending_the_wounded_at_Scutari._Wellcome_M0003255.jpg",
-      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Florence_Nightingale_attending_the_wounded_at_Scutari._Wellcome_M0003255.jpg/960px-Florence_Nightingale_attending_the_wounded_at_Scutari._Wellcome_M0003255.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Florence_Nightingale_attending_the_wounded_at_Scutari._Wellcome_M0003255.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-      "width": 3984
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Crimean_War,_Turkey;_A.B._Soyer%27s_Barrack_Hospital_kitchens_Wellcome_V0015396.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Crimean_War%2C_Turkey%3B_A.B._Soyer%27s_Barrack_Hospital_kitchens_Wellcome_V0015396.jpg/960px-Crimean_War%2C_Turkey%3B_A.B._Soyer%27s_Barrack_Hospital_kitchens_Wellcome_V0015396.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Crimean_War%2C_Turkey%3B_A.B._Soyer%27s_Barrack_Hospital_kitchens_Wellcome_V0015396.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3523
     },
     {
       "article": "File:Florence Nightingale. Coloured lithograph. Wellcome V0006579.jpg",
@@ -2434,6 +2446,30 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Florence_Nightingale._Coloured_lithograph._Wellcome_V0006579.jpg/960px-Florence_Nightingale._Coloured_lithograph._Wellcome_V0006579.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Florence_Nightingale._Coloured_lithograph._Wellcome_V0006579.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 2362
+    },
+    {
+      "article": "File:Sketch of the Barrack Hospital, Scutari Wellcome L0017911.jpg",
+      "credit": "",
+      "description": "The Barrack Hospital, Scutari; Istanbul General Collections Keywords: History of Nursing; Hospitals; Alicia Blackwood",
+      "file": "Sketch of the Barrack Hospital, Scutari Wellcome L0017911.jpg",
+      "height": 1132,
+      "license": "CC BY 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sketch_of_the_Barrack_Hospital,_Scutari_Wellcome_L0017911.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Sketch_of_the_Barrack_Hospital%2C_Scutari_Wellcome_L0017911.jpg/960px-Sketch_of_the_Barrack_Hospital%2C_Scutari_Wellcome_L0017911.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Sketch_of_the_Barrack_Hospital%2C_Scutari_Wellcome_L0017911.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1732
+    },
+    {
+      "article": "File:New Barrack-Hospital at Scutari. Wellcome L0000970.jpg",
+      "credit": "The Illustrated London News",
+      "description": "New Barrack-Hospital at Scutari. Crimean War. Illustration for The Illustrated London News, 16 December 1854. General Collections Keywords: Institutions; Turkey",
+      "file": "New Barrack-Hospital at Scutari. Wellcome L0000970.jpg",
+      "height": 1142,
+      "license": "CC BY 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:New_Barrack-Hospital_at_Scutari._Wellcome_L0000970.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/New_Barrack-Hospital_at_Scutari._Wellcome_L0000970.jpg/960px-New_Barrack-Hospital_at_Scutari._Wellcome_L0000970.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/93/New_Barrack-Hospital_at_Scutari._Wellcome_L0000970.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1752
     },
     {
       "article": "File:Nightingale-mortality.jpg",
