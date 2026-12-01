@@ -21,7 +21,6 @@
 }
 
 * { box-sizing: border-box; }
-
 html { -webkit-text-size-adjust: 100%; }
 
 body {
@@ -36,30 +35,39 @@ body {
 .page {
   max-width: 38rem;
   margin: 0 auto;
-  padding: max(1.5rem, env(safe-area-inset-top)) 1.25rem 4rem;
+  padding: 0 1.25rem 4rem;
 }
 
 a { color: var(--accent); }
+h1 { font-weight: normal; line-height: 1.2; }
 
-h1, h2 { font-weight: normal; line-height: 1.2; }
-
-/* ---------- Contents ---------- */
-.book-title { text-align: center; padding: 2.5rem 0 1.5rem; }
-.book-title h1 { font-size: 2.6rem; margin: 0 0 0.75rem; letter-spacing: -0.01em; }
-.lede { color: var(--muted); margin: 0 auto; max-width: 30rem; }
-
-.section-label {
+/* ---------- Top bar: back on the left, next on the right ---------- */
+.topbar {
+  position: sticky;
+  top: 0;
+  z-index: 5;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  margin: 0 -1.25rem 1rem;
+  padding: max(0.75rem, env(safe-area-inset-top)) 1.25rem 0.75rem;
+  background: var(--paper);
+  border-bottom: 1px solid var(--rule);
   font-family: var(--sans);
-  font-size: 0.8rem;
-  text-transform: uppercase;
-  letter-spacing: 0.08em;
-  color: var(--muted);
-  margin: 2rem 0 0.5rem;
+  font-size: 0.95rem;
 }
+.topbar a { text-decoration: none; }
+.topbar a:first-child { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.next-story { font-weight: 600; white-space: nowrap; }
 
-.toc, .story-list { list-style: none; padding: 0; margin: 0; }
+/* ---------- Contents and chapter lists ---------- */
+.book-title { text-align: center; padding: 3.5rem 0 1.5rem; }
+.book-title h1 { font-size: 2.6rem; margin: 0 0 0.5rem; }
+.lede { color: var(--muted); margin: 0; }
 
-.toc-link, .story-link {
+.toc { list-style: none; padding: 0; margin: 0; }
+.row-link {
   display: flex;
   align-items: baseline;
   gap: 0.75rem;
@@ -68,18 +76,13 @@ h1, h2 { font-weight: normal; line-height: 1.2; }
   color: var(--ink);
   text-decoration: none;
 }
-.toc-link:hover .toc-name, .story-link:hover .story-link-title { color: var(--accent); }
-.toc-number { color: var(--muted); min-width: 1.5rem; }
-.toc-name { flex: 1; }
-.toc-count, .story-link-when { color: var(--muted); font-size: 0.9rem; white-space: nowrap; }
-.story-link-title { flex: 1; }
+.row-link:hover .row-main { color: var(--accent); }
+.row-number { color: var(--muted); min-width: 1.5rem; }
+.row-main { flex: 1; }
+.row-side { color: var(--muted); font-size: 0.9rem; white-space: nowrap; }
 
-/* ---------- Chapter ---------- */
-.crumbs { font-family: var(--sans); font-size: 0.9rem; margin-bottom: 1.5rem; }
-.crumbs a { text-decoration: none; }
-
-.chapter-title { margin-bottom: 1rem; }
-.chapter-number {
+.chapter-title { margin: 1.5rem 0 1rem; }
+.kicker {
   font-family: var(--sans);
   text-transform: uppercase;
   letter-spacing: 0.08em;
@@ -90,121 +93,97 @@ h1, h2 { font-weight: normal; line-height: 1.2; }
 .chapter-title h1 { font-size: 2rem; margin: 0.25rem 0 0; }
 
 /* ---------- Story ---------- */
-.story-title h1 { font-size: 2rem; margin: 0; }
-.when { color: var(--muted); margin: 0.25rem 0 1.5rem; }
-
-.kids { margin: 0 0 1rem; }
+.story-title h1 { font-size: 1.9rem; margin: 0.5rem 0 0; }
+.when { color: var(--muted); margin: 0.2rem 0 1rem; }
 
 .kid-book {
   background: var(--card);
   border: 1px solid var(--rule);
   border-radius: 18px;
-  min-height: 15rem;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  padding: 1.5rem;
-  cursor: pointer;
-  user-select: none;
-  -webkit-user-select: none;
+  padding: 0.75rem 1rem 1.5rem;
+  margin-bottom: 2rem;
 }
 
-.kid-page { text-align: center; width: 100%; }
-.kid-page[hidden] { display: none; }
-.kid-page p {
-  font-family: var(--sans);
-  font-size: 1.75rem;
-  line-height: 1.35;
-  margin: 0;
-}
-.kid-picture {
-  display: block;
-  width: 100%;
-  height: 14rem; /* same height on every page, so the words don't jump around */
-  margin: 0 auto 1.25rem;
-  border-radius: 10px;
-  object-fit: contain;
-}
-.kid-credit { min-height: 1.1em; }
-
+/* Page-turn controls sit above the picture, so they never move. */
 .kid-controls {
   display: flex;
   align-items: center;
-  justify-content: center;
-  gap: 1.25rem;
-  margin-top: 0.75rem;
+  justify-content: space-between;
+  margin-bottom: 0.75rem;
   font-family: var(--sans);
 }
 .kid-turn {
   font: inherit;
-  font-size: 1.6rem;
+  font-size: 1.7rem;
   line-height: 1;
-  width: 3rem;
-  height: 3rem;
+  width: 3.25rem;
+  height: 3.25rem;
   border-radius: 50%;
   border: 1px solid var(--rule);
-  background: var(--card);
+  background: var(--paper);
   color: var(--ink);
   cursor: pointer;
 }
-.kid-turn:disabled { opacity: 0.3; cursor: default; }
-.kid-count { color: var(--muted); font-size: 0.95rem; min-width: 3rem; text-align: center; }
+.kid-turn:disabled { opacity: 0.25; cursor: default; }
+.kid-count { color: var(--muted); }
+
+.kid-pages { cursor: pointer; user-select: none; -webkit-user-select: none; }
+.kid-page[hidden] { display: none; }
+
+.kid-picture {
+  height: 16rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 12px;
+  overflow: hidden;
+  background: var(--paper);
+}
+.kid-picture img { width: 100%; height: 100%; object-fit: contain; display: block; }
+.kid-picture.solo { margin-bottom: 1.5rem; }
+
+.kid-line {
+  font-family: var(--sans);
+  font-size: 1.7rem;
+  line-height: 1.35;
+  text-align: center;
+  margin: 1.25rem 0 0;
+  min-height: 2.7em; /* two lines, so short sentences don't shift the page */
+}
 
 .grown-up p { margin: 0 0 1.1rem; }
 
-.picture { margin: 0.5rem 0 1.5rem; }
-.picture img {
+.next-story-big {
   display: block;
-  width: 100%;
-  height: auto;
-  max-height: 24rem;
-  object-fit: contain;
-  background: var(--card);
-  border-radius: 10px;
-}
-.picture figcaption {
-  font-family: var(--sans);
-  font-size: 0.78rem;
-  color: var(--muted);
-  margin-top: 0.4rem;
-  line-height: 1.4;
-}
-
-.related ul { padding-left: 1.2rem; margin: 0; }
-.related li { margin: 0.3rem 0; }
-
-.sources {
-  font-family: var(--sans);
-  font-size: 0.85rem;
-  color: var(--muted);
-  margin-top: 2rem;
-}
-.sources summary { cursor: pointer; }
-.sources ul { padding-left: 1.2rem; }
-
-/* ---------- Page turning between stories / chapters ---------- */
-.turn {
-  display: flex;
-  justify-content: space-between;
-  gap: 1rem;
   margin-top: 2.5rem;
-  padding-top: 1rem;
-  border-top: 1px solid var(--rule);
+  padding: 1rem 1.25rem;
+  border-radius: 14px;
+  background: var(--card);
+  border: 1px solid var(--rule);
+  text-decoration: none;
   font-family: var(--sans);
-  font-size: 0.92rem;
+  font-size: 1.1rem;
+  font-weight: 600;
 }
-.turn a { text-decoration: none; max-width: 48%; }
-.turn a:last-child { text-align: right; margin-left: auto; }
+.next-story-big span {
+  display: block;
+  font-weight: normal;
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--muted);
+}
+
+.credits {
+  margin-top: 2rem;
+  font-family: var(--sans);
+  font-size: 0.75rem;
+  color: var(--muted);
+}
+.credits summary { cursor: pointer; }
+.credits ul { padding-left: 1.1rem; }
 
 a:focus-visible, button:focus-visible, summary:focus-visible {
   outline: 2px solid var(--accent);
   outline-offset: 3px;
-}
-
-.kid-credit {
-  font-family: var(--sans);
-  font-size: 0.75rem;
-  color: var(--muted);
-  text-align: center;
-  margin: 0.5rem 0 0;
 }
