@@ -1,0 +1,356 @@
+[
+  {
+    "line": "In 1906, a huge earthquake shook San Francisco.",
+    "candidates": [
+      {
+        "file": "Sanfranciscoearthquake1906.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Sanfranciscoearthquake1906.jpg/960px-Sanfranciscoearthquake1906.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1408,
+        "height": 1090,
+        "description": "San Francisco, California, United States. Smoldering after the 1906 earthquake, called the Friscoquake. Taken from the tower of the Union Ferry Building. Market",
+        "license": "Public domain",
+        "query": "1906 San Francisco earthquake"
+      },
+      {
+        "file": "979 Market Street after San Francisco Earthquake 1906.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/979_Market_Street_after_San_Francisco_Earthquake_1906.jpg/960px-979_Market_Street_after_San_Francisco_Earthquake_1906.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1558,
+        "height": 2205,
+        "description": "Aftermath of 1906 San Francisco Earthquake. A view of the front panel of a store that reads \"Ale Bros. Inc.\" that is severely damaged, almost hollow. Rubble and",
+        "license": "Public domain",
+        "query": "San Francisco 1906 earthquake damage street"
+      },
+      {
+        "file": "San Francisco Fire Sacramento Street 1906-04-18.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/San_Francisco_Fire_Sacramento_Street_1906-04-18.jpg/960px-San_Francisco_Fire_Sacramento_Street_1906-04-18.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 3599,
+        "height": 2141,
+        "description": "San Francisco earthquake of 1906. Looking Down Sacramento St., 1906. [verso:] \"San Francisco: April 18, 1906.\" From As I Remember by local photographer Arnold G",
+        "license": "Public domain",
+        "query": "San Francisco earthquake 1906 photo"
+      },
+      {
+        "file": "Post-and-Grant-Avenue-Look.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Post-and-Grant-Avenue-Look.jpg/960px-Post-and-Grant-Avenue-Look.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 2367,
+        "height": 1500,
+        "description": "San Francisco Earthquake of 1906: Ruins in vicinity of Post and Grant Avenue. Looking northeast.",
+        "license": "Public domain",
+        "query": "1906 San Francisco earthquake"
+      },
+      {
+        "file": "Willard Worden Earthquake Damage to Union Street, 1906.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Willard_Worden_Earthquake_Damage_to_Union_Street%2C_1906.jpg/960px-Willard_Worden_Earthquake_Damage_to_Union_Street%2C_1906.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 4000,
+        "height": 3073,
+        "description": "Willard Worden Earthquake Damage to Union Street, 1906, gelatin silver print, SFMOMA.",
+        "license": "Public domain",
+        "query": "San Francisco 1906 earthquake damage street"
+      },
+      {
+        "file": "San Francisco earthquake and fire of 1906, Looking Down Sacramento Street, 3c28020u.tif",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/San_Francisco_earthquake_and_fire_of_1906%2C_Looking_Down_Sacramento_Street%2C_3c28020u.tif/lossy-page1-960px-San_Francisco_earthquake_and_fire_of_1906%2C_Looking_Down_Sacramento_Street%2C_3c28020u.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 4096,
+        "height": 3278,
+        "description": "San Francisco earthquake and fire of 1906. Looking Down Sacramento Street, April 18, 1906.",
+        "license": "Public domain",
+        "query": "San Francisco earthquake 1906 photo"
+      }
+    ]
+  },
+  {
+    "line": "The ground moved along a giant crack, called a fault.",
+    "candidates": [
+      {
+        "file": "San Andreas Fault Aerial View.gif",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/e/ef/San_Andreas_Fault_Aerial_View.gif?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 300,
+        "height": 439,
+        "description": "An aerial view of the San Andreas Fault in the Carrizo Plain, Central California",
+        "license": "Public domain",
+        "query": "San Andreas Fault"
+      },
+      {
+        "file": "San Andreas Fault, Carrizo Plain National Monument, California (21394880568).jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/San_Andreas_Fault%2C_Carrizo_Plain_National_Monument%2C_California_%2821394880568%29.jpg/960px-San_Andreas_Fault%2C_Carrizo_Plain_National_Monument%2C_California_%2821394880568%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 4000,
+        "height": 3000,
+        "description": "The San Andreas Fault is a continental transform fault that extends roughly 1300 km (810 miles) through California. It forms the tectonic boundary between the P",
+        "license": "CC BY-SA 2.0",
+        "query": "San Andreas Fault Carrizo Plain"
+      },
+      {
+        "file": "Fault line trees(1).jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/1/16/Fault_line_trees%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 660,
+        "height": 495,
+        "description": "The rupture of the earth’s surface is clearly visible in this aerial shot of the Greendale Fault, around 7 kilometres west-north-west of Burnham township. This ",
+        "license": "CC BY 3.0",
+        "query": "fault line aerial"
+      },
+      {
+        "file": "Aerial-SanAndreas-CarrizoPlain.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Aerial-SanAndreas-CarrizoPlain.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 829,
+        "height": 768,
+        "description": "Aerial photo of San Andreas Fault looking northwest onto the Carrizo Plain with Soda Lake visible at the upper left.",
+        "license": "CC BY 3.0",
+        "query": "San Andreas Fault"
+      },
+      {
+        "file": "Kluft-photo-Carrizo-Plain-Nov-2007-Img 0327.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Kluft-photo-Carrizo-Plain-Nov-2007-Img_0327.jpg/960px-Kluft-photo-Carrizo-Plain-Nov-2007-Img_0327.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 3072,
+        "height": 2048,
+        "description": "San Andreas Fault in the Carrizo Plain, aerial view from 8500 feet altitude",
+        "license": "CC BY-SA 4.0",
+        "query": "San Andreas Fault Carrizo Plain"
+      },
+      {
+        "file": "1948 Fukui Earthquake Fault on aerial photograph.png",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/1948_Fukui_Earthquake_Fault_on_aerial_photograph.png/960px-1948_Fukui_Earthquake_Fault_on_aerial_photograph.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1199,
+        "height": 1799,
+        "description": "The 1948 Fukui Earthquake Fault, shown in red dotted line. This map is a composite of aerial photograph in the 1960s and hillshade map of the Geospatial Informa",
+        "license": "CC BY 4.0",
+        "query": "fault line aerial"
+      }
+    ]
+  },
+  {
+    "line": "Then fires started, and there was no water to put them out.",
+    "candidates": [
+      {
+        "file": "Post-and-Grant-Avenue-Look.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Post-and-Grant-Avenue-Look.jpg/960px-Post-and-Grant-Avenue-Look.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 2367,
+        "height": 1500,
+        "description": "San Francisco Earthquake of 1906: Ruins in vicinity of Post and Grant Avenue. Looking northeast.",
+        "license": "Public domain",
+        "query": "San Francisco 1906 fire"
+      },
+      {
+        "file": "San Francisco Earthquake of 1906, Burning of San Francisco. Mission District - NARA - 524395.tif",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/San_Francisco_Earthquake_of_1906%2C_Burning_of_San_Francisco._Mission_District_-_NARA_-_524395.tif/lossy-page1-960px-San_Francisco_Earthquake_of_1906%2C_Burning_of_San_Francisco._Mission_District_-_NARA_-_524395.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 2000,
+        "height": 1682,
+        "description": "",
+        "license": "Public domain",
+        "query": "San Francisco burning 1906"
+      },
+      {
+        "file": "San Francisco Fire Sacramento Street 1906-04-18.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/San_Francisco_Fire_Sacramento_Street_1906-04-18.jpg/960px-San_Francisco_Fire_Sacramento_Street_1906-04-18.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 3599,
+        "height": 2141,
+        "description": "San Francisco earthquake of 1906. Looking Down Sacramento St., 1906. [verso:] \"San Francisco: April 18, 1906.\" From As I Remember by local photographer Arnold G",
+        "license": "Public domain",
+        "query": "San Francisco fire 1906 Sacramento Street"
+      },
+      {
+        "file": "San Francisco in ruin edit2.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/San_Francisco_in_ruin_edit2.jpg/960px-San_Francisco_in_ruin_edit2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 7000,
+        "height": 2748,
+        "description": "San Francisco lies in ruins on May 28, 1906, about six weeks after the 1906 San Francisco earthquake and fire. It was taken from a camera suspended on a kite, p",
+        "license": "Public domain",
+        "query": "San Francisco 1906 fire"
+      },
+      {
+        "file": "San Francisco Earthquake of 1906, Burning of San Francisco. Looking toward the Bay - NARA - 524394.tif",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/San_Francisco_Earthquake_of_1906%2C_Burning_of_San_Francisco._Looking_toward_the_Bay_-_NARA_-_524394.tif/lossy-page1-960px-San_Francisco_Earthquake_of_1906%2C_Burning_of_San_Francisco._Looking_toward_the_Bay_-_NARA_-_524394.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 2000,
+        "height": 1678,
+        "description": "",
+        "license": "Public domain",
+        "query": "San Francisco burning 1906"
+      },
+      {
+        "file": "San Francisco earthquake and fire of 1906, Looking Down Sacramento Street, 3c28020u.tif",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/San_Francisco_earthquake_and_fire_of_1906%2C_Looking_Down_Sacramento_Street%2C_3c28020u.tif/lossy-page1-960px-San_Francisco_earthquake_and_fire_of_1906%2C_Looking_Down_Sacramento_Street%2C_3c28020u.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 4096,
+        "height": 3278,
+        "description": "San Francisco earthquake and fire of 1906. Looking Down Sacramento Street, April 18, 1906.",
+        "license": "Public domain",
+        "query": "San Francisco fire 1906 Sacramento Street"
+      }
+    ]
+  },
+  {
+    "line": "Many people camped in tents in the parks.",
+    "candidates": [
+      {
+        "file": "San Francisco Earthquake of 1906, Refugee camp, Presidio - NARA - 524414.tif",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/San_Francisco_Earthquake_of_1906%2C_Refugee_camp%2C_Presidio_-_NARA_-_524414.tif/lossy-page1-960px-San_Francisco_Earthquake_of_1906%2C_Refugee_camp%2C_Presidio_-_NARA_-_524414.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 2000,
+        "height": 1730,
+        "description": "",
+        "license": "Public domain",
+        "query": "San Francisco 1906 refugee camp"
+      },
+      {
+        "file": "Camp in Golden Gate Park Under Military Control After the 1906 San Francisco Earthquake.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Camp_in_Golden_Gate_Park_Under_Military_Control_After_the_1906_San_Francisco_Earthquake.jpg/960px-Camp_in_Golden_Gate_Park_Under_Military_Control_After_the_1906_San_Francisco_Earthquake.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 2483,
+        "height": 1819,
+        "description": "Photograph of a Camp in Golden Gate Park Under Military Control After the 1906 San Francisco Earthquake, 1906",
+        "license": "Public domain",
+        "query": "Golden Gate Park 1906 tents"
+      },
+      {
+        "file": "San Francisco earthquake- Aged, bearded man seated in rocking chair in foregrd.; tents; ruins in background. LCCN2002697758.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/San_Francisco_earthquake-_Aged%2C_bearded_man_seated_in_rocking_chair_in_foregrd.%3B_tents%3B_ruins_in_background._LCCN2002697758.jpg/960px-San_Francisco_earthquake-_Aged%2C_bearded_man_seated_in_rocking_chair_in_foregrd.%3B_tents%3B_ruins_in_background._LCCN2002697758.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1536,
+        "height": 995,
+        "description": "Title: San Francisco earthquake: Aged, bearded man seated in rocking chair in foregrd.; tents; ruins in background. Abstract/medium: 1 photographic print on ste",
+        "license": "Public domain",
+        "query": "earthquake refugees 1906 tents"
+      },
+      {
+        "file": "San Francisco Earthquake of 1906, Jefferson Square refugee camp - NARA - 522960.tif",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/San_Francisco_Earthquake_of_1906%2C_Jefferson_Square_refugee_camp_-_NARA_-_522960.tif/lossy-page1-960px-San_Francisco_Earthquake_of_1906%2C_Jefferson_Square_refugee_camp_-_NARA_-_522960.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 2000,
+        "height": 1462,
+        "description": "",
+        "license": "Public domain",
+        "query": "San Francisco 1906 refugee camp"
+      },
+      {
+        "file": "Refugees' Camp at ball grounds in Golden Gate Park (NYPL b11707478-G90F002 121F).tiff",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Refugees%27_Camp_at_ball_grounds_in_Golden_Gate_Park_%28NYPL_b11707478-G90F002_121F%29.tiff/lossy-page1-960px-Refugees%27_Camp_at_ball_grounds_in_Golden_Gate_Park_%28NYPL_b11707478-G90F002_121F%29.tiff.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 3072,
+        "height": 1746,
+        "description": "Refugees' Camp at ball grounds in Golden Gate Park.",
+        "license": "Public domain",
+        "query": "Golden Gate Park 1906 tents"
+      },
+      {
+        "file": "The refugee camps and shelters at Ft. Mason after the earthquake and fire disaster, San Francisco (NYPL b11707375-G90F001 034F).tiff",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/The_refugee_camps_and_shelters_at_Ft._Mason_after_the_earthquake_and_fire_disaster%2C_San_Francisco_%28NYPL_b11707375-G90F001_034F%29.tiff/lossy-page1-960px-The_refugee_camps_and_shelters_at_Ft._Mason_after_the_earthquake_and_fire_disaster%2C_San_Francisco_%28NYPL_b11707375-G90F001_034F%29.tiff.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 3072,
+        "height": 1777,
+        "description": "The refugee camps and shelters at Ft. Mason after the earthquake and fire disaster, San Francisco.",
+        "license": "Public domain",
+        "query": "earthquake refugees 1906 tents"
+      }
+    ]
+  },
+  {
+    "line": "They rebuilt the city, better than before.",
+    "candidates": [
+      {
+        "file": "Palace of Fine Arts (16794p).jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Palace_of_Fine_Arts_%2816794p%29.jpg/960px-Palace_of_Fine_Arts_%2816794p%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 10074,
+        "height": 6252,
+        "description": "Morning golden hour at the Palace of Fine Arts in San Francisco, United States. 18-frame panorama.",
+        "license": "CC BY-SA 4.0",
+        "query": "Palace of Fine Arts"
+      },
+      {
+        "file": "Panama-Pacific International Exposition - Pavilion of Cuba.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Panama-Pacific_International_Exposition_-_Pavilion_of_Cuba.jpg/960px-Panama-Pacific_International_Exposition_-_Pavilion_of_Cuba.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1600,
+        "height": 1007,
+        "description": "Photomechanical print (postcard) : halftone, tinted Divided back",
+        "license": "Public domain",
+        "query": "Panama-Pacific Exposition 1915"
+      },
+      {
+        "file": "San Francisco 1915 Panama-Pacific International Exposition 1915 San Diego Panama-California Exposition (1915) (14594845919).jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/San_Francisco_1915_Panama-Pacific_International_Exposition_1915_San_Diego_Panama-California_Exposition_%281915%29_%2814594845919%29.jpg/960px-San_Francisco_1915_Panama-Pacific_International_Exposition_1915_San_Diego_Panama-California_Exposition_%281915%29_%2814594845919%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 4122,
+        "height": 2508,
+        "description": "Identifier: C1002013168 (find matches) Title: San Francisco 1915 Panama-Pacific International Exposition 1915 San Diego Panama-California Exposition Year: 1915 ",
+        "license": "No restrictions",
+        "query": "San Francisco 1915 Exposition"
+      },
+      {
+        "file": "Palace of Fine Arts San Francisco January 2014 003.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Palace_of_Fine_Arts_San_Francisco_January_2014_003.jpg/960px-Palace_of_Fine_Arts_San_Francisco_January_2014_003.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 4800,
+        "height": 3000,
+        "description": "Palace of Fine Arts, San Francisco, California.",
+        "license": "CC BY-SA 4.0",
+        "query": "Palace of Fine Arts"
+      },
+      {
+        "file": "Panama-Pacific International Exposition - Indiana State Building 01.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Panama-Pacific_International_Exposition_-_Indiana_State_Building_01.jpg/960px-Panama-Pacific_International_Exposition_-_Indiana_State_Building_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1600,
+        "height": 1021,
+        "description": "Photomechanical print (postcard) : halftone, tinted Divided back",
+        "license": "Public domain",
+        "query": "Panama-Pacific Exposition 1915"
+      },
+      {
+        "file": "Department of the Interior Bureau of Mines exhibit, Panama-Pacific International Exposition, San Francisco, 1915.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Department_of_the_Interior_Bureau_of_Mines_exhibit%2C_Panama-Pacific_International_Exposition%2C_San_Francisco%2C_1915.jpg/960px-Department_of_the_Interior_Bureau_of_Mines_exhibit%2C_Panama-Pacific_International_Exposition%2C_San_Francisco%2C_1915.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1200,
+        "height": 954,
+        "description": "Department of the Interior Bureau of Mines exhibit at the Panama-Pacific International Exposition, San Francisco, California, 1915. Also see Record Unit 95, Box",
+        "license": "CC0",
+        "query": "San Francisco 1915 Exposition"
+      }
+    ]
+  },
+  {
+    "line": "Today, buildings are made to sway without falling down.",
+    "candidates": [
+      {
+        "file": "San Francisco from Twin Peaks September 2013 panorama 5 edit.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/San_Francisco_from_Twin_Peaks_September_2013_panorama_5_edit.jpg/960px-San_Francisco_from_Twin_Peaks_September_2013_panorama_5_edit.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 7800,
+        "height": 3250,
+        "description": "Two-segment panorama of the San Francisco skyline, as seen from Twin Peaks.",
+        "license": "CC BY-SA 3.0",
+        "query": "San Francisco skyline"
+      },
+      {
+        "file": "SF Transamerica full CA.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/SF_Transamerica_full_CA.jpg/960px-SF_Transamerica_full_CA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 3000,
+        "height": 5221,
+        "description": "Transamerica building, downtown San Francisco, CA, USA. Photo taken from Coit tower.",
+        "license": "CC BY-SA 2.5",
+        "query": "Transamerica Pyramid"
+      },
+      {
+        "file": "San Francisco City Hall as seen from 100 Van Ness at dusk (wide).jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/San_Francisco_City_Hall_as_seen_from_100_Van_Ness_at_dusk_%28wide%29.jpg/960px-San_Francisco_City_Hall_as_seen_from_100_Van_Ness_at_dusk_%28wide%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 14152,
+        "height": 3992,
+        "description": "San Francisco City Hall as seen from 100 Van Ness Avenue at dusk.",
+        "license": "CC BY-SA 4.0",
+        "query": "San Francisco city"
+      },
+      {
+        "file": "Painted Ladies San Francisco January 2013 panorama 2.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Painted_Ladies_San_Francisco_January_2013_panorama_2.jpg/960px-Painted_Ladies_San_Francisco_January_2013_panorama_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 8000,
+        "height": 3200,
+        "description": "A two-segment panorama of the Painted Ladies in the city of San Francisco with the skyline of the city in the background.",
+        "license": "CC BY-SA 3.0",
+        "query": "San Francisco skyline"
+      },
+      {
+        "file": "South face of the Transamerica Pyramid, 2017.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/South_face_of_the_Transamerica_Pyramid%2C_2017.jpg/960px-South_face_of_the_Transamerica_Pyramid%2C_2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 7682,
+        "height": 4786,
+        "description": "The south face of the Transamerica Pyramid as seen in 2017.",
+        "license": "CC BY-SA 4.0",
+        "query": "Transamerica Pyramid"
+      },
+      {
+        "file": "San Francisco City Hall September 2013 panorama 3.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/San_Francisco_City_Hall_September_2013_panorama_3.jpg/960px-San_Francisco_City_Hall_September_2013_panorama_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 8000,
+        "height": 5000,
+        "description": "Twelve-segment panorama of San Francisco City Hall, San Francisco, early morning.",
+        "license": "CC BY-SA 3.0",
+        "query": "San Francisco city"
+      }
+    ]
+  }
+]
