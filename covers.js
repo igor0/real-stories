@@ -9,7 +9,8 @@ window.COVERS = {
     'Living Things': ['monarch-butterfly-migration-urquhart', 5],
     'Inventions': ['wright-brothers-first-powered-flights-1903', 5],
     'Computers': ['vacuum-tubes-to-silicon-chip', 2],
-    'Space Travel': ['apollo-8-and-earthrise-1968', 5]
+    'Space Travel': ['apollo-8-and-earthrise-1968', 5],
+    'Everyday Things': ['the-postage-stamp-rowland-hill-1840', 4]
   },
   stories: {
     // Medicine
@@ -104,6 +105,22 @@ window.COVERS = {
     'mars-rovers-and-ingenuity-helicopter': 6,
     'rosetta-and-philae-comet-landing-2014': 3,
     'rockets-that-land-booster-recovery': 6,
-    'james-webb-space-telescope-unfolding': 6
+    'james-webb-space-telescope-unfolding': 6,
+    // Everyday Things
+    'the-alphabet-phoenician-to-roman': 2,
+    'money-coins-and-paper-currency': 3,
+    'zero-and-our-numbers': 6,
+    'why-english-has-two-words-cow-beef-pig-pork': 2,
+    'chocolate-cacao-to-chocolate-bar': 1,
+    'the-potato-andes-to-europe-and-ireland': 2,
+    'calendar-and-missing-days-1582': 3,
+    'the-metre-french-revolution-measurement': 5,
+    'food-in-cans-appert-and-can-opener': 6,
+    'the-bicycle-karl-drais-1817': 3,
+    'the-postage-stamp-rowland-hill-1840': 4,
+    'great-stink-london-sewers-1858': 2,
+    'time-zones-1883-railroads': 6,
+    'the-teddy-bear-1902': 5,
+    'velcro-george-de-mestral-1941': 2
   }
 };

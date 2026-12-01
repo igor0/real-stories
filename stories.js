@@ -7543,10 +7543,21 @@ window.STORIES = [
     "chapter": "Everyday Things",
     "year": -1000,
     "when": "About 1000 BC",
-    "kids": [],
+    "kids": [
+      "Long ago, writing used hundreds of little pictures.",
+      "Then people had a clever idea: one sign for each sound!",
+      "Phoenician sailors carried their letters across the sea.",
+      "The Greeks added letters for vowels, like a and o.",
+      "The Romans gave us the capital letters we use today.",
+      "The letter A was once an ox’s head, upside down!"
+    ],
     "story": [
-      "Imagine having to memorize thousands of picture symbols or hundreds of different signs just to write a grocery list.",
-      "Around 1000 BC, Phoenician traders used a compact set of around twenty-two symbols mostly for consonant sounds, which made writing much easier to learn for trade. Greeks adapted the letters and added clear signs for vowels, and Romans refined the shapes into the capitals we use today—where the letter A began as a sketch of an ox's head tipped sideways."
+      "The first writing, in Mesopotamia and Egypt more than five thousand years ago, used hundreds of different signs. Some stood for whole words, some for syllables. Egyptian hieroglyphs included pictures of birds, eyes, feet and snakes. Learning them took years, so only a few people, called scribes, could read and write.",
+      "Almost four thousand years ago, workers in the deserts of Sinai and Egypt, who spoke a language related to Hebrew, had a clever idea. They borrowed a few Egyptian pictures and used each one for just the first sound of its name in their own language. A picture of an ox’s head, \"alep\", stood for the sound at the start of \"alep\". A picture of a house, \"bet\", stood for \"b\". With only a couple of dozen signs, you could write any word you could say. This was the first alphabet.",
+      "The Phoenicians, a people of sailors and traders living on the coast of what is now Lebanon, used an alphabet of 22 letters, all for consonant sounds, by about 1000 BC. As they sailed around the Mediterranean, buying and selling, their alphabet spread.",
+      "The Greeks borrowed it, and made an important change: they used some letters for vowel sounds, like a, e and o. The first two Greek letters, alpha and beta, gave us the word \"alphabet\". The Greek alphabet was passed to the Etruscans in Italy, and from them to the Romans, who shaped the letters into the capital letters we still use. Small letters came later, in the Middle Ages, to write faster.",
+      "You can still see the old pictures hiding in our letters. Turn a capital A upside down and you can see the ox’s head with its two horns. O was an eye. M came from waves of water. B was a house.",
+      "Today, the Latin alphabet, the one in this book, is used by billions of people, and it is a great-great-grandchild of those workers’ pictures in the desert."
     ],
     "connectsTo": [
       "gutenberg-movable-type-and-jikji",
@@ -7567,6 +7578,26 @@ window.STORIES = [
     "imageArticles": [
       "Alphabet",
       "Proto-Sinaitic script"
+    ],
+    "kidPictures": [
+      [
+        "File:Hieroglyphs from the tomb of Seti I.jpg"
+      ],
+      [
+        "File:Proto-sinaitic-phoenician-latin-alphabet.jpg"
+      ],
+      [
+        "File:Haifa-maritime-museum-Phoenician-merchant-ship-1.jpg"
+      ],
+      [
+        "File:Greek inscription on a stone slab, Roman Age, AM Apeiranthos, 176949.jpg"
+      ],
+      [
+        "File:Trajan (2959610060).jpg"
+      ],
+      [
+        "File:Ox head in Baths of Diocletian.JPG"
+      ]
     ]
   },
   {
@@ -7575,10 +7606,21 @@ window.STORIES = [
     "chapter": "Everyday Things",
     "year": -600,
     "when": "About 600 BC",
-    "kids": [],
+    "kids": [
+      "Long ago, people traded things: fish for bread, or shells for beads.",
+      "Some people used shells as money!",
+      "In Lydia, kings made the first coins, stamped with a lion.",
+      "Soon, people everywhere used coins.",
+      "In China, people started using paper money.",
+      "Money works because everyone agrees to trust it."
+    ],
     "story": [
-      "Trading goods directly works fine until you have shoes to trade and want bread from a baker who already has enough shoes—or until you have to weigh bits of silver on a scale every time you buy something.",
-      "In the kingdom of Lydia in western Anatolia around the 600s BC, rulers stamped small lumps of electrum (a natural gold-silver alloy) with official marks so people could trust their weight and value without re-weighing every time. Centuries later in China, merchants and governments began using paper money, which amazed European travelers like Marco Polo."
+      "Long ago, people traded things directly. If you had fish and wanted bread, you had to find a baker who wanted fish. That is called barter. It works, but it’s awkward: what if the baker doesn’t want fish today?",
+      "So people began using things that everyone wanted and that were easy to carry and count, like shells, beads, salt or lumps of metal. Little cowrie shells were used as money in many parts of Africa and Asia for thousands of years. Silver was popular too, but you had to weigh it every time you bought something, and check it wasn’t mixed with something cheaper.",
+      "Around 600 BC, in the kingdom of Lydia, in what is now Turkey, someone had a good idea. The kings took lumps of electrum, a natural mix of gold and silver found in the local river, made each lump the same weight, and stamped it with the royal sign, a lion’s head. Now people could just count coins instead of weighing metal. These are the oldest coins we know of. A later king of Lydia, Croesus, made coins of pure gold and pure silver, and was so rich that people still say \"as rich as Croesus.\"",
+      "Coins spread to the Greeks, the Persians and the Romans. In China, people used bronze coins with square holes in the middle, so they could be strung together on a cord.",
+      "But metal coins are heavy. In China about a thousand years ago, merchants began leaving their heavy strings of coins with a trusted shop and carrying paper receipts instead. Soon the government printed its own paper money. When the traveler Marco Polo came to China in the 1200s, he was amazed that people accepted pieces of paper as if they were gold.",
+      "Money works because everyone agrees to trust it. Today, much of our money isn’t coins or paper at all, but numbers stored in bank computers, moved around with cards and phones."
     ],
     "connectsTo": [
       "gutenberg-movable-type-and-jikji",
@@ -7599,6 +7641,26 @@ window.STORIES = [
     "imageArticles": [
       "Electrum",
       "Lydia"
+    ],
+    "kidPictures": [
+      [
+        "File:Great Fish market - Jan Brueghel (I).jpg"
+      ],
+      [
+        "File:Cowrie shell.jpg"
+      ],
+      [
+        "File:Lydian stater with lion facing bull.jpg"
+      ],
+      [
+        "File:A collection of Ancient Greek silver coins.jpg"
+      ],
+      [
+        "File:Yuan dynasty banknote with its printing plate 1287.jpg"
+      ],
+      [
+        "File:Euro coins and banknotes (cropped).jpg"
+      ]
     ]
   },
   {
@@ -7607,10 +7669,21 @@ window.STORIES = [
     "chapter": "Everyday Things",
     "year": 628,
     "when": "AD 628–1202",
-    "kids": [],
+    "kids": [
+      "Romans wrote numbers with letters, like X for ten.",
+      "That made sums very hard!",
+      "In India, people used just ten signs, including zero.",
+      "Zero means \"nothing here.\" It made math much easier!",
+      "Traders and scholars carried these numbers to Europe.",
+      "Today, everyone uses them, even computers!"
+    ],
     "story": [
-      "Try multiplying CXXIV by XVIII in your head using Roman numerals—even keeping columns straight gets messy fast.",
-      "Mathematicians in India developed a place-value system using nine digits plus zero—a breakthrough that lets the same digit mean ones, tens, or hundreds depending on its spot and treats zero as a real value. Through scholars in Baghdad like al-Khwarizmi and later Leonardo of Pisa (Fibonacci) in his 1202 book Liber Abaci, these numerals spread through Europe and made everyday arithmetic vastly simpler."
+      "The Romans wrote numbers with letters: I for one, V for five, X for ten, L for fifty, C for a hundred, M for a thousand. 1,888 was MDCCCLXXXVIII. Try adding or multiplying numbers like that! Romans did their sums on counting boards with pebbles, and just wrote down the answers.",
+      "In India, by about 1,500 years ago, mathematicians had a much better system. They used only ten signs, for one to nine and nothing. Where a digit stood told you what it was worth. In 333, the first 3 means three hundred, the second thirty and the last three. And to write a number like 305, you need a sign meaning \"nothing here\": zero.",
+      "Other people, like the Babylonians and the Maya, had used a mark to show an empty place. But Indian mathematicians went further and treated zero as a real number. In 628, a mathematician named Brahmagupta wrote down rules for it: a number plus zero is the same number; a number minus itself is zero; a number times zero is zero.",
+      "The Indian numbers traveled west. Around 825, a scholar in Baghdad named al-Khwarizmi wrote a book explaining how to calculate with them. His name, turned into Latin, gave us the word \"algorithm\", a list of steps for solving a problem.",
+      "In Europe, they arrived with a young Italian named Leonardo of Pisa, often called Fibonacci. As a boy, he went to North Africa, where his father worked, and learned the \"Indian method\" of numbers from Arab merchants. In 1202 he wrote a book, Liber Abaci, the Book of Calculation, showing how much easier it made business. Not everyone trusted the new numbers: in 1299 the city of Florence banned them in official account books, because a 0 could easily be changed into a 6 or a 9.",
+      "But over the next few hundred years, the Hindu-Arabic numbers won. Today, they are used all over the world, and zero, the number for nothing, is one of the most important ideas in mathematics. Every computer runs on just two digits: 0 and 1."
     ],
     "connectsTo": [
       "shannon-binary-logic-1s-and-0s",
@@ -7632,6 +7705,26 @@ window.STORIES = [
     ],
     "imageArticles": [
       "Hindu–Arabic numeral system"
+    ],
+    "kidPictures": [
+      [
+        "File:Colosseum-Entrance LIII.jpg"
+      ],
+      [
+        "File:Counting board with calculi.jpg"
+      ],
+      [
+        "File:Bakhshali numerals 1.jpg"
+      ],
+      [
+        "File:Bakhshali manuscript zero detail.jpg"
+      ],
+      [
+        "File:Liber abbaci magliab f124r.jpg"
+      ],
+      [
+        "File:Citizen SLD-100NR calculator.jpg"
+      ]
     ]
   },
   {
@@ -7640,10 +7733,21 @@ window.STORIES = [
     "chapter": "Everyday Things",
     "year": 1066,
     "when": "1066",
-    "kids": [],
+    "kids": [
+      "Why is a cow called \"beef\" when we eat it?",
+      "Long ago, a duke from France sailed to England and became king.",
+      "The lords in the castles spoke French.",
+      "The farmers, who cared for the animals, spoke English: cow, pig, sheep.",
+      "The lords, who ate the meat, used French words: boeuf, porc, mouton.",
+      "So in English, we say beef, pork, and mutton!"
+    ],
     "story": [
-      "Ever wonder why a farm animal has one name in English—cow, pig, sheep, calf—but the meat on a plate has a different name: beef, pork, mutton, veal?",
-      "After the Norman Conquest of England in 1066, French-speaking Norman lords became the ruling class while most farmers and herders kept speaking Old English. English speakers who cared for the animals kept words like cow and pig, while French words—boeuf, porc, mouton—became the names for meat served at noble tables."
+      "In English, many farm animals have two names. When it’s alive and in the field, it’s a cow, a pig, a sheep or a calf. When it’s cooked on a plate, it’s beef, pork, mutton or veal. Why?",
+      "The answer goes back almost a thousand years, to 1066. That year, William, Duke of Normandy, in northern France, crossed the sea with an army, won the Battle of Hastings, and became King of England. People call him William the Conqueror. The Bayeux Tapestry, a long embroidered cloth about seventy meters long, tells the story in pictures.",
+      "William gave the land of England to his Norman lords. They spoke a kind of French, and for about three hundred years, the kings, nobles and lawyers of England spoke French, while most ordinary people, the farmers and shepherds, kept speaking English.",
+      "The people who looked after the animals used their old English words: cow, swine, sheep, calf, deer. But the people who ate the meat at grand tables in the castles used French words. In French, a cow was \"boeuf\", a pig \"porc\", a sheep \"mouton\", a calf \"veau\". Over time, those French words came into English, but only for the meat: beef, pork, mutton, veal. The writer Walter Scott pointed this out two hundred years ago in his novel Ivanhoe.",
+      "The pattern isn’t perfect. Chicken is the same alive or cooked, and nobody is quite sure every pair came about exactly this way. But it shows how history hides inside the words we use.",
+      "It wasn’t just food. Thousands of French words came into English after 1066, like castle, judge, prince, jury and dinner. That’s why English often has two words for similar things, a plainer old English one and a fancier French one: like \"ask\" and \"inquire\", or \"kingly\" and \"royal\"."
     ],
     "connectsTo": [
       "joan-of-arc-1429-1431",
@@ -7661,6 +7765,26 @@ window.STORIES = [
     ],
     "imageArticles": [
       "Bayeux Tapestry"
+    ],
+    "kidPictures": [
+      [
+        "File:Grazing cows near Ales Stenar.jpg"
+      ],
+      [
+        "File:Bayeux Tapestry Scene 34 (cropped).png"
+      ],
+      [
+        "File:Rochester Castle Keep and Bailey 0038stcp.JPG"
+      ],
+      [
+        "File:Pigs on a farm in Rust, Burgenland, Austria, 20220425 1354 5124.jpg"
+      ],
+      [
+        "File:15th century French banqueting.jpg"
+      ],
+      [
+        "File:Roast topside of beef.jpg"
+      ]
     ]
   },
   {
@@ -7669,10 +7793,21 @@ window.STORIES = [
     "chapter": "Everyday Things",
     "year": 1520,
     "when": "1500s–1847",
-    "kids": [],
+    "kids": [
+      "Chocolate comes from the beans of the cacao tree.",
+      "Long ago, the Maya and Aztecs made a bitter chocolate drink.",
+      "Cacao beans were so precious, people used them as money!",
+      "In Europe, people added sugar and drank it hot.",
+      "Then someone made the first chocolate bar.",
+      "Today, chocolate is one of the world’s favorite treats!"
+    ],
     "story": [
-      "Today's sweet chocolate bar started out thousands of years ago in Mesoamerica as a bitter, earthy drink made from roasted, ground cacao beans—often seasoned with chili, spices, or cornmeal rather than sugar.",
-      "When cacao reached Europe via Spanish voyages in the 1500s, people began sweetening the hot drink with sugar and honey. Later, presses that squeezed out cocoa butter and new mixing techniques allowed makers—such as J. S. Fry & Sons in 1847—to produce solid eating chocolate bars."
+      "Chocolate comes from the seeds of the cacao tree, which grows in hot, rainy forests. Its big pods, about the size of a football, grow straight out of the trunk. Inside are about forty bitter beans in a sweet white pulp.",
+      "People in Central and South America were using cacao more than three thousand years ago. The Maya and later the Aztecs made a frothy, bitter drink from roasted, ground cacao beans mixed with water, chili peppers, vanilla or cornmeal. They poured it from one cup to another, held high, to make foam. For the Aztecs, cacao beans were so valuable that they used them as money: a turkey cost about a hundred beans.",
+      "Spanish explorers arrived in the 1500s. At first, many of them found the bitter drink strange. But back in Spain, people began adding sugar and cinnamon and drinking it hot, and drinking chocolate became a fashion among the rich all over Europe. In the 1600s and 1700s, chocolate houses opened in London, where people met to drink it and talk.",
+      "For a long time, chocolate was only a drink. Cacao beans are about half fat, called cocoa butter, which made the drink greasy. In 1828, a Dutch chemist, Coenraad van Houten, invented a press that squeezed out much of the butter, leaving a powder that mixed easily with water: cocoa.",
+      "Then, in 1847, an English company, J. S. Fry and Sons, had the idea of putting some cocoa butter back, mixed with cocoa powder and sugar, to make a paste that could be pressed into a mold. It set into the first chocolate bar meant for eating. In Switzerland in 1875, Daniel Peter added milk to make milk chocolate, and in 1879 Rodolphe Lindt invented a machine that stirred chocolate for days to make it smooth and melty.",
+      "Today, most cacao is grown in West Africa and South America, often by small farmers. A cacao tree takes years to grow its first pods, and each pod has to be picked by hand."
     ],
     "connectsTo": [
       "tenochtitlan-and-cortes-1519-1521"
@@ -7685,6 +7820,26 @@ window.STORIES = [
     ],
     "imageArticles": [
       "History of chocolate"
+    ],
+    "kidPictures": [
+      [
+        "File:Cacao pods.jpg"
+      ],
+      [
+        "File:Vase with two seated monkeys and a cacao tree, Mexico or Guatemala, Central Maya area, 600-900 AD, earthenware and pigment - De Young Museum - DSC00652.JPG"
+      ],
+      [
+        "File:Theobroma cacao MHNT.BOT.2004.0.204.jpg"
+      ],
+      [
+        "File:Jean-Etienne Liotard - The Chocolate Girl - Google Art Project.jpg"
+      ],
+      [
+        "File:2023 Baton kokosowy Knoppers (2).jpg"
+      ],
+      [
+        "File:Rocky Mountain chocolates.jpg"
+      ]
     ]
   },
   {
@@ -7693,10 +7848,21 @@ window.STORIES = [
     "chapter": "Everyday Things",
     "year": 1570,
     "when": "1500s",
-    "kids": [],
+    "kids": [
+      "Potatoes first came from high mountains in South America.",
+      "Farmers there grew thousands of kinds of potatoes!",
+      "Sailors carried potatoes across the ocean to Europe.",
+      "At first, people didn’t trust them. Later, they loved them!",
+      "But one year, a sickness spoiled the potatoes, and many people went hungry.",
+      "Now people grow many kinds, to keep our food safe."
+    ],
     "story": [
-      "Long before anyone in Europe had ever seen a potato, farmers in the Andes mountains of South America had cultivated hundreds of potato varieties adapted to cool mountain weather.",
-      "After Spanish ships carried potatoes across the Atlantic in the 1500s, Europeans were slow to accept them—sometimes suspecting them because they belonged to the nightshade family—before realizing how nutritious and high-yielding they were. Yet relying heavily on one main crop carried steep risk: when a blight fungus-like organism struck in 1845, crop failure triggered a devastating famine in Ireland."
+      "The potato comes from the Andes, the high mountains of South America. About eight thousand years ago, farmers near Lake Titicaca, in what is now Peru and Bolivia, started growing wild potatoes. Over thousands of years they bred thousands of kinds: yellow, purple, red, knobbly and long, each suited to a different valley, height or weather.",
+      "High in the mountains, nights are freezing and days are sunny. The Andean people used that to make chuño: they left potatoes out to freeze at night, trampled them with their feet to squeeze out the water, and dried them in the sun. Chuño could be stored for years. The Inca Empire kept huge storehouses of it to feed people in bad years.",
+      "Spanish explorers brought potatoes to Europe in the 1500s. At first, many Europeans didn’t trust them. Potatoes grow underground, they weren’t mentioned in the Bible, and they belong to the same family as deadly nightshade. Some people grew them only as pretty flowers.",
+      "Slowly, people discovered how useful they were. Potatoes grow well in cool, wet places, give more food from a small field than wheat, and are full of vitamins. In Prussia, King Frederick the Great ordered farmers to plant them. In France, a scientist named Antoine-Augustin Parmentier, who had eaten potatoes as a prisoner of war, worked hard to make them popular. A famous story says he planted a field of potatoes and had it guarded by soldiers by day, so people thought they must be valuable and came to steal them at night, but it may not be true.",
+      "In Ireland, poor families came to depend on potatoes for almost all their food, and they mostly grew just one kind. In 1845, a plant disease called blight arrived. It turned the potatoes black and rotten in the ground, year after year. About a million people died in the Great Famine, and more than a million left Ireland, many for America.",
+      "The famine taught a hard lesson: growing many different kinds of a crop is safer than relying on just one. Today, the International Potato Center in Peru keeps thousands of kinds of potato safe, and potatoes are one of the most important foods in the world."
     ],
     "connectsTo": [
       "svalbard-global-seed-vault",
@@ -7710,6 +7876,26 @@ window.STORIES = [
     ],
     "imageArticles": [
       "History of the potato"
+    ],
+    "kidPictures": [
+      [
+        "File:Peru terrace farming.JPG"
+      ],
+      [
+        "File:Types of Potatoes in Peru.jpg"
+      ],
+      [
+        "File:Potato flowers 2016 G1.jpg"
+      ],
+      [
+        "File:The Potato Eaters - Vincent van Gogh - .jpg"
+      ],
+      [
+        "File:Late blight on potato leaf 2.jpg"
+      ],
+      [
+        "File:Variety of exotic potatoes.jpg"
+      ]
     ]
   },
   {
@@ -7718,10 +7904,21 @@ window.STORIES = [
     "chapter": "Everyday Things",
     "year": 1582,
     "when": "1582",
-    "kids": [],
+    "kids": [
+      "A year is how long the Earth takes to go around the Sun.",
+      "It takes 365 days, plus almost a quarter of a day.",
+      "So we add an extra day every four years: February 29!",
+      "But the old calendar still slowly drifted, until it was ten days off.",
+      "In 1582, ten days were skipped. The day after October 4 was October 15!",
+      "Now our calendar stays in step with the seasons."
+    ],
     "story": [
-      "Earth doesn't take an exact whole number of days to go around the Sun—it takes about 365 and a quarter days, a little bit less.",
-      "Julius Caesar's Julian calendar added a leap day every four years, which was close, yet still a few minutes too long each year—causing the calendar to drift by roughly a day every century and a quarter until spring arrived earlier on the calendar. When Pope Gregory XIII introduced the Gregorian calendar in 1582, ten calendar days were skipped in places adopting it right away, so October 4, 1582, was followed by October 15."
+      "A year is how long the Earth takes to go around the Sun. The trouble is, it isn’t a neat number of days. It takes about 365 days, 5 hours and 49 minutes, almost, but not quite, 365 and a quarter days.",
+      "The ancient Egyptians used a calendar of exactly 365 days. Every four years, it slipped a day behind the seasons, so over time the summer months drifted into winter. In 46 BC, Julius Caesar fixed the Roman calendar with the help of an astronomer from Egypt. He added an extra day every fourth year: a leap year. To catch up with the seasons, that first year had to be 445 days long, and people called it the Year of Confusion.",
+      "Caesar’s calendar was very good, but not perfect. Adding a quarter of a day every year was about eleven minutes too much. Eleven minutes a year doesn’t sound like much, but it adds up to about one whole day every 128 years. By the 1500s, the calendar had drifted ten days away from the seasons. The first day of spring was arriving around March 11 instead of March 21. That was a problem for the Church, which used the start of spring to work out the date of Easter.",
+      "Pope Gregory XIII had astronomers work out a fix. First, skip ten days to catch up. In 1582, in Catholic countries like Italy and Spain, the day after Thursday, October 4 was Friday, October 15. Ten dates simply never happened that year. Second, to stop it happening again, skip three leap years every four hundred years: years ending in 00 are not leap years, unless they can be divided by 400. So 1900 was not a leap year, but 2000 was.",
+      "Not every country changed at once. Britain and its American colonies waited until 1752, when they had to skip eleven days: September 2 was followed by September 14. Some people later claimed there were riots of people shouting \"Give us our eleven days!\", but historians think that is mostly a legend. Russia changed only in 1918, and Greece in 1923.",
+      "Our calendar today, the Gregorian calendar, is off by only about one day every three thousand years."
     ],
     "connectsTo": [
       "magellan-voyage-1519",
@@ -7740,6 +7937,26 @@ window.STORIES = [
     "imageArticles": [
       "Inter gravissimas",
       "Gregorian calendar"
+    ],
+    "kidPictures": [
+      [
+        "File:Seasons-is.jpg"
+      ],
+      [
+        "File:March Calendar Page (cropped).jpg"
+      ],
+      [
+        "File:Leap Day 2.png"
+      ],
+      [
+        "File:Spring Flowers, by Claude Monet, Cleveland Museum of Art, 1953.155.jpg"
+      ],
+      [
+        "File:Inter gravissimas.jpg"
+      ],
+      [
+        "File:Copper Beech Fagus sylvatica f. purpurea Autumn Leaves Closeup 3008px.jpg"
+      ]
     ]
   },
   {
@@ -7748,10 +7965,21 @@ window.STORIES = [
     "chapter": "Everyday Things",
     "year": 1792,
     "when": "1792",
-    "kids": [],
+    "kids": [
+      "Long ago, a \"foot\" could be a different length in every town.",
+      "French scientists wanted one measure for everyone.",
+      "They decided to measure the Earth itself.",
+      "Two astronomers spent seven years measuring.",
+      "They made the meter, and a stone meter in Paris shows it today.",
+      "Now almost the whole world measures in meters!"
+    ],
     "story": [
-      "Before standard metric units, a 'foot' or 'yard' or 'ell' wasn't always the same length from one town or kingdom to the next—making trade and science messy.",
-      "During the French Revolution in the 1790s, reformers wanted a unit of length tied to Earth itself rather than a king's foot, defining the metre as one ten-millionth of the distance from the Equator to the North Pole along the Paris meridian. Surveyors Jean-Baptiste Delambre and Pierre Méchain spent years measuring angles and distances from Dunkirk to Barcelona through wartime suspicion to establish that baseline."
+      "Two hundred and fifty years ago, in France, there were hundreds of different units of length and weight. A \"foot\" or a \"pound\" could be different from one town to the next, and merchants could cheat people by using a different measure when they bought and when they sold. Some people counted more than a quarter of a million local units in France.",
+      "During the French Revolution, people wanted to sweep away the old, unfair ways. In 1791, French scientists proposed a new unit of length, the metre, that would belong to everyone, \"for all people, for all time.\" It would come not from a king’s foot but from the Earth itself: one ten-millionth of the distance from the North Pole to the Equator.",
+      "Of course, nobody could walk from the North Pole to the Equator. But if you carefully measured a long piece of that line, you could work out the rest. So in 1792 two astronomers set out to measure the line running through Paris, from Dunkirk on the north coast of France to Barcelona in Spain. Jean-Baptiste Delambre went north and Pierre Méchain went south, measuring angles between church towers and hilltops with precise instruments, a method called triangulation.",
+      "It took them seven years. France was in turmoil and at war. They were arrested as spies, their signal towers were knocked down, and Méchain was badly injured in an accident. Méchain also discovered a tiny mistake in his own measurements, and it troubled him for the rest of his life; he kept it secret.",
+      "In 1799, a bar of platinum was made exactly one metre long and kept in Paris. To help people learn the new unit, marble metre measures were set into the walls of buildings in Paris, and two of them can still be seen. Later scientists found the measured line had been a tiny bit off, so the metre is about a fifth of a millimeter shorter than it was meant to be.",
+      "Today the metre is defined using the speed of light, and the metric system, with metres, kilograms and litres, is used by almost every country in the world. In the United States, people still mostly use feet and pounds, but scientists use metres."
     ],
     "connectsTo": [
       "eratosthenes-measuring-earth",
@@ -7765,6 +7993,26 @@ window.STORIES = [
     ],
     "imageArticles": [
       "History of the metre"
+    ],
+    "kidPictures": [
+      [
+        "File:Älterer Gliedermassstab.jpg"
+      ],
+      [
+        "File:11-french revolution 1789.jpg"
+      ],
+      [
+        "File:Obs-Paris-meridienne.jpg"
+      ],
+      [
+        "File:Repeating circle belonging to Dumont d'Urville-MnM 11 NA 25-IMG 5946.JPG"
+      ],
+      [
+        "File:Mètre-étalon Paris.JPG"
+      ],
+      [
+        "File:Gliedermaßstäbe.jpg"
+      ]
     ]
   },
   {
@@ -7773,10 +8021,21 @@ window.STORIES = [
     "chapter": "Everyday Things",
     "year": 1810,
     "when": "1810",
-    "kids": [],
+    "kids": [
+      "Long ago, food went bad quickly, with no fridges to keep it cold.",
+      "The French government offered a prize for a way to keep food fresh.",
+      "A cook put food in jars, sealed them, and boiled them.",
+      "Then people started using cans made of metal.",
+      "But nobody had invented a can opener yet! They used a hammer.",
+      "Now we have food in cans all year round!"
+    ],
     "story": [
-      "Keeping meat, soups, and vegetables from spoiling without refrigeration was a major challenge for armies and sailors on long campaigns.",
-      "Responding to a French government prize offer, confectioner and chef Nicolas Appert showed around 1810 that sealing food tightly inside glass bottles and boiling them kept it good for months—before Louis Pasteur later explained how heat destroyed spoilage microbes. Tin-plated iron cans soon replaced fragile glass, though convenient geared can openers didn't arrive for decades, leaving people to pry cans open with knives or chisels."
+      "Before refrigerators, keeping food from going bad was a constant problem. People salted, smoked, dried and pickled food, but it still spoiled. Armies and sailors on long journeys suffered from bad food and the illnesses that came with it.",
+      "In 1795, the French government offered a big prize to anyone who could find a better way to preserve food. A chef and candy maker in Paris named Nicolas Appert took up the challenge. He spent years experimenting in his kitchen.",
+      "His method was to put food, like soup, vegetables, fruit or meat, into thick glass bottles, seal them very tightly with corks and wax, and then boil the bottles in water for a long time. Food kept this way stayed good for months. In 1810, he won the prize and published a book explaining how to do it. Nobody yet knew why it worked. Fifty years later, Louis Pasteur showed that food spoils because of tiny living germs; boiling kills them, and the seal keeps new ones out.",
+      "Glass bottles break easily. In England, Peter Durand got a patent for using cans made of iron coated in tin, and by 1813 a factory in London was sending canned food to the British navy and army. Explorers took cans on voyages to the Arctic.",
+      "There was just one problem: how to open them! The early cans were thick and heavy, and the instructions said to cut them open with a chisel and a hammer. Soldiers used bayonets or knives, or even shot them open. Can openers weren’t invented until about fifty years after the first cans, once cans were made thinner.",
+      "Canning changed how people eat. Today you can buy peaches in winter and tuna far from the sea, all because a cook in Paris boiled food in sealed bottles."
     ],
     "connectsTo": [
       "pasteur-rabies-joseph-meister-1885",
@@ -7798,6 +8057,26 @@ window.STORIES = [
     ],
     "imageArticles": [
       "Canning"
+    ],
+    "kidPictures": [
+      [
+        "File:Fish dried in salt Animal organic remains - Museo Egizio, Turin S 8354 p02.jpg"
+      ],
+      [
+        "File:137 Nicolas Appert.jpg"
+      ],
+      [
+        "File:Lowering filled jam jars into boiling water bath canner.jpg"
+      ],
+      [
+        "File:Konservendose-1.jpg"
+      ],
+      [
+        "File:The hammer and Chisel.jpg"
+      ],
+      [
+        "File:GuLong canned food on the shelf.jpg"
+      ]
     ]
   },
   {
@@ -7806,10 +8085,21 @@ window.STORIES = [
     "chapter": "Everyday Things",
     "year": 1817,
     "when": "1817",
-    "kids": [],
+    "kids": [
+      "In 1815, a huge volcano made the world cold, and food got scarce.",
+      "Horses got expensive to feed.",
+      "A man named Karl Drais built a running machine with two wheels.",
+      "It had no pedals. You pushed with your feet!",
+      "Later, people added pedals, then chains.",
+      "Today, little kids learn on balance bikes, just like his!"
+    ],
     "story": [
-      "After the massive 1815 eruption of Mount Tambora in Indonesia sent volcanic ash high into the atmosphere, unusual weather and crop failures hit parts of Europe in 1816—remembered as the 'year without a summer.'",
-      "With harvests poor and grain and horse feed scarce and costly, German inventor Karl Drais built a two-wheeled wooden machine with a handlebar in 1817 that a rider straddled and pushed along with their feet. That 'running machine' (draisine) laid a key stepping stone toward pedals, chains, and modern bicycles."
+      "In April 1815, a volcano called Tambora, on an island in Indonesia, exploded in the largest eruption in recorded history. It threw so much ash and gas into the sky that it dimmed the sunlight around the world. The next year, 1816, was called \"the year without a summer\". In Europe and North America, it snowed in June, crops failed and food became scarce and expensive.",
+      "Horses need a lot of oats, and when oats were scarce, keeping horses got expensive. Some historians think that this gave a German inventor named Karl Drais the push to invent a way to travel without a horse, though no one knows for sure.",
+      "In 1817, in the city of Mannheim, Drais built a \"running machine\" out of wood: two wheels, one behind the other, a seat between them, and a handle to steer the front wheel. There were no pedals. You sat on it and pushed along the ground with your feet, then lifted your feet and glided. On June 12, 1817, he rode about thirteen kilometers in about an hour, much faster than walking.",
+      "People thought it was ridiculous and wonderful. In England, rich young men raced on \"hobby horses\" or \"dandy horses\", and cartoonists made fun of them. But the roads were rough, so riders often used the smooth sidewalks, knocking into people walking, and some cities banned them.",
+      "Over the next seventy years, inventors kept improving it. In the 1860s, pedals were added to the front wheel; the wooden wheels and iron tires were so bumpy it was called the \"boneshaker\". Then came the penny-farthing, with a giant front wheel to go faster with each turn of the pedals, and a long way to fall. In 1885, the \"safety bicycle\" put two equal wheels with a chain to the back wheel, like bikes today, and a few years later John Dunlop invented air-filled rubber tires, first for his son’s tricycle.",
+      "Bicycles gave ordinary people a cheap way to travel far, and they gave many women a new freedom to go where they wanted. And Drais’s pedal-less running machine is back today: it’s the balance bike that many small children learn to ride on."
     ],
     "connectsTo": [
       "bertha-benz-road-trip-1888",
@@ -7827,6 +8117,26 @@ window.STORIES = [
     ],
     "imageArticles": [
       "Dandy horse"
+    ],
+    "kidPictures": [
+      [
+        "File:Mount Tambora Volcano, Sumbawa Island, Indonesia.jpg"
+      ],
+      [
+        "File:Fernando Fader - Caballos - Google Art Project.jpg"
+      ],
+      [
+        "File:Laufmaschine des Karl Drais, 1817 - Deutsches Museum Verkehrszentrum.JPG"
+      ],
+      [
+        "File:A match between a race horse, and a hobby horse. - engd. by Gebolidus Crackfardi. MD. L.L.D. & F.R.S.A. LCCN2014649017.tif"
+      ],
+      [
+        "File:Michaux boneshaker.jpg"
+      ],
+      [
+        "File:Abgestelltes Kinder-Laufrad (nah).jpg"
+      ]
     ]
   },
   {
@@ -7835,10 +8145,21 @@ window.STORIES = [
     "chapter": "Everyday Things",
     "year": 1840,
     "when": "1840",
-    "kids": [],
+    "kids": [
+      "Long ago, letters were expensive, and the person getting them had to pay.",
+      "Some people refused to pay, and the letters went back.",
+      "Rowland Hill had an idea: one cheap price, paid by the sender.",
+      "You would show you paid with a little sticky picture: a stamp!",
+      "The first stamp, in 1840, showed the young Queen Victoria.",
+      "Soon, the whole world used stamps!"
+    ],
     "story": [
-      "Before the 1840s, sending a letter in Britain could be surprisingly expensive and awkward because the person receiving the letter usually paid the fee based on how many sheets of paper were used and how far it traveled.",
-      "Sometimes people refused deliveries they couldn't afford, leaving postal workers with unpaid letters. Reformer Rowland Hill proposed low, uniform rates paid upfront by the sender—leading to the Penny Black in 1840, the world's first sticky postage stamp showing Queen Victoria."
+      "Two hundred years ago in Britain, sending a letter was expensive and complicated. The price depended on how far the letter traveled and how many sheets of paper it had, and usually the person receiving it had to pay. A letter from London to Scotland could cost more than a worker earned in a day.",
+      "People found ways to cheat. Some wrote secret marks on the outside of the letter, then refused to pay when it arrived; they could read the message without opening it. Others wrote a page, turned it sideways, and wrote across it again, to save paper.",
+      "A schoolteacher named Rowland Hill thought the whole system was wasteful. In 1837 he wrote a pamphlet arguing that the most expensive part was not carrying letters, but all the work of calculating and collecting the money. He suggested one cheap price, a penny, for any letter anywhere in Britain, paid in advance by the sender. To show it was paid, the sender would stick on \"a bit of paper just large enough to bear the stamp, and covered at the back with a glutinous wash\", in other words, a stamp with glue on the back.",
+      "Many officials thought it would never work. But the public loved the idea, and in 1840 the government agreed. On May 1, 1840, the world’s first sticky postage stamp went on sale: the Penny Black. It showed the profile of the young Queen Victoria on a black background.",
+      "The number of letters people sent more than doubled in a year. Soon countries all over the world copied the idea. Because Britain was first, its stamps still don’t show the country’s name, just the picture of the king or queen.",
+      "There was one problem. The red ink used to cross out stamps so they couldn’t be reused was hard to see on the black, and the ink could be washed off. So in 1841 the Penny Black was replaced by the Penny Red. Today, people who collect stamps still treasure the Penny Black."
     ],
     "connectsTo": [
       "the-telephone-sound-to-wire-1876"
@@ -7855,6 +8176,26 @@ window.STORIES = [
     ],
     "imageArticles": [
       "Penny Black"
+    ],
+    "kidPictures": [
+      [
+        "File:Frances (Appleton) Longfellow to Emmeline (Austin) Wadsworth, 1837 (822ad329-47bc-4854-8fc1-0a9a61106c34).jpg"
+      ],
+      [
+        "File:Royal Mail Coach c1820.jpg"
+      ],
+      [
+        "File:Rowland Hill statue, London.JPG"
+      ],
+      [
+        "File:Penny black.jpg"
+      ],
+      [
+        "File:Penny Black sheet.jpg"
+      ],
+      [
+        "File:Music collection, Postage stamps, Rostov-on-Don, Russia.jpg"
+      ]
     ]
   },
   {
@@ -7863,14 +8204,21 @@ window.STORIES = [
     "chapter": "Everyday Things",
     "year": 1858,
     "when": "1858",
-    "kids": [],
+    "kids": [
+      "Long ago, London’s toilets drained straight into the river.",
+      "One hot summer, the river smelled so bad it was called the Great Stink!",
+      "Even the lawmakers by the river couldn’t stand it.",
+      "An engineer named Joseph Bazalgette built giant tunnels, called sewers.",
+      "The sewers carried the dirty water far away from the city.",
+      "Now London’s river is clean enough for fish and seals!"
+    ],
     "story": [
-      "Even after the Broad Street pump handle came off, London still had a huge hidden problem: millions of people's toilets and drains emptied straight into the River Thames, which flowed right through the middle of the city.",
-      "In the summer of 1858, the weather turned unusually hot and dry. The river water ran low and warm, and all that waste sitting in the sun began to rot and bubble.",
-      "By June, the smell—soon called the Great Stink—grew so strong that people walked across bridges holding handkerchiefs over their faces, and members of Parliament inside the nearby building soaked their curtains in chloride of lime just to stand being in the room.",
-      "Suddenly, cleaning up the waste wasn't just a health argument—it was an emergency right under the lawmakers' noses. They put engineer Joseph Bazalgette in charge of fixing it.",
-      "Bazalgette designed a vast underground network: about 82 miles of wide brick main tunnels running alongside the riverbanks, connected to more than a thousand miles of smaller street sewers, catching the waste before it could enter the Thames and carrying it miles downstream.",
-      "He even made the main tunnels wider than engineers thought necessary so London could grow without flooding the system again. Those Victorian brick sewers still carry much of London's waste today."
+      "Even after John Snow showed that cholera spread through dirty water, London still had a huge problem. The drains and toilets of more than two million people emptied straight into the River Thames, which flowed right through the middle of the city. Many people still got their drinking water from the same river.",
+      "In the summer of 1858, the weather turned unusually hot and dry. The river ran low and warm, and all the waste in it sat in the sun, rotting and bubbling.",
+      "By June the smell, soon called the Great Stink, was so strong that people crossed bridges holding handkerchiefs over their faces. In the Houses of Parliament, right on the river, lawmakers hung curtains soaked in chemicals over the windows just to stand being in the room, and talked about moving to another town.",
+      "Suddenly, cleaning up the river wasn’t just something to argue about. It was an emergency right under the lawmakers’ noses. Within weeks, they passed a law and gave the money to an engineer named Joseph Bazalgette.",
+      "Bazalgette designed a vast underground network: about 82 miles of big brick tunnels running along both sides of the river, connected to more than a thousand miles of smaller street sewers. They caught the waste before it reached the Thames and carried it, sloping gently downhill and helped by huge steam pumping stations, far downstream, away from the city. Along the river, he built wide embankments on top of the tunnels, which became roads and gardens. He made the tunnels much bigger than they needed to be, so the city could grow; he is said to have reasoned that they would only get to do this once.",
+      "After the sewers were built, cholera outbreaks in London stopped. Those Victorian brick tunnels still carry much of London’s waste today, and in 2025 a new \"super sewer\" tunnel deep under the Thames was finished to help them."
     ],
     "connectsTo": [
       "london-cholera-1854",
@@ -7889,6 +8237,26 @@ window.STORIES = [
     "imageArticles": [
       "Crossness Pumping Station",
       "Abbey Mills Pumping Station"
+    ],
+    "kidPictures": [
+      [
+        "File:Pool of the Thames engraving by William Miller after Sir A W Calcott.jpg"
+      ],
+      [
+        "File:FaradayFatherThames.jpg"
+      ],
+      [
+        "File:Palace of Westminster and Elizabeth Tower 20250522.jpg"
+      ],
+      [
+        "File:Brightons Victorian sewage tunnel.jpg"
+      ],
+      [
+        "File:Beam engines at Crossness - geograph.org.uk - 6134485.jpg"
+      ],
+      [
+        "File:Thames Panorama, London - June 2009.jpg"
+      ]
     ]
   },
   {
@@ -7897,10 +8265,21 @@ window.STORIES = [
     "chapter": "Everyday Things",
     "year": 1883,
     "when": "1883",
-    "kids": [],
+    "kids": [
+      "Long ago, every town set its clocks by the Sun.",
+      "So every town had a slightly different time!",
+      "That made train timetables very confusing.",
+      "In 1883, the railroads made time zones, with the same time in each one.",
+      "That day, many towns had noon twice!",
+      "Today, the whole world has time zones."
+    ],
     "story": [
-      "Before time zones, almost every town kept its own 'sun time,' setting noon when the Sun stood highest overhead—meaning clocks in Chicago were about fifty minutes behind clocks in New York.",
-      "Once fast trains and telegraph lines linked cities across hundreds of miles, dozens of local times made train schedules confusing and risky. On Sunday, November 18, 1883, North American railroads switched to four standard time zones—giving many towns 'two noons' that day as clocks adjusted to shared railway time."
+      "For most of history, every town set its clocks by the Sun. When the Sun was highest in the sky, it was noon. But the Sun is highest a little later the farther west you go, so noon in one town came a few minutes after noon in the town to the east. When it was noon in New York, it was about 11:48 in Washington and about 11:05 in Chicago, by local sun time.",
+      "That was fine when people traveled by horse. But by the 1880s, trains were crossing the country fast, and each railroad used its own time. A station might have several clocks on the wall, each showing a different railroad’s time. There were dozens of different \"times\" in the United States, which made timetables confusing and could cause trains to crash.",
+      "In 1876, a Canadian engineer named Sandford Fleming missed a train in Ireland because the timetable printed \"p.m.\" where it should have said \"a.m.\". He began to campaign for a system of standard time zones covering the whole world.",
+      "In North America, the railroads acted first. They agreed to divide the country into four big zones, each an hour apart, with every clock in a zone showing the same time. The change happened at noon on Sunday, November 18, 1883.",
+      "In many cities, at noon by local time, the clocks were stopped or set back a few minutes to the new standard time, and then it was noon again. People called it \"the day of two noons\". Some towns grumbled about \"railroad time\" replacing God’s time from the Sun, but most quickly got used to it.",
+      "The next year, countries met in Washington and agreed to measure longitude, and time, from Greenwich in London. Today the world is divided into time zones. When you have breakfast, it is already afternoon in Europe and evening in Asia."
     ],
     "connectsTo": [
       "john-harrison-longitude-clocks",
@@ -7918,6 +8297,26 @@ window.STORIES = [
     ],
     "imageArticles": [
       "Time zone"
+    ],
+    "kidPictures": [
+      [
+        "File:Sundial on the porch of St. Giles Church, Chesterton.jpg"
+      ],
+      [
+        "File:Pendulum clock by Jacob Kock, antique furniture photography, IMG 0931 edit.jpg"
+      ],
+      [
+        "File:January 1883 Eastern Railroad timetable for Salem - inside.jpg"
+      ],
+      [
+        "File:North American Time Zones 2026.png"
+      ],
+      [
+        "File:Clock by the railroad station of Cartagena.jpg"
+      ],
+      [
+        "File:World Time Zones Map(1).png"
+      ]
     ]
   },
   {
@@ -7926,10 +8325,21 @@ window.STORIES = [
     "chapter": "Everyday Things",
     "year": 1902,
     "when": "1902",
-    "kids": [],
+    "kids": [
+      "A president named Teddy went hunting for bears.",
+      "The hunters found an old bear, and tied it to a tree.",
+      "But the president said no. It wasn’t fair to the bear.",
+      "A cartoonist drew a picture of it, with a cute little bear.",
+      "Toy makers made soft bears and called them \"Teddy’s bears.\"",
+      "Now teddy bears are loved all over the world!"
+    ],
     "story": [
-      "During a hunting trip in Mississippi in November 1902, President Theodore Roosevelt hadn't had much luck until guides cornered an older, worn-out bear and tied it to a tree so he could take a shot.",
-      "Roosevelt refused to shoot it as unsportsmanlike, and editorial cartoonist Clifford Berryman drew a popular cartoon of the scene in the Washington Post. Soon after, shopkeepers in Brooklyn made stuffed bears called 'Teddy's bears'—around the same time toy maker Steiff in Germany introduced jointed plush bears—turning a political moment into a classic toy."
+      "In November 1902, the American president, Theodore Roosevelt, went on a bear-hunting trip in Mississippi. Roosevelt loved the outdoors and was a keen hunter. After several days, he still hadn’t found a bear, and the hunters were embarrassed.",
+      "His guide, Holt Collier, a famous hunter who had been born into slavery, and his dogs tracked down an old black bear and cornered it. The hunters tied it to a tree and called the president to come and shoot it. Roosevelt refused. Shooting a tied-up animal wasn’t fair, he said. The bear was old and hurt, though, and he told the others to end its suffering.",
+      "Newspapers loved the story of the president who wouldn’t shoot the bear. A cartoonist named Clifford Berryman drew it for The Washington Post. In his cartoon, Roosevelt turns away with his hand up, refusing, and the bear looks small and frightened. In later cartoons, Berryman drew the bear even smaller and cuter, as a little cub, and it became a sort of mascot for the president.",
+      "In Brooklyn, New York, Morris Michtom and his wife Rose ran a small candy and toy shop. Rose sewed a soft stuffed bear, and they put it in the window with a sign calling it \"Teddy’s bear\", after the president’s nickname. It sold right away, and they made more. A story says they wrote to the president to ask permission to use his name, and he agreed, but the letter has never been found. Their business grew into the Ideal Toy Company.",
+      "At about the same time, in Germany, Richard Steiff, whose aunt Margarete Steiff ran a toy company, designed a stuffed bear with arms and legs that could move. At a toy fair in 1903, an American buyer ordered three thousand.",
+      "Soon \"teddy bears\" were everywhere. More than a hundred years later, they are still one of the most loved toys in the world."
     ],
     "connectsTo": [
       "wolves-return-to-yellowstone-1995"
@@ -7942,6 +8352,26 @@ window.STORIES = [
     ],
     "imageArticles": [
       "Teddy bear"
+    ],
+    "kidPictures": [
+      [
+        "File:Mississipi Cypress Swamp 2 (8728783145).jpg"
+      ],
+      [
+        "File:Black Bear - Pat Bayle State Forest - Grand Marais - Minnesota wildlife (34931197556).jpg"
+      ],
+      [
+        "File:Drawing the line in Mississipi.jpg"
+      ],
+      [
+        "File:“To the Woods!” Cartoon Featuring President Theodore Roosevelt and the Teddy Bear Character (3678707841).jpg"
+      ],
+      [
+        "File:Steiff Original Teddy um 1950.jpg"
+      ],
+      [
+        "File:2023 Pluszowy miś.jpg"
+      ]
     ]
   },
   {
@@ -7950,14 +8380,21 @@ window.STORIES = [
     "chapter": "Everyday Things",
     "year": 1941,
     "when": "1941",
-    "kids": [],
+    "kids": [
+      "A man went for a walk in the mountains with his dog.",
+      "When they got home, they were covered in prickly burrs!",
+      "Under a microscope, he saw that burrs are covered in tiny hooks.",
+      "He copied the idea: tiny hooks on one strip, tiny loops on the other.",
+      "He called it Velcro!",
+      "Now it’s on shoes, jackets, and even in spaceships!"
+    ],
     "story": [
-      "One day in 1941, a Swiss electrical engineer named George de Mestral took his dog for a walk through the woods and meadows of the Jura Mountains.",
-      "When they got home, both his wool pants and his dog's fur were covered in stubborn brown seed pods—burrs from the burdock plant. Most people would have grumbled, picked them off, and thrown them in the trash.",
-      "De Mestral was curious. How could a tiny plant seed hold onto fur and fabric so tightly without any glue?",
-      "He put one of the burrs under his microscope and saw the secret: the burr was covered in hundreds of tiny, springy hooks that caught inside the tiny loops of thread in his pants and the hairs of his dog's coat.",
-      "He decided to copy nature's design. At first, weavers in France laughed at the idea, so he teamed up with a weaver to experiment—eventually discovering that nylon thread woven under heat formed tough, tiny hooks on one strip and soft loops on the other.",
-      "He combined the French words velours (velvet) and crochet (hook) to name his invention Velcro—now used on everything from kids' shoes to astronaut gear inside spacecraft."
+      "One day in 1941, a Swiss engineer named George de Mestral took his dog for a walk through the woods and meadows of the Jura Mountains.",
+      "When they got home, both his trousers and his dog’s fur were covered in little prickly seed balls called burrs, from the burdock plant. Most people would have grumbled, picked them off, and thrown them away.",
+      "De Mestral was curious. How could a tiny seed hold on to fur and cloth so tightly, without any glue? He put a burr under his microscope and saw the secret: it was covered in hundreds of tiny, springy hooks that caught in the tiny loops of thread in his trousers and the hairs of his dog’s coat. That’s how the burdock plant spreads its seeds: they hitch a ride on passing animals.",
+      "He decided to copy nature’s design: a strip covered in tiny hooks that would stick to a strip covered in tiny loops, and could be pulled apart and stuck together again and again. Many people laughed at the idea. It took him years of experiments. Cotton was too soft. Finally, he found that nylon thread, woven and then heated, made strong little hooks on one strip and soft loops on the other.",
+      "He named it Velcro, from two French words: velours, meaning velvet, and crochet, meaning hook. He got a patent in 1955.",
+      "At first, fashion designers thought it looked cheap. But astronauts used it to keep things from floating away inside their spacecraft, and soon it was everywhere: on shoes, jackets, bags and blood-pressure cuffs. Copying an idea from nature like this is called biomimicry, and it all started with a walk with a dog."
     ],
     "connectsTo": [
       "apollo-13-1970"
@@ -7970,6 +8407,26 @@ window.STORIES = [
     ],
     "imageArticles": [
       "Velcro"
+    ],
+    "kidPictures": [
+      [
+        "File:Jura landscape.jpg"
+      ],
+      [
+        "File:Burdock burrs - geograph.org.uk - 6577169.jpg"
+      ],
+      [
+        "File:Burdock Hooks.jpg"
+      ],
+      [
+        "File:Micrograph of hook and loop fastener,(Velcro like).jpg"
+      ],
+      [
+        "File:Hook and loop fastener collage.png"
+      ],
+      [
+        "File:Stride rite sneakers 10101.jpeg"
+      ]
     ]
   }
 ];
