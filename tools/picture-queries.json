@@ -1,751 +1,1701 @@
 {
-  "the-alphabet-phoenician-to-roman": [
+  "vikings-in-america-lanse-aux-meadows": [
     {
-      "line": "Long ago, writing used hundreds of little pictures.",
+      "line": "Long ago, Viking sailors crossed the ocean in wooden ships.",
       "queries": [
-        "Egyptian hieroglyphs",
-        "hieroglyphs wall",
-        "hieroglyphics carving"
+        "Viking ship",
+        "Oseberg ship",
+        "Viking longship replica"
       ]
     },
     {
-      "line": "Then people had a clever idea: one sign for each sound!",
+      "line": "They settled icy Greenland.",
       "queries": [
-        "Proto-Sinaitic inscription",
-        "Proto-Sinaitic script",
-        "Serabit el-Khadim inscription"
+        "Greenland coast",
+        "Greenland Norse ruins Hvalsey",
+        "Greenland fjord"
       ]
     },
     {
-      "line": "Phoenician sailors carried their letters across the sea.",
+      "line": "A Viking named Leif Erikson sailed even farther west.",
       "queries": [
-        "Phoenician alphabet",
-        "Phoenician inscription",
-        "Phoenician ship"
+        "Leif Erikson discovers America painting",
+        "Leif Erikson statue",
+        "Viking ship sailing painting"
       ]
     },
     {
-      "line": "The Greeks added letters for vowels, like a and o.",
+      "line": "He found a land with forests and meadows. He called it Vinland.",
       "queries": [
-        "Greek alphabet inscription",
-        "ancient Greek inscription",
-        "Greek inscription stone"
+        "Newfoundland coast",
+        "L'Anse aux Meadows landscape",
+        "Newfoundland meadow"
       ]
     },
     {
-      "line": "The Romans gave us the capital letters we use today.",
+      "line": "Old stories said so, but was it true?",
       "queries": [
-        "Roman inscription capitals",
-        "Trajan column inscription",
-        "Latin inscription"
+        "Flateyjarbók",
+        "Icelandic saga manuscript",
+        "Codex Regius"
       ]
     },
     {
-      "line": "The letter A was once an ox’s head, upside down!",
+      "line": "In 1960, explorers found the Vikings’ houses in Canada!",
       "queries": [
-        "ox head",
-        "ox",
-        "letter A evolution"
-      ]
-    }
-  ],
-  "money-coins-and-paper-currency": [
-    {
-      "line": "Long ago, people traded things: fish for bread, or shells for beads.",
-      "queries": [
-        "market barter",
-        "ancient market painting",
-        "fish market painting"
-      ]
-    },
-    {
-      "line": "Some people used shells as money!",
-      "queries": [
-        "cowrie shells",
-        "cowry shell money",
-        "cowrie shells money"
-      ]
-    },
-    {
-      "line": "In Lydia, kings made the first coins, stamped with a lion.",
-      "queries": [
-        "Lydian coin lion",
-        "Lydian electrum coin",
-        "Lydia coin"
-      ]
-    },
-    {
-      "line": "Soon, people everywhere used coins.",
-      "queries": [
-        "ancient Greek coins",
-        "Roman coins",
-        "Chinese cash coins"
-      ]
-    },
-    {
-      "line": "In China, people started using paper money.",
-      "queries": [
-        "Chinese paper money Song dynasty",
-        "jiaozi paper money",
-        "Yuan dynasty banknote"
-      ]
-    },
-    {
-      "line": "Money works because everyone agrees to trust it.",
-      "queries": [
-        "coins and banknotes",
-        "world banknotes",
-        "coins pile"
+        "L'Anse aux Meadows",
+        "L'Anse aux Meadows sod houses",
+        "L'Anse aux Meadows reconstruction"
       ]
     }
   ],
-  "zero-and-our-numbers": [
+  "ibn-battuta-thirty-year-journeys": [
     {
-      "line": "Romans wrote numbers with letters, like X for ten.",
+      "line": "A young man named Ibn Battuta set out on a long journey.",
       "queries": [
-        "Roman numerals",
-        "Roman numerals inscription",
-        "Colosseum entrance numerals"
+        "Tangier",
+        "Tangier medina",
+        "Tangier old city"
       ]
     },
     {
-      "line": "That made sums very hard!",
+      "line": "He crossed deserts with camel caravans.",
       "queries": [
-        "Roman abacus",
-        "counting board abacus",
-        "abacus"
+        "camel caravan desert",
+        "camel caravan Sahara",
+        "caravan painting"
       ]
     },
     {
-      "line": "In India, people used just ten signs, including zero.",
+      "line": "He sailed on trading ships to Africa and India.",
       "queries": [
-        "Indian numerals history",
-        "Bakhshali manuscript",
-        "Gwalior zero inscription"
+        "dhow sailing",
+        "dhow boat",
+        "Arab dhow"
       ]
     },
     {
-      "line": "Zero means \"nothing here.\" It made math much easier!",
+      "line": "He saw great cities, mosques, and markets.",
       "queries": [
-        "zero number",
-        "number zero",
-        "Gwalior zero"
+        "Cairo old mosque",
+        "Delhi Qutb Minar",
+        "Great Mosque of Djenné"
       ]
     },
     {
-      "line": "Traders and scholars carried these numbers to Europe.",
+      "line": "He traveled for almost thirty years!",
       "queries": [
-        "Liber Abaci",
-        "Fibonacci Liber Abaci page",
-        "al-Khwarizmi algebra manuscript"
+        "Ibn Battuta travels map",
+        "Ibn Battuta route map",
+        "Catalan Atlas"
       ]
     },
     {
-      "line": "Today, everyone uses them, even computers!",
+      "line": "He wrote a book about everything he saw.",
       "queries": [
-        "digits 0-9",
-        "calculator",
-        "numbers keyboard"
-      ]
-    }
-  ],
-  "why-english-has-two-words-cow-beef-pig-pork": [
-    {
-      "line": "Why is a cow called \"beef\" when we eat it?",
-      "queries": [
-        "cow in field",
-        "cows grazing",
-        "cattle pasture"
-      ]
-    },
-    {
-      "line": "Long ago, a duke from France sailed to England and became king.",
-      "queries": [
-        "Bayeux Tapestry ships",
-        "Bayeux Tapestry",
-        "Bayeux Tapestry Norman fleet"
-      ]
-    },
-    {
-      "line": "The lords in the castles spoke French.",
-      "queries": [
-        "medieval castle England",
-        "Norman castle",
-        "Rochester castle"
-      ]
-    },
-    {
-      "line": "The farmers, who cared for the animals, spoke English: cow, pig, sheep.",
-      "queries": [
-        "pigs farm",
-        "sheep flock",
-        "medieval farming manuscript"
-      ]
-    },
-    {
-      "line": "The lords, who ate the meat, used French words: boeuf, porc, mouton.",
-      "queries": [
-        "medieval feast manuscript",
-        "medieval banquet",
-        "Luttrell Psalter feast"
-      ]
-    },
-    {
-      "line": "So in English, we say beef, pork, and mutton!",
-      "queries": [
-        "roast dinner",
-        "beef roast",
-        "Sunday roast"
+        "Rihla manuscript",
+        "Ibn Battuta Rihla manuscript",
+        "Arabic manuscript"
       ]
     }
   ],
-  "chocolate-cacao-to-chocolate-bar": [
+  "zheng-he-treasure-fleets-1400s": [
     {
-      "line": "Chocolate comes from the beans of the cacao tree.",
+      "line": "Long ago, an emperor of China sent out a giant fleet of ships.",
       "queries": [
-        "cacao pods tree",
-        "cacao tree",
-        "cocoa pod"
+        "Chinese treasure ship",
+        "Zheng He fleet",
+        "Chinese junk ship"
       ]
     },
     {
-      "line": "Long ago, the Maya and Aztecs made a bitter chocolate drink.",
+      "line": "It was led by an admiral named Zheng He.",
       "queries": [
-        "Maya cacao vessel",
-        "Aztec chocolate drink Codex",
-        "Maya chocolate pot"
+        "Zheng He statue",
+        "Zheng He",
+        "Zheng He monument"
       ]
     },
     {
-      "line": "Cacao beans were so precious, people used them as money!",
+      "line": "His biggest ships were huge, much bigger than other ships of the time.",
       "queries": [
-        "cacao beans",
-        "cocoa beans",
-        "cacao beans pile"
+        "Zheng He treasure ship replica",
+        "treasure ship Nanjing",
+        "Zheng He ship model"
       ]
     },
     {
-      "line": "In Europe, people added sugar and drank it hot.",
+      "line": "They sailed all the way to India, Arabia, and Africa.",
       "queries": [
-        "hot chocolate painting",
-        "La Belle Chocolatière",
-        "chocolate pot 18th century"
+        "Zheng He voyages map",
+        "Indian Ocean map",
+        "Mao Kun map"
       ]
     },
     {
-      "line": "Then someone made the first chocolate bar.",
+      "line": "They brought back amazing animals, like a giraffe!",
       "queries": [
-        "chocolate bar",
-        "chocolate pieces",
-        "chocolate bars"
+        "Tribute Giraffe with Attendant",
+        "giraffe Ming painting",
+        "qilin giraffe painting"
       ]
     },
     {
-      "line": "Today, chocolate is one of the world’s favorite treats!",
+      "line": "People had never seen anything like it!",
       "queries": [
-        "chocolate truffles",
-        "chocolates box",
-        "chocolate"
+        "giraffe",
+        "giraffe portrait",
+        "giraffe Africa"
       ]
     }
   ],
-  "the-potato-andes-to-europe-and-ireland": [
+  "magellan-voyage-1519": [
     {
-      "line": "Potatoes first came from high mountains in South America.",
+      "line": "In 1519, five ships set out to sail around the world.",
       "queries": [
-        "Andes mountains Peru",
-        "Andes farming terraces",
-        "Lake Titicaca"
+        "Victoria ship Magellan",
+        "Nao Victoria replica",
+        "Magellan ship painting"
       ]
     },
     {
-      "line": "Farmers there grew thousands of kinds of potatoes!",
+      "line": "They looked for a way through South America, in icy waters.",
       "queries": [
-        "Andean potato varieties",
-        "native potatoes Peru",
-        "potato varieties colorful"
+        "Strait of Magellan",
+        "Patagonia coast",
+        "Strait of Magellan glacier"
       ]
     },
     {
-      "line": "Sailors carried potatoes across the ocean to Europe.",
+      "line": "They found a narrow passage, and came out in a huge, calm ocean.",
       "queries": [
-        "potato plant flowers",
-        "potato flower",
-        "potato plant"
+        "Pacific Ocean calm",
+        "Pacific Ocean",
+        "calm ocean horizon"
       ]
     },
     {
-      "line": "At first, people didn’t trust them. Later, they loved them!",
+      "line": "The ocean was so big, they ran out of food!",
       "queries": [
-        "The Potato Eaters",
-        "potato harvest painting",
-        "potato harvest"
+        "ship biscuit hardtack",
+        "old ship at sea painting",
+        "sailing ship ocean painting"
       ]
     },
     {
-      "line": "But one year, a sickness spoiled the potatoes, and many people went hungry.",
+      "line": "Only one ship, the Victoria, made it all the way around.",
       "queries": [
-        "potato blight",
-        "Phytophthora infestans potato",
-        "blighted potato leaves"
+        "Nao Victoria",
+        "Victoria Magellan map Ortelius",
+        "Nao Victoria replica sailing"
       ]
     },
     {
-      "line": "Now people grow many kinds, to keep our food safe.",
+      "line": "They were the first people to sail around the whole world!",
       "queries": [
-        "potatoes variety market",
-        "potatoes",
-        "potato field"
+        "Magellan voyage map",
+        "Magellan Elcano circumnavigation map",
+        "globe"
       ]
     }
   ],
-  "calendar-and-missing-days-1582": [
+  "captain-cook-transit-of-venus-and-tupaia": [
     {
-      "line": "A year is how long the Earth takes to go around the Sun.",
+      "line": "Sometimes, the planet Venus passes right in front of the Sun.",
       "queries": [
-        "Earth orbit Sun diagram",
-        "seasons diagram",
-        "Earth orbit"
+        "transit of Venus",
+        "transit of Venus 2012",
+        "Venus transit Sun"
       ]
     },
     {
-      "line": "It takes 365 days, plus almost a quarter of a day.",
+      "line": "It looks like a little black dot crossing the Sun.",
       "queries": [
-        "calendar page",
-        "calendar",
-        "wall calendar"
+        "transit of Venus 2004",
+        "Venus transit SDO",
+        "transit of Venus black dot"
       ]
     },
     {
-      "line": "So we add an extra day every four years: February 29!",
+      "line": "In 1769, Captain Cook sailed to Tahiti to watch it.",
       "queries": [
-        "leap year February 29",
-        "February 29 calendar",
-        "leap day"
+        "HMS Endeavour",
+        "Endeavour replica",
+        "HMS Endeavour painting"
       ]
     },
     {
-      "line": "But the old calendar still slowly drifted, until it was ten days off.",
+      "line": "By measuring it, people learned how far away the Sun is.",
       "queries": [
-        "spring flowers",
-        "spring equinox",
-        "Julian calendar"
+        "Point Venus Tahiti",
+        "Tahiti",
+        "Point Venus lighthouse"
       ]
     },
     {
-      "line": "In 1582, ten days were skipped. The day after October 4 was October 15!",
+      "line": "A Tahitian navigator named Tupaia sailed with him.",
       "queries": [
-        "Gregorian calendar 1582",
-        "Inter gravissimas",
-        "Pope Gregory XIII calendar"
+        "Tupaia map",
+        "Tupaia painting",
+        "Polynesian canoe painting"
       ]
     },
     {
-      "line": "Now our calendar stays in step with the seasons.",
+      "line": "Tupaia drew a map of dozens of islands, from memory!",
       "queries": [
-        "four seasons",
-        "seasons tree",
-        "autumn leaves"
+        "Tupaia chart",
+        "Tupaia's map",
+        "Pacific islands map"
       ]
     }
   ],
-  "the-metre-french-revolution-measurement": [
+  "lewis-and-clark-and-sacagawea": [
     {
-      "line": "Long ago, a \"foot\" could be a different length in every town.",
+      "line": "Two explorers set out to cross America, all the way to the Pacific Ocean.",
       "queries": [
-        "old measuring units",
-        "old rulers",
-        "antique measuring tools"
+        "Missouri River",
+        "Lewis and Clark keelboat",
+        "Missouri River Montana"
       ]
     },
     {
-      "line": "French scientists wanted one measure for everyone.",
+      "line": "They paddled boats up a long river.",
       "queries": [
-        "French Revolution",
-        "Paris 1790s",
-        "meter definition"
+        "Lewis and Clark keelboat replica",
+        "keelboat",
+        "canoes river"
       ]
     },
     {
-      "line": "They decided to measure the Earth itself.",
+      "line": "A Shoshone woman named Sacagawea helped them, with her baby on her back.",
       "queries": [
-        "meridian line map France",
-        "Paris meridian",
-        "Dunkirk Barcelona meridian"
+        "Sacagawea statue",
+        "Sacagawea dollar",
+        "Sacagawea statue Bismarck"
       ]
     },
     {
-      "line": "Two astronomers spent seven years measuring.",
+      "line": "She found her brother, who gave them horses to cross the mountains.",
       "queries": [
-        "triangulation survey",
-        "repeating circle Borda",
-        "surveying instrument 18th century"
+        "Lemhi Pass",
+        "Bitterroot Mountains",
+        "Rocky Mountains Montana"
       ]
     },
     {
-      "line": "They made the meter, and a stone meter in Paris shows it today.",
+      "line": "At last, they saw the Pacific Ocean!",
       "queries": [
-        "mètre étalon Paris",
-        "standard metre Paris",
-        "mètre étalon rue de Vaugirard"
+        "Columbia River mouth",
+        "Cape Disappointment",
+        "Pacific Ocean Oregon coast"
       ]
     },
     {
-      "line": "Now almost the whole world measures in meters!",
+      "line": "They drew maps and wrote about hundreds of plants and animals.",
       "queries": [
-        "meter stick",
-        "tape measure",
-        "ruler centimeters"
+        "Lewis and Clark map",
+        "Lewis and Clark journal",
+        "Lewis and Clark Clark map 1814"
       ]
     }
   ],
-  "food-in-cans-appert-and-can-opener": [
+  "search-for-franklin-expedition-erebus-terror": [
     {
-      "line": "Long ago, food went bad quickly, with no fridges to keep it cold.",
+      "line": "In 1845, two ships sailed into the icy Arctic.",
       "queries": [
-        "old pantry food",
-        "salt fish drying",
-        "larder food storage"
+        "HMS Erebus Terror",
+        "HMS Terror ice painting",
+        "Erebus and Terror Antarctic"
       ]
     },
     {
-      "line": "The French government offered a prize for a way to keep food fresh.",
+      "line": "They were looking for a way through the ice to the Pacific Ocean.",
       "queries": [
-        "Nicolas Appert",
-        "Appert bottle",
-        "Appert preserved food"
+        "Northwest Passage map",
+        "Arctic sea ice",
+        "Canadian Arctic ice"
       ]
     },
     {
-      "line": "A cook put food in jars, sealed them, and boiled them.",
+      "line": "The ships got stuck in the ice, and never came home.",
       "queries": [
-        "canning jars boiling",
-        "home canning jars",
-        "preserving jars"
+        "ship trapped in ice painting",
+        "HMS Terror in ice",
+        "ship in ice"
       ]
     },
     {
-      "line": "Then people started using cans made of metal.",
+      "line": "For many years, people searched for them.",
       "queries": [
-        "old tin can",
-        "antique food can",
-        "tin cans"
+        "Franklin search expedition",
+        "Franklin search ship ice",
+        "search for Franklin painting"
       ]
     },
     {
-      "line": "But nobody had invented a can opener yet! They used a hammer.",
+      "line": "Inuit people remembered stories about the ships.",
       "queries": [
-        "hammer and chisel",
-        "chisel",
-        "old can opener"
+        "Inuit kayak",
+        "Inuit Nunavut",
+        "Gjoa Haven"
       ]
     },
     {
-      "line": "Now we have food in cans all year round!",
+      "line": "Using their clues, divers finally found the ships under the sea!",
       "queries": [
-        "canned food shelves",
-        "canned goods",
-        "cans supermarket"
+        "HMS Erebus wreck",
+        "HMS Terror wreck",
+        "Erebus bell"
       ]
     }
   ],
-  "the-bicycle-karl-drais-1817": [
+  "nellie-bly-72-day-race-1889": [
     {
-      "line": "In 1815, a huge volcano made the world cold, and food got scarce.",
+      "line": "A famous book told about a trip around the world in 80 days.",
       "queries": [
-        "Tambora caldera",
-        "Mount Tambora",
-        "volcano eruption painting"
+        "Around the World in Eighty Days illustration",
+        "Around the World in 80 Days Verne",
+        "Jules Verne book"
       ]
     },
     {
-      "line": "Horses got expensive to feed.",
+      "line": "A reporter named Nellie Bly said: I can do it faster!",
       "queries": [
-        "horse carriage painting",
-        "horse cart 1800s",
-        "horses painting"
+        "Nellie Bly game",
+        "Nellie Bly board game",
+        "steamship 1889"
       ]
     },
     {
-      "line": "A man named Karl Drais built a running machine with two wheels.",
+      "line": "She set off in 1889 with just one small bag.",
       "queries": [
-        "Draisine",
-        "Laufmaschine Drais",
-        "Draisine 1817"
+        "Victorian travel bag",
+        "gladstone bag",
+        "steamship Augusta Victoria"
       ]
     },
     {
-      "line": "It had no pedals. You pushed with your feet!",
+      "line": "She traveled by ship and train, all the way around the world.",
       "queries": [
-        "dandy horse",
-        "hobby horse velocipede print",
-        "draisine replica"
+        "steamship 1880s",
+        "steamship painting 1889",
+        "Suez Canal 1880s"
       ]
     },
     {
-      "line": "Later, people added pedals, then chains.",
+      "line": "She even bought a monkey on the way!",
       "queries": [
-        "penny-farthing",
-        "boneshaker velocipede",
-        "Rover safety bicycle"
+        "monkey",
+        "macaque",
+        "monkey Singapore"
       ]
     },
     {
-      "line": "Today, little kids learn on balance bikes, just like his!",
+      "line": "She made it in just 72 days!",
       "queries": [
-        "balance bike",
-        "running bike child",
-        "bicycle"
+        "Round the World with Nellie Bly game",
+        "Nellie Bly 1890",
+        "New York World 1890"
       ]
     }
   ],
-  "the-postage-stamp-rowland-hill-1840": [
+  "race-to-the-south-pole-amundsen-scott": [
     {
-      "line": "Long ago, letters were expensive, and the person getting them had to pay.",
+      "line": "Two teams raced to be first to reach the South Pole.",
       "queries": [
-        "old letter envelope 1830s",
-        "antique letter seal",
-        "old handwritten letter"
+        "Antarctica ice",
+        "Antarctic plateau",
+        "Ross Ice Shelf"
       ]
     },
     {
-      "line": "Some people refused to pay, and the letters went back.",
+      "line": "The South Pole is in the middle of icy Antarctica.",
       "queries": [
-        "mail coach painting",
-        "Royal Mail coach",
-        "post office 19th century"
+        "Antarctica map",
+        "Antarctica from space",
+        "Antarctica satellite"
       ]
     },
     {
-      "line": "Rowland Hill had an idea: one cheap price, paid by the sender.",
+      "line": "The Norwegian team used skis and sled dogs.",
       "queries": [
-        "Rowland Hill statue",
-        "Rowland Hill",
-        "Uniform Penny Post"
+        "sled dogs Antarctica",
+        "Amundsen sled dogs",
+        "Greenland sled dogs"
       ]
     },
     {
-      "line": "You would show you paid with a little sticky picture: a stamp!",
+      "line": "They got there first, and put up a tent with their flag.",
       "queries": [
-        "Penny Black",
-        "Penny Black stamp",
-        "Penny Black Queen Victoria"
+        "Polheim Amundsen tent",
+        "Amundsen South Pole 1911",
+        "Polheim"
       ]
     },
     {
-      "line": "The first stamp, in 1840, showed the young Queen Victoria.",
+      "line": "The British team arrived a month later.",
       "queries": [
-        "Penny Black plate",
-        "Penny Black sheet",
-        "Penny Black used"
+        "Terra Nova expedition",
+        "Terra Nova Antarctica",
+        "Scott hut Cape Evans"
       ]
     },
     {
-      "line": "Soon, the whole world used stamps!",
+      "line": "Today, scientists live and work at the South Pole.",
       "queries": [
-        "postage stamps collection",
-        "stamps world",
-        "stamp collecting"
+        "Amundsen-Scott South Pole Station",
+        "South Pole station",
+        "ceremonial South Pole"
       ]
     }
   ],
-  "great-stink-london-sewers-1858": [
+  "everest-1953-hillary-and-tenzing": [
     {
-      "line": "Long ago, London’s toilets drained straight into the river.",
+      "line": "Mount Everest is the highest mountain in the world.",
       "queries": [
-        "River Thames Victorian",
-        "Thames 1850s",
-        "Thames engraving"
+        "Mount Everest",
+        "Everest north face",
+        "Mount Everest from Kala Patthar"
       ]
     },
     {
-      "line": "One hot summer, the river smelled so bad it was called the Great Stink!",
+      "line": "At the top, the air is thin and freezing cold.",
       "queries": [
-        "Great Stink cartoon",
-        "Father Thames Punch",
-        "Faraday Father Thames"
+        "Everest summit ridge",
+        "Everest summit",
+        "Himalaya snow ridge"
       ]
     },
     {
-      "line": "Even the lawmakers by the river couldn’t stand it.",
+      "line": "In 1953, a big team set out to climb it.",
       "queries": [
-        "Palace of Westminster river",
-        "Houses of Parliament Thames",
-        "Westminster 19th century"
+        "Everest base camp",
+        "Khumbu Glacier",
+        "Everest base camp tents"
       ]
     },
     {
-      "line": "An engineer named Joseph Bazalgette built giant tunnels, called sewers.",
+      "line": "They crossed giant cracks in the ice on ladders.",
       "queries": [
-        "Bazalgette sewer construction",
-        "London sewer construction",
-        "Victorian sewer tunnel"
+        "Khumbu Icefall",
+        "Khumbu Icefall ladder",
+        "crevasse ladder"
       ]
     },
     {
-      "line": "The sewers carried the dirty water far away from the city.",
+      "line": "Two climbers, Edmund Hillary and Tenzing Norgay, kept going.",
       "queries": [
-        "Crossness Pumping Station",
-        "Abbey Mills Pumping Station",
-        "Crossness beam engines"
+        "Everest southeast ridge",
+        "Hillary Step",
+        "Everest South Col"
       ]
     },
     {
-      "line": "Now London’s river is clean enough for fish and seals!",
+      "line": "They were the first to reach the top of the world!",
       "queries": [
-        "Thames Embankment",
-        "Victoria Embankment",
-        "River Thames London"
+        "Mount Everest summit view",
+        "Everest summit sunrise",
+        "Everest peak"
       ]
     }
   ],
-  "time-zones-1883-railroads": [
+  "deepest-place-in-the-ocean-trieste-1960": [
     {
-      "line": "Long ago, every town set its clocks by the Sun.",
+      "line": "The deepest place in the ocean is almost seven miles down!",
       "queries": [
-        "sundial",
-        "town clock tower",
-        "sundial shadow"
+        "Mariana Trench map",
+        "Mariana Trench",
+        "ocean depth diagram"
       ]
     },
     {
-      "line": "So every town had a slightly different time!",
+      "line": "The water there presses down super hard.",
       "queries": [
-        "old clocks different times",
-        "antique clocks",
-        "clock tower 19th century"
+        "deep ocean dark blue",
+        "deep sea",
+        "ocean depths"
       ]
     },
     {
-      "line": "That made train timetables very confusing.",
+      "line": "In 1960, two men climbed into a strong steel ball called Trieste.",
       "queries": [
-        "steam train 1880s",
-        "railroad timetable 1880s",
-        "American locomotive 1880s"
+        "bathyscaphe Trieste",
+        "Trieste bathyscaphe 1960",
+        "Trieste bathyscaphe museum"
       ]
     },
     {
-      "line": "In 1883, the railroads made time zones, with the same time in each one.",
+      "line": "They sank down, down, down, into the dark.",
       "queries": [
-        "time zones map 1883",
-        "US time zones map",
-        "standard time zones map"
+        "bathyscaphe Trieste sphere",
+        "Trieste gondola",
+        "Trieste diving"
       ]
     },
     {
-      "line": "That day, many towns had noon twice!",
+      "line": "They reached the very bottom!",
       "queries": [
-        "railroad station clock",
-        "station clock",
-        "clock noon"
+        "Challenger Deep",
+        "deep sea floor",
+        "Challenger Deep sediment"
       ]
     },
     {
-      "line": "Today, the whole world has time zones.",
+      "line": "Even down there, scientists have found tiny creatures.",
       "queries": [
-        "world time zones map",
-        "time zones world",
-        "world clock"
+        "amphipod deep sea",
+        "deep sea creature",
+        "snailfish"
       ]
     }
   ],
-  "the-teddy-bear-1902": [
+  "polynesian-navigators-and-hokulea": [
     {
-      "line": "A president named Teddy went hunting for bears.",
+      "line": "The Pacific Ocean has thousands of tiny islands, very far apart.",
       "queries": [
-        "Mississippi forest",
-        "Mississippi swamp forest",
-        "bayou forest"
+        "Pacific islands aerial",
+        "Polynesia map",
+        "Pacific atoll"
       ]
     },
     {
-      "line": "The hunters found an old bear, and tied it to a tree.",
+      "line": "Long ago, people sailed canoes to find them all.",
       "queries": [
-        "American black bear",
-        "black bear",
-        "black bear forest"
+        "Polynesian voyaging canoe",
+        "double hulled canoe",
+        "Polynesian canoe painting"
       ]
     },
     {
-      "line": "But the president said no. It wasn’t fair to the bear.",
+      "line": "In 1976, people built a big canoe called Hōkūleʻa.",
       "queries": [
-        "Berryman Drawing the Line in Mississippi",
-        "Drawing the Line in Mississippi",
-        "Berryman cartoon bear"
+        "Hōkūleʻa",
+        "Hokule'a canoe",
+        "Hokulea sailing"
       ]
     },
     {
-      "line": "A cartoonist drew a picture of it, with a cute little bear.",
+      "line": "A master navigator guided it, with no map or compass.",
       "queries": [
-        "Berryman bear cartoon",
-        "Clifford Berryman Teddy bear",
-        "Berryman cartoon"
+        "Hawaiian star compass",
+        "star compass",
+        "stars over ocean night"
       ]
     },
     {
-      "line": "Toy makers made soft bears and called them \"Teddy’s bears.\"",
+      "line": "He read the stars, the waves, and the birds.",
       "queries": [
-        "antique teddy bear",
-        "Steiff teddy bear",
-        "early teddy bear"
+        "seabirds over ocean",
+        "ocean swell",
+        "frigatebird"
       ]
     },
     {
-      "line": "Now teddy bears are loved all over the world!",
+      "line": "After 34 days, they reached Tahiti!",
       "queries": [
-        "teddy bear",
-        "teddy bears",
-        "teddy bear toy"
+        "Tahiti coast",
+        "Tahiti",
+        "Papeete harbor"
       ]
     }
   ],
-  "velcro-george-de-mestral-1941": [
+  "eruption-of-vesuvius-ad-79-pliny": [
     {
-      "line": "A man went for a walk in the mountains with his dog.",
+      "line": "Long ago, Pompeii was a busy Roman town near a big mountain.",
       "queries": [
-        "Jura mountains meadow",
-        "Jura mountains Switzerland",
-        "dog walk meadow"
+        "Pompeii Vesuvius",
+        "Pompeii forum Vesuvius",
+        "Pompeii street"
       ]
     },
     {
-      "line": "When they got home, they were covered in prickly burrs!",
+      "line": "People didn’t know the mountain was a volcano.",
       "queries": [
-        "burdock burrs",
-        "burrs dog fur",
-        "burdock seed heads"
+        "Mount Vesuvius",
+        "Vesuvius Bay of Naples",
+        "Vesuvius from Naples"
       ]
     },
     {
-      "line": "Under a microscope, he saw that burrs are covered in tiny hooks.",
+      "line": "One day, it exploded, with a giant cloud of ash!",
       "queries": [
-        "burdock hooks macro",
-        "burr hooks microscope",
-        "burdock bur close-up"
+        "Vesuvius eruption painting",
+        "eruption of Vesuvius painting",
+        "Vesuvius erupting 1822"
       ]
     },
     {
-      "line": "He copied the idea: tiny hooks on one strip, tiny loops on the other.",
+      "line": "A boy named Pliny watched from across the bay, and later wrote about it.",
       "queries": [
-        "Velcro close up",
-        "hook and loop fastener macro",
-        "Velcro hooks loops"
+        "Bay of Naples",
+        "Misenum",
+        "Pliny the Younger letters"
       ]
     },
     {
-      "line": "He called it Velcro!",
+      "line": "The ash buried the town for almost 1,700 years.",
       "queries": [
-        "Velcro",
-        "hook and loop fastener",
-        "Velcro strip"
+        "Pompeii ruins",
+        "Pompeii excavations",
+        "Pompeii houses"
       ]
     },
     {
-      "line": "Now it’s on shoes, jackets, and even in spaceships!",
+      "line": "Today, people dig it out and see how Romans lived!",
       "queries": [
-        "Velcro shoes",
-        "shoes hook and loop",
-        "Velcro sneakers"
+        "Cave canem mosaic",
+        "Pompeii fresco",
+        "Pompeii bakery oven"
+      ]
+    }
+  ],
+  "sinking-and-recovery-of-the-vasa": [
+    {
+      "line": "A king of Sweden ordered the grandest warship ever.",
+      "queries": [
+        "Vasa ship",
+        "Vasa warship",
+        "Vasa museum ship"
+      ]
+    },
+    {
+      "line": "It was covered in carved and painted statues.",
+      "queries": [
+        "Vasa sculptures",
+        "Vasa stern carvings",
+        "Vasa ship carvings painted"
+      ]
+    },
+    {
+      "line": "But it was too tall and too heavy on top.",
+      "queries": [
+        "Vasa model",
+        "Vasa ship model",
+        "Vasa scale model"
+      ]
+    },
+    {
+      "line": "On its very first trip, a gust of wind tipped it over, and it sank!",
+      "queries": [
+        "Stockholm harbor",
+        "Stockholm Skeppsholmen",
+        "Stockholm waterfront"
+      ]
+    },
+    {
+      "line": "333 years later, divers found it and lifted it up.",
+      "queries": [
+        "Vasa salvage 1961",
+        "Vasa raised 1961",
+        "Vasa salvage"
+      ]
+    },
+    {
+      "line": "Now you can visit it in a museum!",
+      "queries": [
+        "Vasa museum",
+        "Vasamuseet",
+        "Vasa museum interior"
+      ]
+    }
+  ],
+  "great-fire-of-london-1666": [
+    {
+      "line": "Long ago, London’s houses were made of wood, packed close together.",
+      "queries": [
+        "old London timber houses",
+        "Tudor houses London",
+        "Old London Bridge houses"
+      ]
+    },
+    {
+      "line": "One night, a fire started in a bakery on Pudding Lane.",
+      "queries": [
+        "Pudding Lane plaque",
+        "Pudding Lane London",
+        "bakery oven old"
+      ]
+    },
+    {
+      "line": "The wind blew the flames from house to house.",
+      "queries": [
+        "Great Fire of London painting",
+        "Great Fire of London 1666 painting",
+        "Great Fire London Lieve Verschuier"
+      ]
+    },
+    {
+      "line": "A man named Samuel Pepys buried his cheese in the garden to save it!",
+      "queries": [
+        "Parmesan cheese wheel",
+        "Parmigiano Reggiano",
+        "Samuel Pepys diary"
+      ]
+    },
+    {
+      "line": "After four days, the fire was finally stopped.",
+      "queries": [
+        "Old St Paul's Cathedral",
+        "London after Great Fire map",
+        "Great Fire burnt area map"
+      ]
+    },
+    {
+      "line": "London was rebuilt with brick and stone, and a new St Paul’s.",
+      "queries": [
+        "St Paul's Cathedral",
+        "St Paul's Cathedral dome",
+        "Monument to the Great Fire of London"
+      ]
+    }
+  ],
+  "krakatoa-eruption-1883": [
+    {
+      "line": "Krakatoa was a volcano on an island in the sea.",
+      "queries": [
+        "Krakatoa",
+        "Krakatoa 1883 lithograph",
+        "Krakatoa island map"
+      ]
+    },
+    {
+      "line": "In 1883, it exploded with an enormous BANG!",
+      "queries": [
+        "Krakatoa eruption lithograph",
+        "Krakatoa eruption 1883",
+        "Krakatoa eruption painting"
+      ]
+    },
+    {
+      "line": "It was the loudest sound ever heard, thousands of miles away!",
+      "queries": [
+        "Krakatoa sound map",
+        "Indian Ocean map",
+        "Rodrigues island"
+      ]
+    },
+    {
+      "line": "Ash rose high into the sky and spread around the Earth.",
+      "queries": [
+        "volcanic ash plume",
+        "ash column eruption",
+        "eruption plume"
+      ]
+    },
+    {
+      "line": "For months, sunsets all over the world glowed bright red!",
+      "queries": [
+        "red sunset",
+        "Krakatoa sunset Ascroft",
+        "vivid sunset sky"
+      ]
+    },
+    {
+      "line": "Today, a new volcano, the Child of Krakatoa, grows there.",
+      "queries": [
+        "Anak Krakatau",
+        "Anak Krakatau eruption",
+        "Anak Krakatau island"
+      ]
+    }
+  ],
+  "san-francisco-earthquake-1906": [
+    {
+      "line": "In 1906, a huge earthquake shook San Francisco.",
+      "queries": [
+        "1906 San Francisco earthquake",
+        "San Francisco 1906 earthquake damage street",
+        "San Francisco earthquake 1906 photo"
+      ]
+    },
+    {
+      "line": "The ground moved along a giant crack, called a fault.",
+      "queries": [
+        "San Andreas Fault",
+        "San Andreas Fault Carrizo Plain",
+        "fault line aerial"
+      ]
+    },
+    {
+      "line": "Then fires started, and there was no water to put them out.",
+      "queries": [
+        "San Francisco 1906 fire",
+        "San Francisco burning 1906",
+        "San Francisco fire 1906 Sacramento Street"
+      ]
+    },
+    {
+      "line": "Many people camped in tents in the parks.",
+      "queries": [
+        "San Francisco 1906 refugee camp",
+        "Golden Gate Park 1906 tents",
+        "earthquake refugees 1906 tents"
+      ]
+    },
+    {
+      "line": "They rebuilt the city, better than before.",
+      "queries": [
+        "Palace of Fine Arts",
+        "Panama-Pacific Exposition 1915",
+        "San Francisco 1915 Exposition"
+      ]
+    },
+    {
+      "line": "Today, buildings are made to sway without falling down.",
+      "queries": [
+        "San Francisco skyline",
+        "Transamerica Pyramid",
+        "San Francisco city"
+      ]
+    }
+  ],
+  "titanic-and-its-sisters": [
+    {
+      "line": "Workers in Belfast built three giant sister ships.",
+      "queries": [
+        "Olympic and Titanic Belfast",
+        "Titanic construction Belfast",
+        "Olympic Titanic gantry"
+      ]
+    },
+    {
+      "line": "The first, Olympic, sailed for many years.",
+      "queries": [
+        "RMS Olympic",
+        "RMS Olympic dazzle",
+        "Olympic ship 1911"
+      ]
+    },
+    {
+      "line": "The second was the Titanic.",
+      "queries": [
+        "RMS Titanic",
+        "Titanic leaving Southampton",
+        "Titanic 1912"
+      ]
+    },
+    {
+      "line": "On its first trip, it hit an iceberg and sank.",
+      "queries": [
+        "iceberg North Atlantic",
+        "iceberg",
+        "iceberg ocean"
+      ]
+    },
+    {
+      "line": "After that, every ship had to carry enough lifeboats for everyone.",
+      "queries": [
+        "lifeboats ship",
+        "lifeboat davit",
+        "Titanic lifeboat Carpathia"
+      ]
+    },
+    {
+      "line": "The third sister, Britannic, became a hospital ship.",
+      "queries": [
+        "HMHS Britannic",
+        "Britannic hospital ship",
+        "Britannic 1915"
+      ]
+    }
+  ],
+  "shackleton-endurance-expedition-1914": [
+    {
+      "line": "A ship called Endurance sailed to Antarctica.",
+      "queries": [
+        "Endurance ship Antarctica",
+        "Endurance Hurley",
+        "Endurance under sail"
+      ]
+    },
+    {
+      "line": "The sea froze around it, and the ship was stuck in the ice.",
+      "queries": [
+        "Endurance trapped in ice",
+        "Endurance ice Weddell Sea",
+        "Endurance in pack ice"
+      ]
+    },
+    {
+      "line": "The ice crushed the ship, and the men camped on the ice.",
+      "queries": [
+        "Endurance crushed",
+        "Ocean Camp Shackleton",
+        "Patience Camp"
+      ]
+    },
+    {
+      "line": "They rowed little boats to a rocky island.",
+      "queries": [
+        "Elephant Island",
+        "Elephant Island Point Wild",
+        "Elephant Island landing"
+      ]
+    },
+    {
+      "line": "A few men sailed a tiny boat across a stormy sea to get help.",
+      "queries": [
+        "James Caird",
+        "James Caird boat",
+        "Launching the James Caird"
+      ]
+    },
+    {
+      "line": "They came back for their friends, and everyone was saved!",
+      "queries": [
+        "Yelcho Elephant Island",
+        "Yelcho rescue",
+        "South Georgia mountains"
+      ]
+    }
+  ],
+  "mount-st-helens-eruption-1980": [
+    {
+      "line": "Mount St. Helens was a snowy mountain with a lake at its foot.",
+      "queries": [
+        "Mount St. Helens before 1980",
+        "Mount St. Helens Spirit Lake 1970s",
+        "Mount St. Helens 1979"
+      ]
+    },
+    {
+      "line": "In 1980, it started to rumble and bulge.",
+      "queries": [
+        "Mount St. Helens bulge 1980",
+        "Mount St. Helens April 1980",
+        "Mount St. Helens steam 1980"
+      ]
+    },
+    {
+      "line": "Then its side slid away, and it exploded!",
+      "queries": [
+        "Mount St. Helens eruption",
+        "Mount St. Helens May 18 1980",
+        "St Helens eruption plume"
+      ]
+    },
+    {
+      "line": "The blast knocked down whole forests.",
+      "queries": [
+        "Mount St. Helens blown down trees",
+        "Mount St. Helens blowdown",
+        "St Helens downed trees"
+      ]
+    },
+    {
+      "line": "But soon, flowers grew back in the ash.",
+      "queries": [
+        "Mount St. Helens lupine",
+        "fireweed Mount St. Helens",
+        "lupine flowers volcanic"
+      ]
+    },
+    {
+      "line": "Today, plants and animals are coming back to the mountain.",
+      "queries": [
+        "Mount St. Helens today",
+        "Mount St. Helens crater",
+        "Mount St. Helens elk"
+      ]
+    }
+  ],
+  "tilly-smith-2004-tsunami": [
+    {
+      "line": "A girl named Tilly was on holiday at the beach.",
+      "queries": [
+        "Maikhao Beach Phuket",
+        "Phuket beach",
+        "Thailand beach"
+      ]
+    },
+    {
+      "line": "Suddenly, the sea pulled far back, and the water bubbled.",
+      "queries": [
+        "low tide beach",
+        "sea receding beach",
+        "tide out beach"
+      ]
+    },
+    {
+      "line": "Tilly had just learned about tsunamis in school.",
+      "queries": [
+        "tsunami diagram",
+        "tsunami wave diagram",
+        "classroom globe"
+      ]
+    },
+    {
+      "line": "She knew: a giant wave was coming!",
+      "queries": [
+        "tsunami wave",
+        "tsunami 2004 wave",
+        "big ocean wave"
+      ]
+    },
+    {
+      "line": "Her family warned everyone, and they got off the beach just in time.",
+      "queries": [
+        "tsunami evacuation route sign",
+        "tsunami hazard zone sign",
+        "tsunami warning sign"
+      ]
+    },
+    {
+      "line": "Now, kids everywhere learn the signs of a tsunami.",
+      "queries": [
+        "tsunami warning siren",
+        "tsunami warning tower",
+        "DART tsunami buoy"
+      ]
+    }
+  ],
+  "miracle-on-the-hudson-2009": [
+    {
+      "line": "A plane took off from New York with 155 people on board.",
+      "queries": [
+        "Airbus A320 US Airways",
+        "US Airways A320 takeoff",
+        "airplane takeoff"
+      ]
+    },
+    {
+      "line": "It flew into a flock of geese, and both engines stopped!",
+      "queries": [
+        "Canada geese flying",
+        "Canada geese flock",
+        "geese in flight"
+      ]
+    },
+    {
+      "line": "The pilots couldn’t reach an airport. So they landed on a river!",
+      "queries": [
+        "Hudson River Manhattan",
+        "Hudson River aerial",
+        "Hudson River George Washington Bridge"
+      ]
+    },
+    {
+      "line": "The plane floated, and everyone climbed out onto the wings.",
+      "queries": [
+        "US Airways Flight 1549 Hudson",
+        "Flight 1549 wings",
+        "Flight 1549 Hudson River"
+      ]
+    },
+    {
+      "line": "Boats came quickly to pick them up.",
+      "queries": [
+        "New York ferry Hudson",
+        "NY Waterway ferry",
+        "Flight 1549 ferry rescue"
+      ]
+    },
+    {
+      "line": "Everyone was safe!",
+      "queries": [
+        "Flight 1549 Carolinas Aviation Museum",
+        "Flight 1549 museum",
+        "US Airways Flight 1549 aircraft museum"
+      ]
+    }
+  ],
+  "chilean-mine-rescue-2010": [
+    {
+      "line": "Deep under a desert in Chile, miners were digging for copper and gold.",
+      "queries": [
+        "Atacama Desert",
+        "San José mine Chile",
+        "Atacama Desert mine"
+      ]
+    },
+    {
+      "line": "The mine collapsed, and 33 miners were trapped deep underground.",
+      "queries": [
+        "mine tunnel",
+        "underground mine tunnel",
+        "mine shaft"
+      ]
+    },
+    {
+      "line": "Rescuers drilled little holes, looking for them.",
+      "queries": [
+        "drilling rig",
+        "drilling rig desert",
+        "San José mine rescue drill"
+      ]
+    },
+    {
+      "line": "After 17 days, a note came up: \"We are well, the 33!\"",
+      "queries": [
+        "Estamos bien en el refugio los 33",
+        "San José mine note",
+        "Chile mine note"
+      ]
+    },
+    {
+      "line": "Engineers built a capsule to pull the miners up, one by one.",
+      "queries": [
+        "Fénix capsule",
+        "Fenix capsule Chile",
+        "Fénix 2 capsule"
+      ]
+    },
+    {
+      "line": "After 69 days, all 33 miners came out safely!",
+      "queries": [
+        "Copiapó mining accident rescue",
+        "Chile mine rescue 2010",
+        "Chilean flag"
+      ]
+    }
+  ],
+  "tham-luang-cave-rescue-2018": [
+    {
+      "line": "Twelve boys from a soccer team and their coach went into a big cave.",
+      "queries": [
+        "Tham Luang cave entrance",
+        "Tham Luang Nang Non",
+        "cave entrance Thailand"
+      ]
+    },
+    {
+      "line": "Heavy rain flooded the cave, and they were trapped inside.",
+      "queries": [
+        "monsoon rain",
+        "flooded cave",
+        "heavy rain tropical"
+      ]
+    },
+    {
+      "line": "Divers from all over the world came to help find them.",
+      "queries": [
+        "cave diver",
+        "cave diving",
+        "Tham Luang rescue"
+      ]
+    },
+    {
+      "line": "After nine days, divers found them all, alive!",
+      "queries": [
+        "cave diver light",
+        "cave diving underwater tunnel",
+        "cave diver headlamp"
+      ]
+    },
+    {
+      "line": "The divers carried them out through the flooded tunnels, one by one.",
+      "queries": [
+        "diving mask full face",
+        "cave diving line",
+        "Tham Luang rescue divers"
+      ]
+    },
+    {
+      "line": "Everyone came home safe!",
+      "queries": [
+        "Tham Luang",
+        "Doi Nang Non mountain",
+        "Tham Luang Nang Non Forest Park"
+      ]
+    }
+  ],
+  "building-great-pyramid-merer-logbook": [
+    {
+      "line": "Long ago in Egypt, people built a giant pyramid for their king.",
+      "queries": [
+        "Great Pyramid of Giza",
+        "Pyramids of Giza",
+        "Khufu pyramid"
+      ]
+    },
+    {
+      "line": "It has more than two million huge stone blocks!",
+      "queries": [
+        "Great Pyramid blocks close up",
+        "pyramid stones Giza",
+        "Giza pyramid stone blocks"
+      ]
+    },
+    {
+      "line": "Workers lived in a town nearby, and ate bread and drank beer.",
+      "queries": [
+        "Egyptian bakers model",
+        "ancient Egyptian bread model",
+        "Egyptian brewery model"
+      ]
+    },
+    {
+      "line": "A man named Merer wrote a diary about bringing stones on boats.",
+      "queries": [
+        "Merer papyrus",
+        "Diary of Merer",
+        "Wadi al-Jarf papyri"
+      ]
+    },
+    {
+      "line": "They floated the stones down the river Nile.",
+      "queries": [
+        "Nile river felucca",
+        "Nile river",
+        "ancient Egyptian boat model"
+      ]
+    },
+    {
+      "line": "The Great Pyramid still stands today, after 4,500 years!",
+      "queries": [
+        "Pyramids of Giza sunset",
+        "Giza pyramids",
+        "Great Pyramid Giza"
+      ]
+    }
+  ],
+  "deir-el-medina-workers-strike": [
+    {
+      "line": "Kings of Egypt were buried in tombs in a desert valley.",
+      "queries": [
+        "Valley of the Kings",
+        "Valley of the Kings tomb entrance",
+        "Valley of the Kings Luxor"
+      ]
+    },
+    {
+      "line": "The workers who painted the tombs lived in a little village.",
+      "queries": [
+        "Deir el-Medina",
+        "Deir el-Medina village",
+        "Deir el-Medina ruins"
+      ]
+    },
+    {
+      "line": "They wrote notes on pieces of broken pottery and stone.",
+      "queries": [
+        "ostracon Deir el-Medina",
+        "ostraca hieratic",
+        "Egyptian ostracon"
+      ]
+    },
+    {
+      "line": "One man missed work because he was \"brewing beer\"!",
+      "queries": [
+        "Egyptian beer jar",
+        "ancient Egyptian brewing model",
+        "Egyptian pottery jars"
+      ]
+    },
+    {
+      "line": "They were paid with bread and food. One year, the food didn’t come.",
+      "queries": [
+        "Egyptian bread basket",
+        "ancient Egyptian granary model",
+        "Egyptian wall painting harvest"
+      ]
+    },
+    {
+      "line": "So they stopped work, until they got their food!",
+      "queries": [
+        "Deir el-Medina tomb painting",
+        "Tomb of Sennedjem",
+        "Sennedjem painting"
+      ]
+    }
+  ],
+  "siddhartha-gautama-turning-point": [
+    {
+      "line": "Long ago, a prince named Siddhartha lived in a beautiful palace.",
+      "queries": [
+        "Siddhartha palace painting",
+        "Lumbini",
+        "Buddha life painting palace"
+      ]
+    },
+    {
+      "line": "One day, he went outside and saw that people grow old and sick.",
+      "queries": [
+        "Four sights Buddha painting",
+        "Buddha Four Sights",
+        "Siddhartha chariot painting"
+      ]
+    },
+    {
+      "line": "He left the palace to find out why people are sad, and how to help.",
+      "queries": [
+        "Great Departure Buddha",
+        "Siddhartha Great Departure relief",
+        "Great Departure painting"
+      ]
+    },
+    {
+      "line": "He sat under a tree and thought for a long, long time.",
+      "queries": [
+        "Bodhi Tree Bodh Gaya",
+        "Mahabodhi Temple Bodhi tree",
+        "Bodhi tree"
+      ]
+    },
+    {
+      "line": "He became known as the Buddha, \"the one who woke up.\"",
+      "queries": [
+        "Buddha statue meditation",
+        "seated Buddha statue",
+        "Buddha Gandhara"
+      ]
+    },
+    {
+      "line": "He taught people to be kind and calm.",
+      "queries": [
+        "Buddhist monks walking",
+        "Buddhist temple",
+        "Mahabodhi Temple"
+      ]
+    }
+  ],
+  "battle-of-marathon-490-bc": [
+    {
+      "line": "Long ago, a huge army sailed across the sea to attack the Greek city of Athens.",
+      "queries": [
+        "Persian ships",
+        "Aegean Sea",
+        "ancient Greek trireme"
+      ]
+    },
+    {
+      "line": "They landed at a beach called Marathon.",
+      "queries": [
+        "Marathon bay Greece",
+        "Marathon plain Greece",
+        "Marathon beach Attica"
+      ]
+    },
+    {
+      "line": "The Athenians were outnumbered, but they were brave and clever.",
+      "queries": [
+        "Greek hoplite",
+        "hoplite helmet",
+        "Corinthian helmet"
+      ]
+    },
+    {
+      "line": "They won, and saved their city!",
+      "queries": [
+        "Tumulus of Marathon",
+        "Marathon tomb Athenians",
+        "Soros Marathon"
+      ]
+    },
+    {
+      "line": "A story says a runner raced all the way to Athens to tell the news.",
+      "queries": [
+        "Marathon runner statue",
+        "Pheidippides statue",
+        "runner statue Greece"
+      ]
+    },
+    {
+      "line": "That’s why a long race today is called a marathon!",
+      "queries": [
+        "marathon race runners",
+        "marathon runners",
+        "Athens marathon"
+      ]
+    }
+  ],
+  "thermopylae-and-salamis-480-bc": [
+    {
+      "line": "Ten years later, an even bigger army came to conquer Greece.",
+      "queries": [
+        "Xerxes army",
+        "Persian Immortals relief",
+        "Persepolis soldiers relief"
+      ]
+    },
+    {
+      "line": "A few Greeks blocked a narrow pass between the mountains and the sea.",
+      "queries": [
+        "Thermopylae",
+        "Thermopylae pass",
+        "Thermopylae landscape"
+      ]
+    },
+    {
+      "line": "A king named Leonidas and 300 Spartans fought bravely.",
+      "queries": [
+        "Leonidas statue Thermopylae",
+        "Leonidas monument",
+        "Spartan helmet"
+      ]
+    },
+    {
+      "line": "Then the Greeks fought at sea, in a narrow strait.",
+      "queries": [
+        "Salamis strait",
+        "Salamis island",
+        "Battle of Salamis painting"
+      ]
+    },
+    {
+      "line": "Their fast ships, called triremes, won the battle!",
+      "queries": [
+        "trireme",
+        "Olympias trireme",
+        "trireme replica"
+      ]
+    },
+    {
+      "line": "Greece was saved, and Athens built the Parthenon.",
+      "queries": [
+        "Parthenon",
+        "Parthenon Athens",
+        "Acropolis Athens"
+      ]
+    }
+  ],
+  "alexander-the-great-conquests": [
+    {
+      "line": "A boy named Alexander tamed a wild horse no one else could ride.",
+      "queries": [
+        "Alexander Bucephalus statue",
+        "Alexander taming Bucephalus",
+        "Bucephalus painting"
+      ]
+    },
+    {
+      "line": "He grew up to be king, when he was only twenty.",
+      "queries": [
+        "Alexander the Great bust",
+        "Alexander mosaic",
+        "Alexander Great coin"
+      ]
+    },
+    {
+      "line": "He led his army across mountains and deserts, all the way to India.",
+      "queries": [
+        "Alexander empire map",
+        "Alexander the Great route map",
+        "Hindu Kush mountains"
+      ]
+    },
+    {
+      "line": "In Egypt, he started a great city named after himself: Alexandria.",
+      "queries": [
+        "Alexandria Egypt",
+        "Pharos lighthouse Alexandria illustration",
+        "Lighthouse of Alexandria"
+      ]
+    },
+    {
+      "line": "His tired soldiers wanted to go home, so he turned back.",
+      "queries": [
+        "Macedonian phalanx",
+        "ancient soldiers relief",
+        "Alexander Sarcophagus"
+      ]
+    },
+    {
+      "line": "He built the biggest empire the world had ever seen.",
+      "queries": [
+        "Alexander empire map",
+        "Macedonian Empire map",
+        "Hellenistic world map"
+      ]
+    }
+  ],
+  "ashoka-kalinga-and-rock-edicts": [
+    {
+      "line": "Long ago, an emperor of India named Ashoka fought a big war.",
+      "queries": [
+        "Maurya Empire map",
+        "Ashoka empire map",
+        "Kalinga Dhauli"
+      ]
+    },
+    {
+      "line": "When he saw how much sadness it caused, he was very sorry.",
+      "queries": [
+        "Dhauli Shanti Stupa",
+        "Dhauli hill",
+        "Daya river Dhauli"
+      ]
+    },
+    {
+      "line": "He decided never to make war again, and to rule with kindness.",
+      "queries": [
+        "Sanchi Stupa",
+        "Great Stupa Sanchi",
+        "Sanchi gateway"
+      ]
+    },
+    {
+      "line": "He carved messages on rocks and pillars, telling people to be kind.",
+      "queries": [
+        "Ashoka pillar",
+        "Edicts of Ashoka rock",
+        "Ashoka pillar Vaishali"
+      ]
+    },
+    {
+      "line": "He built hospitals for people and even for animals.",
+      "queries": [
+        "Ashoka rock edict Girnar",
+        "Brahmi inscription Ashoka",
+        "Ashoka edict Brahmi"
+      ]
+    },
+    {
+      "line": "Today, his lions and wheel are on India’s flag and money.",
+      "queries": [
+        "Lion Capital of Ashoka",
+        "Ashoka Chakra",
+        "flag of India"
+      ]
+    }
+  ],
+  "first-emperor-of-china": [
+    {
+      "line": "Long ago, China was split into kingdoms that fought each other.",
+      "queries": [
+        "Warring States map",
+        "Warring States period map",
+        "ancient Chinese bronze"
+      ]
+    },
+    {
+      "line": "A king named Qin Shi Huang joined them all together.",
+      "queries": [
+        "Qin Shi Huang",
+        "Qin Shi Huang statue",
+        "Qin dynasty map"
+      ]
+    },
+    {
+      "line": "He made everyone use the same writing and the same coins.",
+      "queries": [
+        "Qin banliang coin",
+        "banliang coin",
+        "Chinese seal script"
+      ]
+    },
+    {
+      "line": "He built roads, and long walls to protect his land.",
+      "queries": [
+        "Great Wall of China",
+        "Great Wall",
+        "Qin wall ruins"
+      ]
+    },
+    {
+      "line": "He wanted to live forever, and searched for a magic potion.",
+      "queries": [
+        "Qin Shi Huang mausoleum mound",
+        "Mausoleum of the First Qin Emperor",
+        "Lishan mausoleum"
+      ]
+    },
+    {
+      "line": "He was buried with an army of clay soldiers!",
+      "queries": [
+        "Terracotta Army",
+        "Terracotta warriors",
+        "Terracotta Army pit"
+      ]
+    }
+  ],
+  "hannibal-war-elephants-alps-218-bc": [
+    {
+      "line": "Long ago, Carthage and Rome were enemies.",
+      "queries": [
+        "Carthage ruins",
+        "Carthage Tunisia",
+        "Punic Carthage ruins"
+      ]
+    },
+    {
+      "line": "A general named Hannibal had a surprising plan.",
+      "queries": [
+        "Hannibal bust",
+        "Hannibal coin",
+        "Hannibal Barca"
+      ]
+    },
+    {
+      "line": "He led an army, with elephants, toward Italy.",
+      "queries": [
+        "Hannibal elephants painting",
+        "war elephant",
+        "Hannibal crossing Rhone elephants"
+      ]
+    },
+    {
+      "line": "They crossed the snowy Alps mountains!",
+      "queries": [
+        "Hannibal crossing the Alps painting",
+        "Alps snow pass",
+        "Hannibal Alps Turner"
+      ]
+    },
+    {
+      "line": "It was very hard, and many animals didn’t make it.",
+      "queries": [
+        "Alps mountains",
+        "Col de la Traversette",
+        "mountain pass snow"
+      ]
+    },
+    {
+      "line": "People still talk about Hannibal’s march over the Alps.",
+      "queries": [
+        "African elephant",
+        "elephant",
+        "Alps mountains panorama"
+      ]
+    }
+  ],
+  "assassination-of-julius-caesar-44-bc": [
+    {
+      "line": "Long ago, Rome had no king. The Senate helped rule.",
+      "queries": [
+        "Roman Forum",
+        "Curia Julia",
+        "Roman Senate painting"
+      ]
+    },
+    {
+      "line": "Julius Caesar was a famous general, and very powerful.",
+      "queries": [
+        "Julius Caesar bust",
+        "Tusculum portrait Caesar",
+        "Caesar bust Naples"
+      ]
+    },
+    {
+      "line": "Some senators were afraid he wanted to be king.",
+      "queries": [
+        "Roman senators relief",
+        "toga statue Roman",
+        "Roman senator statue"
+      ]
+    },
+    {
+      "line": "A fortune-teller warned him: beware the Ides of March!",
+      "queries": [
+        "Ides of March coin",
+        "EID MAR denarius",
+        "Roman calendar fasti"
+      ]
+    },
+    {
+      "line": "On March 15, the senators turned against him.",
+      "queries": [
+        "Largo di Torre Argentina",
+        "Theatre of Pompey ruins",
+        "Torre Argentina Rome"
+      ]
+    },
+    {
+      "line": "Soon after, Rome got its first emperor.",
+      "queries": [
+        "Augustus of Prima Porta",
+        "Augustus statue",
+        "Augustus bust"
       ]
     }
   ]
