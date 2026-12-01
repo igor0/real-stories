@@ -4,7 +4,7 @@
 
 Some children don't want fairy tales at bedtime. They want to know what *really* happened.
 
-This is a book of 191 true stories from history and science, written for exactly that child and the grown-up beside them. A doctor who solved an outbreak by following the water. A dog team racing medicine across frozen Alaska. A ship that sank in front of a cheering crowd and came back up 333 years later. Three astronauts fixing their air supply with tape and a book cover.
+This is a book of almost two hundred true stories from history and science, written for exactly that child and the grown-up beside them. A doctor who solved an outbreak by following the water. A dog team racing medicine across frozen Alaska. A ship that sank in front of a cheering crowd and came back up 333 years later. Three astronauts fixing their air supply with tape and a book cover.
 
 ## Why true stories?
 
@@ -19,7 +19,7 @@ Every story comes in two parts:
 1. **Pages for your child.** Five or six short pages, one simple sentence on each, with a picture. Turn the pages together, and as your child learns to read, let them read them to you.
 2. **The story for you.** A fuller version, about five minutes long, to read aloud or retell in your own words. It fills in the people, the clues and the surprises, and gives you answers for the questions that follow.
 
-The stories are grouped into 17 chapters on four shelves: Science, Inventions, Adventures and History. Within each chapter they run in the order they happened.
+The stories are grouped into 18 chapters on five shelves: Science, Technology, Adventures, History and Culture. Within each chapter they run in the order they happened.
 
 ## A note on accuracy
 

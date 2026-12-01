@@ -54,6 +54,61 @@ window.CHAPTERS = window.SHELVES.reduce(function (all, shelf) { return all.conca
 
 window.STORIES = [
   {
+    "id": "william-harvey-heart-1628",
+    "connectsTo": [],
+    "imageArticles": [],
+    "kids": [
+      "Put your hand on your chest. Can you feel your heart beating?",
+      "Long ago, doctors thought blood was made in the body and then used up.",
+      "A doctor named William Harvey studied hearts, and saw that the heart is a pump.",
+      "He worked out that the heart pumps too much blood for it to be used up.",
+      "With a band on someone’s arm, he showed blood flows only one way, back to the heart.",
+      "The same blood goes around and around your body, all day long!"
+    ],
+    "kidPictures": [
+      [
+        "File:Heart anterior normal anatomy.jpg"
+      ],
+      [
+        "File:Galen detail.jpg"
+      ],
+      [
+        "File:'De Motu Cordis', by William Harvey, Frankfurt, Germany, 162 Wellcome L0060483.jpg"
+      ],
+      [
+        "File:Circulation of blood through the heart.png"
+      ],
+      [
+        "File:William Harvey, De Motu Cordis- valves in veins (11291149393).jpg"
+      ],
+      [
+        "File:Sankey diagram human circulatory system esp.png"
+      ]
+    ],
+    "story": [
+      "Put your hand on your chest, and you can feel your heart beating. It beats about a hundred thousand times every day. But what is it doing? For about 1,400 years, doctors in Europe and the Middle East followed the ideas of a famous Greek doctor named Galen. He taught that blood was made fresh in the liver from the food we eat, flowed out to the body, and was used up there, like water soaking into a garden.",
+      "William Harvey was an English doctor who served King James I and King Charles I. He studied hearts in every animal he could, from fish and frogs to snakes and deer, and he watched the slow-beating hearts of cold animals, which were easier to see. He became convinced that the heart is a pump, squeezing blood out with every beat.",
+      "Then he did a simple calculation. He estimated how much blood the heart pushes out with each beat, and multiplied by the number of beats. The answer was astonishing: in just an hour, the heart pumps out more blood than the weight of a whole person. Nobody could eat enough food to make that much new blood every hour. So the blood couldn’t be used up. It must go round and round, the same blood, again and again.",
+      "He showed it with a clever experiment you can see on your own arm. He tied a band around a person’s upper arm. The veins below the band swelled up, because blood was flowing into the arm but couldn’t get back. When he pressed his finger along a vein, he found the blood would only flow one way, toward the heart. Little valves inside the veins work like one-way doors.",
+      "In 1628 Harvey published his discovery in a short book, On the Motion of the Heart and Blood. Many doctors refused to believe it, and Harvey said he lost patients because people thought he was crazy. But over time, the evidence won. One piece was missing: how did blood get from the arteries, carrying it out, to the veins, bringing it back? Harvey guessed there must be tiny passages. In 1661, after his death, the Italian scientist Marcello Malpighi saw them with a microscope: tiny tubes thinner than a hair, called capillaries.",
+      "Today we know your heart pumps blood out through arteries to every part of your body, carrying oxygen and food, and veins bring it back to the heart and lungs to pick up more. The whole trip takes about a minute."
+    ],
+    "title": "How Blood Goes Around",
+    "chapter": "Medicine",
+    "year": 1628,
+    "when": "1628",
+    "sources": [
+      {
+        "title": "William Harvey",
+        "url": "https://en.wikipedia.org/wiki/William_Harvey"
+      },
+      {
+        "title": "De Motu Cordis",
+        "url": "https://en.wikipedia.org/wiki/De_Motu_Cordis"
+      }
+    ]
+  },
+  {
     "id": "james-lind-scurvy-1747",
     "title": "The Sailors Who Needed Oranges",
     "chapter": "Medicine",
@@ -119,11 +174,11 @@ window.STORIES = [
     "when": "1796–1977",
     "kids": [
       "Long ago, a sickness called smallpox spread all over the world.",
-      "Milkmaids who caught cowpox from their cows didn’t seem to get smallpox.",
+      "Milkmaids sometimes caught cowpox from their cows. It was like smallpox, but much milder.",
+      "People noticed: milkmaids who had had cowpox never caught smallpox!",
       "Doctor Jenner gave cowpox to a boy named James.",
       "James never got smallpox. It was the first vaccine!",
-      "Health workers took the vaccine to every country.",
-      "In 1977, the last person caught it. Smallpox was gone!"
+      "Health workers took the vaccine everywhere. In 1977, smallpox was gone!"
     ],
     "kidPictures": [
       [
@@ -133,13 +188,13 @@ window.STORIES = [
         "File:George Morland (1763-1804) - Cowherd and Milkmaid - N02640 - National Gallery.jpg"
       ],
       [
+        "File:Johann Georg Pforr - A landscape with a young woman milking a cow.jpg"
+      ],
+      [
         "File:Edward Jenner vaccinating a boy. Oil painting by E.-E. Hille Wellcome L0029094 (cropped).jpg"
       ],
       [
         "File:Statue of Edward Jenner - geograph.org.uk - 1452436.jpg"
-      ],
-      [
-        "File:Fighting smallpox in Niger, 1969.jpg"
       ],
       [
         "File:United Nations 1978 Postage Stamp - Global Smallpox Eradication.png"
@@ -404,6 +459,61 @@ window.STORIES = [
     ],
     "imageArticles": [
       "Selimiye Barracks"
+    ]
+  },
+  {
+    "id": "pasteur-swan-neck-flasks",
+    "connectsTo": [],
+    "imageArticles": [],
+    "kids": [
+      "Leave soup out for a few days, and it gets full of germs.",
+      "Long ago, people thought germs just popped up out of nothing.",
+      "Louis Pasteur boiled some broth in flasks with long, bendy necks.",
+      "Germs from the air got stuck in the bend, and the broth stayed clear!",
+      "When he broke the neck, germs got in, and the broth went cloudy.",
+      "So germs come from other germs. That’s why we keep food covered and clean!"
+    ],
+    "kidPictures": [
+      [
+        "File:02026 Tomato soup with Italian pasta on a bone broth base.jpg"
+      ],
+      [
+        "File:Воздух. Колонии бактерий.tif"
+      ],
+      [
+        "File:Swan neck Flask replica in the Museum Meiji Mura.png"
+      ],
+      [
+        "File:Swan-necked flask used by Pasteur. Wellcome M0012521.jpg"
+      ],
+      [
+        "File:Albert Edelfelt - Louis Pasteur - 1885.jpg"
+      ],
+      [
+        "File:Glass Milk Bottles.tif"
+      ]
+    ],
+    "story": [
+      "Leave a bowl of soup out for a few days, and it goes cloudy and smelly. Under a microscope, it is full of tiny living things: germs. For a long time, many people believed that germs, and even maggots, mice and frogs, could appear by themselves out of things like rotting food or mud. This idea was called spontaneous generation.",
+      "Some scientists had doubted it. In 1668 an Italian doctor, Francesco Redi, showed that if you covered meat with fine cloth, no maggots appeared, because flies couldn’t lay their eggs on it. But tiny germs were harder. Did they come from the air, or did they really appear from nothing? Scientists argued about it for two hundred years.",
+      "Louis Pasteur, a French chemist, decided to settle it. He knew that heating a liquid kills the germs in it. So he boiled broth in glass flasks. But he did something clever with the flasks first. He heated their long necks in a flame and bent them into an S shape, like the neck of a swan. Air could still get in and out freely. But dust and germs floating in the air would get stuck in the low bend of the neck, and never reach the broth.",
+      "He waited. Days passed, then weeks. The broth in the swan-neck flasks stayed perfectly clear. But when he snapped off the neck of a flask, or tipped it so the broth touched the dusty bend, it soon turned cloudy, full of germs. The germs had not appeared from nothing. They came from other germs, carried in the air and dust.",
+      "In 1864, Pasteur showed his results to a crowd of scientists and important people at the Sorbonne in Paris. \"Never will the doctrine of spontaneous generation recover from the mortal blow of this simple experiment,\" he declared. Some of his original flasks are still on display at the Pasteur Institute in Paris, and the broth inside is said to be clear more than 150 years later.",
+      "Knowing that germs come from other germs changed everything. It explains why we cover food and keep it cold, why doctors clean their tools and wash their hands, and why milk is heated to kill germs, a process named after Pasteur: pasteurization."
+    ],
+    "title": "Where Do Germs Come From?",
+    "chapter": "Medicine",
+    "year": 1859,
+    "when": "1859–1862",
+    "sources": [
+      {
+        "title": "Swan neck flask",
+        "url": "https://en.wikipedia.org/wiki/Swan_neck_flask"
+      },
+      {
+        "title": "Spontaneous generation",
+        "url": "https://en.wikipedia.org/wiki/Spontaneous_generation"
+      }
     ]
   },
   {
@@ -692,6 +802,57 @@ window.STORIES = [
     ]
   },
   {
+    "id": "how-big-is-the-sky",
+    "connectsTo": [],
+    "imageArticles": [],
+    "kids": [
+      "Long ago, people thought the sky was a big dome over a flat Earth.",
+      "Later, people learned the Earth is a ball, with the Sun, Moon, and stars going around it.",
+      "Then Copernicus said: the Earth goes around the Sun!",
+      "With a telescope, people saw that the stars are other suns, very, very far away.",
+      "Then they found that our Milky Way is just one of many galaxies!",
+      "Every time we look closer, the universe turns out to be even bigger!"
+    ],
+    "kidPictures": [
+      [
+        "File:FlammarionWoodcut.jpg"
+      ],
+      [
+        "File:Cellarius ptolemaic system.jpg"
+      ],
+      [
+        "File:1661 Cellarius's chart illustrating Copernicus' heliocentric model of the universe.jpg"
+      ],
+      [
+        "File:036 Milky Way during Perseids seen from Oeschinensee with water reflections Photo by Giles Laurent.jpg"
+      ],
+      [
+        "File:Andromeda Galaxy (with h-alpha).jpg"
+      ],
+      [
+        "File:Hubble ultra deep field.jpg"
+      ]
+    ],
+    "story": [
+      "Look up on a clear night and the sky looks like a great dark bowl, sprinkled with lights, turning slowly over our heads. For most of history, that is what people thought it was. Many ancient peoples, in Mesopotamia, Egypt and elsewhere, imagined the sky as a dome, not very far above the flat Earth, with the stars fixed onto it like lamps.",
+      "The ancient Greeks worked out that the Earth is a ball: during an eclipse of the Moon, they saw that its shadow on the Moon is always round. Most of them believed the Earth sat still in the middle of everything, with the Sun, Moon, planets and stars carried around it on giant invisible spheres, like layers of an onion. One Greek astronomer, Aristarchus, suggested more than 2,200 years ago that the Sun was in the middle instead, but hardly anyone agreed.",
+      "In 1543, Nicolaus Copernicus brought back that idea: the Earth is just one of the planets, going around the Sun. Then, in 1610, Galileo pointed one of the first telescopes at the sky. He saw that the hazy band of the Milky Way was made of countless faint stars, far more than anyone had imagined. Some thinkers began to wonder: are the stars other suns, very far away?",
+      "They are. But they are so far away that measuring the distance to even one took two more centuries. In 1838, a German astronomer, Friedrich Bessel, finally did it, for a star called 61 Cygni. Its light takes about eleven years to reach us, even though light could go around the Earth seven times in one second. The stars were not lamps on a dome, but suns scattered across unimaginable space.",
+      "Then, in the 1920s, astronomers discovered that our whole Milky Way, with its hundreds of billions of stars, is just one galaxy. The faint, fuzzy patches some telescopes showed were other galaxies, each with billions of stars of its own, millions of light years away. Today, astronomers think there are hundreds of billions of galaxies, perhaps even more.",
+      "So every time people looked more carefully, the sky turned out to be bigger. The cozy dome above a flat Earth became a universe so vast that nobody has found its edge. And astronomers are still looking."
+    ],
+    "title": "How Big Is the Sky?",
+    "chapter": "Stars and Planets",
+    "year": -2000,
+    "when": "From ancient times to today",
+    "sources": [
+      {
+        "title": "History of astronomy",
+        "url": "https://en.wikipedia.org/wiki/History_of_astronomy"
+      }
+    ]
+  },
+  {
     "id": "copernicus-tycho-and-kepler",
     "title": "Does the Earth Go Around the Sun?",
     "chapter": "Stars and Planets",
@@ -700,17 +861,18 @@ window.STORIES = [
     "kids": [
       "Long ago, people thought the Sun and planets went around the Earth.",
       "Copernicus said: no, the Earth goes around the Sun!",
-      "Tycho Brahe, a man with a metal nose, measured the planets every night.",
-      "He built giant measuring tools on his own island.",
-      "Kepler used Tycho’s numbers to study Mars for years and years.",
-      "He found that planets move in stretched circles called ellipses."
+      "Many people didn’t believe him. The ground doesn’t feel like it’s moving!",
+      "Tycho Brahe, a man with a metal nose, measured the planets night after night.",
+      "Kepler used Tycho’s numbers, and showed the planets really do go around the Sun.",
+      "Every birthday, you have traveled all the way around the Sun!"
     ],
     "story": [
       "For thousands of years, the sky had a puzzle in it. The stars wheeled smoothly around the Earth every night, but the planets didn’t. Mars, for example, would drift one way across the stars for months, then slow down, go backwards for a while, and then turn forward again.",
       "Most astronomers believed everything circled the Earth, so to explain those backwards loops they added smaller circles on top of bigger circles, until the whole system was a tangle. In 1543, a Polish astronomer named Nicolaus Copernicus published a book with a bold idea: what if the Sun is in the middle, and the Earth is just one of the planets going around it? Then the backwards loops are simply what you see when the Earth overtakes a slower planet, the way a car you pass on a highway seems to slip backwards.",
       "It was a simpler idea, but it still didn’t predict the planets very well, and many people didn’t believe it. Someone had to measure the sky more carefully than ever before. That person was Tycho Brahe, a Danish nobleman with a metal nose: he had lost part of his real one in a sword fight as a young man. The king gave him an entire island, and there Tycho built an observatory with giant measuring instruments, years before telescopes were invented. For twenty years, he and his assistants measured the planets night after night, more accurately than anyone in history.",
       "Near the end of his life, Tycho hired a brilliant young mathematician named Johannes Kepler. When Tycho died in 1601, Kepler got his precious records. He set out to find the path of Mars, and it took him years. Every time he tried a circle, his predictions missed Tycho’s measurements by a tiny amount, less than the width of a thumbnail held at arm’s length. Kepler trusted Tycho’s numbers, so he kept going.",
-      "At last he found the answer: planets travel around the Sun in ellipses, stretched-out circles, moving faster when they are close to the Sun and slower when they are far away. Suddenly everything fitted. Copernicus had moved the Sun to the middle, Tycho had measured the sky, and Kepler had found the shape of the planets’ paths. A few decades later, Isaac Newton would explain why."
+      "At last he found the answer: planets travel around the Sun in ellipses, stretched-out circles, moving faster when they are close to the Sun and slower when they are far away. Suddenly everything fitted. Copernicus had moved the Sun to the middle, Tycho had measured the sky, and Kepler had found the shape of the planets’ paths. A few decades later, Isaac Newton would explain why.",
+      "Today we know that the Earth goes once around the Sun every year, at about 30 kilometers every second, though we never feel it. So on every birthday, you have travelled all the way around the Sun once more."
     ],
     "connectsTo": [
       "galileo-moons-of-jupiter-1610",
@@ -737,17 +899,72 @@ window.STORIES = [
         "File:Copernican heliocentrism diagram-2.jpg"
       ],
       [
-        "File:Tycho Brahe.JPG"
+        "File:Meadow with poppies at sunset.jpg"
       ],
       [
-        "File:Tycho-Brahe-Mural-Quadrant.jpg"
+        "File:Tycho Brahe.JPG"
       ],
       [
         "File:OSIRIS Mars true color.jpg"
       ],
       [
-        "File:EllipticalOrbits.jpg"
+        "File:Italy - birthday cake with candles 5.jpg"
       ]
+    ]
+  },
+  {
+    "id": "bruno-stars-are-suns-exoplanets",
+    "connectsTo": [],
+    "imageArticles": [],
+    "kids": [
+      "Long ago, a man named Giordano Bruno had a big idea.",
+      "He said: every star is a sun, like ours!",
+      "Maybe they have planets, and maybe living things too!",
+      "Planets are too small and dark to see around faraway stars.",
+      "In 1995, astronomers saw a star wobble. A planet was pulling it!",
+      "Now we know of thousands of planets around other stars!"
+    ],
+    "kidPictures": [
+      [
+        "File:Bronze statue of Giordano Bruno by Ettore Ferrari , Campo de' Fiori, Roma.jpg"
+      ],
+      [
+        "File:036 Milky Way during Perseids seen from Oeschinensee with water reflections Photo by Giles Laurent.jpg"
+      ],
+      [
+        "File:Exoplanet K2-18 b (Illustration).jpg"
+      ],
+      [
+        "File:Very Large Telescope against a beautiful twilight on Cerro Paranal.jpg"
+      ],
+      [
+        "File:Radial Velocity Exoplanet Detection.png"
+      ],
+      [
+        "File:Comparing the TRAPPIST-1 planets (eso1706o).tiff"
+      ]
+    ],
+    "story": [
+      "More than four hundred years ago, in Italy, there lived a monk named Giordano Bruno. He was restless, clever and stubborn, and he loved big ideas. He read Copernicus’s book, which said that the Earth goes around the Sun, and he took the idea much further.",
+      "In 1584, Bruno wrote that the universe has no edge at all, and that every star in the sky is a sun, like ours. And if the stars are suns, he said, perhaps they have planets going around them, and perhaps some of those planets have living things on them too. Almost nobody at the time believed that, and nobody could check it.",
+      "Bruno also disagreed with the Church about many questions of religion, and in those days that was very dangerous. He was arrested by the Inquisition, a church court, and kept in prison for years. He refused to take back his beliefs, and in 1600 he was put to death in Rome. Historians say he was condemned mostly for his religious ideas, not for his ideas about the stars. Today, a statue of him stands in the square in Rome where he died.",
+      "For centuries, Bruno’s question stayed open. Astronomers learned that the stars really are suns. But planets are tiny and dark compared to stars, and so far away that no telescope could see them.",
+      "Scientists came up with a clever trick. A planet going around a star pulls on its star a tiny bit, making the star wobble, back and forth. With a very sensitive instrument, you can measure that wobble in the star’s light. In 1995, two Swiss astronomers, Michel Mayor and Didier Queloz, found a star called 51 Pegasi wobbling every four days. A big planet was zooming around it. It was the first planet ever found around a star like our Sun. They later won the Nobel Prize.",
+      "Since then, astronomers have found more than six thousand planets around other stars, and they think most stars have planets. Some are giant gas balls, some are rocky like Earth, and a few are just the right distance from their star for liquid water. Bruno’s question, whether any of them have life, is still waiting for an answer."
+    ],
+    "title": "Are the Stars Other Suns?",
+    "chapter": "Stars and Planets",
+    "year": 1584,
+    "when": "1584 and 1995",
+    "sources": [
+      {
+        "title": "Giordano Bruno",
+        "url": "https://en.wikipedia.org/wiki/Giordano_Bruno"
+      },
+      {
+        "title": "51 Pegasi b",
+        "url": "https://en.wikipedia.org/wiki/51_Pegasi_b"
+      }
     ]
   },
   {
@@ -804,6 +1021,57 @@ window.STORIES = [
       [
         "File:2020 Lornetka Baigish 8x30.jpg"
       ]
+    ]
+  },
+  {
+    "id": "galileo-on-trial-1633",
+    "connectsTo": [],
+    "imageArticles": [],
+    "kids": [
+      "With his telescope, Galileo saw that the Earth goes around the Sun.",
+      "But powerful people said the Earth stood still in the middle of everything.",
+      "Galileo wrote a book anyway, about the moving Earth.",
+      "He was put on trial in Rome, and made to say he was wrong.",
+      "A story says he whispered: \"And yet it moves!\"",
+      "Today, everyone knows Galileo was right."
+    ],
+    "kidPictures": [
+      [
+        "File:Galilei telescopes, Museo Galileo, Florence, Inv. 242, 2428, 224088.jpg"
+      ],
+      [
+        "File:Bartolomeu Velho 1568.jpg"
+      ],
+      [
+        "File:Galileos Dialogue Title Page.png"
+      ],
+      [
+        "File:Galileo before the Holy Office.jpg"
+      ],
+      [
+        "File:North America from low orbiting satellite Suomi NPP.jpg"
+      ],
+      [
+        "File:Statue of Galileo Galilei (Uffizi Gallery).jpg"
+      ]
+    ],
+    "story": [
+      "With his telescope, Galileo Galilei had seen moons going around Jupiter, and Venus changing shape like our Moon. He became convinced that Copernicus was right: the Earth goes around the Sun. But many people, including powerful leaders of the Catholic Church, believed that the Earth stood still at the center of everything, and that the Bible said so.",
+      "In 1616, the Church declared the idea that the Earth moves to be false, and Galileo was warned not to teach it as true. For years he kept quiet. Then a new pope, Urban VIII, who had been his friend and admired his work, came to power. Galileo hoped things had changed.",
+      "In 1632, he published a book called the Dialogue. In it, three friends argue for several days about whether the Earth moves. Galileo said it was just a discussion of both sides. But the arguments for the moving Earth were clever and convincing, and the man defending the old view was named Simplicio, which sounded like \"simpleton.\" The Pope was furious, believing Galileo had made fun of him.",
+      "Galileo, now nearly seventy and not well, was ordered to Rome to stand trial before the Inquisition, a church court. In June 1633, he was found \"vehemently suspect\" of heresy. To avoid a far worse punishment, he knelt and declared that he gave up the idea that the Earth moves. A famous legend says that as he stood up he muttered \"Eppur si muove\": \"And yet it moves.\" Historians don’t think he really said it, at least not out loud.",
+      "Galileo spent the rest of his life under house arrest at his villa near Florence, and his book was banned. But he kept working. He wrote another book, about how things move and how strong materials are, which was smuggled out and printed in the Netherlands. It helped lay the groundwork for Isaac Newton.",
+      "Over time, the evidence that the Earth moves became overwhelming. In 1992, more than 350 years after the trial, Pope John Paul II said that the Church had been wrong to condemn Galileo. Today, Galileo is often called the father of modern science, because he trusted careful observation, even when it went against what everyone believed."
+    ],
+    "title": "Galileo on Trial",
+    "chapter": "Stars and Planets",
+    "year": 1633,
+    "when": "1633",
+    "sources": [
+      {
+        "title": "Galileo affair",
+        "url": "https://en.wikipedia.org/wiki/Galileo_affair"
+      }
     ]
   },
   {
@@ -972,6 +1240,61 @@ window.STORIES = [
     ]
   },
   {
+    "id": "hubble-andromeda-var-1923",
+    "connectsTo": [],
+    "imageArticles": [],
+    "kids": [
+      "Through telescopes, people saw fuzzy spirals in the sky.",
+      "Were they little clouds nearby, or something much bigger, far away?",
+      "Henrietta Leavitt found stars that blink like a slow heartbeat, which tell how far away they are.",
+      "Edwin Hubble found one of those stars in the Andromeda spiral.",
+      "He was so excited, he wrote \"VAR!\" on his photo.",
+      "The spiral was a whole other galaxy, with billions of stars!"
+    ],
+    "kidPictures": [
+      [
+        "File:Andromeda Galaxy (with h-alpha).jpg"
+      ],
+      [
+        "File:Messier51 sRGB.jpg"
+      ],
+      [
+        "File:Cepheid Variable Star in Galaxy M100 (2005-12-1694).jpg"
+      ],
+      [
+        "File:Hooker Telescope Mount Wilson 2019.jpg"
+      ],
+      [
+        "File:Snapshots of the star that changed the Universe (opo1115d).jpg"
+      ],
+      [
+        "File:Antennae galaxies xl.jpg"
+      ]
+    ],
+    "story": [
+      "A hundred years ago, astronomers argued about a big question. Through telescopes, they could see faint, fuzzy patches of light in the sky, some shaped like spirals. The brightest, in the constellation Andromeda, can even be seen without a telescope on a dark night. Were these spiral clouds small and nearby, inside our own Milky Way? Or were they whole other \"island universes\", huge collections of stars far beyond it?",
+      "To find out, you needed to know how far away they were, and that is very hard to measure. The key came from Henrietta Swan Leavitt, who worked at Harvard College Observatory measuring stars on thousands of glass photographs. She studied a kind of star called a Cepheid, which grows brighter and dimmer, again and again, like a slow heartbeat. In 1912 she discovered a rule: the slower a Cepheid pulses, the brighter it truly is. So if you find one and time its pulse, you know how bright it really is. Then, from how dim it looks, you can work out how far away it is, the way a dim streetlight looks far away.",
+      "In the 1920s, Edwin Hubble was using the biggest telescope in the world, the 100-inch Hooker telescope on Mount Wilson in California. On the night of October 5–6, 1923, he took a long photograph of the Andromeda spiral on a glass plate. He spotted a few new points of light and marked them \"N,\" for nova, an exploding star. Comparing with older photographs, he realized one of them was not a nova at all. It brightened and dimmed regularly. It was a Cepheid.",
+      "Hubble crossed out the N, and wrote in red ink: \"VAR!\", for variable star, with an exclamation mark. That glass plate still exists.",
+      "He timed its pulse and used Leavitt’s rule. The answer was astonishing. Andromeda was about a million light years away, far, far beyond the edge of our Milky Way. (Today we know it is even farther, about two and a half million light years.) The fuzzy spiral was a whole galaxy, with hundreds of billions of stars of its own.",
+      "Suddenly the universe was enormously bigger than anyone had thought. Our Milky Way was just one galaxy among countless others. Hubble went on to discover that the galaxies are moving away from each other, because the universe is growing. The Hubble Space Telescope is named after him, and it has photographed thousands of galaxies, each one a city of stars."
+    ],
+    "title": "Other Galaxies",
+    "chapter": "Stars and Planets",
+    "year": 1923,
+    "when": "1923",
+    "sources": [
+      {
+        "title": "Andromeda Galaxy",
+        "url": "https://en.wikipedia.org/wiki/Andromeda_Galaxy"
+      },
+      {
+        "title": "Henrietta Swan Leavitt",
+        "url": "https://en.wikipedia.org/wiki/Henrietta_Swan_Leavitt"
+      }
+    ]
+  },
+  {
     "id": "pluto-discovery-and-flyby",
     "title": "Pluto, the Little Planet",
     "chapter": "Stars and Planets",
@@ -1023,6 +1346,57 @@ window.STORIES = [
       [
         "File:Pluto-01 Stern 03 Pluto Color TXT.jpg"
       ]
+    ]
+  },
+  {
+    "id": "first-photo-of-a-black-hole-2019",
+    "connectsTo": [],
+    "imageArticles": [],
+    "kids": [
+      "A black hole pulls so hard that not even light can escape!",
+      "That makes black holes almost impossible to see.",
+      "Scientists joined telescopes all over the world, to make one giant Earth-sized telescope!",
+      "They all looked at the same spot, at the same time.",
+      "They put all the pieces together, for two whole years.",
+      "In 2019, the world saw the first photo of a black hole!"
+    ],
+    "kidPictures": [
+      [
+        "File:Black hole (artist's impression) (heic0211h).jpg"
+      ],
+      [
+        "File:M87-full jpg.jpg"
+      ],
+      [
+        "File:The Atacama Large Millimeter Array (ALMA) by night, under the Magellanic Clouds.jpg"
+      ],
+      [
+        "File:Submillimeter Array on Mauna Kea.JPG"
+      ],
+      [
+        "File:Virginia Tech - data center.jpg"
+      ],
+      [
+        "File:Black hole - Messier 87.jpg"
+      ]
+    ],
+    "story": [
+      "A black hole is a place where so much stuff is squeezed into so small a space that its gravity is overwhelming. Anything that falls in, even light, can never get out again. That makes black holes black, and very hard to see. For a long time, scientists could only find them by watching how they pulled on stars and gas around them.",
+      "In the middle of a giant galaxy called M87, about 55 million light years away, there is a monster black hole, billions of times heavier than our Sun. Gas swirling around it glows hot and bright, and the black hole should cast a dark shadow in that glow. But from Earth it looks incredibly small, like trying to see an orange on the Moon. To see it, you would need a telescope as big as the whole Earth.",
+      "Scientists couldn’t build that, so they did something clever. They linked together radio telescopes all over the world: in Hawaii, Arizona, Mexico, Chile, Spain, and at the South Pole. If they all looked at the same spot at exactly the same time, recording with atomic clocks, a computer could combine their data as if it came from one telescope the size of the Earth. They called it the Event Horizon Telescope.",
+      "In April 2017, for several nights, the telescopes all pointed at M87. They recorded so much data that it couldn’t be sent over the internet. It was stored on about a thousand hard drives and flown to computer centers in the United States and Germany. The drives from the South Pole had to wait months, until the Antarctic winter ended and planes could fly.",
+      "Then a team of more than two hundred scientists, many of them young researchers, spent two years combining the data and checking it. To make sure they weren’t fooling themselves, they split into separate groups that worked without talking to each other, to see if they got the same picture. They did.",
+      "On April 10, 2019, they showed the world the first picture of a black hole: a glowing orange ring around a dark center, exactly as Einstein’s theory predicted. In 2022, the same team showed a picture of the black hole at the center of our own Milky Way."
+    ],
+    "title": "A Photo of a Black Hole",
+    "chapter": "Stars and Planets",
+    "year": 2019,
+    "when": "2019",
+    "sources": [
+      {
+        "title": "Event Horizon Telescope",
+        "url": "https://en.wikipedia.org/wiki/Event_Horizon_Telescope"
+      }
     ]
   },
   {
@@ -1078,6 +1452,171 @@ window.STORIES = [
       [
         "File:The Earth seen from Apollo 17.jpg"
       ]
+    ]
+  },
+  {
+    "id": "compass-and-earth-magnet",
+    "connectsTo": [],
+    "imageArticles": [],
+    "kids": [
+      "Long ago in China, people found a stone that pulled on iron.",
+      "A needle rubbed on it always pointed north and south!",
+      "Sailors used compasses to find their way, even in fog and clouds.",
+      "But why did the needle point north? A doctor named William Gilbert made a little Earth out of magnet stone.",
+      "He found out: the whole Earth is a giant magnet!",
+      "Near the poles, the Earth’s magnet helps make the northern lights!"
+    ],
+    "kidPictures": [
+      [
+        "File:Lodestone (Magnet Cove Complex, mid-Cretaceous, 96-102 Ma; Magnet Cove, Arkansas, USA) 4.jpg"
+      ],
+      [
+        "File:Chinese compass-CnAM 7460-IMG 6450-black.jpg"
+      ],
+      [
+        "File:Compass Study (4925267732).jpg"
+      ],
+      [
+        "File:Gilbert De Magnete Illo082.jpg"
+      ],
+      [
+        "File:Bar-magnets-attracting-iron-filings max.jpg"
+      ],
+      [
+        "File:Aurora borealis over Eielson Air Force Base, Alaska.jpg"
+      ]
+    ],
+    "story": [
+      "More than two thousand years ago, people in China noticed something strange about a kind of rock called lodestone. It attracted iron. And if a piece of lodestone was shaped like a spoon and set spinning on a smooth bronze plate, it always came to rest with its handle pointing south.",
+      "At first these \"south-pointers\" were used for fortune-telling and for deciding how to lay out buildings. Later, Chinese craftsmen found that an iron needle rubbed on lodestone would point north and south too. Around the year 1088, the scholar Shen Kuo described a magnetic needle hanging from a single silk thread. By about 1100, Chinese sailors were using compasses to find their way when clouds hid the Sun and stars. Within a century, sailors in Europe and the Islamic world were using them too.",
+      "But why did the needle point north? Some people thought it was pulled by the North Star, or by a magnetic mountain or island somewhere far in the north.",
+      "An English doctor, William Gilbert, who was physician to Queen Elizabeth I, decided to find out by experiment. He carved a ball out of lodestone, a little model of the Earth, which he called a terrella, \"little Earth\". When he moved a small compass needle over it, the needle pointed toward the ball’s poles, just as compasses do on Earth. Near the poles, the needle even tipped downward, toward the ground, exactly as sailors had seen compasses do in the far north.",
+      "In 1600, Gilbert published his book, On the Magnet. His conclusion: the Earth itself is a giant magnet. Today we know why. Deep inside the Earth, an ocean of hot liquid iron swirls around, making the Earth’s magnetism.",
+      "That magnetism does more than guide compasses. It stretches far out into space and shields us from a wind of tiny particles blowing from the Sun. Near the North and South Poles, some of those particles get through and make the air glow green, pink and purple: the northern and southern lights. Some animals use the Earth’s magnet too: birds, sea turtles and salmon may feel it to find their way on long journeys."
+    ],
+    "title": "The Earth Is a Giant Magnet",
+    "chapter": "Planet Earth",
+    "year": 1600,
+    "when": "About 1100 and 1600",
+    "sources": [
+      {
+        "title": "Compass",
+        "url": "https://en.wikipedia.org/wiki/Compass"
+      },
+      {
+        "title": "De Magnete",
+        "url": "https://en.wikipedia.org/wiki/De_Magnete"
+      }
+    ]
+  },
+  {
+    "id": "ice-ages-louis-agassiz",
+    "connectsTo": [],
+    "imageArticles": [],
+    "kids": [
+      "Giant boulders sit alone in fields, far from where they came from.",
+      "How did they get there?",
+      "In Switzerland, people saw that glaciers carry big rocks and scratch the ground.",
+      "Louis Agassiz said: long ago, giant sheets of ice covered the land!",
+      "He lived in a hut on a glacier, to prove that ice slowly moves.",
+      "In the Ice Age, woolly mammoths walked on the cold land!"
+    ],
+    "kidPictures": [
+      [
+        "File:Bigrock.jpg"
+      ],
+      [
+        "File:Three erratic boulders on the Jesse Gerard Trail in Peoples State Forest.jpg"
+      ],
+      [
+        "File:Glacial striation 21149.JPG"
+      ],
+      [
+        "File:Greenland-ice sheet hg.jpg"
+      ],
+      [
+        "File:Hotelneuchatelois2.jpg"
+      ],
+      [
+        "File:Woolly mammoth (Mammuthus primigenius) - Mauricio Antón.jpg"
+      ]
+    ],
+    "story": [
+      "In many parts of Europe and North America, there are giant boulders sitting alone in fields and forests, sometimes as big as a house. Often they are made of a completely different kind of rock from the ground around them, and the nearest matching rock is far away, sometimes hundreds of kilometers. How did they get there? People told stories of giants throwing them, or said they were carried by the great flood in the Bible.",
+      "In Switzerland, people who lived near the mountains had another idea. They watched their glaciers, huge rivers of ice that creep slowly down mountain valleys. Glaciers carry rocks along with them, and leave them behind when they melt. They also scrape and scratch the rock underneath. Some local people, and scientists like Ignaz Venetz and Jean de Charpentier, noticed similar scratches and boulders far from any glacier. Perhaps the glaciers had once been much bigger.",
+      "A young Swiss scientist named Louis Agassiz, an expert on fossil fish, went to see for himself, expecting to prove them wrong. Instead, he became convinced they were right, and then went further. In 1837, he gave a speech saying that long ago, a great sheet of ice had covered much of Europe, burying it like Greenland today. He called it an \"Ice Age.\"",
+      "Many scientists thought the idea was ridiculous. So Agassiz went to study glaciers up close. He built a stone hut on top of a glacier, which his friends jokingly called the \"Hotel of the Neuchâtelois,\" and lived there in the summers. He drove a line of stakes across the glacier and came back to measure how far they had moved, to prove that ice really flows, slowly, like very thick honey. He even had himself lowered on a rope deep into a glacier’s hole.",
+      "Later, Agassiz moved to America and found the same signs there: scratched rocks, boulders and hills of gravel left by melting ice. Slowly, other scientists agreed. We now know there have been many ice ages. During the last one, about twenty thousand years ago, ice more than a kilometer thick covered Canada and the northern United States, and much of northern Europe. Woolly mammoths and woolly rhinos roamed the cold lands nearby, and the sea was so much lower that people could walk from Asia to America.",
+      "When the ice melted, it left behind the Great Lakes, countless ponds, and those lonely boulders, called erratics, which means \"wanderers.\" If you find one, you are looking at a rock that rode on a glacier."
+    ],
+    "title": "When Ice Covered the Land",
+    "chapter": "Planet Earth",
+    "year": 1837,
+    "when": "1837",
+    "sources": [
+      {
+        "title": "Louis Agassiz",
+        "url": "https://en.wikipedia.org/wiki/Louis_Agassiz"
+      },
+      {
+        "title": "Glacial erratic",
+        "url": "https://en.wikipedia.org/wiki/Glacial_erratic"
+      }
+    ]
+  },
+  {
+    "id": "first-weather-forecast-fitzroy",
+    "connectsTo": [],
+    "imageArticles": [],
+    "kids": [
+      "Long ago, nobody knew what the weather would be tomorrow.",
+      "Storms caught ships at sea, and wrecked them.",
+      "Captain Robert FitzRoy wanted to warn sailors before a storm came.",
+      "Weather stations sent him messages by telegraph every morning.",
+      "He drew weather maps, and made the first weather forecast!",
+      "Today, forecasters use satellites to tell us if it will rain or shine."
+    ],
+    "kidPictures": [
+      [
+        "File:Cloud cumulonimbus at baltic sea(1).jpg"
+      ],
+      [
+        "File:Ivan Aivazovsky - Ship in the Stormy Sea.jpg"
+      ],
+      [
+        "File:FitzRoy Barometer (01).jpg"
+      ],
+      [
+        "File:Telegraph Key & Relay - Victorian Telegraph Service, 1860s.jpg"
+      ],
+      [
+        "File:1909 London Weather Map 7am 16 Feb 1909.png"
+      ],
+      [
+        "File:Himawari 8 Full Disk Aug 21 2015 0210Z.jpg"
+      ]
+    ],
+    "story": [
+      "For most of history, nobody knew what the weather would do tomorrow. Sailors and farmers watched the clouds and the wind, and repeated old sayings, like \"red sky at night, sailor’s delight.\" But storms often came without warning, and ships were caught at sea and wrecked.",
+      "Robert FitzRoy was a British navy captain. You may remember his ship, the Beagle, which carried Charles Darwin around the world. FitzRoy had spent years at sea, and he knew how dangerous storms could be. In 1854 he was put in charge of a new government office to collect weather information for sailors.",
+      "In October 1859, a terrible storm struck Britain. A ship called the Royal Charter, almost home from Australia, was wrecked on the coast of Wales, and around 450 people died. Altogether, more than a hundred ships were lost in that storm. FitzRoy was sure that if they had been warned, many could have stayed safely in port.",
+      "He had an idea. The new electric telegraph could carry messages across the country in minutes, much faster than a storm moves. So FitzRoy set up weather stations in towns around the coast. Every morning, they measured air pressure, with barometers, and wind and temperature, and sent their readings to London by telegraph. There FitzRoy drew maps of the weather and tried to work out where storms were going.",
+      "From 1861 he sent out storm warnings, and ports raised big black cones and drums on tall masts, which sailors could see from far away, to warn of gales. Then, on August 1, 1861, The Times newspaper printed his predictions for the next day, the first public weather forecast. FitzRoy invented the word \"forecast\" for it.",
+      "His forecasts weren’t always right, and newspapers made fun of him when he got it wrong. After he died, the forecasts were stopped. But people, especially sailors and fishermen, missed them so much that they soon started again. Today, weather forecasts use satellites and supercomputers, and the shipping forecast is still read on British radio. And forecasters still use the word FitzRoy invented."
+    ],
+    "title": "The First Weather Forecast",
+    "chapter": "Planet Earth",
+    "year": 1861,
+    "when": "1861",
+    "sources": [
+      {
+        "title": "Robert FitzRoy",
+        "url": "https://en.wikipedia.org/wiki/Robert_FitzRoy"
+      },
+      {
+        "title": "Royal Charter Storm",
+        "url": "https://en.wikipedia.org/wiki/Royal_Charter_Storm"
+      }
     ]
   },
   {
@@ -1139,6 +1678,61 @@ window.STORIES = [
       [
         "File:Tectonic plates.png"
       ]
+    ]
+  },
+  {
+    "id": "inside-the-earth-inge-lehmann",
+    "connectsTo": [],
+    "imageArticles": [],
+    "kids": [
+      "The Earth is hot inside. Volcanoes show it!",
+      "Nobody can dig deep enough to see the middle of the Earth.",
+      "But earthquakes send waves through the whole Earth, like ripples in a pond.",
+      "Machines called seismographs record the waves all around the world.",
+      "Inge Lehmann studied the waves, and found a hidden solid ball at the center!",
+      "The Earth has layers, like a peach: a skin, the fruit, and a pit in the middle!"
+    ],
+    "kidPictures": [
+      [
+        "File:Glowing Lava at Kilauea Vulcano4.jpg"
+      ],
+      [
+        "File:Кольская сверхглубокая скважина crop.jpg"
+      ],
+      [
+        "File:Black alder twig and water ripples at Wolfsberger Mühle, 2019-06-29.jpg"
+      ],
+      [
+        "File:Kinemetrics seismograph.jpg"
+      ],
+      [
+        "File:Earth-crust-cutaway-az.png"
+      ],
+      [
+        "File:USDA Eat Healthy Food Group Gallery serving size half large peach.jpg"
+      ]
+    ],
+    "story": [
+      "The Earth is hot inside. Miners find that the deeper they dig, the warmer the rock gets. Hot springs bubble up from underground. And volcanoes pour out rock so hot that it has melted and glows red, called lava. But what is really down there, thousands of kilometers below our feet?",
+      "Nobody can go and look. The deepest hole ever dug, in Russia, reached about twelve kilometers before the rock got too hot, about 180 degrees Celsius, and the drill had to stop. That is not even half of one percent of the way to the center, which is about 6,370 kilometers down.",
+      "But there is another way to see inside the Earth: earthquakes. When a big earthquake happens, it sends waves through the whole planet, like the ripples when you drop a stone in a pond. Instruments called seismographs, in places all around the world, record when the waves arrive. The waves bend and bounce when they pass from one kind of rock to another, a bit like light bending in water. So by studying when and where they arrive, scientists can work out what they passed through, a bit like an X-ray of the Earth.",
+      "In the early 1900s, scientists found that the Earth has a thin rocky crust, a thick layer of hot rock called the mantle, and a core in the middle made mostly of iron. Certain waves couldn’t travel through the core at all, so they decided the core must be liquid.",
+      "Inge Lehmann was a Danish scientist who studied earthquake records, at a time when few women were scientists. She noticed something odd in the records of a big earthquake in New Zealand in 1929: faint waves were arriving in places where, if the core were all liquid, there should have been almost none. In 1936 she wrote a famous paper with a very short title, just \"P′\". Her explanation: inside the liquid core there must be another, solid core, which was bouncing the waves.",
+      "She was right. Today we know the Earth has a solid ball of iron and nickel at its very center, almost as big as the Moon, and about as hot as the surface of the Sun. It stays solid only because it is squeezed so hard by the weight of everything above it. Around it swirls the liquid outer core, which makes the Earth’s magnetism. Inge Lehmann kept working into her old age, and lived to be 104."
+    ],
+    "title": "What’s Inside the Earth?",
+    "chapter": "Planet Earth",
+    "year": 1936,
+    "when": "1936",
+    "sources": [
+      {
+        "title": "Inge Lehmann",
+        "url": "https://en.wikipedia.org/wiki/Inge_Lehmann"
+      },
+      {
+        "title": "Earth's inner core",
+        "url": "https://en.wikipedia.org/wiki/Earth's_inner_core"
+      }
     ]
   },
   {
@@ -1625,8 +2219,8 @@ window.STORIES = [
       "When metal touched a frog’s leg, the leg kicked!",
       "Galvani thought the electricity came from the frog.",
       "Alessandro Volta said: no, it comes from two different metals.",
-      "He stacked metal discs with salty cloth in between.",
-      "It was the first battery!"
+      "He stacked metal discs with salty cloth in between. It was the first battery!",
+      "Today, batteries power toys, flashlights, phones, and even cars."
     ],
     "story": [
       "In the 1780s, in Bologna, Italy, a doctor named Luigi Galvani was studying frogs. One day, as an assistant touched a frog’s leg with a metal scalpel near a machine making electric sparks, the dead frog’s leg suddenly kicked.",
@@ -1680,11 +2274,11 @@ window.STORIES = [
     "year": 1831,
     "when": "1831",
     "kids": [
-      "Michael Faraday was a poor boy who worked for a bookbinder.",
-      "He read the science books he was binding, and he loved them.",
+      "Michael Faraday was a poor boy who loved reading science books.",
       "He got a job washing bottles for a famous scientist, and learned everything.",
       "People knew electricity could make a magnet. Could a magnet make electricity?",
-      "He pushed a magnet into a coil of wire, and electricity flowed!",
+      "For years he tried, and nothing happened.",
+      "Then he pushed a magnet into a coil of wire, and electricity flowed!",
       "Power stations still make electricity this way today."
     ],
     "story": [
@@ -1717,13 +2311,13 @@ window.STORIES = [
         "File:Bookbinding of repeat foliate pattern MET DP-14636-043.jpg"
       ],
       [
-        "File:Antique-books-woodward.jpg"
-      ],
-      [
         "File:M Faraday Lab H Moore.jpg"
       ],
       [
         "File:Horseshoe magnet metal shavings.jpg"
+      ],
+      [
+        "File:Faraday's Magnetic Laboratory.jpg"
       ],
       [
         "File:Induction experiment.png"
@@ -1790,6 +2384,61 @@ window.STORIES = [
       [
         "File:Anteroposterior ankle radiograph showing the comminuted Salter-Harris three distal tibia fracture, with a depressed articular ‘die-punch’fragment.jpg"
       ]
+    ]
+  },
+  {
+    "id": "robert-hooke-cells-1665",
+    "connectsTo": [],
+    "imageArticles": [],
+    "kids": [
+      "Robert Hooke built a microscope to look at tiny things.",
+      "He drew everything he saw, like a flea, giant-sized!",
+      "Then he looked at a thin slice of cork.",
+      "It was full of tiny boxes, like little rooms. He called them cells!",
+      "Later, people found that all living things are made of cells.",
+      "Your body is made of trillions of tiny cells!"
+    ],
+    "kidPictures": [
+      [
+        "File:Robert Hooke's microscope.png"
+      ],
+      [
+        "File:HookeFlea01.jpg"
+      ],
+      [
+        "File:Wine corks, Rostov-on-Don, Russia.jpg"
+      ],
+      [
+        "File:RobertHookeMicrographia1665.jpg"
+      ],
+      [
+        "File:Red onion cells (microscope observation).jpg"
+      ],
+      [
+        "File:Red Blood Cells.png"
+      ]
+    ],
+    "story": [
+      "In the 1660s, microscopes were new and exciting. Robert Hooke, an English scientist who was brilliant at building instruments, made one of the best. It had several lenses in a tube, and to light up what he was looking at, he focused the light of an oil lamp through a glass ball full of water.",
+      "Hooke looked at everything he could find: the point of a needle, which looked blunt and rough; the edge of a razor; snowflakes; mold; the eye of a fly, covered in hundreds of tiny lenses. He was also a skilled artist, and he drew what he saw in great detail.",
+      "One day he cut a very thin slice of cork, the bark of the cork oak tree that is used to stop bottles. Under the microscope it looked like a honeycomb, full of tiny empty boxes with walls between them. They reminded him of the small rooms that monks lived in, called cells. So he called them cells. Cork, he worked out, is light and springy because it is mostly these little boxes of air.",
+      "In 1665, Hooke published his drawings in a big book called Micrographia, \"Small Drawings.\" It was a sensation. Readers were amazed by a huge, fold-out picture of a flea, about forty centimeters across, with its armor plates, hairy legs and claws, and a giant louse clinging to a hair. The diarist Samuel Pepys stayed up until two in the morning reading it, and called it the most ingenious book he had ever read.",
+      "The cells Hooke saw in cork were empty, because cork is made of dead cells. Living cells are full of busy stuff. Over the next two hundred years, with better microscopes, scientists found cells in leaves, in muscles, in blood and in every living thing they looked at. In the 1830s, two German scientists, Matthias Schleiden and Theodor Schwann, put it together: all plants and animals are built of cells, and new cells come from old cells dividing in two.",
+      "You are made of cells too: about thirty-seven trillion of them, of hundreds of different kinds. Skin cells, bone cells, blood cells, nerve cells. Each one is far too small to see without a microscope, and each one is alive."
+    ],
+    "title": "Tiny Rooms Called Cells",
+    "chapter": "Living Things",
+    "year": 1665,
+    "when": "1665",
+    "sources": [
+      {
+        "title": "Micrographia",
+        "url": "https://en.wikipedia.org/wiki/Micrographia"
+      },
+      {
+        "title": "Cell theory",
+        "url": "https://en.wikipedia.org/wiki/Cell_theory"
+      }
     ]
   },
   {
@@ -1967,6 +2616,61 @@ window.STORIES = [
       [
         "File:Tree of life by Haeckel.jpg"
       ]
+    ]
+  },
+  {
+    "id": "mendel-peas-and-dna",
+    "connectsTo": [],
+    "imageArticles": [],
+    "kids": [
+      "Why do children look like their parents, but not exactly?",
+      "A monk named Gregor Mendel grew peas in his garden to find out.",
+      "He crossed tall pea plants with short ones.",
+      "Their children were all tall. But some grandchildren were short again!",
+      "He found rules for how living things pass on their features.",
+      "Today we know the instructions are in DNA, a twisty ladder in our cells!"
+    ],
+    "kidPictures": [
+      [
+        "File:Hands with Fingers Outstretched.png"
+      ],
+      [
+        "File:Mendel´s statue.jpg"
+      ],
+      [
+        "File:Pisum sativum MHNT.BOT.2010.12.9.jpg"
+      ],
+      [
+        "File:Green pea pods.jpg"
+      ],
+      [
+        "File:Gregor Mendel - characteristics of pea plants - english.png"
+      ],
+      [
+        "File:DNA double helix horizontal.png"
+      ]
+    ],
+    "story": [
+      "Children often look like their parents: the same color hair, the same nose, the same laugh. But not exactly. A child can have a grandparent’s curly hair that neither parent has. People have always wondered how this works, but for a long time nobody could explain it.",
+      "Gregor Mendel was a monk at a monastery in Brno, in what is now the Czech Republic. He had studied science and mathematics, and in the monastery garden he set out to understand how plants pass things on to their offspring. He chose pea plants, which grow quickly and come in clear varieties: tall or short, with purple or white flowers, with round or wrinkled peas, with yellow or green peas.",
+      "Mendel carefully moved pollen from one plant to another with a small brush, to choose exactly which plants were the parents. When he crossed tall plants with short ones, all the children were tall. The short-ness seemed to have vanished. But when he let those tall children have children of their own, some of the grandchildren were short again! And it happened in a regular pattern: about three tall plants for every short one.",
+      "From 1856 to 1863, Mendel grew tens of thousands of pea plants and counted everything. He worked out that each plant carries two \"factors\" for each feature, one from each parent, which can hide but don’t disappear. In 1865, he presented his results to a local science society, and published them. Hardly anyone understood how important they were. Mendel became the abbot of his monastery and died in 1884, mostly unknown as a scientist.",
+      "In 1900, three other scientists, working separately, found the same rules, and then found Mendel’s paper, published 35 years earlier. Mendel’s \"factors\" came to be called genes. Scientists soon wanted to know: what are genes made of?",
+      "The answer is a long, twisty molecule called DNA. In 1953, using X-ray photographs of DNA taken by Rosalind Franklin, James Watson and Francis Crick worked out its shape: a twisted ladder, called a double helix. DNA is like an instruction book, written in a code of four letters, inside nearly every cell of your body. You got half of your instructions from your mother and half from your father. That is why you look like them, but not exactly like either one."
+    ],
+    "title": "Why You Look Like Your Parents",
+    "chapter": "Living Things",
+    "year": 1865,
+    "when": "1856–1865 and 1953",
+    "sources": [
+      {
+        "title": "Gregor Mendel",
+        "url": "https://en.wikipedia.org/wiki/Gregor_Mendel"
+      },
+      {
+        "title": "DNA",
+        "url": "https://en.wikipedia.org/wiki/DNA"
+      }
     ]
   },
   {
@@ -2558,8 +3262,8 @@ window.STORIES = [
     "kids": [
       "Long ago, sailors at sea often didn’t know exactly where they were.",
       "Ships got lost, or crashed onto rocks.",
-      "A very good clock could help them find their way.",
-      "A carpenter named John Harrison spent forty years building clocks for ships.",
+      "A clock showing the time back home could help them find where they were.",
+      "But clocks went wrong on rocking ships. John Harrison spent forty years building better ones.",
       "His best one looked like a giant pocket watch.",
       "On a long voyage, it was off by just a few seconds!"
     ],
@@ -2617,7 +3321,7 @@ window.STORIES = [
     "when": "1769–1829",
     "kids": [
       "Long ago, mines kept filling up with water.",
-      "Steam engines were built to pump the water out.",
+      "Boiling water makes steam, which pushes hard. Steam engines used it to pump the water out.",
       "Then people put steam engines on wheels. Trains!",
       "In 1829, steam trains had a race to win a prize.",
       "A train called Rocket won!",
@@ -2673,12 +3377,12 @@ window.STORIES = [
     "year": 1783,
     "when": "1783",
     "kids": [
-      "Two brothers saw that hot air rises.",
-      "They built a giant balloon out of cloth and paper.",
-      "First, a sheep, a duck, and a rooster went up!",
-      "They all came down safely.",
+      "Two brothers saw that smoke and hot air rise.",
+      "Warm air is lighter than cold air, so it floats up, and can lift a balloon.",
+      "They built a giant balloon of cloth and paper, and lit a fire underneath.",
+      "First, a sheep, a duck, and a rooster went up! They all came down safely.",
       "Then two men flew over Paris. They were the first people to fly!",
-      "Today, people still float in hot-air balloons."
+      "Today, a burner heats the air in a balloon, so it can float for hours."
     ],
     "story": [
       "For thousands of years, people dreamed of flying. In France in 1782, two brothers named Joseph and Étienne Montgolfier, whose family made paper, noticed that smoke and hot air rise. Joseph made a little bag of thin silk, held it over a fire, and watched it float up to the ceiling.",
@@ -2707,20 +3411,75 @@ window.STORIES = [
         "File:Model Montgolfier balloon (Le Bourget).jpg"
       ],
       [
+        "File:Hot air balloon hot air inflation 1.JPG"
+      ],
+      [
         "File:Early flight 02562u (2).jpg"
       ],
       [
         "File:Experience Aérostatique faite à Versailles le dix-neuf Septembre 1783.png"
       ],
       [
-        "File:Flock of sheep.jpg"
-      ],
-      [
         "File:Early flight 02562u (5).jpg"
       ],
       [
-        "File:International hot air balloon festival in leon guanajuato mexico 2012.jpg"
+        "File:Flames from burner in hot air balloon.JPG"
       ]
+    ]
+  },
+  {
+    "id": "ice-king-frederic-tudor",
+    "connectsTo": [],
+    "imageArticles": [],
+    "kids": [
+      "Long ago, there were no fridges. In hot places, nobody had ever had ice!",
+      "A man named Frederic Tudor said: let’s take ice from frozen ponds to hot places!",
+      "People laughed. His first ice melted!",
+      "He learned to pack the ice in sawdust, so it stayed frozen.",
+      "Workers cut giant blocks of ice from frozen ponds every winter.",
+      "Ice was kept cold all year in big icehouses. Later came the fridge!"
+    ],
+    "kidPictures": [
+      [
+        "File:Martinique-Anse-Couleuvre-Luc-Viatour.jpg"
+      ],
+      [
+        "File:Fresh Pond, Cambridge, MA 08.jpg"
+      ],
+      [
+        "File:Melting icecubes.gif"
+      ],
+      [
+        "File:Saw dust (Zaagsel).jpg"
+      ],
+      [
+        "File:Cutting Ice on the river.jpg"
+      ],
+      [
+        "File:Peoples Ice and Cold Storage, Co., Omaha, Nebraska (Architect and engineer, 1909).jpg"
+      ]
+    ],
+    "story": [
+      "Two hundred years ago, there were no refrigerators. In hot places, like the islands of the Caribbean, nobody had ever had a cold drink in summer, or tasted ice cream on a hot day. In New England, in the northeastern United States, the ponds froze solid every winter. A young man from Boston named Frederic Tudor had a bold idea: cut ice from the frozen ponds and sell it in hot countries.",
+      "People laughed at him. Ice melts! In 1806 he sent a ship loaded with ice to the island of Martinique in the Caribbean. Newspapers in Boston joked about it. The ice arrived, but nobody there knew what to do with it, and he had nowhere to store it, so it melted. He lost a lot of money. Over the next years, more shipments failed, and he ran up such big debts that he was put in prison for debt more than once.",
+      "But Tudor didn’t give up, and he learned. He found that packing ice tightly in sawdust, a waste product from sawmills, kept it from melting for a long time. He built special icehouses with thick, double walls in the hot ports. And he taught people how to use ice: he gave away cold drinks in bars, so that people would get used to them and want more, and he showed people how to make ice cream.",
+      "Cutting the ice became a big business. Every winter, workers with horses marked out the frozen ponds in a grid, cut huge blocks with saws, and floated them to icehouses on the shore, where they were stacked and packed in sawdust. One of those ponds was Walden Pond, where the writer Henry David Thoreau watched the ice cutters at work.",
+      "By the 1830s, Tudor’s ice was crossing the whole world. In 1833, a ship carried about 180 tons of ice from Boston all the way to Calcutta, in India, a voyage of four months across the hot equator, twice. About 100 tons arrived still frozen. People in Calcutta were amazed. Tudor became rich, and people called him the Ice King.",
+      "In homes, people started keeping food in an \"icebox,\" a wooden cupboard with a block of ice in it, delivered by the iceman. Later, inventors found ways to make things cold with machines instead of ice, which led to the electric refrigerator. Today, a fridge keeps cold all by itself, but we still call it an icebox sometimes."
+    ],
+    "title": "The Man Who Sold Ice",
+    "chapter": "Inventions",
+    "year": 1806,
+    "when": "1806–1850s",
+    "sources": [
+      {
+        "title": "Frederic Tudor",
+        "url": "https://en.wikipedia.org/wiki/Frederic_Tudor"
+      },
+      {
+        "title": "Ice trade",
+        "url": "https://en.wikipedia.org/wiki/Ice_trade"
+      }
     ]
   },
   {
@@ -3011,25 +3770,25 @@ window.STORIES = [
   },
   {
     "id": "light-bulb-and-war-of-the-currents",
-    "title": "Light Bulbs and Electric Cities",
+    "title": "Inventing the Light Bulb",
     "chapter": "Inventions",
     "year": 1879,
     "when": "1879",
     "kids": [
       "Long ago, people lit candles and oil lamps at night.",
-      "Inventors tried to make a light that glowed with electricity.",
-      "They tried thousands of threads, until one glowed for hours.",
-      "Then they ran electric wires to people’s homes.",
-      "Electricity that travels far, called AC, lit up a whole fair!",
+      "Inventors made glowing electric lights, but they burned out almost at once.",
+      "Thomas Edison and his helpers set out to make a light that would last.",
+      "They tried thousands of threads: paper, wood, cotton, grass. Again and again, the bulbs burned out.",
+      "At last, a baked cotton thread glowed for more than thirteen hours!",
       "Today, electric lights glow all over the world!"
     ],
     "story": [
       "A hundred and fifty years ago, when it got dark, people lit candles, oil lamps or gas lamps. They were dim, smoky, and could start fires. Scientists knew that electricity could make a thin wire glow, but the glowing wire quickly burned up.",
-      "Several inventors were working on the problem, including Joseph Swan in England and Thomas Edison in America. Edison had a big laboratory in Menlo Park, New Jersey, with a team of helpers. They pumped the air out of glass bulbs, because without air a glowing thread can’t burn. Then they tested thousands of materials for the thread, called the filament. In October 1879, a thread of cotton, baked into carbon, glowed for more than thirteen hours. Later, a filament made of bamboo lasted more than a thousand hours.",
-      "But a light bulb is no use without electricity to run it. So Edison’s team built a whole system: generators, wires under the streets, switches, fuses and meters. In 1882 his power station on Pearl Street in New York began lighting buildings in the neighborhood.",
-      "Edison’s system used direct current, or DC, where electricity flows one way. But DC couldn’t travel more than about a mile before it got weak, so a city would need a power station every few blocks. An inventor named Nikola Tesla, who had once worked for Edison, and a businessman named George Westinghouse backed a different kind, alternating current, or AC, where electricity rapidly switches back and forth. With a device called a transformer, AC could be sent at very high voltage over long distances, then turned down to a safe level before it reached people’s homes.",
-      "The two sides fought fiercely, in newspapers and courtrooms. This was called the War of the Currents. Edison warned that AC was dangerous. In 1893, Westinghouse’s AC lit up the Chicago World’s Fair with a hundred thousand lights. A few years later, AC power from Niagara Falls was sent to the city of Buffalo, more than twenty miles away.",
-      "AC won. Today almost every home in the world gets alternating current, sent over long wires from distant power stations, just as Tesla and Westinghouse planned."
+      "Several inventors were working on the problem, including Joseph Swan in England and Thomas Edison in America. Edison had a big laboratory in Menlo Park, New Jersey, with a team of helpers. First they pumped the air out of the glass bulbs, because without air a glowing thread can’t catch fire. But the threads, called filaments, still burned out, sometimes in seconds, sometimes in minutes.",
+      "So they tested one material after another: platinum and other metals, paper, wood, cork, fishing line, coconut fiber, cotton thread. They baked many of them into thin threads of carbon and tried each one in a bulb. Thousands of tests failed. Edison is often quoted as saying that he hadn’t failed, he had just found thousands of ways that didn’t work, though nobody is sure he really said it.",
+      "In October 1879, a cotton thread baked into carbon glowed for more than thirteen hours. Then the team tried thin strips of bamboo, and one glowed for well over a thousand hours. They had a light bulb that lasted.",
+      "But a light bulb is no use without electricity to run it. So Edison’s team built a whole system: generators, wires under the streets, switches, fuses and meters. In 1882 his power station on Pearl Street in New York began lighting buildings in the neighborhood. Soon cities everywhere were wiring up their streets and homes, and night was never quite so dark again.",
+      "Today, most light bulbs don’t use a glowing thread at all. They use LEDs, which make light from tiny electronic chips and use far less electricity. But people still draw a light bulb when they mean \"I’ve got an idea!\""
     ],
     "connectsTo": [
       "michael-faraday-electromagnetic-induction-1831",
@@ -3056,13 +3815,13 @@ window.STORIES = [
         "File:Demonstration light bulb, stated to be the first light bulb ever lit in public, 1879, from Henry Ford collections - Museum of Science and Industry (Chicago) - DSC06446.JPG"
       ],
       [
+        "File:Menlo Park Laboratory building reconstructed at Dearborn, Michigan, interior. (fdd0b892-6ea6-46a6-854b-ec6a2c5859b0).jpg"
+      ],
+      [
+        "File:Edison carbon filament lamps.jpg"
+      ],
+      [
         "File:Incandescent Lamp Filament.jpg"
-      ],
-      [
-        "File:PearlStreetStation.jpg"
-      ],
-      [
-        "File:Electrical building, World's Columbian Exposition, Chicago, 1892.jpg"
       ],
       [
         "File:City Lights of the United States 2012.jpg"
@@ -3071,17 +3830,17 @@ window.STORIES = [
   },
   {
     "id": "eiffel-tower-1889-survival",
-    "title": "The Tower That Almost Came Down",
+    "title": "The Eiffel Tower",
     "chapter": "Inventions",
     "year": 1889,
     "when": "1889",
     "kids": [
-      "For a great fair in Paris, engineers built a giant iron tower.",
+      "For a great fair in Paris, engineers built a giant iron tower, the tallest in the world!",
       "Some people thought it was ugly!",
       "It was built from thousands of iron pieces and millions of rivets.",
-      "It was the tallest building in the world!",
       "It was supposed to come down after twenty years.",
-      "But it was useful for sending radio messages, so it stayed."
+      "But it was useful for sending radio messages, so it stayed.",
+      "Today, the Eiffel Tower is one of the most famous buildings in the world!"
     ],
     "story": [
       "In 1889, Paris held a great World’s Fair to celebrate the hundredth anniversary of the French Revolution. For its entrance, an engineering company run by Gustave Eiffel built an iron tower 300 meters tall, about a thousand feet. It would be the tallest structure in the world.",
@@ -3116,13 +3875,13 @@ window.STORIES = [
         "File:Rivets on the Eiffel Tower (2741687755).jpg"
       ],
       [
-        "File:Eiffel Tower, full-view looking toward the Trocadero, Exposition Universal, 1900, Paris, France.jpg"
-      ],
-      [
         "File:Antenne tour Eiffel 1914.jpg"
       ],
       [
         "File:Eiffel Tower and Pont Alexandre III at night.jpg"
+      ],
+      [
+        "File:Eiffel Tower, full-view looking toward the Trocadero, Exposition Universal, 1900, Paris, France.jpg"
       ]
     ]
   },
@@ -3134,19 +3893,19 @@ window.STORIES = [
     "when": "1901",
     "kids": [
       "Long ago, messages needed wires to travel.",
-      "Guglielmo Marconi sent messages through the air, with no wires!",
-      "He flew a kite with a long wire, to catch signals from far away.",
-      "He heard three clicks, sent from across the ocean!",
-      "Later, a radio on the Titanic called for help.",
-      "A ship heard the call, and came to rescue people."
+      "A young man named Guglielmo Marconi made a bell ring across a room, with no wire!",
+      "He sent invisible radio waves farther and farther, over hills and across the sea.",
+      "Scientists said radio waves could never curve around the round Earth.",
+      "He flew a kite with a long wire, and heard three clicks, sent from across the ocean!",
+      "Today, radio waves carry music, phone calls, and Wi-Fi all around us."
     ],
     "story": [
-      "In the 1880s, a German scientist named Heinrich Hertz showed that electric sparks send out invisible waves through the air. These radio waves travel at the speed of light. Hertz thought they were a curious bit of science with no real use.",
-      "A young Italian named Guglielmo Marconi had a different idea. If you switched the spark on and off, you could send the dots and dashes of Morse code through the air, with no wires at all. As a young man, working in his family’s attic, he made a bell ring across the room with no wire connecting it. Then he sent signals farther and farther: across his father’s estate, over a hill, across the English Channel.",
-      "Many scientists believed radio waves travel only in straight lines, so they couldn’t go around the curve of the Earth. Marconi wanted to prove them wrong by sending a signal across the whole Atlantic Ocean.",
-      "He built a huge station at Poldhu, in Cornwall, England. Then he sailed to St. John’s, in Newfoundland, Canada. On December 12, 1901, on a windy hill, he flew a kite carrying a long wire high into the air as an antenna. He held a telephone earpiece to his ear and listened. Through the crackle, he said, he heard three faint clicks: dot, dot, dot, the letter S, sent from England, more than two thousand miles away. Some scientists doubted he really heard it, but within a few years, messages were regularly crossing the ocean through the air.",
-      "Ships began carrying radios. In April 1912, when the great ship Titanic hit an iceberg, its radio operators sent out calls for help. Another ship, the Carpathia, heard them and raced through the night. It arrived after the Titanic had sunk, but rescued more than seven hundred people from the lifeboats.",
-      "Afterwards, new laws said that every big ship must have a radio, and someone listening at all times. Today radio waves carry music, phone calls, television and Wi-Fi all around us."
+      "In the 1890s, messages could be sent quickly only along wires: telegraph wires on poles across the land, and cables under the sea. Where there were no wires, like a ship far out at sea, there was no way to send news at all.",
+      "A German scientist named Heinrich Hertz had shown that electric sparks send out invisible waves through the air, which we now call radio waves. He thought they were a curious bit of science with no real use. A young Italian named Guglielmo Marconi had a different idea. If you switched the spark on and off, you could send the dots and dashes of Morse code through the air, with no wires at all.",
+      "Working in the attic of his family’s house, he made a bell ring across the room with no wire connecting it. Then he sent signals farther and farther: across his father’s estate and over a hill, then, in 1897, across water in England, and in 1899 across the English Channel to France.",
+      "But many scientists said there was a limit. Radio waves travel in straight lines, they argued, so they couldn’t follow the curve of the round Earth. A signal could never cross a whole ocean. Marconi decided to prove them wrong.",
+      "He built a huge station at Poldhu, in Cornwall, England. Then he sailed to St. John’s, in Newfoundland, Canada. On December 12, 1901, on a windy hill, his helpers flew a kite carrying a long wire high into the air as an antenna. Marconi held an earpiece to his ear and listened. Through the crackle, he said, he heard three faint clicks: dot, dot, dot, the letter S, sent from England, more than three thousand kilometers away. Some scientists doubted he really heard it, but within a few years messages were regularly crossing the ocean through the air. The waves bounced off a layer high in the sky, which nobody knew about yet.",
+      "Soon ships carried radios, and could call for help in an emergency, which saved many lives at sea. Today, radio waves are all around us. They carry music to radios, pictures to televisions, calls to phones, and Wi-Fi to computers, all invisibly, through the air."
     ],
     "connectsTo": [
       "transatlantic-telegraph-cable-1858-1866",
@@ -3175,16 +3934,16 @@ window.STORIES = [
         "File:Marconi spark transmitter on SS Minnetonka 1902.jpg"
       ],
       [
+        "File:Marconi wireless pavilion Cape Cod MA1.jpg"
+      ],
+      [
+        "File:ISS065-E-114723 - View of Mediterranean Sea - Italy and the long peninsula finger - Gargano - Adriatic Sea - Strait of Otranto - Apulia - Ionian Sea - Gulf of Taranto - curvature of the horizon - black space (cropped).jpg"
+      ],
+      [
         "File:Marconi at newfoundland.jpg"
       ],
       [
-        "File:Drawing of Marconi Poldhu wireless station 1901.png"
-      ],
-      [
-        "File:Titanic Marconi Wireless Radio Room.jpg"
-      ],
-      [
-        "File:RMS Carpathia.jpg"
+        "File:AM radio transmission towers for WWRC and WSBN ESPN sports radio (3 June 2025).jpg"
       ]
     ]
   },
@@ -3256,9 +4015,9 @@ window.STORIES = [
     "year": 1904,
     "when": "1904–1914",
     "kids": [
-      "Ships used to sail all the way around South America.",
-      "People wanted to dig a waterway across Panama, between two oceans.",
-      "But diseases from mosquitoes made workers sick.",
+      "Ships going from one ocean to the other had to sail all the way around South America.",
+      "But in Panama, only a thin strip of land separates the two oceans.",
+      "People dug a waterway across it. But mosquitoes made the workers sick.",
       "A doctor got rid of the mosquitoes, and the digging went on.",
       "Giant water steps, called locks, lift ships up and down.",
       "In 1914, the first ship sailed from one ocean to the other!"
@@ -3286,10 +4045,10 @@ window.STORIES = [
     ],
     "kidPictures": [
       [
-        "File:James E. Buttersworth - Clipper Ship at Cape Horn.jpg"
+        "File:South America - Blue Marble orthographic.jpg"
       ],
       [
-        "File:1914 Panama Canal and Canal Zone map.jpg"
+        "File:Panama relief location map.jpg"
       ],
       [
         "File:Aedes aegypti.jpg"
@@ -3303,6 +4062,61 @@ window.STORIES = [
       [
         "File:Opening of the Panama Canal SS Ancon approaching Gamboa Looking north Aug 15, 1914 - DPLA - 0c0baedc6b427a89406d5779c16b4205.jpg"
       ]
+    ]
+  },
+  {
+    "id": "ford-model-t-assembly-line",
+    "connectsTo": [],
+    "imageArticles": [],
+    "kids": [
+      "Long ago, cars were built slowly, one at a time, so only rich people had them.",
+      "Henry Ford made a simple, strong car called the Model T.",
+      "He wanted to build cars much faster, so more people could have one.",
+      "On his assembly line, the cars moved past the workers. Each worker did one job.",
+      "A car was finished every few minutes, and cars got much cheaper!",
+      "Soon, families everywhere could go for a drive!"
+    ],
+    "kidPictures": [
+      [
+        "File:Driver and passengers in an early automobile.jpg"
+      ],
+      [
+        "File:Ford T Jon Sullivan.jpg"
+      ],
+      [
+        "File:Highland Park Ford plant.jpg"
+      ],
+      [
+        "File:Ford assembly line - 1913.jpg"
+      ],
+      [
+        "File:1924-1925 Ford Model T T4 Tourer (12703173263).jpg"
+      ],
+      [
+        "File:Family and Ford Model T (4586513789).jpg"
+      ]
+    ],
+    "story": [
+      "In the early 1900s, cars were exciting new machines, but they were expensive toys for rich people. Each one was built slowly by a team of skilled workers, who gathered around it in one spot and built it piece by piece. Most families still traveled by horse, by train, or on foot.",
+      "Henry Ford, a car maker in Detroit, Michigan, wanted to build a car that ordinary families could afford. In 1908 he introduced the Model T. It was simple, tough enough for muddy country roads, and easy to repair. People nicknamed it the \"Tin Lizzie.\" It sold well, but it still took about twelve hours to build each car, and Ford couldn’t make enough of them.",
+      "Ford and his engineers looked for ways to build faster. They got an idea from an unusual place: meat-packing plants in Chicago, where animal carcasses hung from a moving overhead line, and each worker did one job as it passed by. What if they did that with cars, only putting them together instead of taking them apart?",
+      "In 1913, at the Highland Park factory, they tried it. Instead of workers moving around the car, the car moved past the workers. A rope pulled the car’s frame slowly along the factory floor. Each worker stood in one place and did one small job, like attaching wheels or bolting on the engine, over and over, as each car came by. Parts were made to be exactly the same, so they always fitted. This was the moving assembly line.",
+      "The results were astonishing. The time to build a Model T’s chassis dropped from about twelve and a half hours to about an hour and a half. Factories turned out a new car every few minutes. As it got cheaper to build, the price kept falling, from $850 in 1908 to under $300 in the 1920s. In 1914, Ford also doubled many workers’ pay, to five dollars a day, so that more workers stayed, and could even buy the cars they built. The work was boring and tiring, though, doing the same small job all day.",
+      "Ford made more than fifteen million Model T’s. For a while, about half the cars in the world were Model T’s. For a time, they came only in black, because black paint dried fastest. Families could now drive to the countryside, the seaside, or to visit relatives. Today, almost everything, from cars to phones to toys, is made on assembly lines."
+    ],
+    "title": "A Car for Everyone",
+    "chapter": "Inventions",
+    "year": 1913,
+    "when": "1908–1913",
+    "sources": [
+      {
+        "title": "Ford Model T",
+        "url": "https://en.wikipedia.org/wiki/Ford_Model_T"
+      },
+      {
+        "title": "Assembly line",
+        "url": "https://en.wikipedia.org/wiki/Assembly_line"
+      }
     ]
   },
   {
@@ -3625,20 +4439,20 @@ window.STORIES = [
     "year": 1977,
     "when": "1970s–1980s",
     "kids": [
-      "Long ago, computers were huge machines that only experts used.",
+      "Long ago, computers were so big they filled whole rooms.",
       "Then the main part of a computer was squeezed onto one tiny chip.",
-      "People built little computers at home, with switches and blinking lights.",
-      "Soon, families could buy a computer with a keyboard and a screen.",
-      "A mouse let people point and click!",
+      "Two friends, both named Steve, used chips like this to build a little computer by hand.",
+      "A shop ordered fifty! They built them at home, partly in the garage.",
+      "Next came a computer with a keyboard, a screen, and colors. Families could buy it!",
       "Today, almost every home has a computer."
     ],
     "story": [
-      "For thirty years after computers were invented, they were giant, expensive machines kept in special rooms and run by experts for big companies, universities and governments. Most people never touched one.",
-      "In 1971, engineers at a company called Intel put the main thinking part of a computer, the processor, onto a single small chip, called a microprocessor. Suddenly, a computer could be small and cheap.",
-      "In 1975, a magazine showed the Altair 8800, a computer kit you could build yourself. It had no screen and no keyboard, only a row of switches on the front to put in numbers and little lights that blinked to show the answers. Hobbyists loved it anyway. They formed clubs to swap ideas, and two young friends in California, Steve Wozniak and Steve Jobs, built their own computer and started a company called Apple.",
-      "Their Apple II, in 1977, came ready to use, with a keyboard and color pictures on a TV screen. Families bought it, and the Commodore PET and Radio Shack TRS-80 too. In 1981 IBM made its personal computer, the PC, and the Commodore 64 became the best-selling single computer model ever. In 1983 Time magazine, which every year names a \"Person of the Year,\" named the computer \"Machine of the Year\" instead.",
-      "At first you had to type commands to use a computer. In 1968 an engineer named Douglas Engelbart had shown off a wooden box with wheels that you rolled on the table to point at things on a screen: the first mouse. In 1984 the Apple Macintosh made the mouse and little pictures, called icons, popular, so you could point and click instead of typing commands.",
-      "People used their home computers to write letters, keep track of money, draw pictures, learn to program and, of course, play games. Today, many homes have several computers, and the phone in your pocket is a computer far more powerful than those first machines."
+      "For about thirty years after computers were invented, they were giant, expensive machines that filled whole rooms. Only governments, big companies and universities had them, and experts ran them. Most people never touched one.",
+      "In the early 1970s, engineers squeezed the main thinking part of a computer, the processor, onto one small chip. Suddenly, a computer could be small enough to sit on a desk, and cheap enough for one person to own. Hobbyists in California started a club, the Homebrew Computer Club, to swap ideas about building their own.",
+      "Two friends in the club were both named Steve: Steve Wozniak, a brilliant engineer, and Steve Jobs, who was good at selling ideas. In 1976 Wozniak designed a small computer and built it by hand. Jobs persuaded a local computer shop to order fifty of them. To pay for the parts, Jobs sold his van and Wozniak sold his calculator. They and a few friends assembled the computers at the Jobs family’s house, partly in the garage, and called their company Apple.",
+      "Their first computer was just a board of chips; you had to add your own keyboard, screen and wooden case. So Wozniak designed a better one, the Apple II, which came in 1977, ready to use, with a keyboard and color pictures on a TV screen. People could play games, write, draw and learn to program at home.",
+      "Other companies made home computers too, like the Commodore 64 and IBM’s PC, and by the 1980s millions of families had one. The magazine Time, which usually names a \"Person of the Year\", named the computer \"Machine of the Year\" for 1982.",
+      "Today, almost every home has computers in it, and the phone in a grown-up’s pocket is a computer far more powerful than the room-sized machines of the past."
     ],
     "connectsTo": [
       "vacuum-tubes-to-silicon-chip",
@@ -3661,13 +4475,13 @@ window.STORIES = [
         "File:Intel 8080 1.jpg"
       ],
       [
-        "File:Altair 8800 computer in Intel Museum.jpg"
+        "File:Apple-1, 1976, Computer History Museum.jpg"
+      ],
+      [
+        "File:Jobsmovie Los Altos.JPG"
       ],
       [
         "File:Apple II at Musée Bolo.jpg"
-      ],
-      [
-        "File:The First Mouse, 1964 - prototype, invented by Douglas Engelbart and built by Bill English at the Stanford Research Institute (SRI) - National Museum of American History (2015-10-13 by Kazuhisa OTSUBO).jpg"
       ],
       [
         "File:IBM Thinkpad R51.jpg"
@@ -3792,6 +4606,61 @@ window.STORIES = [
     ]
   },
   {
+    "id": "world-wide-web-1989",
+    "connectsTo": [],
+    "imageArticles": [],
+    "kids": [
+      "Computers were connected by the internet, but finding things was very hard.",
+      "At a big science lab, scientists from all over the world needed to share their work.",
+      "Tim Berners-Lee had an idea: click on a word, and jump to another page!",
+      "He made the first website, on a computer with a sign: DO NOT TURN OFF!",
+      "His lab gave the web to everyone, for free.",
+      "Today, billions of people use the web every day!"
+    ],
+    "kidPictures": [
+      [
+        "File:DEC VT100 terminal.jpg"
+      ],
+      [
+        "File:The Globe of Science and Innovation at CERN photographed by Robbie Conceptuel.png"
+      ],
+      [
+        "File:Araneus trifolium and its web with fog droplets at Twin Peaks in San Francisco.jpg"
+      ],
+      [
+        "File:First Web Server.jpg"
+      ],
+      [
+        "File:Web Browser, Search Engine Page, Gear Cogwheel.png"
+      ],
+      [
+        "File:Tablet computer.jpg"
+      ]
+    ],
+    "story": [
+      "By the 1980s, the internet already connected many computers at universities and labs around the world. But it was hard to use. Information was scattered across different computers, in different formats, and to find anything you had to know exactly where it was and type special commands.",
+      "Tim Berners-Lee was a British computer scientist working at CERN, a huge physics laboratory near Geneva, on the border of Switzerland and France. Thousands of scientists from all over the world came and went at CERN, each with their own computers and documents. Berners-Lee saw how hard it was for them to share and find information.",
+      "In March 1989, he wrote a proposal for a system to link documents together, so that you could click on a word in one document and jump straight to another, even if it was stored on a computer on the other side of the world. These were called links, and the system of linked pages was a \"web.\" His boss, Mike Sendall, wrote three words on the cover of the proposal: \"Vague but exciting.\" And he let Berners-Lee work on it.",
+      "By the end of 1990, Berners-Lee had written everything needed: a way to write pages with links, called HTML; a way for computers to ask for pages and send them, called HTTP; an address for every page, called a URL; the first web browser, for reading pages; and the first web server, a computer that stores pages and sends them out. The first web server ran on a black computer in his office, with a label stuck on it: \"This machine is a server. DO NOT POWER IT DOWN!!\"",
+      "In August 1991, he made the web available to everyone on the internet. At first there were just a handful of websites. Then, in April 1993, CERN made an important decision: it gave the web to the world for free, without charging anyone to use the idea. Anyone could build a website or a browser. Soon there were millions of websites.",
+      "Today, billions of people use the web every day, to learn, shop, watch videos, play games and keep in touch. When you click a link, you are using Tim Berners-Lee’s idea. He was later knighted, becoming Sir Tim, and he still works to keep the web open and free for everyone."
+    ],
+    "title": "The World Wide Web",
+    "chapter": "Computers",
+    "year": 1989,
+    "when": "1989–1993",
+    "sources": [
+      {
+        "title": "World Wide Web",
+        "url": "https://en.wikipedia.org/wiki/World_Wide_Web"
+      },
+      {
+        "title": "Tim Berners-Lee",
+        "url": "https://en.wikipedia.org/wiki/Tim_Berners-Lee"
+      }
+    ]
+  },
+  {
     "id": "how-ai-learns-pretraining-posttraining",
     "title": "Teaching Computers to Learn",
     "chapter": "Computers",
@@ -3863,14 +4732,15 @@ window.STORIES = [
     "when": "1926",
     "kids": [
       "A boy named Robert Goddard dreamed of flying to Mars.",
-      "He grew up and built rockets that burned liquid fuel.",
-      "In 1926, on a snowy farm, he lit his rocket.",
-      "It flew for just two seconds, and landed in a cabbage field!",
-      "People laughed at his ideas.",
-      "But rockets like his later took people to the Moon!"
+      "Let go of a blown-up balloon, and it zooms away as the air rushes out.",
+      "A rocket works the same way: hot gas rushes out the back, and the rocket shoots forward!",
+      "People laughed. They said rockets could never work.",
+      "So in 1926 he built a small rocket to show them. It flew, and landed in a cabbage field!",
+      "Today, rockets fly to space all the time!"
     ],
     "story": [
       "When Robert Goddard was seventeen, in 1899, he climbed a cherry tree in his backyard in Massachusetts and daydreamed about a machine that could fly to Mars. He said later that when he climbed down, he was a different boy. He spent the rest of his life working on rockets.",
+      "How does a rocket work? Blow up a balloon and let it go: the air rushes out of the back, and the balloon zooms forward. A rocket does the same thing. It burns fuel and blasts hot gas out of the back as hard as it can, and that pushes the rocket forward. It doesn’t need air to push against, so it works even in empty space.",
       "Rockets had existed for hundreds of years as fireworks and weapons, burning solid powder. Once lit, they couldn’t be controlled. Goddard worked out that a rocket burning liquid fuel, gasoline mixed with very cold liquid oxygen, could be much more powerful and could be throttled and steered. He also showed that a rocket could work in empty space, because it pushes itself forward by throwing gas out the back, with no air needed.",
       "In 1920, he wrote a paper saying that a rocket could one day reach the Moon. A New York newspaper mocked him in an editorial, saying that he seemed to lack the knowledge taught in high school, because a rocket would have nothing to push against in space. Goddard, who was shy, mostly stopped talking about his ideas in public and kept working.",
       "On a snowy day, March 16, 1926, on his aunt’s farm in Auburn, Massachusetts, he set up a strange-looking rocket inside a metal frame. It was taller than a person, with the engine at the top and the fuel tanks below. An assistant lit it with a blowtorch on a long pole. For a moment nothing happened. Then it whooshed up, flew for two and a half seconds, rose about 41 feet, and crashed into a cabbage field 184 feet away.",
@@ -3896,16 +4766,16 @@ window.STORIES = [
         "File:OSIRIS Mars true color.jpg"
       ],
       [
-        "File:Goddard Rocket Apparatus Patent.png"
+        "File:Toy balloons 2011 G2.jpg"
       ],
       [
-        "File:First Flight of a Liquid Propellant Rocket (GSFC 20171208 Archive e002224).jpg"
-      ],
-      [
-        "File:Brassica oleracea 2011 G1.jpg"
+        "File:RS-68 rocket engine test.jpg"
       ],
       [
         "File:Dr. Goddard Transports Rocket - GPN-2000-001693.jpg"
+      ],
+      [
+        "File:First Flight of a Liquid Propellant Rocket (GSFC 20171208 Archive e002224).jpg"
       ],
       [
         "File:Apollo 11 Launch - GPN-2000-000628.jpg"
@@ -4733,11 +5603,11 @@ window.STORIES = [
     "year": 1325,
     "when": "1325",
     "kids": [
-      "A young man named Ibn Battuta set out on a long journey.",
+      "A young man named Ibn Battuta set out on a trip he thought would take a year or two.",
       "He crossed deserts with camel caravans.",
-      "He sailed on trading ships to Africa and India.",
+      "He met robbers, and was even shipwrecked, but he kept going.",
       "He saw great cities, mosques, and markets.",
-      "He traveled for almost thirty years!",
+      "He didn’t come home for twenty-four years!",
       "He wrote a book about everything he saw."
     ],
     "story": [
@@ -4964,17 +5834,17 @@ window.STORIES = [
   },
   {
     "id": "captain-cook-transit-of-venus-and-tupaia",
-    "title": "Watching Venus Cross the Sun",
+    "title": "The Navigator Who Sailed with Captain Cook",
     "chapter": "Explorers",
     "year": 1769,
     "when": "1769",
     "kids": [
-      "Sometimes, the planet Venus passes right in front of the Sun.",
-      "It looks like a little black dot crossing the Sun.",
-      "In 1769, Captain Cook sailed to Tahiti to watch it.",
-      "By measuring it, people learned how far away the Sun is.",
-      "A Tahitian navigator named Tupaia sailed with him.",
-      "Tupaia drew a map of dozens of islands, from memory!"
+      "Captain Cook sailed to the island of Tahiti, to watch the planet Venus cross the Sun.",
+      "There he met Tupaia, a wise navigator who found islands by the stars and the waves.",
+      "Tupaia joined the ship, and guided it to islands no one else on board knew.",
+      "He drew a map of dozens of islands, from memory!",
+      "In New Zealand, Tupaia could talk with the Māori people. Their languages were alike!",
+      "His people had been finding islands across the ocean for thousands of years."
     ],
     "story": [
       "In the 1700s, astronomers knew the planets’ distances compared to each other, but not how far away they really were. If they could measure the distance from the Earth to the Sun, they would know the size of the whole solar system.",
@@ -5008,22 +5878,22 @@ window.STORIES = [
     ],
     "kidPictures": [
       [
-        "File:SDO's Ultra-high Definition View of 2012 Venus Transit (304 Angstrom Full Disc 02).jpg"
-      ],
-      [
-        "File:2012 Transit of Venus.jpg"
-      ],
-      [
         "File:HMS Endeavour off the coast of New Holland, by Samuel Atkins c.1794.jpg"
-      ],
-      [
-        "File:Point Venus lighthouse, Tahiti, 2017.jpg"
       ],
       [
         "File:Tahitian sailing canoes, painting by Henry Byam Martin.jpg"
       ],
       [
+        "File:Tahaa raiatea.jpg"
+      ],
+      [
         "File:Tupaia's map, c. 1769.jpg"
+      ],
+      [
+        "File:Wellington pirogues du Musée Te Papa Tongarewa (2).jpg"
+      ],
+      [
+        "File:Waka Hourua arriving Māhia, Tuia 250 commemoration 15 Dec 2019.jpg"
       ]
     ]
   },
@@ -5152,9 +6022,9 @@ window.STORIES = [
       "A famous book told about a trip around the world in 80 days.",
       "A reporter named Nellie Bly said: I can do it faster!",
       "She set off in 1889 with just one small bag.",
-      "She traveled by ship and train, all the way around the world.",
-      "She even bought a monkey on the way!",
-      "She made it in just 72 days!"
+      "Another reporter raced her, going the other way around the world!",
+      "Nellie went by ship and train, and even bought a monkey!",
+      "She won, in just 72 days!"
     ],
     "story": [
       "In 1873, the French writer Jules Verne published a famous adventure novel, Around the World in Eighty Days, about an English gentleman who bets he can travel around the whole world in just eighty days, by steamship and train.",
@@ -5721,17 +6591,17 @@ window.STORIES = [
   },
   {
     "id": "titanic-and-its-sister-ships",
-    "title": "The Titanic and Its Sisters",
+    "title": "The Titanic",
     "chapter": "Disasters and Rescues",
     "year": 1912,
     "when": "1911–1916",
     "kids": [
-      "Workers in Belfast built three giant sister ships.",
-      "The first, Olympic, sailed for many years.",
-      "The second was the Titanic.",
-      "On its first trip, it hit an iceberg and sank.",
-      "After that, every ship had to carry enough lifeboats for everyone.",
-      "The third sister, Britannic, became a hospital ship."
+      "Workers built the biggest ship in the world: the Titanic.",
+      "People said it could never sink.",
+      "On its very first trip, it hit an iceberg in the dark.",
+      "There were not enough lifeboats for everyone.",
+      "Its radio called for help, and another ship raced to rescue people.",
+      "Since then, every ship must carry enough lifeboats for everyone."
     ],
     "story": [
       "In a shipyard in Belfast, in Ireland, workers built three giant sister ships for the White Star Line, one after another: Olympic, Titanic and Britannic. They were the biggest moving objects people had ever made, longer than three football fields, with grand staircases, restaurants and even a swimming pool. Their hulls were divided into compartments with watertight walls, so many people believed they were practically unsinkable.",
@@ -5764,9 +6634,6 @@ window.STORIES = [
         "File:Olympic Titanic Belfast.jpg"
       ],
       [
-        "File:RMS Olympic arriving Jarrow for scrapping.jpg"
-      ],
-      [
         "File:Titanic leaving Southampton.png"
       ],
       [
@@ -5776,7 +6643,10 @@ window.STORIES = [
         "File:Lifeboat on davits.JPG"
       ],
       [
-        "File:HMHS Britannic.jpg"
+        "File:RMS Carpathia.jpg"
+      ],
+      [
+        "File:RMS Olympic arriving Jarrow for scrapping.jpg"
       ]
     ]
   },
@@ -7953,6 +8823,61 @@ window.STORIES = [
     ]
   },
   {
+    "id": "leonardo-da-vinci-flying-machines",
+    "connectsTo": [],
+    "imageArticles": [],
+    "kids": [
+      "Leonardo da Vinci was a painter, inventor, and scientist, all at once.",
+      "He filled notebooks with drawings, and wrote backwards, like in a mirror!",
+      "He watched birds for years, to learn how they fly.",
+      "He drew flying machines with giant wings, like a bat’s.",
+      "He also drew a parachute, shaped like a pyramid.",
+      "500 years later, a skydiver built his parachute and jumped. It worked!"
+    ],
+    "kidPictures": [
+      [
+        "File:Statue of Leonardo da Vinci (Uffizi).jpg"
+      ],
+      [
+        "File:Vinci - Hammer 2A.jpg"
+      ],
+      [
+        "File:Da Vinci codex du vol des oiseaux Luc Viatour.jpg"
+      ],
+      [
+        "File:Leonardo Design for a Flying Machine, c. 1488.jpg"
+      ],
+      [
+        "File:Conical Parachute, 1470s, British Museum Add. MSS 34,113, fol. 200v.jpg"
+      ],
+      [
+        "File:CH.VD.Bex 2007-09-02 Airshow 396 16x9-R 5120x2880 (cropped).jpg"
+      ]
+    ],
+    "story": [
+      "About five hundred years ago, Italy was bursting with new ideas, art and inventions. People later called it the Renaissance, which means \"rebirth.\" One of the most curious people who ever lived was Leonardo da Vinci. He was a painter, who painted the Mona Lisa, but also an engineer, an inventor, a musician and a scientist.",
+      "Leonardo carried a notebook everywhere and filled it with drawings and notes. He wrote backwards, from right to left, so you need a mirror to read it easily; nobody is sure why, but he was left-handed, and it may have stopped the ink smudging. About seven thousand pages of his notebooks survive. They are full of drawings of machines, water, plants, the human body, and his ideas for future paintings.",
+      "More than anything, Leonardo dreamed of flying. He studied birds for years, watching how they flapped, glided and balanced on the wind, and he wrote a little notebook all about the flight of birds. He designed flying machines with huge wings that a person would flap with their arms and legs, a bit like a bat’s wings. He also sketched a screw-shaped machine that would spin up into the air, like a helicopter, and a pyramid-shaped parachute made of linen cloth on a wooden frame.",
+      "None of his flying machines were built in his lifetime, and the flapping ones could never have worked, because human muscles are not strong enough. But his ideas show how carefully he studied nature, and how far ahead he was thinking. For centuries, his notebooks were scattered and many of his ideas were forgotten.",
+      "Then, in the year 2000, a British skydiver named Adrian Nicholas decided to test Leonardo’s parachute. He built it exactly from the drawing, using only materials Leonardo could have had: wooden poles, linen and rope. Experts said it would never work. It weighed nearly 90 kilograms. On June 26, 2000, in South Africa, he jumped with it from a hot-air balloon, 3,000 meters up.",
+      "It worked! It floated down smoothly, and Nicholas said it was a gentler ride than a modern parachute. For safety, near the ground he cut himself free and opened a modern one, because the heavy wooden frame might have landed on him. Leonardo’s design, drawn about five hundred years earlier, had finally flown."
+    ],
+    "title": "Leonardo’s Flying Machines",
+    "chapter": "Renaissance and Discovery",
+    "year": 1490,
+    "when": "About 1485–1519, and 2000",
+    "sources": [
+      {
+        "title": "Leonardo da Vinci",
+        "url": "https://en.wikipedia.org/wiki/Leonardo_da_Vinci"
+      },
+      {
+        "title": "Codex on the Flight of Birds",
+        "url": "https://en.wikipedia.org/wiki/Codex_on_the_Flight_of_Birds"
+      }
+    ]
+  },
+  {
     "id": "tenochtitlan-and-cortes-1519-1521",
     "title": "The City on the Lake",
     "chapter": "Renaissance and Discovery",
@@ -8505,8 +9430,7 @@ window.STORIES = [
       "Many people thought it would be over by Christmas. Instead, it lasted more than four years and spread around the world. It was called the Great War, and later the First World War. Millions of soldiers and civilians died, and empires collapsed. Historians still debate why it happened; the wrong turn in Sarajevo was the spark, but the gunpowder had been piling up for years."
     ],
     "connectsTo": [
-      "christmas-truce-1914",
-      "from-enemies-to-european-union-coal-steel"
+      "christmas-truce-1914"
     ],
     "sources": [
       {
@@ -8941,62 +9865,6 @@ window.STORIES = [
     ]
   },
   {
-    "id": "from-enemies-to-european-union-coal-steel",
-    "title": "From Enemies to Friends",
-    "chapter": "The Modern World",
-    "year": 1951,
-    "when": "1951",
-    "kids": [
-      "France and Germany used to fight many wars.",
-      "After a terrible war, many cities were in ruins.",
-      "A man had an idea: let’s share our coal and steel.",
-      "In 1951, six countries agreed to work together.",
-      "More and more countries joined, and became the European Union.",
-      "Former enemies became friends!"
-    ],
-    "story": [
-      "France and Germany are neighbors, and for a long time they were bitter enemies. In just seventy-five years, they fought three terrible wars against each other: in 1870, in 1914 and in 1939. The last two grew into world wars. When the Second World War ended in 1945, much of Europe lay in ruins, and millions of people had died.",
-      "Many people wondered: how could Europe stop this from ever happening again?",
-      "A French businessman and diplomat named Jean Monnet had an idea. Coal and steel were what countries needed to make tanks, guns and warships. What if France and Germany put their coal and steel industries under one shared authority, so that neither could secretly build up its weapons against the other? If their industries were tied together, he believed, war between them would become not just unthinkable, but impossible.",
-      "The French foreign minister, Robert Schuman, liked the plan. On May 9, 1950, in a famous speech in Paris, he proposed it to the world. \"Europe will not be made all at once,\" he said, \"or according to a single plan. It will be built through concrete achievements which first create a real solidarity.\"",
-      "In 1951, six countries signed a treaty creating the European Coal and Steel Community: France, West Germany, Italy, Belgium, the Netherlands and Luxembourg. It worked. Trade grew, and former enemies began cooperating. In 1957, the same six countries agreed to build a common market for all kinds of goods.",
-      "Over the following decades, that community grew into the European Union, with twenty-seven member countries today. People can travel, live and work freely between them, and many use the same money, the euro. France and Germany have not fought a war against each other since 1945. In 2012, the European Union was awarded the Nobel Peace Prize, and May 9 is celebrated as Europe Day."
-    ],
-    "connectsTo": [
-      "how-first-world-war-began-1914",
-      "fall-of-the-berlin-wall-1989"
-    ],
-    "sources": [
-      {
-        "label": "Wikipedia — European Coal and Steel Community",
-        "url": "https://en.wikipedia.org/wiki/European_Coal_and_Steel_Community"
-      }
-    ],
-    "imageArticles": [
-      "European Coal and Steel Community"
-    ],
-    "kidPictures": [
-      [
-        "File:Europe in 1923.jpg"
-      ],
-      [
-        "File:Marshall Plan poster.JPG"
-      ],
-      [
-        "File:13 Industry of Australia - Steelworks of BlueScope Steel Limited company in Port Kembla, Australia.jpg"
-      ],
-      [
-        "File:1951 CECA ECSC.jpg"
-      ],
-      [
-        "File:European Union Map (printable).png"
-      ],
-      [
-        "File:Zeebrugge Belgium Signpost-with-EU-Flag-and-Belgium-Flag-01.jpg"
-      ]
-    ]
-  },
-  {
     "id": "montgomery-bus-boycott-1955-1956",
     "title": "The Bus Boycott",
     "chapter": "The Modern World",
@@ -9140,8 +10008,7 @@ window.STORIES = [
       "That night, East and West Berliners hugged, cried, and celebrated. People climbed on top of the wall at the Brandenburg Gate and danced. In the following days, people chipped pieces off the wall with hammers as souvenirs. Less than a year later, on October 3, 1990, East and West Germany became one country again. A few stretches of the wall still stand today, covered in paintings, as a reminder."
     ],
     "connectsTo": [
-      "berlin-airlift-1948-1949",
-      "from-enemies-to-european-union-coal-steel"
+      "berlin-airlift-1948-1949"
     ],
     "sources": [
       {
