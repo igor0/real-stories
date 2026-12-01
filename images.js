@@ -2176,6 +2176,80 @@ window.STORY_IMAGES = {
 };
 
 window.PAGE_IMAGES = {
+  "a-computer-in-every-home": [
+    {
+      "article": "File:No original caption. (African-American woman computer operator) - NARA - 558656.tif",
+      "credit": "Unknown authorUnknown author or not provided",
+      "description": "",
+      "file": "No original caption. (African-American woman computer operator) - NARA - 558656.tif",
+      "height": 1951,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:No_original_caption._(African-American_woman_computer_operator)_-_NARA_-_558656.tif",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/No_original_caption._%28African-American_woman_computer_operator%29_-_NARA_-_558656.tif/lossy-page1-960px-No_original_caption._%28African-American_woman_computer_operator%29_-_NARA_-_558656.tif.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/bd/No_original_caption._%28African-American_woman_computer_operator%29_-_NARA_-_558656.tif?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3000
+    },
+    {
+      "article": "File:Intel 8080 1.jpg",
+      "credit": "Christian Bassow",
+      "description": "Intel 8080 microprocessor in white ceramic 40-pin dual in-line package with gold heat-spreader top. This appears to be a very early 8080 example (possibly dating from around 1974) that preceded the mu",
+      "file": "Intel 8080 1.jpg",
+      "height": 453,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Intel_8080_1.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Intel_8080_1.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Intel_8080_1.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 640
+    },
+    {
+      "article": "File:Altair 8800 computer in Intel Museum.jpg",
+      "credit": "David290",
+      "description": "Altair 8800 computer in Intel Museum",
+      "file": "Altair 8800 computer in Intel Museum.jpg",
+      "height": 3024,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Altair_8800_computer_in_Intel_Museum.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Altair_8800_computer_in_Intel_Museum.jpg/960px-Altair_8800_computer_in_Intel_Museum.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Altair_8800_computer_in_Intel_Museum.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 4032
+    },
+    {
+      "article": "File:Apple II at Musée Bolo.jpg",
+      "credit": "Rama & Musée Bolo",
+      "description": "Apple II computer. On display at the Musée Bolo, EPFL, Lausanne.",
+      "file": "Apple II at Musée Bolo.jpg",
+      "height": 5616,
+      "license": "CC BY-SA 2.0 fr",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Apple_II_at_Mus%C3%A9e_Bolo.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Apple_II_at_Mus%C3%A9e_Bolo.jpg/960px-Apple_II_at_Mus%C3%A9e_Bolo.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Apple_II_at_Mus%C3%A9e_Bolo.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 5616
+    },
+    {
+      "article": "File:The First Mouse, 1964 - prototype, invented by Douglas Engelbart and built by Bill English at the Stanford Research Institute (SRI) - National Museum of American History (2015-10-13 by Kazuhisa OTSUBO).jpg",
+      "credit": "Kazuhisa OTSUBO from Tokyo, Japan",
+      "description": "The First Mouse, 1964 国立アメリカ歴史博物館 ワシントンDC",
+      "file": "The First Mouse, 1964 - prototype, invented by Douglas Engelbart and built by Bill English at the Stanford Research Institute (SRI) - National Museum of American History (2015-10-13 by Kazuhisa OTSUBO).jpg",
+      "height": 722,
+      "license": "CC BY 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_First_Mouse,_1964_-_prototype,_invented_by_Douglas_Engelbart_and_built_by_Bill_English_at_the_Stanford_Research_Institute_(SRI)_-_National_Museum_of_American_History_(2015-10-13_by_Kazuhisa_OTSUBO).jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/The_First_Mouse%2C_1964_-_prototype%2C_invented_by_Douglas_Engelbart_and_built_by_Bill_English_at_the_Stanford_Research_Institute_%28SRI%29_-_National_Museum_of_American_History_%282015-10-13_by_Kazuhisa_OTSUBO%29.jpg/960px-thumbnail.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/The_First_Mouse%2C_1964_-_prototype%2C_invented_by_Douglas_Engelbart_and_built_by_Bill_English_at_the_Stanford_Research_Institute_%28SRI%29_-_National_Museum_of_American_History_%282015-10-13_by_Kazuhisa_OTSUBO%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1080
+    },
+    {
+      "article": "File:IBM Thinkpad R51.jpg",
+      "credit": "André Karwath aka Aka",
+      "description": "IBM Thinkpad R51. The logos shown in this picture are copyright.",
+      "file": "IBM Thinkpad R51.jpg",
+      "height": 1200,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:IBM_Thinkpad_R51.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/IBM_Thinkpad_R51.jpg/960px-IBM_Thinkpad_R51.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/0e/IBM_Thinkpad_R51.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1291
+    }
+  ],
   "age-of-earth-clair-patterson-lead": [
     {
       "article": "File:Hadean.png",
@@ -3840,6 +3914,80 @@ window.PAGE_IMAGES = {
       "width": 300
     }
   ],
+  "gps-and-einsteins-clocks": [
+    {
+      "article": "File:Sputnik asm.jpg",
+      "credit": "NSSDC, NASA[1]",
+      "description": "A replica of Sputnik 1, the first artificial satellite in the world to be put into outer space: the replica is stored in the National Air and Space Museum.",
+      "file": "Sputnik asm.jpg",
+      "height": 896,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sputnik_asm.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Sputnik_asm.jpg/960px-Sputnik_asm.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/be/Sputnik_asm.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1094
+    },
+    {
+      "article": "File:Erdfunkstelle Raisting 2.jpg",
+      "credit": "Richard Bartz, Munich aka Makro Freak",
+      "description": "Antenna 2, a 28.5 meters (94 ft) diameter parabolic satellite communication antenna at Erdfunkstelle Raisting (Raisting Earth Station) Raisting, Bavaria, the biggest satellite communication facility i",
+      "file": "Erdfunkstelle Raisting 2.jpg",
+      "height": 2000,
+      "license": "CC BY-SA 2.5",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Erdfunkstelle_Raisting_2.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Erdfunkstelle_Raisting_2.jpg/960px-Erdfunkstelle_Raisting_2.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/40/Erdfunkstelle_Raisting_2.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2219
+    },
+    {
+      "article": "File:Navstar-2F.jpg",
+      "credit": "USAF",
+      "description": "Navstar-2F satellite of the Global Positioning System (GPS)",
+      "file": "Navstar-2F.jpg",
+      "height": 1644,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Navstar-2F.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Navstar-2F.jpg/960px-Navstar-2F.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Navstar-2F.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2100
+    },
+    {
+      "article": "File:GPS-constellation-3D-NOAA.jpg",
+      "credit": "U.S. Govt Source",
+      "description": "A 3D Representation of the GPS Satellite Constellation",
+      "file": "GPS-constellation-3D-NOAA.jpg",
+      "height": 650,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:GPS-constellation-3D-NOAA.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e2/GPS-constellation-3D-NOAA.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e2/GPS-constellation-3D-NOAA.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 650
+    },
+    {
+      "article": "File:Ytterbium Optical Lattice Clock purple and green light.png",
+      "credit": "NMIJ, National Metrology Institute of Japan",
+      "description": "A ytterbium optical lattice clock at NMIJ, National Metrology Institute of Japan used to measure International Atomic Time (TAI)",
+      "file": "Ytterbium Optical Lattice Clock purple and green light.png",
+      "height": 360,
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ytterbium_Optical_Lattice_Clock_purple_and_green_light.png",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Ytterbium_Optical_Lattice_Clock_purple_and_green_light.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Ytterbium_Optical_Lattice_Clock_purple_and_green_light.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 450
+    },
+    {
+      "article": "File:Olkhon Island, GPS navigation, Smartphone, Lake Baikal, Russia.jpg",
+      "credit": "Vyacheslav Argenberg",
+      "description": "GPS navigation. Smartphone. Olkhon Island, Lake Baikal, Russia.",
+      "file": "Olkhon Island, GPS navigation, Smartphone, Lake Baikal, Russia.jpg",
+      "height": 3264,
+      "license": "CC BY 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Olkhon_Island,_GPS_navigation,_Smartphone,_Lake_Baikal,_Russia.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Olkhon_Island%2C_GPS_navigation%2C_Smartphone%2C_Lake_Baikal%2C_Russia.jpg/960px-Olkhon_Island%2C_GPS_navigation%2C_Smartphone%2C_Lake_Baikal%2C_Russia.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/74/Olkhon_Island%2C_GPS_navigation%2C_Smartphone%2C_Lake_Baikal%2C_Russia.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 4912
+    }
+  ],
   "gutenberg-movable-type-and-jikji": [
     {
       "article": "File:The Scribe at Work.jpg",
@@ -3986,6 +4134,80 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Lspn_comet_halley.jpg/960px-Lspn_comet_halley.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Lspn_comet_halley.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 1492
+    }
+  ],
+  "how-ai-learns-pretraining-posttraining": [
+    {
+      "article": "File:Code on computer monitor (Unsplash).jpg",
+      "credit": "Markus Spiske markusspiske",
+      "description": "Markus Spiske 2017-02-14",
+      "file": "Code on computer monitor (Unsplash).jpg",
+      "height": 3840,
+      "license": "CC0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Code_on_computer_monitor_(Unsplash).jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Code_on_computer_monitor_%28Unsplash%29.jpg/960px-Code_on_computer_monitor_%28Unsplash%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Code_on_computer_monitor_%28Unsplash%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 5760
+    },
+    {
+      "article": "File:DSC09611a Search and Rescue Dog, Austrian Red Cross Perchtoldsdorf, 2024-10.jpg",
+      "credit": "Aciarium",
+      "description": "A labrador of the Perchtoldsdorf district search and rescue dog unit.",
+      "file": "DSC09611a Search and Rescue Dog, Austrian Red Cross Perchtoldsdorf, 2024-10.jpg",
+      "height": 4260,
+      "license": "CC BY 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:DSC09611a_Search_and_Rescue_Dog,_Austrian_Red_Cross_Perchtoldsdorf,_2024-10.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/DSC09611a_Search_and_Rescue_Dog%2C_Austrian_Red_Cross_Perchtoldsdorf%2C_2024-10.jpg/960px-DSC09611a_Search_and_Rescue_Dog%2C_Austrian_Red_Cross_Perchtoldsdorf%2C_2024-10.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/94/DSC09611a_Search_and_Rescue_Dog%2C_Austrian_Red_Cross_Perchtoldsdorf%2C_2024-10.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3195
+    },
+    {
+      "article": "File:Artificial Neural Network with Chip.png",
+      "credit": "mikemacmarketing / original posted on flickr Liam Huang / clipped and posted…",
+      "description": "Common Visualization of Artificial Neural Network with Chip",
+      "file": "Artificial Neural Network with Chip.png",
+      "height": 943,
+      "license": "CC BY 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Artificial_Neural_Network_with_Chip.png",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Artificial_Neural_Network_with_Chip.png/960px-Artificial_Neural_Network_with_Chip.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/27/Artificial_Neural_Network_with_Chip.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1257
+    },
+    {
+      "article": "File:Go (13×13) -- 2021 -- 6737.jpg",
+      "credit": "Dietmar Rabich",
+      "description": "Go (game) with game piecesThe board with 13×13 nodes is suitable for short games or for training. A common game board is 19×19 in size.",
+      "file": "Go (13×13) -- 2021 -- 6737.jpg",
+      "height": 4480,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Go_(13%C3%9713)_--_2021_--_6737.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Go_%2813%C3%9713%29_--_2021_--_6737.jpg/960px-Go_%2813%C3%9713%29_--_2021_--_6737.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Go_%2813%C3%9713%29_--_2021_--_6737.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 5973
+    },
+    {
+      "article": "File:Go match (2449562795).jpg",
+      "credit": "Gabriel Rodríguez from Madrid, Spain",
+      "description": "Go match",
+      "file": "Go match (2449562795).jpg",
+      "height": 2000,
+      "license": "CC BY-SA 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Go_match_(2449562795).jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Go_match_%282449562795%29.jpg/960px-Go_match_%282449562795%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Go_match_%282449562795%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3008
+    },
+    {
+      "article": "File:Toy Robot, large.jpg",
+      "credit": "GeorgeRexTA [at gmail [dot] com]",
+      "description": "At the V&A Museum of Childhood. Fun exhibits, beautiful building and free entry! Bethnal Green, London Borough of Tower Hamlets. (CC-by-SA which means anyone can freely use any size of this image anyw",
+      "file": "Toy Robot, large.jpg",
+      "height": 4296,
+      "license": "CC BY-SA 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toy_Robot,_large.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Toy_Robot%2C_large.jpg/960px-Toy_Robot%2C_large.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Toy_Robot%2C_large.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2856
     }
   ],
   "james-lind-scurvy-1747": [
@@ -5320,6 +5542,80 @@ window.PAGE_IMAGES = {
       "width": 2190
     }
   ],
+  "packet-switching-lo-message-1969": [
+    {
+      "article": "File:NASAComputerRoom7090.NARA.jpg",
+      "credit": "NASA",
+      "description": "NASA mission control computer room with dual IBM 7090's, apparently taken around the time of the Mercury Atlas 6 (MA-6) mission in 1962. From US National Archives and Record Administration ARC system.",
+      "file": "NASAComputerRoom7090.NARA.jpg",
+      "height": 484,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:NASAComputerRoom7090.NARA.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b9/NASAComputerRoom7090.NARA.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/NASAComputerRoom7090.NARA.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 600
+    },
+    {
+      "article": "File:Packet Switching.gif",
+      "credit": "Oddbodz",
+      "description": "A simplified animation demonstrating data packet switching.",
+      "file": "Packet Switching.gif",
+      "height": 625,
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Packet_Switching.gif",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Packet_Switching.gif/960px-Packet_Switching.gif?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Packet_Switching.gif?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1111
+    },
+    {
+      "article": "File:A sketch of the ARPANET in December 1969.png",
+      "credit": "DARPA",
+      "description": "A sketch of the ARPANET in December 1969. The nodes at UCLA and the Stanford Research Institute (SRI) are among those depicted.",
+      "file": "A sketch of the ARPANET in December 1969.png",
+      "height": 3003,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_sketch_of_the_ARPANET_in_December_1969.png",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/A_sketch_of_the_ARPANET_in_December_1969.png/960px-A_sketch_of_the_ARPANET_in_December_1969.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/A_sketch_of_the_ARPANET_in_December_1969.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2057
+    },
+    {
+      "article": "File:BBN IMP connected computers to Arpanet (7995221220).jpg",
+      "credit": "Don DeBold from San Jose, CA, USA",
+      "description": "BBN IMP connected computers to Arpanet",
+      "file": "BBN IMP connected computers to Arpanet (7995221220).jpg",
+      "height": 3000,
+      "license": "CC BY 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:BBN_IMP_connected_computers_to_Arpanet_(7995221220).jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/BBN_IMP_connected_computers_to_Arpanet_%287995221220%29.jpg/960px-BBN_IMP_connected_computers_to_Arpanet_%287995221220%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/8f/BBN_IMP_connected_computers_to_Arpanet_%287995221220%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 4000
+    },
+    {
+      "article": "File:First-arpanet-imp-log.jpg",
+      "credit": "Charles S. Kline",
+      "description": "First ARPANET IMP log. The initials \"CSK\" in the log stand for Charles S. Kline. Charley was the first person to ever login to a remote host via the ARPANET. His supervising professor was Leonard Klei",
+      "file": "First-arpanet-imp-log.jpg",
+      "height": 281,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:First-arpanet-imp-log.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e4/First-arpanet-imp-log.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e4/First-arpanet-imp-log.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 504
+    },
+    {
+      "article": "File:Internet map 1024 - transparent, inverted.png",
+      "credit": "The Opte Project",
+      "description": "Partial map of the Internet based on the January 15, 2005 data found on opte.org. Each line is drawn between two nodes, representing two IP addresses. The length of the lines are indicative of the del",
+      "file": "Internet map 1024 - transparent, inverted.png",
+      "height": 1280,
+      "license": "CC BY 2.5",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Internet_map_1024_-_transparent,_inverted.png",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Internet_map_1024_-_transparent%2C_inverted.png/960px-Internet_map_1024_-_transparent%2C_inverted.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Internet_map_1024_-_transparent%2C_inverted.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1280
+    }
+  ],
   "panama-canal-construction": [
     {
       "article": "File:James E. Buttersworth - Clipper Ship at Cape Horn.jpg",
@@ -5826,6 +6122,80 @@ window.PAGE_IMAGES = {
       "width": 5184
     }
   ],
+  "punch-cards-jacquard-and-hollerith": [
+    {
+      "article": "File:Weaver at the loom, Kröller-Müller Museum.jpg",
+      "credit": "Vincent van Gogh",
+      "description": "",
+      "file": "Weaver at the loom, Kröller-Müller Museum.jpg",
+      "height": 900,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Weaver_at_the_loom,_Kr%C3%B6ller-M%C3%BCller_Museum.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Weaver_at_the_loom%2C_Kr%C3%B6ller-M%C3%BCller_Museum.jpg/960px-Weaver_at_the_loom%2C_Kr%C3%B6ller-M%C3%BCller_Museum.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Weaver_at_the_loom%2C_Kr%C3%B6ller-M%C3%BCller_Museum.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1110
+    },
+    {
+      "article": "File:Jacquard loom, 6 of 6.jpg",
+      "credit": "GeorgeOnline",
+      "description": "Picture of a Jacquard loom on display at the Museum of Science and Industry in Manchester, England.",
+      "file": "Jacquard loom, 6 of 6.jpg",
+      "height": 640,
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jacquard_loom,_6_of_6.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Jacquard_loom%2C_6_of_6.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Jacquard_loom%2C_6_of_6.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 480
+    },
+    {
+      "article": "File:Panel of lace-patterned silk MET DP266807.jpg",
+      "credit": "",
+      "description": "French; Panel; Textiles-Woven",
+      "file": "Panel of lace-patterned silk MET DP266807.jpg",
+      "height": 1865,
+      "license": "CC0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Panel_of_lace-patterned_silk_MET_DP266807.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Panel_of_lace-patterned_silk_MET_DP266807.jpg/960px-Panel_of_lace-patterned_silk_MET_DP266807.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/17/Panel_of_lace-patterned_silk_MET_DP266807.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1964
+    },
+    {
+      "article": "File:Hollerith punched card.jpg",
+      "credit": "Herman Hollerith",
+      "description": "Image of punched card of Herman Hollerith",
+      "file": "Hollerith punched card.jpg",
+      "height": 246,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hollerith_punched_card.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Hollerith_punched_card.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Hollerith_punched_card.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 434
+    },
+    {
+      "article": "File:The Hollerith census tabulator (2585340347).jpg",
+      "credit": "Erik Pitti from San Diego, CA, USA",
+      "description": "Designed by Herman Hollerith to compute the totals for the 1900 census using punched cards after getting his inspiration from a railroad conductor's ticket punching to identity passengers. Featured on",
+      "file": "The Hollerith census tabulator (2585340347).jpg",
+      "height": 2112,
+      "license": "CC BY 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Hollerith_census_tabulator_(2585340347).jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/The_Hollerith_census_tabulator_%282585340347%29.jpg/960px-The_Hollerith_census_tabulator_%282585340347%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/The_Hollerith_census_tabulator_%282585340347%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2816
+    },
+    {
+      "article": "File:IBM card storage.NARA.jpg",
+      "credit": "NARA",
+      "description": "\"Storage of IBM record cards at the Federal records center in Alexandria, Virginia, November 1959. Between 1950 and 1966 the records centers received millions of cubic feet of records, saving the fede",
+      "file": "IBM card storage.NARA.jpg",
+      "height": 3033,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:IBM_card_storage.NARA.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/IBM_card_storage.NARA.jpg/960px-IBM_card_storage.NARA.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/87/IBM_card_storage.NARA.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3841
+    }
+  ],
   "rediscovery-of-the-coelacanth-1938": [
     {
       "article": "File:Coelacanth from Painten.jpg",
@@ -6046,6 +6416,80 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Wilhelm_Alexander_Meyerheim_Mother_and_baby_in_an_interior.jpg/960px-Wilhelm_Alexander_Meyerheim_Mother_and_baby_in_an_interior.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "url": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Wilhelm_Alexander_Meyerheim_Mother_and_baby_in_an_interior.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 2384
+    }
+  ],
+  "shannon-binary-logic-1s-and-0s": [
+    {
+      "article": "File:Finger-counting to 15.png",
+      "credit": "Justinkunimune",
+      "description": "Scheme for counting to 15 on a single hand (30 on both hands) using the joints of the fingers, including the ball of the thumb. The index finger of the opposite hand is used to point to each joint in ",
+      "file": "Finger-counting to 15.png",
+      "height": 1500,
+      "license": "CC0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Finger-counting_to_15.png",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Finger-counting_to_15.png/960px-Finger-counting_to_15.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Finger-counting_to_15.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1200
+    },
+    {
+      "article": "File:Binary number table.png",
+      "credit": "Elaz85",
+      "description": "binary table",
+      "file": "Binary number table.png",
+      "height": 254,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Binary_number_table.png",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/3/35/Binary_number_table.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/35/Binary_number_table.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 180
+    },
+    {
+      "article": "File:A double toggle light switch.jpg",
+      "credit": "Freekhou5",
+      "description": "A double toggle light switch",
+      "file": "A double toggle light switch.jpg",
+      "height": 2769,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_double_toggle_light_switch.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/A_double_toggle_light_switch.jpg/960px-A_double_toggle_light_switch.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/A_double_toggle_light_switch.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2914
+    },
+    {
+      "article": "File:Delta Electronics DPS-350FB A - board 1 - OEG SDT-SS-112M - case removed-3045.jpg",
+      "credit": "Raimond Spekking",
+      "description": "Delta Electronics DPS-350FB A - board 1 - OEG SDT-SS-112M - case removed",
+      "file": "Delta Electronics DPS-350FB A - board 1 - OEG SDT-SS-112M - case removed-3045.jpg",
+      "height": 3834,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Delta_Electronics_DPS-350FB_A_-_board_1_-_OEG_SDT-SS-112M_-_case_removed-3045.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Delta_Electronics_DPS-350FB_A_-_board_1_-_OEG_SDT-SS-112M_-_case_removed-3045.jpg/960px-Delta_Electronics_DPS-350FB_A_-_board_1_-_OEG_SDT-SS-112M_-_case_removed-3045.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/38/Delta_Electronics_DPS-350FB_A_-_board_1_-_OEG_SDT-SS-112M_-_case_removed-3045.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3834
+    },
+    {
+      "article": "File:Macro photograph of the RP2350 microcontroller on a Raspberry Pi Pico 2 board.jpg",
+      "credit": "Profpcde",
+      "description": "A macro photograph focusing on the black, square RP2350 microcontroller chip soldered onto the green circuit board of a Raspberry Pi Pico 2. The chip is engraved with the Raspberry Pi logo and the ide",
+      "file": "Macro photograph of the RP2350 microcontroller on a Raspberry Pi Pico 2 board.jpg",
+      "height": 3024,
+      "license": "CC0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Macro_photograph_of_the_RP2350_microcontroller_on_a_Raspberry_Pi_Pico_2_board.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Macro_photograph_of_the_RP2350_microcontroller_on_a_Raspberry_Pi_Pico_2_board.jpg/960px-Macro_photograph_of_the_RP2350_microcontroller_on_a_Raspberry_Pi_Pico_2_board.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Macro_photograph_of_the_RP2350_microcontroller_on_a_Raspberry_Pi_Pico_2_board.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 4032
+    },
+    {
+      "article": "File:Landscape pixel art.png",
+      "credit": "Fahmirayan",
+      "description": "It's a beautiful image of a landscape in pixel art",
+      "file": "Landscape pixel art.png",
+      "height": 1216,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Landscape_pixel_art.png",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Landscape_pixel_art.png/960px-Landscape_pixel_art.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Landscape_pixel_art.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1216
     }
   ],
   "smallpox-jenner-to-1977": [
@@ -6712,6 +7156,228 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/African_undersea_cables.png/960px-African_undersea_cables.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "url": "https://upload.wikimedia.org/wikipedia/commons/2/28/African_undersea_cables.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 2465
+    }
+  ],
+  "turing-and-enigma-code": [
+    {
+      "article": "File:A Sergeant Wireless Operator (1940).jpg",
+      "credit": "Keith Henderson",
+      "description": "A wireless operator inside an aircraft is shown writing in a ledger.",
+      "file": "A Sergeant Wireless Operator (1940).jpg",
+      "height": 1300,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_Sergeant_Wireless_Operator_(1940).jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/1/18/A_Sergeant_Wireless_Operator_%281940%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/18/A_Sergeant_Wireless_Operator_%281940%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 907
+    },
+    {
+      "article": "File:Enigma-IMG 0487-black.jpg",
+      "credit": "Rama",
+      "description": "Enigma-K machine of the Swiss Army. Cryptography collection of the Swiss Army headquarters The making of this document was supported by Wikimedia CH. (Submit your project!) For all the files concerned",
+      "file": "Enigma-IMG 0487-black.jpg",
+      "height": 3744,
+      "license": "CC BY-SA 2.0 fr",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Enigma-IMG_0487-black.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Enigma-IMG_0487-black.jpg/960px-Enigma-IMG_0487-black.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Enigma-IMG_0487-black.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 5616
+    },
+    {
+      "article": "File:Polish Enigma double.jpg",
+      "credit": "Pilsudski Institute London",
+      "description": "One of the four machines assembled in France in 1940, held in the Jozef Pilsudski Institute in London.",
+      "file": "Polish Enigma double.jpg",
+      "height": 2136,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Polish_Enigma_double.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Polish_Enigma_double.jpg/960px-Polish_Enigma_double.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/09/Polish_Enigma_double.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3216
+    },
+    {
+      "article": "File:Bletchley Park Mansion.jpg",
+      "credit": "DeFacto",
+      "description": "Bletchley Park Mansion. This house was the headquarters for British codebreakers during World War II. The mansion is a Grade II Listed Building in England.",
+      "file": "Bletchley Park Mansion.jpg",
+      "height": 2502,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bletchley_Park_Mansion.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Bletchley_Park_Mansion.jpg/960px-Bletchley_Park_Mansion.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/43/Bletchley_Park_Mansion.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 4248
+    },
+    {
+      "article": "File:The Bombe in Bletchley Park in 2022.jpg",
+      "credit": "Vintage Fan 5678",
+      "description": "The Bombe in Bletchley Park in 2022.",
+      "file": "The Bombe in Bletchley Park in 2022.jpg",
+      "height": 1944,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Bombe_in_Bletchley_Park_in_2022.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/The_Bombe_in_Bletchley_Park_in_2022.jpg/960px-The_Bombe_in_Bletchley_Park_in_2022.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/42/The_Bombe_in_Bletchley_Park_in_2022.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2592
+    },
+    {
+      "article": "File:Statue of Alan Turing, Bletchley Park, Milton Keynes, Buckinghamshire - geograph.org.uk - 4407971.jpg",
+      "credit": "Christine Matthews",
+      "description": "Statue of Alan Turing, Bletchley Park, Milton Keynes, Buckinghamshire",
+      "file": "Statue of Alan Turing, Bletchley Park, Milton Keynes, Buckinghamshire - geograph.org.uk - 4407971.jpg",
+      "height": 875,
+      "license": "CC BY-SA 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Statue_of_Alan_Turing,_Bletchley_Park,_Milton_Keynes,_Buckinghamshire_-_geograph.org.uk_-_4407971.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/3/37/Statue_of_Alan_Turing%2C_Bletchley_Park%2C_Milton_Keynes%2C_Buckinghamshire_-_geograph.org.uk_-_4407971.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/37/Statue_of_Alan_Turing%2C_Bletchley_Park%2C_Milton_Keynes%2C_Buckinghamshire_-_geograph.org.uk_-_4407971.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 656
+    }
+  ],
+  "undersea-fiber-optic-cables": [
+    {
+      "article": "File:Submarine cable map umap.png",
+      "credit": "cable data by Greg Mahlknecht , map by Openstreetmap contributors",
+      "description": "World map of submarine communication cables. cable data by Greg Mahlknecht (KML file released under GPLv3) as of 2015-07-21, world map by Openstreetmap contributors",
+      "file": "Submarine cable map umap.png",
+      "height": 541,
+      "license": "CC BY-SA 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Submarine_cable_map_umap.png",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Submarine_cable_map_umap.png/960px-Submarine_cable_map_umap.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/89/Submarine_cable_map_umap.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1040
+    },
+    {
+      "article": "File:A steelworker works on an underwater cable. (14836087892).jpg",
+      "credit": "Official U.S. Navy Page from United States of America",
+      "description": "PACIFIC MISSILE TEST RANGE, Hawaii(July 31, 2014) Steelworker 2nd Class Calvin Huckabee, assigned to Underwater Construction Team (UCT) 2, secures a zinc anode to an underwater cable at a depth of 102",
+      "file": "A steelworker works on an underwater cable. (14836087892).jpg",
+      "height": 3000,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_steelworker_works_on_an_underwater_cable._(14836087892).jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/A_steelworker_works_on_an_underwater_cable._%2814836087892%29.jpg/960px-A_steelworker_works_on_an_underwater_cable._%2814836087892%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/37/A_steelworker_works_on_an_underwater_cable._%2814836087892%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 4000
+    },
+    {
+      "article": "File:Optical patchcord.jpg",
+      "credit": "Sunmosk",
+      "description": "Laser light diffuses through the optical fiber during propagation",
+      "file": "Optical patchcord.jpg",
+      "height": 5504,
+      "license": "CC BY 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Optical_patchcord.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Optical_patchcord.jpg/960px-Optical_patchcord.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Optical_patchcord.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3096
+    },
+    {
+      "article": "File:2024-10-22 01 CABLE INNOVATOR - IMO 9101132 – Victoria, BC CAN.jpg",
+      "credit": "Gordon Leggett",
+      "description": "Bow view of cable laying vessel, CS CABLE INNOVATOR - IMO 9101132, arriving at Ogden Point Terminal Pier A, Victoria BC Canada on October 22, 2024.",
+      "file": "2024-10-22 01 CABLE INNOVATOR - IMO 9101132 – Victoria, BC CAN.jpg",
+      "height": 4000,
+      "license": "CC BY 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2024-10-22_01_CABLE_INNOVATOR_-_IMO_9101132_%E2%80%93_Victoria,_BC_CAN.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/2024-10-22_01_CABLE_INNOVATOR_-_IMO_9101132_%E2%80%93_Victoria%2C_BC_CAN.jpg/960px-2024-10-22_01_CABLE_INNOVATOR_-_IMO_9101132_%E2%80%93_Victoria%2C_BC_CAN.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/49/2024-10-22_01_CABLE_INNOVATOR_-_IMO_9101132_%E2%80%93_Victoria%2C_BC_CAN.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 6012
+    },
+    {
+      "article": "File:20140311 Cable-Layer SUBARU at Port of Keelung.jpg",
+      "credit": "Taiwankengo",
+      "description": "​20140311ケーブル敷設船SUBARU 日本NTT海底電纜敷設船SUBARU 泊於基隆 Cable-Layer SUBARU at Port of Keelung Q",
+      "file": "20140311 Cable-Layer SUBARU at Port of Keelung.jpg",
+      "height": 4000,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20140311_Cable-Layer_SUBARU_at_Port_of_Keelung.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/20140311_Cable-Layer_SUBARU_at_Port_of_Keelung.jpg/960px-20140311_Cable-Layer_SUBARU_at_Port_of_Keelung.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/85/20140311_Cable-Layer_SUBARU_at_Port_of_Keelung.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 6016
+    },
+    {
+      "article": "File:Network equipment and cables organized in a server rack at a modern office environment during the afternoon.jpg",
+      "credit": "Shixart1985",
+      "description": "Various network devices and cables are arranged in a server rack at an office, showcasing the complexity of modern networking infrastructure in the afternoon light.",
+      "file": "Network equipment and cables organized in a server rack at a modern office environment during the afternoon.jpg",
+      "height": 6016,
+      "license": "CC BY 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Network_equipment_and_cables_organized_in_a_server_rack_at_a_modern_office_environment_during_the_afternoon.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Network_equipment_and_cables_organized_in_a_server_rack_at_a_modern_office_environment_during_the_afternoon.jpg/960px-Network_equipment_and_cables_organized_in_a_server_rack_at_a_modern_office_environment_during_the_afternoon.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/98/Network_equipment_and_cables_organized_in_a_server_rack_at_a_modern_office_environment_during_the_afternoon.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 4016
+    }
+  ],
+  "vacuum-tubes-to-silicon-chip": [
+    {
+      "article": "File:Two women operating ENIAC.gif",
+      "credit": "United States Army",
+      "description": "Two women operating the ENIAC's main control panel while the machine was still located at the Moore School. \"U.S. Army Photo\" from the archives of the ARL Technical Library. Left: Betty Jennings (Mrs.",
+      "file": "Two women operating ENIAC.gif",
+      "height": 422,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Two_women_operating_ENIAC.gif",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Two_women_operating_ENIAC.gif?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Two_women_operating_ENIAC.gif?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 640
+    },
+    {
+      "article": "File:Glowing vacuum tubes of Reussenzehn tube audio amplifier c. from 1990s (cropped).jpg",
+      "credit": "Hannes Grobe",
+      "description": "Amplifier with KT66 tubes produced by Reußenzehn in the early 1990th, long-time exposure",
+      "file": "Glowing vacuum tubes of Reussenzehn tube audio amplifier c. from 1990s (cropped).jpg",
+      "height": 2470,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Glowing_vacuum_tubes_of_Reussenzehn_tube_audio_amplifier_c._from_1990s_(cropped).jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Glowing_vacuum_tubes_of_Reussenzehn_tube_audio_amplifier_c._from_1990s_%28cropped%29.jpg/960px-Glowing_vacuum_tubes_of_Reussenzehn_tube_audio_amplifier_c._from_1990s_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Glowing_vacuum_tubes_of_Reussenzehn_tube_audio_amplifier_c._from_1990s_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2025
+    },
+    {
+      "article": "File:First Computer Bug, 1947.jpg",
+      "credit": "Courtesy of the Naval Surface Warfare Center, Dahlgren, VA., 1988.",
+      "description": "The First \"Computer Bug\" Moth found trapped between points at Relay # 70, Panel F, of the Mark II Aiken Relay Calculator while it was being tested at Harvard University, 9 September 1947. The operator",
+      "file": "First Computer Bug, 1947.jpg",
+      "height": 2285,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:First_Computer_Bug,_1947.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/First_Computer_Bug%2C_1947.jpg/960px-First_Computer_Bug%2C_1947.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e7/First_Computer_Bug%2C_1947.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2889
+    },
+    {
+      "article": "File:A replica of the first working transistor 02.jpg",
+      "credit": "Mister rf",
+      "description": "A replica of the first working transistor compared to a 2N43 transistor",
+      "file": "A replica of the first working transistor 02.jpg",
+      "height": 1850,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_replica_of_the_first_working_transistor_02.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/A_replica_of_the_first_working_transistor_02.jpg/960px-A_replica_of_the_first_working_transistor_02.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/A_replica_of_the_first_working_transistor_02.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1600
+    },
+    {
+      "article": "File:Replica IC.png",
+      "credit": "Florian Schäffer",
+      "description": "Replica of first integrated circuit by Jack Kilby. Nixdorf-Museum",
+      "file": "Replica IC.png",
+      "height": 3713,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Replica_IC.png",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Replica_IC.png/960px-Replica_IC.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Replica_IC.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 5425
+    },
+    {
+      "article": "File:Hot off the press — the latest D-Wave wafer of quantum processors and TIME cover story.jpg",
+      "credit": "Steve Jurvetson",
+      "description": "I took this photo of the latest hot lot of processor chips of various sizes at the spook shop summit (InQTel CEO Summit). Pretty shiny bling. I am in the D-Wave board meeting now, and we just got a pe",
+      "file": "Hot off the press — the latest D-Wave wafer of quantum processors and TIME cover story.jpg",
+      "height": 3000,
+      "license": "CC BY 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hot_off_the_press_%E2%80%94_the_latest_D-Wave_wafer_of_quantum_processors_and_TIME_cover_story.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Hot_off_the_press_%E2%80%94_the_latest_D-Wave_wafer_of_quantum_processors_and_TIME_cover_story.jpg/960px-Hot_off_the_press_%E2%80%94_the_latest_D-Wave_wafer_of_quantum_processors_and_TIME_cover_story.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Hot_off_the_press_%E2%80%94_the_latest_D-Wave_wafer_of_quantum_processors_and_TIME_cover_story.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3839
     }
   ],
   "wolves-return-to-yellowstone-1995": [
