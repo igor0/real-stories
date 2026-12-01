@@ -1,0 +1,356 @@
+[
+  {
+    "line": "Everything is made of tiny atoms. But what’s inside an atom?",
+    "candidates": [
+      {
+        "file": "Simple atom.png",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/0/01/Simple_atom.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 223,
+        "height": 210,
+        "description": "Very simple illustration of an atom",
+        "license": "CC BY 4.0",
+        "query": "atom illustration"
+      },
+      {
+        "file": "12 year old's timeline of atomic model.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/12_year_old%27s_timeline_of_atomic_model.jpg/960px-12_year_old%27s_timeline_of_atomic_model.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1807,
+        "height": 514,
+        "description": "Atomic model timeline",
+        "license": "CC BY 4.0",
+        "query": "atom model"
+      },
+      {
+        "file": "Blausen 0615 Lithium Atom-ru.png",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/3/31/Blausen_0615_Lithium_Atom-ru.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 960,
+        "height": 1200,
+        "description": "Атом лития.",
+        "license": "CC0",
+        "query": "atom illustration"
+      },
+      {
+        "file": "Atom cartoon.png",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Atom_cartoon.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 190,
+        "height": 170,
+        "description": "A conventional cartoon diagram of an atom.",
+        "license": "CC0",
+        "query": "atom model"
+      },
+      {
+        "file": "Wikimania2023 Illustration Atom 02.png",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Wikimania2023_Illustration_Atom_02.png/960px-Wikimania2023_Illustration_Atom_02.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 2620,
+        "height": 2938,
+        "description": "Wikimania 2023 illustration",
+        "license": "CC0",
+        "query": "atom illustration"
+      },
+      {
+        "file": "Atom Diagram-ka.png",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Atom_Diagram-ka.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 768,
+        "height": 768,
+        "description": "ატომის აგებულება",
+        "license": "CC BY 4.0",
+        "query": "atom model"
+      }
+    ]
+  },
+  {
+    "line": "Scientists fired tiny particles at a very thin sheet of gold.",
+    "candidates": [
+      {
+        "file": "Gold leaf unicorn detail on the entrance door to the Queen's Gallery in Edinburgh.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Gold_leaf_unicorn_detail_on_the_entrance_door_to_the_Queen%27s_Gallery_in_Edinburgh.jpg/960px-Gold_leaf_unicorn_detail_on_the_entrance_door_to_the_Queen%27s_Gallery_in_Edinburgh.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 5460,
+        "height": 3374,
+        "description": "gold leaf unicorn detail, Queen's Gallery, Palace of Holyroodhouse, Canongate (Royal Mile), Abbeyhill, Edinburgh, Scotland, UK, EU",
+        "license": "CC BY-SA 4.0",
+        "query": "gold leaf"
+      },
+      {
+        "file": "Gold Foil, Sanxingdui.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Gold_Foil%2C_Sanxingdui.jpg/960px-Gold_Foil%2C_Sanxingdui.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 2592,
+        "height": 3888,
+        "description": "Sanxingdui Museum, Sichuan Province, 2008. Complete indexed photo collection at WorldHistoryPics.com.",
+        "license": "CC0",
+        "query": "gold foil"
+      },
+      {
+        "file": "Embossed gold leaf with a contest scene, Grave 1236, Ur, Early Dynastic III Period, British Museum.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/3/34/Embossed_gold_leaf_with_a_contest_scene%2C_Grave_1236%2C_Ur%2C_Early_Dynastic_III_Period%2C_British_Museum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 735,
+        "height": 976,
+        "description": "Embossed gold leaf with a contest scene, Grave 1236, Ur, Early Dynastic III Period, British Museum",
+        "license": "CC BY-SA 4.0",
+        "query": "gold leaf"
+      },
+      {
+        "file": "Small gold nugget 5mm dia and corresponding foil surface of half sq meter.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Small_gold_nugget_5mm_dia_and_corresponding_foil_surface_of_half_sq_meter.jpg/960px-Small_gold_nugget_5mm_dia_and_corresponding_foil_surface_of_half_sq_meter.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 2304,
+        "height": 3072,
+        "description": "Small gold nugget 5mm dia and corresponding gold foil surface of half sq_meter",
+        "license": "CC BY-SA 3.0",
+        "query": "gold foil"
+      },
+      {
+        "file": "Kanazawa Gold Factory.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Kanazawa_Gold_Factory.jpg/960px-Kanazawa_Gold_Factory.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1793,
+        "height": 1276,
+        "description": "Gold Processing at a workshop in Kanazawa, Japan",
+        "license": "CC BY 2.5",
+        "query": "gold leaf"
+      },
+      {
+        "file": "Pure Gold Foil (Talai Warq or Sonay Ka Warq).JPG",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Pure_Gold_Foil_%28Talai_Warq_or_Sonay_Ka_Warq%29.JPG/960px-Pure_Gold_Foil_%28Talai_Warq_or_Sonay_Ka_Warq%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 2816,
+        "height": 2112,
+        "description": "Sonay Ka Warq/ Pure Gold Foil",
+        "license": "CC0",
+        "query": "gold foil"
+      }
+    ]
+  },
+  {
+    "line": "Almost all of them went straight through.",
+    "candidates": [
+      {
+        "file": "Geiger-Marsden experiment expectation and result.svg - (Indonesia).png",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Geiger-Marsden_experiment_expectation_and_result.svg_-_%28Indonesia%29.png/960px-Geiger-Marsden_experiment_expectation_and_result.svg_-_%28Indonesia%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1109,
+        "height": 1034,
+        "description": "A simple diagram illustrating the Geiger-Marsden experiment. The left column shows the scattering pattern that the experimenters expected to see, given the plum",
+        "license": "CC BY-SA 3.0",
+        "query": "Geiger Marsden experiment diagram"
+      },
+      {
+        "file": "Geiger-Marsden apparatus CGI mock-up.png",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/9/93/Geiger-Marsden_apparatus_CGI_mock-up.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 752,
+        "height": 802,
+        "description": "In 1913, Hans Geiger and Ernest Marsden performed a scientific experiment by which they proved the existence of the atomic nucleus by measuring how a metal foil",
+        "license": "CC BY 3.0",
+        "query": "Rutherford gold foil experiment"
+      },
+      {
+        "file": "Geiger-Marsden diagram.gif",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Geiger-Marsden_diagram.gif?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 421,
+        "height": 444,
+        "description": "A diagram of the apparatus used by Geiger and Marsden in their famous gold foil experiment. This diagram is from a 1913 paper by Hans Geiger and Ernest Marsden,",
+        "license": "Public domain",
+        "query": "Geiger Marsden experiment diagram"
+      },
+      {
+        "file": "Geiger-Marsden apparatus 2 CGI mock-up.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/5/57/Geiger-Marsden_apparatus_2_CGI_mock-up.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 940,
+        "height": 1080,
+        "description": "In 1913, Hans Geiger and Ernest Marsden performed a scientific experiment by which they proved the existence of the atomic nucleus by measuring how a metal foil",
+        "license": "CC BY 4.0",
+        "query": "Rutherford gold foil experiment"
+      },
+      {
+        "file": "GeigerMarsden-1913-4.GIF",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/2/25/GeigerMarsden-1913-4.GIF?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 440,
+        "height": 493,
+        "description": "A diagram that appears in a 1913 scientific paper by Hans Geiger and Ernest Marsden. This",
+        "license": "CC BY-SA 4.0",
+        "query": "Geiger Marsden experiment diagram"
+      },
+      {
+        "file": "Geiger-1910-fig1.GIF",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Geiger-1910-fig1.GIF/960px-Geiger-1910-fig1.GIF?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1016,
+        "height": 680,
+        "description": "An original illustration by Hans Geiger of the tube by which he observed the scattering of alpha particles by metal foils. A - conical tube B - bulb containing ",
+        "license": "Public domain",
+        "query": "Rutherford gold foil experiment"
+      }
+    ]
+  },
+  {
+    "line": "But a few bounced right back!",
+    "candidates": [
+      {
+        "file": "The Soviet Union 1971 CPA 4043 stamp (Ernest Rutherford and Diagram of Rutherford Scattering).png",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/The_Soviet_Union_1971_CPA_4043_stamp_%28Ernest_Rutherford_and_Diagram_of_Rutherford_Scattering%29.png/960px-The_Soviet_Union_1971_CPA_4043_stamp_%28Ernest_Rutherford_and_Diagram_of_Rutherford_Scattering%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 966,
+        "height": 681,
+        "description": "USSR stampː Ernest Rutherford and Diagram of Rutherford Scattering. Seriesː Birth Centenary of Ernest Rutherford (1871-1937), British Physicist, the Father of N",
+        "license": "Public domain",
+        "query": "Rutherford scattering diagram"
+      },
+      {
+        "file": "Geiger-Marsden apparatus CGI mock-up.png",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/9/93/Geiger-Marsden_apparatus_CGI_mock-up.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 752,
+        "height": 802,
+        "description": "In 1913, Hans Geiger and Ernest Marsden performed a scientific experiment by which they proved the existence of the atomic nucleus by measuring how a metal foil",
+        "license": "CC BY 3.0",
+        "query": "gold foil scattering"
+      },
+      {
+        "file": "The Soviet Union 1971 CPA 4043 stamp (Ernest Rutherford and Diagram of Rutherford Scattering).jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/The_Soviet_Union_1971_CPA_4043_stamp_%28Ernest_Rutherford_and_Diagram_of_Rutherford_Scattering%29.jpg/960px-The_Soviet_Union_1971_CPA_4043_stamp_%28Ernest_Rutherford_and_Diagram_of_Rutherford_Scattering%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 966,
+        "height": 681,
+        "description": "USSR stampː Ernest Rutherford and Diagram of Rutherford Scattering. Seriesː Birth Centenary of Ernest Rutherford (1871-1937), British Physicist, the Father of N",
+        "license": "Public domain",
+        "query": "Rutherford scattering diagram"
+      },
+      {
+        "file": "Geiger-Marsden diagram.gif",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Geiger-Marsden_diagram.gif?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 421,
+        "height": 444,
+        "description": "A diagram of the apparatus used by Geiger and Marsden in their famous gold foil experiment. This diagram is from a 1913 paper by Hans Geiger and Ernest Marsden,",
+        "license": "Public domain",
+        "query": "gold foil scattering"
+      },
+      {
+        "file": "RutherfordConcentrated.png",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/5/5a/RutherfordConcentrated.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 640,
+        "height": 480,
+        "description": "Simple potential energy diagram for Rutherford atomic model illustrating concentration at nucleus.",
+        "license": "CC0",
+        "query": "Rutherford scattering diagram"
+      },
+      {
+        "file": "Geiger-Marsden apparatus 2 CGI mock-up.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/5/57/Geiger-Marsden_apparatus_2_CGI_mock-up.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 940,
+        "height": 1080,
+        "description": "In 1913, Hans Geiger and Ernest Marsden performed a scientific experiment by which they proved the existence of the atomic nucleus by measuring how a metal foil",
+        "license": "CC BY 4.0",
+        "query": "gold foil scattering"
+      }
+    ]
+  },
+  {
+    "line": "So an atom has a tiny, heavy middle, called the nucleus.",
+    "candidates": [
+      {
+        "file": "Planetary atom decay.gif",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Planetary_atom_decay.gif?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 480,
+        "height": 480,
+        "description": "If orbits are not quantized, a planetary model of the atom is unstable. The electron will radiate energy away and gradually collapse on the nucleus.",
+        "license": "CC0",
+        "query": "Rutherford atom model"
+      },
+      {
+        "file": "Atomic-nucleus-3435.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/9/91/Atomic-nucleus-3435.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 420,
+        "height": 425,
+        "description": "Atom - illustration on a white background",
+        "license": "CC BY-SA 4.0",
+        "query": "atomic nucleus illustration"
+      },
+      {
+        "file": "Rutherford-atom-for-carbon lg.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Rutherford-atom-for-carbon_lg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 800,
+        "height": 562,
+        "description": "Rutherford's model for a carbon atom",
+        "license": "Public domain",
+        "query": "Rutherford atom model"
+      },
+      {
+        "file": "Electron size comparison.png",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Electron_size_comparison.png/960px-Electron_size_comparison.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1455,
+        "height": 1178,
+        "description": "Electrons are much smaller than protons or neutrons. How much smaller? If an electron was the mass of a penny, a proton or a neutron would have the mass of a la",
+        "license": "CC0",
+        "query": "atomic nucleus illustration"
+      },
+      {
+        "file": "Rutherford Atomic Model.png",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Rutherford_Atomic_Model.png/960px-Rutherford_Atomic_Model.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1376,
+        "height": 780,
+        "description": "Representation of the atom according the Rutherford's Atomic Model",
+        "license": "CC BY-SA 4.0",
+        "query": "Rutherford atom model"
+      },
+      {
+        "file": "Illustration of Cygnus A (2000-0216 - cyg illustration).jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Illustration_of_Cygnus_A_%282000-0216_-_cyg_illustration%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 504,
+        "height": 504,
+        "description": "This Chandra image shows a giant football-shaped cavity (yellow/light orange inner region) within X-ray emitting hot gas surrounding the galaxy Cygnus A. The ca",
+        "license": "Public domain",
+        "query": "atomic nucleus illustration"
+      }
+    ]
+  },
+  {
+    "line": "If an atom were as big as a stadium, the middle would be the size of a pea!",
+    "candidates": [
+      {
+        "file": "RUS-2016-Aerial-SPB-Krestovsky Stadium 01.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/RUS-2016-Aerial-SPB-Krestovsky_Stadium_01.jpg/960px-RUS-2016-Aerial-SPB-Krestovsky_Stadium_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 7188,
+        "height": 4792,
+        "description": "The Krestovsky Stadium, Krestovsky Island, Saint Petersburg, Russia.",
+        "license": "CC BY-SA 4.0",
+        "query": "stadium aerial view"
+      },
+      {
+        "file": "India - Varanasi green peas - 2714.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/India_-_Varanasi_green_peas_-_2714.jpg/960px-India_-_Varanasi_green_peas_-_2714.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 3504,
+        "height": 2336,
+        "description": "An Indian merchant holds a pile of green chickpeas which stand out brightly against her skin.",
+        "license": "CC BY-SA 3.0",
+        "query": "green peas"
+      },
+      {
+        "file": "National Stadium Warsaw aerial view 2.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/National_Stadium_Warsaw_aerial_view_2.jpg/960px-National_Stadium_Warsaw_aerial_view_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 4180,
+        "height": 2349,
+        "description": "National Stadium Warsaw",
+        "license": "CC BY-SA 3.0 de",
+        "query": "stadium aerial view"
+      },
+      {
+        "file": "Pisum sativum MHNT.BOT.2010.12.9.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Pisum_sativum_MHNT.BOT.2010.12.9.jpg/960px-Pisum_sativum_MHNT.BOT.2010.12.9.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 4962,
+        "height": 3244,
+        "description": "Pea , fruits and seeds",
+        "license": "CC BY-SA 3.0",
+        "query": "green peas"
+      },
+      {
+        "file": "Meiji Jingu Stadium aerial view.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Meiji_Jingu_Stadium_aerial_view.jpg/960px-Meiji_Jingu_Stadium_aerial_view.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 4316,
+        "height": 2877,
+        "description": "Aerial view of Meiji Jingu Stadium, Tokyo, Japan",
+        "license": "CC BY-SA 3.0 de",
+        "query": "stadium aerial view"
+      },
+      {
+        "file": "Parboiled rice with chicken, peppers, cucurbita, peas and tomato.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Parboiled_rice_with_chicken%2C_peppers%2C_cucurbita%2C_peas_and_tomato.jpg/960px-Parboiled_rice_with_chicken%2C_peppers%2C_cucurbita%2C_peas_and_tomato.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 4592,
+        "height": 3280,
+        "description": "Parboiled rice with chicken, peppers, squash, peas and tomato. Recipe from a cookbook for women with Gestational diabetes (original recipe has brown rice and be",
+        "license": "CC BY-SA 4.0",
+        "query": "green peas"
+      }
+    ]
+  }
+]
