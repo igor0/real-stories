@@ -1241,10 +1241,21 @@ window.STORIES = [
     "chapter": "Matter, Forces, and Energy",
     "year": -250,
     "when": "About 250 BC",
-    "kids": [],
+    "kids": [
+      "A king had a new golden crown.",
+      "He worried that the goldsmith had cheated and mixed in silver.",
+      "He asked a clever man named Archimedes to find out.",
+      "Climbing into his bath, Archimedes saw the water rise.",
+      "He shouted \"Eureka!\" That means \"I found it!\"",
+      "A crown with silver in it pushes away more water. The goldsmith had cheated!"
+    ],
     "story": [
-      "According to ancient accounts, King Hiero II of Syracuse suspected a goldsmith had kept some gold and substituted silver in a crown—and asked Archimedes to check without melting the crown down.",
-      "A later story says Archimedes hit on the answer while stepping into a bath and shouted 'Eureka!' Whatever the exact moment, comparing equal weights of pure gold and silver in water reveals a difference because silver is less dense and takes up more space for the same weight."
+      "More than 2,200 years ago, King Hiero of Syracuse, a Greek city on the island of Sicily, gave a goldsmith a lump of pure gold to make a golden crown, a wreath of leaves to offer to the gods. When the crown came back it was beautiful, and it weighed exactly the same as the gold. But the king had heard a rumour: maybe the goldsmith had kept some of the gold and mixed in cheaper silver instead.",
+      "How could anyone tell, without melting down a sacred crown? The king asked the cleverest man in the city, Archimedes.",
+      "The famous story, written down about two hundred years later, says that Archimedes was puzzling over it as he climbed into a full bath. As he sank in, water spilled over the sides. Suddenly he saw the answer. Anything you put into water pushes some water out of the way, exactly as much as its own size. Silver is lighter than gold, so a lump of silver is bigger than a lump of gold of the same weight. A crown with silver mixed in would be a little bigger than pure gold, and would push away more water.",
+      "According to the story, Archimedes was so excited that he jumped out of the bath and ran through the streets without his clothes, shouting \"Eureka!\", which means \"I have found it!\" He tested the crown, and it pushed away more water than the same weight of pure gold. The goldsmith had cheated.",
+      "Historians aren’t sure the bath part really happened, and Archimedes may have used a cleverer method with a balance held under water. But the idea behind it is real, and it is one of his greatest discoveries. Water pushes up on anything in it, and an object floats if it can push aside its own weight of water before it sinks. That is why a giant steel ship can float: its hollow shape pushes aside a huge amount of water.",
+      "Archimedes was also a great mathematician and inventor. When Roman ships attacked Syracuse, he designed machines to defend the city. He is said to have boasted: \"Give me a place to stand, and I will move the Earth,\" meaning that with a long enough lever, you could lift anything."
     ],
     "connectsTo": [
       "sinking-and-recovery-of-the-vasa"
@@ -1261,6 +1272,26 @@ window.STORIES = [
     ],
     "imageArticles": [
       "Archimedes"
+    ],
+    "kidPictures": [
+      [
+        "File:Ancient Greek gold wreath at the Benaki Museum 03.jpg"
+      ],
+      [
+        "File:Gold-silver-quartz mass (17035579292).jpg"
+      ],
+      [
+        "File:Domenico-Fetti Archimedes 1620.jpg"
+      ],
+      [
+        "File:Eurêka - Archimède.jpg"
+      ],
+      [
+        "File:Fotothek df tg 0001216 Mechanik ^ Kraft ^ Auftrieb ^ Gewicht.jpg"
+      ],
+      [
+        "File:Arashmidos Test.png"
+      ]
     ]
   },
   {
@@ -1269,10 +1300,21 @@ window.STORIES = [
     "chapter": "Matter, Forces, and Energy",
     "year": 1590,
     "when": "1590s and 1971",
-    "kids": [],
+    "kids": [
+      "Long ago, people thought heavy things fall faster than light things.",
+      "Galileo said: everything falls the same, if air doesn’t get in the way.",
+      "He rolled balls down long ramps to test it.",
+      "A story says he dropped balls from the Leaning Tower of Pisa.",
+      "In 1971, an astronaut dropped a hammer and a feather on the Moon, where there is no air.",
+      "They landed at exactly the same time!"
+    ],
     "story": [
-      "If you drop a bowling ball and a sheet of paper on Earth, the bowling ball hits first—so for a long time people assumed heavier things naturally fall faster.",
-      "Galileo argued that air resistance slows lighter or flatter objects down, and that without air, gravity pulls everything with the same acceleration. Three centuries later, in 1971 on the nearly airless Moon, Apollo 15 astronaut David Scott held up a geological hammer and a feather and dropped them together—and they landed side by side."
+      "Drop a stone and a feather, and the stone hits the ground first. For about two thousand years, people believed the great Greek thinker Aristotle, who taught that heavy things fall faster than light things, and that something twice as heavy falls twice as fast. It seemed obvious.",
+      "In the late 1500s, a young Italian professor named Galileo Galilei wasn’t so sure. He came up with a clever puzzle. Imagine tying a heavy ball to a light ball. If light things fall slowly, the light ball should hold the heavy one back, so the pair falls slower. But the pair together is heavier than the heavy ball alone, so it should fall faster. It can’t do both. Galileo decided that, apart from the push of the air, everything must fall at the same speed.",
+      "He tested falling by rolling balls down long, smooth ramps, which slowed things down enough to time them with water clocks. A famous story, told by one of his students, says he also dropped balls of different weights from the top of the Leaning Tower of Pisa in front of a crowd. Nobody knows if that really happened, but his ramp experiments did.",
+      "The feather still falls slowly, of course. That’s because air pushes against it. To prove Galileo right completely, you would need a place with no air at all.",
+      "In 1971, astronaut David Scott stood on the Moon during the Apollo 15 mission. There is no air on the Moon. In front of the TV camera, he held up a geology hammer in one hand and a falcon feather in the other, and let go. They fell side by side and hit the dusty ground at the same moment. \"Mr. Galileo was correct,\" he said.",
+      "You can try a version at home: drop a book and a flat sheet of paper side by side, and the book wins. Then put the paper on top of the book and drop them together. With the book blocking the air, the paper falls just as fast."
     ],
     "connectsTo": [
       "galileo-moons-of-jupiter-1610",
@@ -1286,6 +1328,26 @@ window.STORIES = [
     ],
     "imageArticles": [
       "Galileo's Leaning Tower of Pisa experiment"
+    ],
+    "kidPictures": [
+      [
+        "File:Aristotle Altemps Inv8575.jpg"
+      ],
+      [
+        "File:Justus Sustermans - Portrait of Galileo Galilei (Uffizi).jpg"
+      ],
+      [
+        "File:Piano inclinato, Museo Galileo, Florence, Inv. 104, 224108.jpg"
+      ],
+      [
+        "File:The Leaning Tower of Pisa SB.jpeg"
+      ],
+      [
+        "File:Apollo 15 F&H.jpg"
+      ],
+      [
+        "File:A single white feather closeup.jpg"
+      ]
     ]
   },
   {
@@ -1294,7 +1356,14 @@ window.STORIES = [
     "chapter": "Matter, Forces, and Energy",
     "year": 1650,
     "when": "1650",
-    "kids": [],
+    "kids": [
+      "We live at the bottom of an ocean of air, but we don’t feel it pushing.",
+      "Otto von Guericke built a pump that sucked the air out of things.",
+      "He put two metal bowls together and pumped out the air inside.",
+      "Then teams of horses tried to pull the bowls apart.",
+      "They couldn’t! The air outside was pressing the bowls together.",
+      "When he let the air back in, the bowls came apart easily."
+    ],
     "story": [
       "We walk around inside air all day without feeling it push us around, so it's easy to forget that air is made of real stuff with real weight.",
       "In the 1650s, a German inventor and mayor named Otto von Guericke built a machine to pump air out of containers—creating a space with almost no air inside, called a vacuum.",
@@ -1316,6 +1385,26 @@ window.STORIES = [
     ],
     "imageArticles": [
       "Magdeburg hemispheres"
+    ],
+    "kidPictures": [
+      [
+        "File:Top of Atmosphere.jpg"
+      ],
+      [
+        "File:VGuericke1stAirPump.jpg"
+      ],
+      [
+        "File:Magdeburg Hemispheres.jpg"
+      ],
+      [
+        "File:Teams of horses trying unsuccessfully to pull apart vacuum-filled copper spheres, also depicted in detail above, in Magdeburg demonstration for Emperor Ferdinand III LCCN92518531.tif"
+      ],
+      [
+        "File:Pranishnikoff Flammarion Experience des hemispheres de Magdeburg.jpg"
+      ],
+      [
+        "File:Magdeburg hemispheres small.png"
+      ]
     ]
   },
   {
@@ -1324,10 +1413,21 @@ window.STORIES = [
     "chapter": "Matter, Forces, and Energy",
     "year": 1666,
     "when": "1666",
-    "kids": [],
+    "kids": [
+      "A sickness closed Isaac Newton’s school, so he went home to the family farm.",
+      "He saw an apple fall and wondered: what pulls it down?",
+      "Does the same pull reach all the way up to the Moon?",
+      "Imagine a cannon on a giant mountain, firing faster and faster.",
+      "Fire fast enough, and the ball falls all the way around the Earth!",
+      "The Moon is falling around the Earth too. That’s gravity!"
+    ],
     "story": [
-      "In 1665 and 1666, outbreaks of plague shut down classes in Cambridge, and young Isaac Newton spent extended stretches back at Woolsthorpe Manor in Lincolnshire.",
-      "There he worked on early ideas in math, optics, and mechanics, asking a bold question: if gravity pulls an apple down toward Earth, could that same invisible pull reach all the way to the Moon and bend its straight-line motion into an orbit? He later proved how universal gravity ties falling apples and orbiting worlds to the same rule."
+      "In 1665, a terrible plague swept through England, and Cambridge University closed its doors. A young student named Isaac Newton went home to his family’s farmhouse at Woolsthorpe, in the countryside. With no teachers and no lectures, he spent the next year and a half thinking, and it turned into one of the most extraordinary periods of discovery in history.",
+      "Many years later, Newton told a friend how one idea started. He was sitting in the garden when an apple fell from a tree. Why, he wondered, does an apple always fall straight down, towards the centre of the Earth? Something must be pulling it. And then the bigger question: how far up does that pull reach? To the top of the tree? To the clouds? All the way to the Moon?",
+      "Here is the clever part. Imagine a cannon on top of an impossibly tall mountain, firing a cannonball sideways. The ball curves down and lands some distance away. Fire it faster, and it lands farther. Fire it fast enough, and the ground curves away beneath it as fast as it falls, so it never lands at all. It keeps falling all the way around the Earth. That is an orbit.",
+      "Newton realised the Moon is doing exactly that. It is falling towards the Earth all the time, pulled by the same force that pulls the apple, but it is moving sideways so fast that it keeps missing. He worked out that this pull gets weaker with distance in a precise way, and that the numbers for the apple and the Moon fitted together.",
+      "He kept most of this to himself for twenty years. Then the astronomer Edmond Halley persuaded him to write it all down, and in 1687 Newton published a book explaining that one law of gravity rules falling apples, the Moon, the planets and comets alike. In that same year at the farm he had also invented new mathematics and discovered that white light is a mixture of all the colours of the rainbow.",
+      "Today, the space station and hundreds of satellites circle the Earth exactly as Newton’s cannonball does: always falling, always missing."
     ],
     "connectsTo": [
       "copernicus-tycho-and-kepler",
@@ -1346,6 +1446,26 @@ window.STORIES = [
     ],
     "imageArticles": [
       "Woolsthorpe Manor"
+    ],
+    "kidPictures": [
+      [
+        "File:Woolsthorpe Manor - west facade.jpg"
+      ],
+      [
+        "File:Newtons apple tree at Woolsthorpe Manor.jpg"
+      ],
+      [
+        "File:Full Moon Luc Viatour.jpg"
+      ],
+      [
+        "File:Newtonsmountainv=5000.gif"
+      ],
+      [
+        "File:Newtonsmountainv=7300.gif"
+      ],
+      [
+        "File:NASA-Apollo8-Dec24-Earthrise.jpg"
+      ]
     ]
   },
   {
@@ -1354,10 +1474,20 @@ window.STORIES = [
     "chapter": "Matter, Forces, and Energy",
     "year": 1676,
     "when": "1676",
-    "kids": [],
+    "kids": [
+      "When you switch on a light, it seems to reach you instantly.",
+      "Ole Rømer watched Jupiter’s moon Io slide behind Jupiter.",
+      "He used it like a clock in the sky.",
+      "When Earth was far from Jupiter, Io was late!",
+      "The light had farther to travel. Light takes time!",
+      "Light is so fast it could zoom around the Earth seven times in one second!"
+    ],
     "story": [
-      "For a long time, people debated whether light crossed space instantaneously or moved at a measurable speed.",
-      "In the 1670s, while working at the Paris Observatory, astronomer Ole Rømer carefully timed when Jupiter's moon Io passed into Jupiter's shadow. He noticed that when Earth's orbit carried it farther away from Jupiter, the eclipses seemed to happen several minutes later than expected—because the light carrying that news had a longer trip across space to reach Earth."
+      "Switch on a lamp, and the room fills with light instantly, or so it seems. For centuries, people argued about whether light takes no time at all to travel, or whether it moves so fast we just can’t notice. Galileo tried to time it with lanterns on two hilltops, but the light was far too quick.",
+      "The answer came from the moons Galileo had discovered around Jupiter. The closest one, Io, goes around Jupiter every 42 and a half hours and slips into Jupiter’s shadow each time, blinking out like clockwork. Astronomers hoped to use these eclipses as a clock in the sky to help sailors find their position at sea, so they timed them very carefully.",
+      "In the 1670s, a young Danish astronomer named Ole Rømer was working at the Paris Observatory, timing Io’s eclipses. He noticed something odd. When the Earth, travelling around the Sun, was moving away from Jupiter, the eclipses came later and later than predicted. When the Earth was moving closer, they came earlier.",
+      "Rømer worked out why. When the Earth is far from Jupiter, the light showing Io disappearing has farther to travel to reach us, so we see the eclipse later. Light isn’t instant. It takes time to cross space. In 1676, he predicted that an eclipse in November would be about ten minutes late. It was.",
+      "Not everyone believed him at first, but others soon used his idea to make the first estimate of the speed of light. We now know it is about 186,000 miles every second. That’s fast enough to go around the Earth seven and a half times in one second. Even so, sunlight takes about eight minutes to reach us, so when you look at the Sun, you are seeing it as it was eight minutes ago."
     ],
     "connectsTo": [
       "galileo-moons-of-jupiter-1610"
@@ -1370,6 +1500,26 @@ window.STORIES = [
     ],
     "imageArticles": [
       "Rømer's determination of the speed of light"
+    ],
+    "kidPictures": [
+      [
+        "File:Sonca Flashlight (51879369250).jpg"
+      ],
+      [
+        "File:Jupiter & Io - December 7 2000 (49770251337).png"
+      ],
+      [
+        "File:Huygens Aerial telescope, 1684.jpg"
+      ],
+      [
+        "File:Rømer original.jpg"
+      ],
+      [
+        "File:Laser Towards Milky Ways Centre.jpg"
+      ],
+      [
+        "File:Globe of Earth, signed J Blaen, 1602, City of Prague Museum, 200489.jpg"
+      ]
     ]
   },
   {
@@ -1378,10 +1528,21 @@ window.STORIES = [
     "chapter": "Matter, Forces, and Energy",
     "year": 1752,
     "when": "1752",
-    "kids": [],
+    "kids": [
+      "Long ago, lightning set houses and churches on fire.",
+      "Ben Franklin wondered: is lightning a giant electric spark?",
+      "In a storm, he flew a kite with a metal key on the string.",
+      "A spark jumped from the key. Lightning is electricity!",
+      "It was very dangerous. Never, ever try it!",
+      "He invented the lightning rod to keep buildings safe."
+    ],
     "story": [
-      "In the 1700s, lightning bolts crashing out of thunderclouds looked like a wrathful force of nature completely separate from the tiny sparks people made with static-electricity machines in laboratories.",
-      "Benjamin Franklin argued they were the same kind of electrical charge and proposed ways to test it during storms, alongside inventing the lightning rod. By connecting a metal rod on a roof down into moist earth, a strike could travel safely through the conductor instead of blasting through wooden beams and starting a fire."
+      "In the 1700s, lightning was a terrible danger. It struck church towers and houses and set them on fire, and nobody knew how to stop it. Many people rang church bells during storms, believing the sound would drive the lightning away. Bell-ringers, standing in tall towers holding wet ropes, were sometimes killed.",
+      "In Philadelphia, a printer and inventor named Benjamin Franklin had been experimenting with electricity, which people made by rubbing glass tubes and stored in special jars. The sparks crackled and snapped, and they were bright and zigzagged. Franklin thought: lightning looks just like a giant version of that spark. Maybe lightning is electricity.",
+      "He suggested a way to test it, using a tall iron rod to draw electricity down from a storm cloud. In May 1752, scientists in France tried his experiment and it worked. That summer, Franklin, who didn’t have a tall enough building, tried a different way. During a thunderstorm, he and his grown-up son William flew a silk kite with a pointed wire at the top. At the bottom of the wet string, Franklin tied a metal key, and he held the kite by a dry silk ribbon while standing in a doorway to stay dry.",
+      "As the storm passed over, the loose threads of the string began to stand on end. Franklin moved his knuckle near the key, and a spark jumped across. Lightning was electricity.",
+      "It was terribly dangerous. If lightning had struck the kite directly, Franklin would almost certainly have been killed, and the next year a scientist in Russia was killed doing a similar experiment. Nobody should ever try it.",
+      "Franklin put his discovery to use straight away. He invented the lightning rod: a pointed metal rod on top of a building, connected by a wire down into the ground. When lightning strikes, the electricity runs harmlessly down the wire into the earth instead of through the wooden roof. Lightning rods spread across America and Europe and saved countless buildings. You can still see them on church spires and tall buildings today."
     ],
     "connectsTo": [
       "galvani-frog-legs-volta-battery",
@@ -1399,6 +1560,26 @@ window.STORIES = [
     ],
     "imageArticles": [
       "Kite experiment"
+    ],
+    "kidPictures": [
+      [
+        "File:Lightning striking the Eiffel Tower - NOAA.jpg"
+      ],
+      [
+        "File:Joseph Siffrein Duplessis - Benjamin Franklin - Google Art Project.jpg"
+      ],
+      [
+        "File:Benjamin Franklin Lightning Experiment 1752.jpg"
+      ],
+      [
+        "File:Benjamin West, English (born America) - Benjamin Franklin Drawing Electricity from the Sky - Google Art Project.jpg"
+      ],
+      [
+        "File:Cloud cumulonimbus at baltic sea(1).jpg"
+      ],
+      [
+        "File:Lightning rod, Woodland Plantation House, LaPlace, Louisiana.jpg"
+      ]
     ]
   },
   {
@@ -1407,10 +1588,20 @@ window.STORIES = [
     "chapter": "Matter, Forces, and Energy",
     "year": 1774,
     "when": "1774",
-    "kids": [],
+    "kids": [
+      "Joseph Priestley focused sunlight with a big lens.",
+      "He heated a red powder, and a new gas came out.",
+      "In this gas, a candle burned extra bright!",
+      "A mouse in a jar of this gas stayed lively for a long time.",
+      "A French scientist named Lavoisier called the gas oxygen.",
+      "Oxygen is in the air we breathe, every moment of every day!"
+    ],
     "story": [
-      "In 1774, chemist Joseph Priestley focused sunlight through a large lens onto reddish mercury calx inside a glass vessel and released a gas that made a candle flame blaze up and kept a mouse active longer than ordinary air.",
-      "Priestley explained it using the older 'phlogiston' idea of air, while French chemist Antoine Lavoisier examined the weight changes when metals burned and air was absorbed. Lavoisier proved burning and breathing involve a specific gas—which he named oxygen—helping launch modern chemistry."
+      "In the 1770s, scientists knew that air was needed for fires to burn and for animals to breathe, but nobody knew what air actually was. Most chemists believed that burning things gave off an invisible substance they called \"phlogiston.\"",
+      "In England, a minister and scientist named Joseph Priestley loved experimenting with \"airs,\" as gases were called then. In August 1774, he took a red powder made from mercury, put it under a glass jar, and focused sunlight on it with a big lens, the way you might focus sunlight with a magnifying glass. The powder gave off a gas.",
+      "Priestley put a candle in the gas, and it burned with a dazzling, extra-bright flame. He put a mouse in a sealed jar of the gas, and it stayed lively far longer than a mouse in a jar of ordinary air. Then he breathed some himself. His chest, he wrote, felt \"peculiarly light and easy,\" and he joked that it might one day become a fancy luxury.",
+      "That autumn, Priestley visited Paris and described his new air at a dinner with a brilliant French chemist, Antoine Lavoisier. Lavoisier repeated the experiments, but he did something Priestley didn’t: he weighed everything, very precisely, with the help of his wife Marie-Anne, who kept his records and drew his equipment. He showed that when things burn, they don’t lose phlogiston. They combine with part of the air, and get heavier. That part of the air was Priestley’s gas, and Lavoisier named it oxygen.",
+      "It was the beginning of modern chemistry. (A Swedish chemist, Carl Scheele, had actually made oxygen a little earlier, but his report was published late.) Both Priestley and Lavoisier were caught up in the revolutions of their time: an angry mob burned Priestley’s house and laboratory, and he moved to America, while Lavoisier was executed during the French Revolution. Oxygen makes up about a fifth of the air, and every breath you take brings it into your body."
     ],
     "connectsTo": [
       "apollo-13-1970",
@@ -1428,6 +1619,26 @@ window.STORIES = [
     ],
     "imageArticles": [
       "Joseph Priestley"
+    ],
+    "kidPictures": [
+      [
+        "File:Bernières' immense burning glass - DPLA - 4faca3a5c46791b9c5d493eca2258a0d.jpg"
+      ],
+      [
+        "File:HgOpowder.jpg"
+      ],
+      [
+        "File:2006-02-25 candle-flame with colour-shift B.jpg"
+      ],
+      [
+        "File:Домовая мышь (Mus musculus), Москва.jpg"
+      ],
+      [
+        "File:Portrait of Antoine-Laurent Lavoisier and his wife.jpg"
+      ],
+      [
+        "File:Forest and river, air and water.jpg"
+      ]
     ]
   },
   {
@@ -1436,10 +1647,20 @@ window.STORIES = [
     "chapter": "Matter, Forces, and Energy",
     "year": 1780,
     "when": "1780–1800",
-    "kids": [],
+    "kids": [
+      "Luigi Galvani was studying frogs in his lab.",
+      "When metal touched a frog’s leg, the leg kicked!",
+      "Galvani thought the electricity came from the frog.",
+      "Alessandro Volta said: no, it comes from two different metals.",
+      "He stacked metal discs with salty cloth in between.",
+      "It was the first battery!"
+    ],
     "story": [
-      "In the 1780s, Italian physician and physicist Luigi Galvani noticed a dead frog's leg twitching when touched with metal instruments—even during thunderstorms or when two different metals touched.",
-      "Galvani believed the twitch came from 'animal electricity' stored in the frog's tissues. Fellow scientist Alessandro Volta took a different view: he argued the real spark came from two different metals touching across a moist conductor, and around 1800 he stacked discs of zinc and copper separated by brine-soaked cloth to build the voltaic pile—the first continuous electric battery."
+      "In the 1780s, in Bologna, Italy, a doctor named Luigi Galvani was studying frogs. One day, as an assistant touched a frog’s leg with a metal scalpel near a machine making electric sparks, the dead frog’s leg suddenly kicked.",
+      "Galvani was fascinated. He tried again and again. He found the legs would twitch during thunderstorms, and even on a clear day when he hung them by brass hooks on an iron railing. Galvani decided the electricity must come from the frog itself. He called it \"animal electricity,\" a hidden life force stored in the body.",
+      "Another Italian scientist, Alessandro Volta, read Galvani’s work and was excited at first. But the more he experimented, the more he disagreed. The legs twitched when they touched two different metals, he noticed. Maybe the electricity came from the metals, and the frog’s leg was just a very sensitive detector. Volta tested this on himself: when he put a piece of silver and a piece of tin on his tongue and touched them together, he felt a sour tingle.",
+      "The two scientists argued for years. To prove his point, Volta built something new. In 1800, he made a tall stack of discs: copper, then zinc, then a piece of cardboard soaked in salty water, then copper, zinc, cardboard, again and again. Connect a wire from the top to the bottom, and electricity flowed, steadily, for as long as the stack lasted. It was the first battery.",
+      "Suddenly scientists had a steady supply of electricity to experiment with, and discoveries came fast. The volt, the unit we use to measure batteries, is named after Volta. And Galvani was partly right after all: our nerves and muscles really do work with tiny electrical signals. You can even make a little battery yourself, from a lemon, a copper coin and a zinc-coated nail."
     ],
     "connectsTo": [
       "franklin-kite-and-lightning-rod",
@@ -1457,6 +1678,26 @@ window.STORIES = [
     ],
     "imageArticles": [
       "Voltaic pile"
+    ],
+    "kidPictures": [
+      [
+        "File:GALVANI; DE VIRIBUS ELECTRICITATIS Wellcome L0032018.jpg"
+      ],
+      [
+        "File:Luigi Galvani Experiment.jpeg"
+      ],
+      [
+        "File:Green Frog Rana clamitans Facing Left 3008px.jpg"
+      ],
+      [
+        "File:ETH-BIB-Volta, Alessandro (1745-1827)-Portrait-Portr 02303.tif"
+      ],
+      [
+        "File:Voltaic pile 2.jpg"
+      ],
+      [
+        "File:Batteries.jpg"
+      ]
     ]
   },
   {
@@ -1465,10 +1706,21 @@ window.STORIES = [
     "chapter": "Matter, Forces, and Energy",
     "year": 1831,
     "when": "1831",
-    "kids": [],
+    "kids": [
+      "Michael Faraday was a poor boy who worked for a bookbinder.",
+      "He read the science books he was binding, and he loved them.",
+      "He got a job washing bottles for a famous scientist, and learned everything.",
+      "People knew electricity could make a magnet. Could a magnet make electricity?",
+      "He pushed a magnet into a coil of wire, and electricity flowed!",
+      "Power stations still make electricity this way today."
+    ],
     "story": [
-      "Born into a working-class family in London, Michael Faraday became an apprentice to a bookbinder as a boy and read science books and attended lectures whenever he could.",
-      "After electricity had been linked to magnetism, Faraday asked the reverse question: could magnetism make electricity flow? In August 1831, by moving a magnet through a coil of wire and changing magnetic fields in an iron ring, he produced an electric current—the basic trick behind modern electric generators."
+      "Michael Faraday was born in 1791 into a poor family in London; his father was a blacksmith. He left school early, and at fourteen he became an apprentice to a bookbinder. It turned out to be the perfect job for him: he read the books he was binding, especially the ones about science, and did experiments in the back of the shop with whatever he could afford.",
+      "When he was twenty, a customer gave him tickets to hear lectures by Humphry Davy, the most famous scientist in London. Faraday wrote careful notes, bound them into a beautiful book, and sent it to Davy, asking for a job. A few months later, Davy needed an assistant, and Faraday got the chance he had dreamed of. He started by washing bottles.",
+      "In 1820, a Danish scientist discovered that an electric current flowing through a wire could make a nearby compass needle swing. Electricity could make magnetism. Faraday asked the opposite question: could magnetism make electricity? For years, nothing worked.",
+      "Then, in the summer of 1831, he wound two coils of wire around an iron ring. When he switched on the current in one coil, the needle on a meter attached to the other coil flickered, just for a moment. A few weeks later, he pushed a bar magnet into a coil of wire, and the needle jumped. Pulled it out, and it jumped the other way. A moving magnet made electricity flow.",
+      "Faraday quickly built a copper disc that spun between the poles of a magnet and made a steady current, the first electric generator. He had no university education and very little mathematics, so he explained his ideas with drawings of invisible \"lines of force\" around magnets, an idea that later scientists turned into the theory of electricity and magnetism we use today.",
+      "Every power station, whether it burns coal, uses falling water, or catches the wind, still works on Faraday’s discovery: spin magnets near coils of wire, and electricity flows. The lights in your home come from an idea a bookbinder’s apprentice proved in 1831."
     ],
     "connectsTo": [
       "galvani-frog-legs-volta-battery",
@@ -1486,6 +1738,26 @@ window.STORIES = [
     ],
     "imageArticles": [
       "Electromagnetic induction"
+    ],
+    "kidPictures": [
+      [
+        "File:Bookbinding of repeat foliate pattern MET DP-14636-043.jpg"
+      ],
+      [
+        "File:Antique-books-woodward.jpg"
+      ],
+      [
+        "File:M Faraday Lab H Moore.jpg"
+      ],
+      [
+        "File:Horseshoe magnet metal shavings.jpg"
+      ],
+      [
+        "File:Induction experiment.png"
+      ],
+      [
+        "File:2013-10-03 Fierza Hydroelectric Power Station, Albania 0632.jpg"
+      ]
     ]
   },
   {
@@ -1494,10 +1766,21 @@ window.STORIES = [
     "chapter": "Matter, Forces, and Energy",
     "year": 1869,
     "when": "1869",
-    "kids": [],
+    "kids": [
+      "Everything is made of building blocks called elements.",
+      "Dmitri Mendeleev wrote each element on a card.",
+      "He moved the cards around and saw a pattern!",
+      "He left gaps for elements nobody had found yet.",
+      "Then one was found: gallium, a metal that melts in your hand!",
+      "Today his table hangs in classrooms all over the world."
+    ],
     "story": [
-      "By the late 1860s, chemists knew more than sixty elements, and Dmitri Mendeleev arranged them in a grid where elements with similar chemical behavior lined up in columns.",
-      "When the pattern didn't quite line up, Mendeleev left empty gaps and predicted the properties of elements nobody had found yet—such as 'eka-aluminum.' When Paul-Émile Lecoq de Boisbaudran discovered gallium in 1875 and reported its density, Mendeleev wrote back saying his own predicted density was closer to the truth—and re-measuring confirmed Mendeleev was right."
+      "Everything around you, from your shoes to the air, is made of a small number of basic substances called elements, such as iron, oxygen, gold and carbon. By the 1860s, chemists had found more than sixty of them. They had all sorts of different weights and behaviours, and nobody could see any order to them.",
+      "In St. Petersburg, Russia, a chemistry professor named Dmitri Mendeleev was writing a textbook and needed a sensible way to organise the elements. He wrote each element’s name, weight and properties on a separate card. Then, the story goes, he laid them out on a table and moved them around, the way he liked to play patience, a card game for one player.",
+      "When he lined the elements up in order of weight, he saw a pattern. Every so often, the properties repeated: elements that behaved alike turned up at regular intervals, like the notes of a scale repeating up a piano. In 1869 he arranged them in a table, with similar elements in the same column.",
+      "Here is what made Mendeleev brave. In some places the pattern didn’t fit, unless he left a gap. So he left gaps, and he announced that those gaps were elements nobody had discovered yet. He even predicted what they would be like: how heavy, how dense, what they would combine with.",
+      "In 1875, a French chemist discovered a new metal and named it gallium. It sat right in one of Mendeleev’s gaps. But the French chemist measured its density and got a different number from Mendeleev’s prediction. Mendeleev wrote to him and said, in effect, \"Measure it again.\" The chemist did, with a purer sample, and Mendeleev’s number was right. Two more of his missing elements were found in the following years, and they matched too.",
+      "Today the periodic table has 118 elements, and it hangs on the wall of nearly every chemistry classroom in the world. One of the elements is named mendelevium in his honour. And gallium turned out to be wonderful in another way: it melts at about 30 degrees Celsius, so a piece of it will melt in your hand."
     ],
     "connectsTo": [
       "discovery-of-radioactivity-becquerel-curies"
@@ -1514,6 +1797,26 @@ window.STORIES = [
     ],
     "imageArticles": [
       "Mendeleev's predicted elements"
+    ],
+    "kidPictures": [
+      [
+        "File:The Elements Sampled light.jpg"
+      ],
+      [
+        "File:Mendeleev law.jpg"
+      ],
+      [
+        "File:First Version of the Periodic Table.gif"
+      ],
+      [
+        "File:Mendeleev's periodic table (1869 year).jpg"
+      ],
+      [
+        "File:Gallium crystals 1.JPG"
+      ],
+      [
+        "File:Periodic table HMNS.jpg"
+      ]
     ]
   },
   {
@@ -1522,10 +1825,20 @@ window.STORIES = [
     "chapter": "Matter, Forces, and Energy",
     "year": 1895,
     "when": "1895",
-    "kids": [],
+    "kids": [
+      "Wilhelm Röntgen was doing an experiment in a dark room.",
+      "Across the room, a screen began to glow!",
+      "Invisible rays were passing right through paper and wood!",
+      "He took a picture of his wife’s hand. It showed her bones and her ring!",
+      "He called them X-rays, because X means “unknown.”",
+      "Today, doctors use X-rays to see broken bones."
+    ],
     "story": [
-      "In November 1895, physicist Wilhelm Conrad Röntgen was running electric current through a glass tube in a darkened laboratory in Würzburg when he spotted a faint glow on a nearby fluorescent screen.",
-      "The tube was covered in dark cardboard, yet something invisible passing right through it was lighting up the screen. Röntgen called the mystery rays X-rays and soon made a famous image of his wife Anna Bertha's hand, clearly showing her finger bones and wedding ring."
+      "On the evening of November 8, 1895, a German physicist named Wilhelm Röntgen was working alone in his darkened laboratory in Würzburg. He was experimenting with a glass tube that glowed when electricity passed through it. To block that glow, he had covered the tube completely in black cardboard.",
+      "When he switched the current on, he noticed something strange: a screen coated with a special chemical, lying on a bench across the room, began to glow. No light could be escaping from the covered tube. Something invisible was crossing the room.",
+      "Röntgen didn’t tell anyone. For weeks he ate and even slept in his laboratory, testing the mysterious rays. They passed through paper, wood, cloth and even a thick book. Metal stopped them. And when he held his hand in front of the screen, he saw something astonishing: the dark shadows of the bones inside his own fingers.",
+      "Just before Christmas, he asked his wife, Anna Bertha, to put her hand on a photographic plate while he switched on the rays. The picture showed her finger bones and her wedding ring as a dark band. She is said to have exclaimed, \"I have seen my death!\" It was the first X-ray photograph of a human body. He called the rays X-rays, because in mathematics \"x\" stands for something unknown.",
+      "When Röntgen announced his discovery, the news flew around the world. Within weeks, doctors were using X-rays to find broken bones and swallowed objects without cutting anyone open. Röntgen refused to patent his discovery so that everyone could use it, and he won the very first Nobel Prize in Physics. Early on, people didn’t realise X-rays could be harmful in large doses, and some were badly burned; today X-ray machines use tiny, carefully controlled amounts."
     ],
     "connectsTo": [
       "discovery-of-radioactivity-becquerel-curies",
@@ -1544,6 +1857,26 @@ window.STORIES = [
     "imageArticles": [
       "Radiography",
       "Projectional radiography"
+    ],
+    "kidPictures": [
+      [
+        "File:Crookes tube-in use-lateral view-2 prPNr°09.jpg"
+      ],
+      [
+        "File:Fluoroscopy procedure 1909.jpg"
+      ],
+      [
+        "File:Typical \"Roentgen\" equipments (1905) (14571414038).jpg"
+      ],
+      [
+        "File:First medical X-ray by Wilhelm Röntgen of his wife Anna Bertha Ludwig's hand - 18951222.jpg"
+      ],
+      [
+        "File:Jaccoud arthropathy hand x-ray front.jpg"
+      ],
+      [
+        "File:Anteroposterior ankle radiograph showing the comminuted Salter-Harris three distal tibia fracture, with a depressed articular ‘die-punch’fragment.jpg"
+      ]
     ]
   },
   {
@@ -1552,10 +1885,20 @@ window.STORIES = [
     "chapter": "Matter, Forces, and Energy",
     "year": 1896,
     "when": "1896",
-    "kids": [],
+    "kids": [
+      "Henri Becquerel had a glowing rock that contained uranium.",
+      "It was cloudy, so he put the rock and a wrapped photo plate in a dark drawer.",
+      "Later, the plate showed a picture anyway! The rock gave off invisible rays.",
+      "Marie and Pierre Curie wanted to know more.",
+      "They boiled and stirred tonnes of this rock in an old shed.",
+      "They found new elements. One, called radium, glowed in the dark!"
+    ],
     "story": [
-      "In 1896, Henri Becquerel was testing whether uranium salts that glowed after exposure to sunlight would leave an image on photographic plates wrapped in black paper—and when overcast weather kept him from using sunlight, he put the plates and uranium away in a drawer.",
-      "When he developed the plates anyway, they showed clear dark silhouettes from the uranium, proving the radiation came from the element itself. Marie and Pierre Curie took up the puzzle, named the phenomenon radioactivity, and isolated polonium and radium."
+      "In early 1896, all of Europe was talking about X-rays. In Paris, a scientist named Henri Becquerel wondered whether some glowing minerals might give off X-rays too. He had crystals containing uranium, which glowed after sitting in sunlight. His plan: wrap a photographic plate in thick black paper, put the crystals on top, leave them in the sunshine, and see if anything got through the paper.",
+      "It worked: the plates showed faint shapes of the crystals. But at the end of February the sky turned grey for days, so Becquerel put the plates and crystals away in a dark drawer to wait for the sun. On March 1, for reasons he never fully explained, he developed the plates anyway. He expected nothing. Instead, the shapes were sharp and dark. The sunlight had nothing to do with it. The uranium was giving off invisible rays all by itself, all the time.",
+      "A young Polish scientist living in Paris, Marie Curie, chose these mysterious rays for her doctor’s research. She found that a black ore called pitchblende gave off far more rays than its uranium alone could explain. Something else, something even more powerful, must be hidden inside.",
+      "Marie and her husband Pierre set out to find it. They worked in a leaky, freezing shed, grinding, dissolving and boiling tonnes of pitchblende, stirring vats with an iron rod nearly as tall as Marie. In 1898 they announced two new elements: polonium, named after Marie’s homeland, Poland, and radium. Radium gave off so much energy that it glowed in the dark; Marie wrote that the little tubes on their shelves looked like faint fairy lights. She invented a word for what these elements did: radioactivity.",
+      "Marie Curie became the first woman to win a Nobel Prize, and later the first person to win two. Radioactivity helped scientists discover what is inside atoms, and doctors began using it to treat cancer. But nobody yet understood how dangerous it was. The Curies handled radium with bare hands, and both became ill from it. Marie’s notebooks are still so radioactive today that they are kept in lead-lined boxes, and visitors must sign a form before reading them."
     ],
     "connectsTo": [
       "age-of-earth-clair-patterson-lead",
@@ -1579,6 +1922,26 @@ window.STORIES = [
     ],
     "imageArticles": [
       "Uraninite"
+    ],
+    "kidPictures": [
+      [
+        "File:Pichblende.jpg"
+      ],
+      [
+        "File:Drilled tenon (perhaps used to close the drawer of gameboard S 8451-01), wood - Museo Egizio (Turin) S 8451 03 p03.jpg"
+      ],
+      [
+        "File:Becquerel plate.jpg"
+      ],
+      [
+        "File:Marie Curie's chemistry lab, Musée Curie.jpg"
+      ],
+      [
+        "File:Pitchblende schlema-alberoda.JPG"
+      ],
+      [
+        "File:Radium Dial.jpg"
+      ]
     ]
   },
   {
@@ -1587,10 +1950,20 @@ window.STORIES = [
     "chapter": "Matter, Forces, and Energy",
     "year": 1909,
     "when": "1909",
-    "kids": [],
+    "kids": [
+      "Everything is made of tiny atoms. But what’s inside an atom?",
+      "Scientists fired tiny particles at a very thin sheet of gold.",
+      "Almost all of them went straight through.",
+      "But a few bounced right back!",
+      "So an atom has a tiny, heavy middle, called the nucleus.",
+      "If an atom were as big as a stadium, the middle would be the size of a pea!"
+    ],
     "story": [
-      "In the early 1900s, many physicists pictured an atom as a soft, spread-out ball of positive charge with tiny negatively charged electrons scattered inside like plums in a pudding.",
-      "In 1909, working with Ernest Rutherford, Hans Geiger and Ernest Marsden aimed tiny, fast alpha particles at ultra-thin gold foil. Almost all passed straight through, yet a tiny handful bounced sharply backward—prompting Rutherford to say it was almost as surprising as if you fired a large shell at a piece of tissue paper and it came back at you, revealing a tiny, dense atomic nucleus."
+      "By the early 1900s, scientists knew that everything is made of atoms, and that atoms contain tiny particles called electrons. But what did the inside of an atom look like? A popular idea was the \"plum pudding\": a soft, spread-out ball of positive stuff, with electrons dotted through it like raisins in a pudding.",
+      "At the University of Manchester, the physicist Ernest Rutherford set his assistant Hans Geiger and a young student, Ernest Marsden, to test it. They fired alpha particles, tiny fast bullets shot out by radioactive materials, at a sheet of gold beaten so thin it was only a few hundred atoms thick. In a dark room, they watched through a microscope for the tiny flashes of light each particle made when it hit a special screen, and counted them, one by one, for hours.",
+      "If atoms were soft puddings, the bullets should punch straight through, hardly bent at all. And almost all of them did. But Rutherford asked Marsden to look for particles bouncing backwards, just in case. To everyone’s amazement, a very few did. Roughly one in every eight thousand came flying back off the gold.",
+      "Rutherford said it was \"almost as incredible as if you fired a fifteen-inch shell at a piece of tissue paper and it came back and hit you.\" The only explanation was that each atom has a tiny, heavy, concentrated centre, which he named the nucleus, with the electrons far outside it. Almost all of an atom is empty space.",
+      "How empty? If an atom were blown up to the size of a big sports stadium, the nucleus would be about the size of a pea in the middle, and the electrons would be like specks of dust in the far seats. Everything around you, including you, is mostly empty space, held together by electric forces."
     ],
     "connectsTo": [
       "discovery-of-radioactivity-becquerel-curies",
@@ -1605,6 +1978,26 @@ window.STORIES = [
     "imageArticles": [
       "Rutherford model",
       "Atomic nucleus"
+    ],
+    "kidPictures": [
+      [
+        "File:Atom cartoon.png"
+      ],
+      [
+        "File:Pure Gold Foil (Talai Warq or Sonay Ka Warq).JPG"
+      ],
+      [
+        "File:Geiger-Marsden apparatus 2 CGI mock-up.jpg"
+      ],
+      [
+        "File:Geiger-Marsden experiment expectation and result.svg - (Indonesia).png"
+      ],
+      [
+        "File:Rutherford-atom-for-carbon lg.jpg"
+      ],
+      [
+        "File:National Stadium Warsaw aerial view 2.jpg"
+      ]
     ]
   },
   {
@@ -1613,10 +2006,21 @@ window.STORIES = [
     "chapter": "Matter, Forces, and Energy",
     "year": 1938,
     "when": "1938",
-    "kids": [],
+    "kids": [
+      "Lise Meitner was a scientist who studied tiny atoms.",
+      "She had to escape from Germany to Sweden, with just a small suitcase.",
+      "Her friend sent a puzzling letter: uranium had turned into barium!",
+      "On a snowy walk, Lise and her nephew worked out the answer.",
+      "The atom had split in two, like a wobbly water drop!",
+      "Splitting atoms makes huge amounts of energy, used in power stations today."
+    ],
     "story": [
-      "In December 1938 in Berlin, chemists Otto Hahn and Fritz Strassmann fired neutrons at uranium and were startled to find barium—a much lighter element—forming afterward.",
-      "Physicist Lise Meitner, who had been forced to leave Germany and was in Sweden, discussed the puzzle with her nephew Otto Frisch on a winter walk. Picturing a uranium nucleus like a wobbling liquid drop that could pinch in two, they realized the atom had split—a process Frisch called fission—unlocking both nuclear reactors and atomic bombs."
+      "For thirty years, the Austrian physicist Lise Meitner worked in Berlin with the chemist Otto Hahn, studying what happens inside atoms. In the 1930s, scientists had discovered a new tool, the neutron, a tiny particle with no electric charge that could slip into the heart of an atom. They fired neutrons at uranium, the heaviest natural element, expecting to make slightly heavier elements.",
+      "Meitner came from a Jewish family, and after Nazi Germany took over Austria in 1938 she was in danger. In July, with the help of friends, she slipped across the border with little more than a small suitcase and escaped to Sweden.",
+      "In December 1938, Hahn and his assistant Fritz Strassmann found something baffling. After hitting uranium with neutrons, their sample contained barium, an element only about half as heavy. That seemed impossible. Hahn wrote to Meitner for help.",
+      "Meitner’s nephew Otto Frisch, also a physicist, came to visit her for Christmas in a small Swedish village. They went for a walk in the snowy woods, Frisch on skis and Meitner on foot, talking about Hahn’s letter. They sat down on a tree trunk, and Meitner pulled out scraps of paper and began calculating.",
+      "They pictured the uranium nucleus as a wobbling drop of water. A neutron could set it wobbling so hard that it stretched into a dumbbell shape and pinched in two, like a drop splitting. When they added up the weights, the two pieces were a tiny bit lighter than the original. Using Einstein’s famous equation, that missing weight turned into an enormous amount of energy. Frisch borrowed a word from biology, where cells divide, and called it fission.",
+      "The discovery changed the world. Splitting atoms could release huge amounts of energy, which is used today in nuclear power stations, but also in the atomic bombs built during the Second World War. Meitner refused to work on the bomb. In 1944, Otto Hahn alone received the Nobel Prize for the discovery, which many scientists consider a great injustice. Element 109 is named meitnerium in her honour."
     ],
     "connectsTo": [
       "rutherford-gold-foil-nucleus-1909",
@@ -1634,6 +2038,26 @@ window.STORIES = [
     ],
     "imageArticles": [
       "Nuclear fission"
+    ],
+    "kidPictures": [
+      [
+        "File:Hospital laboratory 1930s.tif"
+      ],
+      [
+        "File:Belber Suitcase.jpg"
+      ],
+      [
+        "File:Letter in Fanny Longfellow's handwriting signed by Santa Claus to Ernest Longfellow, 24 December 1854 (ec3f701e-b2ce-4035-984d-092dd69f79ac).jpg"
+      ],
+      [
+        "File:Small footpath in the snowy forest in Tuntorp 2.jpg"
+      ],
+      [
+        "File:Water drop 001.jpg"
+      ],
+      [
+        "File:De Molen (windmill) and the nuclear power plant cooling tower in Doel, Belgium (DSCF3859).jpg"
+      ]
     ]
   },
   {

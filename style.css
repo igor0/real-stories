@@ -41,7 +41,10 @@ body {
 a { color: var(--accent); }
 h1 { font-weight: normal; line-height: 1.2; }
 
-/* ---------- Top bar: back on the left, next on the right ---------- */
+/* Contents and chapter pages are grids of tiles, so they get more room. */
+.page.wide { max-width: 64rem; }
+
+/* ---------- Top bar ---------- */
 .topbar {
   position: sticky;
   top: 0;
@@ -59,38 +62,47 @@ h1 { font-weight: normal; line-height: 1.2; }
 }
 .topbar a { text-decoration: none; }
 .topbar a:first-child { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-.next-story { font-weight: 600; white-space: nowrap; }
 
-/* ---------- Contents and chapter lists ---------- */
-.book-title { text-align: center; padding: 3.5rem 0 1.5rem; }
+/* ---------- Contents and chapter pages ---------- */
+.book-title { text-align: center; padding: 3rem 0 1.75rem; }
 .book-title h1 { font-size: 2.6rem; margin: 0 0 0.5rem; }
 .lede { color: var(--muted); margin: 0; }
 
-.toc { list-style: none; padding: 0; margin: 0; }
-.row-link {
+.chapter-title { margin: 1.25rem 0 1.5rem; }
+.chapter-title h1 { font-size: 2rem; margin: 0; }
+
+.tiles {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(14.5rem, 1fr));
+  gap: 1.1rem;
+}
+.tile {
   display: flex;
-  align-items: baseline;
-  gap: 0.75rem;
-  padding: 0.85rem 0;
-  border-bottom: 1px solid var(--rule);
+  flex-direction: column;
+  background: var(--card);
+  border: 1px solid var(--rule);
+  border-radius: 16px;
+  overflow: hidden;
   color: var(--ink);
   text-decoration: none;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
 }
-.row-link:hover .row-main { color: var(--accent); }
-.row-number { color: var(--muted); min-width: 1.5rem; }
-.row-main { flex: 1; }
-.row-side { color: var(--muted); font-size: 0.9rem; white-space: nowrap; }
-
-.chapter-title { margin: 1.5rem 0 1rem; }
-.kicker {
+.tile:hover { transform: translateY(-2px); box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12); }
+.tile-picture {
+  display: block;
+  aspect-ratio: 4 / 3;
+  background: var(--rule);
+}
+.tile-picture img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.tile-text { display: block; padding: 0.7rem 0.9rem 0.85rem; }
+.tile-title { display: block; font-size: 1.1rem; line-height: 1.3; }
+.tile-note {
+  display: block;
+  margin-top: 0.25rem;
   font-family: var(--sans);
-  text-transform: uppercase;
-  letter-spacing: 0.08em;
-  font-size: 0.8rem;
+  font-size: 0.85rem;
   color: var(--muted);
-  margin: 0;
 }
-.chapter-title h1 { font-size: 2rem; margin: 0.25rem 0 0; }
 
 /* ---------- Story ---------- */
 .story-title h1 { font-size: 1.9rem; margin: 0.5rem 0 0; }
@@ -153,24 +165,41 @@ h1 { font-weight: normal; line-height: 1.2; }
 
 .grown-up p { margin: 0 0 1.1rem; }
 
-.next-story-big {
-  display: block;
+/* The page after the last one: the next story in the chapter. */
+.kid-end { padding: 0.5rem 0 0; }
+.kid-end-label {
+  font-family: var(--sans);
+  font-size: 1.5rem;
+  text-align: center;
+  margin: 0 0 0.9rem;
+}
+.tile-big { max-width: 24rem; margin: 0 auto; }
+.tile-big .tile-title { font-family: var(--sans); font-size: 1.35rem; }
+
+/* Previous and next story, at the very bottom. */
+.story-pager {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.75rem;
   margin-top: 2.5rem;
-  padding: 1rem 1.25rem;
+  font-family: var(--sans);
+}
+.pager-link {
+  display: block;
+  padding: 0.8rem 1rem;
   border-radius: 14px;
   background: var(--card);
   border: 1px solid var(--rule);
   text-decoration: none;
-  font-family: var(--sans);
-  font-size: 1.1rem;
   font-weight: 600;
+  line-height: 1.3;
 }
-.next-story-big span {
+.pager-link.next { text-align: right; }
+.pager-link span {
   display: block;
+  margin-bottom: 0.2rem;
   font-weight: normal;
   font-size: 0.8rem;
-  text-transform: uppercase;
-  letter-spacing: 0.08em;
   color: var(--muted);
 }
 

@@ -26,10 +26,6 @@
   var chapterByName = {};
   chapterList.forEach(function (c) { chapterBySlug[c.slug] = c; chapterByName[c.name] = c; });
 
-  // Reading order across the whole book, for "next story".
-  var bookOrder = [];
-  chapterList.forEach(function (c) { bookOrder = bookOrder.concat(c.stories); });
-
   function esc(value) {
     return String(value == null ? '' : value)
       .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
@@ -39,10 +35,29 @@
   function storyLink(s) { return '#/story/' + encodeURIComponent(s.id); }
   function chapterLink(c) { return '#/chapter/' + c.slug; }
 
-  function show(html, title) {
+  function show(html, title, wide) {
+    app.className = 'page' + (wide ? ' wide' : '');
     app.innerHTML = html;
     document.title = title ? title + ' · Real Stories' : 'Real Stories';
     window.scrollTo(0, 0);
+  }
+
+  // ---------- Pictures for tiles ----------
+  function storyPicture(s) { return (s.images && s.images[0]) || storyPictures[s.id] || null; }
+  function coverPicture(s) { return (pagePictures[s.id] || [])[0] || storyPicture(s); }
+  function chapterCover(c) {
+    for (var i = 0; i < c.stories.length; i++) { var p = coverPicture(c.stories[i]); if (p) return p; }
+    return null;
+  }
+
+  function tile(href, pic, title, note, extraClass) {
+    return '<a class="tile' + (extraClass ? ' ' + extraClass : '') + '" href="' + href + '">' +
+      '<span class="tile-picture">' +
+        (pic ? '<img src="' + esc(pic.thumbUrl || pic.url) + '" alt="" loading="lazy" />' : '') +
+      '</span>' +
+      '<span class="tile-text"><span class="tile-title">' + esc(title) + '</span>' +
+      (note ? '<span class="tile-note">' + esc(note) + '</span>' : '') + '</span>' +
+    '</a>';
   }
 
   // ---------- Contents ----------
@@ -52,14 +67,13 @@
         '<h1>Real Stories</h1>' +
         '<p class="lede">' + stories.length + ' true stories from history and science.</p>' +
       '</header>' +
-      '<ol class="toc">' +
+      '<div class="tiles">' +
         chapterList.map(function (c) {
-          return '<li><a class="row-link" href="' + chapterLink(c) + '">' +
-            '<span class="row-number">' + c.number + '</span>' +
-            '<span class="row-main">' + esc(c.name) + '</span>' +
-            '<span class="row-side">' + c.stories.length + '</span></a></li>';
+          var n = c.stories.length;
+          return tile(chapterLink(c), chapterCover(c), c.name, n + (n === 1 ? ' story' : ' stories'));
         }).join('') +
-      '</ol>'
+      '</div>',
+      '', true
     );
   }
 
@@ -68,17 +82,12 @@
     show(
       '<nav class="topbar"><a href="#/">← Contents</a></nav>' +
       '<header class="chapter-title">' +
-        '<p class="kicker">Chapter ' + c.number + '</p>' +
         '<h1>' + esc(c.name) + '</h1>' +
       '</header>' +
-      '<ol class="toc">' +
-        c.stories.map(function (s) {
-          return '<li><a class="row-link" href="' + storyLink(s) + '">' +
-            '<span class="row-main">' + esc(s.title) + '</span>' +
-            '<span class="row-side">' + esc(s.when) + '</span></a></li>';
-        }).join('') +
-      '</ol>',
-      c.name
+      '<div class="tiles">' +
+        c.stories.map(function (s) { return tile(storyLink(s), coverPicture(s), s.title, s.when); }).join('') +
+      '</div>',
+      c.name, true
     );
   }
 
@@ -91,10 +100,11 @@
 
   function renderStory(s) {
     var c = chapterByName[s.chapter];
-    var pos = bookOrder.indexOf(s);
-    var next = bookOrder[pos + 1] || null;
+    var pos = c.stories.indexOf(s);
+    var prev = c.stories[pos - 1] || null;
+    var next = c.stories[pos + 1] || null;
     var kids = s.kids || [];
-    var storyPic = (s.images && s.images[0]) || storyPictures[s.id] || null;
+    var storyPic = storyPicture(s);
 
     // A picture for each children's page; without those, the story picture goes on page 1.
     var pagePics = kids.map(function (_, i) {
@@ -104,6 +114,13 @@
 
     var credits = [];
     function addCredit(pic, label) { if (pic) credits.push('<li>' + label + ': ' + creditHtml(pic) + '</li>'); }
+
+    // The last page of the children's book points to the next story in the chapter.
+    var endPage = next
+      ? '<div class="kid-page kid-end" hidden><p class="kid-end-label">Next story</p>' +
+          tile(storyLink(next), coverPicture(next), next.title, next.when, 'tile-big') + '</div>'
+      : '<div class="kid-page kid-end" hidden><p class="kid-end-label">The end of ' + esc(c.name) + '</p>' +
+          tile(chapterLink(c), chapterCover(c), 'Back to ' + c.name, c.stories.length + ' stories', 'tile-big') + '</div>';
 
     var bookHtml = '';
     if (kids.length) {
@@ -125,6 +142,7 @@
                 '<p class="kid-line">' + esc(line) + '</p>' +
               '</div>';
             }).join('') +
+            endPage +
           '</div>' +
         '</section>';
     } else if (storyPic) {
@@ -132,14 +150,19 @@
       bookHtml = '<div class="kid-picture solo"><img src="' + esc(storyPic.thumbUrl || storyPic.url) + '" alt="' + esc(storyPic.description || '') + '" /></div>';
     }
 
-    var nextLink = next
-      ? '<a class="next-story" href="' + storyLink(next) + '">Next story →</a>'
-      : '<a class="next-story" href="#/">Contents</a>';
+    var pager =
+      '<nav class="story-pager" aria-label="More stories">' +
+        (prev
+          ? '<a class="pager-link prev" href="' + storyLink(prev) + '"><span>← Previous story</span>' + esc(prev.title) + '</a>'
+          : '<a class="pager-link prev" href="' + chapterLink(c) + '"><span>← Chapter</span>' + esc(c.name) + '</a>') +
+        (next
+          ? '<a class="pager-link next" href="' + storyLink(next) + '"><span>Next story →</span>' + esc(next.title) + '</a>'
+          : '<a class="pager-link next" href="#/"><span>All topics →</span>Real Stories</a>') +
+      '</nav>';
 
     show(
       '<nav class="topbar">' +
         '<a href="' + chapterLink(c) + '">← ' + esc(c.name) + '</a>' +
-        nextLink +
       '</nav>' +
       '<header class="story-title">' +
         '<h1>' + esc(s.title) + '</h1>' +
@@ -149,9 +172,7 @@
       '<article class="grown-up">' +
         (s.story || []).map(function (p) { return '<p>' + esc(p) + '</p>'; }).join('') +
       '</article>' +
-      (next
-        ? '<a class="next-story-big" href="' + storyLink(next) + '"><span>Next story</span>' + esc(next.title) + ' →</a>'
-        : '<a class="next-story-big" href="#/"><span>The end</span>Back to the contents</a>') +
+      pager +
       (credits.length
         ? '<details class="credits"><summary>Picture credits</summary><ul>' + credits.join('') + '</ul></details>'
         : ''),
@@ -169,12 +190,14 @@
     var counter = document.getElementById('kidCount');
     var current = 0;
 
+    var last = pages.length - 1; // the "next story" page after the story's own pages
+
     function go(i) {
-      current = Math.max(0, Math.min(count - 1, i));
+      current = Math.max(0, Math.min(last, i));
       for (var n = 0; n < pages.length; n++) pages[n].hidden = n !== current;
-      counter.textContent = (current + 1) + ' / ' + count;
+      counter.textContent = current < count ? (current + 1) + ' / ' + count : 'The end';
       prev.disabled = current === 0;
-      next.disabled = current === count - 1;
+      next.disabled = current === last;
     }
 
     prev.addEventListener('click', function () { go(current - 1); });
@@ -182,6 +205,7 @@
 
     // Tap the right two-thirds of the page to turn forward, the left third to go back.
     pagesEl.addEventListener('click', function (e) {
+      if (e.target.closest('a')) return; // the next-story tile is a link
       var rect = pagesEl.getBoundingClientRect();
       go(e.clientX - rect.left > rect.width / 3 ? current + 1 : current - 1);
     });
