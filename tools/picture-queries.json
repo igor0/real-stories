@@ -1,5 +1,752 @@
 {
-  "monarch-butterfly-migration-urquhart__r2": [
-    {"line": "Scientists put tiny tags on butterfly wings.", "queries": ["Monarch Watch tag", "monarch butterfly with tag", "tagging monarch butterfly", "butterfly tag wing sticker"]}
+  "gutenberg-movable-type-and-jikji": [
+    {
+      "line": "Long ago, every book was copied by hand, one letter at a time.",
+      "queries": [
+        "medieval scribe illumination",
+        "monk copying manuscript",
+        "scribe at work miniature"
+      ]
+    },
+    {
+      "line": "In China and Korea, people made little letters they could use again and again.",
+      "queries": [
+        "Jikji",
+        "Korean movable type",
+        "Chinese movable type"
+      ]
+    },
+    {
+      "line": "In Germany, Johannes Gutenberg made thousands of metal letters.",
+      "queries": [
+        "movable type metal letters",
+        "metal type sorts",
+        "printing type case"
+      ]
+    },
+    {
+      "line": "He lined them up, inked them, and pressed them onto paper.",
+      "queries": [
+        "Gutenberg press replica",
+        "printing press Gutenberg museum",
+        "hand printing press"
+      ]
+    },
+    {
+      "line": "Now the same page could be printed again and again!",
+      "queries": [
+        "Gutenberg Bible",
+        "Gutenberg Bible page",
+        "Gutenberg Bible Library of Congress"
+      ]
+    },
+    {
+      "line": "Books became cheaper, and many more people learned to read.",
+      "queries": [
+        "old library books",
+        "library bookshelves historic",
+        "Strahov library"
+      ]
+    }
+  ],
+  "john-harrison-longitude-clocks": [
+    {
+      "line": "Long ago, sailors at sea often didn’t know exactly where they were.",
+      "queries": [
+        "ship storm painting",
+        "sailing ship at sea painting",
+        "ship in rough sea"
+      ]
+    },
+    {
+      "line": "Ships got lost, or crashed onto rocks.",
+      "queries": [
+        "Scilly naval disaster 1707",
+        "shipwreck painting",
+        "ship wreck rocks painting"
+      ]
+    },
+    {
+      "line": "A very good clock could help them find their way.",
+      "queries": [
+        "marine chronometer",
+        "chronometer ship",
+        "Harrison H1"
+      ]
+    },
+    {
+      "line": "A carpenter named John Harrison spent forty years building clocks for ships.",
+      "queries": [
+        "John Harrison portrait",
+        "Harrison H1 H2 H3 Greenwich",
+        "Harrison H3"
+      ]
+    },
+    {
+      "line": "His best one looked like a giant pocket watch.",
+      "queries": [
+        "Harrison H4",
+        "H4 Harrison watch",
+        "Harrison H4 Greenwich"
+      ]
+    },
+    {
+      "line": "On a long voyage, it was off by just a few seconds!",
+      "queries": [
+        "Royal Observatory Greenwich",
+        "Greenwich meridian line",
+        "sailing ship Jamaica"
+      ]
+    }
+  ],
+  "steam-engine-watt-and-rainhill-trials": [
+    {
+      "line": "Long ago, mines kept filling up with water.",
+      "queries": [
+        "Newcomen engine",
+        "Cornish engine house",
+        "mine pumping engine"
+      ]
+    },
+    {
+      "line": "Steam engines were built to pump the water out.",
+      "queries": [
+        "Watt steam engine",
+        "James Watt engine Science Museum",
+        "beam engine"
+      ]
+    },
+    {
+      "line": "Then people put steam engines on wheels. Trains!",
+      "queries": [
+        "early steam locomotive",
+        "Locomotion No 1",
+        "Puffing Billy locomotive"
+      ]
+    },
+    {
+      "line": "In 1829, steam trains had a race to win a prize.",
+      "queries": [
+        "Rainhill Trials",
+        "Rainhill trials 1829",
+        "Novelty locomotive"
+      ]
+    },
+    {
+      "line": "A train called Rocket won!",
+      "queries": [
+        "Stephenson Rocket",
+        "Rocket locomotive replica",
+        "Stephenson Rocket Science Museum"
+      ]
+    },
+    {
+      "line": "Soon, trains carried people everywhere.",
+      "queries": [
+        "Liverpool and Manchester Railway",
+        "Liverpool and Manchester Railway 1831 train",
+        "early passenger train"
+      ]
+    }
+  ],
+  "montgolfier-balloon-flights-1783": [
+    {
+      "line": "Two brothers saw that hot air rises.",
+      "queries": [
+        "Montgolfier brothers",
+        "hot air rising smoke",
+        "Montgolfier balloon model"
+      ]
+    },
+    {
+      "line": "They built a giant balloon out of cloth and paper.",
+      "queries": [
+        "Montgolfier balloon 1783",
+        "Montgolfier balloon engraving",
+        "Annonay balloon 1783"
+      ]
+    },
+    {
+      "line": "First, a sheep, a duck, and a rooster went up!",
+      "queries": [
+        "Montgolfier balloon Versailles 1783",
+        "Versailles balloon sheep duck rooster",
+        "Montgolfier Versailles"
+      ]
+    },
+    {
+      "line": "They all came down safely.",
+      "queries": [
+        "sheep duck rooster",
+        "farm animals sheep rooster",
+        "sheep"
+      ]
+    },
+    {
+      "line": "Then two men flew over Paris. They were the first people to fly!",
+      "queries": [
+        "first manned balloon flight 1783",
+        "Pilatre de Rozier Arlandes balloon",
+        "Montgolfier balloon Paris 1783"
+      ]
+    },
+    {
+      "line": "Today, people still float in hot-air balloons.",
+      "queries": [
+        "hot air balloons",
+        "hot air balloon festival",
+        "hot air balloon sky"
+      ]
+    }
+  ],
+  "elisha-otis-safety-elevator-1854": [
+    {
+      "line": "Long ago, buildings weren’t very tall. Nobody wanted to climb so many stairs!",
+      "queries": [
+        "19th century New York street",
+        "Broadway 1850s",
+        "old staircase"
+      ]
+    },
+    {
+      "line": "Elevators hung on ropes. What if the rope broke?",
+      "queries": [
+        "old freight elevator",
+        "hoist rope pulley",
+        "elevator shaft cable"
+      ]
+    },
+    {
+      "line": "Elisha Otis invented a brake that would catch it.",
+      "queries": [
+        "Otis safety elevator patent",
+        "Otis elevator brake drawing",
+        "Otis elevator patent 1861"
+      ]
+    },
+    {
+      "line": "In front of a crowd, he had the rope cut.",
+      "queries": [
+        "Otis Crystal Palace 1854",
+        "Elisha Otis demonstration",
+        "New York Crystal Palace 1853"
+      ]
+    },
+    {
+      "line": "The elevator stopped. \"All safe!\" he said.",
+      "queries": [
+        "Otis elevator demonstration engraving",
+        "Otis safety elevator",
+        "elevator"
+      ]
+    },
+    {
+      "line": "Safe elevators made skyscrapers possible!",
+      "queries": [
+        "skyscrapers New York",
+        "Manhattan skyline",
+        "skyscraper"
+      ]
+    }
+  ],
+  "transatlantic-telegraph-cable-1858-1866": [
+    {
+      "line": "Long ago, news crossed the ocean by ship, and it took many days.",
+      "queries": [
+        "sailing ship Atlantic",
+        "steamship 1850s painting",
+        "packet ship painting"
+      ]
+    },
+    {
+      "line": "People wanted to lay a cable under the ocean, all the way across.",
+      "queries": [
+        "transatlantic telegraph cable",
+        "Atlantic cable 1858",
+        "telegraph cable section"
+      ]
+    },
+    {
+      "line": "The cable broke again and again.",
+      "queries": [
+        "Atlantic telegraph cable 1857 Agamemnon",
+        "Agamemnon laying cable",
+        "cable laying ship storm"
+      ]
+    },
+    {
+      "line": "The biggest ship in the world carried a new cable.",
+      "queries": [
+        "SS Great Eastern",
+        "Great Eastern ship",
+        "Great Eastern cable"
+      ]
+    },
+    {
+      "line": "In 1866, it worked! Messages crossed the ocean in minutes.",
+      "queries": [
+        "Great Eastern 1866 cable",
+        "Heart's Content cable station",
+        "telegraph key"
+      ]
+    },
+    {
+      "line": "Today, cables under the sea carry the internet.",
+      "queries": [
+        "submarine cable",
+        "fiber optic cable",
+        "undersea cable map"
+      ]
+    }
+  ],
+  "brooklyn-bridge-emily-warren-roebling": [
+    {
+      "line": "Long ago, people crossed the river to New York by boat.",
+      "queries": [
+        "East River ferry 1870s",
+        "Fulton Ferry",
+        "East River New York 19th century"
+      ]
+    },
+    {
+      "line": "An engineer planned a giant bridge, hanging from huge cables.",
+      "queries": [
+        "Brooklyn Bridge drawing 1870s",
+        "Brooklyn Bridge design",
+        "Brooklyn Bridge plan Roebling"
+      ]
+    },
+    {
+      "line": "Workers dug deep under the river to build the towers.",
+      "queries": [
+        "Brooklyn Bridge caisson",
+        "Brooklyn Bridge tower construction",
+        "Brooklyn Bridge under construction"
+      ]
+    },
+    {
+      "line": "When the engineer got sick, his wife Emily took over the job.",
+      "queries": [
+        "Emily Warren Roebling",
+        "Emily Roebling portrait",
+        "Brooklyn Bridge cables construction 1881"
+      ]
+    },
+    {
+      "line": "When it opened, Emily was the first to ride across!",
+      "queries": [
+        "Brooklyn Bridge opening 1883",
+        "Brooklyn Bridge 1883",
+        "Brooklyn Bridge Currier Ives"
+      ]
+    },
+    {
+      "line": "To show it was strong, twenty-one elephants walked across!",
+      "queries": [
+        "Brooklyn Bridge",
+        "Brooklyn Bridge walkway",
+        "Brooklyn Bridge sunset"
+      ]
+    }
+  ],
+  "the-telephone-sound-to-wire-1876": [
+    {
+      "line": "Long ago, the telegraph could only send clicks along a wire.",
+      "queries": [
+        "telegraph key",
+        "Morse telegraph",
+        "telegraph sounder"
+      ]
+    },
+    {
+      "line": "Alexander Graham Bell wanted to send voices instead.",
+      "queries": [
+        "Bell telephone 1876",
+        "Bell first telephone",
+        "Bell telephone patent drawing"
+      ]
+    },
+    {
+      "line": "Your voice makes the air shake, very fast.",
+      "queries": [
+        "sound waves",
+        "sound wave diagram",
+        "speaker vibration"
+      ]
+    },
+    {
+      "line": "He turned the shakes into electricity, and sent it down a wire.",
+      "queries": [
+        "Bell telephone 1876 replica",
+        "Bell liquid transmitter",
+        "Bell Centennial telephone"
+      ]
+    },
+    {
+      "line": "\"Mr. Watson, come here!\" It worked!",
+      "queries": [
+        "Bell telephone notebook March 1876",
+        "Bell notebook 1876",
+        "Bell lab notebook telephone"
+      ]
+    },
+    {
+      "line": "Soon, telephones connected people everywhere.",
+      "queries": [
+        "telephone switchboard operators",
+        "old telephone",
+        "candlestick telephone"
+      ]
+    }
+  ],
+  "muybridge-horse-in-motion-1878": [
+    {
+      "line": "A galloping horse moves its legs very, very fast.",
+      "queries": [
+        "galloping horse",
+        "racehorse galloping",
+        "horse running"
+      ]
+    },
+    {
+      "line": "People wondered: does a running horse ever fly, with all four feet in the air?",
+      "queries": [
+        "Epsom Derby Gericault",
+        "galloping horse painting",
+        "horse race painting"
+      ]
+    },
+    {
+      "line": "A photographer lined up twelve cameras beside a track.",
+      "queries": [
+        "Muybridge cameras",
+        "Muybridge camera setup Palo Alto",
+        "Muybridge track Palo Alto"
+      ]
+    },
+    {
+      "line": "The horse ran past and snapped each camera, one after another.",
+      "queries": [
+        "The Horse in Motion",
+        "Muybridge horse in motion",
+        "Sallie Gardner at a Gallop"
+      ]
+    },
+    {
+      "line": "Yes! For a moment, all four feet were off the ground.",
+      "queries": [
+        "Muybridge horse gallop frame",
+        "The Horse in Motion Muybridge",
+        "Muybridge race horse"
+      ]
+    },
+    {
+      "line": "His pictures helped lead to movies!",
+      "queries": [
+        "Muybridge zoopraxiscope",
+        "horse in motion animation",
+        "film reel"
+      ]
+    }
+  ],
+  "light-bulb-and-war-of-the-currents": [
+    {
+      "line": "Long ago, people lit candles and oil lamps at night.",
+      "queries": [
+        "oil lamp",
+        "candle lantern",
+        "gas lamp street"
+      ]
+    },
+    {
+      "line": "Inventors tried to make a light that glowed with electricity.",
+      "queries": [
+        "Edison light bulb 1879",
+        "early light bulb",
+        "carbon filament lamp"
+      ]
+    },
+    {
+      "line": "They tried thousands of threads, until one glowed for hours.",
+      "queries": [
+        "carbon filament bulb",
+        "light bulb filament",
+        "incandescent lamp filament glowing"
+      ]
+    },
+    {
+      "line": "Then they ran electric wires to people’s homes.",
+      "queries": [
+        "Pearl Street Station",
+        "Edison dynamo",
+        "electric wires 1880s"
+      ]
+    },
+    {
+      "line": "Electricity that travels far, called AC, lit up a whole fair!",
+      "queries": [
+        "World's Columbian Exposition electricity building night",
+        "Chicago 1893 fair night illumination",
+        "Court of Honor night 1893"
+      ]
+    },
+    {
+      "line": "Today, electric lights glow all over the world!",
+      "queries": [
+        "Earth at night",
+        "city lights at night from space",
+        "night city lights"
+      ]
+    }
+  ],
+  "bertha-benz-road-trip-1888": [
+    {
+      "line": "Karl Benz built one of the first cars, but few people wanted one.",
+      "queries": [
+        "Benz Patent-Motorwagen",
+        "Benz Patent Motorwagen 1886",
+        "Benz Motorwagen replica"
+      ]
+    },
+    {
+      "line": "One morning, his wife Bertha took the car on a long trip.",
+      "queries": [
+        "Benz Patent-Motorwagen Nr. 3",
+        "Benz Motorwagen 1888",
+        "Bertha Benz Memorial Route"
+      ]
+    },
+    {
+      "line": "When the fuel ran out, she bought more at a pharmacy.",
+      "queries": [
+        "Stadt-Apotheke Wiesloch",
+        "Wiesloch pharmacy Bertha Benz",
+        "old pharmacy"
+      ]
+    },
+    {
+      "line": "She fixed the car with a hatpin and a garter!",
+      "queries": [
+        "hatpin",
+        "Victorian hat pins",
+        "antique hat pin"
+      ]
+    },
+    {
+      "line": "On steep hills, her sons got out and pushed.",
+      "queries": [
+        "country road hill Germany",
+        "Black Forest road",
+        "Bertha Benz route"
+      ]
+    },
+    {
+      "line": "She showed everyone that cars could really travel!",
+      "queries": [
+        "Bertha Benz Memorial Route sign",
+        "vintage car",
+        "Mercedes-Benz Museum Patent Motorwagen"
+      ]
+    }
+  ],
+  "eiffel-tower-1889-survival": [
+    {
+      "line": "For a great fair in Paris, engineers built a giant iron tower.",
+      "queries": [
+        "Eiffel Tower 1889 World Fair",
+        "Exposition Universelle 1889",
+        "Exposition Universelle 1889 Eiffel"
+      ]
+    },
+    {
+      "line": "Some people thought it was ugly!",
+      "queries": [
+        "Eiffel Tower construction 1888",
+        "Eiffel Tower construction",
+        "Eiffel Tower under construction"
+      ]
+    },
+    {
+      "line": "It was built from thousands of iron pieces and millions of rivets.",
+      "queries": [
+        "Eiffel Tower iron lattice detail",
+        "Eiffel Tower rivets",
+        "Eiffel Tower structure close-up"
+      ]
+    },
+    {
+      "line": "It was the tallest building in the world!",
+      "queries": [
+        "Eiffel Tower 1889",
+        "Eiffel Tower old photo",
+        "Eiffel Tower view from below"
+      ]
+    },
+    {
+      "line": "It was supposed to come down after twenty years.",
+      "queries": [
+        "Eiffel Tower radio antenna",
+        "Eiffel Tower top",
+        "Eiffel Tower antenna"
+      ]
+    },
+    {
+      "line": "But it was useful for sending radio messages, so it stayed.",
+      "queries": [
+        "Eiffel Tower",
+        "Eiffel Tower Paris",
+        "Eiffel Tower sunset"
+      ]
+    }
+  ],
+  "marconi-radio-and-titanic": [
+    {
+      "line": "Long ago, messages needed wires to travel.",
+      "queries": [
+        "telegraph wires poles 1900",
+        "telegraph poles",
+        "telegraph line"
+      ]
+    },
+    {
+      "line": "Guglielmo Marconi sent messages through the air, with no wires!",
+      "queries": [
+        "Marconi wireless apparatus",
+        "Marconi transmitter",
+        "Marconi coherer receiver"
+      ]
+    },
+    {
+      "line": "He flew a kite with a long wire, to catch signals from far away.",
+      "queries": [
+        "Marconi kite Signal Hill 1901",
+        "Signal Hill St. John's",
+        "Marconi kite 1901"
+      ]
+    },
+    {
+      "line": "He heard three clicks, sent from across the ocean!",
+      "queries": [
+        "Poldhu wireless station",
+        "Poldhu Marconi",
+        "Cabot Tower Signal Hill"
+      ]
+    },
+    {
+      "line": "Later, a radio on the Titanic called for help.",
+      "queries": [
+        "Titanic radio room",
+        "Titanic wireless",
+        "Carpathia ship"
+      ]
+    },
+    {
+      "line": "A ship heard the call, and came to rescue people.",
+      "queries": [
+        "RMS Carpathia",
+        "Carpathia rescue Titanic lifeboat",
+        "Carpathia"
+      ]
+    }
+  ],
+  "wright-brothers-first-powered-flights-1903": [
+    {
+      "line": "Two brothers, Wilbur and Orville Wright, fixed bicycles.",
+      "queries": [
+        "Wright Cycle Company",
+        "Wright brothers bicycle shop",
+        "Wright bicycle"
+      ]
+    },
+    {
+      "line": "They watched birds to learn how to balance in the air.",
+      "queries": [
+        "bird wings gliding",
+        "seagull flying",
+        "Lilienthal glider"
+      ]
+    },
+    {
+      "line": "They tested gliders on windy sand dunes.",
+      "queries": [
+        "Wright glider 1902",
+        "Wright brothers glider Kitty Hawk",
+        "1902 Wright glider flight"
+      ]
+    },
+    {
+      "line": "They built a little wind tunnel to test wing shapes.",
+      "queries": [
+        "Wright brothers wind tunnel",
+        "Wright wind tunnel replica",
+        "wind tunnel 1901"
+      ]
+    },
+    {
+      "line": "In 1903, their airplane flew, with an engine, for twelve seconds!",
+      "queries": [
+        "first flight 1903 Wright",
+        "Wright Flyer first flight",
+        "Wright Flyer 1903"
+      ]
+    },
+    {
+      "line": "Soon, airplanes flew all over the world.",
+      "queries": [
+        "Wright Flyer Smithsonian",
+        "airliner sky",
+        "airplane in flight"
+      ]
+    }
+  ],
+  "panama-canal-construction": [
+    {
+      "line": "Ships used to sail all the way around South America.",
+      "queries": [
+        "Cape Horn ship",
+        "sailing ship Cape Horn painting",
+        "Cape Horn"
+      ]
+    },
+    {
+      "line": "People wanted to dig a waterway across Panama, between two oceans.",
+      "queries": [
+        "Panama Canal map",
+        "Isthmus of Panama map",
+        "Panama canal route map"
+      ]
+    },
+    {
+      "line": "But diseases from mosquitoes made workers sick.",
+      "queries": [
+        "mosquito",
+        "Aedes aegypti",
+        "mosquito macro"
+      ]
+    },
+    {
+      "line": "A doctor got rid of the mosquitoes, and the digging went on.",
+      "queries": [
+        "Culebra Cut construction",
+        "Panama Canal construction steam shovel",
+        "Panama Canal construction 1913"
+      ]
+    },
+    {
+      "line": "Giant water steps, called locks, lift ships up and down.",
+      "queries": [
+        "Panama Canal locks construction",
+        "Gatun Locks",
+        "Miraflores Locks ship"
+      ]
+    },
+    {
+      "line": "In 1914, the first ship sailed from one ocean to the other!",
+      "queries": [
+        "SS Ancon Panama Canal 1914",
+        "Panama Canal ship",
+        "Panama Canal ship locks"
+      ]
+    }
   ]
 }
