@@ -1,0 +1,61 @@
+[
+  {
+    "line": "Someone hit one stone against another, and knocked off a sharp piece!",
+    "candidates": [
+      {
+        "file": "Hammerstone (FindID 811171).jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Hammerstone_%28FindID_811171%29.jpg/960px-Hammerstone_%28FindID_811171%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1600,
+        "height": 1200,
+        "description": "A natural, unmodified beach cobble of uncertain date which has been used as a hammerstone. Sub-oval in plan, with a pronounced bulge on the lower left margin wh",
+        "license": "CC BY 2.0",
+        "query": "hammerstone flake"
+      },
+      {
+        "file": "Oldowan Chopper Stone Tool Sketch.jpeg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Oldowan_Chopper_Stone_Tool_Sketch.jpeg/960px-Oldowan_Chopper_Stone_Tool_Sketch.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1209,
+        "height": 804,
+        "description": "A rough sketch of stone tools found in Olduvai Gorge. Referred to as the Oldowan Tool Industry, they represent the earliest man- made tools that have yet been f",
+        "license": "Public domain",
+        "query": "Oldowan flake stone tool"
+      },
+      {
+        "file": "Prehistoric knapped flint flake (FindID 462005).jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Prehistoric_knapped_flint_flake_%28FindID_462005%29.jpg/960px-Prehistoric_knapped_flint_flake_%28FindID_462005%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 3875,
+        "height": 3228,
+        "description": "A worked flint flake of prehistoric date. The flake has a clear bulb of percussion and striking plaform at the proximal end as well as a bulbar scar on the vent",
+        "license": "CC BY-SA 2.0",
+        "query": "knapped flint flake"
+      },
+      {
+        "file": "Hammerstone (illustrated by George Scott) (FindID 811171).jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Hammerstone_%28illustrated_by_George_Scott%29_%28FindID_811171%29.jpg/960px-Hammerstone_%28illustrated_by_George_Scott%29_%28FindID_811171%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 2555,
+        "height": 2555,
+        "description": "A natural, unmodified beach cobble of uncertain date which has been used as a hammerstone. Sub-oval in plan, with a pronounced bulge on the lower left margin wh",
+        "license": "CC BY 2.0",
+        "query": "hammerstone flake"
+      },
+      {
+        "file": "Oldowan toolkit.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Oldowan_toolkit.jpg/960px-Oldowan_toolkit.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 2616,
+        "height": 1744,
+        "description": "The Oldowan toolkit, the oldest known stone tools dating back at least 2.6 million years, primarily consists of simple hammerstones, stone cores, and sharp flak",
+        "license": "CC BY-SA 4.0",
+        "query": "Oldowan flake stone tool"
+      },
+      {
+        "file": "Mesolithic to Neolithic knapped flint flake (FindID 407433).jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Mesolithic_to_Neolithic_knapped_flint_flake_%28FindID_407433%29.jpg/960px-Mesolithic_to_Neolithic_knapped_flint_flake_%28FindID_407433%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 2778,
+        "height": 1518,
+        "description": "Mesolithic to Neolithic knapped flint flake. The object is leaf-shaped and has pronounced point at the distal end, possibly forming a piercer. There are a platf",
+        "license": "CC BY-SA 2.0",
+        "query": "knapped flint flake"
+      }
+    ]
+  }
+]
