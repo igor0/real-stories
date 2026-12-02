@@ -1,333 +1,345 @@
 {
-  "eratosthenes-measuring-earth__r6": [
+  "william-harvey-heart-1628__r6": [
     {
-      "line": "The shadow showed the cities were one-fiftieth of the way around the Earth.",
+      "line": "Many doctors didn’t believe him. Some people even thought he was crazy!",
       "queries": [
-        "Eratosthenes measurement diagram",
-        "Eratosthenes experiment",
-        "sundial shadow"
+        "William Harvey demonstrating King Charles deer",
+        "Harvey demonstrating circulation painting",
+        "17th century physicians painting"
       ]
     },
     {
-      "line": "He knew how far apart the cities were. He multiplied by fifty, and got the whole Earth!",
+      "line": "Later, a microscope showed tiny tubes, thinner than a hair, joining it all up.",
       "queries": [
-        "camel caravan Egypt",
-        "Nile valley desert road",
-        "Egypt desert road"
+        "capillaries microscope",
+        "capillary blood vessel",
+        "Malpighi lung capillaries"
       ]
     }
   ],
-  "compass-and-earth-magnet__r6": [
+  "james-lind-scurvy-1747__r6": [
     {
-      "line": "Deep inside the Earth, hot liquid iron swirls around. That makes the Earth’s magnet!",
+      "line": "One pair got cider, one got vinegar, one got seawater, and one got oranges and lemons!",
       "queries": [
-        "Earth magnetic field diagram",
-        "geodynamo illustration",
-        "Earth core cutaway"
+        "cider barrel",
+        "apple cider bottle",
+        "vinegar bottle"
       ]
     },
     {
-      "line": "Some birds and sea turtles can feel the Earth’s magnet, and use it to find their way!",
+      "line": "It took fifty years, but then every navy sailor got lemon juice every day!",
       "queries": [
-        "loggerhead sea turtle swimming",
-        "sea turtle swimming",
-        "Arctic tern flying"
+        "18th century warship painting",
+        "HMS Victory",
+        "Royal Navy ship of the line painting"
       ]
     }
   ],
-  "ice-ages-louis-agassiz__r6": [
+  "smallpox-jenner-to-1977__r6": [
     {
-      "line": "He pushed stakes into the ice. Later, they had moved! The glacier was slowly flowing.",
+      "line": "Some people were scared it would turn them into cows! But the vaccine spread everywhere.",
       "queries": [
-        "Aletsch glacier",
-        "Unteraar glacier",
-        "glacier crevasses"
+        "Gillray cow-pock cartoon",
+        "The Cow-Pock or the Wonderful Effects of the New Inoculation",
+        "Gillray vaccination"
       ]
     },
     {
-      "line": "When the ice melted, it left lakes, hills, and those lonely boulders.",
+      "line": "Health workers went village to village, giving the vaccine to everyone near a sick person.",
       "queries": [
-        "Great Lakes from space",
-        "Great Lakes satellite",
-        "glacial lake Finland"
+        "bifurcated needle smallpox",
+        "smallpox eradication campaign",
+        "smallpox vaccination campaign 1960s"
       ]
     }
   ],
-  "first-weather-forecast-fitzroy__r6": [
+  "laennec-stethoscope-1816__r6": [
     {
-      "line": "In 1859, one terrible storm sank more than a hundred ships.",
+      "line": "He learned the sounds of sick hearts and lungs: crackles, wheezes, and rattles.",
       "queries": [
-        "Royal Charter wreck 1859",
-        "Royal Charter storm",
-        "shipwreck storm coast engraving"
+        "De l’auscultation médiate Laennec",
+        "Laennec treatise auscultation",
+        "Laennec stethoscope drawing"
+      ]
+    }
+  ],
+  "ether-day-1846__r6": [
+    {
+      "line": "The surgeon told the crowd of doctors: “This is no trick!”",
+      "queries": [
+        "Bulfinch Building Massachusetts General Hospital",
+        "Massachusetts General Hospital Bulfinch",
+        "Ether Dome exterior"
       ]
     },
     {
-      "line": "When a storm was coming, ports raised big black cones on tall poles, to warn sailors.",
+      "line": "The news crossed the ocean, and soon doctors everywhere used it.",
       "queries": [
-        "storm cone signal",
-        "storm warning cone",
-        "gale warning signal mast"
+        "chloroform inhaler 19th century",
+        "anaesthesia inhaler Victorian",
+        "Snow chloroform inhaler"
       ]
     }
   ],
-  "plate-tectonics-wegener-tharp__r6": [
+  "semmelweis-handwashing-childbed-fever__r6": [
     {
-      "line": "In Iceland, you can stand in the crack, between two pieces of the Earth!",
+      "line": "Then a doctor friend cut his finger while studying a dead body, and got the same fever.",
       "queries": [
-        "Silfra fissure",
-        "Þingvellir rift",
-        "Thingvellir Almannagja"
+        "anatomy lecture 19th century painting",
+        "anatomy theatre",
+        "scalpel antique"
       ]
     },
     {
-      "line": "When pieces of the Earth push together, they make giant mountains, like the Himalayas!",
+      "line": "Many doctors didn’t believe him. But today, doctors and nurses wash their hands all the time.",
       "queries": [
-        "Himalayas from space",
-        "Himalaya mountain range",
-        "Himalayas aerial"
+        "surgical hand scrub",
+        "surgeon scrubbing hands",
+        "hand washing hospital sink"
       ]
     }
   ],
-  "inside-the-earth-inge-lehmann__r6": [
+  "london-cholera-1854__r6": [
     {
-      "line": "The center is iron, as hot as the Sun’s surface! It’s squeezed so hard it stays solid.",
+      "line": "Workers at the brewery next door didn’t get sick. They drank beer, not pump water!",
       "queries": [
-        "molten iron glowing",
-        "molten metal pouring",
-        "glowing hot iron"
-      ]
-    }
-  ],
-  "age-of-earth-clair-patterson-lead__r6": [
-    {
-      "line": "Where did all that lead come from? He found it even in the snow of Greenland.",
-      "queries": [
-        "Greenland ice core",
-        "ice core sample",
-        "ice core drilling Greenland"
-      ]
-    }
-  ],
-  "chicxulub-impact-iridium-crater__r6": [
-    {
-      "line": "Oil explorers found a giant buried ring under Mexico. It was the crater!",
-      "queries": [
-        "Chicxulub crater gravity map",
-        "Chicxulub gravity anomaly",
-        "Yucatan peninsula satellite"
+        "Victorian brewery",
+        "19th century brewery",
+        "brewery barrels"
       ]
     },
     {
-      "line": "Dust blocked the Sun. It got cold and dark, and many plants and animals died.",
+      "line": "Later, workers found dirty sewage leaking into the well, right next to the pump.",
       "queries": [
-        "dark sky smoke sun",
-        "volcanic ash sky sun",
-        "sun through smoke"
+        "Victorian brick sewer",
+        "London sewer 19th century",
+        "old brick sewer tunnel"
       ]
     }
   ],
-  "robert-hooke-cells-1665__r6": [
+  "pasteur-swan-neck-flasks__r6": [
     {
-      "line": "He looked at everything: the point of a needle, snowflakes, a fly’s eye!",
+      "line": "Long ago, a doctor covered meat with cloth. Flies couldn’t get in, and no maggots grew!",
       "queries": [
-        "Micrographia fly eye",
-        "Micrographia drone fly head",
-        "Micrographia needle point"
+        "Francesco Redi experiment",
+        "Redi experiment jars",
+        "gauze covered jar"
       ]
     },
     {
-      "line": "Every plant and animal is made of cells. You have trillions of them!",
+      "line": "Some of his flasks are still clear today, more than 150 years later!",
       "queries": [
-        "red blood cells SEM",
-        "human cheek cells microscope",
-        "blood cells microscope"
+        "Musée Pasteur",
+        "Pasteur Institute museum",
+        "Pasteur laboratory museum"
       ]
     }
   ],
-  "leeuwenhoek-microorganisms__r6": [
+  "pasteur-rabies-joseph-meister-1885__r6": [
     {
-      "line": "Scientists in London didn’t believe him. So people in his town looked, and signed letters: it’s true!",
+      "line": "Joseph never got rabies! Soon people came from all over the world for the medicine.",
       "queries": [
-        "View of Delft Vermeer",
-        "Delft 17th century",
-        "Delft city hall market"
+        "Institut Pasteur 19th century",
+        "Pasteur Institute 1890",
+        "Institut Pasteur old building"
       ]
     }
   ],
-  "darwin-wallace-natural-selection__r6": [
+  "ronald-ross-mosquitoes-malaria__r6": [
     {
-      "line": "He spent twenty years collecting clues. He even raised fancy pigeons!",
+      "line": "Then a doctor saw tiny germs inside the blood of sick people. But how did they spread?",
       "queries": [
-        "fancy pigeon breeds",
-        "pouter pigeon",
-        "fantail pigeon"
+        "malaria parasite blood smear",
+        "Plasmodium falciparum blood smear",
+        "Laveran malaria drawings"
       ]
     },
     {
-      "line": "In 1859, Darwin published a book about it. People argued about it everywhere!",
+      "line": "The germs travel to the mosquito’s mouth, ready for its next bite.",
       "queries": [
-        "On the Origin of Species title page",
-        "Origin of Species 1859",
-        "Origin of Species first edition"
+        "mosquito biting proboscis",
+        "mosquito bite skin",
+        "Culex mosquito feeding"
       ]
     }
   ],
-  "iguanodon-thumb-on-its-nose__r6": [
+  "discovery-of-insulin-1921-1922__r6": [
     {
-      "line": "The old models are still in the park today, with the thumb still on the nose!",
+      "line": "In 1922, a very sick boy was the first to get it. He started to get better!",
       "queries": [
-        "Crystal Palace dinosaurs",
-        "Crystal Palace Megalosaurus",
-        "Crystal Palace dinosaurs lake"
+        "insulin vial 1922",
+        "early insulin bottle",
+        "insulin Toronto 1923 bottle"
       ]
     }
   ],
-  "mendel-peas-and-dna__r6": [
+  "nome-serum-run-1925__r6": [
     {
-      "line": "But nobody paid attention. Thirty-five years later, other scientists found his rules again!",
+      "line": "A train took the medicine part of the way. That still left 674 miles of snow!",
       "queries": [
-        "Mendel Versuche über Pflanzen-Hybriden",
-        "Mendel paper 1866",
-        "Mendel monastery Brno"
-      ]
-    }
-  ],
-  "messenger-pigeons-siege-of-paris__r6": [
-    {
-      "line": "Pigeons were fast! One man used them to send news faster than the train.",
-      "queries": [
-        "Aachen 19th century",
-        "Reuter pigeon Aachen",
-        "Aachen old town"
+        "Nenana Alaska railroad",
+        "Alaska Railroad historic",
+        "Nenana depot"
       ]
     },
     {
-      "line": "In Paris, the tiny letters were shone big on a wall, and copied out for everyone.",
+      "line": "In less than six days, the medicine arrived, and the children were saved!",
       "queries": [
-        "magic lantern projector",
-        "magic lantern 19th century",
-        "magic lantern"
+        "diphtheria antitoxin vial",
+        "antitoxin bottle 1920s",
+        "serum vial antique"
       ]
     }
   ],
-  "bee-dance-von-frisch__r6": [
+  "penicillin-fleming-and-oxford__r6": [
     {
-      "line": "Dancing straight up the honeycomb means: fly toward the Sun!",
+      "line": "Years later, a team in Oxford grew the mold in bedpans and milk cans!",
       "queries": [
-        "sun over meadow flowers",
-        "sun over field",
-        "sunny meadow"
-      ]
-    }
-  ],
-  "jane-goodall-chimpanzees-gombe__r6": [
-    {
-      "line": "The first chimp to trust her had a gray chin. She named him David Greybeard.",
-      "queries": [
-        "old male chimpanzee portrait",
-        "chimpanzee grey beard",
-        "chimpanzee face close-up"
+        "milk churn",
+        "Oxford penicillin culture vessel",
+        "old milk churns"
       ]
     },
     {
-      "line": "She saw chimps hug, kiss, tickle, and comfort each other, just like a family.",
+      "line": "The best mold for making lots of it came from a moldy melon at a market!",
       "queries": [
-        "chimpanzees grooming",
-        "chimpanzee mother and child",
-        "chimpanzees grooming each other"
+        "cantaloupe",
+        "cantaloupe melon cut",
+        "moldy melon"
       ]
     }
   ],
-  "monarch-butterfly-migration-urquhart__r6": [
+  "polio-vaccine-salk-1954__r6": [
     {
-      "line": "A branch fell. On it was a butterfly with a tag, from far away in Minnesota!",
+      "line": "He didn’t sell it for money. “Could you patent the sun?” he asked.",
       "queries": [
-        "tagged monarch butterfly",
-        "monarch butterfly tag wing",
-        "monarch butterfly tagging"
+        "sun",
+        "Sun photosphere",
+        "sunrise"
       ]
     },
     {
-      "line": "The butterflies that fly to Mexico have never been there. Their great-grandparents went!",
+      "line": "Later, another polio vaccine came as drops, on a lump of sugar!",
       "queries": [
-        "monarch caterpillar milkweed",
-        "monarch chrysalis",
-        "monarch butterfly emerging chrysalis"
+        "oral polio vaccine vial",
+        "sugar cube polio vaccine",
+        "polio vaccine vial"
       ]
     }
   ],
-  "deep-sea-vents-1977__r6": [
+  "archimedes-crown-buoyancy__r6": [
     {
-      "line": "Nobody had expected to find life there. There wasn’t even a biologist on the trip!",
+      "line": "Water pushes up on things. That’s how a giant steel ship can float!",
       "queries": [
-        "hydrothermal vent mussels",
-        "Galapagos rift clams",
-        "vent crabs"
+        "container ship at sea",
+        "cargo ship",
+        "large ship sea"
+      ]
+    }
+  ],
+  "galileo-falling-objects-apollo-15__r6": [
+    {
+      "line": "Try it! Drop a book and a paper. Then put the paper on the book, and drop them together!",
+      "queries": [
+        "sheet of paper",
+        "falling paper",
+        "book closed"
+      ]
+    }
+  ],
+  "magdeburg-hemispheres-1650s__r6": [
+    {
+      "line": "A suction cup sticks the same way: the air pushes it against the wall!",
+      "queries": [
+        "suction cup",
+        "suction cup hook",
+        "suction cups"
+      ]
+    }
+  ],
+  "newton-gravity-apple-and-moon__r6": [
+    {
+      "line": "Twenty years later, Newton wrote it all down in a famous book.",
+      "queries": [
+        "Newton Principia first edition",
+        "Principia Mathematica annotated",
+        "Newton Principia Trinity College"
       ]
     },
     {
-      "line": "Later, they found chimneys pouring out black water, hotter than an oven!",
+      "line": "Today, satellites and the space station fall around the Earth, just like Newton’s cannonball!",
       "queries": [
-        "black smoker hydrothermal vent",
-        "black smoker",
-        "hydrothermal vent chimney smoke"
+        "International Space Station",
+        "ISS over Earth",
+        "International Space Station orbit"
       ]
     }
   ],
-  "wolves-return-to-yellowstone-1995__r6": [
+  "newton-prism-rainbow__r6": [
     {
-      "line": "Ravens, eagles, and bears ate what the wolves left. Everything in nature is connected!",
+      "line": "He let just the red light through to a second prism. It stayed red!",
       "queries": [
-        "raven Yellowstone",
-        "bald eagle Yellowstone",
-        "common raven snow"
+        "Newton experimentum crucis",
+        "Newton crucial experiment drawing",
+        "Newton two prisms"
+      ]
+    }
+  ],
+  "franklin-kite-and-lightning-rod__r6": [
+    {
+      "line": "People rang church bells to scare the lightning away. It didn’t work!",
+      "queries": [
+        "church bell tower",
+        "church bells",
+        "bell ringing ropes"
+      ]
+    }
+  ],
+  "priestley-lavoisier-and-oxygen__r6": [
+    {
+      "line": "When things burn or rust, they join up with oxygen from the air, and get heavier!",
+      "queries": [
+        "steel wool burning",
+        "rusty iron",
+        "rust on iron"
+      ]
+    }
+  ],
+  "galvani-frog-legs-volta-battery__r6": [
+    {
+      "line": "Volta put silver and tin on his tongue. When they touched, it tingled!",
+      "queries": [
+        "silver coins",
+        "silver spoon",
+        "tin metal"
       ]
     },
     {
-      "line": "Today, people come from all over the world, hoping to see the wolves.",
+      "line": "You can make a little battery from a lemon!",
       "queries": [
-        "Lamar Valley Yellowstone",
-        "Lamar Valley",
-        "Yellowstone wolf watchers"
+        "lemon battery",
+        "lemon battery LED",
+        "potato battery"
       ]
     }
   ],
-  "dinosaurs-had-feathers__r6": [
+  "michael-faraday-electromagnetic-induction-1831__r6": [
     {
-      "line": "Later, scientists found fast, light dinosaurs, built a lot like birds.",
+      "line": "He spun a copper disc next to a magnet. It made electricity, on and on!",
       "queries": [
-        "Deinonychus skeleton",
-        "Deinonychus restoration",
-        "Deinonychus"
-      ]
-    },
-    {
-      "line": "Scientists even worked out its colors: a striped ginger tail, like a raccoon’s!",
-      "queries": [
-        "Sinosauropteryx restoration",
-        "Sinosauropteryx life restoration",
-        "Sinosauropteryx model"
+        "Faraday disk",
+        "Faraday disc generator",
+        "homopolar generator"
       ]
     }
   ],
-  "tiktaalik-discovery-2004__r6": [
+  "discovery-of-x-rays-rontgen-1895__r6": [
     {
-      "line": "It could prop itself up in shallow water, and poke its head out to breathe air!",
+      "line": "At first, people didn’t know lots of X-rays can hurt. Now we use tiny, safe amounts.",
       "queries": [
-        "mudskipper",
-        "lungfish",
-        "bichir fish"
-      ]
-    }
-  ],
-  "svalbard-global-seed-vault__r6": [
-    {
-      "line": "Inside, seeds from almost every country sit frozen, like a spare key kept with a friend.",
-      "queries": [
-        "seed vault boxes shelves",
-        "seed samples foil packets",
-        "seed bank storage boxes"
+        "X-ray lead apron",
+        "X-ray room hospital",
+        "X-ray machine"
       ]
     }
   ]
