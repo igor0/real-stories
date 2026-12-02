@@ -1,349 +1,215 @@
 {
-  "gutenberg-movable-type-and-jikji__r6": [
+  "the-alphabet-phoenician-to-roman__r6": [
     {
-      "line": "Each page was built from little letters, set backwards, like in a mirror!",
+      "line": "Only a few people, called scribes, learned to read them.",
       "queries": [
-        "printing type case",
-        "composing stick type",
-        "letterpress type"
+        "Egyptian seated scribe statue Louvre",
+        "Seated Scribe Louvre",
+        "Egyptian scribe palette"
+      ]
+    }
+  ],
+  "money-coins-and-paper-currency__r6": [
+    {
+      "line": "In China, coins had square holes, so you could string them together!",
+      "queries": [
+        "Chinese cash coins string",
+        "Chinese cash coin square hole",
+        "ancient Chinese coins"
+      ]
+    }
+  ],
+  "zero-and-our-numbers__r6": [
+    {
+      "line": "A scholar in Baghdad wrote a book about the new numbers.",
+      "queries": [
+        "House of Wisdom Baghdad manuscript",
+        "al-Khwarizmi algebra manuscript",
+        "Abbasid Baghdad scholars manuscript"
+      ]
+    }
+  ],
+  "chocolate-cacao-to-chocolate-bar__r6": [
+    {
+      "line": "A Dutch chemist made a press that turned cacao into cocoa powder.",
+      "queries": [
+        "cocoa powder",
+        "cocoa powder spoon",
+        "cocoa press"
       ]
     },
     {
-      "line": "Soon there were printing shops in hundreds of cities!",
+      "line": "In Switzerland, people added milk, and made it smooth and melty.",
       "queries": [
-        "Stradanus printing workshop",
-        "printing press 16th century engraving",
-        "printing workshop woodcut"
+        "milk chocolate pieces",
+        "conche chocolate machine",
+        "melted chocolate"
       ]
     }
   ],
-  "fall-of-constantinople-1453__r6": [
+  "the-potato-andes-to-europe-and-ireland__r6": [
     {
-      "line": "Scholars fled to Italy with old books, helping start a new time of art and science.",
+      "line": "They froze potatoes at night and dried them in the sun, so they kept for years.",
       "queries": [
-        "Byzantine manuscript",
-        "Greek manuscript Bessarion",
-        "Biblioteca Marciana"
+        "chuño freeze-dried potatoes",
+        "chuño Peru",
+        "chuño Bolivia"
       ]
     }
   ],
-  "leonardo-da-vinci-flying-machines__r6": [
+  "calendar-and-missing-days-1582__r6": [
     {
-      "line": "He even drew a spinning screw that might lift into the air, like a helicopter!",
+      "line": "Julius Caesar fixed the calendar. One year was 445 days long!",
       "queries": [
-        "Leonardo aerial screw model",
-        "aerial screw Leonardo",
-        "Leonardo helicopter model"
+        "Julius Caesar bust",
+        "Tusculum portrait Caesar",
+        "Julius Caesar marble"
+      ]
+    }
+  ],
+  "food-in-cans-appert-and-can-opener__r6": [
+    {
+      "line": "Explorers took cans on long trips to the icy Arctic.",
+      "queries": [
+        "Arctic expedition ship ice 19th century painting",
+        "HMS Hecla ice painting",
+        "Parry expedition Arctic"
+      ]
+    }
+  ],
+  "the-bicycle-karl-drais-1817__r6": [
+    {
+      "line": "One bike had a giant front wheel. It was a long way to fall!",
+      "queries": [
+        "penny-farthing bicycle",
+        "penny farthing high wheeler",
+        "ordinary bicycle high wheel"
+      ]
+    }
+  ],
+  "great-stink-london-sewers-1858__r6": [
+    {
+      "line": "He made them extra big, so the city could grow.",
+      "queries": [
+        "Bazalgette sewer construction 1860s",
+        "Victorian sewer tunnel brick",
+        "London sewer construction engraving"
       ]
     },
     {
-      "line": "His flapping machines couldn’t work: people’s arms aren’t strong enough. But he kept dreaming!",
+      "line": "On top of the tunnels, he built new riverside roads and gardens.",
       "queries": [
-        "Leonardo ornithopter model",
-        "Leonardo flying machine model museum",
-        "ornithopter model"
+        "Victoria Embankment",
+        "Victoria Embankment Gardens",
+        "Thames Embankment"
       ]
     }
   ],
-  "tenochtitlan-and-cortes-1519-1521__r6": [
+  "the-teddy-bear-1902__r6": [
     {
-      "line": "Its giant market sold corn, feathers, and cocoa beans, which were used like money!",
+      "line": "A shop owner sewed a soft bear, and put it in her shop window.",
       "queries": [
-        "cacao beans",
-        "Tlatelolco market mural",
-        "cocoa beans pod"
+        "antique teddy bear",
+        "early teddy bear 1900s",
+        "Ideal teddy bear 1903"
+      ]
+    }
+  ],
+  "velcro-george-de-mestral-1941__r6": [
+    {
+      "line": "It took years! Finally, he found that nylon thread worked.",
+      "queries": [
+        "nylon thread spools",
+        "nylon thread",
+        "spools of thread"
+      ]
+    }
+  ],
+  "lego-billund__r6": [
+    {
+      "line": "He wanted toys made well. Once, he sent his son to fix some ducks!",
+      "queries": [
+        "wooden toy duck pull",
+        "wooden duck toy",
+        "varnished wooden toy"
+      ]
+    }
+  ],
+  "michelangelo-and-sistine-ceiling__r6": [
+    {
+      "line": "He carved a giant statue named David, taller than three grown-ups!",
+      "queries": [
+        "Michelangelo David Accademia",
+        "David Michelangelo Galleria dell Accademia",
+        "replica of David Piazza della Signoria"
       ]
     },
     {
-      "line": "Today, the eagle on the cactus is on Mexico’s flag.",
+      "line": "Long after, people cleaned off the dark soot, and the bright colors came back!",
       "queries": [
-        "Flag of Mexico",
-        "Mexican flag Zocalo",
-        "Mexico flag waving"
+        "Sistine Chapel ceiling restoration",
+        "Sistine Chapel ceiling detail colors",
+        "Sistine Chapel Delphic Sibyl"
       ]
     }
   ],
-  "inca-empire-chasquis-and-atahualpa__r6": [
+  "shakespeare-globe-and-first-folio-1623__r6": [
     {
-      "line": "People said the emperor could eat fresh fish, carried up from the sea by runners!",
+      "line": "Poor people paid a penny to stand and watch. They cheered and shouted!",
       "queries": [
-        "Peru coast fishing boats",
-        "fresh fish Peru market",
-        "Pacific coast Peru"
-      ]
-    },
-    {
-      "line": "Along the roads were storehouses full of food and cloth, for hard times.",
-      "queries": [
-        "qollqa storehouses",
-        "Inca storehouses Ollantaytambo",
-        "Inca granary"
+        "Globe Theatre yard groundlings",
+        "Shakespeare Globe audience yard",
+        "Globe Theatre interior stage yard"
       ]
     }
   ],
-  "spanish-armada-1588__r6": [
+  "sequoyah-and-cherokee-writing-system__r6": [
     {
-      "line": "The year before, an English captain sneaked into a Spanish harbor and burned their ships!",
+      "line": "First he tried a picture for every word. There were far too many!",
       "queries": [
-        "Cadiz bay",
-        "Cádiz harbour old",
-        "Cadiz Spain coast"
-      ]
-    },
-    {
-      "line": "A story says the English captain insisted on finishing his game of bowls first!",
-      "queries": [
-        "lawn bowls",
-        "bowling green bowls",
-        "lawn bowls jack"
+        "Cherokee syllabary chart",
+        "Sequoyah syllabary table",
+        "Cherokee syllabary"
       ]
     }
   ],
-  "taj-mahal__r6": [
+  "beethovens-ninth-symphony-1824__r6": [
     {
-      "line": "Its towers lean out a tiny bit, so they’d fall away from the tomb!",
+      "line": "People wrote in notebooks to talk to him.",
       "queries": [
-        "Taj Mahal minaret",
-        "Taj Mahal minarets",
-        "Taj Mahal minaret close up"
-      ]
-    },
-    {
-      "line": "When he was old, Shah Jahan could only see it from a window far away.",
-      "queries": [
-        "Taj Mahal from Agra Fort",
-        "Agra Fort Musamman Burj",
-        "Agra Fort view Taj Mahal"
+        "Beethoven conversation book",
+        "Beethoven Konversationsheft",
+        "Beethoven conversation notebook"
       ]
     }
   ],
-  "american-independence-and-statue-of-liberty__r6": [
+  "louis-braille-and-raised-dot-writing__r6": [
     {
-      "line": "It was taken apart, and shipped across the ocean in 214 boxes!",
+      "line": "He was clever, and went to a special school for blind children in Paris.",
       "queries": [
-        "Statue of Liberty construction Paris",
-        "Statue of Liberty workshop 1880s",
-        "Statue of Liberty arm Philadelphia 1876"
-      ]
-    },
-    {
-      "line": "More than 120,000 people, even children, sent coins to build its base!",
-      "queries": [
-        "Statue of Liberty pedestal",
-        "Liberty Island pedestal",
-        "Statue of Liberty base"
+        "Institut National des Jeunes Aveugles Paris",
+        "Institut national des jeunes aveugles building",
+        "National Institute for Blind Youth Paris"
       ]
     }
   ],
-  "french-revolution-1789-to-napoleon__r6": [
+  "edisons-phonograph-1877__r6": [
     {
-      "line": "Then they took it apart, stone by stone!",
+      "line": "When you talked into it, a needle made tiny dents in the foil.",
       "queries": [
-        "Place de la Bastille",
-        "Bastille stone model",
-        "Bastille fortress model"
+        "phonograph needle diaphragm",
+        "Edison phonograph mouthpiece",
+        "tinfoil phonograph detail"
       ]
     }
   ],
-  "samuel-slater-mill__r6": [
+  "theft-of-the-mona-lisa-1911__r6": [
     {
-      "line": "His first workers were children. Later, laws said children should go to school instead.",
+      "line": "Crowds came to the museum, just to look at the empty space!",
       "queries": [
-        "Slater Mill Pawtucket",
-        "Old Slater Mill",
-        "Slater Mill Blackstone River"
-      ]
-    }
-  ],
-  "haitian-revolution-1791-1804__r6": [
-    {
-      "line": "He was captured. He said: the tree of freedom has deep roots. It will grow back!",
-      "queries": [
-        "tree roots",
-        "big tree roots",
-        "banyan roots"
-      ]
-    }
-  ],
-  "harriet-tubman-lincoln-and-end-of-slavery__r6": [
-    {
-      "line": "She left on Saturday nights, so “wanted” posters couldn’t come out until Monday!",
-      "queries": [
-        "moonlit forest night",
-        "winter night forest",
-        "night forest path"
-      ]
-    },
-    {
-      "line": "In the war, she helped lead a raid on boats that freed more than 700 people!",
-      "queries": [
-        "Combahee River",
-        "Combahee River South Carolina",
-        "Combahee Ferry"
-      ]
-    }
-  ],
-  "new-zealand-women-vote-1893__r6": [
-    {
-      "line": "Today, Kate Sheppard is on New Zealand’s ten-dollar note, with white camellias.",
-      "queries": [
-        "New Zealand ten dollar note",
-        "New Zealand $10 note",
-        "NZ ten dollar banknote"
-      ]
-    }
-  ],
-  "how-first-world-war-began-1914__r6": [
-    {
-      "line": "Today, people wear red poppies to remember the soldiers.",
-      "queries": [
-        "remembrance poppy",
-        "remembrance poppies wreath",
-        "poppy pin"
-      ]
-    }
-  ],
-  "christmas-truce-1914__r6": [
-    {
-      "line": "They showed each other photos of their families.",
-      "queries": [
-        "vintage family photograph 1910s",
-        "sepia family photograph",
-        "old family portrait photograph"
-      ]
-    }
-  ],
-  "gandhis-salt-march-1930__r6": [
-    {
-      "line": "All over India, people made their own salt from seawater. Many were sent to jail.",
-      "queries": [
-        "sea salt crystals",
-        "salt crystals",
-        "coarse sea salt"
-      ]
-    },
-    {
-      "line": "Years later, in 1947, India became free.",
-      "queries": [
-        "Flag of India",
-        "Indian flag Red Fort",
-        "India flag waving"
-      ]
-    }
-  ],
-  "evacuation-of-dunkirk-1940__r6": [
-    {
-      "line": "The rescue was planned from secret tunnels inside the white cliffs of England.",
-      "queries": [
-        "Dover Castle secret wartime tunnels",
-        "Dover Castle tunnels",
-        "White Cliffs of Dover"
-      ]
-    }
-  ],
-  "navajo-code-talkers-wwii__r6": [
-    {
-      "line": "As children, many had been punished at school for speaking Navajo. Now it helped win!",
-      "queries": [
-        "Navajo hogan",
-        "hogan traditional Navajo dwelling",
-        "Navajo Nation landscape"
-      ]
-    }
-  ],
-  "rescue-of-danish-jews-1943__r6": [
-    {
-      "line": "When they came home, many found their neighbors had looked after their homes and pets.",
-      "queries": [
-        "Copenhagen Nyboder",
-        "Copenhagen old street houses",
-        "Copenhagen colorful houses"
-      ]
-    }
-  ],
-  "d-day-weather-forecast-and-inflatable-army-1944__r6": [
-    {
-      "line": "The tanks were so light that four soldiers could lift one!",
-      "queries": [
-        "inflatable tank decoy",
-        "dummy tank inflatable",
-        "Ghost Army inflatable"
-      ]
-    }
-  ],
-  "berlin-airlift-1948-1949__r6": [
-    {
-      "line": "Berliners built a whole new airport in just three months, partly by hand!",
-      "queries": [
-        "Berlin Tegel airport",
-        "Flughafen Tegel",
-        "Tegel airport 1948"
-      ]
-    }
-  ],
-  "montgomery-bus-boycott-1955-1956__r6": [
-    {
-      "line": "That night, a teacher and her students printed notes: don’t ride the bus Monday!",
-      "queries": [
-        "mimeograph machine",
-        "leaflets stack",
-        "mimeograph duplicator"
-      ]
-    },
-    {
-      "line": "The highest court in the country said: those bus rules are against the law!",
-      "queries": [
-        "Supreme Court building",
-        "United States Supreme Court building",
-        "Supreme Court Washington"
-      ]
-    }
-  ],
-  "cuban-missile-crisis-arkhipov-1962__r6": [
-    {
-      "line": "Afterwards, they set up a special line, so leaders could talk fast in an emergency.",
-      "queries": [
-        "Moscow–Washington hotline",
-        "hotline teletype",
-        "red telephone"
-      ]
-    }
-  ],
-  "fall-of-the-berlin-wall-1989__r6": [
-    {
-      "line": "Some escaped in clever ways: tunnels, hidden in cars, even in a homemade balloon!",
-      "queries": [
-        "Berlin Wall escape balloon",
-        "Checkpoint Charlie museum escape car",
-        "Berlin wall escape tunnel"
-      ]
-    },
-    {
-      "line": "People chipped off pieces of the wall, to keep!",
-      "queries": [
-        "Berlin Wall fragment",
-        "Berlin Wall pieces",
-        "Mauerspecht"
-      ]
-    }
-  ],
-  "south-africa-1994-election__r6": [
-    {
-      "line": "When South Africa won a rugby cup, Mandela wore the team’s shirt, to bring everyone together.",
-      "queries": [
-        "Springbok rugby jersey",
-        "rugby ball",
-        "Ellis Park Stadium"
-      ]
-    }
-  ],
-  "malala-yousafzai-right-to-education__r6": [
-    {
-      "line": "She wrote a diary under a secret name, telling the world what was happening.",
-      "queries": [
-        "diary handwriting",
-        "old diary open",
-        "handwritten diary"
+        "Louvre Salon Carré",
+        "Salon Carre Louvre painting",
+        "Louvre gallery 19th century painting"
       ]
     }
   ]
