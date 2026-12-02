@@ -1,951 +1,119 @@
 {
-  "siege-of-rochester-castle-1215": [
+  "robert-hooke-cells-1665__r4": [
     {
-      "line": "Long ago, kings gave land to lords, and the lords promised to fight for the king.",
+      "line": "What are you made of? You have to look very, very closely to find out!",
       "queries": [
-        "medieval king lords manuscript",
-        "homage medieval manuscript",
-        "feudalism illustration"
+        "magnifying glass",
+        "magnifying glass on hand",
+        "child magnifying glass"
       ]
     },
     {
-      "line": "Knights fought on horseback, in armor. Boys trained for years to become knights.",
+      "line": "Cells split in two to make new cells. That’s how you grow, and how a scrape heals!",
       "queries": [
-        "medieval knight armor",
-        "knight on horseback",
-        "jousting knight"
-      ]
-    },
-    {
-      "line": "Lords lived in castles, with thick walls, towers, and a moat, to keep enemies out.",
-      "queries": [
-        "Bodiam Castle",
-        "castle moat drawbridge",
-        "medieval castle"
-      ]
-    },
-    {
-      "line": "Once, a king’s army attacked a castle with a giant stone tower.",
-      "queries": [
-        "Rochester Castle",
-        "Rochester Castle keep",
-        "Rochester Castle Kent"
-      ]
-    },
-    {
-      "line": "His soldiers dug a tunnel under it, and burned the fat of forty pigs inside!",
-      "queries": [
-        "pigs",
-        "pig farm",
-        "medieval pigs manuscript"
-      ]
-    },
-    {
-      "line": "A whole corner of the tower fell down! You can still see where it was rebuilt.",
-      "queries": [
-        "Rochester Castle round tower",
-        "Rochester Castle keep corner",
-        "Rochester Castle interior"
+        "cell division mitosis",
+        "mitosis microscope",
+        "dividing cell"
       ]
     }
   ],
-  "frontinus-water-of-rome": [
+  "messenger-pigeons-siege-of-paris": [
     {
-      "line": "Long ago, Rome was the biggest city in the world. It needed lots of water!",
+      "line": "A homing pigeon always flies back home, even from very far away!",
       "queries": [
-        "Roman fountain",
-        "Baths of Caracalla",
-        "ancient Rome model"
+        "homing pigeon",
+        "racing pigeon",
+        "pigeon flying"
       ]
     },
     {
-      "line": "Romans built aqueducts: long channels that carried water downhill from the mountains.",
+      "line": "So people took pigeons with them when they traveled.",
       "queries": [
-        "Roman aqueduct",
-        "Aqua Claudia",
-        "aqueduct Segovia"
+        "pigeon basket",
+        "pigeon carrier basket",
+        "pigeons in cage"
       ]
     },
     {
-      "line": "To cross valleys, they built tall stone bridges. This one is 2,000 years old!",
+      "line": "To send news, they tied a tiny message to a pigeon’s leg, and let it go. It flew home!",
       "queries": [
-        "Pont du Gard",
-        "Pont du Gard bridge",
-        "Pont du Gard aqueduct"
+        "pigeon message capsule leg",
+        "pigeon with message",
+        "carrier pigeon message"
       ]
     },
     {
-      "line": "They built straight stone roads across the whole empire too.",
+      "line": "Once, Paris was surrounded by an army. Balloons carried pigeons out of the city.",
       "queries": [
-        "Via Appia",
-        "Roman road",
-        "Appian Way stones"
+        "Siege of Paris balloon 1870",
+        "balloon Siege of Paris",
+        "ballon monté"
       ]
     },
     {
-      "line": "A man named Frontinus found that water thieves were stealing water with secret pipes!",
+      "line": "The pigeons flew home with thousands of letters, shrunk onto tiny film!",
       "queries": [
-        "Roman lead pipe",
-        "Roman water pipe fistula",
-        "Roman lead pipes museum"
+        "pigeon post Paris 1870",
+        "Dagron microfilm pigeongram",
+        "pigeon post microfilm"
       ]
     },
     {
-      "line": "He stopped them. And one old aqueduct still fills this fountain today!",
+      "line": "Today we send messages with phones. But people still race pigeons for fun!",
       "queries": [
-        "Trevi Fountain",
-        "Fontana di Trevi",
-        "Trevi Fountain Rome"
+        "pigeon racing",
+        "pigeon loft",
+        "racing pigeons release"
       ]
     }
   ],
-  "maya-code-knorozov": [
+  "iguanodon-thumb-on-its-nose": [
     {
-      "line": "In the rainforests of Mexico, the Maya built cities with tall pyramids.",
+      "line": "How do we know what dinosaurs looked like? Nobody has ever seen one alive!",
       "queries": [
-        "Tikal temple",
-        "Chichen Itza El Castillo",
-        "Palenque temple"
+        "dinosaur skeleton museum",
+        "dinosaur fossil bones",
+        "Iguanodon skeleton"
       ]
     },
     {
-      "line": "They wrote with beautiful picture signs, called glyphs.",
+      "line": "Long ago, a doctor found giant teeth, like an iguana’s. He named the dinosaur Iguanodon.",
       "queries": [
-        "Maya glyphs",
-        "Maya stela glyphs",
-        "Maya hieroglyphs"
+        "Iguanodon teeth",
+        "Iguanodon tooth Mantell",
+        "green iguana"
       ]
     },
     {
-      "line": "Long ago, most of their books were burned. Only four are left.",
+      "line": "He found a pointy bone too. He thought it was a horn on its nose!",
       "queries": [
-        "Dresden Codex",
-        "Maya codex",
-        "Madrid Codex"
+        "Iguanodon thumb spike",
+        "Iguanodon Mantell sketch",
+        "Mantell Iguanodon reconstruction"
       ]
     },
     {
-      "line": "For hundreds of years, nobody could read Maya writing.",
+      "line": "People built a giant model, and had a dinner party inside it!",
       "queries": [
-        "Maya stela",
-        "Copan stela",
-        "Quirigua stela"
-      ]
-    },
-    {
-      "line": "Then a young scientist far away figured out that the signs stand for sounds!",
-      "queries": [
-        "Maya syllabary",
-        "Maya glyph syllables",
-        "Knorozov statue Merida"
-      ]
-    },
-    {
-      "line": "Now we can read the names of Maya kings, carved in stone.",
-      "queries": [
-        "Pakal sarcophagus lid",
-        "Palenque Temple of the Inscriptions",
-        "Maya lintel"
-      ]
-    }
-  ],
-  "great-zimbabwe": [
-    {
-      "line": "In southern Africa, there is a city built of stone, with huge curving walls.",
-      "queries": [
-        "Great Zimbabwe",
-        "Great Zimbabwe Great Enclosure",
-        "Great Zimbabwe walls"
-      ]
-    },
-    {
-      "line": "The walls were built without any glue, just stones fitted together.",
-      "queries": [
-        "Great Zimbabwe wall stones",
-        "Great Zimbabwe masonry",
-        "Great Zimbabwe conical tower"
-      ]
-    },
-    {
-      "line": "Its people traded gold for beads and dishes from faraway China!",
-      "queries": [
-        "Great Zimbabwe gold",
-        "Chinese porcelain celadon",
-        "glass trade beads"
-      ]
-    },
-    {
-      "line": "Later, some visitors said Africans couldn’t have built it. They were wrong!",
-      "queries": [
-        "Great Zimbabwe ruins hill",
-        "Great Zimbabwe Hill Complex",
-        "Great Zimbabwe valley"
-      ]
-    },
-    {
-      "line": "Scientists proved it was built by the people who lived there.",
-      "queries": [
-        "Great Zimbabwe archaeology",
-        "Great Zimbabwe passage",
-        "Great Zimbabwe enclosure inside"
-      ]
-    },
-    {
-      "line": "Today, the country is named after it, and its stone bird is on the flag!",
-      "queries": [
-        "Zimbabwe Bird",
-        "flag of Zimbabwe",
-        "Zimbabwe bird soapstone"
-      ]
-    }
-  ],
-  "we-are-made-of-star-stuff": [
-    {
-      "line": "Everything is made of tiny building blocks called elements.",
-      "queries": [
-        "periodic table elements samples",
-        "chemical elements",
-        "gold nugget"
-      ]
-    },
-    {
-      "line": "A young astronomer, Cecilia Payne, found that stars are made mostly of hydrogen.",
-      "queries": [
-        "the Sun",
-        "Sun SDO",
-        "star spectrum"
-      ]
-    },
-    {
-      "line": "Deep inside stars, it’s so hot that little atoms smash together into bigger ones!",
-      "queries": [
-        "Sun corona",
-        "solar flare",
-        "Sun closeup"
-      ]
-    },
-    {
-      "line": "When a big star dies, it explodes, and throws them out into space.",
-      "queries": [
-        "supernova remnant",
-        "Crab Nebula",
-        "Cassiopeia A"
-      ]
-    },
-    {
-      "line": "From that star dust, new stars and planets are born, like our Earth.",
-      "queries": [
-        "Pillars of Creation",
-        "protoplanetary disk",
-        "Orion Nebula"
-      ]
-    },
-    {
-      "line": "The stuff in your bones and blood was made in stars. You are made of star stuff!",
-      "queries": [
-        "Earth from space",
-        "The Blue Marble",
-        "starry sky person"
-      ]
-    }
-  ],
-  "big-bang-hiss-penzias-wilson": [
-    {
-      "line": "Scientists found that the universe is growing bigger and bigger.",
-      "queries": [
-        "galaxies Hubble deep field",
-        "Hubble Ultra Deep Field",
-        "galaxy cluster"
-      ]
-    },
-    {
-      "line": "Maybe long ago, it all began as a tiny, hot burst: the Big Bang!",
-      "queries": [
-        "Big Bang illustration",
-        "universe expansion diagram",
-        "cosmic timeline"
-      ]
-    },
-    {
-      "line": "Two scientists heard a strange hiss in their giant antenna.",
-      "queries": [
-        "Holmdel Horn Antenna",
-        "horn antenna Bell Labs",
-        "Holmdel horn"
-      ]
-    },
-    {
-      "line": "They found pigeons nesting inside! But after they cleaned it, the hiss was still there.",
-      "queries": [
-        "pigeons",
-        "pigeon",
-        "rock pigeon"
-      ]
-    },
-    {
-      "line": "The hiss was the faint glow left over from the Big Bang!",
-      "queries": [
-        "cosmic microwave background",
-        "CMB Planck",
-        "WMAP cosmic microwave background"
-      ]
-    },
-    {
-      "line": "Some of the fuzz on an old TV comes from the very beginning of the universe!",
-      "queries": [
-        "TV static",
-        "television static noise",
-        "old television"
-      ]
-    }
-  ],
-  "where-the-moon-came-from": [
-    {
-      "line": "The Moon is our closest neighbor in space. But where did it come from?",
-      "queries": [
-        "full moon",
-        "Moon",
-        "full Moon photograph"
-      ]
-    },
-    {
-      "line": "Astronauts brought back rocks from the Moon.",
-      "queries": [
-        "Moon rock",
-        "lunar sample",
-        "Apollo moon rock"
-      ]
-    },
-    {
-      "line": "The rocks showed the Moon was once covered in melted rock!",
-      "queries": [
-        "lava lake",
-        "magma ocean illustration",
-        "lava glowing"
-      ]
-    },
-    {
-      "line": "Scientists think a small planet crashed into the young Earth!",
-      "queries": [
-        "Theia impact",
-        "giant impact hypothesis",
-        "planetary collision artist"
-      ]
-    },
-    {
-      "line": "Bits flew off, and came together to make the Moon.",
-      "queries": [
-        "Moon formation illustration",
-        "Earth Moon early",
-        "debris disk Earth"
-      ]
-    },
-    {
-      "line": "The Moon is still slowly moving away from us, a tiny bit every year!",
-      "queries": [
-        "Earth and Moon",
-        "Moon over Earth",
-        "Earth Moon from space"
-      ]
-    }
-  ],
-  "newton-prism-rainbow": [
-    {
-      "line": "People used to think sunlight was plain white light.",
-      "queries": [
-        "sunlight through window",
-        "sunbeam",
-        "sun rays"
-      ]
-    },
-    {
-      "line": "Isaac Newton made a tiny hole in his window, to let in a beam of sunlight.",
-      "queries": [
-        "dark room light beam",
-        "light beam through hole",
-        "camera obscura room"
-      ]
-    },
-    {
-      "line": "He held up a glass prism, and a rainbow appeared on the wall!",
-      "queries": [
-        "prism rainbow",
-        "dispersive prism",
-        "prism spectrum"
-      ]
-    },
-    {
-      "line": "He found that all the colors are hidden inside white light!",
-      "queries": [
-        "Newton prism experiment",
-        "Newton optics prism",
-        "light dispersion conceptual"
-      ]
-    },
-    {
-      "line": "Red, orange, yellow, green, blue, indigo, violet!",
-      "queries": [
-        "visible spectrum",
-        "color spectrum",
-        "rainbow colors"
-      ]
-    },
-    {
-      "line": "Raindrops do the same thing. That’s how rainbows are made!",
-      "queries": [
-        "rainbow",
-        "double rainbow",
-        "rainbow landscape"
-      ]
-    }
-  ],
-  "breaking-the-sound-barrier-1947": [
-    {
-      "line": "Sound moves fast, but not as fast as light. You see lightning before you hear thunder!",
-      "queries": [
-        "lightning",
-        "lightning storm",
-        "lightning bolt"
-      ]
-    },
-    {
-      "line": "Planes that flew almost as fast as sound shook terribly.",
-      "queries": [
-        "shock wave airplane",
-        "P-38 Lightning",
-        "Schlieren shock wave"
-      ]
-    },
-    {
-      "line": "People said nothing could fly faster than sound.",
-      "queries": [
-        "vapor cone jet",
-        "F/A-18 sound barrier",
-        "jet vapor cone"
-      ]
-    },
-    {
-      "line": "Engineers built a rocket plane shaped like a bullet.",
-      "queries": [
-        "Bell X-1",
-        "Bell X-1 Glamorous Glennis",
-        "Bell X-1 B-29"
-      ]
-    },
-    {
-      "line": "A pilot with broken ribs flew it, and went faster than sound! BOOM!",
-      "queries": [
-        "Bell X-1 in flight",
-        "X-1 flight",
-        "Bell X-1 Smithsonian"
-      ]
-    },
-    {
-      "line": "Later, the Concorde carried passengers faster than sound!",
-      "queries": [
-        "Concorde",
-        "Concorde takeoff",
-        "Concorde British Airways"
-      ]
-    }
-  ],
-  "dinosaurs-had-feathers": [
-    {
-      "line": "People used to think all dinosaurs looked like giant scaly lizards.",
-      "queries": [
-        "dinosaur old illustration",
         "Iguanodon Crystal Palace",
-        "Crystal Palace dinosaurs"
+        "Crystal Palace dinner in the Iguanodon",
+        "Crystal Palace Iguanodon dinner"
       ]
     },
     {
-      "line": "Then workers found a fossil with teeth, claws, and feathers!",
+      "line": "Then miners found a whole herd of Iguanodon skeletons, deep underground!",
       "queries": [
-        "Archaeopteryx",
-        "Archaeopteryx Berlin specimen",
-        "Archaeopteryx fossil"
+        "Bernissart Iguanodon",
+        "Iguanodon Brussels museum",
+        "Bernissart iguanodons museum"
       ]
     },
     {
-      "line": "Was it a dinosaur, or a bird? It was a bit of both!",
+      "line": "The pointy bone wasn’t on its nose. It was its thumb!",
       "queries": [
-        "Archaeopteryx reconstruction",
-        "Archaeopteryx model",
-        "Archaeopteryx illustration"
-      ]
-    },
-    {
-      "line": "In China, a farmer found a dinosaur covered in fluffy feathers!",
-      "queries": [
-        "Sinosauropteryx",
-        "Sinosauropteryx fossil",
-        "Liaoning fossil feathered"
-      ]
-    },
-    {
-      "line": "Since then, people have found many feathered dinosaurs.",
-      "queries": [
-        "Microraptor",
-        "feathered dinosaur reconstruction",
-        "Yutyrannus"
-      ]
-    },
-    {
-      "line": "Birds are dinosaurs too! A chicken is a living dinosaur!",
-      "queries": [
-        "chicken",
-        "rooster",
-        "bald eagle"
-      ]
-    }
-  ],
-  "bee-dance-von-frisch": [
-    {
-      "line": "When one bee finds flowers, soon many bees come. How do they know where to go?",
-      "queries": [
-        "honeybee flower",
-        "bee on flower",
-        "Apis mellifera"
-      ]
-    },
-    {
-      "line": "A scientist named Karl von Frisch marked bees with little dots of paint.",
-      "queries": [
-        "marked honeybee",
-        "bee with paint dot",
-        "honey bee marked"
-      ]
-    },
-    {
-      "line": "He watched them inside a hive with glass walls.",
-      "queries": [
-        "observation hive",
-        "honeycomb bees",
-        "bees on comb"
-      ]
-    },
-    {
-      "line": "When a bee came back, it did a little dance!",
-      "queries": [
-        "waggle dance",
-        "honeybee waggle dance",
-        "bee dance"
-      ]
-    },
-    {
-      "line": "The dance was a map: it showed which way to fly, and how far.",
-      "queries": [
-        "waggle dance diagram",
-        "bee dance diagram",
-        "waggle dance direction"
-      ]
-    },
-    {
-      "line": "The other bees followed the directions, and found the flowers!",
-      "queries": [
-        "bees flowers meadow",
-        "bee lavender",
-        "bees sunflower"
-      ]
-    }
-  ],
-  "deep-sea-vents-1977": [
-    {
-      "line": "Deep, deep down in the ocean, it is completely dark.",
-      "queries": [
-        "deep sea dark",
-        "deep ocean",
-        "abyss ocean"
-      ]
-    },
-    {
-      "line": "Scientists thought hardly anything could live there.",
-      "queries": [
-        "deep sea floor",
-        "abyssal plain",
-        "ocean floor sediment"
-      ]
-    },
-    {
-      "line": "In 1977, a little submarine dove down to look at warm water coming out of the sea floor.",
-      "queries": [
-        "DSV Alvin",
-        "Alvin submersible",
-        "Alvin submarine"
-      ]
-    },
-    {
-      "line": "They found giant clams, crabs, and huge red tube worms!",
-      "queries": [
-        "Riftia pachyptila",
-        "giant tube worms",
-        "tube worms hydrothermal vent"
-      ]
-    },
-    {
-      "line": "Tiny germs make food from chemicals in the hot water, instead of sunlight.",
-      "queries": [
-        "black smoker",
-        "hydrothermal vent",
-        "hydrothermal vent chimney"
-      ]
-    },
-    {
-      "line": "Maybe there is life in dark oceans on other worlds too!",
-      "queries": [
-        "Europa moon",
-        "Enceladus",
-        "Europa Jupiter moon"
-      ]
-    }
-  ],
-  "laennec-stethoscope-1816": [
-    {
-      "line": "Long ago, doctors listened to people’s hearts with an ear on their chest.",
-      "queries": [
-        "old doctor painting",
-        "doctor patient 19th century painting",
-        "Hôpital Necker"
-      ]
-    },
-    {
-      "line": "Doctor Laennec remembered children playing with a long piece of wood.",
-      "queries": [
-        "wooden plank",
-        "children playing painting",
-        "Louvre courtyard"
-      ]
-    },
-    {
-      "line": "One scratched one end. The other could hear it at the far end!",
-      "queries": [
-        "wooden log",
-        "wood beam",
-        "timber log"
-      ]
-    },
-    {
-      "line": "He rolled up some paper into a tube, and listened to a heart through it.",
-      "queries": [
-        "rolled paper tube",
-        "paper roll",
-        "Laennec stethoscope painting"
-      ]
-    },
-    {
-      "line": "He could hear much better! He made a wooden one, called a stethoscope.",
-      "queries": [
-        "Laennec stethoscope",
-        "wooden stethoscope",
-        "monaural stethoscope"
-      ]
-    },
-    {
-      "line": "Today, doctors still listen to your heart with a stethoscope.",
-      "queries": [
-        "stethoscope",
-        "stethoscope doctor",
-        "modern stethoscope"
-      ]
-    }
-  ],
-  "ronald-ross-mosquitoes-malaria": [
-    {
-      "line": "Long ago, a sickness called malaria gave people terrible fevers.",
-      "queries": [
-        "swamp",
-        "marsh swamp",
-        "tropical swamp"
-      ]
-    },
-    {
-      "line": "People thought it came from bad, smelly air. \"Mal aria\" means \"bad air.\"",
-      "queries": [
-        "swamp mist",
-        "misty marsh",
-        "fog over swamp"
-      ]
-    },
-    {
-      "line": "Doctor Ronald Ross thought mosquitoes might spread it.",
-      "queries": [
-        "Anopheles mosquito",
-        "mosquito",
-        "mosquito biting"
-      ]
-    },
-    {
-      "line": "For two years, he looked inside mosquitoes with a microscope, and found nothing.",
-      "queries": [
-        "old microscope",
-        "brass microscope",
-        "Ronald Ross microscope"
-      ]
-    },
-    {
-      "line": "Then, inside one kind of mosquito, he found the malaria germs!",
-      "queries": [
-        "Anopheles stephensi",
-        "Anopheles gambiae",
-        "malaria parasite mosquito"
-      ]
-    },
-    {
-      "line": "Now people sleep under nets to keep mosquitoes away.",
-      "queries": [
-        "mosquito net",
-        "bed net",
-        "mosquito net bed"
-      ]
-    }
-  ],
-  "cai-lun-paper": [
-    {
-      "line": "Long ago in China, people wrote on heavy strips of bamboo.",
-      "queries": [
-        "bamboo slips",
-        "bamboo book",
-        "Chinese bamboo slips"
-      ]
-    },
-    {
-      "line": "Silk was easier to write on, but very expensive.",
-      "queries": [
-        "silk manuscript",
-        "Chinese silk painting",
-        "silk scroll"
-      ]
-    },
-    {
-      "line": "Cai Lun mashed up tree bark, old rags, and fishing nets in water.",
-      "queries": [
-        "paper pulp",
-        "papermaking pulp",
-        "traditional paper making"
-      ]
-    },
-    {
-      "line": "He scooped the mush onto a screen, and let it dry. It was paper!",
-      "queries": [
-        "papermaking screen mould",
-        "hand papermaking",
-        "traditional papermaking China"
-      ]
-    },
-    {
-      "line": "Paper was light and cheap, and spread all over the world.",
-      "queries": [
-        "old book",
-        "paper sheets",
-        "Chinese papermaking illustration"
-      ]
-    },
-    {
-      "line": "Books, drawings, and birthday cards all started with his idea!",
-      "queries": [
-        "books",
-        "children drawing crayons",
-        "stack of paper"
-      ]
-    }
-  ],
-  "lego-billund": [
-    {
-      "line": "A carpenter in Denmark couldn’t sell houses or furniture in hard times.",
-      "queries": [
-        "Billund",
-        "Danish carpenter workshop",
-        "carpenter tools wood"
-      ]
-    },
-    {
-      "line": "So he made wooden toys, like ducks and trucks. He called them LEGO: \"play well.\"",
-      "queries": [
-        "wooden toy duck",
-        "wooden toys",
-        "wooden pull toy"
-      ]
-    },
-    {
-      "line": "One day, a fire burned his workshop down. But he built it again!",
-      "queries": [
-        "old workshop",
-        "woodworking workshop",
-        "wood workshop old"
-      ]
-    },
-    {
-      "line": "Then the company made little plastic bricks. But towers kept falling apart!",
-      "queries": [
-        "early Lego bricks",
-        "Lego brick 1949",
-        "Lego bricks old"
-      ]
-    },
-    {
-      "line": "So they added tubes inside the bricks, so they click together tightly!",
-      "queries": [
-        "Lego brick underside",
-        "Lego brick bottom tubes",
-        "Lego brick"
-      ]
-    },
-    {
-      "line": "Now children everywhere build with LEGO!",
-      "queries": [
-        "Lego bricks colorful",
-        "Lego",
-        "Lego House Billund"
-      ]
-    }
-  ],
-  "samuel-slater-mill": [
-    {
-      "line": "Long ago, people spun thread by hand, one thread at a time.",
-      "queries": [
-        "spinning wheel",
-        "woman spinning wheel painting",
-        "hand spinning"
-      ]
-    },
-    {
-      "line": "In England, inventors built machines that spun many threads at once.",
-      "queries": [
-        "Arkwright water frame",
-        "spinning frame",
-        "spinning mule"
-      ]
-    },
-    {
-      "line": "Big buildings full of machines, called mills, were powered by water wheels.",
-      "queries": [
-        "Cromford Mill",
-        "water wheel mill",
-        "Masson Mill"
-      ]
-    },
-    {
-      "line": "England kept the machines secret. Nobody was allowed to take drawings away.",
-      "queries": [
-        "Belper North Mill",
-        "Strutt mill Belper",
-        "old cotton mill England"
-      ]
-    },
-    {
-      "line": "A young man named Samuel Slater memorized every part, and sailed to America!",
-      "queries": [
-        "sailing ship 18th century painting",
-        "Atlantic sailing ship painting",
-        "ship 1789"
-      ]
-    },
-    {
-      "line": "He built the machines again from memory. Soon factories were everywhere!",
-      "queries": [
-        "Slater Mill",
-        "Slater Mill Pawtucket",
-        "Old Slater Mill"
-      ]
-    }
-  ],
-  "new-zealand-women-vote-1893": [
-    {
-      "line": "Long ago, in almost every country, women weren’t allowed to vote.",
-      "queries": [
-        "ballot box",
-        "old ballot box",
-        "voting 19th century"
-      ]
-    },
-    {
-      "line": "In New Zealand, Kate Sheppard said: that’s not fair!",
-      "queries": [
-        "Kate Sheppard memorial",
-        "Kate Sheppard National Memorial",
-        "Kate Sheppard ten dollar note"
-      ]
-    },
-    {
-      "line": "Women went door to door, asking people to sign a letter to Parliament.",
-      "queries": [
-        "New Zealand countryside",
-        "New Zealand farm old",
-        "Christchurch 1890s"
-      ]
-    },
-    {
-      "line": "They glued the pages together. It was as long as two and a half football fields!",
-      "queries": [
-        "1893 women suffrage petition",
-        "suffrage petition New Zealand",
-        "suffrage petition roll"
-      ]
-    },
-    {
-      "line": "Supporters wore white flowers called camellias.",
-      "queries": [
-        "white camellia",
-        "Camellia japonica white",
-        "white camellia flower"
-      ]
-    },
-    {
-      "line": "In 1893, New Zealand women became the first to vote in their whole country!",
-      "queries": [
-        "New Zealand Parliament",
-        "Parliament Buildings Wellington",
-        "women vote 1893 New Zealand"
-      ]
-    }
-  ],
-  "taj-mahal": [
-    {
-      "line": "Long ago in India, an emperor named Shah Jahan loved his wife, Mumtaz, very much.",
-      "queries": [
-        "Mughal miniature painting",
-        "Mughal painting court",
-        "Shah Jahan miniature"
-      ]
-    },
-    {
-      "line": "When she died, he was very sad. He decided to build her the most beautiful tomb ever.",
-      "queries": [
-        "Taj Mahal mist",
-        "Taj Mahal dawn",
-        "Taj Mahal from river"
-      ]
-    },
-    {
-      "line": "Thousands of workers built it of white marble. Elephants helped carry the stones!",
-      "queries": [
-        "Indian elephant",
-        "elephant India",
-        "white marble"
-      ]
-    },
-    {
-      "line": "Its walls are decorated with flowers made of colored stones.",
-      "queries": [
-        "Taj Mahal inlay",
-        "pietra dura Taj Mahal",
-        "Taj Mahal marble inlay flowers"
-      ]
-    },
-    {
-      "line": "It changes color: pink in the morning, white at noon, gold in the evening.",
-      "queries": [
-        "Taj Mahal sunset",
-        "Taj Mahal sunrise",
-        "Taj Mahal evening"
-      ]
-    },
-    {
-      "line": "Today, the Taj Mahal is one of the most famous buildings in the world!",
-      "queries": [
-        "Taj Mahal",
-        "Taj Mahal reflection pool",
-        "Taj Mahal Agra"
+        "Iguanodon hand thumb spike",
+        "Iguanodon reconstruction",
+        "Iguanodon bernissartensis"
       ]
     }
   ]
