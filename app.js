@@ -114,7 +114,7 @@
   // ---------- Shelf ----------
   function renderShelf(sh) {
     show(
-      '<nav class="topbar"><a class="back" href="#/">← All shelves</a></nav>' +
+      '<nav class="topbar"><a class="back" href="#/">← Home</a></nav>' +
       '<header class="chapter-title"><h1>' + esc(sh.name) + '</h1></header>' +
       '<div class="tiles">' +
         sh.chapters.map(function (c) {
@@ -190,8 +190,8 @@
               addCredit(p, 'Page ' + (i + 1));
               return '<div class="kid-page"' + (i ? ' hidden' : '') + '>' +
                 '<div class="kid-picture">' +
-                  (p ? '<img src="' + esc(p.thumbUrl || p.url) + '" data-big="' + esc(bigUrl(p)) + '" alt="' + esc(p.description || '') + '"' + (i ? ' loading="lazy"' : '') + ' />' +
-                    '<span class="zoom-hint" aria-hidden="true">⤢</span>' : '') +
+                  (p ? '<span class="kid-frame"><img src="' + esc(p.thumbUrl || p.url) + '" data-big="' + esc(bigUrl(p)) + '" alt="' + esc(p.description || '') + '"' + (i ? ' loading="lazy"' : '') + ' />' +
+                    '<span class="zoom-hint" aria-hidden="true">⤢</span></span>' : '') +
                 '</div>' +
                 '<p class="kid-line">' + esc(line) + '</p>' +
               '</div>';

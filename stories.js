@@ -9,11 +9,11 @@ window.SHELVES = [
   {
     "name": "Science",
     "chapters": [
-      "Medicine",
       "Stars and Planets",
       "Planet Earth",
-      "Physics and Chemistry",
-      "Living Things"
+      "Living Things",
+      "Medicine",
+      "Physics and Chemistry"
     ]
   },
   {
