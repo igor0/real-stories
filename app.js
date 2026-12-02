@@ -188,14 +188,17 @@
     var restHtml = grown.length ? '' :
       '<div class="sp-grown sp-whole">' + (s.story || []).map(function (t) { return '<p>' + esc(t) + '</p>'; }).join('') + '</div>';
 
+    var cp = chapterCover(c);
+    var backRow = '<a class="back-row" href="' + chapterLink(c) + '">' +
+      (cp ? '<img src="' + esc(cp.thumbUrl || cp.url) + '" alt="" loading="lazy" />' : '') +
+      '<span>← Back to ' + esc(c.name) + '</span></a>';
     var endHtml = next
-      ? '<div class="sp-end"><p class="sp-end-label">Next story</p>' + tile(storyLink(next), coverPicture(next), next.title, next.when, 'tile-big') + '</div>'
+      ? '<div class="sp-end"><p class="sp-end-label">Next story</p>' + tile(storyLink(next), coverPicture(next), next.title, next.when, 'tile-big') + backRow + '</div>'
       : '<div class="sp-end"><p class="sp-end-label">The end of ' + esc(c.name) + '</p>' +
           tile(chapterLink(c), chapterCover(c), 'Back to ' + c.name, c.stories.length + ' stories', 'tile-big') + '</div>';
 
     show(
-      '<a class="close" href="' + chapterLink(c) + '" aria-label="Close story">' +
-        '<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg></a>' +
+      '<nav class="topbar"><a class="back" href="' + chapterLink(c) + '">← ' + esc(c.name) + '</a></nav>' +
       '<header class="story-title">' +
         '<h1>' + esc(s.title) + '</h1>' +
         '<p class="when">' + esc(s.when) + '</p>' +

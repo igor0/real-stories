@@ -137,17 +137,7 @@ h1 { font-weight: normal; line-height: 1.2; }
 .when { color: var(--muted); margin: 0.2rem 0 1rem; }
 
 /* The story is one long scroll: picture, children's line, grown-up text. */
-.story-page .story-title { padding: 2.25rem 3rem 0 0; }
-.close {
-  position: fixed;
-  top: max(0.75rem, env(safe-area-inset-top));
-  right: max(0.75rem, env(safe-area-inset-right));
-  z-index: 10;
-  width: 2.6rem; height: 2.6rem; border-radius: 50%;
-  display: flex; align-items: center; justify-content: center;
-  background: var(--card); color: var(--ink);
-  box-shadow: 0 1px 6px rgba(0, 0, 0, 0.15);
-}
+.story-page .story-title { padding: 0.5rem 0 0; }
 .sp { padding: 2.5rem 0 1.5rem; }
 /* A line between pictures, so each picture's words stay with it. */
 .sp + .sp { border-top: 2px solid var(--rule); }
@@ -166,7 +156,16 @@ h1 { font-weight: normal; line-height: 1.2; }
 .sp-whole { margin-top: 2.5rem; padding-top: 1.5rem; border-top: 1px solid var(--rule); }
 
 /* After the last picture: the next story in the chapter. */
-.sp-end { padding: 2.5rem 0 0; }
+.sp-end { margin-top: 1.5rem; padding: 2.5rem 0 0; border-top: 2px solid var(--rule); }
+/* A small link back to the chapter, under the next story. */
+.back-row {
+  display: flex; align-items: center; gap: 0.8rem;
+  max-width: 24rem; margin: 1rem auto 0; padding: 0.5rem;
+  border-radius: 12px; background: var(--card); border: 1px solid var(--rule);
+  font-family: var(--sans); font-weight: 600; color: var(--ink); text-decoration: none;
+}
+.back-row:hover { border-color: var(--accent); color: var(--accent); }
+.back-row img { width: 3.5rem; height: 3.5rem; object-fit: cover; border-radius: 8px; flex: none; background: var(--rule); }
 .sp-end-label { font-family: var(--sans); font-size: 1.4rem; text-align: center; margin: 0 0 0.9rem; }
 .tile-big { max-width: 24rem; margin: 0 auto; }
 .tile-big .tile-title { font-family: var(--sans); font-size: 1.35rem; }

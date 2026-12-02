@@ -119,7 +119,7 @@ window.STORIES = [
     "kids": [
       "Planets wander across the sky. Sometimes Mars even turns around and goes backwards!",
       "Long ago, people thought the Sun and planets went around the Earth.",
-      "Copernicus said: no, the Earth goes around the Sun!",
+      "Copernicus said: Earth goes around the Sun. When Earth passes Mars, Mars seems to go backwards!",
       "Many people didn’t believe him. The ground doesn’t feel like it’s moving!",
       "Tycho Brahe, a man with a metal nose, measured the planets night after night.",
       "A king gave Tycho a whole island, where he built giant tools to measure the sky.",
@@ -517,7 +517,7 @@ window.STORIES = [
       "Through telescopes, people saw fuzzy spirals in the sky.",
       "Were they little clouds nearby, or something much bigger, far away?",
       "Henrietta Leavitt measured stars on thousands of glass photos of the sky.",
-      "She found stars that blink like a slow heartbeat, which tell how far away they are.",
+      "The slower some stars blink, the brighter they really are. So a dim one must be far away!",
       "Edwin Hubble found one of those stars in the Andromeda spiral.",
       "He was so excited, he wrote “VAR!” on his photo.",
       "The spiral was a whole other galaxy, with billions of stars!",
@@ -780,7 +780,7 @@ window.STORIES = [
       "Bits flew off, and came together to make the Moon.",
       "When it was new, the Moon was much closer, and looked huge in the sky!",
       "The Moon is still slowly moving away from us, a tiny bit every year!",
-      "Astronauts left mirrors on the Moon. Scientists bounce lasers off them to measure it!"
+      "Astronauts left mirrors on the Moon. Scientists time how long laser light takes to bounce back!"
     ],
     "kidPictures": [
       [
@@ -1229,7 +1229,7 @@ window.STORIES = [
       "Nobody can dig deep enough to see the middle of the Earth.",
       "But earthquakes send waves through the whole Earth, like ripples in a pond.",
       "Machines called seismographs record the waves all around the world.",
-      "Inge Lehmann studied the waves, and found a hidden solid ball at the center!",
+      "Inge Lehmann saw waves arriving where they shouldn’t. They had bounced off a solid ball at the center!",
       "The center is iron, as hot as the Sun’s surface! It’s squeezed so hard it stays solid.",
       "The Earth has layers, like a peach: a skin, the fruit, and a pit in the middle!"
     ],
@@ -1288,8 +1288,8 @@ window.STORIES = [
     "when": "1953",
     "kids": [
       "How old is the Earth? A scientist named Clair Patterson wanted to find out.",
-      "He studied a rock from space: a meteorite.",
-      "But tiny bits of lead dust kept getting into his tests.",
+      "In rocks, a metal slowly turns into lead, like a ticking clock. He tested a space rock.",
+      "But tiny bits of lead dust from the air kept getting into his tests, and spoiling the count.",
       "So he built the cleanest lab in the world.",
       "The answer: the Earth is about four and a half billion years old!",
       "Where did all that lead come from? He found it even in the snow of Greenland.",
@@ -1550,7 +1550,7 @@ window.STORIES = [
       "Charles Darwin sailed around the world on a ship called the Beagle.",
       "On the Galápagos Islands, he saw giant tortoises.",
       "Each island had its own kinds of birds, with different beaks.",
-      "He wondered: do living things slowly change?",
+      "Baby animals are all a bit different. The ones that fit their home best survive, and have babies.",
       "He spent twenty years collecting clues. He even raised fancy pigeons!",
       "Then another explorer, Alfred Russel Wallace, had the same idea!",
       "In 1859, Darwin published a book about it. People argued about it everywhere!",
@@ -1686,7 +1686,7 @@ window.STORIES = [
       "A monk named Gregor Mendel grew peas in his garden to find out.",
       "He crossed tall pea plants with short ones.",
       "Their children were all tall. But some grandchildren were short again!",
-      "He found rules for how living things pass on their features.",
+      "Each plant gets two instructions for height, one from each parent. Tall wins, but short can hide!",
       "But nobody paid attention. Thirty-five years later, other scientists found his rules again!",
       "Today we know the instructions are in DNA, a twisty ladder in our cells!"
     ],
@@ -1815,7 +1815,7 @@ window.STORIES = [
       "A scientist named Karl von Frisch marked bees with little dots of paint.",
       "He watched them inside a hive with glass walls.",
       "When a bee came back, it did a little dance!",
-      "The dance was a map: it showed which way to fly, and how far.",
+      "The dance was a map! Its direction showed which way to fly. A longer wiggle meant farther.",
       "Dancing straight up the honeycomb means: fly toward the Sun!",
       "The other bees followed the directions, and found the flowers!"
     ],
@@ -2463,7 +2463,7 @@ window.STORIES = [
       "Milkmaids sometimes caught cowpox from their cows. It was like smallpox, but much milder.",
       "People noticed: milkmaids who had had cowpox never caught smallpox!",
       "Doctor Jenner gave cowpox to a boy named James.",
-      "James never got smallpox. Jenner named it after the Latin word for cow: vaccine!",
+      "Fighting cowpox taught James’s body to fight smallpox too. Jenner called it a vaccine, from vacca, “cow”!",
       "Some people were scared it would turn them into cows! But the vaccine spread everywhere.",
       "Health workers went village to village, giving the vaccine to everyone near a sick person.",
       "In 1977, the last person caught smallpox. It was gone for good!"
@@ -2930,7 +2930,7 @@ window.STORIES = [
       "The dog had rabies, a very dangerous sickness.",
       "Louis Pasteur had a medicine he had tested on dogs.",
       "He had never tried it on a person before.",
-      "Joseph got thirteen small shots in ten days.",
+      "Joseph got thirteen shots of weakened germs in ten days, to teach his body to fight rabies.",
       "Joseph never got rabies! Soon people came from all over the world for the medicine.",
       "When Joseph grew up, he worked right here!"
     ],
@@ -3059,7 +3059,7 @@ window.STORIES = [
     "year": 1921,
     "when": "1921–1922",
     "kids": [
-      "Some children had a sickness called diabetes.",
+      "Some children had a sickness called diabetes. Their bodies couldn’t use the sugar in their food.",
       "Doctors could only give them a tiny bit of food, so they got very thin.",
       "Then doctors in Toronto made a new medicine called insulin.",
       "A very sick five-year-old named Teddy took the train to Toronto to get it.",
@@ -3319,13 +3319,16 @@ window.STORIES = [
     "year": -250,
     "when": "About 250 BC",
     "kids": [
-      "A king had a new golden crown.",
-      "He worried that the goldsmith had cheated and mixed in silver.",
+      "A king gave a goldsmith a lump of gold, to make a golden crown.",
+      "He worried: had the goldsmith kept some gold, and mixed in cheaper silver?",
+      "The crown weighed exactly as much as the gold. So how could anyone tell?",
       "He asked a clever man named Archimedes to find out.",
-      "Climbing into his bath, Archimedes saw the water rise.",
-      "He shouted “Eureka!” That means “I found it!”",
-      "A crown with silver in it pushes away more water. The goldsmith had cheated!",
-      "Water pushes up on things. That’s how a giant steel ship can float!"
+      "Gold is very heavy. Silver the same size weighs only about half as much!",
+      "So silver would make the crown a bit bigger. But how do you measure a twisty crown?",
+      "Climbing into a full bath, Archimedes saw water spill over the sides.",
+      "“Eureka!” he shouted. “I found it!” Anything in water pushes out its own size in water.",
+      "The crown spilled more water than gold just as heavy. It was too big. Silver was hidden inside!",
+      "Archimedes also found that water pushes up on things. That’s how a giant steel ship floats!"
     ],
     "connectsTo": [
       "sinking-and-recovery-of-the-vasa"
@@ -3351,29 +3354,41 @@ window.STORIES = [
         "File:Gold-silver-quartz mass (17035579292).jpg"
       ],
       [
+        "File:Bronze Balance Scale (27683996893).jpg"
+      ],
+      [
         "File:Domenico-Fetti Archimedes 1620.jpg"
       ],
       [
-        "File:Eurêka - Archimède.jpg"
+        "File:Silver and gold ingots.JPG"
+      ],
+      [
+        "File:Golden chaplet of Macedonian tombs replica.jpg"
       ],
       [
         "File:Fotothek df tg 0001216 Mechanik ^ Kraft ^ Auftrieb ^ Gewicht.jpg"
       ],
       [
-        "File:Arashmidos Test.png"
+        "File:Eurêka - Archimède.jpg"
+      ],
+      [
+        "File:Archimedes water balance.gif"
       ],
       [
         "File:MSC HARMONY III (container ship, 2006) in Port Koper (SIKOP, 2024).jpg"
       ]
     ],
     "grown": [
-      "More than 2,200 years ago, King Hiero of Syracuse, a Greek city on the island of Sicily, gave a goldsmith a lump of pure gold to make a golden crown, a wreath of leaves to offer to the gods. When the crown came back it was beautiful, and it weighed exactly the same as the gold.",
-      "But the king had heard a rumor: maybe the goldsmith had kept some of the gold and mixed in cheaper silver instead. How could anyone tell, without melting down a sacred crown?",
-      "The king asked the cleverest man in the city, Archimedes, a mathematician and inventor.",
-      "The famous story, written down about two hundred years later, says that Archimedes was puzzling over it as he climbed into a full bath. As he sank in, water spilled over the sides. Anything you put into water pushes some water out of the way, exactly as much as its own size.",
-      "Suddenly he saw the answer. According to the story, he was so excited that he jumped out of the bath and ran through the streets without his clothes, shouting \"Eureka!\", \"I have found it!\"",
-      "Silver is lighter than gold, so a lump of silver is bigger than a lump of gold of the same weight. A crown with silver mixed in would be a little bigger than pure gold, and would push away more water. Archimedes tested it, and it did. The goldsmith had cheated. Historians aren’t sure the bath part happened, but the idea is real.",
-      "Archimedes also worked out that water pushes up on anything in it, and an object floats if it can push aside its own weight of water before it sinks. That is why a giant steel ship can float: its hollow shape pushes aside a huge amount of water. You feel the same push when you float in a pool."
+      "More than 2,200 years ago, King Hiero of Syracuse, a Greek city on the island of Sicily, weighed out a lump of pure gold and gave it to a goldsmith to make a golden crown, a wreath of leaves to offer to the gods.",
+      "When the crown came back, it was beautiful. But the king heard a rumor: maybe the goldsmith had kept some of the gold for himself, and mixed in cheaper silver to make up the difference.",
+      "The king weighed the crown on a balance. It weighed exactly the same as the gold he had handed over, so weighing alone couldn’t tell. And he didn’t want to melt down or scratch a crown made for the gods to find out.",
+      "The king asked the cleverest man in the city, Archimedes, a mathematician and inventor, to solve the puzzle without harming the crown.",
+      "Archimedes knew that every material has its own heaviness for its size. Today we call this density. Gold is very dense: a cube of gold weighs almost twice as much as a cube of silver the same size. Put the other way around, if you have a piece of gold and a piece of silver that weigh the same, the silver piece is almost twice as big.",
+      "So if the goldsmith had swapped some gold for an equal weight of silver, the crown would weigh the same, but it would take up a bit more room. If Archimedes could measure exactly how much room the crown took up, its volume, he could compare it with a lump of pure gold of the same weight. A cube is easy to measure with a ruler. But a crown is twisty and full of thin leaves.",
+      "The famous story, written down by a Roman author named Vitruvius about two hundred years later, says that Archimedes was puzzling over this as he climbed into a full bath. As he sank in, water spilled over the sides. The more of his body went into the water, the more spilled out.",
+      "Suddenly he saw the answer. Anything you put into water pushes some water out of the way, exactly as much as its own volume. That works for any shape, however twisty. According to the story, he was so excited that he jumped out of the bath and ran home through the streets without his clothes, shouting \"Eureka!\", Greek for \"I have found it!\"",
+      "Vitruvius says Archimedes filled a bowl to the brim, lowered in the crown, and measured how much water spilled out. Then he filled it again, and did the same with a lump of pure gold that weighed exactly as much as the crown. The crown pushed out more water than the gold. It was bigger, so it had to contain something lighter than gold: the goldsmith had cheated. Historians aren’t sure this exactly happened. The difference would be small: for a crown of about a kilogram with a quarter of the gold swapped for silver, it would be only a couple of spoonfuls of water. Centuries later, Galileo suggested Archimedes may have used a cleverer way: hang the crown and a lump of pure gold from the two ends of a balance, and lower both into water. Water pushes up harder on the bigger one, so the crown’s side would rise.",
+      "That upward push is a real discovery of Archimedes, written in his own book, On Floating Bodies. Water pushes up on anything in it, as hard as the weight of the water it pushes aside. A thing floats if it can push aside its own weight of water before it sinks. That is why a giant steel ship can float: its hollow shape pushes aside a huge amount of water. You feel the same push when you float in a pool."
     ]
   },
   {
@@ -3642,7 +3657,7 @@ window.STORIES = [
       "In a storm, he flew a kite with a metal key on the string.",
       "A spark jumped from the key. Lightning is electricity!",
       "It was very dangerous. Never, ever try it!",
-      "He invented the lightning rod to keep buildings safe."
+      "He invented the lightning rod: a metal rod and wire carry the lightning safely into the ground."
     ],
     "connectsTo": [
       "galvani-frog-legs-volta-battery",
@@ -3840,9 +3855,9 @@ window.STORIES = [
       "He got a job washing bottles for a famous scientist, and learned everything.",
       "People knew electricity could make a magnet. Could a magnet make electricity?",
       "For years he tried, and nothing happened.",
-      "Then he pushed a magnet into a coil of wire, and electricity flowed!",
+      "Then he pushed a magnet into a coil of wire. While the magnet moved, electricity flowed!",
       "He spun a copper disc next to a magnet. It made electricity, on and on!",
-      "Power stations still make electricity this way today."
+      "Power stations still spin magnets inside coils of wire, to make the electricity in your home."
     ],
     "connectsTo": [
       "galvani-frog-legs-volta-battery",
@@ -3904,7 +3919,7 @@ window.STORIES = [
       "Wilhelm Röntgen was doing an experiment in a dark room.",
       "Across the room, a screen began to glow!",
       "Invisible rays were passing right through paper and wood!",
-      "He took a picture of his wife’s hand. It showed her bones and her ring!",
+      "The rays went through his wife’s skin, but not her bones or ring. They made shadows!",
       "He called them X-rays, because X means “unknown.”",
       "At first, people didn’t know lots of X-rays can hurt. Now we use tiny, safe amounts.",
       "Today, doctors use X-rays to see broken bones."
@@ -4033,7 +4048,7 @@ window.STORIES = [
     "kids": [
       "Long ago, sailors at sea often didn’t know exactly where they were.",
       "Ships got lost, or crashed onto rocks.",
-      "A clock showing the time back home could help them find where they were.",
+      "A clock kept home time. Noon at sea, but three o’clock at home? You’re far west!",
       "The government offered a giant prize to anyone who could solve it.",
       "But clocks went wrong on rocking ships. John Harrison spent forty years building better ones.",
       "His first sea clock was big and heavy, full of springs and swinging balances.",
@@ -4102,7 +4117,7 @@ window.STORIES = [
     "when": "1769–1829",
     "kids": [
       "Long ago, mines kept filling up with water.",
-      "Boiling water makes steam, which pushes hard. Steam engines used it to pump the water out.",
+      "Steam engines used boiling water to move a giant beam up and down, pumping the water out.",
       "Then people put steam engines on wheels. Trains!",
       "In 1829, steam trains had a race to win a prize.",
       "One racer wasn’t a steam engine at all. It was a horse, walking on a moving floor!",
@@ -4302,7 +4317,7 @@ window.STORIES = [
     "kids": [
       "Long ago, buildings weren’t very tall. Nobody wanted to climb so many stairs!",
       "Elevators hung on ropes. What if the rope broke?",
-      "Elisha Otis invented a brake that would catch it.",
+      "Elisha Otis invented a brake: if the rope broke, a spring pushed hooks into notches in the wall.",
       "In front of a crowd, he had the rope cut.",
       "The elevator stopped. “All safe!” he said.",
       "In 1857, the first safe elevator for people went into a store in New York.",
@@ -4647,8 +4662,8 @@ window.STORIES = [
     "when": "1879",
     "kids": [
       "Long ago, people lit candles and oil lamps at night.",
-      "Inventors made glowing electric lights, but they burned out almost at once.",
-      "Thomas Edison and his helpers set out to make a light that would last.",
+      "Electricity makes a thin thread glow hot. But the glowing thread burned up almost at once.",
+      "Thomas Edison and his helpers pumped the air out of the bulbs, so the thread couldn’t catch fire.",
       "They tried thousands of threads: paper, wood, cotton, grass. Again and again, the bulbs burned out.",
       "At last, a baked cotton thread glowed for more than thirteen hours!",
       "Then they tried bamboo. It glowed for more than a thousand hours!",
@@ -4851,7 +4866,7 @@ window.STORIES = [
     "when": "1903",
     "kids": [
       "Two brothers, Wilbur and Orville Wright, fixed bicycles.",
-      "They watched birds to learn how to balance in the air.",
+      "Birds twist their wingtips to balance. So the brothers built wings that could twist!",
       "They tested gliders on windy sand dunes.",
       "They built a little wind tunnel to test wing shapes.",
       "No one made a light enough engine, so their mechanic built one in six weeks.",
@@ -4922,7 +4937,7 @@ window.STORIES = [
       "Then people tried again. But mosquitoes made the workers sick.",
       "A doctor got rid of the mosquitoes, and the digging went on.",
       "Workers blasted a path through the mountains, with dynamite and steam shovels.",
-      "Giant water steps, called locks, lift ships up and down.",
+      "Locks are giant bathtubs. Water pours in and floats the ship up, or drains out to lower it.",
       "In 1914, the first ship sailed from one ocean to the other!"
     ],
     "connectsTo": [
@@ -5114,7 +5129,7 @@ window.STORIES = [
     "kids": [
       "Long ago, weaving a pattern into cloth was slow work.",
       "Joseph Jacquard made cards with holes, to tell a loom what to weave.",
-      "Holes in different places made different patterns!",
+      "Where there was a hole, a rod poked through and lifted a thread. The holes made the pattern!",
       "One woven picture needed 24,000 cards!",
       "Ada Lovelace said a machine with cards could weave numbers, the way a loom weaves flowers.",
       "Counting everyone in America by hand took eight years! So people tried cards with holes.",
@@ -5252,10 +5267,10 @@ window.STORIES = [
     "when": "1946–1958",
     "kids": [
       "The first computers were so big they filled a whole room!",
-      "They used thousands of glowing glass tubes.",
+      "They used thousands of glowing glass tubes as switches, turning electricity on and off.",
       "To give it a new job, people plugged in hundreds of cables by hand!",
       "Once, a moth got stuck inside a computer. It was a real bug!",
-      "Then scientists invented the tiny transistor.",
+      "Then scientists invented the transistor: a tiny switch, made of crystal, that never burned out.",
       "Later, they put many transistors together on one little chip.",
       "Today, a tiny chip has billions of switches!",
       "A phone is millions of times more powerful than that room-sized computer!"
@@ -5459,11 +5474,11 @@ window.STORIES = [
       "In 1957, the first satellite beeped as it flew around the Earth.",
       "Scientists listened to the beeps.",
       "As it came closer, the beeps sounded higher, like a passing ambulance siren!",
-      "Then they turned the idea around: satellites could tell you where YOU are!",
+      "Then they turned it around: if you know where the satellite is, its beeps tell where YOU are!",
       "Today, about thirty GPS satellites circle the Earth.",
       "Each one has a super-accurate clock.",
       "Einstein said clocks up high tick a tiny bit faster. GPS has to fix that every day!",
-      "A phone listens to several satellites, and knows where it is!"
+      "A phone hears the time from several satellites. The tiny delays tell it exactly where it is!"
     ],
     "connectsTo": [
       "john-harrison-longitude-clocks",
@@ -5790,7 +5805,7 @@ window.STORIES = [
     "kids": [
       "In 1957, a rocket blasted off with a shiny ball on top.",
       "The ball was called Sputnik. It had four long antennas.",
-      "It flew around and around the Earth!",
+      "It went so fast that it kept falling around the Earth, without ever hitting the ground!",
       "It went “beep, beep, beep” on the radio.",
       "People looked up at night to see it go by.",
       "After three months, it fell back down, and burned up like a shooting star.",
@@ -5920,7 +5935,7 @@ window.STORIES = [
       "“Let’s go!” he called, as the rocket lifted off.",
       "He was the first person ever to go to space!",
       "He flew all the way around the Earth, in less than two hours.",
-      "Coming back, the outside of his spaceship got so hot it glowed!",
+      "Coming back, it rushed into the air so fast that the air around it glowed red hot!",
       "High above the ground, he jumped out, and came down by parachute in a field.",
       "A farmer saw him. “Don’t be afraid,” he said. “I’ve come from space!”"
     ],
@@ -5984,7 +5999,7 @@ window.STORIES = [
       "Alexei Leonov wanted to do something no one had ever done.",
       "In 1965, he floated out of his spaceship, into space!",
       "He was the first person ever to take a spacewalk.",
-      "But his spacesuit puffed up like a balloon, and he couldn’t get back in!",
+      "With no air outside, his suit puffed up like a balloon. He couldn’t get back in!",
       "He let some air out of his suit, and squeezed back inside.",
       "Then they landed in the wrong place: a snowy forest! They waited two cold nights for help.",
       "He had taken colored pencils, and made the first drawing in space!",
@@ -6666,7 +6681,7 @@ window.STORIES = [
       "Vikings tried to live there. A baby was born! But after a few years, they went home.",
       "Old stories told all this. But was it true?",
       "In 1960, explorers found the Vikings’ houses in Canada!",
-      "Scientists even found the exact year they cut the wood: 1021, a thousand years ago!"
+      "A storm on the Sun marked one tree ring. Counting from it, the wood was cut in 1021!"
     ],
     "connectsTo": [
       "columbus-size-of-the-world-1492"
@@ -6722,7 +6737,7 @@ window.STORIES = [
       "Other Norse sailors followed and tried to settle in Vinland, bringing cattle. A baby boy named Snorri was born there, the first European child born in America. But they quarreled and fought with the people who already lived there, and after a few years they gave up and sailed home.",
       "For centuries, many people thought Vinland was just a legend. The sagas were exciting stories, written long after the events, and nobody had ever found a trace of the Norse in America.",
       "In 1960, a Norwegian explorer, Helge Ingstad, and his wife, the archaeologist Anne Stine Ingstad, searched the coasts for a place that matched the sagas. At the northern tip of Newfoundland, in Canada, a local man led them to some grassy bumps by the shore. Underneath were the remains of eight Norse buildings with walls of turf, like houses in Iceland.",
-      "They found iron boat nails, a bronze cloak pin and a stone for spinning wool. In 2021, scientists found that some of the wood had been cut with metal tools, which the local people didn’t have, in exactly the year 1021. L’Anse aux Meadows is the only Norse settlement ever found in the Americas: proof they arrived almost five hundred years before Columbus."
+      "They found iron boat nails, a bronze cloak pin and a stone for spinning wool. In 2021, scientists found that some of the wood had been cut with metal tools, which the local people didn’t have, in exactly the year 1021. How could they know the year? In 993, a huge storm on the Sun showered the Earth with particles that left a tiny chemical mark in that year’s tree ring, in trees all over the world. Scientists found the mark in the wood and counted the rings after it, to the outermost ring, the year the tree was cut: 1021. L’Anse aux Meadows is the only Norse settlement ever found in the Americas: proof they arrived almost five hundred years before Columbus."
     ]
   },
   {
@@ -7064,7 +7079,7 @@ window.STORIES = [
     "kids": [
       "Once in a long while, the planet Venus crosses the Sun, like a tiny black dot.",
       "Captain Cook sailed to the island of Tahiti, to watch it.",
-      "On the big day, the sky was clear. They timed Venus as it crossed.",
+      "They timed Venus crossing. Times from far-apart places showed how far away the Sun is!",
       "There he met Tupaia, a wise navigator who found islands by the stars and the waves.",
       "Tupaia joined the ship, and guided it to islands no one else on board knew.",
       "He drew a map of dozens of islands, from memory!",
@@ -8464,7 +8479,7 @@ window.STORIES = [
       "For many hundreds of years, nobody could read them.",
       "Then soldiers found a stone with writing in three kinds of script.",
       "One kind was Greek, which scholars could read!",
-      "The names of kings were inside little ovals. That gave the first clues!",
+      "Kings’ names were inside ovals. Matching them with the Greek names showed what sound each picture made!",
       "A young man named Champollion worked on the puzzle for years.",
       "When he figured it out, he shouted “I’ve got it!”, and fainted!",
       "Now we can read hieroglyphs."
@@ -8518,7 +8533,7 @@ window.STORIES = [
       "But by about AD 400, the last people who could read them were gone. For fourteen hundred years, nobody in the world could understand a single word. Some scholars guessed the pictures were secret symbols full of hidden wisdom.",
       "In July 1799, French soldiers who had invaded Egypt were rebuilding an old fort near the town of Rashid, which Europeans called Rosetta. In the wall they found a large slab of dark stone covered in writing. It had the same message written three times, in three scripts: hieroglyphs at the top; Demotic, the everyday handwriting of Egypt, in the middle; and ancient Greek at the bottom.",
       "Scholars could read Greek. It was a decree from 196 BC about honoring a young king, Ptolemy V. If the same words were in all three scripts, the Greek could be used as a key to unlock the others. The British took the stone, which is now in the British Museum in London, and copies were sent to scholars across Europe.",
-      "It was still a fiendish puzzle. An English scientist, Thomas Young, worked out that some hieroglyphs inside oval rings, called cartouches, spelled the names of kings, like Ptolemy.",
+      "It was still a fiendish puzzle. An English scientist, Thomas Young, worked out that some hieroglyphs inside oval rings, called cartouches, spelled the names of kings, like Ptolemy. The Greek text on the stone mentioned Ptolemy too, so the pictures inside the oval had to spell out the sounds P-T-O-L-M-Y-S, the way he is named in Greek. Each picture was a clue to a sound, and other royal names, like Cleopatra, which shares some of the same letters, helped check the guesses.",
       "A young Frenchman named Jean-François Champollion had been fascinated by Egypt since he was a boy, and had learned many languages, including Coptic, a late form of the Egyptian language. Comparing royal names like Ptolemy and Cleopatra, he worked out the sounds of many signs. Then he realized the key secret: some signs stood for sounds, like letters, and others for whole ideas.",
       "On September 14, 1822, Champollion reportedly rushed into his brother’s office, shouted \"Je tiens l’affaire!\", \"I’ve got it!\", and fainted from excitement. Soon he could read whole hieroglyphic texts.",
       "The voices of ancient Egypt could be heard again: their prayers, stories, letters and lists. Today, \"a Rosetta Stone\" means any key that unlocks a mystery."
@@ -9253,7 +9268,7 @@ window.STORIES = [
       "Around it, there was once a huge city.",
       "But the jungle grew over it, and hid it.",
       "Scientists flew over it, shining lasers down through the trees.",
-      "The lasers made a map of the ground under the jungle!",
+      "Some laser flashes slipped between the leaves and bounced off the ground. That made a map!",
       "They found streets, ponds, and canals of a lost city!",
       "Now people use lasers to find lost cities in jungles all over the world."
     ],
@@ -13047,7 +13062,7 @@ window.STORIES = [
       "Romans wrote numbers with letters, like X for ten.",
       "That made sums very hard!",
       "In India, people used just ten signs, including zero.",
-      "Zero means “nothing here.” It made math much easier!",
+      "Zero holds an empty place. 1 and 0 make ten, and 1, 0, 0 make a hundred!",
       "A scholar in Baghdad wrote a book about the new numbers.",
       "Traders and scholars carried these numbers to Europe.",
       "Today, everyone uses them, even computers!"
@@ -13242,7 +13257,7 @@ window.STORIES = [
       "It takes 365 days, plus almost a quarter of a day.",
       "Julius Caesar fixed the calendar. One year was 445 days long!",
       "So we add an extra day every four years: February 29!",
-      "But the old calendar still slowly drifted, until it was ten days off.",
+      "But a quarter day was a tiny bit too much. The calendar drifted ten days off!",
       "In 1582, ten days were skipped. The day after October 4 was October 15!",
       "Now our calendar stays in step with the seasons."
     ],
@@ -13305,7 +13320,7 @@ window.STORIES = [
     "kids": [
       "Long ago, food went bad quickly, with no fridges to keep it cold.",
       "The French government offered a prize for a way to keep food fresh.",
-      "A cook put food in jars, sealed them, and boiled them.",
+      "A cook sealed food in jars, then boiled them. Boiling kills the germs that spoil food!",
       "Then people started using cans made of metal.",
       "Explorers took cans on long trips to the icy Arctic.",
       "But nobody had invented a can opener yet! They used a hammer.",
