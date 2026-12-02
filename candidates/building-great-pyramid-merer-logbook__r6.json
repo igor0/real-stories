@@ -1,0 +1,84 @@
+[
+  {
+    "line": "They dragged blocks on wooden sledges, pouring water on the sand to make it slide!",
+    "candidates": [
+      {
+        "file": "BD Funeral.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/BD_Funeral.jpg/960px-BD_Funeral.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 3636,
+        "height": 684,
+        "description": "Facsimile of a vignette from the Book of the Dead of Ani. Ani's mummy is carried in the funeral procession. At the far right are the oxen pulling the bier on it",
+        "license": "Public domain",
+        "query": "Egyptian sledge transport painting"
+      },
+      {
+        "file": "C+B-Egypt-Fig8-DraggingDhnthotepStatue.PNG",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/2/2f/C%2BB-Egypt-Fig8-DraggingDhnthotepStatue.PNG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 892,
+        "height": 403,
+        "description": "An illustration from the Encyclopaedia Biblica, a 1903 publication which is now in the public domain. Fig. 8 for article \"Egypt\". Image of Dragging a statue of ",
+        "license": "Public domain",
+        "query": "Djehutihotep statue sledge"
+      }
+    ]
+  },
+  {
+    "line": "Once, the pyramid was covered in smooth white stone that gleamed in the sun!",
+    "candidates": [
+      {
+        "file": "Pyramid of Khafre, south-west corner.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Pyramid_of_Khafre%2C_south-west_corner.jpg/960px-Pyramid_of_Khafre%2C_south-west_corner.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 2592,
+        "height": 1944,
+        "description": "The Pyramid of Khafre at Giza (also called the Second Pyramid, and Pyramid of Chefren) is the second largest of the three main pyramids in the Giza Necropolis b",
+        "license": "CC BY 2.0",
+        "query": "Pyramid of Khafre casing stones"
+      },
+      {
+        "file": "Alig Khafre Pyramid top 437.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Alig_Khafre_Pyramid_top_437.jpg/960px-Alig_Khafre_Pyramid_top_437.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 2560,
+        "height": 1920,
+        "description": "Top of the Khafre's Pyramid",
+        "license": "CC BY-SA 3.0",
+        "query": "Khafre pyramid top"
+      },
+      {
+        "file": "Great Pyramid Casing Stone Size Comparison.png",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Great_Pyramid_Casing_Stone_Size_Comparison.png/960px-Great_Pyramid_Casing_Stone_Size_Comparison.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1220,
+        "height": 1044,
+        "description": "Comparison between casing stones from the Great Pyramid of Giza.",
+        "license": "CC0",
+        "query": "pyramid casing stones"
+      },
+      {
+        "file": "Khafre's Pyramid at Giza (2427492641).jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Khafre%27s_Pyramid_at_Giza_%282427492641%29.jpg/960px-Khafre%27s_Pyramid_at_Giza_%282427492641%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1944,
+        "height": 2592,
+        "description": "The Pyramid of Khafre at Giza (also called the Second Pyramid, and Pyramid of Chefren) is the second largest of the three main pyramids in the Giza Necropolis b",
+        "license": "CC BY 2.0",
+        "query": "Pyramid of Khafre casing stones"
+      },
+      {
+        "file": "Top of the Khafre's Pyramid - panoramio.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Top_of_the_Khafre%27s_Pyramid_-_panoramio.jpg/960px-Top_of_the_Khafre%27s_Pyramid_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 3296,
+        "height": 2472,
+        "description": "Top of the Khafre's Pyramid",
+        "license": "CC BY 3.0",
+        "query": "Khafre pyramid top"
+      },
+      {
+        "file": "Pyramid of Menkaura, casing stones - DPLA - d6a0d5bce35b2e0f49ad6cf9fb6899f7.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Pyramid_of_Menkaura%2C_casing_stones_-_DPLA_-_d6a0d5bce35b2e0f49ad6cf9fb6899f7.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 800,
+        "height": 651,
+        "description": "Title from item.; Number on item: 34.; Number on item: 9566.; Date supplied by cataloger.",
+        "license": "Public domain",
+        "query": "pyramid casing stones"
+      }
+    ]
+  }
+]

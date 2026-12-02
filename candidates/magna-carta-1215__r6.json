@@ -1,0 +1,61 @@
+[
+  {
+    "line": "Four copies from long ago still exist. You can go and see them!",
+    "candidates": [
+      {
+        "file": "Magna Carta Lincoln Castle 02.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Magna_Carta_Lincoln_Castle_02.jpg/960px-Magna_Carta_Lincoln_Castle_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 6960,
+        "height": 4640,
+        "description": "Magna Carta Lincoln Castle",
+        "license": "CC BY-SA 4.0",
+        "query": "Magna Carta Lincoln Castle"
+      },
+      {
+        "file": "Salisbury Cathedral - Magna Carta 800 - geograph.org.uk - 5260450.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Salisbury_Cathedral_-_Magna_Carta_800_-_geograph.org.uk_-_5260450.jpg/960px-Salisbury_Cathedral_-_Magna_Carta_800_-_geograph.org.uk_-_5260450.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 2560,
+        "height": 1920,
+        "description": "Salisbury Cathedral - Magna Carta 800",
+        "license": "CC BY-SA 2.0",
+        "query": "Magna Carta Salisbury Cathedral"
+      },
+      {
+        "file": "Vintage Vehicle Rally, Lincoln Castle, Lincoln - geograph.org.uk - 843444.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/1/14/Vintage_Vehicle_Rally%2C_Lincoln_Castle%2C_Lincoln_-_geograph.org.uk_-_843444.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 640,
+        "height": 480,
+        "description": "Vintage Vehicle Rally, Lincoln Castle, Lincoln A fine collection of vehicles on a site that was once occupied by the Romans. In 1086, William the Conqueror had ",
+        "license": "CC BY-SA 2.0",
+        "query": "Magna Carta 1215 Lincoln"
+      },
+      {
+        "file": "Magna Carta Lincoln Castle 04.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Magna_Carta_Lincoln_Castle_04.jpg/960px-Magna_Carta_Lincoln_Castle_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 6960,
+        "height": 4640,
+        "description": "Magna Carta Lincoln Castle",
+        "license": "CC BY-SA 4.0",
+        "query": "Magna Carta Lincoln Castle"
+      },
+      {
+        "file": "Salisbury - Magna Carta Figures - geograph.org.uk - 5260444.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Salisbury_-_Magna_Carta_Figures_-_geograph.org.uk_-_5260444.jpg/960px-Salisbury_-_Magna_Carta_Figures_-_geograph.org.uk_-_5260444.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 2560,
+        "height": 1920,
+        "description": "Salisbury - Magna Carta Figures",
+        "license": "CC BY-SA 2.0",
+        "query": "Magna Carta Salisbury Cathedral"
+      },
+      {
+        "file": "Vintage Vehicle Rally, Lincoln Castle, Lincoln - geograph.org.uk - 844933.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Vintage_Vehicle_Rally%2C_Lincoln_Castle%2C_Lincoln_-_geograph.org.uk_-_844933.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 640,
+        "height": 480,
+        "description": "Vintage Vehicle Rally, Lincoln Castle, Lincoln Just opposite the Exhibition Centre, which houses the original 1215 Lincoln Magna Carta, I came across this four-",
+        "license": "CC BY-SA 2.0",
+        "query": "Magna Carta 1215 Lincoln"
+      }
+    ]
+  }
+]

@@ -1,0 +1,61 @@
+[
+  {
+    "line": "She was hurt by an arrow, but came back to the fight!",
+    "candidates": [
+      {
+        "file": "Arrows in Cosmeston Medieval Village (4706).jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Arrows_in_Cosmeston_Medieval_Village_%284706%29.jpg/960px-Arrows_in_Cosmeston_Medieval_Village_%284706%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 4288,
+        "height": 2848,
+        "description": "Arrows in Cosmeston Medieval Village",
+        "license": "CC BY-SA 4.0",
+        "query": "medieval arrows"
+      },
+      {
+        "file": "Lt Col Jack Churchill.tif",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Lt_Col_Jack_Churchill.tif/lossy-page1-960px-Lt_Col_Jack_Churchill.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1493,
+        "height": 1521,
+        "description": "Lt-Col Jack Churchill",
+        "license": "Public domain",
+        "query": "longbow arrows"
+      },
+      {
+        "file": "A cast iron bodkin arrowhead, dating from the 13th-15th centuries. (FindID 79013).jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/4/49/A_cast_iron_bodkin_arrowhead%2C_dating_from_the_13th-15th_centuries._%28FindID_79013%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 295,
+        "height": 535,
+        "description": "A cast iron bodkin arrowhead (length: 58mm; width at the square-sectioned base of the head: 10.1mm; weight: 15.32g) with a lanceolate bodkin head of square sect",
+        "license": "CC BY-SA 4.0",
+        "query": "arrow medieval bodkin"
+      },
+      {
+        "file": "Arches and arrows at Turku medieval festival.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Arches_and_arrows_at_Turku_medieval_festival.jpg/960px-Arches_and_arrows_at_Turku_medieval_festival.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 4608,
+        "height": 3456,
+        "description": "Medieval weaponry at Turku medieval festival.",
+        "license": "CC0",
+        "query": "medieval arrows"
+      },
+      {
+        "file": "Longbow arrow.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Longbow_arrow.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 661,
+        "height": 152,
+        "description": "longbow with wooden arrow",
+        "license": "CC BY-SA 3.0",
+        "query": "longbow arrows"
+      },
+      {
+        "file": "Medieval Iron arrowhead (FindID 838739).jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Medieval_Iron_arrowhead_%28FindID_838739%29.jpg/960px-Medieval_Iron_arrowhead_%28FindID_838739%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 3805,
+        "height": 3686,
+        "description": "A cast iron 'bodkin' arrowhead of medieval date (c. 1250 - 1500). The arrowhead is formed of a triangular shaped blade which tapers to a point, and emerges from",
+        "license": "CC BY 2.0",
+        "query": "arrow medieval bodkin"
+      }
+    ]
+  }
+]

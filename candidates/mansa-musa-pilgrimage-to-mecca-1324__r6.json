@@ -1,0 +1,84 @@
+[
+  {
+    "line": "Camels carried gold north across the desert, and brought back salt, which was precious too!",
+    "candidates": [
+      {
+        "file": "Tombouctou-Le sel en barres arrive par caravanes.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Tombouctou-Le_sel_en_barres_arrive_par_caravanes.jpg/960px-Tombouctou-Le_sel_en_barres_arrive_par_caravanes.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1622,
+        "height": 1060,
+        "description": "*François-Edmond Fortier, Tombouctou. Le sel en barres de 30 kil. environ, article important de commerce au Soudan, arrive par caravanes à Tombouctou. Afrique O",
+        "license": "Public domain",
+        "query": "salt caravan Mali"
+      },
+      {
+        "file": "Tombouctou-Arrivée d'une caravane de sel (AOF).jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Tombouctou-Arriv%C3%A9e_d%27une_caravane_de_sel_%28AOF%29.jpg/960px-Tombouctou-Arriv%C3%A9e_d%27une_caravane_de_sel_%28AOF%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1623,
+        "height": 1032,
+        "description": "*François-Edmond Fortier, Tombouctou. Arrivée d'une caravane de sel. Le sel en barres de 30 k. environ vient de Taoudennit, à 20 jours au nord de Tombouctou. Af",
+        "license": "Public domain",
+        "query": "salt caravan Mali"
+      }
+    ]
+  },
+  {
+    "line": "In 2012, librarians secretly carried thousands of the old books to safety!",
+    "candidates": [
+      {
+        "file": "Timbuktu-manuscripts-astronomy-mathematics.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Timbuktu-manuscripts-astronomy-mathematics.jpg/960px-Timbuktu-manuscripts-astronomy-mathematics.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1024,
+        "height": 683,
+        "description": "Image of Timbuktu manuscripts.",
+        "license": "Public domain",
+        "query": "Timbuktu manuscripts"
+      },
+      {
+        "file": "CEDRHAB Timbuktu.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/CEDRHAB_Timbuktu.jpg/960px-CEDRHAB_Timbuktu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 2490,
+        "height": 1512,
+        "description": "CEDRHAB in Timbuktu CEDRHAB stands for \"centre de recherches historiques ahmed baba,\" a facility that seeks to preserve and restore thousands of gorgeous ancien",
+        "license": "CC BY 2.0",
+        "query": "Ahmed Baba Institute Timbuktu"
+      },
+      {
+        "file": "Ta'rikh al-Fattash Mamma Haidara Library 34122 n02.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Ta%27rikh_al-Fattash_Mamma_Haidara_Library_34122_n02.jpg/960px-Ta%27rikh_al-Fattash_Mamma_Haidara_Library_34122_n02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 4461,
+        "height": 5948,
+        "description": "",
+        "license": "Public domain",
+        "query": "Timbuktu manuscript library"
+      },
+      {
+        "file": "Loc timbuktu manuscripts amm0001rs.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/4/41/Loc_timbuktu_manuscripts_amm0001rs.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 476,
+        "height": 640,
+        "description": "Manuscript of Nasir al-Din Abu al-Abbas Ahmad ibn al-Hajj al-Amin al-Tawathi al-Ghalawi's Kashf al-Ghummah fi Nafa al-Ummah. From Mamma Haidara Commemorative Li",
+        "license": "Public domain",
+        "query": "Timbuktu manuscripts"
+      },
+      {
+        "file": "Ahmad Baba crater EW0232373246G.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/6/65/Ahmad_Baba_crater_EW0232373246G.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 711,
+        "height": 711,
+        "description": "Date acquired: December 14, 2011 Image Mission Elapsed Time (MET): 232373246 Image ID: 1136317 Instrument: Wide Angle Camera (WAC) of the Mercury Dual Imaging S",
+        "license": "Public domain",
+        "query": "Ahmed Baba Institute Timbuktu"
+      },
+      {
+        "file": "Folio Quran Maghrebi script Mamma Haidara Library 34119.jpeg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Folio_Quran_Maghrebi_script_Mamma_Haidara_Library_34119.jpeg/960px-Folio_Quran_Maghrebi_script_Mamma_Haidara_Library_34119.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 5189,
+        "height": 4625,
+        "description": "",
+        "license": "Public domain",
+        "query": "Timbuktu manuscript library"
+      }
+    ]
+  }
+]

@@ -1,0 +1,61 @@
+[
+  {
+    "line": "A story says they hid in a cave. A spider spun a web over the door, so searchers passed by!",
+    "candidates": [
+      {
+        "file": "Spider web Luc Viatour.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Spider_web_Luc_Viatour.jpg/960px-Spider_web_Luc_Viatour.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 3160,
+        "height": 2373,
+        "description": "Dew on a spider's web in the morning.",
+        "license": "CC BY-SA 3.0",
+        "query": "spider web"
+      },
+      {
+        "file": "Dew on spider web Luc Viatour.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Dew_on_spider_web_Luc_Viatour.jpg/960px-Dew_on_spider_web_Luc_Viatour.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1620,
+        "height": 1620,
+        "description": "Spider web at sunrise",
+        "license": "CC BY-SA 3.0",
+        "query": "spider web dew"
+      },
+      {
+        "file": "The American Museum journal (c1900-(1918)) (17537712294).jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/4/4b/The_American_Museum_journal_%28c1900-%281918%29%29_%2817537712294%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 900,
+        "height": 2580,
+        "description": "Title: The American Museum journal Identifier: americanmuseumjo16amer (find matches) Year: c1900-(1918) (c190s) Authors: American Museum of Natural History Subj",
+        "license": "No restrictions",
+        "query": "spider web cave entrance"
+      },
+      {
+        "file": "Pear-shaped leucauge spider (Opadometa fastigata) webs.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Pear-shaped_leucauge_spider_%28Opadometa_fastigata%29_webs.jpg/960px-Pear-shaped_leucauge_spider_%28Opadometa_fastigata%29_webs.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 3133,
+        "height": 3133,
+        "description": "Pear-shaped leucauge spider (Opadometa fastigata) webs, Madhya Pradesh, India",
+        "license": "CC BY-SA 4.0",
+        "query": "spider web"
+      },
+      {
+        "file": "Spider web with fog droplets 2.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Spider_web_with_fog_droplets_2.jpg/960px-Spider_web_with_fog_droplets_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 2000,
+        "height": 1912,
+        "description": "spider web with fog droplets, San Francisco.",
+        "license": "CC BY-SA 3.0",
+        "query": "spider web dew"
+      },
+      {
+        "file": "Ochyrocera misspider -- Ochyrocera 178204 (cropped).jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/8/83/Ochyrocera_misspider_--_Ochyrocera_178204_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 638,
+        "height": 403,
+        "description": "A: Ochyrocera varys, predating a Diptera. B: Ochyrocera atlachnacha, on the web. C: Ochyrocera misspider, couple in the web. D: Ochyrocera varys , carrying the ",
+        "license": "CC BY 4.0",
+        "query": "spider web cave entrance"
+      }
+    ]
+  }
+]
