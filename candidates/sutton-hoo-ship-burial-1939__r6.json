@@ -1,0 +1,61 @@
+[
+  {
+    "line": "A war was coming, so the treasures were hidden in an underground train tunnel.",
+    "candidates": [
+      {
+        "file": "Euston , disused Underground tunnel - geograph.org.uk - 7091129.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Euston_%2C_disused_Underground_tunnel_-_geograph.org.uk_-_7091129.jpg/960px-Euston_%2C_disused_Underground_tunnel_-_geograph.org.uk_-_7091129.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1600,
+        "height": 1067,
+        "description": "Euston : disused Underground tunnel",
+        "license": "CC BY-SA 2.0",
+        "query": "London Underground disused tunnel"
+      },
+      {
+        "file": "Aldwych tube station when open.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/4/48/Aldwych_tube_station_when_open.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 314,
+        "height": 402,
+        "description": "Aldwych tube station, London. Reduced to just peak-hour openings, taken shortly before its closure on 30 September 1994. This poorly used and badly treated form",
+        "license": "CC BY-SA 2.0",
+        "query": "Aldwych tube station"
+      },
+      {
+        "file": "Woman kneeling next to bed of child, in an underground tunnel during the bombing of London during World War II.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Woman_kneeling_next_to_bed_of_child%2C_in_an_underground_tunnel_during_the_bombing_of_London_during_World_War_II.jpg/960px-Woman_kneeling_next_to_bed_of_child%2C_in_an_underground_tunnel_during_the_bombing_of_London_during_World_War_II.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 5260,
+        "height": 5454,
+        "description": "",
+        "license": "Public domain",
+        "query": "London Underground tunnel"
+      },
+      {
+        "file": "Mouth of disused tunnels, Highgate Underground station (geograph 3312676).jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Mouth_of_disused_tunnels%2C_Highgate_Underground_station_%28geograph_3312676%29.jpg/960px-Mouth_of_disused_tunnels%2C_Highgate_Underground_station_%28geograph_3312676%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1024,
+        "height": 768,
+        "description": "Mouth of disused tunnels, Highgate Underground station",
+        "license": "CC BY-SA 2.0",
+        "query": "London Underground disused tunnel"
+      },
+      {
+        "file": "Aldwych tube station facade - geograph.org.uk - 1940076.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Aldwych_tube_station_facade_-_geograph.org.uk_-_1940076.jpg/960px-Aldwych_tube_station_facade_-_geograph.org.uk_-_1940076.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 3456,
+        "height": 2592,
+        "description": "Aldwych tube station facade",
+        "license": "CC BY-SA 2.0",
+        "query": "Aldwych tube station"
+      },
+      {
+        "file": "Kings cross tunnel.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Kings_cross_tunnel.jpg/960px-Kings_cross_tunnel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1152,
+        "height": 1536,
+        "description": "A tunnel leading to the Thameslink service at Kings Cross underground station. Edited version (denoised, lighter) of Image:Kings cross tunnel.jpg.",
+        "license": "CC BY-SA 3.0",
+        "query": "London Underground tunnel"
+      }
+    ]
+  }
+]

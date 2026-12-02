@@ -1,0 +1,61 @@
+[
+  {
+    "line": "Now people use lasers to find lost cities in jungles all over the world.",
+    "candidates": [
+      {
+        "file": "El Tintal Plateau Lidar Map PAET.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/El_Tintal_Plateau_Lidar_Map_PAET.jpg/960px-El_Tintal_Plateau_Lidar_Map_PAET.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 3594,
+        "height": 3594,
+        "description": "Map of the plateau where El Tintal archaeological site is located, with the settlement plan, generated with Lidar technology.",
+        "license": "CC BY-SA 4.0",
+        "query": "lidar archaeology Maya"
+      },
+      {
+        "file": "Valeriana pyrenaica. Valeriana.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Valeriana_pyrenaica._Valeriana.jpg/960px-Valeriana_pyrenaica._Valeriana.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 3456,
+        "height": 1944,
+        "description": "Valeriana pyrenaica. Valeriana.",
+        "license": "CC BY-SA 4.0",
+        "query": "lidar Maya city"
+      },
+      {
+        "file": "Secretário Especial da Cultura prestigia Parada de Páscoa em Canela (RS) (40703020353).jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Secret%C3%A1rio_Especial_da_Cultura_prestigia_Parada_de_P%C3%A1scoa_em_Canela_%28RS%29_%2840703020353%29.jpg/960px-Secret%C3%A1rio_Especial_da_Cultura_prestigia_Parada_de_P%C3%A1scoa_em_Canela_%28RS%29_%2840703020353%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 6000,
+        "height": 4000,
+        "description": "O secretário Especial da Cultura do Ministério da Cidadania, Henrique Pires, participa, neste sábado (20), da Parada de Páscoa de Canela, no Rio Grande do Sul. ",
+        "license": "CC BY 2.0",
+        "query": "Caracol lidar"
+      },
+      {
+        "file": "El Tintal Mano De León Complex Lidar Map PAET.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/El_Tintal_Mano_De_Le%C3%B3n_Complex_Lidar_Map_PAET.jpg/960px-El_Tintal_Mano_De_Le%C3%B3n_Complex_Lidar_Map_PAET.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 3600,
+        "height": 3600,
+        "description": "Map of the Mano de León Complex, political and ceremonial center of El Tintal archaeological site, generated with Lidar technology.",
+        "license": "CC BY-SA 4.0",
+        "query": "lidar archaeology Maya"
+      },
+      {
+        "file": "Valeriana Esino.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Valeriana_Esino.jpg/960px-Valeriana_Esino.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1406,
+        "height": 1371,
+        "description": "Valeriana sp., Esino Lario, Italy",
+        "license": "CC BY-SA 3.0",
+        "query": "lidar Maya city"
+      },
+      {
+        "file": "Secretário Especial da Cultura prestigia Parada de Páscoa em Canela (RS) (32726669557).jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Secret%C3%A1rio_Especial_da_Cultura_prestigia_Parada_de_P%C3%A1scoa_em_Canela_%28RS%29_%2832726669557%29.jpg/960px-Secret%C3%A1rio_Especial_da_Cultura_prestigia_Parada_de_P%C3%A1scoa_em_Canela_%28RS%29_%2832726669557%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 6000,
+        "height": 4000,
+        "description": "O secretário Especial da Cultura do Ministério da Cidadania, Henrique Pires, participa, neste sábado (20), da Parada de Páscoa de Canela, no Rio Grande do Sul. ",
+        "license": "CC BY 2.0",
+        "query": "Caracol lidar"
+      }
+    ]
+  }
+]

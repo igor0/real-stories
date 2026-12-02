@@ -1,0 +1,61 @@
+[
+  {
+    "line": "They found a skeleton with a curved back, just like old stories said.",
+    "candidates": [
+      {
+        "file": "Richard III Visitor Centre - geograph.org.uk - 4394193.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Richard_III_Visitor_Centre_-_geograph.org.uk_-_4394193.jpg/960px-Richard_III_Visitor_Centre_-_geograph.org.uk_-_4394193.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1024,
+        "height": 683,
+        "description": "Richard III Visitor Centre",
+        "license": "CC BY-SA 2.0",
+        "query": "Richard III Visitor Centre Leicester"
+      },
+      {
+        "file": "Richard III coffin pall.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/9/94/Richard_III_coffin_pall.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 840,
+        "height": 630,
+        "description": "The pall that covered the coffin of Richard III when he was re-buried in 2015",
+        "license": "CC BY-SA 4.0",
+        "query": "King Richard III Visitor Centre"
+      },
+      {
+        "file": "Base of the tower at Greyfriars, Leicester.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Base_of_the_tower_at_Greyfriars%2C_Leicester.jpg/960px-Base_of_the_tower_at_Greyfriars%2C_Leicester.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 4000,
+        "height": 3000,
+        "description": "Rubble of the base of the tower of Greyfriars, Leicester that came within 90mm of the skeleton of King Richard III",
+        "license": "CC BY-SA 4.0",
+        "query": "Greyfriars Leicester"
+      },
+      {
+        "file": "Richard III Visitor Centre - geograph.org.uk - 4393941.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Richard_III_Visitor_Centre_-_geograph.org.uk_-_4393941.jpg/960px-Richard_III_Visitor_Centre_-_geograph.org.uk_-_4393941.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1024,
+        "height": 683,
+        "description": "Richard III Visitor Centre",
+        "license": "CC BY-SA 2.0",
+        "query": "Richard III Visitor Centre Leicester"
+      },
+      {
+        "file": "Floor of the choir at Greyfriars, Leicester.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Floor_of_the_choir_at_Greyfriars%2C_Leicester.jpg/960px-Floor_of_the_choir_at_Greyfriars%2C_Leicester.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 3960,
+        "height": 1924,
+        "description": "Excavated (2012-13) remains of the 13th century (c.1230) floor of the choir ar Greyfriars, Leicester. Situated close and adjacent to the grave of Richard III (2",
+        "license": "CC BY-SA 4.0",
+        "query": "Greyfriars Leicester"
+      },
+      {
+        "file": "Richard III Visitor Centre - geograph.org.uk - 4394208.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/d/db/Richard_III_Visitor_Centre_-_geograph.org.uk_-_4394208.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 683,
+        "height": 1024,
+        "description": "Richard III Visitor Centre",
+        "license": "CC BY-SA 2.0",
+        "query": "Richard III Visitor Centre Leicester"
+      }
+    ]
+  }
+]

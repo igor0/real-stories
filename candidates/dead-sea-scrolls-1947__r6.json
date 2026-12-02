@@ -1,0 +1,61 @@
+[
+  {
+    "line": "In other caves, there were thousands of tiny pieces, like a giant jigsaw puzzle!",
+    "candidates": [
+      {
+        "file": "Psalms Scroll.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Psalms_Scroll.jpg/960px-Psalms_Scroll.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 983,
+        "height": 463,
+        "description": "The Psalms scroll, one of the Dead Sea scrolls. Hebrew transcription included. English translation available here.",
+        "license": "Public domain",
+        "query": "Dead Sea Scrolls fragments"
+      },
+      {
+        "file": "Kai-7Q5.JPG",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Kai-7Q5.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 324,
+        "height": 323,
+        "description": "\"KAI\" of 7Q5",
+        "license": "Public domain",
+        "query": "Dead Sea Scroll fragment"
+      },
+      {
+        "file": "Torah scroll, Congregation Knesseth Israel, Laurel, Mississippi, c. 1925 (fragment 2).jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Torah_scroll%2C_Congregation_Knesseth_Israel%2C_Laurel%2C_Mississippi%2C_c._1925_%28fragment_2%29.jpg/960px-Torah_scroll%2C_Congregation_Knesseth_Israel%2C_Laurel%2C_Mississippi%2C_c._1925_%28fragment_2%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 3024,
+        "height": 4032,
+        "description": "Torah scroll, Congregation Knesseth Israel, Laurel, Mississippi, c. 1925",
+        "license": "CC BY-SA 4.0",
+        "query": "scroll fragments Israel Museum"
+      },
+      {
+        "file": "Genesis 1 Dead Sea Scroll.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Genesis_1_Dead_Sea_Scroll.jpg/960px-Genesis_1_Dead_Sea_Scroll.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1800,
+        "height": 1200,
+        "description": "Dead Sea Scroll fragment 4Q7 with Genesis 1.",
+        "license": "CC0",
+        "query": "Dead Sea Scrolls fragments"
+      },
+      {
+        "file": "E1-7Q5.JPG",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/7/74/E1-7Q5.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 301,
+        "height": 341,
+        "description": "First letter of 7Q5.",
+        "license": "Public domain",
+        "query": "Dead Sea Scroll fragment"
+      },
+      {
+        "file": "Torah scroll, Congregation Knesseth Israel, Laurel, Mississippi, c. 1925 (fragment 1).jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Torah_scroll%2C_Congregation_Knesseth_Israel%2C_Laurel%2C_Mississippi%2C_c._1925_%28fragment_1%29.jpg/960px-Torah_scroll%2C_Congregation_Knesseth_Israel%2C_Laurel%2C_Mississippi%2C_c._1925_%28fragment_1%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 3024,
+        "height": 4032,
+        "description": "Torah scroll, Congregation Knesseth Israel, Laurel, Mississippi, c. 1925",
+        "license": "CC BY-SA 4.0",
+        "query": "scroll fragments Israel Museum"
+      }
+    ]
+  }
+]

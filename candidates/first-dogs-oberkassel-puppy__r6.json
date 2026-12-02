@@ -1,0 +1,61 @@
+[
+  {
+    "line": "Today, dogs herd sheep, guide people who can’t see, and find people lost in snow!",
+    "candidates": [
+      {
+        "file": "Sheepdog trials at Kilnsey Show - geograph.org.uk - 1154666.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/3/35/Sheepdog_trials_at_Kilnsey_Show_-_geograph.org.uk_-_1154666.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 640,
+        "height": 480,
+        "description": "Sheepdog trials at Kilnsey Show. For more about the show see 1154664.",
+        "license": "CC BY-SA 2.0",
+        "query": "sheepdog herding sheep"
+      },
+      {
+        "file": "Guide dog and Sydney Harbour Bridge Milsons Point Sydney P1350184.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Guide_dog_and_Sydney_Harbour_Bridge_Milsons_Point_Sydney_P1350184.jpg/960px-Guide_dog_and_Sydney_Harbour_Bridge_Milsons_Point_Sydney_P1350184.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 4000,
+        "height": 3000,
+        "description": "In general, an assistance dog, known as a service dog in the United States, is a dog trained to aid or assist an individual with a disability.",
+        "license": "CC BY-SA 4.0",
+        "query": "guide dog"
+      },
+      {
+        "file": "White Mountain Cutler FS Avalanche Rescue dog snow ranger chris joosen (9471759169).jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/5/52/White_Mountain_Cutler_FS_Avalanche_Rescue_dog_snow_ranger_chris_joosen_%289471759169%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 518,
+        "height": 291,
+        "description": "White Mountain_Cutler_FS Avalanche Rescue dog_snow ranger chris joosen",
+        "license": "Public domain",
+        "query": "avalanche rescue dog"
+      },
+      {
+        "file": "Border collie penning at Ballogie.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Border_collie_penning_at_Ballogie.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 640,
+        "height": 511,
+        "description": "Border collie penning at Ballogie. This image was acquired at the 2008 Aboyne sheepdog trials held at en:Ballogie. This image is from the morning competitions.",
+        "license": "CC BY-SA 2.0",
+        "query": "sheepdog herding sheep"
+      },
+      {
+        "file": "Guide dog and Sydney Opera House Milsons Point Sydney P1350186.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Guide_dog_and_Sydney_Opera_House_Milsons_Point_Sydney_P1350186.jpg/960px-Guide_dog_and_Sydney_Opera_House_Milsons_Point_Sydney_P1350186.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 3000,
+        "height": 4000,
+        "description": "In general, an assistance dog, known as a service dog in the United States, is a dog trained to aid or assist an individual with a disability.",
+        "license": "CC BY-SA 4.0",
+        "query": "guide dog"
+      },
+      {
+        "file": "A rescue dog (St. Bernard) brings back an avalanche survivor Wellcome V0015195.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/A_rescue_dog_%28St._Bernard%29_brings_back_an_avalanche_survivor_Wellcome_V0015195.jpg/960px-A_rescue_dog_%28St._Bernard%29_brings_back_an_avalanche_survivor_Wellcome_V0015195.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 2527,
+        "height": 3482,
+        "description": "A rescue dog (St. Bernard) brings back an avalanche survivor to the hospice. Stipple engraving by Dibart after Waffard. Iconographic Collections Keywords: Dibar",
+        "license": "CC BY 4.0",
+        "query": "avalanche rescue dog"
+      }
+    ]
+  }
+]
