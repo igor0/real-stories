@@ -1,0 +1,61 @@
+[
+  {
+    "line": "At first, people didn’t know lots of X-rays can hurt. Now we use tiny, safe amounts.",
+    "candidates": [
+      {
+        "file": "Darby X-Ray apron 20230316 105852.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Darby_X-Ray_apron_20230316_105852.jpg/960px-Darby_X-Ray_apron_20230316_105852.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1969,
+        "height": 2625,
+        "description": "Darby X-Ray apron (lilac, lead-lined, vinyl backed)",
+        "license": "CC BY-SA 4.0",
+        "query": "X-ray lead apron"
+      },
+      {
+        "file": "The X-ray room at the Kitchener Hospital (Brighton, England). Photographer- H. D. Girdwood. (13873943844).jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/The_X-ray_room_at_the_Kitchener_Hospital_%28Brighton%2C_England%29._Photographer-_H._D._Girdwood._%2813873943844%29.jpg/960px-The_X-ray_room_at_the_Kitchener_Hospital_%28Brighton%2C_England%29._Photographer-_H._D._Girdwood._%2813873943844%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 5189,
+        "height": 5354,
+        "description": "Reference: Photo 24/(10) From the Girdwood Collection held by the British Library. This image is part of the Europeana Collections 1914-1918 Date: 1915 See also",
+        "license": "No restrictions",
+        "query": "X-ray room hospital"
+      },
+      {
+        "file": "Garfield X-ray machine.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Garfield_X-ray_machine.jpg/960px-Garfield_X-ray_machine.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1024,
+        "height": 755,
+        "description": "X-ray at Garfield Hospital",
+        "license": "Public domain",
+        "query": "X-ray machine"
+      },
+      {
+        "file": "1911 x-ray apron.tif",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/1911_x-ray_apron.tif/lossy-page1-960px-1911_x-ray_apron.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1488,
+        "height": 2845,
+        "description": "Early 1911, X-ray Apron",
+        "license": "CC BY-SA 4.0",
+        "query": "X-ray lead apron"
+      },
+      {
+        "file": "Abandoned x-ray room.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Abandoned_x-ray_room.jpg/960px-Abandoned_x-ray_room.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 4416,
+        "height": 3312,
+        "description": "Abandoned x-ray room in Los Angeles County+USC Medical Center old hospital building.",
+        "license": "CC BY-SA 4.0",
+        "query": "X-ray room hospital"
+      },
+      {
+        "file": "Crookes x-ray apparatus.png",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Crookes_x-ray_apparatus.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 579,
+        "height": 712,
+        "description": "A medical Crookes x-ray machine, wall mounted, from around 1910. This used a first generation cold cathode x-ray tube (left) invented by William Crookes, mounte",
+        "license": "Public domain",
+        "query": "X-ray machine"
+      }
+    ]
+  }
+]

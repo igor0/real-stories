@@ -1,0 +1,61 @@
+[
+  {
+    "line": "When things burn or rust, they join up with oxygen from the air, and get heavier!",
+    "candidates": [
+      {
+        "file": "Burning steel wool.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Burning_steel_wool.jpg/960px-Burning_steel_wool.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 2322,
+        "height": 4128,
+        "description": "Burning steel wool",
+        "license": "CC BY-SA 4.0",
+        "query": "steel wool burning"
+      },
+      {
+        "file": "Rusty scraps of iron.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Rusty_scraps_of_iron.jpg/960px-Rusty_scraps_of_iron.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 3786,
+        "height": 3036,
+        "description": "Rusty cut off scraps of iron with welding blisters, trimmed off from their main piece with a side grinder and left outside on an almost disintegrated plywood ta",
+        "license": "CC BY-SA 4.0",
+        "query": "rusty iron"
+      },
+      {
+        "file": "Rust and dirt.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Rust_and_dirt.jpg/960px-Rust_and_dirt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1904,
+        "height": 1504,
+        "description": "Rust and dirt on a baking plate.",
+        "license": "CC BY-SA 3.0",
+        "query": "rust on iron"
+      },
+      {
+        "file": "Lightpaint with burning steelwool.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Lightpaint_with_burning_steelwool.jpg/960px-Lightpaint_with_burning_steelwool.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 5008,
+        "height": 3338,
+        "description": "Lightpaint with burning steelwool below bridge",
+        "license": "CC BY-SA 4.0",
+        "query": "steel wool burning"
+      },
+      {
+        "file": "Rusty bands of scrap iron.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Rusty_bands_of_scrap_iron.jpg/960px-Rusty_bands_of_scrap_iron.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 4864,
+        "height": 3243,
+        "description": "A heap of rusty bands of scrap iron at a pipe welding firm in Gåseberg industrial area, Lysekil Municipality, Sweden.",
+        "license": "CC BY-SA 4.0",
+        "query": "rusty iron"
+      },
+      {
+        "file": "Bubalus bubalis (water buffalo) bathing in a rust-colored pond and looking at viewer, head above water, Don Det, Laos.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Bubalus_bubalis_%28water_buffalo%29_bathing_in_a_rust-colored_pond_and_looking_at_viewer%2C_head_above_water%2C_Don_Det%2C_Laos.jpg/960px-Bubalus_bubalis_%28water_buffalo%29_bathing_in_a_rust-colored_pond_and_looking_at_viewer%2C_head_above_water%2C_Don_Det%2C_Laos.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 6393,
+        "height": 3596,
+        "description": "Bubalus bubalis (water buffalo) bathing in a rust-colored pond, and looking at the viewer, head above water, in Don Det, Si Phan Don, Laos. This species is ofte",
+        "license": "CC BY-SA 4.0",
+        "query": "rust on iron"
+      }
+    ]
+  }
+]

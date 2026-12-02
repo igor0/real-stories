@@ -1,0 +1,120 @@
+[
+  {
+    "line": "Workers at the brewery next door didn’t get sick. They drank beer, not pump water!",
+    "candidates": [
+      {
+        "file": "Sileby brewery 0002.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Sileby_brewery_0002.jpg/960px-Sileby_brewery_0002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1474,
+        "height": 976,
+        "description": "Sileby Brewery late 1970s.",
+        "license": "CC BY-SA 4.0",
+        "query": "Victorian brewery"
+      },
+      {
+        "file": "Magnolia Brewery Building.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Magnolia_Brewery_Building.jpg/960px-Magnolia_Brewery_Building.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 2455,
+        "height": 1757,
+        "description": "Magnolia Brewery was part of the Houston Ice and Brewing Company, founded in the late 19th century by Hugh Hamilton. Some of the brewery's popular brands includ",
+        "license": "CC BY-SA 4.0",
+        "query": "19th century brewery"
+      },
+      {
+        "file": "Oak barrels at The Kernel Brewery, London.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Oak_barrels_at_The_Kernel_Brewery%2C_London.jpg/960px-Oak_barrels_at_The_Kernel_Brewery%2C_London.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 4000,
+        "height": 3000,
+        "description": "Oak barrels at The Kernel Brewery, London, England",
+        "license": "CC BY 2.0",
+        "query": "brewery barrels"
+      },
+      {
+        "file": "Maltings building Sileby Brewery.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Maltings_building_Sileby_Brewery.jpg/960px-Maltings_building_Sileby_Brewery.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1088,
+        "height": 1616,
+        "description": "Maltings Brewery being used for car repairs late 1970s.",
+        "license": "CC BY-SA 4.0",
+        "query": "Victorian brewery"
+      },
+      {
+        "file": "19th century brewery.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/19th_century_brewery.jpg/960px-19th_century_brewery.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 3643,
+        "height": 2386,
+        "description": "19th century brewery",
+        "license": "CC BY 4.0",
+        "query": "19th century brewery"
+      },
+      {
+        "file": "Barrels, Harveys Brewery - geograph.org.uk - 4771632.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/d/de/Barrels%2C_Harveys_Brewery_-_geograph.org.uk_-_4771632.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 640,
+        "height": 441,
+        "description": "Barrels, Harveys Brewery",
+        "license": "CC BY-SA 2.0",
+        "query": "brewery barrels"
+      }
+    ]
+  },
+  {
+    "line": "Later, workers found dirty sewage leaking into the well, right next to the pump.",
+    "candidates": [
+      {
+        "file": "Victorian Sewer at West Park, Wolverhampton (40515433133).jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Victorian_Sewer_at_West_Park%2C_Wolverhampton_%2840515433133%29.jpg/960px-Victorian_Sewer_at_West_Park%2C_Wolverhampton_%2840515433133%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 4467,
+        "height": 3300,
+        "description": "Victorian Sewer &lt;a href=\"https://en.wikipedia.org/wiki/West_Park,_Wolverhampton\" rel=\"noreferrer nofollow\"&gt;West Park&lt;/a&gt;. It was built for the Wolve",
+        "license": "CC BY-SA 2.0",
+        "query": "Victorian brick sewer"
+      },
+      {
+        "file": "Sewage pipes under London, 19th century Wellcome L0000616.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Sewage_pipes_under_London%2C_19th_century_Wellcome_L0000616.jpg/960px-Sewage_pipes_under_London%2C_19th_century_Wellcome_L0000616.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1534,
+        "height": 1219,
+        "description": "Sewage pipes under London General Collections Keywords: sewage: nineteenth century.",
+        "license": "CC BY 4.0",
+        "query": "London sewer 19th century"
+      },
+      {
+        "file": "Handbook for architects and builders (1898) (14595826839).jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Handbook_for_architects_and_builders_%281898%29_%2814595826839%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 892,
+        "height": 694,
+        "description": "Identifier: handbookforarchi01illi (find matches) Title: Handbook for architects and builders Year: 1898 (1890s) Authors: Illinois Society of Architects Subject",
+        "license": "No restrictions",
+        "query": "old brick sewer tunnel"
+      },
+      {
+        "file": "Brightons Victorian sewage tunnel.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Brightons_Victorian_sewage_tunnel.jpg/960px-Brightons_Victorian_sewage_tunnel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1066,
+        "height": 1600,
+        "description": "Egg-section sewer in the Victorian sewer system of Brighton, East Sussex. In the narrow part of the tunnel the flow speed increases thus preventing sediment.",
+        "license": "CC BY 2.0",
+        "query": "Victorian brick sewer"
+      },
+      {
+        "file": "Stately home and park lake^ - geograph.org.uk - 476795.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/3/30/Stately_home_and_park_lake%5E_-_geograph.org.uk_-_476795.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 640,
+        "height": 427,
+        "description": "Stately home and park lake? You could be forgiven for thinking so, but this is simply part of the Hampton waterworks built by the Metropolitan Water Board in th",
+        "license": "CC BY-SA 2.0",
+        "query": "London sewer 19th century"
+      },
+      {
+        "file": "Central Railway Station c.1901 (6900041723).jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Central_Railway_Station_c.1901_%286900041723%29.jpg/960px-Central_Railway_Station_c.1901_%286900041723%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 3662,
+        "height": 2703,
+        "description": "&lt;a href=\"http://loc.alize.us/#/flickr:6900041723\" rel=\"noreferrer nofollow\"&gt;See where this picture was taken.&lt;/a&gt; &lt;a href=\"https://www.flickr.com",
+        "license": "CC BY 2.0",
+        "query": "old brick sewer tunnel"
+      }
+    ]
+  }
+]

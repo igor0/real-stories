@@ -1,0 +1,61 @@
+[
+  {
+    "line": "He spun a copper disc next to a magnet. It made electricity, on and on!",
+    "candidates": [
+      {
+        "file": "Homopolar generator (diagram).jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/6/61/Homopolar_generator_%28diagram%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 625,
+        "height": 354,
+        "description": "",
+        "license": "Public domain",
+        "query": "Faraday disk"
+      },
+      {
+        "file": "Solid Faraday disc.PNG",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/0/07/Solid_Faraday_disc.PNG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 429,
+        "height": 548,
+        "description": "Homopolar generator",
+        "license": "CC BY-SA 4.0",
+        "query": "Faraday disc generator"
+      },
+      {
+        "file": "Gleichstrom-Unipolar-Maschine.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/6/62/Gleichstrom-Unipolar-Maschine.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 747,
+        "height": 891,
+        "description": "Gleichstrom-Unipolar-Maschine, Siemens &amp; Halske Inventarnummer: 3579 Hersteller: Siemens &amp; Halske Objektmaß (H x B x L/T): 380 x 365 x 410 mm Masse: 116",
+        "license": "CC BY-SA 4.0",
+        "query": "homopolar generator"
+      },
+      {
+        "file": "Homopolar generator principle.png",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Homopolar_generator_principle.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 660,
+        "height": 580,
+        "description": "Homopolar generators' working principle",
+        "license": "CC BY-SA 4.0",
+        "query": "Faraday disk"
+      },
+      {
+        "file": "Unipolar2.PNG",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Unipolar2.PNG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 320,
+        "height": 315,
+        "description": "Principle of a homopolar generator",
+        "license": "CC BY-SA 3.0",
+        "query": "Faraday disc generator"
+      },
+      {
+        "file": "Homopolar generator.png",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Homopolar_generator.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 614,
+        "height": 460,
+        "description": "Drawing show the mechanism behind generation of current and voltage in a homopolar generator. As the contacts move around the axis and disk perimeter the tardin",
+        "license": "CC BY-SA 3.0",
+        "query": "Faraday disk"
+      }
+    ]
+  }
+]

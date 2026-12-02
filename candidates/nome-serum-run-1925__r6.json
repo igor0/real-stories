@@ -1,0 +1,84 @@
+[
+  {
+    "line": "A train took the medicine part of the way. That still left 674 miles of snow!",
+    "candidates": [
+      {
+        "file": "Open Car by Tanana River, Nenana, Alaska.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Open_Car_by_Tanana_River%2C_Nenana%2C_Alaska.jpg/960px-Open_Car_by_Tanana_River%2C_Nenana%2C_Alaska.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 6434,
+        "height": 3772,
+        "description": "Many tourist railcars have no tops so that fans can enjoy the open air and unobstructed views. This one seems to afford unobstructed views of the rail receding ",
+        "license": "CC BY-SA 2.0",
+        "query": "Nenana Alaska railroad"
+      },
+      {
+        "file": "Alaska Railroad rotary snowplow.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Alaska_Railroad_rotary_snowplow.jpg/960px-Alaska_Railroad_rotary_snowplow.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1539,
+        "height": 1536,
+        "description": "Alaska Railroad rotary snowplow on display at Potter Section House State Historic Site south of Anchorage",
+        "license": "CC BY-SA 4.0",
+        "query": "Alaska Railroad historic"
+      },
+      {
+        "file": "NENANA DEPOT.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/NENANA_DEPOT.jpg/960px-NENANA_DEPOT.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 5303,
+        "height": 3583,
+        "description": "RAILWAY COMPLETED IN 1923 WHERE PRESIDENT HARDING DROVE THE GOLDEN SPIKE THAT COMPLETED THE ALASKA RAILROAD FROM ANCHORAGE TO FAIRBANKS;",
+        "license": "CC BY-SA 3.0",
+        "query": "Nenana depot"
+      },
+      {
+        "file": "Alaska Railroad train yard, Anchorage, Alaska, November 16, 1922 (AL+CA 5762).jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/7/71/Alaska_Railroad_train_yard%2C_Anchorage%2C_Alaska%2C_November_16%2C_1922_%28AL%2BCA_5762%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 768,
+        "height": 575,
+        "description": "PH Coll 495.510 Subjects (LCTGM): Railroad shops &amp; yards--Alaska--Anchorage; Railroad locomotives--Alaska--Anchorage; Subjects (LCSH): Alaskan Engineering C",
+        "license": "Public domain",
+        "query": "Nenana Alaska railroad"
+      },
+      {
+        "file": "Alaska railroad engine1.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Alaska_railroad_engine1.jpg/960px-Alaska_railroad_engine1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1583,
+        "height": 1060,
+        "description": "Anchorage Depot",
+        "license": "CC BY-SA 3.0",
+        "query": "Alaska Railroad historic"
+      },
+      {
+        "file": "Nenana Alaska.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Nenana_Alaska.jpg/960px-Nenana_Alaska.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 2288,
+        "height": 1325,
+        "description": "The Nenana, Alaska train station and the distinctive George Parks Highway bridge over the Tanana River.",
+        "license": "Public domain",
+        "query": "Nenana depot"
+      }
+    ]
+  },
+  {
+    "line": "In less than six days, the medicine arrived, and the children were saved!",
+    "candidates": [
+      {
+        "file": "Diphtheria antitoxin 1925 (cropped).jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Diphtheria_antitoxin_1925_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 416,
+        "height": 249,
+        "description": "vial of diptheria antitoxin",
+        "license": "Public domain",
+        "query": "diphtheria antitoxin vial"
+      },
+      {
+        "file": "Diphtheria antitoxin 1925.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Diphtheria_antitoxin_1925.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 442,
+        "height": 395,
+        "description": "vial of diptheria antitoxin",
+        "license": "Public domain",
+        "query": "diphtheria antitoxin vial"
+      }
+    ]
+  }
+]

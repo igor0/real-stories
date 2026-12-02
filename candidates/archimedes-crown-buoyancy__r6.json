@@ -1,0 +1,61 @@
+[
+  {
+    "line": "Water pushes up on things. That’s how a giant steel ship can float!",
+    "candidates": [
+      {
+        "file": "MSC HARMONY III (container ship, 2006) in Port Koper (SIKOP, 2024).jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/MSC_HARMONY_III_%28container_ship%2C_2006%29_in_Port_Koper_%28SIKOP%2C_2024%29.jpg/960px-MSC_HARMONY_III_%28container_ship%2C_2006%29_in_Port_Koper_%28SIKOP%2C_2024%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 5212,
+        "height": 3426,
+        "description": "MSC HARMONY III (container ship, 2006, IMO 9309411) in Port Koper (SIKOP, 2024)",
+        "license": "CC BY-SA 4.0",
+        "query": "container ship at sea"
+      },
+      {
+        "file": "Cargo ship PONTIAC, ENI 02320416, MMSI 244660959. 15-07-2024. (actm.).jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Cargo_ship_PONTIAC%2C_ENI_02320416%2C_MMSI_244660959._15-07-2024._%28actm.%29.jpg/960px-Cargo_ship_PONTIAC%2C_ENI_02320416%2C_MMSI_244660959._15-07-2024._%28actm.%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 5184,
+        "height": 2916,
+        "description": "Cargo ship PONTIAC, ENI 02320416, MMSI 244660959. Location Groote Brekken. Princess Margriet Canal.",
+        "license": "CC BY-SA 4.0",
+        "query": "cargo ship"
+      },
+      {
+        "file": "Command at Sea Rosette Large Ship (33m or larger).png",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Command_at_Sea_Rosette_Large_Ship_%2833m_or_larger%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 181,
+        "height": 178,
+        "description": "Command at Sea Rosette Large Ship (33m or larger)",
+        "license": "CC0",
+        "query": "large ship sea"
+      },
+      {
+        "file": "The Sea Land Container ship SS \"Raphael Semmes\" arrives at Newport.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/The_Sea_Land_Container_ship_SS_%22Raphael_Semmes%22_arrives_at_Newport.jpg/960px-The_Sea_Land_Container_ship_SS_%22Raphael_Semmes%22_arrives_at_Newport.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1435,
+        "height": 1177,
+        "description": "The Sea Land Container ship SS \"Raphael Semmes\" arrives at Newport. NARA 111-CCV-527-CC78798",
+        "license": "Public domain",
+        "query": "container ship at sea"
+      },
+      {
+        "file": "Cargo ship RUDAN-D, ENI - MMSI, 02324191. 15-07-2024. (actm.) 02.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Cargo_ship_RUDAN-D%2C_ENI_-_MMSI%2C_02324191._15-07-2024._%28actm.%29_02.jpg/960px-Cargo_ship_RUDAN-D%2C_ENI_-_MMSI%2C_02324191._15-07-2024._%28actm.%29_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 4941,
+        "height": 2562,
+        "description": "Cargo ship RUDAN-D, ENI / MMSI, 02324191. Location Groote Brekken. Princess Margriet Canal.",
+        "license": "CC BY-SA 4.0",
+        "query": "cargo ship"
+      },
+      {
+        "file": "Chief Engineer at Sea Rosette Large Ship (33m or larger).png",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Chief_Engineer_at_Sea_Rosette_Large_Ship_%2833m_or_larger%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 181,
+        "height": 183,
+        "description": "Chief Engineer at Sea Rosette Large Ship (33 m or larger)",
+        "license": "CC0",
+        "query": "large ship sea"
+      }
+    ]
+  }
+]

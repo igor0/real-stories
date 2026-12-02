@@ -1,0 +1,61 @@
+[
+  {
+    "line": "Try it! Drop a book and a paper. Then put the paper on the book, and drop them together!",
+    "candidates": [
+      {
+        "file": "Papierkanten -- 2020 -- 9535.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Papierkanten_--_2020_--_9535.jpg/960px-Papierkanten_--_2020_--_9535.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 5973,
+        "height": 4480,
+        "description": "Illuminated edges of paper (abstract photography)",
+        "license": "CC BY-SA 4.0",
+        "query": "sheet of paper"
+      },
+      {
+        "file": "Falling Paper Pieces.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/7/79/Falling_Paper_Pieces.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 857,
+        "height": 1023,
+        "description": "",
+        "license": "Public domain",
+        "query": "falling paper"
+      },
+      {
+        "file": "Closed book shops at College Street.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Closed_book_shops_at_College_Street.jpg/960px-Closed_book_shops_at_College_Street.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 2936,
+        "height": 3144,
+        "description": "Closed book shops at College Street in Kolkata on Sunday. Photo taken in May 2022.",
+        "license": "CC BY-SA 4.0",
+        "query": "book closed"
+      },
+      {
+        "file": "Scattered white paper (Unsplash).jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Scattered_white_paper_%28Unsplash%29.jpg/960px-Scattered_white_paper_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 3456,
+        "height": 4965,
+        "description": "Brandi Redd 2016",
+        "license": "CC0",
+        "query": "sheet of paper"
+      },
+      {
+        "file": "1986 ink drawing in black and white on paper of Icarus falling from the sky, by Dutch artist Fons Heijnsbroek.tif",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/1986_ink_drawing_in_black_and_white_on_paper_of_Icarus_falling_from_the_sky%2C_by_Dutch_artist_Fons_Heijnsbroek.tif/lossy-page1-960px-1986_ink_drawing_in_black_and_white_on_paper_of_Icarus_falling_from_the_sky%2C_by_Dutch_artist_Fons_Heijnsbroek.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 3423,
+        "height": 4768,
+        "description": "Ink drawing in black and white on paper of 'Icarus falling from the sky' - story of Greek mythology - made by Dutch artist Fons Heijnsbroek in 1986. Free downlo",
+        "license": "CC0",
+        "query": "falling paper"
+      },
+      {
+        "file": "Bamboo book - closed - UCR.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Bamboo_book_-_closed_-_UCR.jpg/960px-Bamboo_book_-_closed_-_UCR.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 2448,
+        "height": 1880,
+        "description": "A Chinese bamboo book, closed to display the cover. This copy of The Art of War (on the cover, \"孫子兵法\") by Sun Tzu is part of a collection at the University of C",
+        "license": "CC BY 2.0",
+        "query": "book closed"
+      }
+    ]
+  }
+]

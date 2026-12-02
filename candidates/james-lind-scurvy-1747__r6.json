@@ -1,0 +1,120 @@
+[
+  {
+    "line": "One pair got cider, one got vinegar, one got seawater, and one got oranges and lemons!",
+    "candidates": [
+      {
+        "file": "The Cider Barrel, Germantown, Maryland, 1925.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/6/60/The_Cider_Barrel%2C_Germantown%2C_Maryland%2C_1925.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 600,
+        "height": 450,
+        "description": "Cider Barrel, Germantown, Maryland, 1925",
+        "license": "Public domain",
+        "query": "cider barrel"
+      },
+      {
+        "file": "02023 0257 Apple cider vinegar.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/02023_0257_Apple_cider_vinegar.jpg/960px-02023_0257_Apple_cider_vinegar.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 3981,
+        "height": 2609,
+        "description": "Apple cider vinegar",
+        "license": "CC BY-SA 4.0",
+        "query": "apple cider bottle"
+      },
+      {
+        "file": "Chris Makrenos, Vinegar and Oil Bottle, c. 1939, NGA 22972.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Chris_Makrenos%2C_Vinegar_and_Oil_Bottle%2C_c._1939%2C_NGA_22972.jpg/960px-Chris_Makrenos%2C_Vinegar_and_Oil_Bottle%2C_c._1939%2C_NGA_22972.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 3372,
+        "height": 4386,
+        "description": "",
+        "license": "CC0",
+        "query": "vinegar bottle"
+      },
+      {
+        "file": "Cider Barrel in Germantown, Maryland (1966), by Dan Brodt.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Cider_Barrel_in_Germantown%2C_Maryland_%281966%29%2C_by_Dan_Brodt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 580,
+        "height": 529,
+        "description": "Photograph by Dan Brodt.",
+        "license": "Public domain",
+        "query": "cider barrel"
+      },
+      {
+        "file": "Sparkling Apple Cider from Sidrada - the new portuguese apple craft cider brand since 2017.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/6/63/Sparkling_Apple_Cider_from_Sidrada_-_the_new_portuguese_apple_craft_cider_brand_since_2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 720,
+        "height": 960,
+        "description": "Sparkling Apple Cider from Sidrada - the new portuguese apple craft cider brand since 2017.",
+        "license": "CC BY-SA 4.0",
+        "query": "apple cider bottle"
+      },
+      {
+        "file": "Synthetic vinegar bottles.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Synthetic_vinegar_bottles.jpg/960px-Synthetic_vinegar_bottles.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1818,
+        "height": 2944,
+        "description": "Synthetic vinegar bottles",
+        "license": "CC BY-SA 4.0",
+        "query": "vinegar bottle"
+      }
+    ]
+  },
+  {
+    "line": "It took fifty years, but then every navy sailor got lemon juice every day!",
+    "candidates": [
+      {
+        "file": "Neapolitan coastal view with a Dutch warship and fishermen in a harbour, Adrien Manglard.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Neapolitan_coastal_view_with_a_Dutch_warship_and_fishermen_in_a_harbour%2C_Adrien_Manglard.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 650,
+        "height": 487,
+        "description": "Neapolitan coastal view with a Dutch warship and fishermen in a harbour",
+        "license": "CC BY-SA 4.0",
+        "query": "18th century warship painting"
+      },
+      {
+        "file": "HMS Victory gun deck.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/HMS_Victory_gun_deck.jpg/960px-HMS_Victory_gun_deck.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 4032,
+        "height": 3024,
+        "description": "HMS Victory gun deck",
+        "license": "CC0",
+        "query": "HMS Victory"
+      },
+      {
+        "file": "A ROYAL NAVY FOURTH-RATE SHIP OF THE LINE HEADING UP TO ANCHOR IN THE DOWNS OFF DEAL, KENT .jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/2/2b/A_ROYAL_NAVY_FOURTH-RATE_SHIP_OF_THE_LINE_HEADING_UP_TO_ANCHOR_IN_THE_DOWNS_OFF_DEAL%2C_KENT_.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 800,
+        "height": 564,
+        "description": "",
+        "license": "Public domain",
+        "query": "Royal Navy ship of the line painting"
+      },
+      {
+        "file": "Dutch School - Dutch Warship Anchored in a Bay with Boats Coming Ashore - 1411104 - National Trust.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Dutch_School_-_Dutch_Warship_Anchored_in_a_Bay_with_Boats_Coming_Ashore_-_1411104_-_National_Trust.jpg/960px-Dutch_School_-_Dutch_Warship_Anchored_in_a_Bay_with_Boats_Coming_Ashore_-_1411104_-_National_Trust.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1200,
+        "height": 677,
+        "description": "",
+        "license": "Public domain",
+        "query": "18th century warship painting"
+      },
+      {
+        "file": "HMS Victory 21 Oct 1805, log entry, re death of Admiral Nelson at Battle of Trafalgar.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/a/ac/HMS_Victory_21_Oct_1805%2C_log_entry%2C_re_death_of_Admiral_Nelson_at_Battle_of_Trafalgar.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 631,
+        "height": 519,
+        "description": "HMS Victory 21 Oct 1805, log entry, re death of Admiral Nelson at Battle of Trafalgar",
+        "license": "CC BY-SA 4.0",
+        "query": "HMS Victory"
+      },
+      {
+        "file": "Charles Edward Dixon HMS Queen 1839 first rate ship of the line battleship.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Charles_Edward_Dixon_HMS_Queen_1839_first_rate_ship_of_the_line_battleship.jpg/960px-Charles_Edward_Dixon_HMS_Queen_1839_first_rate_ship_of_the_line_battleship.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 4534,
+        "height": 3227,
+        "description": "HMS Queen, at the 1845 Spithead Review, being the last purely sailing-built battleship to be ordered; subsequent ones were ordered with both sails and steam eng",
+        "license": "Public domain",
+        "query": "Royal Navy ship of the line painting"
+      }
+    ]
+  }
+]

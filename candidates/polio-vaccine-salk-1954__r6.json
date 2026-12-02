@@ -1,0 +1,75 @@
+[
+  {
+    "line": "He didn’t sell it for money. “Could you patent the sun?” he asked.",
+    "candidates": [
+      {
+        "file": "Solar Orbiter’s widest high-res view of the Sun ESA508430.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Solar_Orbiter%E2%80%99s_widest_high-res_view_of_the_Sun_ESA508430.jpg/960px-Solar_Orbiter%E2%80%99s_widest_high-res_view_of_the_Sun_ESA508430.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 12544,
+        "height": 12544,
+        "description": "Five years into its mission, Solar Orbiter stuns again with this detailed view of the Sun. What you see is the Sun’s million-degree hot atmosphere, called the c",
+        "license": "CC BY-SA 3.0 igo",
+        "query": "sun"
+      },
+      {
+        "file": "Active region in the low photosphere - Fe I 5434 Å.png",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Active_region_in_the_low_photosphere_-_Fe_I_5434_%C3%85.png/960px-Active_region_in_the_low_photosphere_-_Fe_I_5434_%C3%85.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 2461,
+        "height": 2433,
+        "description": "This is an image of solar chromosphere covering 166 Mm x 166 Mm taken in the continuum near the Fe I 5434 Å spectral line with the Interferometric Bidimensional",
+        "license": "CC BY-SA 4.0",
+        "query": "Sun photosphere"
+      },
+      {
+        "file": "Sunrise at viru bog.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Sunrise_at_viru_bog.jpg/960px-Sunrise_at_viru_bog.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 10026,
+        "height": 4576,
+        "description": "Sunrise at Viru Bog, Estonia",
+        "license": "CC BY-SA 3.0",
+        "query": "sunrise"
+      },
+      {
+        "file": "The sun and the moon in South New Brighton's beach, New Zealand.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/The_sun_and_the_moon_in_South_New_Brighton%27s_beach%2C_New_Zealand.jpg/960px-The_sun_and_the_moon_in_South_New_Brighton%27s_beach%2C_New_Zealand.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 13369,
+        "height": 2693,
+        "description": "Panorama showing both the sun and the moon around the winter solstice (see also June solstice). South New Brighton's beach, New Zealand",
+        "license": "CC BY-SA 4.0",
+        "query": "sun"
+      },
+      {
+        "file": "Active region in the upper photosphere - Fe I 5434 Å.png",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Active_region_in_the_upper_photosphere_-_Fe_I_5434_%C3%85.png/960px-Active_region_in_the_upper_photosphere_-_Fe_I_5434_%C3%85.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 2500,
+        "height": 2500,
+        "description": "This is an image of solar photosphere covering 166 Mm x 166 Mm taken in the core of the Fe I 5434 Å spectral line with the Interferometric Bidimensional Spectro",
+        "license": "CC BY-SA 4.0",
+        "query": "Sun photosphere"
+      },
+      {
+        "file": "Sunrise over Benmore Range, New Zealand.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Sunrise_over_Benmore_Range%2C_New_Zealand.jpg/960px-Sunrise_over_Benmore_Range%2C_New_Zealand.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 11647,
+        "height": 2412,
+        "description": "Sunrise over Benmore Range, New Zealand",
+        "license": "CC BY-SA 4.0",
+        "query": "sunrise"
+      }
+    ]
+  },
+  {
+    "line": "Later, another polio vaccine came as drops, on a lump of sugar!",
+    "candidates": [
+      {
+        "file": "Bundesarchiv B 145 Bild-F025952-0015, Bonn, Gesundheitsamt, Schutzimpfung.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/5/59/Bundesarchiv_B_145_Bild-F025952-0015%2C_Bonn%2C_Gesundheitsamt%2C_Schutzimpfung.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 800,
+        "height": 506,
+        "description": "For documentary purposes the German Federal Archive often retained the original image captions, which may be erroneous, biased, obsolete or politically extreme.",
+        "license": "CC BY-SA 3.0 de",
+        "query": "sugar cube polio vaccine"
+      }
+    ]
+  }
+]
