@@ -12914,19 +12914,12 @@ window.STORIES = [
     "when": "About 1000 BC",
     "kids": [
       "Long ago, writing used hundreds of little pictures.",
+      "Only a few people, called scribes, learned to read them.",
       "Then people had a clever idea: one sign for each sound!",
       "Phoenician sailors carried their letters across the sea.",
       "The Greeks added letters for vowels, like a and o.",
       "The Romans gave us the capital letters we use today.",
       "The letter A was once an ox’s head, upside down!"
-    ],
-    "story": [
-      "The first writing, in Mesopotamia and Egypt more than five thousand years ago, used hundreds of different signs. Some stood for whole words, some for syllables. Egyptian hieroglyphs included pictures of birds, eyes, feet and snakes. Learning them took years, so only a few people, called scribes, could read and write.",
-      "Almost four thousand years ago, workers in the deserts of Sinai and Egypt, who spoke a language related to Hebrew, had a clever idea. They borrowed a few Egyptian pictures and used each one for just the first sound of its name in their own language. A picture of an ox’s head, \"alep\", stood for the sound at the start of \"alep\". A picture of a house, \"bet\", stood for \"b\". With only a couple of dozen signs, you could write any word you could say. This was the first alphabet.",
-      "The Phoenicians, a people of sailors and traders living on the coast of what is now Lebanon, used an alphabet of 22 letters, all for consonant sounds, by about 1000 BC. As they sailed around the Mediterranean, buying and selling, their alphabet spread.",
-      "The Greeks borrowed it, and made an important change: they used some letters for vowel sounds, like a, e and o. The first two Greek letters, alpha and beta, gave us the word \"alphabet\". The Greek alphabet was passed to the Etruscans in Italy, and from them to the Romans, who shaped the letters into the capital letters we still use. Small letters came later, in the Middle Ages, to write faster.",
-      "You can still see the old pictures hiding in our letters. Turn a capital A upside down and you can see the ox’s head with its two horns. O was an eye. M came from waves of water. B was a house.",
-      "Today, the Latin alphabet, the one in this book, is used by billions of people, and it is a great-great-grandchild of those workers’ pictures in the desert."
     ],
     "connectsTo": [
       "gutenberg-movable-type-and-jikji",
@@ -12953,6 +12946,9 @@ window.STORIES = [
         "File:Hieroglyphs from the tomb of Seti I.jpg"
       ],
       [
+        "File:The seated scribe-E 3023-IMG 4267-gradient-contrast.jpg"
+      ],
+      [
         "File:Proto-sinaitic-phoenician-latin-alphabet.jpg"
       ],
       [
@@ -12967,6 +12963,15 @@ window.STORIES = [
       [
         "File:Ox head in Baths of Diocletian.JPG"
       ]
+    ],
+    "grown": [
+      "The first writing, in Mesopotamia and Egypt more than five thousand years ago, used hundreds of different signs. Some stood for whole words, some for syllables. Egyptian hieroglyphs included pictures of birds, eyes, feet and snakes.",
+      "Learning all those signs took years, so only a few people, called scribes, could read and write. Scribes were important people: they kept records, counted taxes and wrote letters for kings.",
+      "Almost four thousand years ago, workers in the deserts of Sinai and Egypt, who spoke a language related to Hebrew, had a clever idea. They borrowed a few Egyptian pictures and used each one for just the first sound of its name in their own language. A picture of an ox’s head, \"alep\", stood for the sound at the start of \"alep\". A picture of a house, \"bet\", stood for \"b\". With only a couple of dozen signs, you could write any word you could say. This was the first alphabet.",
+      "The Phoenicians, a people of sailors and traders living on the coast of what is now Lebanon, used an alphabet of 22 letters, all for consonant sounds, by about 1000 BC. As they sailed around the Mediterranean, buying and selling, their alphabet spread.",
+      "The Greeks borrowed it, and made an important change: they used some letters for vowel sounds, like a, e and o. The first two Greek letters, alpha and beta, gave us the word \"alphabet\".",
+      "The Greek alphabet was passed to the Etruscans in Italy, and from them to the Romans, who shaped the letters into the capital letters we still use. Roman stonecutters carved them beautifully on monuments, like Trajan’s Column in Rome. Small letters came later, in the Middle Ages, to write faster.",
+      "You can still see the old pictures hiding in our letters. Turn a capital A upside down and you can see the ox’s head with its two horns. O was an eye. M came from waves of water. B was a house. Today, the Latin alphabet, the one in this book, is used by billions of people, and it is a great-great-grandchild of those workers’ pictures in the desert."
     ]
   },
   {
@@ -12980,16 +12985,9 @@ window.STORIES = [
       "Some people used shells as money!",
       "In Lydia, kings made the first coins, stamped with a lion.",
       "Soon, people everywhere used coins.",
+      "In China, coins had square holes, so you could string them together!",
       "In China, people started using paper money.",
       "Money works because everyone agrees to trust it."
-    ],
-    "story": [
-      "Long ago, people traded things directly. If you had fish and wanted bread, you had to find a baker who wanted fish. That is called barter. It works, but it’s awkward: what if the baker doesn’t want fish today?",
-      "So people began using things that everyone wanted and that were easy to carry and count, like shells, beads, salt or lumps of metal. Little cowrie shells were used as money in many parts of Africa and Asia for thousands of years. Silver was popular too, but you had to weigh it every time you bought something, and check it wasn’t mixed with something cheaper.",
-      "Around 600 BC, in the kingdom of Lydia, in what is now Turkey, someone had a good idea. The kings took lumps of electrum, a natural mix of gold and silver found in the local river, made each lump the same weight, and stamped it with the royal sign, a lion’s head. Now people could just count coins instead of weighing metal. These are the oldest coins we know of. A later king of Lydia, Croesus, made coins of pure gold and pure silver, and was so rich that people still say \"as rich as Croesus.\"",
-      "Coins spread to the Greeks, the Persians and the Romans. In China, people used bronze coins with square holes in the middle, so they could be strung together on a cord.",
-      "But metal coins are heavy. In China about a thousand years ago, merchants began leaving their heavy strings of coins with a trusted shop and carrying paper receipts instead. Soon the government printed its own paper money. When the traveler Marco Polo came to China in the 1200s, he was amazed that people accepted pieces of paper as if they were gold.",
-      "Money works because everyone agrees to trust it. Today, much of our money isn’t coins or paper at all, but numbers stored in bank computers, moved around with cards and phones."
     ],
     "connectsTo": [
       "gutenberg-movable-type-and-jikji",
@@ -13025,11 +13023,23 @@ window.STORIES = [
         "File:A collection of Ancient Greek silver coins.jpg"
       ],
       [
+        "File:Chinese cash coins a.jpg"
+      ],
+      [
         "File:Yuan dynasty banknote with its printing plate 1287.jpg"
       ],
       [
         "File:Euro coins and banknotes (cropped).jpg"
       ]
+    ],
+    "grown": [
+      "Long ago, people traded things directly. If you had fish and wanted bread, you had to find a baker who wanted fish. That is called barter. It works, but it’s awkward: what if the baker doesn’t want fish today?",
+      "So people began using things that everyone wanted and that were easy to carry and count, like shells, beads, salt or lumps of metal. Little cowrie shells were used as money in many parts of Africa and Asia for thousands of years. Silver was popular too, but you had to weigh it every time you bought something, and check it wasn’t mixed with something cheaper.",
+      "Around 600 BC, in the kingdom of Lydia, in what is now Turkey, someone had a good idea. The kings took lumps of electrum, a natural mix of gold and silver found in the local river, made each lump the same weight, and stamped it with the royal sign, a lion’s head. Now people could just count coins instead of weighing metal. These are the oldest coins we know of.",
+      "A later king of Lydia, Croesus, made coins of pure gold and pure silver, and was so rich that people still say \"as rich as Croesus.\" Coins spread to the Greeks, the Persians and the Romans. Greek cities stamped their own designs, like the owl of Athens.",
+      "In China, people used bronze coins with square holes in the middle, so they could be strung together on a cord. A string of a thousand coins was a common unit of money, and very heavy.",
+      "So in China about a thousand years ago, merchants began leaving their heavy strings of coins with a trusted shop and carrying paper receipts instead. Soon the government printed its own paper money. When the traveler Marco Polo came to China in the 1200s, he was amazed that people accepted pieces of paper as if they were gold.",
+      "Money works because everyone agrees to trust it. A banknote is just paper, but you can buy bread with it because the baker knows someone else will accept it too. Today, much of our money isn’t coins or paper at all, but numbers stored in bank computers, moved around with cards and phones."
     ]
   },
   {
@@ -13042,17 +13052,10 @@ window.STORIES = [
       "Romans wrote numbers with letters, like X for ten.",
       "That made sums very hard!",
       "In India, people used just ten signs, including zero.",
-      "Zero means \"nothing here.\" It made math much easier!",
+      "Zero means “nothing here.” It made math much easier!",
+      "A scholar in Baghdad wrote a book about the new numbers.",
       "Traders and scholars carried these numbers to Europe.",
       "Today, everyone uses them, even computers!"
-    ],
-    "story": [
-      "The Romans wrote numbers with letters: I for one, V for five, X for ten, L for fifty, C for a hundred, M for a thousand. 1,888 was MDCCCLXXXVIII. Try adding or multiplying numbers like that! Romans did their sums on counting boards with pebbles, and just wrote down the answers.",
-      "In India, by about 1,500 years ago, mathematicians had a much better system. They used only ten signs, for one to nine and nothing. Where a digit stood told you what it was worth. In 333, the first 3 means three hundred, the second thirty and the last three. And to write a number like 305, you need a sign meaning \"nothing here\": zero.",
-      "Other people, like the Babylonians and the Maya, had used a mark to show an empty place. But Indian mathematicians went further and treated zero as a real number. In 628, a mathematician named Brahmagupta wrote down rules for it: a number plus zero is the same number; a number minus itself is zero; a number times zero is zero.",
-      "The Indian numbers traveled west. Around 825, a scholar in Baghdad named al-Khwarizmi wrote a book explaining how to calculate with them. His name, turned into Latin, gave us the word \"algorithm\", a list of steps for solving a problem.",
-      "In Europe, they arrived with a young Italian named Leonardo of Pisa, often called Fibonacci. As a boy, he went to North Africa, where his father worked, and learned the \"Indian method\" of numbers from Arab merchants. In 1202 he wrote a book, Liber Abaci, the Book of Calculation, showing how much easier it made business. Not everyone trusted the new numbers: in 1299 the city of Florence banned them in official account books, because a 0 could easily be changed into a 6 or a 9.",
-      "But over the next few hundred years, the Hindu-Arabic numbers won. Today, they are used all over the world, and zero, the number for nothing, is one of the most important ideas in mathematics. Every computer runs on just two digits: 0 and 1."
     ],
     "connectsTo": [
       "money-coins-and-paper-currency"
@@ -13088,11 +13091,23 @@ window.STORIES = [
         "File:Bakhshali manuscript zero detail.jpg"
       ],
       [
+        "File:Bodleian MS. Huntington 214 roll332 frame36.jpg"
+      ],
+      [
         "File:Liber abbaci magliab f124r.jpg"
       ],
       [
         "File:Citizen SLD-100NR calculator.jpg"
       ]
+    ],
+    "grown": [
+      "The Romans wrote numbers with letters: I for one, V for five, X for ten, L for fifty, C for a hundred, M for a thousand. 1,888 was MDCCCLXXXVIII.",
+      "Try adding or multiplying numbers like that! Romans did their sums on counting boards with pebbles, and just wrote down the answers. The Latin word for pebble, calculus, gave us the word \"calculate\".",
+      "In India, by about 1,500 years ago, mathematicians had a much better system. They used only ten signs, for one to nine and nothing. Where a digit stood told you what it was worth. In 333, the first 3 means three hundred, the second thirty and the last three. And to write a number like 305, you need a sign meaning \"nothing here\": zero.",
+      "Other people, like the Babylonians and the Maya, had used a mark to show an empty place. But Indian mathematicians went further and treated zero as a real number. In 628, a mathematician named Brahmagupta wrote down rules for it: a number plus zero is the same number; a number minus itself is zero; a number times zero is zero.",
+      "The Indian numbers traveled west. Around 825, a scholar in Baghdad named al-Khwarizmi wrote a book explaining how to calculate with them. His name, turned into Latin, gave us the word \"algorithm\", a list of steps for solving a problem. Another of his books gave us the word \"algebra\".",
+      "In Europe, they arrived with a young Italian named Leonardo of Pisa, often called Fibonacci. As a boy, he went to North Africa, where his father worked, and learned the \"Indian method\" of numbers from Arab merchants. In 1202 he wrote a book, Liber Abaci, the Book of Calculation, showing how much easier it made business. Not everyone trusted the new numbers: in 1299 the city of Florence banned them in official account books, because a 0 could easily be changed into a 6 or a 9.",
+      "But over the next few hundred years, the Hindu-Arabic numbers won. Today, they are used all over the world, and zero, the number for nothing, is one of the most important ideas in mathematics. Every computer runs on just two digits: 0 and 1."
     ]
   },
   {
@@ -13106,16 +13121,10 @@ window.STORIES = [
       "Long ago, the Maya and Aztecs made a bitter chocolate drink.",
       "Cacao beans were so precious, people used them as money!",
       "In Europe, people added sugar and drank it hot.",
+      "A Dutch chemist made a press that turned cacao into cocoa powder.",
       "Then someone made the first chocolate bar.",
+      "In Switzerland, people added milk, and made it smooth and melty.",
       "Today, chocolate is one of the world’s favorite treats!"
-    ],
-    "story": [
-      "Chocolate comes from the seeds of the cacao tree, which grows in hot, rainy forests. Its big pods, about the size of a football, grow straight out of the trunk. Inside are about forty bitter beans in a sweet white pulp.",
-      "People in Central and South America were using cacao more than three thousand years ago. The Maya and later the Aztecs made a frothy, bitter drink from roasted, ground cacao beans mixed with water, chili peppers, vanilla or cornmeal. They poured it from one cup to another, held high, to make foam. For the Aztecs, cacao beans were so valuable that they used them as money: a turkey cost about a hundred beans.",
-      "Spanish explorers arrived in the 1500s. At first, many of them found the bitter drink strange. But back in Spain, people began adding sugar and cinnamon and drinking it hot, and drinking chocolate became a fashion among the rich all over Europe. In the 1600s and 1700s, chocolate houses opened in London, where people met to drink it and talk.",
-      "For a long time, chocolate was only a drink. Cacao beans are about half fat, called cocoa butter, which made the drink greasy. In 1828, a Dutch chemist, Coenraad van Houten, invented a press that squeezed out much of the butter, leaving a powder that mixed easily with water: cocoa.",
-      "Then, in 1847, an English company, J. S. Fry and Sons, had the idea of putting some cocoa butter back, mixed with cocoa powder and sugar, to make a paste that could be pressed into a mold. It set into the first chocolate bar meant for eating. In Switzerland in 1875, Daniel Peter added milk to make milk chocolate, and in 1879 Rodolphe Lindt invented a machine that stirred chocolate for days to make it smooth and melty.",
-      "Today, most cacao is grown in West Africa and South America, often by small farmers. A cacao tree takes years to grow its first pods, and each pod has to be picked by hand."
     ],
     "connectsTo": [
       "tenochtitlan-and-cortes-1519-1521"
@@ -13143,11 +13152,27 @@ window.STORIES = [
         "File:Jean-Etienne Liotard - The Chocolate Girl - Google Art Project.jpg"
       ],
       [
+        "File:Kakaopulver.jpg"
+      ],
+      [
         "File:2023 Baton kokosowy Knoppers (2).jpg"
+      ],
+      [
+        "File:Machine à conchage (conche) au MUSCO 2022.JPG"
       ],
       [
         "File:Rocky Mountain chocolates.jpg"
       ]
+    ],
+    "grown": [
+      "Chocolate comes from the seeds of the cacao tree, which grows in hot, rainy forests. Its big pods, about the size of a football, grow straight out of the trunk. Inside are about forty bitter beans in a sweet white pulp.",
+      "People in Central and South America were using cacao more than three thousand years ago. The Maya and later the Aztecs made a frothy, bitter drink from roasted, ground cacao beans mixed with water, chili peppers, vanilla or cornmeal. They poured it from one cup to another, held high, to make foam.",
+      "For the Aztecs, cacao beans were so valuable that they used them as money: a turkey cost about a hundred beans. Some people even made fake beans, filling empty shells with mud!",
+      "Spanish explorers arrived in the 1500s. At first, many of them found the bitter drink strange. But back in Spain, people began adding sugar and cinnamon and drinking it hot, and drinking chocolate became a fashion among the rich all over Europe. In the 1600s and 1700s, chocolate houses opened in London, where people met to drink it and talk.",
+      "For a long time, chocolate was only a drink. Cacao beans are about half fat, called cocoa butter, which made the drink greasy. In 1828, a Dutch chemist, Coenraad van Houten, invented a press that squeezed out much of the butter, leaving a powder that mixed easily with water: cocoa.",
+      "Then, in 1847, an English company, J. S. Fry and Sons, had the idea of putting some cocoa butter back, mixed with cocoa powder and sugar, to make a paste that could be pressed into a mold. It set into the first chocolate bar meant for eating.",
+      "In Switzerland in 1875, Daniel Peter added milk to make milk chocolate, using powdered milk made by his neighbor, Henri Nestlé. In 1879 Rodolphe Lindt invented a machine that stirred chocolate for days, called a conche, which made it smooth and melty.",
+      "Today, most cacao is grown in West Africa and South America, often by small farmers. A cacao tree takes years to grow its first pods, and each pod has to be picked by hand."
     ]
   },
   {
@@ -13159,18 +13184,11 @@ window.STORIES = [
     "kids": [
       "Potatoes first came from high mountains in South America.",
       "Farmers there grew thousands of kinds of potatoes!",
+      "They froze potatoes at night and dried them in the sun, so they kept for years.",
       "Sailors carried potatoes across the ocean to Europe.",
       "At first, people didn’t trust them. Later, they loved them!",
       "But one year, a sickness spoiled the potatoes, and many people went hungry.",
       "Now people grow many kinds, to keep our food safe."
-    ],
-    "story": [
-      "The potato comes from the Andes, the high mountains of South America. About eight thousand years ago, farmers near Lake Titicaca, in what is now Peru and Bolivia, started growing wild potatoes. Over thousands of years they bred thousands of kinds: yellow, purple, red, knobbly and long, each suited to a different valley, height or weather.",
-      "High in the mountains, nights are freezing and days are sunny. The Andean people used that to make chuño: they left potatoes out to freeze at night, trampled them with their feet to squeeze out the water, and dried them in the sun. Chuño could be stored for years. The Inca Empire kept huge storehouses of it to feed people in bad years.",
-      "Spanish explorers brought potatoes to Europe in the 1500s. At first, many Europeans didn’t trust them. Potatoes grow underground, they weren’t mentioned in the Bible, and they belong to the same family as deadly nightshade. Some people grew them only as pretty flowers.",
-      "Slowly, people discovered how useful they were. Potatoes grow well in cool, wet places, give more food from a small field than wheat, and are full of vitamins. In Prussia, King Frederick the Great ordered farmers to plant them. In France, a scientist named Antoine-Augustin Parmentier, who had eaten potatoes as a prisoner of war, worked hard to make them popular. A famous story says he planted a field of potatoes and had it guarded by soldiers by day, so people thought they must be valuable and came to steal them at night, but it may not be true.",
-      "In Ireland, poor families came to depend on potatoes for almost all their food, and they mostly grew just one kind. In 1845, a plant disease called blight arrived. It turned the potatoes black and rotten in the ground, year after year. About a million people died in the Great Famine, and more than a million left Ireland, many for America.",
-      "The famine taught a hard lesson: growing many different kinds of a crop is safer than relying on just one. Today, the International Potato Center in Peru keeps thousands of kinds of potato safe, and potatoes are one of the most important foods in the world."
     ],
     "connectsTo": [
       "svalbard-global-seed-vault",
@@ -13193,6 +13211,9 @@ window.STORIES = [
         "File:Types of Potatoes in Peru.jpg"
       ],
       [
+        "File:Chuño.jpg"
+      ],
+      [
         "File:Potato flowers 2016 G1.jpg"
       ],
       [
@@ -13204,6 +13225,15 @@ window.STORIES = [
       [
         "File:Variety of exotic potatoes.jpg"
       ]
+    ],
+    "grown": [
+      "The potato comes from the Andes, the high mountains of South America. About eight thousand years ago, farmers near Lake Titicaca, in what is now Peru and Bolivia, started growing wild potatoes.",
+      "Over thousands of years they bred thousands of kinds: yellow, purple, red, knobbly and long, each suited to a different valley, height or weather.",
+      "High in the mountains, nights are freezing and days are sunny. The Andean people used that to make chuño: they left potatoes out to freeze at night, trampled them with their feet to squeeze out the water, and dried them in the sun. Chuño could be stored for years. The Inca Empire kept huge storehouses of it to feed people in bad years.",
+      "Spanish explorers brought potatoes to Europe in the 1500s. At first, many Europeans didn’t trust them. Potatoes grow underground, they weren’t mentioned in the Bible, and they belong to the same family as deadly nightshade. Some people grew them only as pretty flowers.",
+      "Slowly, people discovered how useful they were. Potatoes grow well in cool, wet places, give more food from a small field than wheat, and are full of vitamins. In Prussia, King Frederick the Great ordered farmers to plant them. In France, a scientist named Antoine-Augustin Parmentier, who had eaten potatoes as a prisoner of war, worked hard to make them popular. A famous story says he planted a field of potatoes and had it guarded by soldiers by day, so people thought they must be valuable and came to steal them at night, but it may not be true.",
+      "In Ireland, poor families came to depend on potatoes for almost all their food, and they mostly grew just one kind. In 1845, a plant disease called blight arrived. It turned the potatoes black and rotten in the ground, year after year. About a million people died in the Great Famine, and more than a million left Ireland, many for America.",
+      "The famine taught a hard lesson: growing many different kinds of a crop is safer than relying on just one. Today, the International Potato Center in Peru keeps thousands of kinds of potato safe, and potatoes are one of the most important foods in the world."
     ]
   },
   {
@@ -13215,18 +13245,11 @@ window.STORIES = [
     "kids": [
       "A year is how long the Earth takes to go around the Sun.",
       "It takes 365 days, plus almost a quarter of a day.",
+      "Julius Caesar fixed the calendar. One year was 445 days long!",
       "So we add an extra day every four years: February 29!",
       "But the old calendar still slowly drifted, until it was ten days off.",
       "In 1582, ten days were skipped. The day after October 4 was October 15!",
       "Now our calendar stays in step with the seasons."
-    ],
-    "story": [
-      "A year is how long the Earth takes to go around the Sun. The trouble is, it isn’t a neat number of days. It takes about 365 days, 5 hours and 49 minutes, almost, but not quite, 365 and a quarter days.",
-      "The ancient Egyptians used a calendar of exactly 365 days. Every four years, it slipped a day behind the seasons, so over time the summer months drifted into winter. In 46 BC, Julius Caesar fixed the Roman calendar with the help of an astronomer from Egypt. He added an extra day every fourth year: a leap year. To catch up with the seasons, that first year had to be 445 days long, and people called it the Year of Confusion.",
-      "Caesar’s calendar was very good, but not perfect. Adding a quarter of a day every year was about eleven minutes too much. Eleven minutes a year doesn’t sound like much, but it adds up to about one whole day every 128 years. By the 1500s, the calendar had drifted ten days away from the seasons. The first day of spring was arriving around March 11 instead of March 21. That was a problem for the Church, which used the start of spring to work out the date of Easter.",
-      "Pope Gregory XIII had astronomers work out a fix. First, skip ten days to catch up. In 1582, in Catholic countries like Italy and Spain, the day after Thursday, October 4 was Friday, October 15. Ten dates simply never happened that year. Second, to stop it happening again, skip three leap years every four hundred years: years ending in 00 are not leap years, unless they can be divided by 400. So 1900 was not a leap year, but 2000 was.",
-      "Not every country changed at once. Britain and its American colonies waited until 1752, when they had to skip eleven days: September 2 was followed by September 14. Some people later claimed there were riots of people shouting \"Give us our eleven days!\", but historians think that is mostly a legend. Russia changed only in 1918, and Greece in 1923.",
-      "Our calendar today, the Gregorian calendar, is off by only about one day every three thousand years."
     ],
     "connectsTo": [
       "magellan-voyage-1519"
@@ -13253,6 +13276,9 @@ window.STORIES = [
         "File:March Calendar Page (cropped).jpg"
       ],
       [
+        "File:The \"Tusculum portrait\", a rare bust of Julius Caesar in his lifetime, 45 - 43 BC, Moi, Auguste, Empereur de Rome exhibition, Grand Palais, Paris - 14628246546.jpg"
+      ],
+      [
         "File:Leap Day 2.png"
       ],
       [
@@ -13264,6 +13290,15 @@ window.STORIES = [
       [
         "File:Copper Beech Fagus sylvatica f. purpurea Autumn Leaves Closeup 3008px.jpg"
       ]
+    ],
+    "grown": [
+      "A year is how long the Earth takes to go around the Sun. The trouble is, it isn’t a neat number of days.",
+      "It takes about 365 days, 5 hours and 49 minutes: almost, but not quite, 365 and a quarter days. The ancient Egyptians used a calendar of exactly 365 days. Every four years, it slipped a day behind the seasons, so over time the summer months drifted into winter.",
+      "In 46 BC, Julius Caesar fixed the Roman calendar with the help of an astronomer from Egypt. To catch up with the seasons, that first year had to be 445 days long, and people called it the Year of Confusion.",
+      "Caesar added an extra day every fourth year: a leap year. Today, the extra day is February 29, and people born on it celebrate their real birthday only once every four years.",
+      "Caesar’s calendar was very good, but not perfect. Adding a quarter of a day every year was about eleven minutes too much. Eleven minutes a year doesn’t sound like much, but it adds up to about one whole day every 128 years. By the 1500s, the calendar had drifted ten days away from the seasons. The first day of spring was arriving around March 11 instead of March 21. That was a problem for the Church, which used the start of spring to work out the date of Easter.",
+      "Pope Gregory XIII had astronomers work out a fix. First, skip ten days to catch up. In 1582, in Catholic countries like Italy and Spain, the day after Thursday, October 4 was Friday, October 15. Ten dates simply never happened that year. Second, to stop it happening again, skip three leap years every four hundred years: years ending in 00 are not leap years, unless they can be divided by 400. So 1900 was not a leap year, but 2000 was.",
+      "Not every country changed at once. Britain and its American colonies waited until 1752, when they had to skip eleven days: September 2 was followed by September 14. Some people later claimed there were riots of people shouting \"Give us our eleven days!\", but historians think that is mostly a legend. Russia changed only in 1918, and Greece in 1923. Our calendar today, the Gregorian calendar, is off by only about one day every three thousand years."
     ]
   },
   {
@@ -13277,16 +13312,9 @@ window.STORIES = [
       "The French government offered a prize for a way to keep food fresh.",
       "A cook put food in jars, sealed them, and boiled them.",
       "Then people started using cans made of metal.",
+      "Explorers took cans on long trips to the icy Arctic.",
       "But nobody had invented a can opener yet! They used a hammer.",
       "Now we have food in cans all year round!"
-    ],
-    "story": [
-      "Before refrigerators, keeping food from going bad was a constant problem. People salted, smoked, dried and pickled food, but it still spoiled. Armies and sailors on long journeys suffered from bad food and the illnesses that came with it.",
-      "In 1795, the French government offered a big prize to anyone who could find a better way to preserve food. A chef and candy maker in Paris named Nicolas Appert took up the challenge. He spent years experimenting in his kitchen.",
-      "His method was to put food, like soup, vegetables, fruit or meat, into thick glass bottles, seal them very tightly with corks and wax, and then boil the bottles in water for a long time. Food kept this way stayed good for months. In 1810, he won the prize and published a book explaining how to do it. Nobody yet knew why it worked. Fifty years later, Louis Pasteur showed that food spoils because of tiny living germs; boiling kills them, and the seal keeps new ones out.",
-      "Glass bottles break easily. In England, Peter Durand got a patent for using cans made of iron coated in tin, and by 1813 a factory in London was sending canned food to the British navy and army. Explorers took cans on voyages to the Arctic.",
-      "There was just one problem: how to open them! The early cans were thick and heavy, and the instructions said to cut them open with a chisel and a hammer. Soldiers used bayonets or knives, or even shot them open. Can openers weren’t invented until about fifty years after the first cans, once cans were made thinner.",
-      "Canning changed how people eat. Today you can buy peaches in winter and tuna far from the sea, all because a cook in Paris boiled food in sealed bottles."
     ],
     "connectsTo": [
       "pasteur-rabies-joseph-meister-1885",
@@ -13323,11 +13351,23 @@ window.STORIES = [
         "File:Konservendose-1.jpg"
       ],
       [
+        "File:HMS 'Assistance' in the ice RMG BHC4239.tiff"
+      ],
+      [
         "File:The hammer and Chisel.jpg"
       ],
       [
         "File:GuLong canned food on the shelf.jpg"
       ]
+    ],
+    "grown": [
+      "Before refrigerators, keeping food from going bad was a constant problem. People salted, smoked, dried and pickled food, but it still spoiled. Armies and sailors on long journeys suffered from bad food and the illnesses that came with it.",
+      "In 1795, the French government offered a big prize to anyone who could find a better way to preserve food. A chef and candy maker in Paris named Nicolas Appert took up the challenge. He spent years experimenting in his kitchen.",
+      "His method was to put food, like soup, vegetables, fruit or meat, into thick glass bottles, seal them very tightly with corks and wax, and then boil the bottles in water for a long time. Food kept this way stayed good for months. In 1810, he won the prize and published a book explaining how to do it. Nobody yet knew why it worked. Fifty years later, Louis Pasteur showed that food spoils because of tiny living germs; boiling kills them, and the seal keeps new ones out.",
+      "Glass bottles break easily. In England, Peter Durand got a patent for using cans made of iron coated in tin, and by 1813 a factory in London was sending canned food to the British navy and army.",
+      "Explorers took cans on long voyages to the Arctic. Some cans left behind on an Arctic expedition in the 1820s were opened more than a hundred years later, and scientists found the food inside had kept.",
+      "There was just one problem: how to open them! The early cans were thick and heavy, and the instructions said to cut them open with a chisel and a hammer. Soldiers used bayonets or knives. Can openers weren’t invented until about fifty years after the first cans, once cans were made thinner.",
+      "Canning changed how people eat. Today you can buy peaches in winter and tuna far from the sea, all because a cook in Paris boiled food in sealed bottles."
     ]
   },
   {
@@ -13342,15 +13382,8 @@ window.STORIES = [
       "A man named Karl Drais built a running machine with two wheels.",
       "It had no pedals. You pushed with your feet!",
       "Later, people added pedals, then chains.",
+      "One bike had a giant front wheel. It was a long way to fall!",
       "Today, little kids learn on balance bikes, just like his!"
-    ],
-    "story": [
-      "In April 1815, a volcano called Tambora, on an island in Indonesia, exploded in the largest eruption in recorded history. It threw so much ash and gas into the sky that it dimmed the sunlight around the world. The next year, 1816, was called \"the year without a summer\". In Europe and North America, it snowed in June, crops failed and food became scarce and expensive.",
-      "Horses need a lot of oats, and when oats were scarce, keeping horses got expensive. Some historians think that this gave a German inventor named Karl Drais the push to invent a way to travel without a horse, though no one knows for sure.",
-      "In 1817, in the city of Mannheim, Drais built a \"running machine\" out of wood: two wheels, one behind the other, a seat between them, and a handle to steer the front wheel. There were no pedals. You sat on it and pushed along the ground with your feet, then lifted your feet and glided. On June 12, 1817, he rode about thirteen kilometers in about an hour, much faster than walking.",
-      "People thought it was ridiculous and wonderful. In England, rich young men raced on \"hobby horses\" or \"dandy horses\", and cartoonists made fun of them. But the roads were rough, so riders often used the smooth sidewalks, knocking into people walking, and some cities banned them.",
-      "Over the next seventy years, inventors kept improving it. In the 1860s, pedals were added to the front wheel; the wooden wheels and iron tires were so bumpy it was called the \"boneshaker\". Then came the penny-farthing, with a giant front wheel to go faster with each turn of the pedals, and a long way to fall. In 1885, the \"safety bicycle\" put two equal wheels with a chain to the back wheel, like bikes today, and a few years later John Dunlop invented air-filled rubber tires, first for his son’s tricycle.",
-      "Bicycles gave ordinary people a cheap way to travel far, and they gave many women a new freedom to go where they wanted. And Drais’s pedal-less running machine is back today: it’s the balance bike that many small children learn to ride on."
     ],
     "connectsTo": [
       "krakatoa-eruption-1883"
@@ -13385,8 +13418,20 @@ window.STORIES = [
         "File:Michaux boneshaker.jpg"
       ],
       [
+        "File:Penny farthings, Cyclingworld Europe 2024, Meerbusch (P1170888).jpg"
+      ],
+      [
         "File:Abgestelltes Kinder-Laufrad (nah).jpg"
       ]
+    ],
+    "grown": [
+      "In April 1815, a volcano called Tambora, on an island in Indonesia, exploded in the largest eruption in recorded history. It threw so much ash and gas into the sky that it dimmed the sunlight around the world. The next year, 1816, was called \"the year without a summer\". In Europe and North America, it snowed in June, crops failed and food became scarce and expensive.",
+      "Horses need a lot of oats, and when oats were scarce, keeping horses got expensive. Some historians think that this gave a German inventor named Karl Drais the push to invent a way to travel without a horse, though no one knows for sure.",
+      "In 1817, in the city of Mannheim, Drais built a \"running machine\" out of wood: two wheels, one behind the other, a seat between them, and a handle to steer the front wheel. On June 12, 1817, he rode about thirteen kilometers in about an hour, much faster than walking.",
+      "There were no pedals. You sat on it and pushed along the ground with your feet, then lifted your feet and glided. People thought it was ridiculous and wonderful. In England, rich young men raced on \"hobby horses\" or \"dandy horses\", and cartoonists made fun of them. But the roads were rough, so riders often used the smooth sidewalks, knocking into people walking, and some cities banned them.",
+      "Over the next seventy years, inventors kept improving it. In the 1860s, pedals were added to the front wheel; the wooden wheels and iron tires were so bumpy it was called the \"boneshaker\".",
+      "Then came the penny-farthing, with a giant front wheel, so each turn of the pedals took you farther, and a long way to fall. In 1885, the \"safety bicycle\" put two equal wheels with a chain to the back wheel, like bikes today, and a few years later John Dunlop invented air-filled rubber tires, first for his son’s tricycle.",
+      "Bicycles gave ordinary people a cheap way to travel far, and they gave many women a new freedom to go where they wanted. And Drais’s pedal-less running machine is back today: it’s the balance bike that many small children learn to ride on."
     ]
   },
   {
@@ -13400,16 +13445,10 @@ window.STORIES = [
       "One hot summer, the river smelled so bad it was called the Great Stink!",
       "Even the lawmakers by the river couldn’t stand it.",
       "An engineer named Joseph Bazalgette built giant tunnels, called sewers.",
-      "The sewers carried the dirty water far away from the city.",
+      "He made them extra big, so the city could grow.",
+      "Giant steam pumps carried the dirty water far away from the city.",
+      "On top of the tunnels, he built new riverside roads and gardens.",
       "Now London’s river is clean enough for fish and seals!"
-    ],
-    "story": [
-      "Even after John Snow showed that cholera spread through dirty water, London still had a huge problem. The drains and toilets of more than two million people emptied straight into the River Thames, which flowed right through the middle of the city. Many people still got their drinking water from the same river.",
-      "In the summer of 1858, the weather turned unusually hot and dry. The river ran low and warm, and all the waste in it sat in the sun, rotting and bubbling.",
-      "By June the smell, soon called the Great Stink, was so strong that people crossed bridges holding handkerchiefs over their faces. In the Houses of Parliament, right on the river, lawmakers hung curtains soaked in chemicals over the windows just to stand being in the room, and talked about moving to another town.",
-      "Suddenly, cleaning up the river wasn’t just something to argue about. It was an emergency right under the lawmakers’ noses. Within weeks, they passed a law and gave the money to an engineer named Joseph Bazalgette.",
-      "Bazalgette designed a vast underground network: about 82 miles of big brick tunnels running along both sides of the river, connected to more than a thousand miles of smaller street sewers. They caught the waste before it reached the Thames and carried it, sloping gently downhill and helped by huge steam pumping stations, far downstream, away from the city. Along the river, he built wide embankments on top of the tunnels, which became roads and gardens. He made the tunnels much bigger than they needed to be, so the city could grow; he is said to have reasoned that they would only get to do this once.",
-      "After the sewers were built, cholera outbreaks in London stopped. Those Victorian brick tunnels still carry much of London’s waste today, and in 2025 a new \"super sewer\" tunnel deep under the Thames was finished to help them."
     ],
     "connectsTo": [
       "london-cholera-1854",
@@ -13443,11 +13482,27 @@ window.STORIES = [
         "File:Brightons Victorian sewage tunnel.jpg"
       ],
       [
+        "File:The construction of the great sewage tunnels, near old Ford, Wellcome V0020257.jpg"
+      ],
+      [
         "File:Beam engines at Crossness - geograph.org.uk - 6134485.jpg"
+      ],
+      [
+        "File:Victoria Embankment Gardens path.jpg"
       ],
       [
         "File:Thames Panorama, London - June 2009.jpg"
       ]
+    ],
+    "grown": [
+      "Even after John Snow showed that cholera spread through dirty water, London still had a huge problem. The drains and toilets of more than two million people emptied straight into the River Thames, which flowed right through the middle of the city. Many people still got their drinking water from the same river.",
+      "In the summer of 1858, the weather turned unusually hot and dry. The river ran low and warm, and all the waste in it sat in the sun, rotting and bubbling. By June the smell, soon called the Great Stink, was so strong that people crossed bridges holding handkerchiefs over their faces.",
+      "In the Houses of Parliament, right on the river, lawmakers hung curtains soaked in chemicals over the windows just to stand being in the room, and talked about moving to another town. Suddenly, cleaning up the river wasn’t just something to argue about. It was an emergency right under the lawmakers’ noses. Within weeks, they passed a law and gave the money to an engineer named Joseph Bazalgette.",
+      "Bazalgette designed a vast underground network: about 82 miles of big brick tunnels running along both sides of the river, connected to more than a thousand miles of smaller street sewers. They caught the waste before it reached the Thames. It took thousands of workers and hundreds of millions of bricks.",
+      "He made the tunnels much bigger than they needed to be, so the city could grow; he is said to have reasoned that they would only get to do this once. It was a wise choice: London grew far bigger than anyone expected.",
+      "The tunnels sloped gently downhill, and huge steam pumping stations, decorated like palaces, lifted the waste and carried it far downstream, away from the city. You can still visit one, at Crossness.",
+      "Along the river, he built wide embankments on top of the tunnels, which became roads and gardens, like the Victoria Embankment.",
+      "After the sewers were built, cholera outbreaks in London stopped. Those Victorian brick tunnels still carry much of London’s waste today, and in 2025 a new \"super sewer\" tunnel deep under the Thames was finished to help them. The river is now home to fish, seals and even the occasional porpoise."
     ]
   },
   {
@@ -13461,16 +13516,9 @@ window.STORIES = [
       "The hunters found an old bear, and tied it to a tree.",
       "But the president said no. It wasn’t fair to the bear.",
       "A cartoonist drew a picture of it, with a cute little bear.",
-      "Toy makers made soft bears and called them \"Teddy’s bears.\"",
+      "A shop owner sewed a soft bear, and put it in her shop window.",
+      "Toy makers made soft bears and called them “Teddy’s bears.”",
       "Now teddy bears are loved all over the world!"
-    ],
-    "story": [
-      "In November 1902, the American president, Theodore Roosevelt, went on a bear-hunting trip in Mississippi. Roosevelt loved the outdoors and was a keen hunter. After several days, he still hadn’t found a bear, and the hunters were embarrassed.",
-      "His guide, Holt Collier, a famous hunter who had been born into slavery, and his dogs tracked down an old black bear and cornered it. The hunters tied it to a tree and called the president to come and shoot it. Roosevelt refused. Shooting a tied-up animal wasn’t fair, he said. The bear was old and hurt, though, and he told the others to end its suffering.",
-      "Newspapers loved the story of the president who wouldn’t shoot the bear. A cartoonist named Clifford Berryman drew it for The Washington Post. In his cartoon, Roosevelt turns away with his hand up, refusing, and the bear looks small and frightened. In later cartoons, Berryman drew the bear even smaller and cuter, as a little cub, and it became a sort of mascot for the president.",
-      "In Brooklyn, New York, Morris Michtom and his wife Rose ran a small candy and toy shop. Rose sewed a soft stuffed bear, and they put it in the window with a sign calling it \"Teddy’s bear\", after the president’s nickname. It sold right away, and they made more. A story says they wrote to the president to ask permission to use his name, and he agreed, but the letter has never been found. Their business grew into the Ideal Toy Company.",
-      "At about the same time, in Germany, Richard Steiff, whose aunt Margarete Steiff ran a toy company, designed a stuffed bear with arms and legs that could move. At a toy fair in 1903, an American buyer ordered three thousand.",
-      "Soon \"teddy bears\" were everywhere. More than a hundred years later, they are still one of the most loved toys in the world."
     ],
     "connectsTo": [
       "wolves-return-to-yellowstone-1995"
@@ -13498,11 +13546,23 @@ window.STORIES = [
         "File:“To the Woods!” Cartoon Featuring President Theodore Roosevelt and the Teddy Bear Character (3678707841).jpg"
       ],
       [
+        "File:Teddy bear early 1900s - Smithsonian Museum of Natural History.jpg"
+      ],
+      [
         "File:Steiff Original Teddy um 1950.jpg"
       ],
       [
         "File:2023 Pluszowy miś.jpg"
       ]
+    ],
+    "grown": [
+      "In November 1902, the American president, Theodore Roosevelt, went on a bear-hunting trip in Mississippi. Roosevelt loved the outdoors and was a keen hunter. After several days, he still hadn’t found a bear, and the hunters were embarrassed.",
+      "His guide, Holt Collier, a famous hunter who had been born into slavery, and his dogs tracked down an old black bear and cornered it. The hunters tied it to a tree and called the president to come and shoot it.",
+      "Roosevelt refused. Shooting a tied-up animal wasn’t fair, he said. The bear was old and hurt, though, and he told the others to end its suffering.",
+      "Newspapers loved the story of the president who wouldn’t shoot the bear. A cartoonist named Clifford Berryman drew it for The Washington Post. In his cartoon, Roosevelt turns away with his hand up, refusing, and the bear looks small and frightened. In later cartoons, Berryman drew the bear even smaller and cuter, as a little cub, and it became a sort of mascot for the president.",
+      "In Brooklyn, New York, Morris Michtom and his wife Rose ran a small candy and toy shop. Rose sewed a soft stuffed bear, and they put it in the window with a sign calling it \"Teddy’s bear\", after the president’s nickname. It sold right away, and they made more. A story says they wrote to the president to ask permission to use his name, and he agreed, but the letter has never been found. Their business grew into the Ideal Toy Company.",
+      "At about the same time, in Germany, Richard Steiff, whose aunt Margarete Steiff ran a toy company, designed a stuffed bear with arms and legs that could move. At a toy fair in 1903, an American buyer ordered three thousand.",
+      "Soon \"teddy bears\" were everywhere. More than a hundred years later, they are still one of the most loved toys in the world."
     ]
   },
   {
@@ -13516,16 +13576,9 @@ window.STORIES = [
       "When they got home, they were covered in prickly burrs!",
       "Under a microscope, he saw that burrs are covered in tiny hooks.",
       "He copied the idea: tiny hooks on one strip, tiny loops on the other.",
+      "It took years! Finally, he found that nylon thread worked.",
       "He called it Velcro!",
       "Now it’s on shoes, jackets, and even in spaceships!"
-    ],
-    "story": [
-      "One day in 1941, a Swiss engineer named George de Mestral took his dog for a walk through the woods and meadows of the Jura Mountains.",
-      "When they got home, both his trousers and his dog’s fur were covered in little prickly seed balls called burrs, from the burdock plant. Most people would have grumbled, picked them off, and thrown them away.",
-      "De Mestral was curious. How could a tiny seed hold on to fur and cloth so tightly, without any glue? He put a burr under his microscope and saw the secret: it was covered in hundreds of tiny, springy hooks that caught in the tiny loops of thread in his trousers and the hairs of his dog’s coat. That’s how the burdock plant spreads its seeds: they hitch a ride on passing animals.",
-      "He decided to copy nature’s design: a strip covered in tiny hooks that would stick to a strip covered in tiny loops, and could be pulled apart and stuck together again and again. Many people laughed at the idea. It took him years of experiments. Cotton was too soft. Finally, he found that nylon thread, woven and then heated, made strong little hooks on one strip and soft loops on the other.",
-      "He named it Velcro, from two French words: velours, meaning velvet, and crochet, meaning hook. He got a patent in 1955.",
-      "At first, fashion designers thought it looked cheap. But astronauts used it to keep things from floating away inside their spacecraft, and soon it was everywhere: on shoes, jackets, bags and blood-pressure cuffs. Copying an idea from nature like this is called biomimicry, and it all started with a walk with a dog."
     ],
     "connectsTo": [
       "apollo-13-1970"
@@ -13553,11 +13606,23 @@ window.STORIES = [
         "File:Micrograph of hook and loop fastener,(Velcro like).jpg"
       ],
       [
+        "File:Nylon-Garn auf zwei Spulen.jpg"
+      ],
+      [
         "File:Hook and loop fastener collage.png"
       ],
       [
         "File:Stride rite sneakers 10101.jpeg"
       ]
+    ],
+    "grown": [
+      "One day in 1941, a Swiss engineer named George de Mestral took his dog for a walk through the woods and meadows of the Jura Mountains.",
+      "When they got home, both his trousers and his dog’s fur were covered in little prickly seed balls called burrs, from the burdock plant. Most people would have grumbled, picked them off, and thrown them away.",
+      "De Mestral was curious. How could a tiny seed hold on to fur and cloth so tightly, without any glue? He put a burr under his microscope and saw the secret: it was covered in hundreds of tiny, springy hooks that caught in the tiny loops of thread in his trousers and the hairs of his dog’s coat. That’s how the burdock plant spreads its seeds: they hitch a ride on passing animals.",
+      "He decided to copy nature’s design: a strip covered in tiny hooks that would stick to a strip covered in tiny loops, and could be pulled apart and stuck together again and again. Many people laughed at the idea.",
+      "It took him years of experiments. Cotton was too soft, and the hooks wore out. Finally, he found that nylon thread, woven into loops and then heated, kept its shape. Cut some of the loops, and you get strong little hooks on one strip; leave them, and you get soft loops on the other.",
+      "He named it Velcro, from two French words: velours, meaning velvet, and crochet, meaning hook. He got a patent in 1955.",
+      "At first, fashion designers thought it looked cheap. But astronauts used it to keep things from floating away inside their spacecraft, and soon it was everywhere: on shoes, jackets, bags and blood-pressure cuffs. Copying an idea from nature like this is called biomimicry, and it all started with a walk with a dog."
     ]
   },
   {
@@ -13566,7 +13631,7 @@ window.STORIES = [
     "imageArticles": [],
     "kids": [
       "A carpenter in Denmark couldn’t sell houses or furniture in hard times.",
-      "So he made wooden toys, like ducks and trucks. He called them LEGO: \"play well.\"",
+      "So he made wooden toys, like ducks and trucks. He called them LEGO: “play well.”",
       "One day, a fire burned his workshop down. But he built it again!",
       "Then the company made little plastic bricks. But towers kept falling apart!",
       "So they added tubes inside the bricks, so they click together tightly!",
@@ -13592,14 +13657,6 @@ window.STORIES = [
         "File:Playing with Lego bricks.jpg"
       ]
     ],
-    "story": [
-      "In the little village of Billund, in Denmark, there lived a carpenter named Ole Kirk Christiansen. He built houses and furniture. But in the early 1930s, hard times called the Great Depression came, and almost nobody could afford a new house or new furniture. His wife had died, and he had four sons to look after.",
-      "To keep his workshop going, Ole Kirk started making smaller things from leftover wood: ironing boards, stepladders, and then wooden toys: pull-along ducks, trucks, yo-yos. In 1934 he named his company LEGO, from the Danish words \"leg godt,\" which mean \"play well.\" He was very fussy about quality. A family story says that when his son Godtfred saved money by using only two coats of varnish on some toy ducks instead of three, Ole Kirk made him go back to the train station, fetch the ducks, and varnish them properly.",
-      "In 1942, disaster struck: a fire burned down the whole workshop and all the toys in it. Ole Kirk almost gave up, but he rebuilt.",
-      "After the war, plastic was a new and exciting material. In 1947, LEGO bought an expensive machine to mold plastic, and in 1949 it began making small plastic bricks with round studs on top, called \"Automatic Binding Bricks.\" But they didn’t sell well. Many shops thought plastic toys would never replace good wooden ones. And the bricks didn’t hold together very firmly. Towers fell apart easily.",
-      "Godtfred, now working with his father, had a big idea: LEGO shouldn’t just be a toy, but a whole \"system\" of play, where all the pieces fit together, so children could build anything. In 1958, the company found the answer to the wobbly bricks: tubes inside the bottom of each brick, which squeeze around the studs of the brick below, so bricks click together firmly but can still be pulled apart. That same year, Ole Kirk died. In 1960, another fire destroyed the warehouse of wooden toys, and the company decided to make only plastic bricks from then on.",
-      "A brick made today still fits a brick made in 1958. LEGO has made hundreds of billions of bricks, and children all over the world build houses, spaceships, castles and robots with them. In Billund there is now a LEGO theme park and a giant \"LEGO House\" built to look like a pile of bricks."
-    ],
     "title": "The Story of LEGO",
     "chapter": "Everyday Things",
     "year": 1949,
@@ -13613,6 +13670,14 @@ window.STORIES = [
         "title": "Ole Kirk Christiansen",
         "url": "https://en.wikipedia.org/wiki/Ole_Kirk_Christiansen"
       }
+    ],
+    "grown": [
+      "In the little village of Billund, in Denmark, there lived a carpenter named Ole Kirk Christiansen. He built houses and furniture. But in the early 1930s, hard times called the Great Depression came, and almost nobody could afford a new house or new furniture. His wife had died, and he had four sons to look after.",
+      "To keep his workshop going, Ole Kirk started making smaller things from leftover wood: ironing boards, stepladders, and then wooden toys: pull-along ducks, trucks, yo-yos. In 1934 he named his company LEGO, from the Danish words \"leg godt,\" which mean \"play well.\" He was very fussy about quality. His motto was \"Only the best is good enough.\" A family story says that when his son Godtfred saved money by using only two coats of varnish on some toy ducks instead of three, Ole Kirk made him go back to the train station, fetch the ducks, and varnish them properly.",
+      "In 1942, disaster struck: a fire burned down the whole workshop and all the toys in it. Ole Kirk almost gave up, but he rebuilt.",
+      "After the war, plastic was a new and exciting material. In 1947, LEGO bought an expensive machine to mold plastic, and in 1949 it began making small plastic bricks with round studs on top, called \"Automatic Binding Bricks.\" But they didn’t sell well. Many shops thought plastic toys would never replace good wooden ones. And the bricks didn’t hold together very firmly. Towers fell apart easily.",
+      "Godtfred, now working with his father, had a big idea: LEGO shouldn’t just be a toy, but a whole \"system\" of play, where all the pieces fit together, so children could build anything. In 1958, the company found the answer to the wobbly bricks: tubes inside the bottom of each brick, which squeeze around the studs of the brick below, so bricks click together firmly but can still be pulled apart. That same year, Ole Kirk died. In 1960, another fire destroyed the warehouse of wooden toys, and the company decided to make only plastic bricks from then on.",
+      "A brick made today still fits a brick made in 1958. LEGO has made hundreds of billions of bricks, and children all over the world build houses, spaceships, castles and robots with them. In Billund there is now a LEGO theme park and a giant \"LEGO House\" built to look like a pile of bricks."
     ]
   },
   {
@@ -13623,19 +13688,13 @@ window.STORIES = [
     "when": "1508",
     "kids": [
       "Michelangelo was a great artist who carved statues out of marble.",
+      "He carved a giant statue named David, taller than three grown-ups!",
       "The Pope asked him to paint a giant ceiling.",
       "He stood on tall wooden scaffolding, looking up, for four years!",
       "He painted on wet plaster, before it dried.",
       "He painted more than 300 people, and stories from the Bible.",
+      "Long after, people cleaned off the dark soot, and the bright colors came back!",
       "Today, millions of people come to look up at it."
-    ],
-    "story": [
-      "Michelangelo Buonarroti, born in 1475 in Tuscany, Italy, was one of the greatest artists of the Renaissance. He thought of himself first as a sculptor. When he was still in his twenties, he carved the Pietà, a statue of Mary holding Jesus, and then the giant marble David in Florence, more than five meters tall.",
-      "In 1508, Pope Julius II, a powerful and impatient man, asked him to paint the ceiling of the Sistine Chapel in the Vatican, in Rome. Michelangelo didn’t want to. He said painting was not his art, and some say his rivals had suggested him for the job hoping he would fail. But you didn’t say no to the Pope.",
-      "The ceiling is enormous, about forty meters long and thirteen meters wide, curving over twenty meters above the floor. Michelangelo designed a special wooden scaffolding, attached to the walls, so that services could continue in the chapel below. He painted in fresco: each day, fresh wet plaster was spread on a small area, and he painted on it before it dried, so the colors became part of the wall. Any mistake meant chipping off the plaster and starting again.",
-      "He didn’t lie on his back, as people often imagine. He stood, leaning backwards, with his head tipped up and paint dripping onto his face, for hours at a time. He wrote a funny poem complaining about it: his beard pointed to the sky, his belly was squashed under his chin, and his back was bent like a bow. Assistants helped mix colors and plaster, but he painted almost all of it himself.",
-      "It took four years, from 1508 to 1512. The ceiling shows stories from the Book of Genesis, the creation of the world, Adam and Eve, and Noah’s flood, surrounded by more than three hundred figures of prophets, sibyls and others. The most famous scene, the Creation of Adam, shows God reaching out to give life to Adam, their fingers almost touching. Pope Julius was so impatient that he climbed the scaffolding to check, and once threatened to throw Michelangelo off it.",
-      "When it was revealed in 1512, people were amazed. Years later, Michelangelo returned to paint The Last Judgment on the wall behind the altar. Between 1980 and 1994, the ceiling was carefully cleaned, removing centuries of candle soot, and its bright original colors appeared again. Today, millions of visitors come every year to stand beneath it and look up."
     ],
     "connectsTo": [
       "lascaux-cave-paintings-1940",
@@ -13655,6 +13714,9 @@ window.STORIES = [
         "File:Michelangelo's Pieta 5450 cropncleaned edit.jpg"
       ],
       [
+        "File:Florence - David - tête.jpg"
+      ],
+      [
         "File:Sistina-interno.jpg"
       ],
       [
@@ -13667,8 +13729,21 @@ window.STORIES = [
         "File:The Creation of Adam perspective fix.jpg"
       ],
       [
+        "File:'Delphic Sibyl Sistine Chapel ceiling' by Michelangelo JBU38.jpg"
+      ],
+      [
         "File:...Look waay up (3576819643).jpg"
       ]
+    ],
+    "grown": [
+      "Michelangelo Buonarroti, born in 1475 in Tuscany, Italy, was one of the greatest artists of the Renaissance. He thought of himself first as a sculptor. When he was still in his twenties, he carved the Pietà, a statue of Mary holding Jesus.",
+      "Then he carved the giant marble David in Florence, more than five meters tall, from a huge block of marble that other sculptors had given up on. It took him about three years.",
+      "In 1508, Pope Julius II, a powerful and impatient man, asked him to paint the ceiling of the Sistine Chapel in the Vatican, in Rome. Michelangelo didn’t want to. He said painting was not his art, and some say his rivals had suggested him for the job hoping he would fail. But you didn’t say no to the Pope.",
+      "The ceiling is enormous, about forty meters long and thirteen meters wide, curving over twenty meters above the floor. Michelangelo designed a special wooden scaffolding, attached to the walls, so that services could continue in the chapel below. He didn’t lie on his back, as people often imagine. He stood, leaning backwards, with his head tipped up and paint dripping onto his face, for hours at a time. He wrote a funny poem complaining about it: his beard pointed to the sky, his belly was squashed under his chin, and his back was bent like a bow.",
+      "He painted in fresco: each day, fresh wet plaster was spread on a small area, and he painted on it before it dried, so the colors became part of the wall. Any mistake meant chipping off the plaster and starting again. Assistants helped mix colors and plaster, but he painted almost all of it himself.",
+      "It took four years, from 1508 to 1512. The ceiling shows stories from the Book of Genesis, the creation of the world, Adam and Eve, and Noah’s flood, surrounded by more than three hundred figures of prophets, sibyls and others. The most famous scene, the Creation of Adam, shows God reaching out to give life to Adam, their fingers almost touching. Pope Julius was so impatient that he climbed the scaffolding to check, and once threatened to throw Michelangelo off it.",
+      "When it was revealed in 1512, people were amazed. Years later, Michelangelo returned to paint The Last Judgment on the wall behind the altar. Over the centuries, smoke from candles darkened the ceiling. Between 1980 and 1994, it was carefully cleaned, and its bright original colors appeared again.",
+      "Today, millions of visitors come every year to stand beneath it and look up."
     ]
   },
   {
@@ -13684,14 +13759,6 @@ window.STORIES = [
       "Many of his plays had never been printed in a book.",
       "After he died, his friends collected his plays into one big book.",
       "Thanks to them, we can still read and watch his plays today!"
-    ],
-    "story": [
-      "William Shakespeare was born in 1564 in Stratford-upon-Avon, a market town in England. As a young man he went to London and became an actor and a writer of plays. He wrote about 38 of them, including Romeo and Juliet, Hamlet, Macbeth, A Midsummer Night’s Dream and The Tempest, and he is often called the greatest writer in the English language.",
-      "His acting company built a theater on the south bank of the River Thames in 1599, called the Globe. It was round, open to the sky in the middle, with a thatched straw roof over the galleries. Rich people paid more to sit in the covered seats. Ordinary people paid a penny to stand in the yard in front of the stage, and were called \"groundlings.\" They shouted, cheered, ate and drank during the shows. There was no scenery and no electric light; plays were performed in the afternoon, and all the women’s parts were played by boys.",
-      "On June 29, 1613, during a performance of Shakespeare’s play Henry VIII, a small cannon was fired to celebrate the entrance of the king. A spark landed on the thatched roof. At first nobody noticed. Within an hour, the whole Globe had burned to the ground. Nobody was hurt; one man’s trousers caught fire, and someone put it out with a bottle of ale. The theater was rebuilt the next year, with a tile roof.",
-      "In those days, plays weren’t thought of as serious literature. Scripts belonged to the acting companies, and many were never printed. About half of Shakespeare’s plays had never been published when he died in 1616. Some that had been printed were full of mistakes, written down from memory by actors or audience members.",
-      "Two of Shakespeare’s fellow actors and friends, John Heminges and Henry Condell, wanted to save his plays. They gathered his scripts and the best copies they could find. In 1623, seven years after his death, they published thirty-six plays in one big book, now called the First Folio. Eighteen of them, including Macbeth, The Tempest, Twelfth Night and Julius Caesar, had never been printed before. Without the First Folio, they might have been lost forever.",
-      "About 750 copies were printed, and around 235 survive today, some of them among the most valuable books in the world. And in 1997, a new Globe theater, built as close as possible to the original, with a thatched roof, opened near the old site in London, where Shakespeare’s plays are performed again in the open air."
     ],
     "connectsTo": [
       "gutenberg-movable-type-and-jikji",
@@ -13729,6 +13796,14 @@ window.STORIES = [
       [
         "File:The stage of Shakespeare's Globe Theatre, Southwark - geograph.org.uk - 267646.jpg"
       ]
+    ],
+    "grown": [
+      "William Shakespeare was born in 1564 in Stratford-upon-Avon, a market town in England. As a young man he went to London and became an actor and a writer of plays. He wrote about 38 of them, including Romeo and Juliet, Hamlet, Macbeth, A Midsummer Night’s Dream and The Tempest, and he is often called the greatest writer in the English language.",
+      "His acting company built a theater on the south bank of the River Thames in 1599, called the Globe. It was round, open to the sky in the middle, with a thatched straw roof over the galleries. There was no scenery and no electric light; plays were performed in the afternoon, and all the women’s parts were played by boys. Rich people paid more to sit in the covered seats. Ordinary people paid a penny to stand in the yard in front of the stage, and were called \"groundlings.\" They shouted, cheered, ate and drank during the shows, and if they didn’t like a play, they let the actors know.",
+      "On June 29, 1613, during a performance of Shakespeare’s play Henry VIII, a small cannon was fired to celebrate the entrance of the king. A spark landed on the thatched roof. At first nobody noticed. Within an hour, the whole Globe had burned to the ground. Nobody was hurt; one man’s trousers caught fire, and someone put it out with a bottle of ale. The theater was rebuilt the next year, with a tile roof.",
+      "In those days, plays weren’t thought of as serious literature. Scripts belonged to the acting companies, and many were never printed. About half of Shakespeare’s plays had never been published when he died in 1616. Some that had been printed were full of mistakes, written down from memory by actors or audience members.",
+      "Two of Shakespeare’s fellow actors and friends, John Heminges and Henry Condell, wanted to save his plays. They gathered his scripts and the best copies they could find. In 1623, seven years after his death, they published thirty-six plays in one big book, now called the First Folio. Eighteen of them, including Macbeth, The Tempest, Twelfth Night and Julius Caesar, had never been printed before. Without the First Folio, they might have been lost forever.",
+      "About 750 copies were printed, and around 235 survive today, some of them among the most valuable books in the world. And in 1997, a new Globe theater, built as close as possible to the original, with a thatched roof, opened near the old site in London, where Shakespeare’s plays are performed again in the open air."
     ]
   },
   {
@@ -13739,19 +13814,12 @@ window.STORIES = [
     "when": "1821",
     "kids": [
       "Sequoyah was a Cherokee silversmith. His language had never been written down.",
-      "He saw others use \"talking leaves,\" marks on paper, to send messages.",
-      "He made a symbol for each sound in the Cherokee language.",
+      "He saw others use “talking leaves,” marks on paper, to send messages.",
+      "First he tried a picture for every word. There were far too many!",
+      "So he made a symbol for each sound in the Cherokee language.",
       "His daughter read out a secret message. It worked!",
       "Soon, thousands of Cherokee people could read and write.",
       "Giant sequoia trees may be named after him!"
-    ],
-    "story": [
-      "Sequoyah was a Cherokee silversmith born around 1770 in Tennessee. He could not read or write in any language. The Cherokee language had never been written down at all.",
-      "But Sequoyah saw that white Americans could make marks on paper, which he called \"talking leaves,\" that carried messages across great distances and kept words for the future. He believed his people should have that power too.",
-      "Around 1809, he set to work. At first he tried making a picture for every word, but there were far too many words. He collected thousands of signs and threw the idea away. Then he realized that Cherokee words are made up of a smaller number of sounds, or syllables, like \"ga,\" \"ne,\" \"tsa.\" If he made one symbol for each syllable, anyone who could speak Cherokee could write any word.",
-      "It took him about twelve years. Some neighbors thought he was wasting his time, or even practicing witchcraft. According to some accounts, his wife burned his early work. He kept going, borrowing shapes from English letters he saw in books, though he didn’t know their sounds, and inventing others. In the end he had 86 symbols, later reduced to 85. This kind of writing system is called a syllabary.",
-      "In 1821, he showed it to the Cherokee leaders. To prove it worked, he and his young daughter Ayoka sat apart; the leaders told Sequoyah a message, he wrote it down, and Ayoka, who hadn’t heard it, read it out exactly. The leaders were astonished. Because each symbol matched a sound people already knew, the syllabary was easy to learn. Within a few years, thousands of Cherokee people could read and write.",
-      "In 1828, the Cherokee Nation started its own newspaper, the Cherokee Phoenix, printed in both English and Cherokee. Sequoyah is one of very few people in history to have created a whole writing system on his own. The giant sequoia trees of California may have been named after him, though nobody is sure, and today the Cherokee syllabary is still taught in schools and used on road signs, in books and even on phones."
     ],
     "connectsTo": [
       "navajo-code-talkers-wwii",
@@ -13778,6 +13846,9 @@ window.STORIES = [
         "File:Letter in Fanny Longfellow's handwriting signed by Santa Claus to Ernest Longfellow, 24 December 1854 (ec3f701e-b2ce-4035-984d-092dd69f79ac).jpg"
       ],
       [
+        "File:Cherokee Syllabary Chart.png"
+      ],
+      [
         "File:Sequoyah painting.jpg"
       ],
       [
@@ -13789,6 +13860,15 @@ window.STORIES = [
       [
         "File:Giant sequoias in Sequoia National Park 2013.jpg"
       ]
+    ],
+    "grown": [
+      "Sequoyah was a Cherokee silversmith born around 1770 in Tennessee. He could not read or write in any language. The Cherokee language had never been written down at all.",
+      "But Sequoyah saw that white Americans could make marks on paper, which he called \"talking leaves,\" that carried messages across great distances and kept words for the future. He believed his people should have that power too.",
+      "Around 1809, he set to work. At first he tried making a picture for every word, but there were far too many words. He collected thousands of signs and threw the idea away.",
+      "Then he realized that Cherokee words are made up of a smaller number of sounds, or syllables, like \"ga,\" \"ne,\" \"tsa.\" If he made one symbol for each syllable, anyone who could speak Cherokee could write any word. It took him about twelve years. Some neighbors thought he was wasting his time, or even practicing witchcraft. According to some accounts, his wife burned his early work. He kept going, borrowing shapes from English letters he saw in books, though he didn’t know their sounds, and inventing others. In the end he had 86 symbols, later reduced to 85. This kind of writing system is called a syllabary.",
+      "In 1821, he showed it to the Cherokee leaders. To prove it worked, he and his young daughter Ayoka sat apart; the leaders told Sequoyah a message, he wrote it down, and Ayoka, who hadn’t heard it, read it out exactly. The leaders were astonished.",
+      "Because each symbol matched a sound people already knew, the syllabary was easy to learn, sometimes in just a few days. Within a few years, thousands of Cherokee people could read and write. In 1828, the Cherokee Nation started its own newspaper, the Cherokee Phoenix, printed in both English and Cherokee.",
+      "Sequoyah is one of very few people in history to have created a whole writing system on his own. The giant sequoia trees of California may have been named after him, though nobody is sure, and today the Cherokee syllabary is still taught in schools and used on road signs, in books and even on phones."
     ]
   },
   {
@@ -13800,18 +13880,11 @@ window.STORIES = [
     "kids": [
       "Beethoven was a great composer and pianist.",
       "But as he grew older, he slowly went deaf.",
+      "People wrote in notebooks to talk to him.",
       "He could still hear the music in his head, and wrote it down.",
-      "His Ninth Symphony had a choir singing a song called \"Ode to Joy.\"",
-      "At the end, he couldn’t hear the audience cheering, so a singer turned him around to see.",
-      "Today, people all over the world sing his \"Ode to Joy.\""
-    ],
-    "story": [
-      "Ludwig van Beethoven was born in 1770 in Bonn, Germany. His father pushed him hard to be a child music star, like Mozart. He became a brilliant pianist and composer, and as a young man moved to Vienna, the music capital of Europe, where he amazed audiences with his playing and his bold, powerful new music.",
-      "But in his late twenties, something terrible began to happen. He started to lose his hearing. First there was a ringing and buzzing in his ears; then he struggled to hear voices and high notes. For a musician, it was a disaster. In 1802, he wrote a letter to his brothers, called the Heiligenstadt Testament, describing his despair and his decision to keep living for the sake of his art.",
-      "He kept composing, and some of his greatest music came after he began to go deaf. He could still hear the music in his head and write it down. He tried ear trumpets, big metal cones, to catch more sound. Toward the end of his life, people wrote what they wanted to say to him in \"conversation books,\" and many of these notebooks survive.",
-      "His Ninth Symphony, finished in 1824, was something new. In its last part, he did something no one had done in a symphony before: he added singers. A choir and four soloists sing a poem by Friedrich Schiller, \"Ode to Joy,\" about all people becoming brothers and sisters.",
-      "The first performance was in Vienna on May 7, 1824. Beethoven, now almost completely deaf, stood on stage beside the conductor, showing the tempos. When the music ended, the audience burst into applause, waving hats and handkerchiefs. But Beethoven, still facing the orchestra, couldn’t hear it. One of the singers, a young contralto named Caroline Unger, gently turned him around so he could see the cheering crowd.",
-      "Beethoven died three years later, in 1827. The tune of the \"Ode to Joy\" is now one of the most famous melodies in the world. It is the anthem of the European Union, and it was played when the Berlin Wall fell in 1989."
+      "His Ninth Symphony had a choir singing a song called “Ode to Joy.”",
+      "At the end, he couldn’t hear the cheering, so a singer turned him around to see.",
+      "Today, people all over the world sing his “Ode to Joy.”"
     ],
     "connectsTo": [
       "louis-braille-and-raised-dot-writing",
@@ -13834,6 +13907,9 @@ window.STORIES = [
         "File:Wien Josephinum Hörrohr Beethoven-174751.jpg"
       ],
       [
+        "File:Ludwig van Beethoven über Julie Guicciardi spätere Gallenberg.jpg"
+      ],
+      [
         "File:Beethoven - Autograph of the Quartet no. 13, III, 71-72.jpg"
       ],
       [
@@ -13845,6 +13921,15 @@ window.STORIES = [
       [
         "File:Musikverein, Viena, Austria, 2020-01-31, DD 170-172 HDR.jpg"
       ]
+    ],
+    "grown": [
+      "Ludwig van Beethoven was born in 1770 in Bonn, Germany. His father pushed him hard to be a child music star, like Mozart. He became a brilliant pianist and composer, and as a young man moved to Vienna, the music capital of Europe, where he amazed audiences with his playing and his bold, powerful new music.",
+      "But in his late twenties, something terrible began to happen. He started to lose his hearing. First there was a ringing and buzzing in his ears; then he struggled to hear voices and high notes. For a musician, it was a disaster. In 1802, he wrote a letter to his brothers, called the Heiligenstadt Testament, describing his sadness and his decision to keep going for the sake of his music.",
+      "He tried ear trumpets, big metal cones, to catch more sound. Toward the end of his life, people wrote what they wanted to say to him in \"conversation books,\" and he answered out loud. Many of these notebooks survive.",
+      "He kept composing, and some of his greatest music came after he began to go deaf. He could still hear the music in his head and write it down.",
+      "His Ninth Symphony, finished in 1824, was something new. In its last part, he did something no one had done in a symphony before: he added singers. A choir and four soloists sing a poem by Friedrich Schiller, \"Ode to Joy,\" about all people becoming brothers and sisters.",
+      "The first performance was in Vienna on May 7, 1824. Beethoven, now almost completely deaf, stood on stage beside the conductor, showing the tempos. When the music ended, the audience burst into applause, waving hats and handkerchiefs. But Beethoven, still facing the orchestra, couldn’t hear it. One of the singers, a young contralto named Caroline Unger, gently turned him around so he could see the cheering crowd.",
+      "Beethoven died three years later, in 1827. The tune of the \"Ode to Joy\" is now one of the most famous melodies in the world. It is the anthem of the European Union, and it was played to celebrate when the Berlin Wall fell in 1989."
     ]
   },
   {
@@ -13855,19 +13940,12 @@ window.STORIES = [
     "when": "1824",
     "kids": [
       "When Louis Braille was little, he had an accident and became blind.",
+      "He was clever, and went to a special school for blind children in Paris.",
       "At school, books for blind children had big bumpy letters. They were hard to read.",
       "A soldier showed him a code of raised dots, for reading in the dark.",
       "Louis made it simpler: just six dots for each letter.",
       "Blind people could read by feeling the dots with their fingertips!",
       "Today, braille is everywhere, even on elevator buttons."
-    ],
-    "story": [
-      "Louis Braille was born in 1809 in Coupvray, a small village near Paris, France. His father made saddles and harnesses for horses. When Louis was three, playing in his father’s workshop, he tried to cut a piece of leather with a sharp tool called an awl, and it slipped into his eye. The wound became infected, and the infection spread to his other eye. By the age of five, he was completely blind.",
-      "Louis was clever and determined. His parents and the village teacher and priest helped him learn. At ten, he won a scholarship to the Royal Institute for Blind Youth in Paris, one of the first schools for blind children in the world.",
-      "The school had books for blind students, with big letters pressed into the paper so they could be felt with fingers. But the letters were hard to tell apart by touch, reading was very slow, and the books were huge and heavy. The school had only a few of them. And students couldn’t write that way themselves.",
-      "In 1821, a former army captain, Charles Barbier, visited the school. He had invented \"night writing,\" a code of raised dots that soldiers could read by touch in the dark, without lighting a lamp that might give away their position. It used patterns of up to twelve dots for sounds, and it was too complicated to use easily, but twelve-year-old Louis saw the idea’s power: dots are much easier to feel than lines.",
-      "Louis spent the next three years improving it, often working late into the night. By the time he was fifteen, in 1824, he had made a much simpler system. Each letter fits in a small cell of just six dots, two across and three down, small enough to feel with one fingertip at once. With 63 possible patterns, there were enough for every letter, numbers, punctuation and even music. Blind people could also write it themselves, using a slate and a pointed stylus to punch the dots.",
-      "His fellow students loved it, but the school’s officials were slow to accept it, and at one point it was even banned there. Braille became a teacher at the school, and died in 1852, at only 43. Two years later, the school officially adopted his system, and it spread around the world. Today, braille is used in almost every language, on books, signs, elevator buttons and even medicine boxes."
     ],
     "connectsTo": [
       "beethovens-ninth-symphony-1824",
@@ -13891,6 +13969,9 @@ window.STORIES = [
         "File:Braille house.JPG"
       ],
       [
+        "File:Paris institut national des jeunes aveugles.jpg"
+      ],
+      [
         "File:Tales of the Birds by William Warde Fowler - embossed cover.jpg"
       ],
       [
@@ -13905,6 +13986,15 @@ window.STORIES = [
       [
         "File:Elevator panel with Braille.jpg"
       ]
+    ],
+    "grown": [
+      "Louis Braille was born in 1809 in Coupvray, a small village near Paris, France. His father made saddles and harnesses for horses. When Louis was three, playing in his father’s workshop, he hurt his eye with a sharp tool. The eye became infected, and the infection spread to his other eye. By the age of five, he was completely blind.",
+      "Louis was clever and determined. His parents and the village teacher and priest helped him learn. At ten, he won a scholarship to the Royal Institute for Blind Youth in Paris, one of the first schools for blind children in the world.",
+      "The school had books for blind students, with big letters pressed into the paper so they could be felt with fingers. But the letters were hard to tell apart by touch, reading was very slow, and the books were huge and heavy. The school had only a few of them. And students couldn’t write that way themselves.",
+      "In 1821, a former army captain, Charles Barbier, visited the school. He had invented \"night writing,\" a code of raised dots that soldiers could read by touch in the dark, without lighting a lamp that might give away their position. It used patterns of up to twelve dots for sounds, and it was too complicated to use easily, but twelve-year-old Louis saw the idea’s power: dots are much easier to feel than lines.",
+      "Louis spent the next three years improving it, often working late into the night. By the time he was fifteen, in 1824, he had made a much simpler system. Each letter fits in a small cell of just six dots, two across and three down, small enough to feel with one fingertip at once. With 63 possible patterns, there were enough for every letter, numbers, punctuation and even music.",
+      "Blind people could read quickly by running their fingertips along the lines, and could also write it themselves, using a slate and a pointed stylus to punch the dots. His fellow students loved it, but the school’s officials were slow to accept it, and at one point it was even banned there.",
+      "Braille became a teacher at the school, and died in 1852, at only 43. Two years later, the school officially adopted his system, and it spread around the world. Today, braille is used in almost every language, on books, signs, elevator buttons and even medicine boxes."
     ]
   },
   {
@@ -13916,18 +14006,11 @@ window.STORIES = [
     "kids": [
       "Long ago, sounds disappeared as soon as they were made.",
       "Thomas Edison built a machine with a cylinder wrapped in tinfoil.",
-      "He shouted, \"Mary had a little lamb!\" into it.",
+      "When you talked into it, a needle made tiny dents in the foil.",
+      "He shouted, “Mary had a little lamb!” into it.",
       "Then the machine played his voice back!",
       "Later, people listened to music at home on records.",
       "Now we can listen to recorded music everywhere!"
-    ],
-    "story": [
-      "Before 1877, every sound in the world vanished as soon as it was made. You could write down words or music, but no one had ever heard a recording of a voice, because no machine could capture sound and play it back.",
-      "Sound is a vibration, a shaking of the air. In 1857, a Frenchman named Édouard-Léon Scott de Martinville invented a machine, the phonautograph, that drew wavy lines of sound onto paper blackened with soot. But it could only draw sound, not play it back. More than 150 years later, in 2008, scientists used computers to turn his drawings into sound, and heard a faint voice singing a French song from 1860.",
-      "In 1877, Thomas Edison was working at his laboratory in Menlo Park, New Jersey, on ways to improve the telegraph and telephone. He noticed that a needle touching a moving paper tape vibrated with the sounds. He sketched a machine: a metal cylinder wrapped in a sheet of tinfoil, turned by a hand crank. When you spoke into a mouthpiece, your voice made a thin disc, called a diaphragm, vibrate, and a needle attached to it pressed tiny dents into the foil. To play it back, a second needle ran along the dents, making the diaphragm vibrate again, and the sound came out.",
-      "His machinist, John Kruesi, built it in about thirty hours. In December 1877, Edison turned the crank and shouted into it a nursery rhyme: \"Mary had a little lamb, its fleece was white as snow.\" Then he wound the cylinder back and played it. Out came his own voice, scratchy but clear. \"I was never so taken aback in my life,\" he said later.",
-      "He called it the phonograph, meaning \"sound writer.\" People were astonished; some thought it was a trick, with a hidden person speaking. Newspapers called Edison \"the Wizard of Menlo Park.\" The tinfoil wore out after a few plays, so later machines used wax cylinders, and then the flat disc records invented by Emile Berliner, which played on gramophones.",
-      "For the first time, people could hear the voices of the past and listen to music at home. Recording led to records, tapes, CDs and today’s music streaming. One of the oldest surviving recordings of Edison’s own voice is him reciting \"Mary had a little lamb\" again, years later, for a demonstration."
     ],
     "connectsTo": [
       "muybridge-horse-in-motion-1878",
@@ -13952,6 +14035,9 @@ window.STORIES = [
         "File:Edison tinfoil Kruesi phonograph (replica).jpg"
       ],
       [
+        "File:Dictation using cylinder phonograph.png"
+      ],
+      [
         "File:Lamb 09807-a.jpg"
       ],
       [
@@ -13963,6 +14049,15 @@ window.STORIES = [
       [
         "File:Bose QuietComfort 25 Acoustic Noise Cancelling Headphones with Carry Case.jpg"
       ]
+    ],
+    "grown": [
+      "Before 1877, every sound in the world vanished as soon as it was made. You could write down words or music, but no one had ever heard a recording of a voice. Sound is a vibration, a shaking of the air. In 1857, a Frenchman named Édouard-Léon Scott de Martinville invented a machine, the phonautograph, that drew wavy lines of sound onto paper blackened with soot. But it could only draw sound, not play it back. In 2008, scientists used computers to turn his drawings into sound, and heard a faint voice singing a French song from 1860.",
+      "In 1877, Thomas Edison was working at his laboratory in Menlo Park, New Jersey, on ways to improve the telegraph and telephone. He noticed that a needle touching a moving paper tape vibrated with the sounds. He sketched a machine: a metal cylinder wrapped in a sheet of tinfoil, turned by a hand crank. His machinist, John Kruesi, built it in about thirty hours.",
+      "When you spoke into a mouthpiece, your voice made a thin disc, called a diaphragm, vibrate, and a needle attached to it pressed tiny dents into the foil as the cylinder turned. To play it back, a needle ran along the dents, making the diaphragm vibrate again, and the sound came out.",
+      "In December 1877, Edison turned the crank and shouted into it a nursery rhyme: \"Mary had a little lamb, its fleece was white as snow.\"",
+      "Then he wound the cylinder back and played it. Out came his own voice, scratchy but clear. \"I was never so taken aback in my life,\" he said later. He called it the phonograph, meaning \"sound writer.\" People were astonished; some thought it was a trick, with a hidden person speaking. Newspapers called Edison \"the Wizard of Menlo Park.\"",
+      "The tinfoil wore out after a few plays, so later machines used wax cylinders, and then the flat disc records invented by Emile Berliner, which played on gramophones. For the first time, people could hear the voices of the past and listen to music at home.",
+      "Recording led to records, tapes, CDs and today’s music streaming. One of the oldest surviving recordings of Edison’s own voice is him reciting \"Mary had a little lamb\" again, years later, for a demonstration."
     ]
   },
   {
@@ -13974,18 +14069,11 @@ window.STORIES = [
     "kids": [
       "Long ago, Leonardo da Vinci painted the Mona Lisa.",
       "It hung in a big museum in Paris, called the Louvre.",
-      "One morning in 1911, a man dressed as a worker walked out with it under his coat!",
+      "In 1911, a man dressed as a worker walked out with it under his coat!",
       "When people noticed, there were only four hooks on the wall.",
+      "Crowds came to the museum, just to look at the empty space!",
       "Two years later, it was found in Italy.",
       "Now it’s the most famous painting in the world!"
-    ],
-    "story": [
-      "The Mona Lisa was painted by Leonardo da Vinci in the early 1500s. It shows a woman, probably Lisa Gherardini, the wife of a silk merchant in Florence, with a mysterious little smile. Leonardo kept the painting with him for years, and it ended up in the collection of the kings of France, and later in the Louvre museum in Paris. In 1911, it was admired by experts, but it was not yet the most famous painting in the world.",
-      "On Monday, August 21, 1911, the Louvre was closed for cleaning. Early that morning, a man named Vincenzo Peruggia, an Italian handyman who had once worked at the Louvre making glass cases for paintings, slipped into the museum, wearing a white workman’s smock like the museum workers. Some accounts say he had hidden in a storage closet overnight.",
-      "He walked into the room where the Mona Lisa hung, lifted the painting, which is painted on a wooden panel, off its hooks, took it out of its frame and glass in a stairwell, hid it under his smock, and walked out of the museum. Nobody stopped him.",
-      "Nobody even noticed it was missing until the next day, when a painter came to sketch it and saw only four iron hooks on the wall. The guards thought it had been taken to be photographed. When they realized it had been stolen, the museum closed for a week. Police searched everywhere. The French poet Guillaume Apollinaire was arrested for a few days, and his friend, the young painter Pablo Picasso, was questioned, but neither had anything to do with it.",
-      "Newspapers around the world printed pictures of the Mona Lisa, and suddenly everyone knew her face. When the Louvre reopened, crowds came just to stare at the empty space on the wall. For two years, the painting was hidden in Peruggia’s small room in Paris, in a trunk with a false bottom.",
-      "In 1913, Peruggia took it to Florence, and wrote to an art dealer, Alfredo Geri, offering to sell it. Geri and the director of the Uffizi gallery came to see it in his hotel room, checked that it was real, and called the police. Peruggia said he wanted to return the painting to Italy, where Leonardo had painted it; he spent only a few months in prison. The Mona Lisa returned to the Louvre, more famous than ever. Today it hangs behind bulletproof glass, and millions of people a year line up to see it."
     ],
     "connectsTo": [
       "michelangelo-and-sistine-ceiling"
@@ -14017,11 +14105,23 @@ window.STORIES = [
         "File:Mona Lisa stolen-1911.jpg"
       ],
       [
+        "File:Salon carré du Louvre 1875.jpg"
+      ],
+      [
         "File:Ponte Vecchio at dusk 1.JPG"
       ],
       [
         "File:Mona Lisa crowd.jpg"
       ]
+    ],
+    "grown": [
+      "The Mona Lisa was painted by Leonardo da Vinci in the early 1500s. It shows a woman, probably Lisa Gherardini, the wife of a silk merchant in Florence, with a mysterious little smile. Leonardo kept the painting with him for years, and it ended up in the collection of the kings of France.",
+      "Later it went to the Louvre museum in Paris. In 1911, it was admired by experts, but it was not yet the most famous painting in the world.",
+      "On Monday, August 21, 1911, the Louvre was closed for cleaning. Early that morning, a man named Vincenzo Peruggia, an Italian handyman who had once worked at the Louvre making glass cases for paintings, slipped into the museum, wearing a white workman’s smock like the museum workers. He walked into the room where the Mona Lisa hung, lifted the painting, which is painted on a wooden panel, off its hooks, took it out of its frame and glass in a stairwell, hid it under his smock, and walked out of the museum. Nobody stopped him.",
+      "Nobody even noticed it was missing until the next day, when a painter came to sketch it and saw only four iron hooks on the wall. The guards thought it had been taken to be photographed. When they realized it had been stolen, the museum closed for a week. Police searched everywhere. The poet Guillaume Apollinaire was arrested for a few days, and his friend, the young painter Pablo Picasso, was questioned, but neither had anything to do with it.",
+      "Newspapers around the world printed pictures of the Mona Lisa, and suddenly everyone knew her face. When the Louvre reopened, crowds came just to stare at the empty space on the wall. For two years, the painting was hidden in Peruggia’s small room in Paris, in a trunk.",
+      "In 1913, Peruggia took it to Florence, and wrote to an art dealer, Alfredo Geri, offering to sell it. Geri and the director of the Uffizi gallery came to see it in his hotel room, checked that it was real, and called the police. Peruggia said he wanted to return the painting to Italy, where Leonardo had painted it; he spent only a few months in prison.",
+      "The Mona Lisa returned to the Louvre, more famous than ever. Today it hangs behind bulletproof glass, and millions of people a year line up to see it."
     ]
   }
 ];
