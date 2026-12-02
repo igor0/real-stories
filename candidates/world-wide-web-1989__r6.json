@@ -1,0 +1,61 @@
+[
+  {
+    "line": "His boss wrote on his idea: “Vague but exciting.” And let him try!",
+    "candidates": [
+      {
+        "file": "CERN Computer Center 01.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/CERN_Computer_Center_01.jpg/960px-CERN_Computer_Center_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 4777,
+        "height": 3822,
+        "description": "Guided Tour trough the CERN Computer Center | Le Centre de calcul du CERN | CERN Rechenzentrum",
+        "license": "CC BY-SA 4.0",
+        "query": "Information Management: A Proposal"
+      },
+      {
+        "file": "Where the WEB was born.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Where_the_WEB_was_born.jpg/960px-Where_the_WEB_was_born.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 2048,
+        "height": 1536,
+        "description": "Text: Where the WEB was born In the offices of this corridor, all the fundamental technologies of the World Wide Web were developed. Started in 1990 from a prop",
+        "license": "CC BY-SA 2.0",
+        "query": "Berners-Lee proposal 1989"
+      },
+      {
+        "file": "Tim Berners-Lee’s proposal for a World Wide Web hypertext proposal, notice board, CERN.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Tim_Berners-Lee%E2%80%99s_proposal_for_a_World_Wide_Web_hypertext_proposal%2C_notice_board%2C_CERN.jpg/960px-Tim_Berners-Lee%E2%80%99s_proposal_for_a_World_Wide_Web_hypertext_proposal%2C_notice_board%2C_CERN.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 3024,
+        "height": 4032,
+        "description": "Tim Berners-Lee’s proposal for a World Wide Web hypertext proposal, notice board, CERN",
+        "license": "CC0",
+        "query": "CERN proposal Berners-Lee"
+      },
+      {
+        "file": "Controversy over New Forest Management Plan - geograph.org.uk - 989406.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/4/42/Controversy_over_New_Forest_Management_Plan_-_geograph.org.uk_-_989406.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 499,
+        "height": 640,
+        "description": "Controversy over New Forest Management Plan Notice in car park at Acres Down, stimulated by the New Forest National Park Authority producing a draft Management ",
+        "license": "CC BY-SA 2.0",
+        "query": "Information Management: A Proposal"
+      },
+      {
+        "file": "Trio around Next machine at the 20th anniversary of the World Wide Web's first proposal.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Trio_around_Next_machine_at_the_20th_anniversary_of_the_World_Wide_Web%27s_first_proposal.jpg/960px-Trio_around_Next_machine_at_the_20th_anniversary_of_the_World_Wide_Web%27s_first_proposal.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1615,
+        "height": 1077,
+        "description": "Ben Segal, Tim Berners-Lee, the Next, and Robert Cailliau",
+        "license": "CC BY 4.0",
+        "query": "CERN proposal Berners-Lee"
+      },
+      {
+        "file": "Ginevra, centro visitatori del cern, primo server della storia (1989), 02.JPG",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Ginevra%2C_centro_visitatori_del_cern%2C_primo_server_della_storia_%281989%29%2C_02.JPG/960px-Ginevra%2C_centro_visitatori_del_cern%2C_primo_server_della_storia_%281989%29%2C_02.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 2352,
+        "height": 2346,
+        "description": "Ginevra",
+        "license": "CC BY 3.0",
+        "query": "Information Management: A Proposal"
+      }
+    ]
+  }
+]

@@ -1,0 +1,120 @@
+[
+  {
+    "line": "First, a computer reads a giant library, guessing the next word, over and over.",
+    "candidates": [
+      {
+        "file": "Giuseppe Maria Crespi - Bookshelves - WGA05755.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/7/75/Giuseppe_Maria_Crespi_-_Bookshelves_-_WGA05755.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 900,
+        "height": 1002,
+        "description": "",
+        "license": "Public domain",
+        "query": "library bookshelves"
+      },
+      {
+        "file": "Wilsons Promontory National Park (AU), Big Drift -- 2019 -- 1683.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Wilsons_Promontory_National_Park_%28AU%29%2C_Big_Drift_--_2019_--_1683.jpg/960px-Wilsons_Promontory_National_Park_%28AU%29%2C_Big_Drift_--_2019_--_1683.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 6720,
+        "height": 4480,
+        "description": "Sand dune “Big Drift” in Wilsons Promontory National Park, Victoria, Australia",
+        "license": "CC BY-SA 4.0",
+        "query": "big library books"
+      },
+      {
+        "file": "Downtown Tulsa library interior shelves Tulsa OK 2025-10-23 12-35-16 1.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Downtown_Tulsa_library_interior_shelves_Tulsa_OK_2025-10-23_12-35-16_1.jpg/960px-Downtown_Tulsa_library_interior_shelves_Tulsa_OK_2025-10-23_12-35-16_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 8160,
+        "height": 6144,
+        "description": "The Central Tulsa City-County library in downtown, second floor shelves full of books. 400 Civic Center, Tulsa, Oklahoma 74103.",
+        "license": "CC BY 4.0",
+        "query": "library interior shelves"
+      },
+      {
+        "file": "Bookshelves in Hove Library 2025-08-20.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Bookshelves_in_Hove_Library_2025-08-20.jpg/960px-Bookshelves_in_Hove_Library_2025-08-20.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 6144,
+        "height": 8160,
+        "description": "Bookshelves in Hove Library",
+        "license": "CC0",
+        "query": "library bookshelves"
+      },
+      {
+        "file": "Suzaka City Library 2F big books corner ac.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Suzaka_City_Library_2F_big_books_corner_ac.jpg/960px-Suzaka_City_Library_2F_big_books_corner_ac.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 5846,
+        "height": 3888,
+        "description": "長野県須坂市大字須坂803番地の1にある市立須坂図書館。",
+        "license": "CC BY-SA 4.0",
+        "query": "big library books"
+      },
+      {
+        "file": "New interior book shelves of Kawempe Community Library 01.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/New_interior_book_shelves_of_Kawempe_Community_Library_01.jpg/960px-New_interior_book_shelves_of_Kawempe_Community_Library_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 4496,
+        "height": 3000,
+        "description": "New interior of Kawempe Community Library",
+        "license": "CC BY-SA 4.0",
+        "query": "library interior shelves"
+      }
+    ]
+  },
+  {
+    "line": "But they still make mistakes. So people check their work!",
+    "candidates": [
+      {
+        "file": "Magnifying glass with focus on paper.png",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Magnifying_glass_with_focus_on_paper.png/960px-Magnifying_glass_with_focus_on_paper.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 2880,
+        "height": 1620,
+        "description": "Magnifying glass with focus on paper. Text in the background is from the public domain work Die Baukunst, issue 11, page 8, written by Max Hasak. Rendered with ",
+        "license": "CC BY-SA 3.0",
+        "query": "magnifying glass on paper"
+      },
+      {
+        "file": "Checklist icon.png",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Checklist_icon.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 417,
+        "height": 417,
+        "description": "This is a checklist icon",
+        "license": "CC BY-SA 4.0",
+        "query": "checklist"
+      },
+      {
+        "file": "Example of copyedited manuscript.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Example_of_copyedited_manuscript.jpg/960px-Example_of_copyedited_manuscript.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1836,
+        "height": 3264,
+        "description": "An example of a computer-printed manuscript undergoing revision, or copy editing, by a non-professional copy editor. Traditionally red pen would be used to make",
+        "license": "CC BY-SA 3.0",
+        "query": "proofreading red pen"
+      },
+      {
+        "file": "Magnifying glass with infinite focus.png",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Magnifying_glass_with_infinite_focus.png/960px-Magnifying_glass_with_infinite_focus.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 2880,
+        "height": 1620,
+        "description": "Magnifying glass renderered with unrealistic infinite focus. Text in the background is from the public domain work Die Baukunst, issue 11, page 8, written by Ma",
+        "license": "CC BY-SA 3.0",
+        "query": "magnifying glass on paper"
+      },
+      {
+        "file": "Questionnaire-checklist-completed.png",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Questionnaire-checklist-completed.png/960px-Questionnaire-checklist-completed.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1920,
+        "height": 1920,
+        "description": "Clipboard with pencil and all the boxes ticked",
+        "license": "CC0",
+        "query": "checklist"
+      },
+      {
+        "file": "Magnifying glass with focus on glass.png",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Magnifying_glass_with_focus_on_glass.png/960px-Magnifying_glass_with_focus_on_glass.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 2880,
+        "height": 1620,
+        "description": "Magnifying glass with focus on glass. Text in the background is from the public domain work Die Baukunst, issue 11, page 8, written by Max Hasak. Rendered with ",
+        "license": "CC BY-SA 3.0",
+        "query": "magnifying glass on paper"
+      }
+    ]
+  }
+]

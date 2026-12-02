@@ -1,0 +1,61 @@
+[
+  {
+    "line": "Workers climbed high in the wind, fitting the pieces together like a giant puzzle.",
+    "candidates": [
+      {
+        "file": "Louis-Emile Durandelle, The Eiffel Tower - State of the Construction, 1888.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Louis-Emile_Durandelle%2C_The_Eiffel_Tower_-_State_of_the_Construction%2C_1888.jpg/960px-Louis-Emile_Durandelle%2C_The_Eiffel_Tower_-_State_of_the_Construction%2C_1888.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 3277,
+        "height": 4169,
+        "description": "The Centennial Exposition of 1889 was organized by the French government to commemorate the French Revolution. Bridge engineer Gustave Eiffel's 984-foot (300-me",
+        "license": "Public domain",
+        "query": "Eiffel Tower construction 1888"
+      },
+      {
+        "file": "Construction of the Eiffel Tower, Scaffold (ZDF Info).jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Construction_of_the_Eiffel_Tower%2C_Scaffold_%28ZDF_Info%29.jpg/960px-Construction_of_the_Eiffel_Tower%2C_Scaffold_%28ZDF_Info%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1888,
+        "height": 1080,
+        "description": "Construction of the Eiffel Tower",
+        "license": "Public domain",
+        "query": "Eiffel Tower under construction"
+      },
+      {
+        "file": "Tour Eiffel, July 1888.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Tour_Eiffel%2C_July_1888.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 600,
+        "height": 465,
+        "description": "Eiffel Tower, July 1888.",
+        "license": "Public domain",
+        "query": "Tour Eiffel construction 1888"
+      },
+      {
+        "file": "Carl Larsson - The Eiffel Tower under construction 1888.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Carl_Larsson_-_The_Eiffel_Tower_under_construction_1888.jpg/960px-Carl_Larsson_-_The_Eiffel_Tower_under_construction_1888.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 4671,
+        "height": 3481,
+        "description": "Painting of the Eiffel Tower under construction.",
+        "license": "Public domain",
+        "query": "Eiffel Tower construction 1888"
+      },
+      {
+        "file": "Construction of the Eiffel Tower, Visitors 01 (ZDF Info).jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Construction_of_the_Eiffel_Tower%2C_Visitors_01_%28ZDF_Info%29.jpg/960px-Construction_of_the_Eiffel_Tower%2C_Visitors_01_%28ZDF_Info%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1912,
+        "height": 1080,
+        "description": "Construction of the Eiffel Tower",
+        "license": "Public domain",
+        "query": "Eiffel Tower under construction"
+      },
+      {
+        "file": "Tour Eiffel, Juillet 1888.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Tour_Eiffel%2C_Juillet_1888.jpg/960px-Tour_Eiffel%2C_Juillet_1888.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 2228,
+        "height": 1593,
+        "description": "Vue sur la Tour Eiffel en construction en juillet 1888.",
+        "license": "Public domain",
+        "query": "Tour Eiffel construction 1888"
+      }
+    ]
+  }
+]

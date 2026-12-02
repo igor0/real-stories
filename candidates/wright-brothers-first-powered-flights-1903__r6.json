@@ -1,0 +1,84 @@
+[
+  {
+    "line": "When they were boys, their father gave them a toy that flew. They never forgot it!",
+    "candidates": [
+      {
+        "file": "The Wright Brothers' First Heavier-than-air Flight (7605918566).jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/The_Wright_Brothers%27_First_Heavier-than-air_Flight_%287605918566%29.jpg/960px-The_Wright_Brothers%27_First_Heavier-than-air_Flight_%287605918566%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1536,
+        "height": 1222,
+        "description": "Description (December 17, 1903) On December 17, 1903, at 10:30am at Kitty Hawk, North Carolina, this airplane arose for a few seconds to make the first powered,",
+        "license": "No restrictions",
+        "query": "rubber band helicopter toy"
+      },
+      {
+        "file": "The Wright Brothers First Heavier-than-air Flight - GPN-2002-000128.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/The_Wright_Brothers_First_Heavier-than-air_Flight_-_GPN-2002-000128.jpg/960px-The_Wright_Brothers_First_Heavier-than-air_Flight_-_GPN-2002-000128.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1639,
+        "height": 1304,
+        "description": "On December 17, 1903, at 10:30 am at Kitty Hawk, North Carolina, this airplane arose for a few seconds to make the first powered, heavier-than-air controlled fl",
+        "license": "Public domain",
+        "query": "rubber band helicopter toy"
+      }
+    ]
+  },
+  {
+    "line": "No one made a light enough engine, so their mechanic built one in six weeks.",
+    "candidates": [
+      {
+        "file": "1903 Wright Flyer engine section.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/1903_Wright_Flyer_engine_section.jpg/960px-1903_Wright_Flyer_engine_section.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 7500,
+        "height": 5489,
+        "description": "Front view of the central engine section of the 1903 Wright Flyer in the shop, January 1, 1928, before the Flyer's shipment to the Science Museum in London on J",
+        "license": "Public domain",
+        "query": "Wright Flyer engine"
+      },
+      {
+        "file": "Wright 1903 engine-02.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Wright_1903_engine-02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 400,
+        "height": 262,
+        "description": "Wright Brothers First Aero Engine, 1903.",
+        "license": "Public domain",
+        "query": "Wright 1903 engine"
+      },
+      {
+        "file": "Replica of Wright Brothers' 1903 Flyer, Wright Brothers National Memorial Visitor Center, Kill Devil Hills, North Carolina (14424165556).jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Replica_of_Wright_Brothers%27_1903_Flyer%2C_Wright_Brothers_National_Memorial_Visitor_Center%2C_Kill_Devil_Hills%2C_North_Carolina_%2814424165556%29.jpg/960px-Replica_of_Wright_Brothers%27_1903_Flyer%2C_Wright_Brothers_National_Memorial_Visitor_Center%2C_Kill_Devil_Hills%2C_North_Carolina_%2814424165556%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 4000,
+        "height": 3000,
+        "description": "Wright Brothers National Memorial, located in Kill Devil Hills, North Carolina, commemorates the first successful, sustained, powered flights in a heavier-than-",
+        "license": "CC BY-SA 2.0",
+        "query": "Wright brothers engine replica"
+      },
+      {
+        "file": "1903 Wright Flyer engine section.tif",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/1903_Wright_Flyer_engine_section.tif/lossy-page1-960px-1903_Wright_Flyer_engine_section.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 7500,
+        "height": 5489,
+        "description": "Front view of the central engine section of the 1903 Wright Flyer in the shop, January 1, 1928, before the Flyer's shipment to the Science Museum in London on J",
+        "license": "Public domain",
+        "query": "Wright Flyer engine"
+      },
+      {
+        "file": "Wright 1903 engine-01.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Wright_1903_engine-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 300,
+        "height": 209,
+        "description": "Picture of the Wright Brothers first engine. Picture of the actual 12 horsepower engine used in flight.",
+        "license": "Public domain",
+        "query": "Wright 1903 engine"
+      },
+      {
+        "file": "Replica of Wright Brothers' 1903 Flyer, Wright Brothers National Memorial Visitor Center, Kill Devil Hills, North Carolina (14443927341).jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Replica_of_Wright_Brothers%27_1903_Flyer%2C_Wright_Brothers_National_Memorial_Visitor_Center%2C_Kill_Devil_Hills%2C_North_Carolina_%2814443927341%29.jpg/960px-Replica_of_Wright_Brothers%27_1903_Flyer%2C_Wright_Brothers_National_Memorial_Visitor_Center%2C_Kill_Devil_Hills%2C_North_Carolina_%2814443927341%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 4000,
+        "height": 3000,
+        "description": "Wright Brothers National Memorial, located in Kill Devil Hills, North Carolina, commemorates the first successful, sustained, powered flights in a heavier-than-",
+        "license": "CC BY-SA 2.0",
+        "query": "Wright brothers engine replica"
+      }
+    ]
+  }
+]

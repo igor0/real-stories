@@ -1,0 +1,61 @@
+[
+  {
+    "line": "To buy the parts, one sold his van, and the other sold his calculator!",
+    "candidates": [
+      {
+        "file": "1973 Volkswagen Type 2 (T2) facelift 1.7.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/1973_Volkswagen_Type_2_%28T2%29_facelift_1.7.jpg/960px-1973_Volkswagen_Type_2_%28T2%29_facelift_1.7.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 2758,
+        "height": 1621,
+        "description": "1973 Volkswagen Type 2 (T2) facelift 1.7 Taken at the British Motor Museum, Gaydon",
+        "license": "CC BY-SA 4.0",
+        "query": "Volkswagen Type 2 1970s"
+      },
+      {
+        "file": "VW-Bus T1.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/VW-Bus_T1.jpg/960px-VW-Bus_T1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 5288,
+        "height": 3525,
+        "description": "VW T1 auf dem 5. \"Werk II Old- und Youngtimertreffen\" 2016 in Dreihausen",
+        "license": "CC BY-SA 4.0",
+        "query": "VW bus"
+      },
+      {
+        "file": "HP-65.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/HP-65.jpg/960px-HP-65.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 2046,
+        "height": 3246,
+        "description": "HP-65 Calculator",
+        "license": "CC BY-SA 4.0",
+        "query": "HP-65 calculator"
+      },
+      {
+        "file": "1972 Volkswagen Beetle 1.2.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/1972_Volkswagen_Beetle_1.2.jpg/960px-1972_Volkswagen_Beetle_1.2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 4554,
+        "height": 2381,
+        "description": "1972 Volkswagen Beetle 1.2 Taken in Warwick",
+        "license": "CC BY-SA 4.0",
+        "query": "Volkswagen Type 2 1970s"
+      },
+      {
+        "file": "South Lake Tahoe (CA, USA), Tahoe Green, VW Bus -- 2022 -- 190455.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/South_Lake_Tahoe_%28CA%2C_USA%29%2C_Tahoe_Green%2C_VW_Bus_--_2022_--_190455.jpg/960px-South_Lake_Tahoe_%28CA%2C_USA%29%2C_Tahoe_Green%2C_VW_Bus_--_2022_--_190455.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 3584,
+        "height": 4480,
+        "description": "Volkswagen Bus T1 in front of the store “Tahoe Green” in South Lake Tahoe, California, USA",
+        "license": "CC BY-SA 4.0",
+        "query": "VW bus"
+      },
+      {
+        "file": "HP-65 Mint in Box.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/HP-65_Mint_in_Box.jpg/960px-HP-65_Mint_in_Box.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1600,
+        "height": 1200,
+        "description": "Hewlett-Packard 65 calculator in hard case with all original accessories",
+        "license": "CC BY-SA 3.0",
+        "query": "HP-65 calculator"
+      }
+    ]
+  }
+]

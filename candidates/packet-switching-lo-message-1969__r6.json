@@ -1,0 +1,61 @@
+[
+  {
+    "line": "A student typed, while talking on the phone to the other computer’s room.",
+    "candidates": [
+      {
+        "file": "Boelter Hall, UCLA.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Boelter_Hall%2C_UCLA.jpg/960px-Boelter_Hall%2C_UCLA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 2580,
+        "height": 1932,
+        "description": "Boelter Hall, UCLA",
+        "license": "CC BY 2.0",
+        "query": "Boelter Hall UCLA"
+      },
+      {
+        "file": "The SDS Sigma-7 The First Computer to be Connected to the Internet (6294434636).jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/The_SDS_Sigma-7_The_First_Computer_to_be_Connected_to_the_Internet_%286294434636%29.jpg/960px-The_SDS_Sigma-7_The_First_Computer_to_be_Connected_to_the_Internet_%286294434636%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 3872,
+        "height": 2592,
+        "description": "This is the very first computer to ever be connected to the Internet. Of course, back in 1969 it wasn't called the Internet, but the ARPANET, and really there w",
+        "license": "CC BY-SA 2.0",
+        "query": "Kleinrock Internet Heritage Site"
+      },
+      {
+        "file": "Solar eclipse viewing @ ucla court of sciences (39462093861).jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Solar_eclipse_viewing_%40_ucla_court_of_sciences_%2839462093861%29.jpg/960px-Solar_eclipse_viewing_%40_ucla_court_of_sciences_%2839462093861%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 2048,
+        "height": 1152,
+        "description": "had to fight my way through this crowd to get to class yay",
+        "license": "CC BY-SA 2.0",
+        "query": "Boelter Hall UCLA"
+      },
+      {
+        "file": "Interface Message Processor Front Panel.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Interface_Message_Processor_Front_Panel.jpg/960px-Interface_Message_Processor_Front_Panel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 3872,
+        "height": 2592,
+        "description": "This is a photo of the front panel of the very first Interface Message Processor (IMP). This one was used at the UCLA Boelter 3420 lab to transmit the first mes",
+        "license": "CC BY-SA 3.0",
+        "query": "Kleinrock Internet Heritage Site"
+      },
+      {
+        "file": "Wazzan Tree Dedication and Plaque.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Wazzan_Tree_Dedication_and_Plaque.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 579,
+        "height": 471,
+        "description": "Wazzan Tree Dedication and Plaque Mounted On Stone Outside Boelter Hall, UCLA",
+        "license": "CC BY-SA 4.0",
+        "query": "Boelter Hall UCLA"
+      },
+      {
+        "file": "Magnetic tapes of the SDS Sigma 7 mainframe computer - UCLA Boelter 3420 laboratory - 2011.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Magnetic_tapes_of_the_SDS_Sigma_7_mainframe_computer_-_UCLA_Boelter_3420_laboratory_-_2011.jpg/960px-Magnetic_tapes_of_the_SDS_Sigma_7_mainframe_computer_-_UCLA_Boelter_3420_laboratory_-_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 3872,
+        "height": 2592,
+        "description": "These are tapes for the SDS Sigma 7 computer used by the UCLA Boelter 3420 lab, the birthplace of the Internet. The Sigma-7 used the Interface Message Processor",
+        "license": "CC BY-SA 2.0",
+        "query": "Kleinrock Internet Heritage Site"
+      }
+    ]
+  }
+]

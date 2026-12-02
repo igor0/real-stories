@@ -1,0 +1,120 @@
+[
+  {
+    "line": "One woven picture needed 24,000 cards!",
+    "candidates": [
+      {
+        "file": "Jacquard Joseph Marie woven silk.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Jacquard_Joseph_Marie_woven_silk.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 308,
+        "height": 465,
+        "description": "Portrait of Joseph Marie Jacquard (1752-1834)",
+        "license": "Public domain",
+        "query": "Jacquard woven silk portrait"
+      },
+      {
+        "file": "Portrait, Jacquard Woven Portrait of George Washington, ca. 1876 (CH 18147179).jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Portrait%2C_Jacquard_Woven_Portrait_of_George_Washington%2C_ca._1876_%28CH_18147179%29.jpg/960px-Portrait%2C_Jacquard_Woven_Portrait_of_George_Washington%2C_ca._1876_%28CH_18147179%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 2462,
+        "height": 3000,
+        "description": "Portrait of George Washington with an eagle bearing a shield flanked by laurel branches.",
+        "license": "Public domain",
+        "query": "Jacquard woven silk portrait"
+      },
+      {
+        "file": "Portrait, Jacquard Woven Portrait of George Washington, ca. 1876 (CH 18147179-2).jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Portrait%2C_Jacquard_Woven_Portrait_of_George_Washington%2C_ca._1876_%28CH_18147179-2%29.jpg/960px-Portrait%2C_Jacquard_Woven_Portrait_of_George_Washington%2C_ca._1876_%28CH_18147179-2%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 3285,
+        "height": 4096,
+        "description": "Portrait of George Washington with an eagle bearing a shield flanked by laurel branches.",
+        "license": "Public domain",
+        "query": "Jacquard woven silk portrait"
+      },
+      {
+        "file": "Woven Portrait (France), mid-19th century (CH 18445621).jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Woven_Portrait_%28France%29%2C_mid-19th_century_%28CH_18445621%29.jpg/960px-Woven_Portrait_%28France%29%2C_mid-19th_century_%28CH_18445621%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 3493,
+        "height": 4096,
+        "description": "Small piece of silk with two woven pictures: on top, a portrait of Joseph-Marie Jacquard (1752-1834) after a portrait by Jean-Claude Bonnefond (1796-1860). Belo",
+        "license": "Public domain",
+        "query": "Jacquard woven silk portrait"
+      },
+      {
+        "file": "À la mémoire de J.M. Jacquard LCCN2002737214.tif",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/%C3%80_la_m%C3%A9moire_de_J.M._Jacquard_LCCN2002737214.tif/lossy-page1-960px-%C3%80_la_m%C3%A9moire_de_J.M._Jacquard_LCCN2002737214.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1034,
+        "height": 1377,
+        "description": "Title: À la mémoire de J.M. Jacquard Abstract: Picture shows Joseph Marie Jacquard, full-length portrait, facing slightly left, seated in an upholstered chair i",
+        "license": "Public domain",
+        "query": "Jacquard woven silk portrait"
+      },
+      {
+        "file": "À la mémoire de J.M. Jacquard LCCN2002737214.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/%C3%80_la_m%C3%A9moire_de_J.M._Jacquard_LCCN2002737214.jpg/960px-%C3%80_la_m%C3%A9moire_de_J.M._Jacquard_LCCN2002737214.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1071,
+        "height": 1536,
+        "description": "Title: À la mémoire de J.M. Jacquard Abstract: Picture shows Joseph Marie Jacquard, full-length portrait, facing slightly left, seated in an upholstered chair i",
+        "license": "Public domain",
+        "query": "Jacquard woven silk portrait"
+      }
+    ]
+  },
+  {
+    "line": "Ada Lovelace said a machine with cards could weave numbers, the way a loom weaves flowers.",
+    "candidates": [
+      {
+        "file": "Babbage Analytical Engine Plan 1840 CHM.agr.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Babbage_Analytical_Engine_Plan_1840_CHM.agr.jpg/960px-Babbage_Analytical_Engine_Plan_1840_CHM.agr.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 3796,
+        "height": 2557,
+        "description": "Photo of Babbage Analytical Engine Plan from 1840 at the Computer History Museum",
+        "license": "CC BY 4.0",
+        "query": "Babbage Analytical Engine"
+      },
+      {
+        "file": "AnalyticalEngine.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/6/62/AnalyticalEngine.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 960,
+        "height": 1280,
+        "description": "Analytical Engine",
+        "license": "CC BY-SA 2.0",
+        "query": "Analytical Engine trial model"
+      },
+      {
+        "file": "Babbage difference engine drawing.gif",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/6/67/Babbage_difference_engine_drawing.gif?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 930,
+        "height": 1332,
+        "description": "Portion of Babbage's difference engine.",
+        "license": "Public domain",
+        "query": "Babbage difference engine"
+      },
+      {
+        "file": "Babbages Analytical Engine, 1834-1871. (9660574685).jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Babbages_Analytical_Engine%2C_1834-1871._%289660574685%29.jpg/960px-Babbages_Analytical_Engine%2C_1834-1871._%289660574685%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1250,
+        "height": 978,
+        "description": "This was the first fully-automatic calculating machine. British computing pioneer Charles Babbage (1791-1871) first conceived the idea of an advanced calculatin",
+        "license": "CC BY-SA 2.0",
+        "query": "Babbage Analytical Engine"
+      },
+      {
+        "file": "PunchedCardsAnalyticalEngine.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/0/0d/PunchedCardsAnalyticalEngine.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 400,
+        "height": 693,
+        "description": "Punched cards for programming the Analytical Engine, 1834-71 \"Babbage intended to use punched cards to feed instructions and data into the Analytical Engine. Th",
+        "license": "CC BY 2.0",
+        "query": "Analytical Engine trial model"
+      },
+      {
+        "file": "Babbage Difference Engine (Being utilised).jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Babbage_Difference_Engine_%28Being_utilised%29.jpg/960px-Babbage_Difference_Engine_%28Being_utilised%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 3720,
+        "height": 2832,
+        "description": "Let the computing begin!",
+        "license": "CC BY 2.0",
+        "query": "Babbage difference engine"
+      }
+    ]
+  }
+]

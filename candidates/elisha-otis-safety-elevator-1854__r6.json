@@ -1,0 +1,61 @@
+[
+  {
+    "line": "In 1857, the first safe elevator for people went into a store in New York.",
+    "candidates": [
+      {
+        "file": "E.V. Haughwout Building (52142427309).jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/E.V._Haughwout_Building_%2852142427309%29.jpg/960px-E.V._Haughwout_Building_%2852142427309%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 3456,
+        "height": 3456,
+        "description": "SoHo, New York City",
+        "license": "CC BY 2.0",
+        "query": "Haughwout Building"
+      },
+      {
+        "file": "E. V. Haughwout Building.JPG",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/E._V._Haughwout_Building.JPG/960px-E._V._Haughwout_Building.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1024,
+        "height": 685,
+        "description": "E. V. Haughwout Building",
+        "license": "CC BY-SA 4.0",
+        "query": "E. V. Haughwout Building"
+      },
+      {
+        "file": "E.V. Haughwout Building, Broadway, New York.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/E.V._Haughwout_Building%2C_Broadway%2C_New_York.jpg/960px-E.V._Haughwout_Building%2C_Broadway%2C_New_York.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 2191,
+        "height": 3000,
+        "description": "E.V. Haughwout Building, 488-492 Broadway, New York City.",
+        "license": "CC BY-SA 4.0",
+        "query": "Haughwout Building Broadway"
+      },
+      {
+        "file": "E. V. Haughwout Building, 2.JPG",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/E._V._Haughwout_Building%2C_2.JPG/960px-E._V._Haughwout_Building%2C_2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 2592,
+        "height": 3872,
+        "description": "E. V. Haughwout Building",
+        "license": "CC BY-SA 3.0",
+        "query": "Haughwout Building"
+      },
+      {
+        "file": "Haughwout Building 1859.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Haughwout_Building_1859.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 640,
+        "height": 511,
+        "description": "\"Broadway: The Store of Messrs. E.V. Haughwout and Co.\" Woodcut from Illustrated London News, April 2, 1859",
+        "license": "Public domain",
+        "query": "Haughwout Building Broadway"
+      },
+      {
+        "file": "E. V. Haughwout Building, 1.JPG",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/E._V._Haughwout_Building%2C_1.JPG/960px-E._V._Haughwout_Building%2C_1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 3087,
+        "height": 2332,
+        "description": "E. V. Haughwout Building",
+        "license": "CC BY-SA 3.0",
+        "query": "Haughwout Building"
+      }
+    ]
+  }
+]
