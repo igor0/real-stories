@@ -1,0 +1,61 @@
+[
+  {
+    "line": "Some even land on a ship, far out in the ocean!",
+    "candidates": [
+      {
+        "file": "Falcon 9 first stage landing on Droneship.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Falcon_9_first_stage_landing_on_Droneship.jpg/960px-Falcon_9_first_stage_landing_on_Droneship.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 3000,
+        "height": 2000,
+        "description": "Landing of the first stage Falcon 9 booster which helped launch CRS-8.",
+        "license": "CC0",
+        "query": "Falcon 9 droneship landing"
+      },
+      {
+        "file": "CRS-8 (26239020092).jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/CRS-8_%2826239020092%29.jpg/960px-CRS-8_%2826239020092%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 3000,
+        "height": 2000,
+        "description": "First stage of a Falcon 9 Full Thrust rocket on the autonomous spaceport drone ship (ASDS) Of Course I Still Love You. The stage landed successfully after launc",
+        "license": "CC0",
+        "query": "autonomous spaceport drone ship"
+      },
+      {
+        "file": "US Navy 110611-N-VY256-145 The amphibious dock landing ship USS Tortuga (LSD 46) launches a target drone during a Cooperation Afloat Readiness and.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/US_Navy_110611-N-VY256-145_The_amphibious_dock_landing_ship_USS_Tortuga_%28LSD_46%29_launches_a_target_drone_during_a_Cooperation_Afloat_Readiness_and.jpg/960px-US_Navy_110611-N-VY256-145_The_amphibious_dock_landing_ship_USS_Tortuga_%28LSD_46%29_launches_a_target_drone_during_a_Cooperation_Afloat_Readiness_and.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 2100,
+        "height": 1500,
+        "description": "SOUTH CHINA SEA (June 11, 2011) The amphibious dock landing ship USS Tortuga (LSD 46) launches a target drone during a Cooperation Afloat Readiness and Training",
+        "license": "Public domain",
+        "query": "drone ship rocket landing"
+      },
+      {
+        "file": "Falcon 9 on droneship (26919295705).jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Falcon_9_on_droneship_%2826919295705%29.jpg/960px-Falcon_9_on_droneship_%2826919295705%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 2448,
+        "height": 3264,
+        "description": "The first stage of the Falcon 9 that launched JCSAT-14 on its way back to port.",
+        "license": "CC0",
+        "query": "Falcon 9 droneship landing"
+      },
+      {
+        "file": "Autonomous Spaceport Drone Ship - Just Read the Instructions (16450469297).png",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Autonomous_Spaceport_Drone_Ship_-_Just_Read_the_Instructions_%2816450469297%29.png/960px-Autonomous_Spaceport_Drone_Ship_-_Just_Read_the_Instructions_%2816450469297%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1200,
+        "height": 800,
+        "description": "SpaceX autonomous spaceport drone ship, previously the barge Marmac 300, now nicknamed Just Read the Instructions. It is a floating landing platform used by Spa",
+        "license": "CC0",
+        "query": "autonomous spaceport drone ship"
+      },
+      {
+        "file": "US Navy 080626-N-3560R-001 A drone is launched from the amphibious dock landing ship USS Tortuga (LSD 46) for a scheduled missile exercise.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/US_Navy_080626-N-3560R-001_A_drone_is_launched_from_the_amphibious_dock_landing_ship_USS_Tortuga_%28LSD_46%29_for_a_scheduled_missile_exercise.jpg/960px-US_Navy_080626-N-3560R-001_A_drone_is_launched_from_the_amphibious_dock_landing_ship_USS_Tortuga_%28LSD_46%29_for_a_scheduled_missile_exercise.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 3008,
+        "height": 2000,
+        "description": "SINGAPORE (June 26, 2008) A drone is launched from the amphibious dock landing ship USS Tortuga (LSD 46) for a scheduled missile exercise of the Singapore phase",
+        "license": "Public domain",
+        "query": "drone ship rocket landing"
+      }
+    ]
+  }
+]

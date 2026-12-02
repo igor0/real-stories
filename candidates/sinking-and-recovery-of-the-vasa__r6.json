@@ -1,0 +1,75 @@
+[
+  {
+    "line": "Sailors ran across the deck to test it. It rocked so much, they had to stop!",
+    "candidates": [
+      {
+        "file": "Vasa-bilge pump-upper gun deck-6.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Vasa-bilge_pump-upper_gun_deck-6.jpg/960px-Vasa-bilge_pump-upper_gun_deck-6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 2592,
+        "height": 1944,
+        "description": "The aft bilge pump of the warship Vasa, displayed in the Vasa Museum in Stockholm, Sweden. Picture taken inside the ship on the upper gun deck looking toward st",
+        "license": "CC BY-SA 3.0",
+        "query": "Vasa upper deck"
+      },
+      {
+        "file": "Vasa Top Deck.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Vasa_Top_Deck.jpg/960px-Vasa_Top_Deck.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 3892,
+        "height": 2586,
+        "description": "A view of the top deck of the Vasa - a 17th century Swedish warship that sank on her maiden voyage.",
+        "license": "CC BY-SA 3.0",
+        "query": "Vasa ship deck museum"
+      },
+      {
+        "file": "Vasa lower gun deck.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Vasa_lower_gun_deck.jpg/960px-Vasa_lower_gun_deck.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 4000,
+        "height": 2662,
+        "description": "The lower gun deck of Vasa, looking forward. This photo is taken just forward of the level of the mizzen mast, so shows most of the open length of this gun deck",
+        "license": "CC BY-SA 4.0",
+        "query": "Vasa gun deck"
+      },
+      {
+        "file": "Vasa-lower gun deck companionways.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Vasa-lower_gun_deck_companionways.jpg/960px-Vasa-lower_gun_deck_companionways.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 2592,
+        "height": 1944,
+        "description": "Lower gun deck companionways of the warship Vasa, displayed in the Vasa Museum in Stockholm, Sweden. Picture taken inside the ship looking aft.",
+        "license": "CC BY-SA 3.0",
+        "query": "Vasa upper deck"
+      },
+      {
+        "file": "Vasa-weather deck view.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Vasa-weather_deck_view.jpg/960px-Vasa-weather_deck_view.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1944,
+        "height": 2592,
+        "description": "View from the middle of the weather deck of the warship Vasa, displayed in the Vasa Museum in Stockholm, Sweden. Picture taken on board the ship on the starboar",
+        "license": "CC BY-SA 3.0",
+        "query": "Vasa ship deck museum"
+      },
+      {
+        "file": "Vasa-mainmast upper gun deck-2.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Vasa-mainmast_upper_gun_deck-2.jpg/960px-Vasa-mainmast_upper_gun_deck-2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 2592,
+        "height": 1944,
+        "description": "The mainmast of the warship Vasa, displayed in the Vasa Museum in Stockholm, Sweden. Picture taken inside the ship on upper gun deck level looking aft.",
+        "license": "CC BY-SA 3.0",
+        "query": "Vasa gun deck"
+      }
+    ]
+  },
+  {
+    "line": "Three hundred years later, a man searching the harbor pulled up a bit of old black wood.",
+    "candidates": [
+      {
+        "file": "Vasalyften.jpeg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Vasalyften.jpeg/960px-Vasalyften.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 979,
+        "height": 272,
+        "description": "Successive rising of Swedish warship Vasa year 1959",
+        "license": "Public domain",
+        "query": "Vasa wreck 1959"
+      }
+    ]
+  }
+]

@@ -1,0 +1,120 @@
+[
+  {
+    "line": "From far away, Voyager took a picture of Earth: a tiny pale blue dot!",
+    "candidates": [
+      {
+        "file": "Pale Blue Dot cropped 3.png",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Pale_Blue_Dot_cropped_3.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 123,
+        "height": 158,
+        "description": "Original caption: This narrow-angle color image of the Earth, dubbed ‘Pale Blue Dot’, is a part of the first ever ‘portrait’ of the solar system taken by Voyage",
+        "license": "Public domain",
+        "query": "Pale Blue Dot"
+      },
+      {
+        "file": "PIA23645-Earth-PaleBlueDot-6Bkm-Voyager1-orig19900214-upd20200212.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/PIA23645-Earth-PaleBlueDot-6Bkm-Voyager1-orig19900214-upd20200212.jpg/960px-PIA23645-Earth-PaleBlueDot-6Bkm-Voyager1-orig19900214-upd20200212.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 5230,
+        "height": 5175,
+        "description": "PIA23645: Pale Blue Dot Revisited https://photojournal.jpl.nasa.gov/catalog/PIA23645 Related Video (Carl Sagan; 3:30) =&gt; https://www.youtube.com/watch?v=wupT",
+        "license": "",
+        "query": "Pale Blue Dot revisited"
+      },
+      {
+        "file": "Earth as a \"Pale Blue Dot\" photographed by Voyager 1 - 19900606.tif",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Earth_as_a_%22Pale_Blue_Dot%22_photographed_by_Voyager_1_-_19900606.tif/lossy-page1-330px-Earth_as_a_%22Pale_Blue_Dot%22_photographed_by_Voyager_1_-_19900606.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 453,
+        "height": 614,
+        "description": "Solar System Portrait – Earth as a \"Pale Blue Dot\". This narrow-angle color image of the Earth, dubbed \"Pale Blue Dot\", is a part of the first-ever \"portrait\" o",
+        "license": "Public domain",
+        "query": "Voyager 1 Earth pale blue dot"
+      },
+      {
+        "file": "Pale Blue Dot cropped 2.png",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Pale_Blue_Dot_cropped_2.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 140,
+        "height": 180,
+        "description": "Original caption: This narrow-angle color image of the Earth, dubbed ‘Pale Blue Dot’, is a part of the first ever ‘portrait’ of the solar system taken by Voyage",
+        "license": "Public domain",
+        "query": "Pale Blue Dot"
+      },
+      {
+        "file": "Pale Blue Dot.png",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/7/73/Pale_Blue_Dot.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 453,
+        "height": 614,
+        "description": "Original caption: This narrow-angle color image of the Earth, dubbed ‘Pale Blue Dot’, is a part of the first ever ‘portrait’ of the solar system taken by Voyage",
+        "license": "Public domain",
+        "query": "Pale Blue Dot"
+      },
+      {
+        "file": "Pale Blue Dot (uitsnede).png",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Pale_Blue_Dot_%28uitsnede%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 180,
+        "height": 180,
+        "description": "Cropped from ‘Pale Blue Dot’, see below.",
+        "license": "Public domain",
+        "query": "Pale Blue Dot"
+      }
+    ]
+  },
+  {
+    "line": "The Voyagers are still flying between the stars, almost fifty years later!",
+    "candidates": [
+      {
+        "file": "Watching Over the Deep Space Network Before Artemis II Signal Acquisition.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Watching_Over_the_Deep_Space_Network_Before_Artemis_II_Signal_Acquisition.jpg/960px-Watching_Over_the_Deep_Space_Network_Before_Artemis_II_Signal_Acquisition.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 8272,
+        "height": 6200,
+        "description": "Blanca Renteria, Artemis Deep Space Network (DSN) operations chief, monitors data at the Space Flight Operations Facility at NASA’s Jet Propulsion Laboratory in",
+        "license": "Public domain",
+        "query": "Deep Space Network antenna"
+      },
+      {
+        "file": "Artist concept of Voyager 1 entering interstellar space (PIA17462).jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Artist_concept_of_Voyager_1_entering_interstellar_space_%28PIA17462%29.jpg/960px-Artist_concept_of_Voyager_1_entering_interstellar_space_%28PIA17462%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 8192,
+        "height": 4610,
+        "description": "This artist's concept depicts NASA's Voyager 1 spacecraft entering interstellar space, or the space between stars. Interstellar space is dominated by the plasma",
+        "license": "",
+        "query": "Voyager interstellar space illustration"
+      },
+      {
+        "file": "Goldstone Antenna (radar-goldstone-16a070).jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/3/39/Goldstone_Antenna_%28radar-goldstone-16a070%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 180,
+        "height": 180,
+        "description": "70-m Goldstone antenna located near Barstow, CA. When operated as a bi-static radar, Goldstone is capable of detecting 2 mm debris at altitudes below 1,000 km. ",
+        "license": "Public domain",
+        "query": "Goldstone antenna"
+      },
+      {
+        "file": "Webb and the Deep Space Network (01HE5JBMEVP7EJKJD12XE590VQ).png",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Webb_and_the_Deep_Space_Network_%2801HE5JBMEVP7EJKJD12XE590VQ%29.png/960px-Webb_and_the_Deep_Space_Network_%2801HE5JBMEVP7EJKJD12XE590VQ%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 2400,
+        "height": 2400,
+        "description": "Members of the James Webb Space Telescope mission team communicate with the telescope, and download the data it has captured, via the Deep Space Network (DSN). ",
+        "license": "Public domain",
+        "query": "Deep Space Network antenna"
+      },
+      {
+        "file": "Voyager final region before interstellar space.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Voyager_final_region_before_interstellar_space.jpg/960px-Voyager_final_region_before_interstellar_space.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 2006,
+        "height": 1479,
+        "description": "On July 21, 2012, the magnetometer instrument indicated that Voyager 1 had entered a region where the wind is from the southern hemisphere. Scientists interpret",
+        "license": "Public domain",
+        "query": "Voyager interstellar space illustration"
+      },
+      {
+        "file": "Goldstone DSN antenna.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Goldstone_DSN_antenna.jpg/960px-Goldstone_DSN_antenna.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1415,
+        "height": 1116,
+        "description": "",
+        "license": "Public domain",
+        "query": "Goldstone antenna"
+      }
+    ]
+  }
+]
