@@ -1,321 +1,305 @@
 {
-  "rosetta-stone-and-hieroglyphs__r6": [
+  "building-great-pyramid-merer-logbook__r6": [
     {
-      "line": "The names of kings were inside little ovals. That gave the first clues!",
+      "line": "They dragged blocks on wooden sledges, pouring water on the sand to make it slide!",
       "queries": [
-        "cartouche Ptolemy hieroglyphs",
-        "cartouche hieroglyphs",
-        "Ptolemy cartouche"
+        "Djehutihotep colossus transport",
+        "Egyptian sledge transport painting",
+        "Djehutihotep statue sledge"
       ]
     },
     {
-      "line": "When he figured it out, he shouted “I’ve got it!”, and fainted!",
+      "line": "Once, the pyramid was covered in smooth white stone that gleamed in the sun!",
       "queries": [
-        "Champollion grammar hieroglyphs",
-        "Champollion letter to Dacier",
-        "Champollion hieroglyph notes"
+        "Pyramid of Khafre casing stones",
+        "Khafre pyramid top",
+        "pyramid casing stones"
       ]
     }
   ],
-  "schliemann-and-troy__r6": [
+  "deir-el-medina-workers-strike__r6": [
     {
-      "line": "He found gold, and called it the treasure of Troy’s king. But it was much older!",
+      "line": "Another missed work because a scorpion stung him!",
       "queries": [
-        "Priam’s Treasure",
-        "Priam treasure gold",
-        "Troy gold jewelry"
+        "scorpion",
+        "Egyptian scorpion",
+        "deathstalker scorpion"
+      ]
+    }
+  ],
+  "olympic-games-ancient-and-modern__r6": [
+    {
+      "line": "During the Games, wars stopped, so people could travel safely to watch.",
+      "queries": [
+        "Temple of Zeus Olympia",
+        "Olympia Greece ruins",
+        "Olympia palaestra"
       ]
     },
     {
-      "line": "Later diggers worked slowly and carefully. One city had strong walls, and had been burned.",
+      "line": "After a thousand years, the Games stopped. Floods buried Olympia for centuries.",
       "queries": [
-        "Troy VI walls",
-        "Troy VI fortification wall",
-        "Troy archaeological site walls"
+        "Olympia stadium entrance tunnel",
+        "Olympia Krypte",
+        "Olympia excavation"
       ]
     }
   ],
-  "antikythera-mechanism-1901__r6": [
+  "siddhartha-gautama-turning-point__r6": [
     {
-      "line": "Scientists X-rayed it, and found dozens of gears, and tiny writing inside!",
+      "line": "He tried eating almost nothing. It didn’t help. So he chose a middle way.",
       "queries": [
-        "Antikythera mechanism CT scan",
-        "Antikythera mechanism X-ray",
-        "Antikythera fragment inscription"
+        "kheer rice pudding",
+        "rice pudding bowl",
+        "Sujata offering Buddha"
+      ]
+    }
+  ],
+  "battle-of-marathon-490-bc__r6": [
+    {
+      "line": "Athens sent a runner to Sparta, to ask for help. He ran 240 kilometers in two days!",
+      "queries": [
+        "Taygetus mountains Sparta",
+        "Sparta Greece landscape",
+        "ancient Sparta ruins"
       ]
     },
     {
-      "line": "Turn the handle, and it showed eclipses, and even when the Olympic Games were!",
+      "line": "Then they marched straight home, in time to stop the enemy ships from attacking Athens!",
       "queries": [
-        "Antikythera mechanism reconstruction",
-        "Antikythera mechanism model gears",
-        "Antikythera replica"
+        "Acropolis of Athens",
+        "Athens Acropolis view",
+        "Acropolis Athens sunset"
       ]
     }
   ],
-  "machu-picchu-1911__r6": [
+  "thermopylae-and-salamis-480-bc__r6": [
     {
-      "line": "In earthquakes, the stones bounce, and settle back into place!",
+      "line": "“Their arrows will block out the Sun!” “Good,” said a Spartan. “Then we’ll fight in the shade.”",
       "queries": [
-        "Inca masonry",
-        "Inca stone wall Cusco",
-        "Twelve-angled stone"
+        "hoplite shield",
+        "ancient Greek hoplite helmet shield",
+        "Corinthian helmet"
       ]
     },
     {
-      "line": "Stone channels brought spring water to sixteen fountains.",
+      "line": "The Persian king sat on a golden throne to watch. He saw his ships lose!",
       "queries": [
-        "Machu Picchu fountain",
-        "Machu Picchu water channel",
-        "Machu Picchu fountains"
+        "Strait of Salamis Mount Aigaleo",
+        "Aigaleo mountain",
+        "Salamis strait view"
+      ]
+    }
+  ],
+  "democracy-in-athens-and-ostracism__r6": [
+    {
+      "line": "Some jobs were picked by lottery, with a stone machine, so everyone took turns!",
+      "queries": [
+        "kleroterion",
+        "kleroterion Agora Museum",
+        "allotment machine Athens"
       ]
     },
     {
-      "line": "In 1911, a farmer and a local boy led an explorer up to see it.",
+      "line": "A man asked Aristides to write a name for him: “Aristides!” And he did!",
       "queries": [
-        "Machu Picchu 1912",
-        "Machu Picchu 1911 photograph",
-        "Machu Picchu Bingham photograph"
+        "ostracon Aristides",
+        "ostraka Agora Athens",
+        "ostracon name"
       ]
     }
   ],
-  "tutankhamuns-tomb-1922__r6": [
+  "alexander-the-great-conquests__r6": [
     {
-      "line": "Howard Carter searched for years. Then he had money for just one more try.",
+      "line": "People said: whoever unties this knot will rule Asia. Alexander cut it with his sword!",
       "queries": [
-        "Valley of the Kings",
-        "Valley of the Kings landscape",
-        "Valley of the Kings 1920s"
+        "Gordian knot",
+        "Alexander cuts the Gordian Knot painting",
+        "knotted rope"
       ]
     },
     {
-      "line": "There were 5,000 things, even toys and board games! It took ten years to sort them.",
+      "line": "He started many cities named Alexandria. The biggest is still a great city today!",
       "queries": [
-        "Tutankhamun senet",
-        "senet game Tutankhamun",
-        "Tutankhamun game box"
+        "Alexandria Egypt Corniche",
+        "Bibliotheca Alexandrina",
+        "Alexandria harbor Egypt"
       ]
     }
   ],
-  "sutton-hoo-ship-burial-1939__r6": [
+  "ashoka-kalinga-and-rock-edicts__r6": [
     {
-      "line": "A war was coming, so the treasures were hidden in an underground train tunnel.",
+      "line": "He sent his own children far away, to teach the Buddha’s ideas.",
       "queries": [
-        "London Underground disused tunnel",
-        "Aldwych tube station",
-        "London Underground tunnel"
-      ]
-    }
-  ],
-  "lascaux-cave-paintings-1940__r6": [
-    {
-      "line": "The boys told their teacher. Experts came, and couldn’t believe their eyes.",
-      "queries": [
-        "Montignac Dordogne",
-        "Montignac village Vézère",
-        "Montignac-Lascaux"
+        "Ruwanwelisaya",
+        "Anuradhapura stupa",
+        "Sri Lanka stupa"
       ]
     },
     {
-      "line": "So many visitors came that their breath made mold grow. The cave had to close.",
+      "line": "Later, people forgot how to read his writing. In 1837, a scholar finally figured it out!",
       "queries": [
-        "Lascaux cave entrance door",
-        "Grotte de Lascaux",
-        "Lascaux hill"
+        "Ashoka edict inscription",
+        "Brahmi script inscription",
+        "Ashoka Brahmi"
       ]
     }
   ],
-  "dead-sea-scrolls-1947__r6": [
+  "first-emperor-of-china__r6": [
     {
-      "line": "In other caves, there were thousands of tiny pieces, like a giant jigsaw puzzle!",
+      "line": "Even carts had to be the same width, to fit the same tracks in the road!",
       "queries": [
-        "Dead Sea Scrolls fragments",
-        "Dead Sea Scroll fragment",
-        "scroll fragments Israel Museum"
-      ]
-    }
-  ],
-  "terracotta-army-1974__r6": [
-    {
-      "line": "They were once painted bright colors. But the paint flakes off fast in the air!",
-      "queries": [
-        "terracotta warrior paint traces",
-        "painted terracotta warrior",
-        "terracotta army original colors"
+        "Qin bronze chariot",
+        "Terracotta Army bronze chariot",
+        "ancient Chinese chariot"
       ]
     },
     {
-      "line": "The emperor’s own tomb has never been opened. What’s inside? Nobody knows!",
+      "line": "His tomb, under a giant hill, has never been opened. Stories say it has rivers of mercury!",
       "queries": [
-        "Mausoleum of the First Qin Emperor",
-        "Qin Shi Huang mausoleum mound",
-        "Qin Shi Huang tomb"
+        "liquid mercury",
+        "mercury droplets",
+        "mercury metal"
       ]
     }
   ],
-  "finding-the-titanic-robert-ballard-1985__r6": [
+  "frontinus-water-of-rome__r6": [
     {
-      "line": "An explorer learned a trick: look for the trail of bits a sinking ship leaves behind.",
+      "line": "The water flowed downhill all the way, so the slope had to be just right!",
       "queries": [
-        "shipwreck debris seabed",
-        "debris field seafloor",
-        "wreck debris ocean floor"
+        "Roman aqueduct channel",
+        "Eifel aqueduct channel",
+        "aqueduct specus"
       ]
     },
     {
-      "line": "They cheered. Then they were quiet, remembering the people who died.",
+      "line": "A man named Frontinus measured the water coming in and going out. Lots was missing!",
       "queries": [
-        "Titanic memorial",
-        "Titanic Memorial Halifax",
-        "Titanic memorial wreath"
+        "castellum divisorum",
+        "Roman water distribution tank",
+        "Roman lead pipe"
       ]
     }
   ],
-  "otzi-the-iceman-1991__r6": [
+  "secret-of-silk-silkworm-eggs__r6": [
     {
-      "line": "Scientists even found his last meal: wild goat meat and bread!",
+      "line": "People unwind the cocoons, and twist the threads together to weave cloth.",
       "queries": [
-        "Alpine ibex",
-        "ibex Alps",
-        "Capra ibex"
+        "silk reeling cocoons",
+        "silk reeling",
+        "silk thread spinning cocoons"
       ]
     },
     {
-      "line": "He was found right on a border. Measurers checked: just inside Italy!",
+      "line": "Some people far away thought silk grew on trees, like fluffy leaves!",
       "queries": [
-        "Tisenjoch",
-        "Hauslabjoch",
-        "Ötztal Alps border"
+        "white mulberry tree",
+        "mulberry leaves",
+        "mulberry tree"
       ]
     }
   ],
-  "king-under-the-car-park-richard-iii-2012__r6": [
+  "muhammad-and-the-hijra-622__r6": [
     {
-      "line": "They found a skeleton with a curved back, just like old stories said.",
+      "line": "A story says they hid in a cave. A spider spun a web over the door, so searchers passed by!",
       "queries": [
-        "Richard III Visitor Centre Leicester",
-        "King Richard III Visitor Centre",
-        "Greyfriars Leicester"
+        "spider web",
+        "spider web dew",
+        "spider web cave entrance"
       ]
     }
   ],
-  "hidden-city-of-angkor-lidar__r6": [
+  "maya-code-knorozov__r6": [
     {
-      "line": "Now people use lasers to find lost cities in jungles all over the world.",
+      "line": "A bishop asked a Maya man to write down their letters. But it didn’t make sense!",
       "queries": [
-        "lidar archaeology Maya",
-        "lidar Maya city",
-        "Caracol lidar"
-      ]
-    }
-  ],
-  "first-stone-tools-lomekwi__r6": [
-    {
-      "line": "They were more than three million years old, the oldest tools ever found!",
-      "queries": [
-        "Lomekwi stone tools",
-        "Lomekwi 3",
-        "Oldowan stone core"
+        "Landa alphabet",
+        "Relación de las cosas de Yucatán",
+        "Diego de Landa Maya alphabet"
       ]
     },
     {
-      "line": "Every tool you use, from a spoon to a computer, started with a sharp stone!",
+      "line": "Then a woman showed that the carvings told the lives of real kings and queens!",
       "queries": [
-        "kitchen utensils",
-        "hand tools workshop",
-        "spoon fork knife"
+        "Piedras Negras Stela 14",
+        "Piedras Negras stela",
+        "Maya stela"
       ]
     }
   ],
-  "lucy-and-laetoli-footprints__r6": [
+  "genghis-khan-and-mongol-empire__r6": [
     {
-      "line": "In Ethiopia, she is called Dinkinesh. It means: “You are marvelous!”",
+      "line": "Messengers changed to fresh horses at stations, and carried news very fast!",
       "queries": [
-        "National Museum of Ethiopia",
-        "Addis Ababa National Museum",
-        "Ethiopia National Museum Lucy"
+        "Mongol paiza",
+        "paiza Yuan dynasty",
+        "Mongol messenger"
       ]
     },
     {
-      "line": "Later, scientists were throwing elephant poop for fun. One fell, and saw footprints in the rock!",
+      "line": "Today, a giant silver statue of him on a horse stands on the grasslands.",
       "queries": [
-        "dried elephant dung",
-        "elephant dung",
-        "elephant droppings"
+        "Genghis Khan Equestrian Statue",
+        "Chinggis Khaan statue complex",
+        "Genghis Khan statue Tsonjin Boldog"
       ]
     }
   ],
-  "first-dogs-oberkassel-puppy__r6": [
+  "magna-carta-1215__r6": [
     {
-      "line": "Today, dogs herd sheep, guide people who can’t see, and find people lost in snow!",
+      "line": "Four copies from long ago still exist. You can go and see them!",
       "queries": [
-        "sheepdog herding sheep",
-        "guide dog",
-        "avalanche rescue dog"
+        "Magna Carta Lincoln Castle",
+        "Magna Carta Salisbury Cathedral",
+        "Magna Carta 1215 Lincoln"
       ]
     }
   ],
-  "gobekli-tepe__r6": [
+  "siege-of-rochester-castle-1215__r6": [
     {
-      "line": "Some pillars have carved arms and hands, like giant stone people!",
+      "line": "Later, cannons could knock walls down. Many castles became homes, or ruins you can explore.",
       "queries": [
-        "Göbekli Tepe pillar arms",
-        "Göbekli Tepe pillar 18",
-        "Göbekli Tepe enclosure D"
+        "castle ruins England",
+        "castle ruin",
+        "Kenilworth Castle ruins"
+      ]
+    }
+  ],
+  "great-zimbabwe__r6": [
+    {
+      "line": "Inside stands a tall stone tower, shaped like a cone. Nobody knows what it was for!",
+      "queries": [
+        "Great Zimbabwe conical tower",
+        "Great Zimbabwe tower",
+        "Great Enclosure tower"
+      ]
+    }
+  ],
+  "mansa-musa-pilgrimage-to-mecca-1324__r6": [
+    {
+      "line": "Camels carried gold north across the desert, and brought back salt, which was precious too!",
+      "queries": [
+        "salt slabs Taoudenni",
+        "salt caravan Mali",
+        "rock salt slabs Timbuktu"
       ]
     },
     {
-      "line": "It was built by hunters, who gathered for big feasts. They ate lots of gazelle!",
+      "line": "In 2012, librarians secretly carried thousands of the old books to safety!",
       "queries": [
-        "goitered gazelle",
-        "gazelle",
-        "mountain gazelle"
+        "Timbuktu manuscripts",
+        "Ahmed Baba Institute Timbuktu",
+        "Timbuktu manuscript library"
       ]
     }
   ],
-  "first-farmers-wheat__r6": [
+  "joan-of-arc-1429-1431__r6": [
     {
-      "line": "Wild wheat drops its seeds. People picked the plants that kept them, and planted those!",
+      "line": "She was hurt by an arrow, but came back to the fight!",
       "queries": [
-        "wild emmer wheat",
-        "Triticum dicoccoides",
-        "wild einkorn"
-      ]
-    },
-    {
-      "line": "Almost everything you eat comes from plants and animals the first farmers tamed.",
-      "queries": [
-        "vegetables market stall",
-        "farmers market produce",
-        "fruit and vegetables"
-      ]
-    }
-  ],
-  "invention-of-writing-sumer__r6": [
-    {
-      "line": "One tablet counts barley, signed by Kushim: maybe the first person whose name we know!",
-      "queries": [
-        "Kushim tablet",
-        "proto-cuneiform tablet barley",
-        "Kushim proto-cuneiform"
-      ]
-    }
-  ],
-  "stonehenge__r6": [
-    {
-      "line": "A worker kept a piece of stone for 60 years. Giving it back solved a mystery!",
-      "queries": [
-        "sarsen stone West Woods",
-        "West Woods Wiltshire",
-        "sarsen stones Marlborough Downs"
-      ]
-    },
-    {
-      "line": "In 2024, scientists found the middle stone came all the way from Scotland!",
-      "queries": [
-        "Stonehenge Altar Stone",
-        "Orkney coast sandstone",
-        "northeast Scotland coast"
+        "medieval arrows",
+        "longbow arrows",
+        "arrow medieval bodkin"
       ]
     }
   ]
