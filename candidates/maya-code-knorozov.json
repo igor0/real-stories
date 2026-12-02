@@ -1,0 +1,356 @@
+[
+  {
+    "line": "In the rainforests of Mexico, the Maya built cities with tall pyramids.",
+    "candidates": [
+      {
+        "file": "Tikal Temple II.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Tikal_Temple_II.jpg/960px-Tikal_Temple_II.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 2407,
+        "height": 2000,
+        "description": "The Temple of the Masks mostly known as Tikal Temple II at the Maya archaeological site of Tikal in the Petén Department of northern Guatemala.",
+        "license": "CC BY 2.0",
+        "query": "Tikal temple"
+      },
+      {
+        "file": "Chichen Itza 3.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Chichen_Itza_3.jpg/960px-Chichen_Itza_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 9771,
+        "height": 5197,
+        "description": "El Castillo (pyramid of Kukulcán) in Chichén Itzá",
+        "license": "CC BY-SA 4.0",
+        "query": "Chichen Itza El Castillo"
+      },
+      {
+        "file": "Palenque temple 1.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Palenque_temple_1.jpg/960px-Palenque_temple_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 2000,
+        "height": 1333,
+        "description": "Palenque ( Chiapas ). Temple of inscriptions",
+        "license": "CC BY 4.0",
+        "query": "Palenque temple"
+      },
+      {
+        "file": "Tikal Temple III roof comb 1.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Tikal_Temple_III_roof_comb_1.jpg/960px-Tikal_Temple_III_roof_comb_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 2112,
+        "height": 2816,
+        "description": "The back of the roof comb of Temple III at the Classic Period Maya ruins of Tikal, Peten, Guatemala.",
+        "license": "CC BY-SA 3.0",
+        "query": "Tikal temple"
+      },
+      {
+        "file": "Chichen Itza 2.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Chichen_Itza_2.jpg/960px-Chichen_Itza_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 11309,
+        "height": 3767,
+        "description": "El Castillo (pyramidd of Kukulcán) in Chichén Itzá",
+        "license": "CC BY-SA 4.0",
+        "query": "Chichen Itza El Castillo"
+      },
+      {
+        "file": "Temple of the Sun (left), Temple XIV and the Palace (right) from the top of Temple of the Cross - Palenque Maya Site, Feb 2020.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Temple_of_the_Sun_%28left%29%2C_Temple_XIV_and_the_Palace_%28right%29_from_the_top_of_Temple_of_the_Cross_-_Palenque_Maya_Site%2C_Feb_2020.jpg/960px-Temple_of_the_Sun_%28left%29%2C_Temple_XIV_and_the_Palace_%28right%29_from_the_top_of_Temple_of_the_Cross_-_Palenque_Maya_Site%2C_Feb_2020.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 4488,
+        "height": 1812,
+        "description": "Group of the Crosses, Palenque Ruins, Chiapas, MEXICO",
+        "license": "CC BY-SA 2.0",
+        "query": "Palenque temple"
+      }
+    ]
+  },
+  {
+    "line": "They wrote with beautiful picture signs, called glyphs.",
+    "candidates": [
+      {
+        "file": "Maya script reading direction.png",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Maya_script_reading_direction.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 200,
+        "height": 139,
+        "description": "Maya script reading order, assuming the inscription only consisted of the glyphs pictured, and did not extend beyond the photo.",
+        "license": "Public domain",
+        "query": "Maya glyphs"
+      },
+      {
+        "file": "Los Alacranes Stela 1 Maya glyphs.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Los_Alacranes_Stela_1_Maya_glyphs.jpg/960px-Los_Alacranes_Stela_1_Maya_glyphs.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 963,
+        "height": 1440,
+        "description": "Maya Stela 1, Los Alacranes, Campeche, Mexico",
+        "license": "CC BY 4.0",
+        "query": "Maya stela glyphs"
+      },
+      {
+        "file": "Maya Hieroglyphs Plate 26.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Maya_Hieroglyphs_Plate_26.jpg/960px-Maya_Hieroglyphs_Plate_26.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 989,
+        "height": 2127,
+        "description": "Initial Series on Stela N, Copan, showing error in month coefficient",
+        "license": "Public domain",
+        "query": "Maya hieroglyphs"
+      },
+      {
+        "file": "Escritura maya.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Escritura_maya.jpg/960px-Escritura_maya.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 3000,
+        "height": 3929,
+        "description": "Glifos mayas de Yaxchilan, Museo Nacional De Antropología, CDMX.",
+        "license": "CC BY-SA 4.0",
+        "query": "Maya glyphs"
+      },
+      {
+        "file": "Stela Fragment with Glyphs MET DT10173.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Stela_Fragment_with_Glyphs_MET_DT10173.jpg/960px-Stela_Fragment_with_Glyphs_MET_DT10173.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1887,
+        "height": 1823,
+        "description": "Maya; Stela fragment; Stone-Sculpture. Tortuguero Monument 6 fragment.",
+        "license": "CC0",
+        "query": "Maya stela glyphs"
+      },
+      {
+        "file": "Maya Hieroglyphs Plate 15.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Maya_Hieroglyphs_Plate_15.jpg/960px-Maya_Hieroglyphs_Plate_15.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1287,
+        "height": 2088,
+        "description": "Initial Series on Stela J, Copan",
+        "license": "Public domain",
+        "query": "Maya hieroglyphs"
+      }
+    ]
+  },
+  {
+    "line": "Long ago, most of their books were burned. Only four are left.",
+    "candidates": [
+      {
+        "file": "Dresden codex, page 2.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Dresden_codex%2C_page_2.jpg/960px-Dresden_codex%2C_page_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 2254,
+        "height": 4886,
+        "description": "Dresden codex, page 49.",
+        "license": "Public domain",
+        "query": "Dresden Codex"
+      },
+      {
+        "file": "Codex Grolier page 7 cropped.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/1/13/Codex_Grolier_page_7_cropped.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 790,
+        "height": 1128,
+        "description": "Codex Grolier, page 7.",
+        "license": "Public domain",
+        "query": "Maya codex"
+      },
+      {
+        "file": "Madrid Codex 6.JPG",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Madrid_Codex_6.JPG/960px-Madrid_Codex_6.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 2816,
+        "height": 2112,
+        "description": "Madrid Codex (replica) in the Museum of the Americas, Madrid. Late Postclassic Maya book.",
+        "license": "CC BY-SA 3.0",
+        "query": "Madrid Codex"
+      },
+      {
+        "file": "Dresden Codex p09.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Dresden_Codex_p09.jpg/960px-Dresden_Codex_p09.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1552,
+        "height": 3332,
+        "description": "image from the Dresden Codex (page 9). Adapted from the 1880 edition by Förstemann.",
+        "license": "Public domain",
+        "query": "Dresden Codex"
+      },
+      {
+        "file": "Grolier Codex, page 6.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Grolier_Codex%2C_page_6.jpg/960px-Grolier_Codex%2C_page_6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 4466,
+        "height": 6667,
+        "description": "Maya Grolier Codex, Page 6",
+        "license": "Public domain",
+        "query": "Maya codex"
+      },
+      {
+        "file": "Codex Tro-Cortesianus ff 75-76.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/5/57/Codex_Tro-Cortesianus_ff_75-76.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 568,
+        "height": 510,
+        "description": "The 260-day calendar, Codex_Tro-Cortesianus_ff_75-76",
+        "license": "Public domain",
+        "query": "Madrid Codex"
+      }
+    ]
+  },
+  {
+    "line": "For hundreds of years, nobody could read Maya writing.",
+    "candidates": [
+      {
+        "file": "Los Alacranes Stela 1 Maya glyphs.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Los_Alacranes_Stela_1_Maya_glyphs.jpg/960px-Los_Alacranes_Stela_1_Maya_glyphs.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 963,
+        "height": 1440,
+        "description": "Maya Stela 1, Los Alacranes, Campeche, Mexico",
+        "license": "CC BY 4.0",
+        "query": "Maya stela"
+      },
+      {
+        "file": "Copan Stela H.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/9/94/Copan_Stela_H.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 422,
+        "height": 633,
+        "description": "Stela H in Copán, Honduras. Depicts king Uaxaclajuun Ub'aah K'awiil represented in the role of the Maize God.",
+        "license": "CC BY-SA 3.0",
+        "query": "Copan stela"
+      },
+      {
+        "file": "A glimpse of Guatemala - Quirigua Stela D.png",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/c/c1/A_glimpse_of_Guatemala_-_Quirigua_Stela_D.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 855,
+        "height": 2586,
+        "description": "Quirigua Stela D.",
+        "license": "Public domain",
+        "query": "Quirigua stela"
+      },
+      {
+        "file": "Maya Stela from Naranjo at Miami Museum of Science, c 1975.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Maya_Stela_from_Naranjo_at_Miami_Museum_of_Science%2C_c_1975.jpg/960px-Maya_Stela_from_Naranjo_at_Miami_Museum_of_Science%2C_c_1975.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 4316,
+        "height": 4074,
+        "description": "Maya Stela from Naranjo at Miami Museum of Science, c. 1975. Young Infrogmation at left; curator Art Smith (Arthur P. Smith Jr) at right.",
+        "license": "CC BY-SA 4.0",
+        "query": "Maya stela"
+      },
+      {
+        "file": "Alfred Maudslay,\"Copan. Stela H.\", 1885.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Alfred_Maudslay%2C%22Copan._Stela_H.%22%2C_1885.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 599,
+        "height": 768,
+        "description": "Author: Maudslay, Alfred Percival, 1850-1931. Description: 40 b&amp;w carbon prints, Citation: Brooklyn Museum Libraries. Special Collections",
+        "license": "No restrictions",
+        "query": "Copan stela"
+      },
+      {
+        "file": "A glimpse of Guatemala - Quirigua. Stela F.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/A_glimpse_of_Guatemala_-_Quirigua._Stela_F.jpg/960px-A_glimpse_of_Guatemala_-_Quirigua._Stela_F.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1541,
+        "height": 2031,
+        "description": "Quirigua. Stela F.",
+        "license": "Public domain",
+        "query": "Quirigua stela"
+      }
+    ]
+  },
+  {
+    "line": "Then a young scientist far away figured out that the signs stand for sounds!",
+    "candidates": [
+      {
+        "file": "Escritura maya.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Escritura_maya.jpg/960px-Escritura_maya.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 3000,
+        "height": 3929,
+        "description": "Glifos mayas de Yaxchilan, Museo Nacional De Antropología, CDMX.",
+        "license": "CC BY-SA 4.0",
+        "query": "Maya syllabary"
+      },
+      {
+        "file": "Códices mayas.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/C%C3%B3dices_mayas.jpg/960px-C%C3%B3dices_mayas.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 5361,
+        "height": 4757,
+        "description": "It is a page from the Madrid Codex (also called the Tro-Cortesianus Codex), one of the few pre-Hispanic Maya books that survived the Spanish conquest. The Maya ",
+        "license": "CC0",
+        "query": "Maya glyph syllables"
+      },
+      {
+        "file": "Maya script reading direction.png",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Maya_script_reading_direction.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 200,
+        "height": 139,
+        "description": "Maya script reading order, assuming the inscription only consisted of the glyphs pictured, and did not extend beyond the photo.",
+        "license": "Public domain",
+        "query": "Maya syllabary"
+      },
+      {
+        "file": "Mexican and Central American antiquities, calendar systems, and history; (1904) (14780957082).jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Mexican_and_Central_American_antiquities%2C_calendar_systems%2C_and_history%3B_%281904%29_%2814780957082%29.jpg/960px-Mexican_and_Central_American_antiquities%2C_calendar_systems%2C_and_history%3B_%281904%29_%2814780957082%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 3090,
+        "height": 2508,
+        "description": "Identifier: mexicancentralamer00bowd (find matches) Title: Mexican and Central American antiquities, calendar systems, and history; Year: 1904 (1900s) Authors: ",
+        "license": "No restrictions",
+        "query": "Maya glyph syllables"
+      },
+      {
+        "file": "Maya Syllabary Yi 1.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Maya_Syllabary_Yi_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 864,
+        "height": 360,
+        "description": "Maya Syllabary representing Yi",
+        "license": "CC BY-SA 4.0",
+        "query": "Maya syllabary"
+      },
+      {
+        "file": "Mexican and Central American antiquities, calendar systems, and history; (1904) (14801160193).jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Mexican_and_Central_American_antiquities%2C_calendar_systems%2C_and_history%3B_%281904%29_%2814801160193%29.jpg/960px-Mexican_and_Central_American_antiquities%2C_calendar_systems%2C_and_history%3B_%281904%29_%2814801160193%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 2154,
+        "height": 1588,
+        "description": "Identifier: mexicancentralamer00bowd (find matches) Title: Mexican and Central American antiquities, calendar systems, and history; Year: 1904 (1900s) Authors: ",
+        "license": "No restrictions",
+        "query": "Maya glyph syllables"
+      }
+    ]
+  },
+  {
+    "line": "Now we can read the names of Maya kings, carved in stone.",
+    "candidates": [
+      {
+        "file": "Maya Jade Mask & Burial Artifacts of Kinich Hanab Pakal, Ruler of Palenque, 615-683 AD.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Maya_Jade_Mask_%26_Burial_Artifacts_of_Kinich_Hanab_Pakal%2C_Ruler_of_Palenque%2C_615-683_AD.jpg/960px-Maya_Jade_Mask_%26_Burial_Artifacts_of_Kinich_Hanab_Pakal%2C_Ruler_of_Palenque%2C_615-683_AD.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 5184,
+        "height": 3456,
+        "description": "Maya Gallery, INAH, National Museum of Anthropology, Mexico City. Complete indexed photo collection at WorldHistoryPics.com. Jade funerary mask and collar of K’",
+        "license": "CC0",
+        "query": "Pakal sarcophagus lid"
+      },
+      {
+        "file": "Palenque temple 1.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Palenque_temple_1.jpg/960px-Palenque_temple_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 2000,
+        "height": 1333,
+        "description": "Palenque ( Chiapas ). Temple of inscriptions",
+        "license": "CC BY 4.0",
+        "query": "Palenque Temple of the Inscriptions"
+      },
+      {
+        "file": "Yaxchilan Lintel 24.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Yaxchilan_Lintel_24.jpg/960px-Yaxchilan_Lintel_24.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 2313,
+        "height": 3141,
+        "description": "Maya site of Yaxchilan (Mexico). Classic period. Lintel 24 of Structure 23 depicting abloodletting ritual: Lady Xook, wife of king Shield jaguar II drawing bloo",
+        "license": "CC BY-SA 3.0",
+        "query": "Maya lintel"
+      },
+      {
+        "file": "Pakal-sculptor-Juan-Carlos-Varela.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/7/70/Pakal-sculptor-Juan-Carlos-Varela.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 800,
+        "height": 644,
+        "description": "K'inich Janaab' Pakal. Sculpture, Terracotta &amp; Gold. The widely accepted interpretation of the sarcophagus lid is that Pakal is descending into Xibalba, the",
+        "license": "CC BY-SA 3.0",
+        "query": "Pakal sarcophagus lid"
+      },
+      {
+        "file": "Temple of Inscriptions, Palenque (2088170629).jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Temple_of_Inscriptions%2C_Palenque_%282088170629%29.jpg/960px-Temple_of_Inscriptions%2C_Palenque_%282088170629%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 2592,
+        "height": 1944,
+        "description": "Temple of Inscriptions, Palenque",
+        "license": "CC BY-SA 2.0",
+        "query": "Palenque Temple of the Inscriptions"
+      },
+      {
+        "file": "Maya, lintel 24, da yaxchilan, 725.JPG",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Maya%2C_lintel_24%2C_da_yaxchilan%2C_725.JPG/960px-Maya%2C_lintel_24%2C_da_yaxchilan%2C_725.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 2370,
+        "height": 3240,
+        "description": "Maya, lintel 24, da yaxchilan, 725",
+        "license": "CC BY-SA 3.0",
+        "query": "Maya lintel"
+      }
+    ]
+  }
+]

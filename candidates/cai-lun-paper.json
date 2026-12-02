@@ -1,0 +1,356 @@
+[
+  {
+    "line": "Long ago in China, people wrote on heavy strips of bamboo.",
+    "candidates": [
+      {
+        "file": "Bamboo book - binding - UCR.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Bamboo_book_-_binding_-_UCR.jpg/960px-Bamboo_book_-_binding_-_UCR.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1866,
+        "height": 2160,
+        "description": "A Chinese bamboo book, open to display the binding and contents. This copy of The Art of War (on the cover, \"孫子兵法\") by Sun Tzu is part of a collection at the Un",
+        "license": "CC BY 2.0",
+        "query": "bamboo slips"
+      },
+      {
+        "file": "Bamboo book - closed - UCR.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Bamboo_book_-_closed_-_UCR.jpg/960px-Bamboo_book_-_closed_-_UCR.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 2448,
+        "height": 1880,
+        "description": "A Chinese bamboo book, closed to display the cover. This copy of The Art of War (on the cover, \"孫子兵法\") by Sun Tzu is part of a collection at the University of C",
+        "license": "CC BY 2.0",
+        "query": "bamboo book"
+      },
+      {
+        "file": "Warring States Bamboo Slips, Copy (10185830983).jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Warring_States_Bamboo_Slips%2C_Copy_%2810185830983%29.jpg/960px-Warring_States_Bamboo_Slips%2C_Copy_%2810185830983%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 5184,
+        "height": 3456,
+        "description": "Chinese Writing Museum, Anyang. Complete indexed photo collection at WorldHistoryPics.com.",
+        "license": "CC0",
+        "query": "bamboo slips"
+      },
+      {
+        "file": "Bamboo book - unfolded - UCR.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Bamboo_book_-_unfolded_-_UCR.jpg/960px-Bamboo_book_-_unfolded_-_UCR.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 2524,
+        "height": 1920,
+        "description": "A Chinese bamboo book, open and unfolded to display the contents. This copy of The Art of War (on the cover, \"孫子兵法\") by Sun Tzu is part of a collection at the U",
+        "license": "CC BY 2.0",
+        "query": "bamboo book"
+      },
+      {
+        "file": "Eastern Zhou Bamboo Slips from Chu Grave.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Eastern_Zhou_Bamboo_Slips_from_Chu_Grave.jpg/960px-Eastern_Zhou_Bamboo_Slips_from_Chu_Grave.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 4752,
+        "height": 3168,
+        "description": "Eastern Zhou Gallery, Henan Provincial Museum, Zhengzhou. Complete indexed photo collection at WorldHistoryPics.com.",
+        "license": "CC0",
+        "query": "bamboo slips"
+      },
+      {
+        "file": "Bamboo book - edges - UCR.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Bamboo_book_-_edges_-_UCR.jpg/960px-Bamboo_book_-_edges_-_UCR.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1000,
+        "height": 731,
+        "description": "A Chinese bamboo book, open to display the edge folds of the \"pages\". This copy of The Art of War (on the cover, \"孫子兵法\") by Sun Tzu is part of a collection at t",
+        "license": "CC BY 2.0",
+        "query": "bamboo book"
+      }
+    ]
+  },
+  {
+    "line": "Silk was easier to write on, but very expensive.",
+    "candidates": [
+      {
+        "file": "Silk binding tape from Burmese-Pali Manuscript Wellcome L0067939.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Silk_binding_tape_from_Burmese-Pali_Manuscript_Wellcome_L0067939.jpg/960px-Silk_binding_tape_from_Burmese-Pali_Manuscript_Wellcome_L0067939.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 9444,
+        "height": 629,
+        "description": "Silk binding tape from Burmese-Pali Manuscript Asian Collection",
+        "license": "CC BY 4.0",
+        "query": "silk manuscript"
+      },
+      {
+        "file": "18th Century Chinese Painting on Silk of Father & His Children.png",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/3/3f/18th_Century_Chinese_Painting_on_Silk_of_Father_%26_His_Children.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 865,
+        "height": 1122,
+        "description": "18th century Chinese Painting of a Father with his four children; one who is riding on a mythological creature above the roof tops pleading for mercy. The Fathe",
+        "license": "Public domain",
+        "query": "Chinese silk painting"
+      },
+      {
+        "file": "Jin Zhang, Roses and Hydrangea, ink and color on silk scroll, 1912.webp",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/6/65/Jin_Zhang%2C_Roses_and_Hydrangea%2C_ink_and_color_on_silk_scroll%2C_1912.webp?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 907,
+        "height": 1920,
+        "description": "Jin Zhang, Roses and Hydrangea, ink and color on silk scroll, 1912.",
+        "license": "Public domain",
+        "query": "silk scroll"
+      },
+      {
+        "file": "Silk binding tape from Burmese-Pali Manuscript Wellcome L0067941.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Silk_binding_tape_from_Burmese-Pali_Manuscript_Wellcome_L0067941.jpg/960px-Silk_binding_tape_from_Burmese-Pali_Manuscript_Wellcome_L0067941.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 8988,
+        "height": 1094,
+        "description": "Silk binding tape from Burmese-Pali Manuscript Asian Collection",
+        "license": "CC BY 4.0",
+        "query": "silk manuscript"
+      },
+      {
+        "file": "Silk Painting Featuring Figure, Dragon and Phoenix.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Silk_Painting_Featuring_Figure%2C_Dragon_and_Phoenix.jpg/960px-Silk_Painting_Featuring_Figure%2C_Dragon_and_Phoenix.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1500,
+        "height": 2002,
+        "description": "Silk Painting Featuring Figure, Dragon and Phoenix from the late Warring States Period excavated from a Chu Tomb on the Chenjia Hill",
+        "license": "Public domain",
+        "query": "Chinese silk painting"
+      },
+      {
+        "file": "Jin Zhang, Swallows in the Spring, ink and color on silk scroll, 1915.webp",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/6/64/Jin_Zhang%2C_Swallows_in_the_Spring%2C_ink_and_color_on_silk_scroll%2C_1915.webp?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 708,
+        "height": 1920,
+        "description": "Jin Zhang, Swallows in the Spring, ink and color on silk scroll, 1915.",
+        "license": "Public domain",
+        "query": "silk scroll"
+      }
+    ]
+  },
+  {
+    "line": "Cai Lun mashed up tree bark, old rags, and fishing nets in water.",
+    "candidates": [
+      {
+        "file": "Pulp mill steam plume.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Pulp_mill_steam_plume.jpg/960px-Pulp_mill_steam_plume.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 12113,
+        "height": 8075,
+        "description": "Steam plume from the boiler stack at the AV Nackawic dissolving pulp mill in Nackawic, New Brunswick",
+        "license": "CC BY 4.0",
+        "query": "paper pulp"
+      },
+      {
+        "file": "Interior of pulp and paper mill showing papermaking machines (CURTIS 596).jpeg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Interior_of_pulp_and_paper_mill_showing_papermaking_machines_%28CURTIS_596%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 768,
+        "height": 622,
+        "description": "Possibly at Washington Pulp and Paper Co., Port Angeles. Subjects (LCTGM): Milling machines",
+        "license": "Public domain",
+        "query": "papermaking pulp"
+      },
+      {
+        "file": "Traditional paper making Goang Xing Paper Mill Taiwan 02.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Traditional_paper_making_Goang_Xing_Paper_Mill_Taiwan_02.jpg/960px-Traditional_paper_making_Goang_Xing_Paper_Mill_Taiwan_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 5053,
+        "height": 3369,
+        "description": "This photo has been taken in the country: Taiwan",
+        "license": "CC BY-SA 4.0",
+        "query": "traditional paper making"
+      },
+      {
+        "file": "Florida Pulp and Paper Company mill, Cantonment, Florida.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Florida_Pulp_and_Paper_Company_mill%2C_Cantonment%2C_Florida.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 600,
+        "height": 465,
+        "description": "Local call number: c002311 Title: [A worker overseeing a papermaking machine at a paper mill near Pensacola] Date: 1947. Physical descrip: 1 photoprint : b&amp;",
+        "license": "No restrictions",
+        "query": "paper pulp"
+      },
+      {
+        "file": "Gruvoen KM7 delivered by Voith in 2019.png",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Gruvoen_KM7_delivered_by_Voith_in_2019.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 850,
+        "height": 567,
+        "description": "On June 28, 2019, the BM 7 (or KM7), the most modern, most efficient and largest board machine in the world, was successfully commissioned at the BillerudKorsnä",
+        "license": "CC BY-SA 4.0",
+        "query": "papermaking pulp"
+      },
+      {
+        "file": "Traditional paper making Goang Xing Paper Mill Taiwan 01.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Traditional_paper_making_Goang_Xing_Paper_Mill_Taiwan_01.jpg/960px-Traditional_paper_making_Goang_Xing_Paper_Mill_Taiwan_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 5091,
+        "height": 3394,
+        "description": "This photo has been taken in the country: Taiwan",
+        "license": "CC BY-SA 4.0",
+        "query": "traditional paper making"
+      }
+    ]
+  },
+  {
+    "line": "He scooped the mush onto a screen, and let it dry. It was paper!",
+    "candidates": [
+      {
+        "file": "Blender with papermaking \"stuff\".jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Blender_with_papermaking_%22stuff%22.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 750,
+        "height": 1001,
+        "description": "Recycled paper blended with water into stuff for papermaking",
+        "license": "CC BY 4.0",
+        "query": "hand papermaking"
+      },
+      {
+        "file": "Guiseppe Castiglione - 4d849dc952.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Guiseppe_Castiglione_-_4d849dc952.jpg/960px-Guiseppe_Castiglione_-_4d849dc952.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 3660,
+        "height": 6000,
+        "description": "郞世寧 Chinese scroll silk painting “White Eagle on the rock”, signed Lang Shining, (Giuseppe Castiglione) 1725 AD. Giuseppe Castiglione, S.J. (simplified Chinese:",
+        "license": "Public domain",
+        "query": "traditional papermaking China"
+      },
+      {
+        "file": "Modern papermaking moulds and deckles.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Modern_papermaking_moulds_and_deckles.jpg/960px-Modern_papermaking_moulds_and_deckles.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 3648,
+        "height": 2736,
+        "description": "Paper moulds as seen during a papermaking workshop at the Institute of Paper Science and Technology (IPST) at the Georgia Institute of Technology.",
+        "license": "CC BY-SA 4.0",
+        "query": "hand papermaking"
+      },
+      {
+        "file": "Papermaking by hand.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/9/96/Papermaking_by_hand.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 453,
+        "height": 589,
+        "description": "Papermaking by hand. Woodcut.",
+        "license": "Public domain",
+        "query": "hand papermaking"
+      },
+      {
+        "file": "Papermaking in Tibet.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/1/11/Papermaking_in_Tibet.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 941,
+        "height": 969,
+        "description": "A large-size ‘ﬂoating’ mould, constructed with a wooden frame and attached woven textile, placed in water (a stream) in Gyantse, c. 1910–1920.",
+        "license": "Public domain",
+        "query": "hand papermaking"
+      },
+      {
+        "file": "Papermaking Tawang.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Papermaking_Tawang.jpg/960px-Papermaking_Tawang.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 989,
+        "height": 617,
+        "description": "Sheets of paper left to dry on individual moulds on the mountain slope near Tawang, Arunchal Pradesh, 1914.",
+        "license": "Public domain",
+        "query": "hand papermaking"
+      }
+    ]
+  },
+  {
+    "line": "Paper was light and cheap, and spread all over the world.",
+    "candidates": [
+      {
+        "file": "The owner of a old book selling store at Golpark, South Kolkata.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/The_owner_of_a_old_book_selling_store_at_Golpark%2C_South_Kolkata.jpg/960px-The_owner_of_a_old_book_selling_store_at_Golpark%2C_South_Kolkata.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 6048,
+        "height": 4024,
+        "description": "The owner of an antiquarian bookstore at Golpark, South Kolkata",
+        "license": "CC BY-SA 4.0",
+        "query": "old book"
+      },
+      {
+        "file": "Spanish School - Flowers with White Paper Sheets - 1138248 - National Trust.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Spanish_School_-_Flowers_with_White_Paper_Sheets_-_1138248_-_National_Trust.jpg/960px-Spanish_School_-_Flowers_with_White_Paper_Sheets_-_1138248_-_National_Trust.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1000,
+        "height": 825,
+        "description": "",
+        "license": "Public domain",
+        "query": "paper sheets"
+      },
+      {
+        "file": "The Ladies' home journal (1948) (14743429036).jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/The_Ladies%27_home_journal_%281948%29_%2814743429036%29.jpg/960px-The_Ladies%27_home_journal_%281948%29_%2814743429036%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 3380,
+        "height": 4614,
+        "description": "Identifier: ladieshomejourna65janwyet (find matches) Title: The Ladies' home journal Year: 1889 (1880s) Authors: Wyeth, N. C. (Newell Convers), 1882-1945 Subjec",
+        "license": "No restrictions",
+        "query": "Chinese papermaking illustration"
+      },
+      {
+        "file": "Old book bindings.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Old_book_bindings.jpg/960px-Old_book_bindings.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 3072,
+        "height": 2048,
+        "description": "Old book bindings at the Merton College library.",
+        "license": "CC BY-SA 3.0",
+        "query": "old book"
+      },
+      {
+        "file": "Paper 450x450.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Paper_450x450.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 447,
+        "height": 477,
+        "description": "Una hoja de papel.",
+        "license": "Public domain",
+        "query": "paper sheets"
+      },
+      {
+        "file": "Hanna book cover.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Hanna_book_cover.jpg/960px-Hanna_book_cover.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 4863,
+        "height": 7798,
+        "description": "Gilded book cover of antique Jewish prayer book \"Hannah\".",
+        "license": "Public domain",
+        "query": "old book"
+      }
+    ]
+  },
+  {
+    "line": "Books, drawings, and birthday cards all started with his idea!",
+    "candidates": [
+      {
+        "file": "Books, Maxted Road.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Books%2C_Maxted_Road.jpg/960px-Books%2C_Maxted_Road.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 4032,
+        "height": 3024,
+        "description": "Front of Books shop on Maxted Road in Peckham",
+        "license": "CC BY-SA 4.0",
+        "query": "books"
+      },
+      {
+        "file": "Child engaged in drawing activity with colorful crayons at a wooden table.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Child_engaged_in_drawing_activity_with_colorful_crayons_at_a_wooden_table.jpg/960px-Child_engaged_in_drawing_activity_with_colorful_crayons_at_a_wooden_table.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 6048,
+        "height": 4024,
+        "description": "Child engaged in drawing activity with colorful crayons at a wooden table",
+        "license": "CC BY 2.0",
+        "query": "children drawing crayons"
+      },
+      {
+        "file": "Open gate leaning to a courtyard of colorful paper lanterns at Bulguksa temple in Gyeongju South Korea.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Open_gate_leaning_to_a_courtyard_of_colorful_paper_lanterns_at_Bulguksa_temple_in_Gyeongju_South_Korea.jpg/960px-Open_gate_leaning_to_a_courtyard_of_colorful_paper_lanterns_at_Bulguksa_temple_in_Gyeongju_South_Korea.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 5927,
+        "height": 4159,
+        "description": "Finely painted open wooden gate leaning to a courtyard filed with colorful paper lantern garlands, and shadows drawing geometrical patterns on the ground, at Bu",
+        "license": "CC BY-SA 4.0",
+        "query": "stack of paper"
+      },
+      {
+        "file": "Liji 2.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Liji_2.jpg/960px-Liji_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 2352,
+        "height": 1615,
+        "description": "The Classic of Rites (礼记) was one of the Five Classics of Confucianism; it described social forms, ancient rites, and court ceremonies. Taken in Beijing zoo,Bei",
+        "license": "CC BY-SA 2.0",
+        "query": "books"
+      },
+      {
+        "file": "A young child lies on the floor, focused on drawing with colorful crayons in a well-decorated bedroom.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/A_young_child_lies_on_the_floor%2C_focused_on_drawing_with_colorful_crayons_in_a_well-decorated_bedroom.jpg/960px-A_young_child_lies_on_the_floor%2C_focused_on_drawing_with_colorful_crayons_in_a_well-decorated_bedroom.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 4160,
+        "height": 6240,
+        "description": "A young child lies on the floor, focused on drawing with colorful crayons in a well-decorated bedroom",
+        "license": "CC BY 2.0",
+        "query": "children drawing crayons"
+      },
+      {
+        "file": "Stack of brown paper bags beneath a counter.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Stack_of_brown_paper_bags_beneath_a_counter.jpg/960px-Stack_of_brown_paper_bags_beneath_a_counter.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 4371,
+        "height": 5464,
+        "description": "A large pile of flattened brown paper bags is stored under a shelf near a rubber floor mat in a grocery store.",
+        "license": "CC BY 4.0",
+        "query": "stack of paper"
+      }
+    ]
+  }
+]

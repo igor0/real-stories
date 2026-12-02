@@ -1,0 +1,356 @@
+[
+  {
+    "line": "When one bee finds flowers, soon many bees come. How do they know where to go?",
+    "candidates": [
+      {
+        "file": "Honeybee landing on milkthistle02.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Honeybee_landing_on_milkthistle02.jpg/960px-Honeybee_landing_on_milkthistle02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1600,
+        "height": 1067,
+        "description": "Honeybee (Apis mellifera) landing on a milk thistle flower (Silybum marianum).",
+        "license": "GFDL 1.2",
+        "query": "honeybee flower"
+      },
+      {
+        "file": "Halictus bee on flower-2.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Halictus_bee_on_flower-2.jpg/960px-Halictus_bee_on_flower-2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 2448,
+        "height": 1836,
+        "description": "Female Halictus sp. feeding on flower",
+        "license": "CC BY 2.5",
+        "query": "bee on flower"
+      },
+      {
+        "file": "Apis mellifera flying.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Apis_mellifera_flying.jpg/960px-Apis_mellifera_flying.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1754,
+        "height": 1169,
+        "description": "12mm long Apis mellifera, Apis mellifera flying back to its hive carrying pollen in a pollen basket. Pictured in Dar es Salaam, Tanzania on a private facility.",
+        "license": "GFDL 1.2",
+        "query": "Apis mellifera"
+      },
+      {
+        "file": "Honeybee on a Flower.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Honeybee_on_a_Flower.jpg/960px-Honeybee_on_a_Flower.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 3975,
+        "height": 3032,
+        "description": "Honeybee on a Flower",
+        "license": "CC BY-SA 4.0",
+        "query": "honeybee flower"
+      },
+      {
+        "file": "Apis mellifera scutellata on a Nymphaea flower in the Jardim Botânico de São Paulo.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Apis_mellifera_scutellata_on_a_Nymphaea_flower_in_the_Jardim_Bot%C3%A2nico_de_S%C3%A3o_Paulo.jpg/960px-Apis_mellifera_scutellata_on_a_Nymphaea_flower_in_the_Jardim_Bot%C3%A2nico_de_S%C3%A3o_Paulo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 3985,
+        "height": 2592,
+        "description": "An Africanized honey bee (Apis mellifera scutellata) gathering pollen in a water lily (Nymphaea) with white and violet-blue petals, Jardim Botânico de São Paulo",
+        "license": "CC BY-SA 4.0",
+        "query": "bee on flower"
+      },
+      {
+        "file": "Apis mellifera - Melilotus albus - Keila.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Apis_mellifera_-_Melilotus_albus_-_Keila.jpg/960px-Apis_mellifera_-_Melilotus_albus_-_Keila.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 2059,
+        "height": 2883,
+        "description": "Italian bee (Apis mellifera ligustica) on the white sweet clover (Melilotus albus). Pollen basket contains yellow pollen. Keila, Northwestern Estonia.",
+        "license": "CC BY-SA 4.0",
+        "query": "Apis mellifera"
+      }
+    ]
+  },
+  {
+    "line": "A scientist named Karl von Frisch marked bees with little dots of paint.",
+    "candidates": [
+      {
+        "file": "Honeybees (Apis mellifera) marked after hatching with colour.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Honeybees_%28Apis_mellifera%29_marked_after_hatching_with_colour.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 384,
+        "height": 384,
+        "description": "Bees were marked after hatching with a dot of colour on their thorax to be able to identify their age.",
+        "license": "CC BY-SA 3.0",
+        "query": "marked honeybee"
+      },
+      {
+        "file": "Lübeck, Domkirchhof 5 -- 2017 -- 0451.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/L%C3%BCbeck%2C_Domkirchhof_5_--_2017_--_0451.jpg/960px-L%C3%BCbeck%2C_Domkirchhof_5_--_2017_--_0451.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 5415,
+        "height": 3610,
+        "description": "Graffiti at Domkirchhof, Lübeck, Schleswig-Holstein, Germany",
+        "license": "CC BY-SA 4.0",
+        "query": "bee with paint dot"
+      },
+      {
+        "file": "Thomisus onustus with Apis mellifera.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Thomisus_onustus_with_Apis_mellifera.jpg/960px-Thomisus_onustus_with_Apis_mellifera.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 2048,
+        "height": 1536,
+        "description": "Crab spider (Thomisus onustus) and honey bee (Apis mellifera), Donetsk, Ukraine.",
+        "license": "CC BY-SA 3.0",
+        "query": "honey bee marked"
+      },
+      {
+        "file": "Diagram of Eusocial Species.png",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Diagram_of_Eusocial_Species.png/960px-Diagram_of_Eusocial_Species.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1405,
+        "height": 1083,
+        "description": "Diagram of all linneages with eusocial species Other information This diagram with an additional composite of images from various wikipedia pages",
+        "license": "CC BY 1.0",
+        "query": "marked honeybee"
+      },
+      {
+        "file": "Vedanthangal Bird Sanctuary 03.JPG",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Vedanthangal_Bird_Sanctuary_03.JPG/960px-Vedanthangal_Bird_Sanctuary_03.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 4000,
+        "height": 3000,
+        "description": "Vedanthangal Bird Sanctuary is located near Vedanthangal Karikili in the district of Kanchipuram in Tamil Nadu. It covers an area of 0.3 sq km (square kilometer",
+        "license": "CC BY-SA 3.0",
+        "query": "bee with paint dot"
+      },
+      {
+        "file": "Apis mellifera scutellata 1355021.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Apis_mellifera_scutellata_1355021.jpg/960px-Apis_mellifera_scutellata_1355021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 2047,
+        "height": 3072,
+        "description": "Apis mellifera scutellata Common Name: Africanized honey bee Photographer: Scott Bauer, USDA Agricultural Research Service, United States Descriptor: Feature(s)",
+        "license": "Public domain",
+        "query": "honey bee marked"
+      }
+    ]
+  },
+  {
+    "line": "He watched them inside a hive with glass walls.",
+    "candidates": [
+      {
+        "file": "Observation hive - geograph.org.uk - 1466717.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/8/84/Observation_hive_-_geograph.org.uk_-_1466717.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 640,
+        "height": 480,
+        "description": "Observation hive A popular stall selling honey and wax candles, amongst other things at Bristol Water's Open Day at Woodford Lodge, Chew Valley Lake. Precarious",
+        "license": "CC BY-SA 2.0",
+        "query": "observation hive"
+      },
+      {
+        "file": "Abandoned bee honeycomb.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Abandoned_bee_honeycomb.jpg/960px-Abandoned_bee_honeycomb.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 3415,
+        "height": 3415,
+        "description": "Abandoned bee honeycomb, Eravikulam National Park, Kerala, India",
+        "license": "CC BY-SA 4.0",
+        "query": "honeycomb bees"
+      },
+      {
+        "file": "Honey Bees on Comb 1.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Honey_Bees_on_Comb_1.jpg/960px-Honey_Bees_on_Comb_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 3888,
+        "height": 2592,
+        "description": "ACES | Shane Harris",
+        "license": "CC0",
+        "query": "bees on comb"
+      },
+      {
+        "file": "Display Hive, Cumberland House - 55465763241.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Display_Hive%2C_Cumberland_House_-_55465763241.jpg/960px-Display_Hive%2C_Cumberland_House_-_55465763241.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 4000,
+        "height": 4000,
+        "description": "Display Hive, Cumberland House",
+        "license": "CC BY 4.0",
+        "query": "observation hive"
+      },
+      {
+        "file": "Western honey bee on a honeycomb.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Western_honey_bee_on_a_honeycomb.jpg/960px-Western_honey_bee_on_a_honeycomb.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 6500,
+        "height": 4948,
+        "description": "A Western honey bee on a honeycomb",
+        "license": "CC BY-SA 4.0",
+        "query": "honeycomb bees"
+      },
+      {
+        "file": "Honey Bees on Comb 2.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Honey_Bees_on_Comb_2.jpg/960px-Honey_Bees_on_Comb_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 3888,
+        "height": 2592,
+        "description": "ACES | Shane Harris",
+        "license": "CC0",
+        "query": "bees on comb"
+      }
+    ]
+  },
+  {
+    "line": "When a bee came back, it did a little dance!",
+    "candidates": [
+      {
+        "file": "Waggle dance - BEL.png",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Waggle_dance_-_BEL.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 645,
+        "height": 1803,
+        "description": "Figure-Eight-Shaped Waggle Dance of the Honeybee (Apis mellifera). A waggle run oriented 45° to the right of ‘up’ on the vertical comb (A) indicates a food sour",
+        "license": "CC BY 2.5",
+        "query": "waggle dance"
+      },
+      {
+        "file": "A bee taking a rest. Bee Wings - Flickr - John K Thorne.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/A_bee_taking_a_rest._Bee_Wings_-_Flickr_-_John_K_Thorne.jpg/960px-A_bee_taking_a_rest._Bee_Wings_-_Flickr_-_John_K_Thorne.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 2339,
+        "height": 1559,
+        "description": "Bees have four wings: two forewings and two hindwings. The forewings are larger than the hindwings. Wings are for flying. For honeybees, they’re also essential ",
+        "license": "CC BY 4.0",
+        "query": "honeybee waggle dance"
+      },
+      {
+        "file": "Bee waggle dance - Agritainment.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Bee_waggle_dance_-_Agritainment.jpg/960px-Bee_waggle_dance_-_Agritainment.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 4672,
+        "height": 7008,
+        "description": "World's First Agriculture Game Reality Show- RAW (Revolutionary Agriculture War)",
+        "license": "CC BY-SA 4.0",
+        "query": "bee dance"
+      },
+      {
+        "file": "Waggle dance photo.png",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Waggle_dance_photo.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 645,
+        "height": 632,
+        "description": "Figure-Eight-Shaped Waggle Dance of the Honeybee (Apis mellifera). A waggle run oriented 45° to the right of ‘up’ on the vertical comb (A) indicates a food sour",
+        "license": "CC BY 2.5",
+        "query": "waggle dance"
+      },
+      {
+        "file": "Waggle dance-2 RUS.png",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Waggle_dance-2_RUS.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 645,
+        "height": 1803,
+        "description": "Figure-Eight-Shaped Waggle Dance of the Honeybee (Apis mellifera). A waggle run oriented 45° to the right of ‘up’ on the vertical comb (A) indicates a food sour",
+        "license": "CC BY 2.5",
+        "query": "waggle dance"
+      },
+      {
+        "file": "Bee waggle dance.png",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Bee_waggle_dance.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 645,
+        "height": 639,
+        "description": "Figure-Eight-Shaped Waggle Dance of the Honeybee (Apis mellifera). A waggle run oriented 45° to the right of ‘up’ on the vertical comb indicates a food source 4",
+        "license": "CC BY 2.5",
+        "query": "waggle dance"
+      }
+    ]
+  },
+  {
+    "line": "The dance was a map: it showed which way to fly, and how far.",
+    "candidates": [
+      {
+        "file": "National Pollinator Festival (20180622-FS-WashingtonDC-KTC-024).jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/National_Pollinator_Festival_%2820180622-FS-WashingtonDC-KTC-024%29.jpg/960px-National_Pollinator_Festival_%2820180622-FS-WashingtonDC-KTC-024%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 5184,
+        "height": 3456,
+        "description": "A diagram explaining the Waggle Dance of the honey bee displays the National Pollinator Festival in Washington DC on June 22, 2018. (Forest Service photo by Kel",
+        "license": "Public domain",
+        "query": "waggle dance diagram"
+      },
+      {
+        "file": "The artistry of the cell spanning 50 years (51072145036).jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/The_artistry_of_the_cell_spanning_50_years_%2851072145036%29.jpg/960px-The_artistry_of_the_cell_spanning_50_years_%2851072145036%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1280,
+        "height": 971,
+        "description": "from poetic prose… to watercolor paintings… to high-resolution 3D models . The cell is a crucible of magical marvels accumulated over millennia. These authors a",
+        "license": "CC BY 2.0",
+        "query": "bee dance diagram"
+      },
+      {
+        "file": "Waggle dance photo.png",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Waggle_dance_photo.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 645,
+        "height": 632,
+        "description": "Figure-Eight-Shaped Waggle Dance of the Honeybee (Apis mellifera). A waggle run oriented 45° to the right of ‘up’ on the vertical comb (A) indicates a food sour",
+        "license": "CC BY 2.5",
+        "query": "waggle dance direction"
+      },
+      {
+        "file": "Waggle dance - BEL.png",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Waggle_dance_-_BEL.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 645,
+        "height": 1803,
+        "description": "Figure-Eight-Shaped Waggle Dance of the Honeybee (Apis mellifera). A waggle run oriented 45° to the right of ‘up’ on the vertical comb (A) indicates a food sour",
+        "license": "CC BY 2.5",
+        "query": "waggle dance direction"
+      },
+      {
+        "file": "Waggle dance-2 RUS.png",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Waggle_dance-2_RUS.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 645,
+        "height": 1803,
+        "description": "Figure-Eight-Shaped Waggle Dance of the Honeybee (Apis mellifera). A waggle run oriented 45° to the right of ‘up’ on the vertical comb (A) indicates a food sour",
+        "license": "CC BY 2.5",
+        "query": "waggle dance direction"
+      },
+      {
+        "file": "Waggle dance.png",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Waggle_dance.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 645,
+        "height": 1803,
+        "description": "Figure-Eight-Shaped Waggle Dance of the Honeybee (Apis mellifera). A waggle run oriented 45° to the right of ‘up’ on the vertical comb (A) indicates a food sour",
+        "license": "CC BY 2.5",
+        "query": "waggle dance direction"
+      }
+    ]
+  },
+  {
+    "line": "The other bees followed the directions, and found the flowers!",
+    "candidates": [
+      {
+        "file": "Bienenwiese Obermenzing - bee meadow 05.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Bienenwiese_Obermenzing_-_bee_meadow_05.jpg/960px-Bienenwiese_Obermenzing_-_bee_meadow_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 3888,
+        "height": 2592,
+        "description": "Flowers planted as a bee meadow in Obermenzing between Mühlangerstraße and Bergsonstraße, parallel to A8 as part of a project called \"bee highway\" by the Bayeri",
+        "license": "CC BY-SA 4.0",
+        "query": "bees flowers meadow"
+      },
+      {
+        "file": "Bee on Lavender Blossom 2.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Bee_on_Lavender_Blossom_2.jpg/960px-Bee_on_Lavender_Blossom_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 2108,
+        "height": 2664,
+        "description": "European Honey Bee (Apis mellifera) sitting on a lavender blossom.",
+        "license": "CC BY-SA 4.0",
+        "query": "bee lavender"
+      },
+      {
+        "file": "Sunflower and a bee.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Sunflower_and_a_bee.jpg/960px-Sunflower_and_a_bee.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 3254,
+        "height": 3368,
+        "description": "sunflower and a bumblebee",
+        "license": "CC BY-SA 4.0",
+        "query": "bees sunflower"
+      },
+      {
+        "file": "Bienenwiese Obermenzing - bee meadow 01.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Bienenwiese_Obermenzing_-_bee_meadow_01.jpg/960px-Bienenwiese_Obermenzing_-_bee_meadow_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 3888,
+        "height": 2592,
+        "description": "Flowers (Trifolium incarnatum) planted as part of a bee meadow in Obermenzing between Mühlangerstraße and Bergsonstraße, parallel to A8 as part of a project cal",
+        "license": "CC BY-SA 4.0",
+        "query": "bees flowers meadow"
+      },
+      {
+        "file": "Lavender & Bee by avrene.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Lavender_%26_Bee_by_avrene.jpg/960px-Lavender_%26_Bee_by_avrene.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1200,
+        "height": 800,
+        "description": "\"Lavender &amp; Bee\" by avrene is licensed under CC BY 2.0",
+        "license": "CC BY 2.0",
+        "query": "bee lavender"
+      },
+      {
+        "file": "Andrena helianthi.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Andrena_helianthi.jpg/960px-Andrena_helianthi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 4181,
+        "height": 3373,
+        "description": "Andrena helianthi. Connecticut, Tracy Zarillo Collector",
+        "license": "Public domain",
+        "query": "bees sunflower"
+      }
+    ]
+  }
+]
