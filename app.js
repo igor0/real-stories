@@ -65,14 +65,22 @@
   // ---------- Pictures for tiles ----------
   function storyPicture(s) { return (s.images && s.images[0]) || storyPictures[s.id] || null; }
   function pagePicture(id, page) { return (pagePictures[id] || [])[page - 1] || null; }
+  // Tiles never show GIFs, which may be animated; story pages still can.
+  function still(p) { return p && !/\.gif$/i.test(p.file || p.article || '') ? p : null; }
   function coverPicture(s) {
-    return pagePicture(s.id, covers.stories[s.id] || 1) || pagePicture(s.id, 1) || storyPicture(s);
+    var p = still(pagePicture(s.id, covers.stories[s.id] || 1));
+    for (var i = 1; !p && i <= (pagePictures[s.id] || []).length; i++) p = still(pagePicture(s.id, i));
+    return p || still(storyPicture(s));
   }
   function chapterCover(c) {
     var pick = covers.chapters[c.name];
-    if (pick && pagePicture(pick[0], pick[1])) return pagePicture(pick[0], pick[1]);
-    for (var i = 0; i < c.stories.length; i++) { var p = coverPicture(c.stories[i]); if (p) return p; }
-    return null;
+    var p = pick && still(pagePicture(pick[0], pick[1]));
+    for (var i = 0; !p && i < c.stories.length; i++) p = coverPicture(c.stories[i]);
+    return p || null;
+  }
+  function shelfCover(sh) {
+    var pick = (covers.shelves || {})[sh.name];
+    return (pick && still(pagePicture(pick[0], pick[1]))) || chapterCover(sh.chapters[0]);
   }
 
   function tile(href, pic, title, note, extraClass) {
@@ -85,28 +93,10 @@
     '</a>';
   }
 
-  // A shelf tile shows four of its chapters' pictures in a grid.
   function shelfTile(sh) {
-    var pics = sh.chapters.slice(0, 4).map(chapterCover);
-    // Shelves with fewer than four chapters borrow pictures from their stories.
-    var used = pics.map(function (p) { return p && p.url; });
-    sh.chapters.forEach(function (c) {
-      c.stories.forEach(function (st) {
-        var p = coverPicture(st);
-        if (pics.length < 4 && p && used.indexOf(p.url) < 0) { pics.push(p); used.push(p.url); }
-      });
-    });
     var n = 0;
     sh.chapters.forEach(function (c) { n += c.stories.length; });
-    return '<a class="tile tile-shelf" href="' + shelfLink(sh) + '">' +
-      '<span class="tile-picture tile-mosaic">' +
-        pics.map(function (p) {
-          return '<span>' + (p ? '<img src="' + esc(p.thumbUrl || p.url) + '" alt="" loading="lazy" />' : '') + '</span>';
-        }).join('') +
-      '</span>' +
-      '<span class="tile-text"><span class="tile-title">' + esc(sh.name) + '</span>' +
-      '<span class="tile-note">' + sh.chapters.length + ' chapters · ' + n + ' stories</span></span>' +
-    '</a>';
+    return tile(shelfLink(sh), shelfCover(sh), sh.name, sh.chapters.length + ' chapters · ' + n + ' stories', 'tile-shelf');
   }
 
   // ---------- Contents ----------
@@ -124,7 +114,7 @@
   // ---------- Shelf ----------
   function renderShelf(sh) {
     show(
-      '<nav class="topbar"><a href="#/">← All shelves</a></nav>' +
+      '<nav class="topbar"><a class="back" href="#/">← All shelves</a></nav>' +
       '<header class="chapter-title"><h1>' + esc(sh.name) + '</h1></header>' +
       '<div class="tiles">' +
         sh.chapters.map(function (c) {
@@ -138,7 +128,7 @@
 
   // ---------- Chapter ----------
   function renderChapter(c) {
-    var back = c.shelf ? '<a href="' + shelfLink(c.shelf) + '">← ' + esc(c.shelf.name) + '</a>' : '<a href="#/">← Contents</a>';
+    var back = c.shelf ? '<a class="back" href="' + shelfLink(c.shelf) + '">← ' + esc(c.shelf.name) + '</a>' : '<a class="back" href="#/">← Contents</a>';
     show(
       '<nav class="topbar">' + back + '</nav>' +
       '<header class="chapter-title">' +
@@ -200,7 +190,8 @@
               addCredit(p, 'Page ' + (i + 1));
               return '<div class="kid-page"' + (i ? ' hidden' : '') + '>' +
                 '<div class="kid-picture">' +
-                  (p ? '<img src="' + esc(p.thumbUrl || p.url) + '" alt="' + esc(p.description || '') + '"' + (i ? ' loading="lazy"' : '') + ' />' : '') +
+                  (p ? '<img src="' + esc(p.thumbUrl || p.url) + '" data-big="' + esc(bigUrl(p)) + '" alt="' + esc(p.description || '') + '"' + (i ? ' loading="lazy"' : '') + ' />' +
+                    '<span class="zoom-hint" aria-hidden="true">⤢</span>' : '') +
                 '</div>' +
                 '<p class="kid-line">' + esc(line) + '</p>' +
               '</div>';
@@ -225,7 +216,7 @@
 
     show(
       '<nav class="topbar">' +
-        '<a href="' + chapterLink(c) + '">← ' + esc(c.name) + '</a>' +
+        '<a class="back" href="' + chapterLink(c) + '">← ' + esc(c.name) + '</a>' +
       '</nav>' +
       '<header class="story-title">' +
         '<h1>' + esc(s.title) + '</h1>' +
@@ -272,6 +263,8 @@
     // Tap the right two-thirds of the page to turn forward, the left third to go back.
     pagesEl.addEventListener('click', function (e) {
       if (e.target.closest('a')) return; // the next-story tile is a link
+      var pic = e.target.closest('.kid-picture');
+      if (pic && pic.querySelector('img')) { openLightbox(pic.querySelector('img')); return; }
       var rect = pagesEl.getBoundingClientRect();
       go(e.clientX - rect.left > rect.width / 3 ? current + 1 : current - 1);
     });
@@ -289,7 +282,50 @@
     go(0);
   }
 
+  // A bigger copy of a Wikimedia picture, for looking closely.
+  function bigUrl(p) {
+    var t = p.thumbUrl || p.url;
+    if (/\/\d+px-/.test(t) && p.width > 960) return t.replace(/\/\d+px-/, '/' + (p.width >= 1920 ? 1920 : 1280) + 'px-');
+    return t;
+  }
+
+  // ---------- Looking closely at a picture ----------
+  var box = null;
+  function openLightbox(img) {
+    closeLightbox();
+    box = document.createElement('div');
+    box.className = 'lightbox';
+    box.innerHTML =
+      '<button type="button" class="lightbox-close" aria-label="Close">×</button>' +
+      '<div class="lightbox-scroll"><img alt="' + esc(img.alt) + '" /></div>' +
+      '<p class="lightbox-hint">Tap the picture to zoom in</p>';
+    var big = box.querySelector('img');
+    big.src = img.src; // show the small copy at once, then swap in the big one
+    var hi = new Image();
+    hi.onload = function () { big.src = hi.src; };
+    hi.src = img.getAttribute('data-big') || img.src;
+    var scroller = box.querySelector('.lightbox-scroll');
+    big.addEventListener('click', function (e) {
+      e.stopPropagation();
+      var r = big.getBoundingClientRect();
+      var fx = (e.clientX - r.left) / r.width, fy = (e.clientY - r.top) / r.height;
+      box.classList.toggle('zoomed');
+      box.querySelector('.lightbox-hint').textContent = box.classList.contains('zoomed') ? 'Drag to look around · tap to zoom out' : 'Tap the picture to zoom in';
+      if (box.classList.contains('zoomed')) {
+        scroller.scrollLeft = fx * big.offsetWidth - scroller.clientWidth / 2;
+        scroller.scrollTop = fy * big.offsetHeight - scroller.clientHeight / 2;
+      }
+    });
+    box.addEventListener('click', function (e) { if (e.target === box || e.target === scroller || e.target.classList.contains('lightbox-close')) closeLightbox(); });
+    document.body.appendChild(box);
+    document.body.classList.add('no-scroll');
+  }
+  function closeLightbox() {
+    if (box) { box.remove(); box = null; document.body.classList.remove('no-scroll'); }
+  }
+
   document.addEventListener('keydown', function (e) {
+    if (box) { if (e.key === 'Escape') closeLightbox(); return; }
     if (!document.getElementById('kidPages')) return;
     if (e.key === 'ArrowRight') document.getElementById('kidNext').click();
     if (e.key === 'ArrowLeft') document.getElementById('kidPrev').click();
@@ -297,6 +333,7 @@
 
   // ---------- Routing ----------
   function route() {
+    closeLightbox();
     var hash = window.location.hash || '';
     var old = hash.match(/^#story=(.+)$/); // links from the first version of the site
     if (old) { window.location.replace('#/story/' + old[1]); return; }
