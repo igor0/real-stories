@@ -16596,16 +16596,16 @@ window.PAGE_IMAGES = {
       "width": 480
     },
     {
-      "article": "File:Panel of lace-patterned silk MET DP266807.jpg",
-      "credit": "",
-      "description": "French; Panel; Textiles-Woven",
-      "file": "Panel of lace-patterned silk MET DP266807.jpg",
-      "height": 1865,
+      "article": "File:Jacquard loom cards.jpg",
+      "credit": "Robert-brook",
+      "description": "Jacquard loom cards",
+      "file": "Jacquard loom cards.jpg",
+      "height": 2048,
       "license": "CC0",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Panel_of_lace-patterned_silk_MET_DP266807.jpg",
-      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Panel_of_lace-patterned_silk_MET_DP266807.jpg/960px-Panel_of_lace-patterned_silk_MET_DP266807.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/1/17/Panel_of_lace-patterned_silk_MET_DP266807.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-      "width": 1964
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jacquard_loom_cards.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Jacquard_loom_cards.jpg/960px-Jacquard_loom_cards.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Jacquard_loom_cards.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1536
     },
     {
       "article": "File:Jacquard Joseph Marie woven silk.jpg",
