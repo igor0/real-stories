@@ -5849,20 +5849,28 @@ window.STORIES = [
     "year": 1325,
     "when": "1325",
     "kids": [
-      "A young man named Ibn Battuta set out on a trip he thought would take a year or two.",
-      "He crossed deserts with camel caravans.",
-      "He met robbers, and was even shipwrecked, but he kept going.",
-      "He saw great cities, mosques, and markets.",
-      "He didn’t come home for twenty-four years!",
-      "He wrote a book about everything he saw."
+      "In 1325, a young man named Ibn Battuta left his home in Morocco, all alone.",
+      "He was going to Mecca, a holy city far away. He thought he’d be home soon.",
+      "He got so sick on the way, he tied himself to his saddle to keep going!",
+      "In Egypt, a wise old man told him: “You will travel to India and China.”",
+      "He reached Mecca. Then, instead of going home, he kept going!",
+      "He sailed down the coast of Africa, and crossed deserts with camels.",
+      "In India, the sultan made him a judge, and paid him a fortune.",
+      "Then the sultan sent him to China, with a ship full of presents.",
+      "But a storm smashed the ship, and it sank! He lost everything.",
+      "He kept going anyway. In China, he saw people pay with paper money!",
+      "After twenty-four years, he came home. Then he crossed the Sahara to Timbuktu!",
+      "He told his story, and it became a book. You can still read it today!"
     ],
     "story": [
-      "In June 1325, a young man named Ibn Battuta set out from his home city of Tangier, in Morocco, alone on a donkey. He was twenty-one and had studied religious law. Like many Muslims, he wanted to make the pilgrimage to Mecca, in Arabia. He thought he would be gone for a year or two. He didn’t come home for twenty-four years.",
-      "He traveled across North Africa to Egypt, where he saw Cairo and the great river Nile, then on to Syria and Mecca. After his pilgrimage, he kept going. He had made a promise, he said, never to travel the same road twice.",
-      "Over the next decades he went almost everywhere in the Muslim world and beyond: to Iraq and Persia; down the east coast of Africa on trading ships to Mombasa and Kilwa; across the grasslands of Central Asia, where he traveled with the court of a Mongol khan; and to Constantinople. In India, the sultan of Delhi made him a judge, and he stayed for years. Then he set out on a mission to China, through storms, shipwrecks and attacks by robbers, stopping in the Maldives, Sri Lanka and Southeast Asia.",
-      "Because he was a scholar, he was welcomed in cities everywhere, where people often spoke Arabic and followed the same laws. He wrote about everything: the food, the clothes, the ships, the rulers, the markets and the strange animals.",
-      "He came home to Morocco in 1349, but he still wasn’t finished. He crossed to Spain, then traveled across the Sahara Desert by camel caravan to the empire of Mali, in West Africa, and the city of Timbuktu.",
-      "Finally, the sultan of Morocco asked him to tell his story. A young writer wrote it down as he spoke, in a book called the Rihla, which means \"The Journey\". Ibn Battuta had traveled about 117,000 kilometers, farther than any other known traveler before the age of steam. Historians think some parts of the book may be borrowed from other writers or misremembered, but most of it gives a remarkable picture of the world seven hundred years ago."
+      "In June 1325, a young man named Ibn Battuta set out from his home city of Tangier, in Morocco, alone on a donkey. He was twenty-one and had studied religious law. Like many Muslims, he wanted to make the pilgrimage to Mecca, in Arabia, more than four thousand kilometers away. He thought he would be gone for a year or two. He didn’t come home for twenty-four years.",
+      "The trip was hard from the start. Crossing North Africa he caught a fever so bad that, he wrote, he tied himself to his saddle with his turban so he wouldn’t fall off. In Alexandria, in Egypt, he visited a holy man who told him: \"I see that you love to travel. You will visit my brothers in India, in Sind, and in China.\" Ibn Battuta had no plans to go anywhere like that. But years later, he wrote, he met all three.",
+      "He reached Mecca in 1326. Instead of going home, he kept going. He had made a promise, he said, never to travel the same road twice. He went to Iraq and Persia, and sailed down the east coast of Africa on trading ships to Mombasa and Kilwa, rich port cities that traded gold and ivory across the ocean. He crossed the grasslands of Central Asia with the court of a Mongol khan, and visited Constantinople.",
+      "In 1334 he reached Delhi, in India. Its sultan, Muhammad bin Tughluq, was famous for giving huge gifts and for punishing people terribly. He made Ibn Battuta a judge and paid him a fortune. Ibn Battuta stayed for eight years, half rich and half afraid.",
+      "Then the sultan chose him to lead a mission to the emperor of China, with a ship full of presents: horses, silk, gold and silver, and two hundred servants. On the way he was captured by bandits, robbed of almost everything, and barely escaped. When the ships finally gathered in the port of Calicut, a storm struck at night while he was still on shore. The big ship with the presents was smashed and sank, and the other ship sailed away with his belongings. He was left on the beach with nothing but a prayer rug and ten gold coins.",
+      "He was afraid to go back to the sultan, so he went on. He spent a year and a half as a judge in the Maldives, islands in the Indian Ocean. He climbed a sacred mountain in Sri Lanka, Adam’s Peak, and sailed on through Southeast Asia. At last he reached China. He was amazed by its great cities, its huge ships, its fine porcelain, and its paper money: people bought things with printed paper instead of gold coins.",
+      "He came home to Morocco in 1349. On the way he passed through cities struck by the Black Death, a terrible plague, and when he arrived he learned that his mother had died of it a few months before. Still he wasn’t finished. He crossed to Spain, and then crossed the Sahara Desert by camel caravan to the empire of Mali, in West Africa, and the city of Timbuktu.",
+      "Finally, the sultan of Morocco asked him to tell his story. A young writer wrote it down as he spoke, in a book called the Rihla, which means \"The Journey\". Ibn Battuta had traveled about 117,000 kilometers, farther than any other known traveler before the age of steam. Historians think some parts of the book may be borrowed from other writers or misremembered, but most of it gives a remarkable picture of the world seven hundred years ago, and it is still read today. The airport and a big port in his home city of Tangier are named after him."
     ],
     "connectsTo": [
       "mansa-musa-pilgrimage-to-mecca-1324",
@@ -5870,8 +5878,20 @@ window.STORIES = [
     ],
     "sources": [
       {
-        "label": "Wikipedia — Ibn Battuta",
+        "title": "Ibn Battuta",
         "url": "https://en.wikipedia.org/wiki/Ibn_Battuta"
+      },
+      {
+        "title": "Rihla",
+        "url": "https://en.wikipedia.org/wiki/Rihla"
+      },
+      {
+        "title": "Muhammad bin Tughluq",
+        "url": "https://en.wikipedia.org/wiki/Muhammad_bin_Tughluq"
+      },
+      {
+        "title": "Mali Empire",
+        "url": "https://en.wikipedia.org/wiki/Mali_Empire"
       }
     ],
     "imageArticles": [
@@ -5882,16 +5902,34 @@ window.STORIES = [
         "File:Tangier Medina 4.JPG"
       ],
       [
-        "File:Caravan in the desert.jpg"
+        "File:Khalili Collection Hajj and Arts of Pilgrimage ARC.pt 0075 large.jpg"
+      ],
+      [
+        "File:Cairo Donkey (1890) - TIMEA.jpg"
+      ],
+      [
+        "File:Eduard Charlemont - Portrait of an Oriental man.jpg"
+      ],
+      [
+        "File:Pilgrims Resting on Their Route to Mecca.png"
       ],
       [
         "File:Dhow znz.jpg"
       ],
       [
-        "File:Great Mosque of Djenné 1.jpg"
+        "File:Qutb Minar 2011.jpg"
       ],
       [
-        "File:1375 Atlas Catalan Abraham Cresques.jpg"
+        "File:A junk or jong in the Arabian Sea, from Catalan Atlas.jpg"
+      ],
+      [
+        "File:Ivan Konstantinovich Aivazovsky - Gathering Storm, 1899.jpg"
+      ],
+      [
+        "File:Yuan Paper Money 02.jpg"
+      ],
+      [
+        "File:Djinguereber Mosque, Timbuktu, Mali.jpg"
       ],
       [
         "File:Manuscript Leaves from an Arabic Manuscript MET sf21-148-7s3.jpg"
