@@ -3861,18 +3861,25 @@ window.STORIES = [
     "year": 1869,
     "when": "1869–1883",
     "kids": [
-      "Long ago, people crossed the river to New York by boat.",
-      "An engineer planned a giant bridge, hanging from huge cables.",
-      "Workers dug deep under the river to build the towers.",
-      "When the engineer got sick, his wife Emily took over the job.",
-      "When it opened, Emily was the first to ride across!",
-      "To show it was strong, twenty-one elephants walked across!"
+      "Long ago, people took boats across the river to New York. In winter, ice trapped them!",
+      "An engineer planned a giant bridge, hanging from huge cables between two stone towers.",
+      "But before building began, he died in an accident. His son, Washington, took over.",
+      "Workers dug under the river, inside giant boxes full of pressed air.",
+      "Coming up too fast made many workers very sick.",
+      "Washington got so sick, he couldn’t go to the bridge anymore.",
+      "So his wife Emily learned engineering, and carried his instructions to the workers.",
+      "Washington watched the bridge grow, through a telescope at his window.",
+      "Workers spun the giant cables from thousands of thin steel wires.",
+      "When it opened, Emily was the first to ride across, holding a rooster!",
+      "To show it was strong, twenty-one elephants walked across!",
+      "Today, people still walk across it every day."
     ],
     "story": [
       "In the 1860s, the only way to travel between New York City and Brooklyn was by ferry boat across the East River. In winter, the river could fill with ice, and the ferries got stuck. An engineer named John Roebling designed a bridge to cross it: a suspension bridge, with the road hanging from giant cables strung between two tall stone towers. Its middle span would be longer than any bridge in the world.",
       "Before building could even start, in 1869, John Roebling was badly hurt in an accident at the docks and died a few weeks later. His son, Washington Roebling, also an engineer, took over.",
       "To build the towers, workers had to dig down to solid rock under the river. They worked inside caissons, giant wooden boxes with no bottoms, sunk into the riverbed and filled with pressed air to keep the water out. Many workers became sick with a mysterious illness when they came up too quickly. We now call it \"the bends.\" In 1872 Washington Roebling became so ill from it that he could hardly walk, and he couldn’t go to the bridge.",
       "His wife, Emily Warren Roebling, stepped in. She studied engineering, mathematics and how cables are made. Every day she carried her husband’s instructions to the engineers at the bridge, and brought back their questions. She met with officials and answered their worries. For eleven years, Washington watched the bridge grow through a telescope from his window, and Emily became the link that held the project together.",
+      "When the towers were finished, workers began spinning the four main cables. Wheels ran back and forth between the towers, high above the river, carrying one steel wire at a time. Each cable is made of more than five thousand wires, bundled together and wrapped tight. It was the first big bridge to use steel wire, and Washington insisted on testing it carefully, which turned out to be wise when a supplier was caught sneaking in bad wire.",
       "The bridge opened on May 24, 1883. Its towers were the tallest structures in New York. The first person to ride across it was Emily Roebling, holding a rooster as a symbol of victory.",
       "Some people still worried that the bridge wasn’t strong enough. So the next year, the showman P. T. Barnum led twenty-one elephants across it. The bridge didn’t budge. The Brooklyn Bridge still stands today, and people still walk across it every day."
     ],
@@ -3901,13 +3908,31 @@ window.STORIES = [
         "File:Brooklynbridge-1874.png"
       ],
       [
+        "File:Brooklyn Bridge Under Construction 1878.jpg"
+      ],
+      [
         "File:ExteriorViewOfBrooklynBridgeCaisson HarpersWeekly 1870.jpg"
+      ],
+      [
+        "File:AmCyc Caisson - Caisson of East River Bridge.jpg"
+      ],
+      [
+        "File:Brooklyn Bridge tower in construction, from Robert N. Dennis collection of stereoscopic views.jpg"
       ],
       [
         "File:Brooklyn Museum - Portrait of Emily Warren Roebling - Charles-Émile-Auguste Carolus-Duran.jpg"
       ],
       [
+        "File:Brass Telescope at Adler.jpg"
+      ],
+      [
+        "File:1883 Frank Leslie's Illustrated Newspaper Brooklyn Bridge New York City.jpg"
+      ],
+      [
         "File:Brooklyn Museum - Bird's-Eye View of the Great New York and Brooklyn Bridge and Grand Display of Fire Works on Opening Night.jpg"
+      ],
+      [
+        "File:Asian elephant walking in Tad Lo river at golden hour, Bolaven Plateau, Laos.jpg"
       ],
       [
         "File:Brooklyn bridge walkway Mar 2005.jpg"
@@ -5380,12 +5405,16 @@ window.STORIES = [
     "year": 1970,
     "when": "1970",
     "kids": [
-      "Three astronauts were flying to the Moon in Apollo 13.",
-      "Bang! An oxygen tank broke. \"Houston, we’ve had a problem.\"",
-      "They moved into the small Moon lander, and turned almost everything off.",
-      "The air was going bad, and the air filters didn’t fit!",
-      "Engineers made a fix with a bag, cardboard, and tape.",
-      "It worked, and they splashed down safely!"
+      "In 1970, three astronauts blasted off for the Moon in Apollo 13.",
+      "Far from Earth: bang! An oxygen tank exploded. “Houston, we’ve had a problem.”",
+      "Their ship was losing air, power, and water. Now they just had to get home.",
+      "They couldn’t turn around. They had to swing around the Moon to head back.",
+      "They squeezed into the little Moon lander, built for two people for two days.",
+      "To save power, they turned almost everything off. It got as cold as a fridge!",
+      "Their breath was filling the air with a bad gas, and the air filters didn’t fit!",
+      "Engineers on Earth invented a fix from a bag, cardboard, and tape. The astronauts built it!",
+      "At last they fell back through the air, in a fiery ride. The radio went silent.",
+      "Then: parachutes! They splashed down safely in the ocean. Everyone came home!"
     ],
     "story": [
       "In April 1970, three astronauts, Jim Lovell, Jack Swigert and Fred Haise, were flying toward the Moon on Apollo 13. It was supposed to be the third Moon landing. On the third day, more than two hundred thousand miles from home, there was a loud bang, the spacecraft shook, and warning lights lit up. Swigert radioed: \"Houston, we’ve had a problem.\" An oxygen tank had blown apart.",
@@ -5422,13 +5451,25 @@ window.STORIES = [
         "File:Apollo 13 Service Module - AS13-59-8500.jpg"
       ],
       [
+        "File:Apollo 13 passing Moon.jpg"
+      ],
+      [
+        "File:Back side of the Moon AS16-3021.jpg"
+      ],
+      [
         "File:Apollo 13 Lunar Module.jpg"
       ],
       [
-        "File:1970 Mission Control Apollo 13.jpg"
+        "File:Lunar module Eagle in Prague 05.jpg"
+      ],
+      [
+        "File:APOLLO 13 LITHIUM HYDROXIDE CANISTER.jpg"
       ],
       [
         "File:Apollo 13 LM with Mailbox.jpg"
+      ],
+      [
+        "File:Progress MS-02 reentry plasma trail.jpg"
       ],
       [
         "File:Apollo 13 Recovery Area - GPN-2002-000052.jpg"
@@ -6064,12 +6105,18 @@ window.STORIES = [
     "year": 1519,
     "when": "1519",
     "kids": [
-      "In 1519, five ships set out to sail around the world.",
-      "They looked for a way through South America, in icy waters.",
-      "They found a narrow passage, and came out in a huge, calm ocean.",
-      "The ocean was so big, they ran out of food!",
-      "Only one ship, the Victoria, made it all the way around.",
-      "They were the first people to sail around the whole world!"
+      "In 1519, five ships set out from Spain to find a new way to Asia.",
+      "They sailed down South America, looking for a way through to the other side.",
+      "Some captains tried to take over the ships! Magellan stopped them.",
+      "One ship was wrecked on the rocks, and another sailed back home.",
+      "At last they found a narrow, twisty passage, with snowy mountains on both sides.",
+      "They came out into a huge, calm ocean. Magellan named it the Pacific: “peaceful.”",
+      "But the Pacific was enormous! For three months, they saw almost no land.",
+      "They ran out of food. They even ate leather, soaked in seawater!",
+      "Magellan was killed in a battle in the Philippines. The others sailed on.",
+      "Only one ship, the Victoria, made it home, with just eighteen men.",
+      "They were the first people ever to sail all the way around the world!",
+      "Their logbook said Wednesday, but at home it was Thursday! They had lost a whole day!"
     ],
     "story": [
       "After Columbus reached the Americas, Europeans realized two huge continents stood between them and the riches of Asia. A Portuguese sailor named Ferdinand Magellan believed there must be a passage through them, and that Asia lay just beyond. The King of Spain agreed to pay for the voyage.",
@@ -6100,19 +6147,37 @@ window.STORIES = [
         "File:Nao Victoria.jpg"
       ],
       [
+        "File:Map of South America, 1593.jpg"
+      ],
+      [
+        "File:Medieval carrack - detail by Pieter Bruegel the Elder.jpg"
+      ],
+      [
+        "File:A Ship Wrecked off a Rocky Coast RMG BHC0773.tiff"
+      ],
+      [
         "File:StraitOfMagellan.jpg"
       ],
       [
         "File:Calm blue Pacific Ocean at the little arch, islands, South Mazatlan, Sinaloa, Mexico (4671242178).jpg"
       ],
       [
-        "File:Ludolf Backhuysen - A States Yacht and other ships on the sea in stormy weather, l22033.jpg"
+        "File:202408 The sea horizon was only two seabirds fishing at the distance in the morning.jpg"
+      ],
+      [
+        "File:SU-1 Hardtack 9048.jpg"
+      ],
+      [
+        "File:Heritage LAPU LAPU MONUMENT.jpg"
       ],
       [
         "File:Detail from a map of Ortelius - Magellan's ship Victoria.png"
       ],
       [
         "File:Magellan's voyage HE.png"
+      ],
+      [
+        "File:Sunrise over the Pacific.jpg"
       ]
     ]
   },
@@ -6188,17 +6253,24 @@ window.STORIES = [
     "year": 1804,
     "when": "1804",
     "kids": [
-      "Two explorers set out to cross America, all the way to the Pacific Ocean.",
-      "They paddled boats up a long river.",
-      "A Shoshone woman named Sacagawea helped them, with her baby on her back.",
-      "She found her brother, who gave them horses to cross the mountains.",
-      "At last, they saw the Pacific Ocean!",
-      "They drew maps and wrote about hundreds of plants and animals."
+      "In 1803, America bought a giant piece of land. Few Americans had ever seen it.",
+      "Lewis and Clark set out to cross it, all the way to the Pacific Ocean!",
+      "They rowed and pulled their boats up a long, muddy river.",
+      "A Shoshone woman named Sacagawea joined them, and had a baby boy.",
+      "She carried her baby on her back. It showed people they came in peace.",
+      "Once, a grizzly bear chased the men right into the river!",
+      "A giant waterfall blocked the river. They carried the boats around it for a month!",
+      "In the mountains, they met a Shoshone chief. He was Sacagawea’s long-lost brother!",
+      "He gave them horses. They crossed snowy mountains, and nearly starved.",
+      "“Ocean in view! O! the joy!” At last, they saw the Pacific!",
+      "Everyone voted on where to spend the winter, even Sacagawea, when women in America couldn’t vote.",
+      "They came home with maps, and hundreds of new plants and animals!"
     ],
     "story": [
       "In 1803, the United States bought a huge piece of land from France, the Louisiana Purchase, stretching west from the Mississippi River to the Rocky Mountains. It doubled the size of the country, but most Americans knew almost nothing about it, though many Native nations had lived there for thousands of years. President Thomas Jefferson asked his secretary, Meriwether Lewis, to lead an expedition to explore it, find a water route to the Pacific Ocean, and record the plants, animals and peoples they met.",
       "Lewis chose his friend William Clark to share command. In May 1804, their group of about forty men, called the Corps of Discovery, set off from near St. Louis up the Missouri River in a big keelboat and canoes, rowing and pulling against the current. With them was York, a man enslaved by Clark, who did the same hard work as everyone else.",
       "They spent their first winter among the Mandan people, in what is now North Dakota. There they hired a French-Canadian trader, Toussaint Charbonneau, and his young Shoshone wife, Sacagawea, who had been kidnapped from her people as a girl. In February 1805, she gave birth to a baby boy, Jean Baptiste, and she carried him on her back for the rest of the journey. A woman with a baby showed the peoples they met that the group came in peace.",
+      "In the spring they pushed on up the Missouri into lands none of them had seen. Grizzly bears, bigger and fiercer than any bear they knew, charged them several times; once, a wounded grizzly chased six men until they threw away their guns and jumped down a steep bank into the river. Then, in June 1805, they reached the Great Falls of the Missouri: five waterfalls in a row. They had to carry their canoes and all their supplies around them, eighteen miles over rough ground covered in prickly-pear cactus. The whole job took almost a month.",
       "In the Rocky Mountains, they needed horses to cross. Amazingly, the chief of the Shoshone band they met turned out to be Sacagawea’s own brother, Cameahwait, whom she had not seen for years. He gave them horses. Crossing the snowy Bitterroot Mountains, they nearly starved, until the Nez Perce people fed them and helped them build canoes.",
       "They paddled down the Columbia River, and in November 1805 Clark wrote in his journal: \"Ocean in view! O! the joy.\" When they had to choose where to spend the winter, everyone voted, including York and Sacagawea, at a time when enslaved people and women couldn’t vote in the United States.",
       "They returned to St. Louis in September 1806, after more than two years and about eight thousand miles. They brought back maps and descriptions of more than two hundred plants and animals new to science. Their journey also opened the way for American settlers moving west, which would bring great hardship to the Native nations who had helped them."
@@ -6221,6 +6293,9 @@ window.STORIES = [
     ],
     "kidPictures": [
       [
+        "File:Geography 028 - Map of the Louisiana Purchase - 1803.jpg"
+      ],
+      [
         "File:Little Missouri in Theodore Roosevelt NP ND1.jpg"
       ],
       [
@@ -6230,10 +6305,25 @@ window.STORIES = [
         "File:Sakakawea-statue-inscription-bismarck-nd-2004.jpg"
       ],
       [
+        "File:Cradleboard MET DP-15102-010.jpg"
+      ],
+      [
+        "File:Grizzly Bear (Ursus arctos ssp.).jpg"
+      ],
+      [
+        "File:Great falls of missouri river.jpg"
+      ],
+      [
         "File:Lemhi Pass.jpg"
       ],
       [
+        "File:Saint Marys mountains at snow.jpg"
+      ],
+      [
         "File:Cape Disappointment and Cape Disappointment Light.jpg"
+      ],
+      [
+        "File:Fort Clatsop replica 2007.jpg"
       ],
       [
         "File:Map of Lewis and Clark's Track, Across the Western Portion of North America, published 1814.jpg"
@@ -6358,12 +6448,16 @@ window.STORIES = [
     "year": 1911,
     "when": "1911",
     "kids": [
-      "Two teams raced to be first to reach the South Pole.",
-      "The South Pole is in the middle of icy Antarctica.",
-      "The Norwegian team used skis and sled dogs.",
-      "They got there first, and put up a tent with their flag.",
-      "The British team arrived a month later.",
-      "Today, scientists live and work at the South Pole."
+      "In 1911, nobody had ever stood at the South Pole, in the middle of icy Antarctica.",
+      "Two teams raced to get there first: one from Norway, and one from Britain.",
+      "The Norwegian leader had learned from Arctic peoples how to live in the cold.",
+      "His team wore loose furs, and traveled fast on skis, with sled dogs.",
+      "The British team brought motor sledges and ponies.",
+      "The sledges broke, and the ponies froze. So the men pulled the heavy sleds themselves.",
+      "In December 1911, the Norwegians reached the Pole first! They left a tent and a flag.",
+      "A month later, the British team arrived, and found the Norwegian flag already there.",
+      "The Norwegians got home safely. But storms caught the British team, and none of them survived.",
+      "Today, scientists live at the South Pole all year, in a station named after both leaders."
     ],
     "story": [
       "By 1910, explorers had reached almost every corner of the Earth, but nobody had yet stood at the South Pole, in the middle of the frozen continent of Antarctica. Two expeditions set out to be first.",
@@ -6400,13 +6494,25 @@ window.STORIES = [
         "File:Antarctica 1912 edit.jpg"
       ],
       [
+        "File:Tøj til mand fra inuit i Vestgrønland - Man’s clothing from Inuit in West Greenland (15143578630).jpg"
+      ],
+      [
         "File:Greenland 467 (35130903436).jpg"
+      ],
+      [
+        "File:One of the Motor Sledges.jpg"
+      ],
+      [
+        "File:A general view of sledges, and equipment with crew from Discovery (1901), Terra Nova (1884) and Morning (1871) RMG P49436.tiff"
       ],
       [
         "File:Aan de Zuidpool - p1913-160.jpg"
       ],
       [
         "File:Terra Nova Expedition a week after landing.jpg"
+      ],
+      [
+        "File:Plateau-surface.jpg"
       ],
       [
         "File:Amundsen–Scott South Pole Station 01.jpg"
@@ -6941,12 +7047,17 @@ window.STORIES = [
     "year": 1914,
     "when": "1914",
     "kids": [
-      "A ship called Endurance sailed to Antarctica.",
-      "The sea froze around it, and the ship was stuck in the ice.",
-      "The ice crushed the ship, and the men camped on the ice.",
-      "They rowed little boats to a rocky island.",
-      "A few men sailed a tiny boat across a stormy sea to get help.",
-      "They came back for their friends, and everyone was saved!"
+      "In 1914, a ship called Endurance sailed for Antarctica. The plan: cross it on foot!",
+      "The sea froze around the ship, and it got stuck in the ice!",
+      "For months they waited. They played football on the ice, and trained the sled dogs.",
+      "Then the ice squeezed, and crushed the ship. It sank!",
+      "The men camped on the floating ice for five months.",
+      "When the ice broke up, they rowed little boats to a rocky island.",
+      "Nobody would look for them there. So six men sailed a tiny boat for help.",
+      "Huge waves soaked them for sixteen days. But they reached land!",
+      "Then they hiked over icy mountains for 36 hours, with screws in their boots!",
+      "It took four tries to reach their friends. “Are you all well?” “All safe, all well!”",
+      "In 2022, explorers found the Endurance, deep under the sea, with its name still on it!"
     ],
     "story": [
       "In August 1914, the explorer Ernest Shackleton sailed for Antarctica on a strong wooden ship called Endurance, with a crew of twenty-seven men. His plan was to be the first to cross the whole frozen continent on foot. In Buenos Aires, a young stowaway, Perce Blackborow, hid on board; when he was discovered, Shackleton told him that if anyone had to be eaten, he would be first, then made him a steward.",
@@ -6981,16 +7092,31 @@ window.STORIES = [
         "File:Endurance trapped in pack ice.jpg"
       ],
       [
+        "File:Dog teams scouting a way to the land, 1915 - photographed by Frank Hurley (3534651563).jpg"
+      ],
+      [
+        "File:Endurance sink.jpg"
+      ],
+      [
         "File:South - the story of Shackleton's last expedition, 1914-1917 - Ocean Camp.jpg"
       ],
       [
         "File:Elephant Island with Iceberg.jpg"
       ],
       [
+        "File:LaunchingTheJamesCaird2.jpg"
+      ],
+      [
         "File:InSightOfOurGoal-NearingSouthGeorgia.jpg"
       ],
       [
+        "File:Glacier at south georgia.jpg"
+      ],
+      [
         "File:Yelcho-1906.png"
+      ],
+      [
+        "File:END 22 EPK WRECK STILL IMAGES-4-Credit Falklands Maritime Heritage Trust and National Geographic Caption - The stern of the Endurance with the name and emblematic polestar.jpg"
       ]
     ]
   },
@@ -8980,12 +9106,18 @@ window.STORIES = [
     "year": -218,
     "when": "218 BC",
     "kids": [
-      "Long ago, Carthage and Rome were enemies.",
-      "A general named Hannibal had a surprising plan.",
-      "He led an army, with elephants, toward Italy.",
-      "They crossed the snowy Alps mountains!",
-      "It was very hard, and many animals didn’t make it.",
-      "People still talk about Hannibal’s march over the Alps."
+      "Long ago, Rome and Carthage were enemies, fighting to rule the sea.",
+      "Carthage had a bold general named Hannibal.",
+      "Rome expected him to attack by sea. Instead, he marched from Spain, the long way!",
+      "He brought an army, horses, and thirty-seven war elephants!",
+      "But the elephants were scared to cross a wide river.",
+      "So soldiers built rafts covered with dirt, so they looked like solid ground!",
+      "Then came the Alps: snowy mountains, icy paths, and steep cliffs.",
+      "The story goes that a giant rock blocked the way, so they cracked it with fire!",
+      "It was very hard. Many soldiers and animals didn’t make it.",
+      "After fifteen days, they came down into Italy. Rome was shocked!",
+      "Hannibal won battles for years. But Rome never gave up, and won in the end.",
+      "People still talk about Hannibal’s march over the Alps with elephants!"
     ],
     "story": [
       "More than two thousand years ago, two powers fought to control the Mediterranean Sea: Rome, in Italy, and Carthage, a rich trading city in North Africa, in what is now Tunisia. They fought three long wars. Hannibal was a general of Carthage. The Roman historian Livy wrote that when Hannibal was nine years old, his father made him swear never to be a friend of Rome.",
@@ -9013,13 +9145,31 @@ window.STORIES = [
         "File:Hannibal Barca bust from Capua photo.jpg"
       ],
       [
+        "File:Map of Rome and Carthage at the start of the Second Punic War-nl.png"
+      ],
+      [
         "File:Hannibal traversant les Alpes à dos d'éléphant - Nicolas Poussin.jpg"
+      ],
+      [
+        "File:Saint-benezet in southeastern France.jpg"
+      ],
+      [
+        "File:Hannibal's army crossing the Rhone.jpg"
       ],
       [
         "File:Julian Alps from Vrsic Pass (3).jpg"
       ],
       [
+        "File:Cairn and perched boulder beside mountain path - geograph.org.uk - 2956949.jpg"
+      ],
+      [
         "File:Col de la Traversette @ Lancebranlette 01.jpg"
+      ],
+      [
+        "File:Susa valley from Sacra di San Michele.jpg"
+      ],
+      [
+        "File:La Bataille de Zama Jules Romain 1688 1690.jpg"
       ],
       [
         "File:African bush elephants (Loxodonta africana) female with six-week-old baby.jpg"
@@ -10250,11 +10400,17 @@ window.STORIES = [
     "when": "1812",
     "kids": [
       "Long ago, an emperor of France named Napoleon ruled much of Europe.",
-      "He marched a huge army into Russia.",
-      "The Russians kept moving back, deeper into their big country.",
-      "Napoleon reached Moscow, but it was empty, and much of it burned.",
-      "Then winter came. It was freezing cold, and they had no food.",
-      "Only a few of his soldiers made it home."
+      "Russia’s emperor wouldn’t do what Napoleon wanted. So Napoleon decided to invade.",
+      "He marched in with the biggest army Europe had ever seen, and expected to win fast.",
+      "But the Russians kept moving back, deeper into their huge country.",
+      "As they went, they burned the crops, so the French army couldn’t find food.",
+      "Near Moscow, the armies fought a huge battle. Nobody really won.",
+      "Napoleon marched into Moscow. But it was empty, and fires burned much of it.",
+      "He waited for Russia’s emperor to give up. He never did.",
+      "Then winter came early. The army marched home through the snow, with no food.",
+      "At an icy river, brave engineers stood in freezing water to build bridges.",
+      "Only a few of his soldiers made it home. Napoleon’s power began to crumble.",
+      "Today, orchestras play the 1812 Overture, with real cannons going BOOM!"
     ],
     "story": [
       "By 1812, Napoleon Bonaparte, the Emperor of France, controlled most of Europe. He had won so many battles that people thought he couldn’t be beaten. But the Russian emperor, Tsar Alexander I, refused to stop trading with Britain, Napoleon’s great enemy. So Napoleon decided to invade Russia.",
@@ -10282,19 +10438,37 @@ window.STORIES = [
         "File:David - Napoleon crossing the Alps - Malmaison1.jpg"
       ],
       [
+        "File:Aleksander Ludwik Molinari - Portrait of Tsar Alexander I - MP 2358 MNW - National Museum in Warsaw.jpg"
+      ],
+      [
         "File:Crossing the Neman in Russia 1812 by Clark.jpg"
       ],
       [
         "File:Forest road Slavne 2017 BW G9.jpg"
       ],
       [
+        "File:Louis Émile Benassit--Burning Village--Franco-Prussian War.webp"
+      ],
+      [
+        "File:Battle of Borodino 1812.png"
+      ],
+      [
         "File:Napoleon in burning Moscow - Adam Albrecht (1841) 2.jpg"
+      ],
+      [
+        "File:Alekseev Kremlin palace-1800.jpg"
       ],
       [
         "File:Alfred Wierusz-Kowalski 1849-1916 Zima – Odwrót Napoleona spod Moskwy.jpg"
       ],
       [
+        "File:Crossing the Berezina River on 17 (29) November 1812, (by Peter von Hess).jpg"
+      ],
+      [
         "File:Russia. Moscow Region. Winter pine wood, lake Kratovskoe area.JPG"
+      ],
+      [
+        "File:2007-1812-Overture-181 (2266929331).jpg"
       ]
     ]
   },
