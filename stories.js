@@ -9761,15 +9761,9 @@ window.STORIES = [
       "Workers lived in a town nearby, and ate bread and drank beer.",
       "A man named Merer wrote a diary on papyrus, about bringing stones on boats.",
       "They floated the stones down the river Nile.",
+      "They dragged blocks on wooden sledges, pouring water on the sand to make it slide!",
+      "Once, the pyramid was covered in smooth white stone that gleamed in the sun!",
       "The Great Pyramid still stands today, after 4,500 years!"
-    ],
-    "story": [
-      "The Great Pyramid at Giza, in Egypt, was built about 4,500 years ago as a tomb for a king, or pharaoh, named Khufu. It was 146 meters tall, and for nearly four thousand years it was the tallest building in the world. It is made of more than two million blocks of stone, many of them weighing as much as a car, and it was built without iron tools, wheels for heavy loads, or cranes.",
-      "For a long time, people imagined it was built by armies of slaves. But archaeologists digging near the pyramids found a whole town where the workers lived, with bakeries, breweries and fish stores. The workers were mostly paid laborers, working in teams with names like \"Friends of Khufu\", and they were fed bread, beer and meat. Some were buried in tombs near the pyramid, an honor for those who had built it.",
-      "In 2013, archaeologists digging at an ancient harbor on the Red Sea, at a place called Wadi al-Jarf, found something amazing: papyrus scrolls, the oldest ever found with writing on them. They turned out to be the diary of a man named Merer, an inspector in charge of a team of about forty men, written during the building of the Great Pyramid.",
-      "Merer’s diary tells us exactly what his team did. They collected blocks of fine white limestone from quarries at Tura, across the Nile River, loaded them on boats, and sailed them down the river and along canals to Giza, where the pyramid was being built. Each round trip took a few days. The diary also mentions that the work was overseen by Ankhhaf, the king’s half-brother. It is like finding a page from a builder’s logbook from 4,500 years ago.",
-      "Those white limestone blocks were used for the outside of the pyramid, polished smooth so it gleamed in the sunshine. Much later, most of that casing was taken away to build other buildings, which is why the pyramid looks stepped and rough today.",
-      "Exactly how the blocks were raised so high is still debated; most experts think the workers dragged them up long ramps on wooden sledges, pouring water on the sand in front to make it slide more easily. The Great Pyramid is the only one of the Seven Wonders of the Ancient World that still stands today."
     ],
     "connectsTo": [
       "deir-el-medina-workers-strike"
@@ -9804,8 +9798,24 @@ window.STORIES = [
         "File:Nile River, Felucca boats, Aswan, Egypt.jpg"
       ],
       [
+        "File:C+B-Egypt-Fig8-DraggingDhnthotepStatue.PNG"
+      ],
+      [
+        "File:Top of the Khafre's Pyramid - panoramio.jpg"
+      ],
+      [
         "File:All Gizah Pyramids.jpg"
       ]
+    ],
+    "grown": [
+      "The Great Pyramid at Giza, in Egypt, was built about 4,500 years ago as a tomb for a king, or pharaoh, named Khufu. It was 146 meters tall, and for nearly four thousand years it was the tallest building in the world.",
+      "It is made of more than two million blocks of stone, many weighing as much as a car, and it was built without iron tools, wheels for heavy loads, or cranes.",
+      "For a long time, people imagined it was built by armies of slaves. But archaeologists found a whole town nearby where the workers lived, with bakeries, breweries and fish stores. The workers were mostly paid laborers, in teams with names like \"Friends of Khufu\", fed with bread, beer and meat. Some were buried in tombs near the pyramid, an honor for those who built it.",
+      "In 2013, archaeologists digging at an ancient harbor on the Red Sea found papyrus scrolls, the oldest ever found with writing on them. They were the diary of a man named Merer, an inspector in charge of a team of about forty men, written while the Great Pyramid was being built.",
+      "Merer’s diary tells exactly what his team did. They collected blocks of fine white limestone from quarries across the Nile, loaded them on boats, and sailed them down the river and along canals to Giza. Each round trip took a few days. It is like finding a page from a builder’s logbook from 4,500 years ago.",
+      "Exactly how the blocks were raised so high is still debated. Most experts think workers dragged them up long ramps on wooden sledges. An ancient Egyptian painting shows a giant statue on a sledge, with a man pouring water on the sand in front of it; experiments show that wet sand makes dragging much easier.",
+      "Merer’s white limestone blocks were used for the outside of the pyramid, polished smooth so it gleamed in the sunshine. Much later, most of that casing was taken away to build other buildings, which is why the pyramid looks stepped and rough today. A little of the casing is still on top of the pyramid next door.",
+      "The Great Pyramid is the only one of the Seven Wonders of the Ancient World that still stands today."
     ]
   },
   {
@@ -9818,17 +9828,10 @@ window.STORIES = [
       "Kings of Egypt were buried in tombs in a desert valley.",
       "The workers who painted the tombs lived in a little village.",
       "They wrote notes on pieces of broken pottery and stone.",
-      "One man missed work because he was \"brewing beer\"!",
+      "One man missed work because he was “brewing beer”!",
+      "Another missed work because a scorpion stung him!",
       "They were paid with bread and food. One year, the food didn’t come.",
       "So they stopped work, until they got their food!"
-    ],
-    "story": [
-      "The pharaohs of ancient Egypt were buried in secret tombs dug deep into the rock of a desert valley, the Valley of the Kings. The craftsmen who dug, carved and painted those tombs lived nearby, in a little walled village now called Deir el-Medina. About seventy families lived there for hundreds of years, from about 1500 to 1100 BC.",
-      "Unusually for that time, many of the villagers could read and write. Paper made from papyrus was expensive, so they scribbled notes on pieces of broken pottery and flat chips of limestone, called ostraca. Archaeologists have found thousands of them. They are like a village’s old shopping lists, letters, homework and diaries.",
-      "They tell us about ordinary life. There are laundry lists, receipts for buying a donkey, love poems, prayers, and children’s writing practice. There is a register of workers who missed work, with reasons: one man was \"brewing beer,\" another was stung by a scorpion, another had eye trouble, another was busy embalming his brother.",
-      "The workers were paid not in money but in food: wheat for bread, barley for beer, fish, vegetables and oil, delivered every month by the government. Around 1157 BC, during the reign of the pharaoh Ramesses III, the deliveries came late, again and again. The workers were hungry.",
-      "So they did something remarkable: they stopped working and marched out of their village. They sat down behind a temple and refused to go back to work. \"We are hungry,\" they said, according to the records, and they had no clothes, no oil, no fish and no vegetables. \"Send to the pharaoh, our good lord, about it.\" A scribe named Amennakht wrote it all down. It is one of the earliest strikes in history that we know about.",
-      "The officials listened, and the workers were given their rations. When there were more delays, they went on strike again. Thanks to the notes those craftsmen left behind, we know more about the daily lives of these ordinary people than about almost anyone else in the ancient world."
     ],
     "connectsTo": [
       "building-great-pyramid-merer-logbook",
@@ -9857,11 +9860,23 @@ window.STORIES = [
         "File:Beer jar, baked clay - Museo Egizio, Turin S 14967 p01.jpg"
       ],
       [
+        "File:Leiurus quinquestriatus Giftstachel.jpg"
+      ],
+      [
         "File:Egyptian harvest.jpg"
       ],
       [
         "File:Arbre sennedjem tombe.jpg"
       ]
+    ],
+    "grown": [
+      "The pharaohs of ancient Egypt were buried in secret tombs dug deep into the rock of a desert valley, the Valley of the Kings.",
+      "The craftsmen who dug, carved and painted those tombs lived nearby, in a little walled village now called Deir el-Medina. About seventy families lived there for hundreds of years, from about 1500 to 1100 BC.",
+      "Unusually for that time, many of the villagers could read and write. Paper made from papyrus was expensive, so they scribbled notes on pieces of broken pottery and flat chips of limestone, called ostraca. Archaeologists have found thousands of them: shopping lists, letters, homework and diaries.",
+      "They tell us about ordinary life: laundry lists, receipts for buying a donkey, love poems, prayers and children’s writing practice. There is even a register of workers who missed work, with reasons. One man was \"brewing beer\".",
+      "Another was stung by a scorpion, another had eye trouble, and another was busy preparing his brother’s body for burial. Just like today, people had all sorts of reasons for a day off.",
+      "The workers were paid not in money but in food: wheat for bread, barley for beer, fish, vegetables and oil, delivered every month by the government. Around 1157 BC, during the reign of the pharaoh Ramesses III, the deliveries came late, again and again. The workers were hungry.",
+      "So they did something remarkable: they stopped working and marched out of their village, and sat down behind a temple. \"We are hungry,\" they said, according to the records. \"Send to the pharaoh, our good lord, about it.\" It is one of the earliest strikes in history that we know about. The officials listened, and the workers were given their food."
     ]
   },
   {
@@ -9873,18 +9888,12 @@ window.STORIES = [
     "kids": [
       "Long ago in Greece, people held races at a place called Olympia.",
       "Athletes ran, wrestled, and threw the discus.",
+      "During the Games, wars stopped, so people could travel safely to watch.",
       "Winners got a crown made of olive leaves.",
+      "After a thousand years, the Games stopped. Floods buried Olympia for centuries.",
       "Much later, the Olympic Games started again, in 1896.",
       "Now athletes come from all over the world.",
       "The Olympic flame is still lit in Olympia, by the Sun!"
-    ],
-    "story": [
-      "According to ancient Greek tradition, the first Olympic Games were held in 776 BC at Olympia, a holy place in southern Greece dedicated to Zeus, the king of the gods. At first, there was just one event: a sprint of about 190 meters, the length of the stadium. The first champion we know of was a cook named Koroibos.",
-      "The Games were held every four years, in summer, and Greek cities sent their best athletes. During the Games, there was a sacred truce, so athletes and fans could travel safely even if their cities were at war. Over time, more events were added: longer races, wrestling, boxing, the pentathlon with discus and javelin, a race in armor, and chariot races. Athletes competed naked, and only men could take part; married women weren’t even allowed to watch.",
-      "Winners didn’t get gold medals. They received a crown of olive leaves, cut from a sacred tree at Olympia. But back home, they were treated as heroes, with statues, poems, and sometimes free meals for life.",
-      "The ancient Games went on for more than a thousand years. They ended around AD 393, after the Roman emperor, a Christian, banned old religious festivals. Over the centuries, Olympia was buried by floods and earthquakes, and forgotten. In the 1870s, German archaeologists dug it out, uncovering the stadium and temples.",
-      "A French educator, Pierre de Coubertin, believed sport could build character and bring nations together in peace. He worked to bring back the Olympic Games for the whole world. The first modern Olympics were held in Athens in 1896, in a rebuilt ancient marble stadium. About 240 athletes from fourteen countries took part. The first modern Olympic champion was an American, James Connolly, in the triple jump. The marathon, a new race inspired by the old legend, was won by a Greek water carrier, Spyridon Louis, to the joy of the crowd.",
-      "Today, the Summer and Winter Olympics bring together thousands of athletes from more than two hundred countries. The five Olympic rings, designed by Coubertin, stand for the five inhabited continents joined together. And before every Games, the Olympic flame is still lit by the rays of the Sun at Olympia, then carried by relay to the host city."
     ],
     "connectsTo": [
       "battle-of-marathon-490-bc"
@@ -9910,7 +9919,13 @@ window.STORIES = [
         "File:Greek vase with runners at the panathenaic games 530 bC.jpg"
       ],
       [
+        "File:Temple of Zeus in Olympia - 2.jpg"
+      ],
+      [
         "File:Kotinos light background.jpg"
+      ],
+      [
+        "File:Krypte monumental entrance at the Stadium in Olympia, Greece (51222344712).jpg"
       ],
       [
         "File:Athens 1896-The Pan-Athenian stadium from the top of the tiers.jpg"
@@ -9921,6 +9936,16 @@ window.STORIES = [
       [
         "File:The Olympic Flame lighting ceremony will take place at Ancient Olympia (51224127695).jpg"
       ]
+    ],
+    "grown": [
+      "According to ancient Greek tradition, the first Olympic Games were held in 776 BC at Olympia, a holy place in southern Greece dedicated to Zeus, the king of the gods. At first, there was just one event: a sprint of about 190 meters, the length of the stadium.",
+      "The Games were held every four years, in summer. Over time, more events were added: longer races, wrestling, boxing, the pentathlon with discus and javelin, a race in armor, and chariot races.",
+      "Greek cities often fought each other, but during the Games there was a sacred truce, so athletes and fans could travel safely to Olympia, even if their cities were at war. Only men could compete.",
+      "Winners didn’t get gold medals. They received a crown of olive leaves, cut from a sacred tree at Olympia. But back home they were treated as heroes, with statues, poems, and sometimes free meals for life.",
+      "The ancient Games went on for more than a thousand years. They ended around AD 393, when a Christian Roman emperor banned the old religious festivals. Over the centuries, Olympia was buried by floods and earthquakes, and forgotten. In the 1870s, archaeologists dug it out, uncovering the stadium and temples. You can still walk through the old stone tunnel the athletes used.",
+      "A French educator, Pierre de Coubertin, believed sport could bring nations together in peace. The first modern Olympics were held in Athens in 1896, in a rebuilt ancient marble stadium, with about 240 athletes from fourteen countries. The marathon, a new race, was won by a Greek water carrier, Spyridon Louis, to the joy of the crowd.",
+      "Today, the Summer and Winter Olympics bring together thousands of athletes from more than two hundred countries. The five Olympic rings stand for the inhabited continents of the world, joined together.",
+      "Before every Games, the Olympic flame is still lit at Olympia, by focusing the rays of the Sun with a curved mirror. Then it is carried by a relay of runners, sometimes for months, to the host city."
     ]
   },
   {
@@ -9933,17 +9958,10 @@ window.STORIES = [
       "Long ago, a prince named Siddhartha lived in a beautiful palace.",
       "One day, he went outside and saw that people grow old and sick.",
       "He left the palace to find out why people are sad, and how to help.",
+      "He tried eating almost nothing. It didn’t help. So he chose a middle way.",
       "He sat under a tree and thought for a long, long time.",
-      "He became known as the Buddha, \"the one who woke up.\"",
+      "He became known as the Buddha, “the one who woke up.”",
       "He taught people to be kind and calm."
-    ],
-    "story": [
-      "About 2,500 years ago, in the foothills of the Himalayas, in what is now Nepal and northern India, a boy named Siddhartha Gautama was born into a royal family. According to Buddhist tradition, a wise man predicted he would become either a great king or a great spiritual teacher. His father wanted him to be king, so he kept Siddhartha inside the palace, surrounded by beautiful gardens and every comfort, and made sure he never saw anything sad or ugly.",
-      "Siddhartha grew up, married, and had a son. But the story says that one day, when he was about twenty-nine, he went out of the palace and saw four things he had never seen before: a very old man, a sick man, a dead man being carried to be cremated, and a calm, wandering holy man who owned nothing.",
-      "Siddhartha was deeply troubled. Everyone, even a prince, would grow old, get sick and die. He wanted to understand why people suffer, and whether there was a way to be free of it. So one night he left the palace, gave away his fine clothes, cut off his long hair, and became a wandering seeker.",
-      "For years he studied with teachers and tried living with almost nothing, eating so little that he became as thin as a skeleton. But that didn’t bring him the answer either. A young woman named Sujata offered him a bowl of rice cooked in milk, and he ate it. He decided that the right path was a \"Middle Way\", neither too much comfort nor too much hardship.",
-      "He sat down under a fig tree in a place now called Bodh Gaya, and he promised not to get up until he understood. After a long night of meditation, Buddhists believe, he reached enlightenment, a deep understanding of life and suffering. From then on he was called the Buddha, which means \"the awakened one.\"",
-      "He spent the next forty-five years walking across northern India, teaching anyone who would listen, rich or poor: to be kind, to not harm living things, to be honest, and to calm and understand their own minds. Today, hundreds of millions of people around the world follow his teachings. A descendant of the tree he sat under still grows at Bodh Gaya."
     ],
     "connectsTo": [
       "ashoka-kalinga-and-rock-edicts"
@@ -9968,6 +9986,9 @@ window.STORIES = [
         "File:The Great Departure of the Buddha, Gandhara School of Art, circa 100-200 CE, Schist, housed in the V&A Museum , London.jpg"
       ],
       [
+        "File:Sujata offering Madhupayas rice to the Gautama Buddha (Borobudur) - Bangkok National Museum 02.jpg"
+      ],
+      [
         "File:Bodhi Tree Maha Bodhi Temple Bodh Gaya India - panoramio.jpg"
       ],
       [
@@ -9976,6 +9997,15 @@ window.STORIES = [
       [
         "File:Buddhist monks walking in front of the temple Haw Pha Bang in Luang Prabang.jpg"
       ]
+    ],
+    "grown": [
+      "About 2,500 years ago, in the foothills of the Himalayas, in what is now Nepal and northern India, a boy named Siddhartha Gautama was born into a royal family. According to Buddhist tradition, a wise man predicted he would become either a great king or a great spiritual teacher. His father wanted him to be king, so he kept him inside the palace, surrounded by every comfort, and made sure he never saw anything sad.",
+      "Siddhartha grew up, married, and had a son. But the story says that one day, when he was about twenty-nine, he went out of the palace and saw four things he had never seen before: a very old man, a sick man, a dead man being carried away, and a calm, wandering holy man who owned nothing.",
+      "Siddhartha was deeply troubled. Everyone, even a prince, would grow old, get sick and die. He wanted to understand why people suffer, and whether there was a way to be free of it. So one night he left the palace, gave away his fine clothes, cut off his long hair, and became a wandering seeker.",
+      "For years he studied with teachers, and tried living with almost nothing, eating so little that he became as thin as a skeleton. But that didn’t bring the answer either. A young woman named Sujata offered him a bowl of rice cooked in milk, and he ate it. He decided the right path was a \"Middle Way\": neither too much comfort, nor too much hardship.",
+      "He sat down under a fig tree, in a place now called Bodh Gaya, and promised not to get up until he understood.",
+      "After a long night of meditation, Buddhists believe, he reached enlightenment, a deep understanding of life and suffering. From then on he was called the Buddha, which means \"the awakened one\".",
+      "He spent the next forty-five years walking across northern India, teaching anyone who would listen, rich or poor: to be kind, not to harm living things, to be honest, and to calm and understand their own minds. Today, hundreds of millions of people follow his teachings, and a descendant of the tree he sat under still grows at Bodh Gaya."
     ]
   },
   {
@@ -9987,18 +10017,12 @@ window.STORIES = [
     "kids": [
       "Long ago, a huge army sailed across the sea to attack the Greek city of Athens.",
       "They landed at a beach called Marathon.",
+      "A runner went to Sparta for help. He ran 240 kilometers in two days!",
       "The Athenians were outnumbered, but they were brave and clever.",
-      "They won, and saved their city!",
+      "They won!",
+      "Then they marched straight home, in time to stop the enemy ships from attacking Athens!",
       "A story says a runner raced all the way to Athens to tell the news.",
       "That’s why a long race today is called a marathon!"
-    ],
-    "story": [
-      "In 490 BC, the Persian Empire was the largest empire the world had ever seen, stretching from Egypt to India. Its king, Darius, was angry with Athens, a small Greek city that had helped a rebellion against him. He sent a great fleet across the Aegean Sea. It landed on a beach at Marathon, about forty kilometers from Athens.",
-      "Athens was in danger. Its army hurried to Marathon and camped in the hills above the beach. They also sent a runner, a messenger named Pheidippides, to the city of Sparta to ask for help. According to the historian Herodotus, he ran about 240 kilometers in two days. But the Spartans said they were in the middle of a religious festival and couldn’t march until the full moon.",
-      "The Athenians, with a small group from the town of Plataea, were outnumbered. For several days the two armies watched each other. Then the Athenian generals, led by Miltiades, decided to attack. They made the middle of their line thin and the two ends strong. Wearing heavy bronze armor and carrying big round shields, they ran across the plain toward the Persians.",
-      "The Persians pushed back the thin center, but the strong Greek wings beat the Persians on either side, then turned inward. The Persians ran back to their ships and sailed away. The Athenians had won.",
-      "But the Persian fleet was sailing around the coast toward Athens itself, which was now unguarded. So the tired Athenian army marched straight back home, about forty kilometers, and arrived in time. When the Persians saw them waiting, they gave up and sailed home.",
-      "A famous story, written down hundreds of years later, says a messenger ran all the way from Marathon to Athens to announce the victory, shouted \"We have won!\", and then collapsed. Historians aren’t sure it really happened. But when the modern Olympic Games began in Athens in 1896, organizers created a long-distance race from Marathon to Athens to remember the story. A Greek water carrier, Spyridon Louis, won it. Ever since, a long running race has been called a marathon."
     ],
     "connectsTo": [
       "thermopylae-and-salamis-480-bc",
@@ -10022,10 +10046,16 @@ window.STORIES = [
         "File:Marathon, Greece (1).jpg"
       ],
       [
+        "File:Grèce. Vue de Sparte Avec le Taygete LCCN2017658135.jpg"
+      ],
+      [
         "File:Corinthian helmet 15153 NAMAthens.jpg"
       ],
       [
         "File:Tumulus (tomb) in Marathon.jpg"
+      ],
+      [
+        "File:1029 Acropolis of Athens in Greece at night Photo by Giles Laurent.jpg"
       ],
       [
         "File:Statue of Pheidippides along the Marathon Road.jpg"
@@ -10033,6 +10063,16 @@ window.STORIES = [
       [
         "File:Athens Marathon 1980-01.jpg"
       ]
+    ],
+    "grown": [
+      "In 490 BC, the Persian Empire was the largest empire the world had ever seen, stretching from Egypt to India. Its king, Darius, was angry with Athens, a small Greek city that had helped a rebellion against him. He sent a great fleet across the Aegean Sea.",
+      "It landed on a beach at Marathon, about forty kilometers from Athens. The Athenian army hurried to Marathon and camped in the hills above the beach.",
+      "They also sent a runner, a messenger named Pheidippides, to the city of Sparta to ask for help. According to the historian Herodotus, he ran about 240 kilometers in two days. But the Spartans said they were in the middle of a religious festival and couldn’t march until the full moon.",
+      "The Athenians, with a small group from the town of Plataea, were outnumbered. For several days the armies watched each other. Then the Athenian generals decided to attack. They made the middle of their line thin and the two ends strong. Wearing heavy bronze armor and carrying big round shields, they ran across the plain toward the Persians.",
+      "The Persians pushed back the thin center, but the strong Greek wings beat the Persians on either side, then turned inward. The Persians ran back to their ships and sailed away.",
+      "But the Persian fleet was sailing around the coast toward Athens itself, which was now unguarded. So the tired Athenian army marched straight back home, about forty kilometers, and arrived in time. When the Persians saw them waiting, they gave up and sailed home.",
+      "A famous story, written down hundreds of years later, says a messenger ran all the way from Marathon to Athens to announce the victory, shouted \"We have won!\", and then collapsed. Historians aren’t sure it really happened.",
+      "When the modern Olympic Games began in Athens in 1896, organizers created a long race from Marathon to Athens to remember the story. A Greek water carrier, Spyridon Louis, won it. Ever since, a long running race, today 42 kilometers, has been called a marathon."
     ]
   },
   {
@@ -10045,17 +10085,11 @@ window.STORIES = [
       "Ten years later, an even bigger army came to conquer Greece.",
       "A few Greeks blocked a narrow pass between the mountains and the sea.",
       "A king named Leonidas and 300 Spartans fought bravely.",
+      "“Their arrows will block out the Sun!” “Good,” said a Spartan. “Then we’ll fight in the shade.”",
       "Then the Greeks fought at sea, in a narrow strait.",
-      "Their fast ships, called triremes, won the battle!",
+      "The Persian king sat on a golden throne to watch. He saw his ships lose!",
+      "The fast Greek ships, called triremes, won the battle!",
       "Greece was saved, and Athens built the Parthenon."
-    ],
-    "story": [
-      "Ten years after Marathon, the Persians came back, with a much bigger army and fleet. Their new king, Xerxes, was Darius’s son. His engineers built a bridge of boats across the sea between Asia and Europe and dug a canal across a peninsula so his ships could avoid a dangerous cape. The Greek cities, which often quarreled with each other, had to decide whether to fight together.",
-      "Some of them did. They decided to block the Persian army at Thermopylae, a narrow pass between steep mountains and the sea, where a huge army couldn’t spread out. A few thousand Greeks were sent there, led by Leonidas, one of the two kings of Sparta, with his bodyguard of 300 Spartans.",
-      "For two days, the Greeks held the pass against wave after wave of Persian soldiers. Herodotus tells that a Greek was warned that the Persian arrows would be so many they would block out the Sun. \"Good,\" said a Spartan named Dienekes, \"then we shall fight in the shade.\"",
-      "But a local man showed the Persians a secret path over the mountains, so they could come up behind the Greeks. When Leonidas learned of it, he sent most of the Greeks away to fight another day, and stayed behind with his Spartans and some other soldiers to hold the pass as long as they could. They were all killed, but their stand became one of the most famous in history.",
-      "The Persian army marched on and burned Athens. But the Athenians had left their city and taken their families to safety on the island of Salamis. Their leader, Themistocles, had convinced them that their best defense was their fleet of fast warships, called triremes, each rowed by 170 oarsmen. He even sent a secret message to Xerxes, pretending to be on his side, to tempt the Persian fleet into the narrow strait next to Salamis.",
-      "Xerxes set up a golden throne on a hillside to watch his fleet win. Instead, in the cramped strait, the big Persian fleet couldn’t move freely, and the Greek ships rammed and broke them. The Persians lost, and Xerxes went home. A year later the Greeks won again on land. Free from the Persian threat, Athens went on to a golden age, building the Parthenon and producing great plays, philosophy and science."
     ],
     "connectsTo": [
       "battle-of-marathon-490-bc",
@@ -10085,7 +10119,13 @@ window.STORIES = [
         "File:Leonidas Statue 01.jpg"
       ],
       [
+        "File:Corinthian helmet 15153 NAMAthens.jpg"
+      ],
+      [
         "File:Strait of Salamis.jpg"
+      ],
+      [
+        "File:ISS075-E-73930 - View of Greece - Skaramangas Hellenic Shipyards - Limne Koumoundourou - Aigaleo Oros Koukos - Chaidari - Egaleo - Acropolis of Athens (cropped).jpg"
       ],
       [
         "File:Olympias.1.JPG"
@@ -10093,6 +10133,16 @@ window.STORIES = [
       [
         "File:Parthenon from west.jpg"
       ]
+    ],
+    "grown": [
+      "Ten years after Marathon, the Persians came back, with a much bigger army and fleet. Their new king, Xerxes, was Darius’s son. His engineers built a bridge of boats across the sea between Asia and Europe. The Greek cities, which often quarreled, had to decide whether to fight together.",
+      "Some of them did. They decided to block the Persian army at Thermopylae, a narrow pass between steep mountains and the sea, where a huge army couldn’t spread out.",
+      "A few thousand Greeks were sent there, led by Leonidas, one of the two kings of Sparta, with his bodyguard of 300 Spartans. For two days, the Greeks held the pass against wave after wave of Persian soldiers.",
+      "The historian Herodotus tells that a Greek was warned that the Persian arrows would be so many they would block out the Sun. \"Good,\" said a Spartan named Dienekes, \"then we shall fight in the shade.\" But a local man showed the Persians a secret path over the mountains. Leonidas sent most of the Greeks away, and stayed behind with his Spartans to hold the pass. They were all killed, but their stand became one of the most famous in history.",
+      "The Persian army marched on and burned Athens. But the Athenians had left their city and taken their families to safety. Their leader, Themistocles, believed their best defense was their fleet. He even sent a secret message to Xerxes, pretending to be on his side, to tempt the Persian fleet into the narrow strait next to the island of Salamis.",
+      "Xerxes set up a golden throne on a hillside above the strait to watch his fleet win. Instead, in the cramped strait, his big fleet couldn’t move freely.",
+      "The Greek ships were triremes, fast warships each rowed by 170 oarsmen in three rows, with a bronze ram on the front. They rammed and broke the Persian ships. The Persians lost, and Xerxes went home.",
+      "A year later the Greeks won again on land. Free from the Persian threat, Athens went on to a golden age, building the Parthenon temple on its hill, the Acropolis, and producing great plays, philosophy and science."
     ]
   },
   {
@@ -10105,17 +10155,11 @@ window.STORIES = [
       "Long ago in Athens, the people decided things together.",
       "They met on a hill to talk and vote.",
       "Anyone could stand up and say what he thought.",
+      "Some jobs were picked by lottery, with a stone machine, so everyone took turns!",
       "To stop anyone from becoming too powerful, they voted with bits of broken pottery!",
       "Whoever got the most votes had to leave the city for ten years.",
+      "A man asked Aristides to write a name for him: “Aristides!” And he did!",
       "We call it democracy: power of the people."
-    ],
-    "story": [
-      "About 2,500 years ago, the Greek city of Athens tried something new. Instead of being ruled by a king or a few rich families, the citizens would make the decisions themselves. They called it \"demokratia,\" from \"demos,\" the people, and \"kratos,\" power: power of the people. That’s where our word democracy comes from.",
-      "Around forty times a year, the citizens met in the open air on a hill called the Pnyx, sitting on the rocky slope. Thousands came. Anyone could stand on the speaker’s platform and give his opinion, and then they voted, usually by raising their hands, on laws, taxes, and whether to go to war. Many public jobs were filled not by election but by lottery, using a clever stone machine called a kleroterion, so that ordinary citizens took turns running the city.",
-      "Juries in Athens were huge, often 500 citizens or more, so that no one could bribe them all. They voted using small bronze discs, and a water clock timed the speeches, so everyone got a fair turn.",
-      "The Athenians were afraid that one powerful man might take over and become a tyrant. So they had an unusual custom called ostracism. Once a year, they could vote on whether to hold one. If they did, each citizen scratched the name of a man he thought was becoming too powerful onto a broken piece of pottery, called an ostrakon. If enough votes were cast, the man with the most had to leave Athens for ten years. He wasn’t punished otherwise, and he could keep his property. Archaeologists have found thousands of these pottery pieces with names scratched on them, some written in the same handwriting, as if someone had prepared them in advance.",
-      "A story told about a politician named Aristides, nicknamed \"the Just,\" says that a citizen who couldn’t write asked him, not knowing who he was, to scratch \"Aristides\" on his ostrakon. Aristides asked why. \"I’m tired of hearing him called the Just,\" the man said. Aristides wrote his own name.",
-      "Athenian democracy had big limits. Only adult men whose parents were Athenian could vote. Women, enslaved people and foreigners living in Athens, most of the population, could not. Still, the idea that ordinary people could govern themselves has inspired people ever since."
     ],
     "connectsTo": [
       "battle-of-marathon-490-bc",
@@ -10146,14 +10190,30 @@ window.STORIES = [
         "File:Discurso funebre pericles.PNG"
       ],
       [
+        "File:Reconstructed Kleroterions in the Ure Museum.JPG"
+      ],
+      [
         "File:Ostracon of Themistocles - Museum of the Ancient Agora - Joy of Museum.jpg"
       ],
       [
         "File:Ostraka for Ostracism, 5th century BC, Museum of the Ancient Agora, Athens, Greece (13896440260).jpg"
       ],
       [
+        "File:AGMA Ostrakon Aristide.jpg"
+      ],
+      [
         "File:Wooden ballot box - Smithsonian.jpg"
       ]
+    ],
+    "grown": [
+      "About 2,500 years ago, the Greek city of Athens tried something new. Instead of being ruled by a king or a few rich families, the citizens would make the decisions themselves. They called it \"demokratia\", from \"demos\", the people, and \"kratos\", power.",
+      "Around forty times a year, the citizens met in the open air on a hill called the Pnyx, sitting on the rocky slope. Thousands came, and voted, usually by raising their hands, on laws, taxes, and whether to go to war.",
+      "Anyone could stand on the speaker’s platform and give his opinion. Juries in Athens were huge, often 500 citizens or more, so that no one could bribe them all, and a water clock timed the speeches so everyone got a fair turn.",
+      "Many public jobs were filled not by election but by lottery, using a stone machine called a kleroterion, with slots for each citizen’s name tag and a tube of black and white balls. That way, ordinary citizens took turns running the city.",
+      "The Athenians were afraid that one powerful man might take over and become a tyrant. So once a year, they could hold an \"ostracism\". Each citizen scratched the name of a man he thought was becoming too powerful onto a broken piece of pottery, called an ostrakon.",
+      "If enough votes were cast, the man with the most had to leave Athens for ten years. He wasn’t otherwise punished, and kept his property. Archaeologists have found thousands of these pottery pieces with names on them, some in the same handwriting, as if someone had prepared them in advance.",
+      "A story is told about a politician named Aristides, nicknamed \"the Just\". A citizen who couldn’t write, not knowing who he was, asked him to scratch \"Aristides\" on his pottery. Aristides asked why. \"I’m tired of hearing him called the Just,\" the man said. Aristides wrote his own name.",
+      "Athenian democracy had big limits. Only adult men whose parents were Athenian could vote. Women, enslaved people and foreigners, most of the population, could not. Still, the idea that ordinary people could govern themselves has inspired people ever since, and today we vote with paper ballots, or machines, instead of pottery."
     ]
   },
   {
@@ -10165,18 +10225,12 @@ window.STORIES = [
     "kids": [
       "A boy named Alexander tamed a wild horse no one else could ride.",
       "He grew up to be king, when he was only twenty.",
-      "He led his army across mountains and deserts, all the way to India.",
+      "People said: whoever unties this knot will rule Asia. Alexander cut it with his sword!",
       "In Egypt, he started a great city named after himself: Alexandria.",
+      "He led his army across mountains and deserts, all the way to India.",
       "His tired soldiers wanted to go home, so he turned back.",
-      "He built the biggest empire the world had ever seen."
-    ],
-    "story": [
-      "Alexander was born in 356 BC in Macedonia, a kingdom just north of Greece. A famous story says that when he was a boy, his father, King Philip, was offered a magnificent black horse named Bucephalus that no one could ride. Alexander noticed that the horse was afraid of its own shadow. He turned its head toward the Sun, so the shadow fell behind it, calmed it, and rode it. Bucephalus carried him for the rest of the horse’s life.",
-      "His teacher was the great Greek thinker Aristotle, who taught him about science, medicine, poetry and philosophy. Alexander loved Homer’s stories of heroes and is said to have slept with a copy of the Iliad under his pillow.",
-      "When Alexander was twenty, his father was killed, and he became king. Two years later, he crossed into Asia with an army to attack the Persian Empire, the old enemy of the Greeks. According to legend, in the town of Gordium there was a rope tied in a knot so complicated that no one could untie it, and it was said that whoever did would rule Asia. Alexander drew his sword and sliced it in two.",
-      "He won battle after battle against the Persian king, Darius III. In Egypt, the people welcomed him as a pharaoh, and near the mouth of the Nile he founded a new city named after himself: Alexandria. It became one of the greatest cities of the ancient world, with a famous lighthouse and library.",
-      "He kept going, east across Persia, over mountains and deserts, until he reached India, more than five thousand kilometers from home. There, after years away, his tired soldiers refused to go any farther, and Alexander had to turn back.",
-      "In 323 BC, in the city of Babylon, he fell ill and died, at just thirty-two years old. His empire, the largest in the world at that time, split apart among his generals. But the cities he founded, at least a dozen of them named Alexandria, spread the Greek language, art and ideas across a huge part of the world, from Egypt to Afghanistan."
+      "He built the biggest empire the world had ever seen.",
+      "He started many cities named Alexandria. The biggest is still a great city today!"
     ],
     "connectsTo": [
       "thermopylae-and-salamis-480-bc",
@@ -10199,17 +10253,33 @@ window.STORIES = [
         "File:Alexander the Great mosaic.jpg"
       ],
       [
-        "File:Hindu Kush mountains (30357238428).jpg"
+        "File:Jean-François Godefroy Alexandre et le noeud gordien.JPG"
       ],
       [
         "File:Lighthouse - Thiersch.png"
+      ],
+      [
+        "File:Hindu Kush mountains (30357238428).jpg"
       ],
       [
         "File:Alexander Sarcophagus, Istanbul Archaeological Museums 2020.jpg"
       ],
       [
         "File:Map-alexander-empire.png"
+      ],
+      [
+        "File:Harbor in Alexandria, Egypt.jpg"
       ]
+    ],
+    "grown": [
+      "Alexander was born in 356 BC in Macedonia, a kingdom just north of Greece. A famous story says that when he was a boy, his father was offered a magnificent black horse named Bucephalus that no one could ride. Alexander noticed that the horse was afraid of its own shadow. He turned its head toward the Sun, so the shadow fell behind it, calmed it, and rode it.",
+      "His teacher was the great Greek thinker Aristotle, who taught him about science, medicine, poetry and philosophy. When Alexander was twenty, his father was killed, and he became king. Two years later, he crossed into Asia with an army to attack the Persian Empire.",
+      "According to legend, in the town of Gordium there was a rope tied in a knot so complicated that no one could untie it, and it was said that whoever did would rule Asia. Alexander drew his sword and sliced it in two. Today, \"cutting the Gordian knot\" means solving a hard problem in a bold, simple way.",
+      "He won battle after battle against the Persian king. In Egypt, the people welcomed him as a pharaoh, and near the mouth of the Nile he founded a new city named after himself: Alexandria. It became one of the greatest cities of the ancient world, with a famous lighthouse and library.",
+      "He kept going, east across Persia, over mountains and deserts, until he reached India, more than five thousand kilometers from home.",
+      "There, after eight years away, his tired soldiers refused to go any farther, and Alexander had to turn back.",
+      "His empire, the largest in the world at that time, stretched from Greece and Egypt to India. In 323 BC, in the city of Babylon, he fell ill and died, at just thirty-two years old, and his empire split apart among his generals.",
+      "But the cities he founded, many of them named Alexandria, spread the Greek language, art and ideas across a huge part of the world. Alexandria in Egypt is still one of the biggest cities in Africa, with a new great library built near where the old one stood."
     ]
   },
   {
@@ -10224,15 +10294,9 @@ window.STORIES = [
       "He decided never to make war again, and to rule with kindness.",
       "He carved messages on rocks and pillars, telling people to be kind.",
       "He built hospitals for people and even for animals.",
+      "He sent his own children far away, to teach the Buddha’s ideas.",
+      "Later, people forgot how to read his writing. In 1837, a scholar finally figured it out!",
       "Today, his lions and wheel are on India’s flag and money."
-    ],
-    "story": [
-      "About 2,300 years ago, most of India was ruled by the Maurya Empire. Around 268 BC, a prince named Ashoka became emperor. In his early years, he was known as a fierce and ambitious ruler who wanted to make his empire even bigger.",
-      "About eight years into his reign, Ashoka invaded Kalinga, a kingdom on the east coast of India, along the Bay of Bengal. The war was terrible. Ashoka himself later wrote that about a hundred thousand people were killed, and many more were taken from their homes or died afterward.",
-      "Ashoka had won. But when he saw what the war had done, he was filled with sorrow. He wrote that he deeply regretted the suffering, and that even a tiny part of it now made him sad. He decided he would never again conquer with war. Instead, he would rule by \"dhamma\", meaning goodness and right living, and he became a follower of the Buddha’s teachings.",
-      "He wanted all his people to know what he had learned. So he had messages carved into great rocks and on tall, polished stone pillars across his empire, in the languages and scripts that local people used. They told people to be kind to their parents, to treat servants and the poor well, to tell the truth, to respect people of other religions, and not to harm animals. Ashoka wrote that he had ordered hospitals built for people and for animals, wells dug, and shade trees planted along roads for travelers.",
-      "He also sent teachers far and wide, including his own son and daughter to Sri Lanka, which helped spread Buddhism across Asia. After he died, his empire broke apart, and over centuries people forgot how to read the old writing on the pillars. In 1837, a British scholar named James Prinsep finally deciphered it, and the world rediscovered Ashoka’s words.",
-      "Today, the top of one of Ashoka’s pillars, four lions sitting back to back, is the national emblem of India. And the wheel carved below them, the Ashoka Chakra, is in the middle of India’s flag."
     ],
     "connectsTo": [
       "siddhartha-gautama-turning-point"
@@ -10267,8 +10331,24 @@ window.STORIES = [
         "File:Ashoka Rock Edict at Junagadh.jpg"
       ],
       [
+        "File:SL Anuradhapura asv2020-01 img11 Ruwanwelisaya Stupa.jpg"
+      ],
+      [
+        "File:Ashoka edict khalsi1.png"
+      ],
+      [
         "File:Lion Capital of Ashoka.jpg"
       ]
+    ],
+    "grown": [
+      "About 2,300 years ago, most of India was ruled by the Maurya Empire. Around 268 BC, a prince named Ashoka became emperor. In his early years, he was a fierce and ambitious ruler. About eight years into his reign, he invaded Kalinga, a kingdom on the east coast of India.",
+      "The war was terrible. Ashoka himself later wrote that about a hundred thousand people were killed, and many more were taken from their homes. He had won. But when he saw what the war had done, he was filled with sorrow.",
+      "He wrote that he deeply regretted the suffering. He decided he would never again conquer with war. Instead, he would rule by \"dhamma\", goodness and right living, and he became a follower of the Buddha’s teachings.",
+      "He wanted all his people to know what he had learned. So he had messages carved into great rocks and on tall, polished stone pillars across his empire, in the languages people used. They told people to be kind to their parents, to treat servants and the poor well, to tell the truth, to respect people of other religions, and not to harm animals.",
+      "Ashoka wrote that he had ordered hospitals built for people and for animals, wells dug, and shade trees planted along roads for travelers.",
+      "He sent teachers far and wide, including his own son and daughter to Sri Lanka, which helped spread Buddhism across Asia. Some of the oldest stupas in Sri Lanka date from that time.",
+      "After he died, his empire broke apart, and over the centuries people forgot how to read the old writing on the pillars. In 1837, a British scholar named James Prinsep finally deciphered it, and the world rediscovered Ashoka’s words.",
+      "Today, the top of one of Ashoka’s pillars, four lions sitting back to back, is the national emblem of India, printed on its money. And the wheel carved below them is in the middle of India’s flag."
     ]
   },
   {
@@ -10281,17 +10361,11 @@ window.STORIES = [
       "Long ago, China was split into kingdoms that fought each other.",
       "A king named Qin Shi Huang joined them all together.",
       "He made everyone use the same writing and the same coins.",
+      "Even carts had to be the same width, to fit the same tracks in the road!",
       "He built roads, and long walls to protect his land.",
       "He wanted to live forever, and searched for a magic potion.",
+      "Nobody has opened his tomb under a giant hill. Stories say it has rivers of mercury!",
       "He was buried with an army of clay soldiers!"
-    ],
-    "story": [
-      "For hundreds of years, the land of China was divided into rival kingdoms that fought constant wars. This time is called the Warring States period. Each kingdom had its own coins, its own weights for measuring grain, even its own ways of writing some words.",
-      "One kingdom, Qin, in the west, grew very strong. In 246 BC, a boy named Ying Zheng became its king at the age of thirteen. When he grew up, his armies conquered the other kingdoms one by one. In 221 BC, he defeated the last of them, and declared himself the First Emperor: Qin Shi Huang. China may even take its name from his kingdom, Qin.",
-      "He wanted to hold his huge empire together, so he made everything the same. Everyone had to write characters the same way, so people across the empire could read the same documents. There was one kind of coin, round with a square hole. He set the same weights and measures, and even the same distance between cart wheels, so carts could use the same ruts in the roads. He built thousands of kilometers of roads and canals, and joined up walls along the northern border to keep out raiders, an early part of what became the Great Wall.",
-      "He was also harsh. He forced hundreds of thousands of people to work on his projects. According to later historians, he ordered books that disagreed with his rule to be burned and punished scholars who criticized him.",
-      "The First Emperor was afraid of dying. He sent expeditions across the sea to search for a potion that would let him live forever, and he may have taken pills containing mercury, a poisonous metal, believing they would help. He died in 210 BC, while traveling across his empire.",
-      "He was buried in an enormous tomb under a man-made hill. An ancient historian wrote that it contained a model of his empire, with rivers of flowing mercury. The tomb has never been opened, and scientists have found high levels of mercury in the soil of the hill. In 1974, farmers digging a well nearby found something amazing: an army of life-sized soldiers made of clay, guarding the emperor in the afterlife."
     ],
     "connectsTo": [
       "terracotta-army-1974",
@@ -10317,14 +10391,30 @@ window.STORIES = [
         "File:Banliang Coins of Qin and Han Dynasties 03.jpg"
       ],
       [
+        "File:Qin Bronze Chariot (14370300775).jpg"
+      ],
+      [
         "File:Great Wall of China July 2006.JPG"
       ],
       [
         "File:Park at the Mausoleum of the First Qin Emperor (93324).jpg"
       ],
       [
+        "File:Pouring liquid mercury bionerd.jpg"
+      ],
+      [
         "File:51714-Terracota-Army.jpg"
       ]
+    ],
+    "grown": [
+      "For hundreds of years, the land of China was divided into rival kingdoms that fought constant wars. This time is called the Warring States period. Each kingdom had its own coins, its own weights for measuring grain, even its own ways of writing some words.",
+      "One kingdom, Qin, grew very strong. In 246 BC, a boy became its king at the age of thirteen. When he grew up, his armies conquered the other kingdoms one by one. In 221 BC he defeated the last of them, and declared himself the First Emperor: Qin Shi Huang. China may even take its name from his kingdom, Qin.",
+      "He wanted to hold his huge empire together, so he made everything the same. Everyone had to write characters the same way, so people across the empire could read the same documents. There was one kind of coin, round with a square hole, and the same weights and measures everywhere.",
+      "He even set the same distance between cart wheels, so all carts could run in the same ruts on the dirt roads. Archaeologists found two beautiful bronze model chariots near his tomb.",
+      "He built thousands of kilometers of roads and canals, and joined up walls along the northern border to keep out raiders, an early part of what became the Great Wall. He was also harsh, forcing hundreds of thousands of people to work on his projects, and punishing people who criticized him.",
+      "The First Emperor was afraid of dying. He sent expeditions across the sea to search for a potion that would let him live forever. He died in 210 BC, while traveling across his empire.",
+      "He was buried in an enormous tomb under a man-made hill. An ancient historian wrote that it held a model of his empire, with rivers of flowing mercury, a shiny liquid metal that is poisonous. Scientists have found high levels of mercury in the soil of the hill. The tomb has never been opened.",
+      "In 1974, farmers digging a well nearby found something amazing: an army of thousands of life-size soldiers made of clay, guarding the emperor in the afterlife."
     ]
   },
   {
@@ -10346,14 +10436,6 @@ window.STORIES = [
       "After fifteen days, they came down into Italy. Rome was shocked!",
       "Hannibal won battles for years. But Rome never gave up, and won in the end.",
       "People still talk about Hannibal’s march over the Alps with elephants!"
-    ],
-    "story": [
-      "More than two thousand years ago, two powers fought to control the Mediterranean Sea: Rome, in Italy, and Carthage, a rich trading city in North Africa, in what is now Tunisia. They fought three long wars. Hannibal was a general of Carthage. The Roman historian Livy wrote that when Hannibal was nine years old, his father made him swear never to be a friend of Rome.",
-      "In 218 BC, a new war began. The Romans expected Hannibal to attack by sea, or to fight in Spain, where Carthage had lands. Instead, he did something nobody expected. He marched his army, tens of thousands of soldiers, thousands of horses and thirty-seven war elephants, from Spain over the Pyrenees mountains, across southern France, and over the Alps, to attack Rome from the north.",
-      "Getting elephants across the wide Rhône River was a problem: they were afraid of the water. Hannibal’s engineers built huge rafts and covered them with earth so they looked like solid ground, and floated the elephants across.",
-      "They reached the Alps in the autumn, as the first snow fell. The paths were narrow and icy, with steep drops below. Mountain tribes attacked them, and landslides swept away men and animals. At one point, the story goes, a giant rock blocked the way, and the soldiers heated it with fire and poured sour wine on it to crack it. After about fifteen days, Hannibal’s army came down into northern Italy. He had lost about half of his soldiers, and most of the elephants died soon after in the cold winter.",
-      "Still, Hannibal shocked Rome. For fifteen years he marched around Italy, winning famous battles, but he never captured the city of Rome itself. Rome kept raising new armies.",
-      "Finally, a Roman general named Scipio invaded Africa and attacked Carthage itself, and Hannibal had to sail home to defend it. In 202 BC, at Zama, Scipio defeated him. Rome won the war, and went on to rule the whole Mediterranean. But Hannibal’s march over the Alps with elephants is still remembered as one of the boldest journeys in history."
     ],
     "connectsTo": [],
     "sources": [
@@ -10402,6 +10484,20 @@ window.STORIES = [
       [
         "File:African bush elephants (Loxodonta africana) female with six-week-old baby.jpg"
       ]
+    ],
+    "grown": [
+      "More than two thousand years ago, two powers fought to control the Mediterranean Sea: Rome, in Italy, and Carthage, a rich trading city in North Africa, in what is now Tunisia. They fought three long wars.",
+      "Hannibal was a general of Carthage. The Roman historian Livy wrote that when Hannibal was nine years old, his father made him swear never to be a friend of Rome.",
+      "In 218 BC, a new war began. The Romans expected Hannibal to attack by sea. Instead, he did something nobody expected: he marched his army from Spain over the Pyrenees mountains, across southern France, and over the Alps, to attack Rome from the north.",
+      "He brought tens of thousands of soldiers, thousands of horses, and thirty-seven war elephants, which could charge and scatter enemy soldiers.",
+      "Getting the elephants across the wide, fast Rhône River in France was a problem: they were afraid of the water.",
+      "Hannibal’s engineers built huge rafts, and covered them with earth so they looked like solid ground. They led the elephants on, and floated them across. A few panicked and fell in, but swam across.",
+      "They reached the Alps in the autumn, as the first snow fell. The paths were narrow and icy, with steep drops below. Mountain tribes attacked them from above.",
+      "At one point, the story goes, a giant rock blocked the way. The soldiers built a huge fire around it, then poured sour wine on the hot rock to crack it, and broke it apart. Historians aren’t sure this really happened.",
+      "Landslides swept away men and animals, and many froze or starved. Hannibal lost about half of his soldiers crossing the mountains.",
+      "After about fifteen days, Hannibal’s army came down into northern Italy. Nobody had imagined an army could come that way. Most of the elephants died soon after in the cold winter.",
+      "For fifteen years Hannibal marched around Italy, winning famous battles, but he never captured Rome, which kept raising new armies. Finally, a Roman general named Scipio attacked Carthage itself, and Hannibal had to sail home to defend it. In 202 BC, at Zama, Scipio defeated him. Rome won, and went on to rule the whole Mediterranean.",
+      "But Hannibal’s march over the Alps with elephants is still remembered as one of the boldest journeys in history. People still argue about exactly which mountain pass he used."
     ]
   },
   {
@@ -10411,9 +10507,11 @@ window.STORIES = [
     "kids": [
       "Long ago, Rome was the biggest city in the world. It needed lots of water!",
       "Romans built aqueducts: long channels that carried water downhill from the mountains.",
+      "The water flowed downhill all the way, so the slope had to be just right!",
       "To cross valleys, they built tall stone bridges. This one is 2,000 years old!",
       "They built straight stone roads across the whole empire too.",
-      "A man named Frontinus found that water thieves were stealing water with secret pipes!",
+      "A man named Frontinus measured the water coming in and going out. Lots was missing!",
+      "Water thieves were stealing it with secret pipes!",
       "He stopped them. And one old aqueduct still fills this fountain today!"
     ],
     "kidPictures": [
@@ -10424,10 +10522,16 @@ window.STORIES = [
         "File:Aqueduct of Segovia 08.jpg"
       ],
       [
+        "File:Specus 1.1 - Anthony Rich, Illustrated Companion to the Latin Dictionary, and Greek Lexicon, p. 612.jpg"
+      ],
+      [
         "File:Pont du Gard 004.jpg"
       ],
       [
         "File:Appian Way, Rome (6681676803).jpg"
+      ],
+      [
+        "File:Inscripted lead pipe (Ancient Roman) - Museo Nazionale di Ravenna - Ravenna 2016.jpg"
       ],
       [
         "File:Lead water pipe, Roman, 20-47 CE Wellcome L0058475.jpg"
@@ -10435,14 +10539,6 @@ window.STORIES = [
       [
         "File:Fontaine Trevi - Rome.jpg"
       ]
-    ],
-    "story": [
-      "Two thousand years ago, Rome was the biggest city in the world, with about a million people. They needed enormous amounts of water: for drinking, for cooking, for hundreds of public fountains, for the great public baths, and for flushing the city’s sewers. The river Tiber was too dirty. So the Romans brought clean water from springs and lakes in the hills, sometimes more than 80 kilometers away, along channels called aqueducts.",
-      "An aqueduct had no pumps. The water simply flowed downhill all the way, so the Roman engineers had to make the channel slope down very gently and evenly, sometimes dropping only a few centimeters every hundred meters, across hills and valleys. Most of the channel ran underground, but where it had to cross a valley, they built tall bridges of stone arches to carry it. One of them, the Pont du Gard in France, is still standing after two thousand years.",
-      "The Romans were great road builders too. They built about 80,000 kilometers of paved roads, with layers of stone and gravel underneath and a curved top so rain would run off. Stone milestones marked every Roman mile. Armies, messengers and traders could travel quickly across the empire, which is why people still say \"all roads lead to Rome.\"",
-      "In AD 97, a senator and former general named Sextus Julius Frontinus was put in charge of Rome’s water supply. He took the job very seriously. He studied all nine aqueducts, measured how much water came in, and measured how much was delivered. The numbers didn’t match. A lot of water was disappearing.",
-      "Frontinus investigated, and found that the water was being stolen. Some people had secretly drilled into the aqueduct pipes and attached pipes of their own, to bring water to their houses, gardens and businesses without paying. Some of the water workers took bribes to help them, and some secret pipes ran under the streets, hidden from view. Frontinus wrote that he found illegal pipes all over the city.",
-      "He cracked down on the thieves, repaired leaks, and made sure the water went to the public fountains and baths, so everyone could have it. He wrote a book all about Rome’s water, which still survives, and he was very proud of the aqueducts, comparing them to the useless pyramids of Egypt. Today, one Roman aqueduct, the Aqua Virgo, built in 19 BC, still brings water to Rome’s famous Trevi Fountain, where visitors throw coins."
     ],
     "title": "The Water Thieves of Rome",
     "chapter": "Ancient World",
@@ -10461,6 +10557,16 @@ window.STORIES = [
         "title": "Roman roads",
         "url": "https://en.wikipedia.org/wiki/Roman_roads"
       }
+    ],
+    "grown": [
+      "Two thousand years ago, Rome was the biggest city in the world, with about a million people. They needed enormous amounts of water: for drinking, for cooking, for hundreds of public fountains, for the great public baths, and for flushing the city’s sewers. The river Tiber was too dirty.",
+      "So the Romans brought clean water from springs and lakes in the hills, sometimes more than 80 kilometers away, along channels called aqueducts. Rome had eleven of them in the end.",
+      "An aqueduct had no pumps. The water simply flowed downhill all the way, so the engineers had to make the channel slope down very gently and evenly, sometimes dropping only a few centimeters every hundred meters. Most of the channel ran underground, covered over to keep the water clean and cool.",
+      "Where the channel had to cross a valley, they built tall bridges of stone arches to carry it. One of them, the Pont du Gard in France, is still standing after two thousand years, built of stones fitted without mortar.",
+      "The Romans were great road builders too. They built about 80,000 kilometers of paved roads, with layers of stone and gravel underneath and a curved top so rain would run off. Armies, messengers and traders could travel quickly across the empire, which is why people still say \"all roads lead to Rome\".",
+      "In AD 97, a senator and former general named Frontinus was put in charge of Rome’s water. He took the job very seriously. He studied all nine aqueducts of his time, and measured how much water came into the city and how much was delivered. The numbers didn’t match. A lot of water was disappearing.",
+      "Frontinus found that it was being stolen. Some people had secretly drilled into the aqueduct pipes and attached pipes of their own, to bring water to their houses, gardens and businesses without paying. Some water workers took bribes to help them, and some secret pipes ran hidden under the streets.",
+      "He cracked down on the thieves, repaired leaks, and made sure the water went to the public fountains and baths, so everyone could have it. He wrote a book about Rome’s water, which still survives. Today, one Roman aqueduct, built in 19 BC, still brings water to Rome’s famous Trevi Fountain, where visitors throw coins."
     ]
   },
   {
@@ -10473,17 +10579,11 @@ window.STORIES = [
       "Silk is a smooth, shiny cloth. Long ago, only China knew how to make it.",
       "It comes from caterpillars called silkworms!",
       "Each silkworm spins a cocoon from one long, long thread.",
+      "People unwind the cocoons, and twist the threads together to weave cloth.",
       "Traders carried silk across deserts on the Silk Road.",
+      "Some people far away thought silk grew on trees, like fluffy leaves!",
       "A story says monks hid silkworm eggs in hollow walking sticks.",
       "Then people far from China learned to make silk too."
-    ],
-    "story": [
-      "Silk is a smooth, shining cloth, light and strong, that takes dye in beautiful colors. For thousands of years, only China knew how to make it. Chinese legends say an empress discovered it about five thousand years ago, when a cocoon fell into her cup of hot tea and began to unravel into a long, fine thread.",
-      "Silk comes from the silkworm, the caterpillar of a moth. It eats only mulberry leaves, and when it is ready to change into a moth, it spins a cocoon around itself from a single thread of silk up to a kilometer long. Silk makers boil the cocoons, find the end of the thread, and unwind it, twisting several threads together to make yarn for weaving.",
-      "China kept this a closely guarded secret. Silk was carried west along the trade routes later called the Silk Road, passed from merchant to merchant across deserts and mountains, all the way to Persia and the Roman Empire. Rich Romans paid huge sums for it. Some Romans believed silk grew on trees, like a kind of fluffy leaf.",
-      "In the 500s, the Eastern Roman Empire, called the Byzantine Empire, ruled from the great city of Constantinople. Its emperor, Justinian, was frustrated that all his silk had to be bought through Persia, his enemy, at very high prices.",
-      "According to the historian Procopius, some monks came to Justinian around the year 552. They had lived in a land far to the east where silk was made, and they had learned the secret: silk came from worms. The worms themselves couldn’t survive the long journey, but their tiny eggs could. Justinian promised them a big reward, and the monks traveled back east. They returned with silkworm eggs hidden inside hollow bamboo walking sticks, kept warm, and hatched them in Constantinople, feeding the caterpillars on mulberry leaves.",
-      "Historians aren’t sure every detail of the story is true. But from that time, silk was made in the Byzantine Empire, and later in Italy, France and other countries. The Silk Road went on carrying many other things for centuries: spices, paper, glass, horses, and ideas like new religions, inventions and stories."
     ],
     "connectsTo": [
       "fall-of-constantinople-1453"
@@ -10512,7 +10612,13 @@ window.STORIES = [
         "File:Cocoon - Bombyx mori - Kolkata 2013-06-04 8545.JPG"
       ],
       [
+        "File:Soaking the cocoons and reeling the silk (Sericulture by Liang Kai, 1200s).jpg"
+      ],
+      [
         "File:Taklamakan-d08.jpg"
+      ],
+      [
+        "File:The Mulberry Tree by Vincent van Gogh.jpg"
       ],
       [
         "File:Hosios Loukas (nave, north-west bay) - Luke Gournikiotes.jpg"
@@ -10520,6 +10626,16 @@ window.STORIES = [
       [
         "File:Thai Silk Weaving 1 - Ban Tha Sawang.jpg"
       ]
+    ],
+    "grown": [
+      "Silk is a smooth, shining cloth, light and strong, that takes dye in beautiful colors. For thousands of years, only China knew how to make it. A Chinese legend says an empress discovered it about five thousand years ago, when a cocoon fell into her cup of hot tea and began to unravel into a long, fine thread.",
+      "Silk comes from the silkworm, the caterpillar of a moth. It eats only mulberry leaves, munching day and night, and grows thousands of times heavier in a few weeks.",
+      "When it is ready to change into a moth, it spins a cocoon around itself from a single thread of silk, up to a kilometer long.",
+      "Silk makers soak the cocoons in hot water to soften them, find the end of the thread, and unwind it, twisting several threads together to make yarn for weaving. It takes thousands of cocoons to make one silk dress.",
+      "China kept the method a closely guarded secret. Silk was carried west along the trade routes later called the Silk Road, passed from merchant to merchant across deserts and mountains, all the way to Persia and the Roman Empire. Rich Romans paid huge sums for it.",
+      "The Romans had no idea how silk was made. Some believed it grew on trees, combed from fluffy leaves. They weren’t completely wrong: it does come from trees, in a way, through the caterpillars that eat mulberry leaves.",
+      "In the 500s, the emperor Justinian, who ruled the Eastern Roman Empire from Constantinople, was frustrated that his silk had to be bought through Persia, his enemy. According to the historian Procopius, some monks came to him around 552. They had lived in a land far to the east and learned the secret. They traveled back, and returned with silkworm eggs hidden inside hollow walking sticks, and hatched them in Constantinople.",
+      "Historians aren’t sure every detail of the story is true. But from that time, silk was made in the Byzantine Empire, and later in Italy, France and many other countries. The Silk Road went on carrying many other things for centuries: spices, paper, glass, horses, and ideas, inventions and stories."
     ]
   },
   {
@@ -10534,15 +10650,8 @@ window.STORIES = [
       "He taught that there is one God, and that people should care for the poor.",
       "Some powerful people didn’t like it, and his followers were in danger.",
       "So they made a long journey to the city of Medina.",
+      "A story says they hid in a cave. A spider spun a web over the door!",
       "That journey began the Islamic calendar."
-    ],
-    "story": [
-      "About 1,400 years ago, Mecca was a busy trading town in the desert of Arabia. In its center stood the Kaaba, a cube-shaped shrine that people from many tribes came to visit, and which held statues of many different gods. Caravans of camels came and went, carrying goods between Yemen and Syria.",
-      "Muhammad was born in Mecca around the year 570. His parents died when he was young, and he was raised by his grandfather and then his uncle. He became a merchant, known for being honest; people called him al-Amin, \"the trustworthy one.\" He married a successful businesswoman named Khadija.",
-      "Muslims believe that when Muhammad was about forty, while he was praying alone in a cave on a mountain outside Mecca, the angel Gabriel came to him with messages from God. Muhammad began to teach that there is only one God, and that people should pray, be honest, and care for the poor, orphans and widows. These messages were later gathered into the Quran, the holy book of Islam.",
-      "Some people in Mecca followed him. But many of the town’s powerful leaders didn’t like his teachings, which challenged their gods and the wealth that came from the pilgrims. His followers were mocked and mistreated, and some were hurt. After Khadija and his uncle died, things grew more dangerous.",
-      "Meanwhile, people from the town of Yathrib, an oasis about 350 kilometers to the north, invited Muhammad to come and help settle the feuds between their tribes. In 622, his followers slipped away in small groups. Muhammad and his friend Abu Bakr left last. Islamic tradition tells how they hid in a cave while searchers passed by, and that a spider spun a web over the entrance, so the searchers thought nobody could be inside.",
-      "The journey is called the Hijra, meaning \"migration.\" Yathrib became known as Medina, \"the city,\" and there Muhammad led a growing community. The Islamic calendar counts its years from the Hijra. Today, Islam is followed by almost two billion people around the world."
     ],
     "connectsTo": [
       "mansa-musa-pilgrimage-to-mecca-1324"
@@ -10573,8 +10682,20 @@ window.STORIES = [
         "File:Lush Oasis of Date Palm Trees.jpg"
       ],
       [
+        "File:Spider web Luc Viatour.jpg"
+      ],
+      [
         "File:Masjid Nabawi The Prophet's Mosque, Madina.jpg"
       ]
+    ],
+    "grown": [
+      "About 1,400 years ago, Mecca was a busy trading town in the desert of Arabia. In its center stood the Kaaba, a cube-shaped shrine that people from many tribes came to visit. Caravans of camels came and went, carrying goods between Yemen and Syria.",
+      "Muhammad was born in Mecca around the year 570. His parents died when he was young, and he was raised by his grandfather and then his uncle. He became a merchant, known for being honest; people called him al-Amin, \"the trustworthy one\". He married a businesswoman named Khadija.",
+      "Muslims believe that when Muhammad was about forty, while he was praying alone in a cave on a mountain outside Mecca, the angel Gabriel came to him with messages from God. Muhammad began to teach that there is only one God, and that people should pray, be honest, and care for the poor, orphans and widows. These messages were gathered into the Quran, the holy book of Islam.",
+      "Some people in Mecca followed him. But many of the town’s powerful leaders didn’t like his teachings, which challenged their gods and the wealth that came from pilgrims. His followers were mocked and mistreated. After Khadija and his uncle died, things grew more dangerous.",
+      "People from the town of Yathrib, an oasis about 350 kilometers to the north, invited Muhammad to come and help settle the feuds between their tribes. In 622, his followers slipped away in small groups. Muhammad and his friend Abu Bakr left last.",
+      "Islamic tradition tells how they hid in a cave while searchers hunted for them, and that a spider spun a web over the entrance, and a dove nested there, so the searchers thought nobody could be inside, and passed by.",
+      "The journey is called the Hijra, meaning \"migration\". Yathrib became known as Medina, \"the city\", and there Muhammad led a growing community. The Islamic calendar counts its years from the Hijra. Today, Islam is followed by almost two billion people around the world."
     ]
   },
   {
@@ -10585,8 +10706,10 @@ window.STORIES = [
       "In the rainforests of Mexico, the Maya built cities with tall pyramids.",
       "They wrote with beautiful picture signs, called glyphs.",
       "Long ago, most of their books were burned. Only four are left.",
+      "A bishop asked a Maya man to write down their letters. But it didn’t make sense!",
       "For hundreds of years, nobody could read Maya writing.",
       "Then a young scientist far away figured out that many signs stand for sounds!",
+      "Then a woman showed that the carvings told the lives of real kings and queens!",
       "Now we can read the names of Maya kings, carved in stone."
     ],
     "kidPictures": [
@@ -10600,22 +10723,20 @@ window.STORIES = [
         "File:Dresden codex, page 2.jpg"
       ],
       [
+        "File:Diego de Landa's Maya alphabet, from page 36 of 'A larger history of the United States of America to the close of President Jackson's administration ... Illustrated, etc'.jpg"
+      ],
+      [
         "File:Copan Stela H.jpg"
       ],
       [
         "File:Mexican and Central American antiquities, calendar systems, and history; (1904) (14780957082).jpg"
       ],
       [
+        "File:MA D285 Maya stela 14, Piedras Negras, Guatemala.jpg"
+      ],
+      [
         "File:Yaxchilan Lintel 24.jpg"
       ]
-    ],
-    "story": [
-      "In the rainforests of Mexico and Central America, the Maya built great cities with tall stepped pyramids, palaces, and ball courts where they played a game with a heavy rubber ball. They were brilliant astronomers, and they had a calendar so precise it tracked the planet Venus. They also had something rare in the ancient world: a full writing system. They carved it on stone monuments, painted it on pots, and wrote books on folded bark paper.",
-      "After Spanish soldiers and priests arrived in the 1500s, they saw the Maya books as dangerous to their religion. In 1562, at the town of Maní, a Spanish bishop named Diego de Landa had a great pile of Maya books burned. Only four Maya books survive today. But Landa also did something useful. He asked a Maya man to write down the Maya \"alphabet,\" and he copied the signs into his own book.",
-      "For centuries, nobody could read Maya writing. When scholars found Landa’s \"alphabet\" in the 1800s, they tried to use it, but it didn’t work, and most experts decided that Landa had made a mistake, and that Maya writing was just pictures for ideas, not sounds.",
-      "In 1952, a young Soviet scholar named Yuri Knorozov, working in Leningrad, far from any Maya city, published a surprising idea. A popular story says that as a soldier in Berlin at the end of the Second World War, he rescued a book about Maya writing from a burning library, though he later said that wasn’t quite how it happened. Knorozov realized what had gone wrong with Landa’s alphabet. Landa had asked for letters, like \"b,\" and the Maya scribe had written the sign for how the Spanish say the letter: \"be.\" The signs weren’t letters. They were syllables, like \"ba,\" \"ka\" and \"lu.\"",
-      "With that key, and with Maya signs that stood for whole words, the writing began to open up. Some Western scholars refused to believe him for years. But in 1958 and 1960, a Russian-born American artist named Tatiana Proskouriakoff showed that the carvings on stone monuments recorded the lives of real kings and queens: when they were born, crowned and went to war. Later, a group of young researchers, meeting at the ruins of Palenque in 1973, worked out the names of whole dynasties.",
-      "Today, most Maya writing can be read. We know the names of Maya kings, like K’inich Janaab Pakal of Palenque, and the stories they told about themselves. And the Maya never disappeared: millions of Maya people still live in Mexico and Guatemala and speak Maya languages. When Knorozov finally visited Mexico in 1990, he was welcomed as a hero, and a statue of him now stands in the city of Mérida."
     ],
     "title": "Cracking the Maya Code",
     "chapter": "Middle Ages",
@@ -10634,6 +10755,16 @@ window.STORIES = [
         "title": "Maya codices",
         "url": "https://en.wikipedia.org/wiki/Maya_codices"
       }
+    ],
+    "grown": [
+      "In the rainforests of Mexico and Central America, the Maya built great cities with tall stepped pyramids, palaces, and ball courts where they played a game with a heavy rubber ball. They were brilliant astronomers, with a calendar so precise it tracked the planet Venus.",
+      "They also had something rare in the ancient world: a full writing system, with hundreds of signs. They carved it on stone monuments, painted it on pots, and wrote books on folded bark paper.",
+      "After Spanish soldiers and priests arrived in the 1500s, they saw the Maya books as dangerous to their religion. In 1562, a Spanish bishop named Diego de Landa had a great pile of Maya books burned. Only four Maya books survive today.",
+      "But Landa also did something useful. He asked a Maya man to write down the Maya \"alphabet\", and he copied the signs into his own book. When scholars found it in the 1800s, they tried to use it, but it didn’t work, and most experts decided Landa had made a mistake, and that Maya writing was just pictures for ideas, not sounds.",
+      "For centuries, nobody could read the carvings on the great stone monuments in the Maya cities.",
+      "In 1952, a young Soviet scholar named Yuri Knorozov, working in Leningrad, far from any Maya city, saw what had gone wrong. Landa had asked for letters, like \"b\", and the Maya scribe had written the sign for how the Spanish say the letter: \"be\". The signs weren’t letters. They were syllables, like \"ba\", \"ka\" and \"lu\". Some Western scholars refused to believe him for years.",
+      "In 1958 and 1960, a Russian-born American artist and archaeologist named Tatiana Proskouriakoff, studying the dates on the monuments, showed that the carvings recorded the lives of real kings and queens: when they were born, crowned and went to war. Later, young researchers worked out the names of whole royal families.",
+      "Today, most Maya writing can be read. We know the names of Maya kings, like K’inich Janaab Pakal of Palenque, and the stories they told about themselves. And the Maya never disappeared: millions of Maya people still live in Mexico and Guatemala and speak Maya languages. A statue of Knorozov now stands in the Mexican city of Mérida."
     ]
   },
   {
@@ -10647,16 +10778,10 @@ window.STORIES = [
       "A boy named Temüjin grew up there, in hard times.",
       "He brought all the tribes together and became Genghis Khan.",
       "His riders could travel very far and fast on their horses.",
+      "Messengers changed to fresh horses at stations, and carried news very fast!",
       "The Mongols built the biggest empire of its time.",
-      "Merchants could travel safely across Asia."
-    ],
-    "story": [
-      "The steppe of Mongolia is a vast, windy grassland, freezing in winter and hot in summer. For thousands of years, people there lived as nomads, moving with their herds of horses, sheep and goats, and living in round felt tents called gers. Children learned to ride horses almost before they could walk.",
-      "Around 1162, a boy named Temüjin was born there. When he was about nine, his father was poisoned by enemies, and his family was abandoned by their tribe. His mother, Hoelun, kept her children alive by gathering roots and berries and catching fish. Temüjin was later captured and held prisoner with a heavy wooden collar around his neck, but he escaped.",
-      "He grew up to be a skillful, determined leader. He made friends and alliances, and won battle after battle against rival tribes. Unusually, he promoted people for their skill and loyalty, not for their family. In 1206, the tribes of the steppe gathered and named him Genghis Khan, meaning something like \"universal ruler.\" For the first time, all the Mongol tribes were united.",
-      "Genghis Khan organized his army in groups of ten, a hundred, a thousand and ten thousand. His riders could travel enormous distances, each with several spare horses, and shoot arrows from the saddle at full gallop. He set up a system of relay stations, called the Yam, where messengers could change to fresh horses and carry news hundreds of kilometers in a day.",
-      "His armies conquered northern China, Central Asia and Persia. The conquests were often brutal, and many cities that resisted were destroyed. After his death in 1227, his sons and grandsons kept expanding. The Mongol Empire became the largest connected land empire in history, stretching from Korea to Hungary.",
-      "Under Mongol rule, it became much safer to travel the long roads across Asia. Merchants, missionaries and travelers like Marco Polo crossed from Europe to China, and ideas, goods and inventions spread in both directions. Today, Genghis Khan is remembered in Mongolia as the father of the nation, and a giant silver statue of him on horseback stands on the steppe."
+      "Merchants could travel safely across Asia.",
+      "Today, a giant silver statue of him on a horse stands on the grasslands."
     ],
     "connectsTo": [
       "inca-empire-chasquis-and-atahualpa"
@@ -10688,11 +10813,27 @@ window.STORIES = [
         "File:Rider in Mongolia, 2012.jpg"
       ],
       [
+        "File:Bahadorkhan paiza frontal.jpg"
+      ],
+      [
         "File:Mongol Empire at its extent.png"
       ],
       [
         "File:Caravan Silk Road.jpg"
+      ],
+      [
+        "File:Genghis Khan Equestrian Statue, photo by Vaiz Ha.jpg"
       ]
+    ],
+    "grown": [
+      "The steppe of Mongolia is a vast, windy grassland, freezing in winter and hot in summer. For thousands of years, people there lived as nomads, moving with their herds of horses, sheep and goats, and living in round felt tents called gers. Children learned to ride almost before they could walk.",
+      "Around 1162, a boy named Temüjin was born there. When he was about nine, his father was poisoned by enemies, and his family was abandoned by their tribe. His mother kept her children alive by gathering roots and berries and catching fish. Temüjin was later captured and held prisoner with a heavy wooden collar around his neck, but he escaped.",
+      "He grew up to be a skillful, determined leader. He made alliances and won battle after battle against rival tribes. Unusually, he promoted people for their skill and loyalty, not for their family. In 1206, the tribes of the steppe gathered and named him Genghis Khan, meaning something like \"universal ruler\".",
+      "He organized his army in groups of ten, a hundred, a thousand and ten thousand. His riders could travel enormous distances, each with several spare horses, and shoot arrows from the saddle at full gallop.",
+      "He set up a system of relay stations, called the Yam, where messengers carrying a special metal pass could change to fresh horses and carry news hundreds of kilometers in a day.",
+      "His armies conquered northern China, Central Asia and Persia. The conquests were often brutal, and many cities that resisted were destroyed. After his death in 1227, his sons and grandsons kept expanding, until the Mongol Empire was the largest connected land empire in history, from Korea to Hungary.",
+      "Under Mongol rule, it became much safer to travel the long roads across Asia. Merchants, missionaries and travelers like Marco Polo crossed from Europe to China, and ideas, goods and inventions spread in both directions.",
+      "Today, Genghis Khan is remembered in Mongolia as the father of the nation, and his face is on the money. A giant statue of him on horseback, forty meters tall and covered in shining steel, stands on the steppe. Visitors can climb up to the horse’s head."
     ]
   },
   {
@@ -10707,15 +10848,8 @@ window.STORIES = [
       "The lords got angry, and made him meet them in a meadow.",
       "He had to agree to a list of promises called Magna Carta.",
       "It said that even the king has to follow the rules.",
+      "Four copies from long ago still exist. You can go and see them!",
       "Its ideas still help keep people’s rights safe today."
-    ],
-    "story": [
-      "Eight hundred years ago, the kings of England had enormous power. King John, who ruled from 1199, was especially unpopular. He lost most of England’s lands in France in wars, and to pay for more wars he demanded more and more money from the barons, the powerful lords, through heavy taxes and fines. He took people’s land and threw people in prison without a fair trial. He also quarreled with the Pope, and for a time all the church services in England were stopped.",
-      "In 1215, many of the barons rebelled. They captured London. King John had to agree to meet them.",
-      "On June 15, 1215, they met in a meadow called Runnymede, beside the River Thames, near Windsor. There, the king agreed to a long list of promises, written in Latin on a large sheet of parchment. It was called the Great Charter: Magna Carta.",
-      "Most of its rules were about the barons’ rights, taxes, and things like fish traps in rivers. But a few lines became very famous. One said that no free man could be arrested, imprisoned, or have his land taken, except by the lawful judgment of his equals or by the law of the land. Another said: \"To no one will we sell, to no one deny or delay right or justice.\" The most important idea was that even the king had to obey the law.",
-      "King John didn’t keep his promises. Within a few weeks he asked the Pope to cancel the charter, and war broke out again. But John died the next year, and Magna Carta was reissued several times by the kings after him, and became part of English law.",
-      "Over the centuries, people fighting for their rights pointed to Magna Carta again and again. American colonists used it to argue against British taxes, and its ideas helped shape the U.S. Constitution and the Universal Declaration of Human Rights. Four original copies from 1215 still survive. Each one is sealed with the king’s wax seal, because kings didn’t sign documents back then."
     ],
     "connectsTo": [
       "democracy-in-athens-and-ostracism",
@@ -10747,8 +10881,20 @@ window.STORIES = [
         "File:Great Seal of King John - Articles of the Barons (1215) - BL Add MS 4838.jpg"
       ],
       [
+        "File:Magna Carta Lincoln Castle 02.jpg"
+      ],
+      [
         "File:Magna Carta Memorial, Runnymede - geograph.org.uk - 3764169.jpg"
       ]
+    ],
+    "grown": [
+      "Eight hundred years ago, the kings of England had enormous power. King John, who ruled from 1199, was especially unpopular. He lost most of England’s lands in France in wars, and to pay for more wars he demanded more and more money from the barons, the powerful lords.",
+      "He took people’s land and threw people in prison without a fair trial. He also quarreled with the Pope, and for a time all the church services in England were stopped.",
+      "In 1215, many of the barons rebelled and captured London. King John had to agree to meet them. On June 15, 1215, they met in a meadow called Runnymede, beside the River Thames.",
+      "There, the king agreed to a long list of promises, written in Latin on a large sheet of parchment. It was called the Great Charter: Magna Carta. Most of its rules were about the barons’ rights, taxes, and things like fish traps in rivers.",
+      "But a few lines became very famous. One said that no free man could be arrested, imprisoned, or have his land taken, except by the lawful judgment of his equals or by the law of the land. Another said: \"To no one will we sell, to no one deny or delay right or justice.\" The most important idea was that even the king had to obey the law. Kings didn’t sign documents then: it was sealed with the king’s wax seal.",
+      "King John didn’t keep his promises, and war broke out again. But he died the next year, and Magna Carta was reissued by the kings after him, and became part of English law. Four original copies from 1215 still survive, in London, Lincoln and Salisbury.",
+      "Over the centuries, people fighting for their rights pointed to Magna Carta again and again. American colonists used it to argue against British taxes, and its ideas helped shape the U.S. Constitution and the Universal Declaration of Human Rights."
     ]
   },
   {
@@ -10761,7 +10907,8 @@ window.STORIES = [
       "Lords lived in castles, with thick walls, towers, and a moat, to keep enemies out.",
       "Once, a king’s army attacked a castle with a giant stone tower.",
       "His soldiers dug a tunnel under it, and burned the fat of forty pigs inside!",
-      "A whole corner of the tower fell down! You can still see where it was rebuilt."
+      "A whole corner of the tower fell down! You can still see where it was rebuilt.",
+      "Later, cannons could knock walls down. Many castles became homes, or ruins you can explore."
     ],
     "kidPictures": [
       [
@@ -10781,15 +10928,10 @@ window.STORIES = [
       ],
       [
         "File:Rochester Castle, corner turret 1.jpg"
+      ],
+      [
+        "File:Kenilworth Castle 2016.jpg"
       ]
-    ],
-    "story": [
-      "A thousand years ago in Europe, there were no police and no national armies. A king ruled the country, but he couldn’t be everywhere. So he gave land to powerful lords. In return, each lord promised to fight for the king and to bring soldiers when the king called. The lords, in turn, gave land to knights, who promised to fight for the lord. The farmers who worked the land gave the lord part of their crops, and in return the lord was supposed to protect them.",
-      "Knights were the soldiers who fought on horseback, in armor. A boy who would become a knight started training at about seven, as a page in a lord’s castle, learning to ride and to behave at court. At about fourteen he became a squire, looking after a knight’s horse and armor, and following him into battle. If he did well, at about twenty-one he was made a knight himself. Armor, weapons and a warhorse were so expensive that only rich families could afford them.",
-      "The lord’s castle was the center of everything: his home, his treasury, his barracks and his fortress. If enemies came, the people could shelter inside. Castles were built to be very hard to get into: thick stone walls, towers to shoot from, narrow arrow slits, a moat full of water, a drawbridge that could be pulled up, and a heavy iron gate called a portcullis. In the middle stood the strongest part of all, the great tower or keep, the last place to hold out.",
-      "In 1215, King John of England had promised to obey Magna Carta, then broken his promise. Rebel lords and knights took over Rochester Castle in Kent, which had one of the tallest stone keeps in England, more than thirty meters high. In October, King John arrived with his army and besieged it. His catapults hurled stones at the walls day and night, and his soldiers broke through the outer wall. But the great keep still stood.",
-      "So John’s miners began digging a tunnel under one corner of the keep, holding up the earth and the stones above them with wooden posts. Then the king wrote an order that still survives: send \"forty of the fattest pigs, the kind least good for eating\" to bring fire under the tower. The pigs’ fat was packed into the tunnel and set alight. It burned so hot that the wooden posts burned away, the tunnel collapsed, and a whole corner of the mighty keep crashed down.",
-      "Even then, the defenders held on behind a wall inside the keep, until they ran out of food and had to surrender at the end of November, after seven weeks. Later, the fallen corner was rebuilt as a round tower, because round towers are harder to undermine, and you can still see it today. Over the next centuries, cannons made castle walls much easier to knock down, and castles slowly became grand houses and ruins. But many still stand, and you can climb their towers and imagine the knights inside."
     ],
     "title": "Castles, Knights, and Forty Fat Pigs",
     "chapter": "Middle Ages",
@@ -10804,6 +10946,15 @@ window.STORIES = [
         "title": "Knight",
         "url": "https://en.wikipedia.org/wiki/Knight"
       }
+    ],
+    "grown": [
+      "A thousand years ago in Europe, there were no police and no national armies. A king ruled the country, but he couldn’t be everywhere. So he gave land to powerful lords. In return, each lord promised to fight for the king and to bring soldiers when called. Farmers worked the land and gave the lord part of their crops, and the lord was supposed to protect them.",
+      "Knights were the soldiers who fought on horseback, in armor. A boy who would become a knight started training at about seven, as a page in a lord’s castle. At about fourteen he became a squire, looking after a knight’s horse and armor. If he did well, at about twenty-one he was made a knight himself. Armor, weapons and a warhorse were so expensive that only rich families could afford them.",
+      "The castle was the lord’s home, treasury and fortress. Castles were built to be very hard to get into: thick stone walls, towers to shoot from, narrow arrow slits, a moat, a drawbridge, and a heavy iron gate called a portcullis. In the middle stood the strongest part, the great tower, or keep, the last place to hold out.",
+      "In 1215, King John of England broke his promises in Magna Carta, and rebel lords took over Rochester Castle in Kent, which had one of the tallest stone keeps in England, more than thirty meters high. In October, King John arrived with his army. His catapults hurled stones day and night, and his soldiers broke through the outer wall. But the great keep still stood.",
+      "So John’s miners dug a tunnel under one corner of the keep, holding up the earth and stones above with wooden posts. Then the king wrote an order that still survives: send \"forty of the fattest pigs, the kind least good for eating\" to bring fire under the tower. The pig fat was packed into the tunnel and set alight.",
+      "It burned so hot that the wooden posts burned away, the tunnel collapsed, and a whole corner of the mighty keep crashed down. Even then, the defenders held on behind a wall inside the keep, until they ran out of food after seven weeks. Later the corner was rebuilt as a round tower, because round towers are harder to dig under, and you can still see it today.",
+      "Over the next centuries, cannons made castle walls much easier to knock down, and castles slowly became grand houses, or ruins. Many still stand, and you can climb their towers and walk on their walls."
     ]
   },
   {
@@ -10813,6 +10964,7 @@ window.STORIES = [
     "kids": [
       "In southern Africa, there is a city built of stone, with huge curving walls.",
       "The walls were built without any glue, just stones fitted together.",
+      "Inside stands a tall stone tower, shaped like a cone. Nobody knows what it was for!",
       "Its people traded gold for beads and dishes from faraway China!",
       "Later, some visitors said Africans couldn’t have built it. They were wrong!",
       "Scientists proved it was built by the people who lived there.",
@@ -10824,6 +10976,9 @@ window.STORIES = [
       ],
       [
         "File:Stone Passage.jpg"
+      ],
+      [
+        "File:Conical tower – Great Zimbabwe.jpg"
       ],
       [
         "File:Chinese jar, Southern Song dynasty, porcelain with celadon glaze, HAA.JPG"
@@ -10838,14 +10993,6 @@ window.STORIES = [
         "File:Soapstone birds on pedestals.jpg"
       ]
     ],
-    "story": [
-      "In southern Africa, on a hilltop and in the valley below, stand the ruins of a great stone city. Its biggest building, the Great Enclosure, has a curving outer wall about 250 meters long and up to eleven meters high, as tall as a three-story house, built of hundreds of thousands of neatly cut granite blocks, fitted together without any mortar. Inside stands a mysterious solid stone tower shaped like a cone.",
-      "The city is called Great Zimbabwe. In the Shona language, \"zimbabwe\" means something like \"houses of stone.\" It was built between about 1100 and 1450, and at its height perhaps ten thousand or more people lived there. It was the capital of a kingdom that grew rich from cattle, and from trading gold and ivory. Traders carried them to the coast of the Indian Ocean, and in return brought back glass beads, cloth, and even Chinese porcelain and Persian pottery, which archaeologists have found in the ruins.",
-      "In 1871, a German explorer named Karl Mauch reached the ruins. Like many Europeans of his time, he wrongly believed that Africans could not have built something so grand. He claimed it must have been built by foreigners, perhaps for the Queen of Sheba from the Bible. Other Europeans repeated the story, and treasure hunters dug through the ruins, destroying a lot of evidence.",
-      "Archaeologists who studied the site carefully, like David Randall-MacIver in 1905, found that everything pointed the same way: the pottery, the tools and the style of building were all African. In 1929, a British archaeologist named Gertrude Caton-Thompson dug there with a team and showed it clearly: Great Zimbabwe was built in the Middle Ages by the ancestors of the Shona people who still live there.",
-      "Even then, the white government that ruled the country, then called Rhodesia, didn’t like this answer, and for years it pressured guidebooks and museums to stay vague about who built it. But the truth was out. When the country became independent in 1980, it took its new name from the ancient city: Zimbabwe.",
-      "Among the treasures found at Great Zimbabwe were eight carved soapstone birds, perched on tall pillars, perhaps eagles. Most were taken away by Europeans to South Africa and Germany. They have since been returned, the last piece in 2003. Today, the Zimbabwe Bird is on the country’s flag and money, and Great Zimbabwe is a World Heritage Site, where visitors walk between its great curving walls."
-    ],
     "title": "The City of Stone Houses",
     "chapter": "Middle Ages",
     "year": 1300,
@@ -10859,6 +11006,15 @@ window.STORIES = [
         "title": "Zimbabwe Bird",
         "url": "https://en.wikipedia.org/wiki/Zimbabwe_Bird"
       }
+    ],
+    "grown": [
+      "In southern Africa, on a hilltop and in the valley below, stand the ruins of a great stone city called Great Zimbabwe. In the Shona language, \"zimbabwe\" means something like \"houses of stone\". It was built between about 1100 and 1450, and at its height perhaps ten thousand or more people lived there.",
+      "Its biggest building, the Great Enclosure, has a curving outer wall about 250 meters long and up to eleven meters high, as tall as a three-story house, built of hundreds of thousands of neatly cut granite blocks, fitted together without any mortar.",
+      "Inside the Great Enclosure stands a mysterious solid stone tower shaped like a cone, about ten meters tall. It has no door and no rooms inside. Some think it was a symbol of power, or of a grain store.",
+      "Great Zimbabwe was the capital of a kingdom that grew rich from cattle and from trading gold and ivory. Traders carried them to the coast of the Indian Ocean, and brought back glass beads, cloth, and even Chinese porcelain and Persian pottery, which archaeologists have found in the ruins.",
+      "In 1871, a German explorer reached the ruins. Like many Europeans of his time, he wrongly believed that Africans could not have built something so grand, and claimed foreigners must have built it. Others repeated the story, and treasure hunters dug through the ruins, destroying a lot of evidence.",
+      "Archaeologists who studied the site carefully found that everything pointed the same way. In 1929, a British archaeologist named Gertrude Caton-Thompson showed clearly that Great Zimbabwe was built in the Middle Ages by the ancestors of the Shona people who still live there. Even so, the white government that ruled the country, then called Rhodesia, pressured museums to stay vague about it for years.",
+      "When the country became independent in 1980, it took its new name from the ancient city: Zimbabwe. Among the treasures found there were eight carved soapstone birds on tall pillars, which Europeans had taken away; they have since been returned. Today, the Zimbabwe Bird is on the country’s flag and money."
     ]
   },
   {
@@ -10869,19 +11025,13 @@ window.STORIES = [
     "when": "1324",
     "kids": [
       "Long ago, the kingdom of Mali in Africa was rich in gold.",
-      "Its king was named Mansa Musa.",
-      "He made a long trip across the desert, with camels carrying gold.",
+      "Camels carried gold north across the desert, and brought back salt, which was precious too!",
+      "King Mansa Musa made a long trip across the desert, with camels carrying gold.",
       "He gave away so much gold that it became less valuable!",
       "He built a great mosque of mud in Timbuktu.",
-      "Timbuktu became a city of books and learning."
-    ],
-    "story": [
-      "Seven hundred years ago, the Empire of Mali stretched across much of West Africa, along the great Niger River. It was one of the richest places in the world. Its land had huge gold fields, and it controlled trade routes across the Sahara Desert, where camel caravans carried gold north and brought back salt, which was so precious that it was sometimes traded for gold.",
-      "Around 1312, a new ruler took the throne: Mansa Musa. \"Mansa\" means king or emperor. He was a devout Muslim, and in 1324 he set out on the pilgrimage to Mecca, more than 6,000 kilometers away, across the Sahara.",
-      "His journey became legendary. Writers of the time described a huge caravan with thousands of people, officials, soldiers and servants, and camels carrying great loads of gold. Historians aren’t sure of the exact numbers, but everyone agreed it was the grandest procession anyone had seen.",
-      "When Mansa Musa stopped in Cairo, in Egypt, he gave away and spent so much gold that, according to the historian al-Umari, who visited Cairo years later, the price of gold there dropped and stayed low for more than a decade. People in Cairo were still talking about him twelve years later.",
-      "On his way home, Mansa Musa brought back scholars, and an architect, who built mosques, including the great Djinguereber Mosque in Timbuktu, made of mud brick and wood. Timbuktu became a famous center of learning, with libraries holding thousands of handwritten books about astronomy, mathematics, medicine and law. Families in Timbuktu kept many of these manuscripts for centuries, and when the city was in danger in 2012, librarians smuggled hundreds of thousands of them to safety.",
-      "News of Mansa Musa spread all the way to Europe. In 1375, a mapmaker in Majorca drew the Catalan Atlas, a beautiful map of the known world. In West Africa it shows a king on a throne, wearing a golden crown and holding up a gold nugget: Mansa Musa."
+      "Timbuktu became a city of books and learning.",
+      "In 2012, librarians secretly carried thousands of the old books to safety!",
+      "A map made long ago shows him on a throne, holding a gold nugget."
     ],
     "connectsTo": [
       "ibn-battuta-thirty-year-journeys",
@@ -10902,7 +11052,7 @@ window.STORIES = [
         "File:GoldNuggetUSGOV.jpg"
       ],
       [
-        "File:Catalan Atlas BNF Sheet 6 Mansa Musa.jpg"
+        "File:Tombouctou-Arrivée d'une caravane de sel (AOF).jpg"
       ],
       [
         "File:Caravan in the desert.jpg"
@@ -10915,7 +11065,23 @@ window.STORIES = [
       ],
       [
         "File:Timbuktu-manuscripts-astronomy-mathematics.jpg"
+      ],
+      [
+        "File:Ta'rikh al-Fattash Mamma Haidara Library 34122 n02.jpg"
+      ],
+      [
+        "File:Catalan Atlas BNF Sheet 6 Mansa Musa.jpg"
       ]
+    ],
+    "grown": [
+      "Seven hundred years ago, the Empire of Mali stretched across much of West Africa, along the great Niger River. It was one of the richest places in the world, with huge gold fields.",
+      "Mali controlled the trade routes across the Sahara Desert. Camel caravans carried gold north, and brought back salt, cut in big slabs from desert mines. Salt was so precious, for keeping food and for health in the heat, that it was sometimes traded for gold.",
+      "Around 1312, a new ruler took the throne: Mansa Musa. \"Mansa\" means king or emperor. He was a devout Muslim, and in 1324 he set out on the pilgrimage to Mecca, more than 6,000 kilometers away. Writers of the time described a huge caravan with thousands of people and camels carrying great loads of gold.",
+      "When Mansa Musa stopped in Cairo, in Egypt, he gave away and spent so much gold that, according to a historian who visited Cairo years later, the price of gold there dropped and stayed low for more than a decade. People in Cairo were still talking about him twelve years later.",
+      "On his way home, Mansa Musa brought back scholars and an architect, who built mosques, including the great Djinguereber Mosque in Timbuktu, made of mud brick and wood. It still stands, and every year people re-plaster its walls with fresh mud.",
+      "Timbuktu became a famous center of learning, with libraries holding thousands of handwritten books about astronomy, mathematics, medicine and law. Families in Timbuktu kept many of these manuscripts safe for centuries.",
+      "In 2012, when armed fighters took over Timbuktu and threatened the libraries, librarians smuggled hundreds of thousands of manuscripts to safety, hidden in rice sacks and metal boxes, on donkey carts and boats.",
+      "News of Mansa Musa spread all the way to Europe. In 1375, a mapmaker in Majorca drew the Catalan Atlas, a beautiful map of the known world. In West Africa it shows a king on a throne, wearing a golden crown and holding up a gold nugget: Mansa Musa."
     ]
   },
   {
@@ -10927,18 +11093,11 @@ window.STORIES = [
     "kids": [
       "Long ago, France and England fought a war that lasted a hundred years.",
       "A farm girl named Joan said that voices told her to help France.",
-      "She went to the prince and asked to join the army.",
+      "To test her, the prince hid among his courtiers. She walked straight to him!",
       "Carrying a white banner, she led the soldiers to save the city of Orléans.",
+      "She was hurt by an arrow, but came back to the fight!",
       "The prince was crowned King of France.",
       "Joan became one of France’s greatest heroes."
-    ],
-    "story": [
-      "Six hundred years ago, England and France had been fighting for almost a hundred years, a long series of wars now called the Hundred Years’ War. By 1428, English armies and their French allies, the Burgundians, held much of northern France, including Paris. The French prince, Charles, had not even been crowned king. The English were besieging the city of Orléans, and if it fell, France might be lost.",
-      "Joan was a farmer’s daughter from the village of Domrémy, in eastern France. She couldn’t read or write. When she was about thirteen, she said, she began to hear the voices of saints, telling her she must help drive out the English and see Charles crowned king.",
-      "At about sixteen, she convinced a local commander to send her to Charles. She cut her hair short and dressed in men’s clothes for the long, dangerous journey. A story says Charles disguised himself among his courtiers to test her, but she walked straight to him. After she was questioned by churchmen, Charles gave her armor, a horse, and a place with the army going to rescue Orléans.",
-      "She carried a white banner and rode at the front. The tired, discouraged French soldiers were inspired by her. In May 1429, after days of fighting, during which she was wounded by an arrow, the French broke the siege of Orléans. People called her the Maid of Orléans.",
-      "More victories followed, and in July 1429, Charles was crowned King Charles VII in the great cathedral of Reims, with Joan standing nearby holding her banner. She was seventeen.",
-      "The next year, she was captured by the Burgundians and handed over to the English. They put her on trial, and in 1431, at the age of nineteen, she was put to death. Twenty-five years later, a new trial declared her innocent, and in 1920 the Catholic Church named her a saint. The French won the war in 1453, and Joan became one of the great heroes of France."
     ],
     "connectsTo": [],
     "sources": [
@@ -10968,11 +11127,23 @@ window.STORIES = [
         "File:Lenepveu, Jeanne d'Arc au siège d'Orléans.jpg"
       ],
       [
+        "File:Arrows in Cosmeston Medieval Village (4706).jpg"
+      ],
+      [
         "File:Ingres coronation charles vii.jpg"
       ],
       [
         "File:Paris 75001 Place des Pyramides Jeanne d'Arc equestre by Frémiet W2.jpg"
       ]
+    ],
+    "grown": [
+      "Six hundred years ago, England and France had been fighting for almost a hundred years, a long series of wars now called the Hundred Years’ War. By 1428, English armies and their French allies held much of northern France, including Paris. The French prince, Charles, had not even been crowned. The English were besieging the city of Orléans, and if it fell, France might be lost.",
+      "Joan was a farmer’s daughter from the village of Domrémy, in eastern France. She couldn’t read or write. When she was about thirteen, she said, she began to hear the voices of saints, telling her she must help drive out the English and see Charles crowned king.",
+      "At about sixteen, she convinced a local commander to send her to Charles. She cut her hair short and dressed in men’s clothes for the long, dangerous journey. A story says Charles disguised himself among his courtiers to test her, but she walked straight to him. After she was questioned by churchmen, Charles gave her armor, a horse, and a place with the army going to rescue Orléans.",
+      "She carried a white banner and rode at the front. The tired, discouraged French soldiers were inspired by her.",
+      "During the fighting, she was hit by an arrow between her neck and shoulder. She pulled it out, and came back to the battle. In May 1429 the French broke the siege of Orléans. People called her the Maid of Orléans.",
+      "More victories followed, and in July 1429, Charles was crowned King Charles VII in the great cathedral of Reims, with Joan standing nearby holding her banner. She was seventeen.",
+      "The next year, she was captured and handed over to the English. They put her on trial, and in 1431, at nineteen, she was put to death. Twenty-five years later, a new trial declared her innocent. The French won the war in 1453, and Joan became one of the great heroes of France, with statues in many French towns."
     ]
   },
   {
