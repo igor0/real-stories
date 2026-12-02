@@ -1,0 +1,61 @@
+[
+  {
+    "line": "She wrote a diary under a secret name, telling the world what was happening.",
+    "candidates": [
+      {
+        "file": "Anna Green Winslow's diary entry in handwriting.png",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Anna_Green_Winslow%27s_diary_entry_in_handwriting.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 423,
+        "height": 484,
+        "description": "a photo of an entry in Anna Green Winslow's diary",
+        "license": "Public domain",
+        "query": "diary handwriting"
+      },
+      {
+        "file": "Elizabeth Coatsworth - The Sun's Diary (page 20 crop)B.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Elizabeth_Coatsworth_-_The_Sun%27s_Diary_%28page_20_crop%29B.jpg/960px-Elizabeth_Coatsworth_-_The_Sun%27s_Diary_%28page_20_crop%29B.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 2082,
+        "height": 2061,
+        "description": "",
+        "license": "Public domain",
+        "query": "old diary open"
+      },
+      {
+        "file": "Michinaga diary.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/3/32/Michinaga_diary.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 556,
+        "height": 274,
+        "description": "Diary of Fujiwara no Michinaga (御堂関白記, Midō Kanpakuki). Part of 14 volumes in his own handwriting and 12 other volumes. It covers the years from 998 to 1021 wit",
+        "license": "Public domain",
+        "query": "handwritten diary"
+      },
+      {
+        "file": "Diary -Japan.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Diary_-Japan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 515,
+        "height": 800,
+        "description": "A homework diary of a Japanese elementary school student.",
+        "license": "CC BY 2.0",
+        "query": "diary handwriting"
+      },
+      {
+        "file": "Elizabeth Coatsworth - The Sun's Diary (page 88 crop)B.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Elizabeth_Coatsworth_-_The_Sun%27s_Diary_%28page_88_crop%29B.jpg/960px-Elizabeth_Coatsworth_-_The_Sun%27s_Diary_%28page_88_crop%29B.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 2110,
+        "height": 2108,
+        "description": "",
+        "license": "Public domain",
+        "query": "old diary open"
+      },
+      {
+        "file": "Handwritten bladder diary.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Handwritten_bladder_diary.jpg/960px-Handwritten_bladder_diary.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 3072,
+        "height": 4096,
+        "description": "A manually-entered, handwritten bladder diary",
+        "license": "CC BY-SA 4.0",
+        "query": "handwritten diary"
+      }
+    ]
+  }
+]

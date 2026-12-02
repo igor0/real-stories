@@ -1,0 +1,61 @@
+[
+  {
+    "line": "Berliners built a whole new airport in just three months, partly by hand!",
+    "candidates": [
+      {
+        "file": "D-ABMQ, Tegel Airport, Berlin (IMG 9088).jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/D-ABMQ%2C_Tegel_Airport%2C_Berlin_%28IMG_9088%29.jpg/960px-D-ABMQ%2C_Tegel_Airport%2C_Berlin_%28IMG_9088%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 5184,
+        "height": 3456,
+        "description": "Boeing 737-800 D-ABMQ in Air Berlin livery at Berlin-Tegel Airport",
+        "license": "CC BY-SA 4.0",
+        "query": "Berlin Tegel airport"
+      },
+      {
+        "file": "17-05-27-Flughafen Berlin TXL-a RR71100.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/17-05-27-Flughafen_Berlin_TXL-a_RR71100.jpg/960px-17-05-27-Flughafen_Berlin_TXL-a_RR71100.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 4288,
+        "height": 2848,
+        "description": "Fotoflug Barnim",
+        "license": "GFDL 1.2",
+        "query": "Flughafen Tegel"
+      },
+      {
+        "file": "RAF C-47s at Berlin-Tegel 1948.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/RAF_C-47s_at_Berlin-Tegel_1948.jpg/960px-RAF_C-47s_at_Berlin-Tegel_1948.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1798,
+        "height": 1338,
+        "description": "Royal Air Force Douglas C-47 Dakota transports being unloaded in the beginning days of flight operations at Berlin Tegel airport. Flight operations at Tegel beg",
+        "license": "Public domain",
+        "query": "Tegel airport 1948"
+      },
+      {
+        "file": "Tower, Berlin (IMG 8933).jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Tower%2C_Berlin_%28IMG_8933%29.jpg/960px-Tower%2C_Berlin_%28IMG_8933%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 3456,
+        "height": 5184,
+        "description": "Tegel Airport Tower",
+        "license": "CC BY-SA 4.0",
+        "query": "Berlin Tegel airport"
+      },
+      {
+        "file": "17-05-27-Flughafen Berlin TXL-a RR71101.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/17-05-27-Flughafen_Berlin_TXL-a_RR71101.jpg/960px-17-05-27-Flughafen_Berlin_TXL-a_RR71101.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 4288,
+        "height": 2848,
+        "description": "Berlin Tegel Airport",
+        "license": "GFDL 1.2",
+        "query": "Flughafen Tegel"
+      },
+      {
+        "file": "Berlin-Tegel from the air.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Berlin-Tegel_from_the_air.jpg/960px-Berlin-Tegel_from_the_air.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1024,
+        "height": 768,
+        "description": "Aerial view of Berlin-Tegel International Airport.",
+        "license": "CC BY 2.0",
+        "query": "Tegel airport 1948"
+      }
+    ]
+  }
+]

@@ -1,0 +1,61 @@
+[
+  {
+    "line": "When they came home, many found their neighbors had looked after their homes and pets.",
+    "candidates": [
+      {
+        "file": "Nyboder, Copenhagen.JPG",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Nyboder%2C_Copenhagen.JPG/960px-Nyboder%2C_Copenhagen.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 3336,
+        "height": 2044,
+        "description": "Nyboder, Copenhagen, Denmark",
+        "license": "CC BY-SA 4.0",
+        "query": "Copenhagen Nyboder"
+      },
+      {
+        "file": "Copenhagen Old Harbor.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Copenhagen_Old_Harbor.jpg/960px-Copenhagen_Old_Harbor.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1600,
+        "height": 1200,
+        "description": "Row of houses in the New Harbour ('Nyhavn'), Copenhagen, Denmark.New Harbour ('Nyhavn')",
+        "license": "CC BY 2.0",
+        "query": "Copenhagen old street houses"
+      },
+      {
+        "file": "Copenhagen 2018-03-18 (41434612001).jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Copenhagen_2018-03-18_%2841434612001%29.jpg/960px-Copenhagen_2018-03-18_%2841434612001%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 3585,
+        "height": 5692,
+        "description": "København / Copenhagen. I Christianshavn.",
+        "license": "CC BY-SA 2.0",
+        "query": "Copenhagen colorful houses"
+      },
+      {
+        "file": "Nyboder, Copengagen 02.JPG",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Nyboder%2C_Copengagen_02.JPG/960px-Nyboder%2C_Copengagen_02.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 3376,
+        "height": 2264,
+        "description": "Nyboder, Copenhagen, Denmark",
+        "license": "CC BY-SA 4.0",
+        "query": "Copenhagen Nyboder"
+      },
+      {
+        "file": "Copenhagen Zoo - Gamle Elefanthus.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/d/da/Copenhagen_Zoo_-_Gamle_Elefanthus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 800,
+        "height": 600,
+        "description": "The Old Elephant House in Copenhagen Zoo",
+        "license": "CC BY 2.0",
+        "query": "Copenhagen old street houses"
+      },
+      {
+        "file": "Copenhagen 2018-03-18 (41434610031).jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Copenhagen_2018-03-18_%2841434610031%29.jpg/960px-Copenhagen_2018-03-18_%2841434610031%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 4000,
+        "height": 6000,
+        "description": "København / Copenhagen. I Christianshavn.",
+        "license": "CC BY-SA 2.0",
+        "query": "Copenhagen colorful houses"
+      }
+    ]
+  }
+]

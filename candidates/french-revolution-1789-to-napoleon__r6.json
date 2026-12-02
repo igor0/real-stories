@@ -1,0 +1,61 @@
+[
+  {
+    "line": "Then they took it apart, stone by stone!",
+    "candidates": [
+      {
+        "file": "Place de la Bastille depuis l'Opéra.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Place_de_la_Bastille_depuis_l%27Op%C3%A9ra.jpg/960px-Place_de_la_Bastille_depuis_l%27Op%C3%A9ra.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 6000,
+        "height": 4000,
+        "description": "Place de la Bastille depuis l'Opéra, avril 2021",
+        "license": "CC BY-SA 4.0",
+        "query": "Place de la Bastille"
+      },
+      {
+        "file": "Carnavalet - Modèle réduit de la Bastille 03.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Carnavalet_-_Mod%C3%A8le_r%C3%A9duit_de_la_Bastille_03.jpg/960px-Carnavalet_-_Mod%C3%A8le_r%C3%A9duit_de_la_Bastille_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 4716,
+        "height": 2653,
+        "description": "",
+        "license": "CC BY-SA 3.0",
+        "query": "Bastille stone model"
+      },
+      {
+        "file": "Models of fortress of la Bastille, Carnavalet Museum, Paris August 2013.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Models_of_fortress_of_la_Bastille%2C_Carnavalet_Museum%2C_Paris_August_2013.jpg/960px-Models_of_fortress_of_la_Bastille%2C_Carnavalet_Museum%2C_Paris_August_2013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 4272,
+        "height": 2848,
+        "description": "Models of fortress of la Bastille, Carnavalet Museum, Paris, France.",
+        "license": "CC BY 2.0",
+        "query": "Bastille fortress model"
+      },
+      {
+        "file": "Place de la Bastille - ICM.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Place_de_la_Bastille_-_ICM.jpg/960px-Place_de_la_Bastille_-_ICM.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 2680,
+        "height": 2680,
+        "description": "Place de la Bastille, in Paris. Intentional Camera Movement.",
+        "license": "CC BY-SA 4.0",
+        "query": "Place de la Bastille"
+      },
+      {
+        "file": "Carnavalet - Modèle réduit de la Bastille 02.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Carnavalet_-_Mod%C3%A8le_r%C3%A9duit_de_la_Bastille_02.jpg/960px-Carnavalet_-_Mod%C3%A8le_r%C3%A9duit_de_la_Bastille_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 5184,
+        "height": 3456,
+        "description": "",
+        "license": "CC BY-SA 4.0",
+        "query": "Bastille stone model"
+      },
+      {
+        "file": "La Bastille (oeuvre exécutée dans un bloc de pierre provenant de la Bastille), S503(52).jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/La_Bastille_%28oeuvre_ex%C3%A9cut%C3%A9e_dans_un_bloc_de_pierre_provenant_de_la_Bastille%29%2C_S503%2852%29.jpg/960px-La_Bastille_%28oeuvre_ex%C3%A9cut%C3%A9e_dans_un_bloc_de_pierre_provenant_de_la_Bastille%29%2C_S503%2852%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 4741,
+        "height": 3543,
+        "description": "Auteur(s): Anonyme, sculpteur Palloy, Pierre-François (23–01–1755 — 1–1755 - 19–01–1835), entrepreneur Palloy, Pierre-François (23–01–1755 — 1–1755 - 19–01–1835",
+        "license": "CC0",
+        "query": "Bastille fortress model"
+      }
+    ]
+  }
+]

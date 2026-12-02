@@ -1,0 +1,61 @@
+[
+  {
+    "line": "The rescue was planned from secret tunnels inside the white cliffs of England.",
+    "candidates": [
+      {
+        "file": "Dover Castle, secret wartime tunnels - geograph.org.uk - 2137840.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Dover_Castle%2C_secret_wartime_tunnels_-_geograph.org.uk_-_2137840.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 640,
+        "height": 428,
+        "description": "Dover Castle, secret wartime tunnels",
+        "license": "CC BY-SA 2.0",
+        "query": "Dover Castle secret wartime tunnels"
+      },
+      {
+        "file": "Dover Castle from the north.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Dover_Castle_from_the_north.jpg/960px-Dover_Castle_from_the_north.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 4896,
+        "height": 3264,
+        "description": "A northern view of Dover Castle showing the Great Tower, the Inner Curtain Wall, the Godsfoe Tower, the Treasurer's Tower and the Constable's Gate. The castle i",
+        "license": "CC BY-SA 4.0",
+        "query": "Dover Castle tunnels"
+      },
+      {
+        "file": "Dover White Cliffs 9.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Dover_White_Cliffs_9.jpg/960px-Dover_White_Cliffs_9.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 5400,
+        "height": 3600,
+        "description": "White Cliffs of Dover, Kent, UK.",
+        "license": "CC BY-SA 4.0",
+        "query": "White Cliffs of Dover"
+      },
+      {
+        "file": "Visitor entrance to the secret wartime tunnels - geograph.org.uk - 1600033.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/9/90/Visitor_entrance_to_the_secret_wartime_tunnels_-_geograph.org.uk_-_1600033.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 480,
+        "height": 640,
+        "description": "Visitor entrance to the secret wartime tunnels Guided tours explore the labyrinth of tunnels built into the white cliffs below Dover Castle. In World War II thi",
+        "license": "CC BY-SA 2.0",
+        "query": "Dover Castle secret wartime tunnels"
+      },
+      {
+        "file": "Dover Castle - Henry II's Great Tower.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Dover_Castle_-_Henry_II%27s_Great_Tower.jpg/960px-Dover_Castle_-_Henry_II%27s_Great_Tower.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 3873,
+        "height": 2822,
+        "description": "Henry II's Great Tower (the keep) in Dover Castle, Kent. The castle is a grade I listed building in England",
+        "license": "CC BY-SA 4.0",
+        "query": "Dover Castle tunnels"
+      },
+      {
+        "file": "Dover White Cliffs 6.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Dover_White_Cliffs_6.jpg/960px-Dover_White_Cliffs_6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 5300,
+        "height": 3440,
+        "description": "Dead Man's Cove, White Cliffs of Dover, Kent, UK.",
+        "license": "CC BY-SA 4.0",
+        "query": "White Cliffs of Dover"
+      }
+    ]
+  }
+]

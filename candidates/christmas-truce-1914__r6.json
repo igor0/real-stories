@@ -1,0 +1,61 @@
+[
+  {
+    "line": "They showed each other photos of their families.",
+    "candidates": [
+      {
+        "file": "Maria Erlandsdotter Åhlin (1856) & family c 1908.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Maria_Erlandsdotter_%C3%85hlin_%281856%29_%26_family_c_1908.jpg/960px-Maria_Erlandsdotter_%C3%85hlin_%281856%29_%26_family_c_1908.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 969,
+        "height": 656,
+        "description": "Maria Erlandsdotter Åhlin (1856-1931), husband Johannes Åhlin (left), daughter Ingeborg (Fredriksson) &amp; son Axel Åhlin, as released by image owner FamSACPla",
+        "license": "Public domain",
+        "query": "vintage family photograph 1910s"
+      },
+      {
+        "file": "Sebald in Sepia 06.JPG",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Sebald_in_Sepia_06.JPG/960px-Sebald_in_Sepia_06.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 3648,
+        "height": 2736,
+        "description": "Die Sebalder Altstadt in Sepiatönen fotografisch erfasst im August 2011",
+        "license": "CC BY-SA 3.0",
+        "query": "sepia family photograph"
+      },
+      {
+        "file": "Inupiat Family from Noatak, Alaska, 1929, Edward S. Curtis (restored).jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Inupiat_Family_from_Noatak%2C_Alaska%2C_1929%2C_Edward_S._Curtis_%28restored%29.jpg/960px-Inupiat_Family_from_Noatak%2C_Alaska%2C_1929%2C_Edward_S._Curtis_%28restored%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 3751,
+        "height": 2872,
+        "description": "A family portrait of an Inupiat Eskimo mother, father, and son. Photographed in Noatak, Alaska, circa 1929. From The North American Indian, by Edward S. Curtis.",
+        "license": "Public domain",
+        "query": "old family portrait photograph"
+      },
+      {
+        "file": "Historical Independence Day procession in Monrovia, Liberia (vintage photograph).jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Historical_Independence_Day_procession_in_Monrovia%2C_Liberia_%28vintage_photograph%29.jpg/960px-Historical_Independence_Day_procession_in_Monrovia%2C_Liberia_%28vintage_photograph%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 3840,
+        "height": 2560,
+        "description": "Historical black-and-white photograph of a grand Independence Day procession in Monrovia, Liberia. The image shows a large crowd gathered on a public ground or ",
+        "license": "CC BY 4.0",
+        "query": "vintage family photograph 1910s"
+      },
+      {
+        "file": "Sauk Indian family by Frank Rinehart 1899.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Sauk_Indian_family_by_Frank_Rinehart_1899.jpg/960px-Sauk_Indian_family_by_Frank_Rinehart_1899.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 3631,
+        "height": 4482,
+        "description": "Sauk (or Sac) Native American family photographed by Frank Rinehart (1861-1928)",
+        "license": "Public domain",
+        "query": "sepia family photograph"
+      },
+      {
+        "file": "Queen Victoria surrounded by her family - Coburg, 1894 (1 of 2).jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Queen_Victoria_surrounded_by_her_family_-_Coburg%2C_1894_%281_of_2%29.jpg/960px-Queen_Victoria_surrounded_by_her_family_-_Coburg%2C_1894_%281_of_2%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 3721,
+        "height": 3945,
+        "description": "Queen Victoria surrounded by her entire family, that reigned across the entire Europe. It is a royal family group photograph at Coburg, into the Palais Edinburg",
+        "license": "Public domain",
+        "query": "old family portrait photograph"
+      }
+    ]
+  }
+]

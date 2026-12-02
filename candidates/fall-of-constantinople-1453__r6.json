@@ -1,0 +1,61 @@
+[
+  {
+    "line": "Scholars fled to Italy with old books, helping start a new time of art and science.",
+    "candidates": [
+      {
+        "file": "Byzantine Greek Manuscript Seleucus.JPG",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Byzantine_Greek_Manuscript_Seleucus.JPG/960px-Byzantine_Greek_Manuscript_Seleucus.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 2334,
+        "height": 2887,
+        "description": "A fourteenth-century miniature Greek manuscript depicting Seleucus, scenes from the life of Alexander the Great, In this illustration Seleucus marches with his ",
+        "license": "Public domain",
+        "query": "Byzantine manuscript"
+      },
+      {
+        "file": "Simplicius Commentary on Aristotle De Caelo.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Simplicius_Commentary_on_Aristotle_De_Caelo.jpg/960px-Simplicius_Commentary_on_Aristotle_De_Caelo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1141,
+        "height": 1699,
+        "description": "Commentatary on Aristotle's De caelo by Simplicius of Cilicia (sixth century AD). This manuscript is signed by a former owner, Cardinal Bessarion, whose househo",
+        "license": "Public domain",
+        "query": "Greek manuscript Bessarion"
+      },
+      {
+        "file": "Biblioteca Marciana a Venezia facciata sud.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Biblioteca_Marciana_a_Venezia_facciata_sud.jpg/960px-Biblioteca_Marciana_a_Venezia_facciata_sud.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 4328,
+        "height": 6691,
+        "description": "South Facade of the Biblioteca Marciana in Venice.",
+        "license": "CC BY-SA 3.0",
+        "query": "Biblioteca Marciana"
+      },
+      {
+        "file": "Byzantine Greek Alexander Manuscript Bracca.JPG",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Byzantine_Greek_Alexander_Manuscript_Bracca.JPG/960px-Byzantine_Greek_Alexander_Manuscript_Bracca.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 2122,
+        "height": 2788,
+        "description": "A fourteenth-century miniature Greek manuscript depicting scenes from the life of Alexander the Great. Alexander reinforced his outposts with many thousands of ",
+        "license": "Public domain",
+        "query": "Byzantine manuscript"
+      },
+      {
+        "file": "Minuscule 205 (Gregory-Aland).jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Minuscule_205_%28Gregory-Aland%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 960,
+        "height": 1380,
+        "description": "Manuscript of the Greek Bible. The beginning of the Gospel of Matthew.",
+        "license": "Public domain",
+        "query": "Greek manuscript Bessarion"
+      },
+      {
+        "file": "(Venice) Biblioteca Nazionale Marciana - Maine entrance.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/%28Venice%29_Biblioteca_Nazionale_Marciana_-_Maine_entrance.jpg/960px-%28Venice%29_Biblioteca_Nazionale_Marciana_-_Maine_entrance.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 4929,
+        "height": 7842,
+        "description": "",
+        "license": "Public domain",
+        "query": "Biblioteca Marciana"
+      }
+    ]
+  }
+]
