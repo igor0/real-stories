@@ -3114,6 +3114,18 @@ window.PAGE_IMAGES = {
       "width": 2240
     },
     {
+      "article": "File:Ludwig van Beethoven über Julie Guicciardi spätere Gallenberg.jpg",
+      "credit": "Ludwig van Beethoven",
+      "description": "Ludwig van Beethoven (1770–1827): Konversationsheft D. 10, fol. 44 f. Der Komponist berichtet seinem Adlatus Anton Schindler (1795–1864) über seine Klavierschülerin Julie Gräfin Guicciardi (1782–1856)",
+      "file": "Ludwig van Beethoven über Julie Guicciardi spätere Gallenberg.jpg",
+      "height": 1409,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ludwig_van_Beethoven_%C3%BCber_Julie_Guicciardi_sp%C3%A4tere_Gallenberg.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Ludwig_van_Beethoven_%C3%BCber_Julie_Guicciardi_sp%C3%A4tere_Gallenberg.jpg/960px-Ludwig_van_Beethoven_%C3%BCber_Julie_Guicciardi_sp%C3%A4tere_Gallenberg.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/90/Ludwig_van_Beethoven_%C3%BCber_Julie_Guicciardi_sp%C3%A4tere_Gallenberg.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2726
+    },
+    {
       "article": "File:Beethoven - Autograph of the Quartet no. 13, III, 71-72.jpg",
       "credit": "Ludwig van Beethoven",
       "description": "Manuscript MS-34 of the BnF, folio 11v, detail : Autograph score of Beethoven's XIIIth Quartet, 3rd movement, bars 71 and 72.",
@@ -3898,6 +3910,18 @@ window.PAGE_IMAGES = {
       "width": 437
     },
     {
+      "article": "File:The \"Tusculum portrait\", a rare bust of Julius Caesar in his lifetime, 45 - 43 BC, Moi, Auguste, Empereur de Rome exhibition, Grand Palais, Paris - 14628246546.jpg",
+      "credit": "Following Hadrian",
+      "description": "Turin, Museum of Antiquities.",
+      "file": "The \"Tusculum portrait\", a rare bust of Julius Caesar in his lifetime, 45 - 43 BC, Moi, Auguste, Empereur de Rome exhibition, Grand Palais, Paris - 14628246546.jpg",
+      "height": 4595,
+      "license": "CC BY-SA 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_%22Tusculum_portrait%22,_a_rare_bust_of_Julius_Caesar_in_his_lifetime,_45_-_43_BC,_Moi,_Auguste,_Empereur_de_Rome_exhibition,_Grand_Palais,_Paris_-_14628246546.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/The_%22Tusculum_portrait%22%2C_a_rare_bust_of_Julius_Caesar_in_his_lifetime%2C_45_-_43_BC%2C_Moi%2C_Auguste%2C_Empereur_de_Rome_exhibition%2C_Grand_Palais%2C_Paris_-_14628246546.jpg/960px-thumbnail.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/The_%22Tusculum_portrait%22%2C_a_rare_bust_of_Julius_Caesar_in_his_lifetime%2C_45_-_43_BC%2C_Moi%2C_Auguste%2C_Empereur_de_Rome_exhibition%2C_Grand_Palais%2C_Paris_-_14628246546.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2981
+    },
+    {
       "article": "File:Leap Day 2.png",
       "credit": "Sanu N",
       "description": "February 29 Leap day",
@@ -4302,6 +4326,18 @@ window.PAGE_IMAGES = {
       "width": 2395
     },
     {
+      "article": "File:Kakaopulver.jpg",
+      "credit": "Jakob Richter",
+      "description": "Löffel mit Instant-Kakaopulver für die Zubereitung mit Milch.",
+      "file": "Kakaopulver.jpg",
+      "height": 488,
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kakaopulver.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/7/71/Kakaopulver.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/71/Kakaopulver.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 640
+    },
+    {
       "article": "File:2023 Baton kokosowy Knoppers (2).jpg",
       "credit": "Jacek Halicki",
       "description": "Knoppers coconut bar",
@@ -4312,6 +4348,18 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/2023_Baton_kokosowy_Knoppers_%282%29.jpg/960px-2023_Baton_kokosowy_Knoppers_%282%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "url": "https://upload.wikimedia.org/wikipedia/commons/3/34/2023_Baton_kokosowy_Knoppers_%282%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 4389
+    },
+    {
+      "article": "File:Machine à conchage (conche) au MUSCO 2022.JPG",
+      "credit": "Benoît Prieur",
+      "description": "Machine à conchage (conche) au MUSCO 2022. Permet d'homogénéiser le cacao encore rugueux. Fabricant Carle & Montanari (Italie).",
+      "file": "Machine à conchage (conche) au MUSCO 2022.JPG",
+      "height": 2871,
+      "license": "CC0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Machine_%C3%A0_conchage_(conche)_au_MUSCO_2022.JPG",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Machine_%C3%A0_conchage_%28conche%29_au_MUSCO_2022.JPG/960px-Machine_%C3%A0_conchage_%28conche%29_au_MUSCO_2022.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/83/Machine_%C3%A0_conchage_%28conche%29_au_MUSCO_2022.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2508
     },
     {
       "article": "File:Rocky Mountain chocolates.jpg",
@@ -5846,6 +5894,18 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Edison_tinfoil_Kruesi_phonograph_%28replica%29.jpg/960px-Edison_tinfoil_Kruesi_phonograph_%28replica%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "url": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Edison_tinfoil_Kruesi_phonograph_%28replica%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 2905
+    },
+    {
+      "article": "File:Dictation using cylinder phonograph.png",
+      "credit": "The drawing is signed, 'Electrical World, N.Y.'",
+      "description": "Woodcut of the use of an early wax cylinder phonograph, or gramophone, for dictation. Although the phonograph was first invented by Thomas A. Edison, the source text says this was a machine called the",
+      "file": "Dictation using cylinder phonograph.png",
+      "height": 732,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dictation_using_cylinder_phonograph.png",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Dictation_using_cylinder_phonograph.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Dictation_using_cylinder_phonograph.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 710
     },
     {
       "article": "File:Lamb 09807-a.jpg",
@@ -7700,6 +7760,18 @@ window.PAGE_IMAGES = {
       "width": 1836
     },
     {
+      "article": "File:HMS 'Assistance' in the ice RMG BHC4239.tiff",
+      "credit": "Thomas Sewell Robins",
+      "description": "HMS 'Assistance' in the ice In 1845, Sir John Franklin and his two ships, 'Erebus' and 'Terror', disappeared in the Canadian Arctic during their search for the North-West Passage from the Atlantic to ",
+      "file": "HMS 'Assistance' in the ice RMG BHC4239.tiff",
+      "height": 3099,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:HMS_%27Assistance%27_in_the_ice_RMG_BHC4239.tiff",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/HMS_%27Assistance%27_in_the_ice_RMG_BHC4239.tiff/lossy-page1-960px-HMS_%27Assistance%27_in_the_ice_RMG_BHC4239.tiff.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e6/HMS_%27Assistance%27_in_the_ice_RMG_BHC4239.tiff?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 4518
+    },
+    {
       "article": "File:The hammer and Chisel.jpg",
       "credit": "Jayaseerlourdhuraj",
       "description": "This media file was uploaded as a part of the TamilWiki Media Contest.",
@@ -9110,6 +9182,18 @@ window.PAGE_IMAGES = {
       "width": 1066
     },
     {
+      "article": "File:The construction of the great sewage tunnels, near old Ford, Wellcome V0020257.jpg",
+      "credit": "",
+      "description": "The construction of the great sewage tunnels, near old Ford, Bow. Wood engraving. Iconographic Collections",
+      "file": "The construction of the great sewage tunnels, near old Ford, Wellcome V0020257.jpg",
+      "height": 2544,
+      "license": "CC BY 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_construction_of_the_great_sewage_tunnels,_near_old_Ford,_Wellcome_V0020257.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/The_construction_of_the_great_sewage_tunnels%2C_near_old_Ford%2C_Wellcome_V0020257.jpg/960px-The_construction_of_the_great_sewage_tunnels%2C_near_old_Ford%2C_Wellcome_V0020257.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/ac/The_construction_of_the_great_sewage_tunnels%2C_near_old_Ford%2C_Wellcome_V0020257.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3319
+    },
+    {
       "article": "File:Beam engines at Crossness - geograph.org.uk - 6134485.jpg",
       "credit": "Marathon",
       "description": "Beam engines at Crossness",
@@ -9120,6 +9204,18 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Beam_engines_at_Crossness_-_geograph.org.uk_-_6134485.jpg/960px-Beam_engines_at_Crossness_-_geograph.org.uk_-_6134485.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "url": "https://upload.wikimedia.org/wikipedia/commons/9/91/Beam_engines_at_Crossness_-_geograph.org.uk_-_6134485.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 4000
+    },
+    {
+      "article": "File:Victoria Embankment Gardens path.jpg",
+      "credit": "JRennocks",
+      "description": "Victoria Embankment Gardens, London",
+      "file": "Victoria Embankment Gardens path.jpg",
+      "height": 2988,
+      "license": "CC BY 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Victoria_Embankment_Gardens_path.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Victoria_Embankment_Gardens_path.jpg/960px-Victoria_Embankment_Gardens_path.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Victoria_Embankment_Gardens_path.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 5312
     },
     {
       "article": "File:Thames Panorama, London - June 2009.jpg",
@@ -12444,6 +12540,18 @@ window.PAGE_IMAGES = {
       "width": 3008
     },
     {
+      "article": "File:Paris institut national des jeunes aveugles.jpg",
+      "credit": "Ralf.treinen",
+      "description": "L'institut national des jeunes aveugles à Paris, façade vers le boulevard des Invalides",
+      "file": "Paris institut national des jeunes aveugles.jpg",
+      "height": 3300,
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Paris_institut_national_des_jeunes_aveugles.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Paris_institut_national_des_jeunes_aveugles.jpg/960px-Paris_institut_national_des_jeunes_aveugles.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/95/Paris_institut_national_des_jeunes_aveugles.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 4400
+    },
+    {
       "article": "File:Tales of the Birds by William Warde Fowler - embossed cover.jpg",
       "credit": "William Warde Fowler",
       "description": "Embossed cover of the second (1889) edition of Tales of the Birds, an 1888 book by William Warde Fowler.",
@@ -13780,6 +13888,18 @@ window.PAGE_IMAGES = {
       "width": 1584
     },
     {
+      "article": "File:Florence - David - tête.jpg",
+      "credit": "Eusebius",
+      "description": "The marble copy of Michelangelo's David in the Piazza della Signoria in Florence.",
+      "file": "Florence - David - tête.jpg",
+      "height": 2500,
+      "license": "CC BY 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Florence_-_David_-_t%C3%AAte.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Florence_-_David_-_t%C3%AAte.jpg/960px-Florence_-_David_-_t%C3%AAte.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Florence_-_David_-_t%C3%AAte.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3750
+    },
+    {
       "article": "File:Sistina-interno.jpg",
       "credit": "The original uploader was Snowdog at Italian Wikipedia.",
       "description": "The Sistine Chapel, Vatican City",
@@ -13826,6 +13946,18 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/The_Creation_of_Adam_perspective_fix.jpg/960px-The_Creation_of_Adam_perspective_fix.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "url": "https://upload.wikimedia.org/wikipedia/commons/2/29/The_Creation_of_Adam_perspective_fix.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 3572
+    },
+    {
+      "article": "File:'Delphic Sibyl Sistine Chapel ceiling' by Michelangelo JBU38.jpg",
+      "credit": "Jörg Bittner Unna",
+      "description": "Delphic Sibyl, Detail, fresco painted by Michelangelo (1475-1564), Sistine Chapel Ceiling (1508-1512) Rome, Vatican",
+      "file": "'Delphic Sibyl Sistine Chapel ceiling' by Michelangelo JBU38.jpg",
+      "height": 3435,
+      "license": "CC BY 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%27Delphic_Sibyl_Sistine_Chapel_ceiling%27_by_Michelangelo_JBU38.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/%27Delphic_Sibyl_Sistine_Chapel_ceiling%27_by_Michelangelo_JBU38.jpg/960px-%27Delphic_Sibyl_Sistine_Chapel_ceiling%27_by_Michelangelo_JBU38.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e5/%27Delphic_Sibyl_Sistine_Chapel_ceiling%27_by_Michelangelo_JBU38.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 5152
     },
     {
       "article": "File:...Look waay up (3576819643).jpg",
@@ -14084,6 +14216,18 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/A_collection_of_Ancient_Greek_silver_coins.jpg/960px-A_collection_of_Ancient_Greek_silver_coins.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "url": "https://upload.wikimedia.org/wikipedia/commons/3/3c/A_collection_of_Ancient_Greek_silver_coins.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 2768
+    },
+    {
+      "article": "File:Chinese cash coins a.jpg",
+      "credit": "5snake5",
+      "description": "Ancient Chinese coins or reproductions of unknown origin.",
+      "file": "Chinese cash coins a.jpg",
+      "height": 2809,
+      "license": "CC0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chinese_cash_coins_a.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Chinese_cash_coins_a.jpg/960px-Chinese_cash_coins_a.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/69/Chinese_cash_coins_a.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3943
     },
     {
       "article": "File:Yuan dynasty banknote with its printing plate 1287.jpg",
@@ -17776,6 +17920,18 @@ window.PAGE_IMAGES = {
       "width": 2705
     },
     {
+      "article": "File:Cherokee Syllabary Chart.png",
+      "credit": "Mattie.walkerr",
+      "description": "A detailed chart of the Cherokee Syllabary including the consonants and vowels.",
+      "file": "Cherokee Syllabary Chart.png",
+      "height": 856,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cherokee_Syllabary_Chart.png",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Cherokee_Syllabary_Chart.png/960px-Cherokee_Syllabary_Chart.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Cherokee_Syllabary_Chart.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1325
+    },
+    {
       "article": "File:Sequoyah painting.jpg",
       "credit": "Henry Inman / After Charles Bird King",
       "description": "Oil on canvas painting of Sequoyah with a tablet depicting his writing system for the Cherokee language. Original size without frame 76.8×64.1 cm.",
@@ -19444,6 +19600,18 @@ window.PAGE_IMAGES = {
       "width": 589
     },
     {
+      "article": "File:The seated scribe-E 3023-IMG 4267-gradient-contrast.jpg",
+      "credit": "Rama",
+      "description": "پیکر کاتب نشسته-از تندیس های غیر آیینی مصر که در زمان خفرن پادشاه سلسله کهن ساخته شده",
+      "file": "The seated scribe-E 3023-IMG 4267-gradient-contrast.jpg",
+      "height": 5000,
+      "license": "CC BY-SA 3.0 fr",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_seated_scribe-E_3023-IMG_4267-gradient-contrast.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/The_seated_scribe-E_3023-IMG_4267-gradient-contrast.jpg/960px-The_seated_scribe-E_3023-IMG_4267-gradient-contrast.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/6f/The_seated_scribe-E_3023-IMG_4267-gradient-contrast.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 5000
+    },
+    {
       "article": "File:Proto-sinaitic-phoenician-latin-alphabet.jpg",
       "credit": "Rozemarijn vanL",
       "description": "proto sinaitic, phoenician and latin script, alphabet - development, table",
@@ -19566,6 +19734,18 @@ window.PAGE_IMAGES = {
       "width": 640
     },
     {
+      "article": "File:Penny farthings, Cyclingworld Europe 2024, Meerbusch (P1170888).jpg",
+      "credit": "Matti Blume",
+      "description": "Penny farthings at Cyclingworld Europe 2024 in Meerbusch",
+      "file": "Penny farthings, Cyclingworld Europe 2024, Meerbusch (P1170888).jpg",
+      "height": 3371,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Penny_farthings,_Cyclingworld_Europe_2024,_Meerbusch_(P1170888).jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Penny_farthings%2C_Cyclingworld_Europe_2024%2C_Meerbusch_%28P1170888%29.jpg/960px-Penny_farthings%2C_Cyclingworld_Europe_2024%2C_Meerbusch_%28P1170888%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Penny_farthings%2C_Cyclingworld_Europe_2024%2C_Meerbusch_%28P1170888%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 4495
+    },
+    {
       "article": "File:Abgestelltes Kinder-Laufrad (nah).jpg",
       "credit": "August Geyler",
       "description": "Children's balance bike parked in Herbartstraße. It was secured with a bicycle lock on a bicycle handle next to the newly built gymnasium of the »Ernst-Pinkert« Primary School in 2023.",
@@ -19602,6 +19782,18 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Types_of_Potatoes_in_Peru.jpg/960px-Types_of_Potatoes_in_Peru.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Types_of_Potatoes_in_Peru.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 4000
+    },
+    {
+      "article": "File:Chuño.jpg",
+      "credit": "Eric in SF",
+      "description": "One of the most common methods of preserving potatoes in the high Andes is to freeze dry them outdoors. Solanum × juzepczukii hybrid or Solanum × curtilobum hybrid For sale at the small market in Pauc",
+      "file": "Chuño.jpg",
+      "height": 1835,
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chu%C3%B1o.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Chu%C3%B1o.jpg/960px-Chu%C3%B1o.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/56/Chu%C3%B1o.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2748
     },
     {
       "article": "File:Potato flowers 2016 G1.jpg",
@@ -19700,6 +19892,18 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/e/eb/%E2%80%9CTo_the_Woods%21%E2%80%9D_Cartoon_Featuring_President_Theodore_Roosevelt_and_the_Teddy_Bear_Character_%283678707841%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
       "url": "https://upload.wikimedia.org/wikipedia/commons/e/eb/%E2%80%9CTo_the_Woods%21%E2%80%9D_Cartoon_Featuring_President_Theodore_Roosevelt_and_the_Teddy_Bear_Character_%283678707841%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 734
+    },
+    {
+      "article": "File:Teddy bear early 1900s - Smithsonian Museum of Natural History.jpg",
+      "credit": "Smithsonian Museum of Natural History",
+      "description": "Teddy bear early 1900s - Smithsonian Museum of Natural History - 2012-05-15 An original \"Teddy Bear\" from 1903, manufactured by Benjamin Michton, son of the founder of the Ideal Toy Co. This bear was ",
+      "file": "Teddy bear early 1900s - Smithsonian Museum of Natural History.jpg",
+      "height": 1000,
+      "license": "CC BY-SA 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Teddy_bear_early_1900s_-_Smithsonian_Museum_of_Natural_History.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Teddy_bear_early_1900s_-_Smithsonian_Museum_of_Natural_History.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Teddy_bear_early_1900s_-_Smithsonian_Museum_of_Natural_History.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 777
     },
     {
       "article": "File:Steiff Original Teddy um 1950.jpg",
@@ -19872,6 +20076,18 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Mona_Lisa_stolen-1911.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
       "url": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Mona_Lisa_stolen-1911.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 640
+    },
+    {
+      "article": "File:Salon carré du Louvre 1875.jpg",
+      "credit": "Lucien Przepiórski",
+      "description": "Le Salon carré du Louvre huile sur toile, 1875 par K. Lucjan Przepiorski, (Vilna 1830 ou 1832 - Paris (?) après 1898)- Exposition Proust, l'écriture et les arts, musée d'Orsay, Paris 1999. - Paris, mu",
+      "file": "Salon carré du Louvre 1875.jpg",
+      "height": 478,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Salon_carr%C3%A9_du_Louvre_1875.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Salon_carr%C3%A9_du_Louvre_1875.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Salon_carr%C3%A9_du_Louvre_1875.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 600
     },
     {
       "article": "File:Ponte Vecchio at dusk 1.JPG",
@@ -20792,6 +21008,18 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Micrograph_of_hook_and_loop_fastener%2C%28Velcro_like%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
       "url": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Micrograph_of_hook_and_loop_fastener%2C%28Velcro_like%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 384
+    },
+    {
+      "article": "File:Nylon-Garn auf zwei Spulen.jpg",
+      "credit": "GeoTrinity",
+      "description": "Nylon-Garn auf zwei Spulen und abgewickelt",
+      "file": "Nylon-Garn auf zwei Spulen.jpg",
+      "height": 566,
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nylon-Garn_auf_zwei_Spulen.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/8/84/Nylon-Garn_auf_zwei_Spulen.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/84/Nylon-Garn_auf_zwei_Spulen.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 661
     },
     {
       "article": "File:Hook and loop fastener collage.png",
@@ -21736,6 +21964,18 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/8/83/Bakhshali_manuscript_zero_detail.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
       "url": "https://upload.wikimedia.org/wikipedia/commons/8/83/Bakhshali_manuscript_zero_detail.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 498
+    },
+    {
+      "article": "File:Bodleian MS. Huntington 214 roll332 frame36.jpg",
+      "credit": "Muḥammad ibn Musa al-Khwarizmi",
+      "description": "Text pages from Algebra manuscript with geometrical solutions to two quadratic equations.",
+      "file": "Bodleian MS. Huntington 214 roll332 frame36.jpg",
+      "height": 722,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bodleian_MS._Huntington_214_roll332_frame36.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Bodleian_MS._Huntington_214_roll332_frame36.jpg/960px-Bodleian_MS._Huntington_214_roll332_frame36.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/25/Bodleian_MS._Huntington_214_roll332_frame36.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1000
     },
     {
       "article": "File:Liber abbaci magliab f124r.jpg",
