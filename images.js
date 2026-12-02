@@ -2280,6 +2280,30 @@ window.PAGE_IMAGES = {
       "width": 3749
     },
     {
+      "article": "File:(View of the workshop, with models of the Statue of Liberty - (3110144440).jpg",
+      "credit": "New York Public Library",
+      "description": "Digital ID: 1161041. [View of the workshop, with models of the Statue of Liberty in the background.]. Fernique, Albert -- Photographer. 1883 Source: Album de la construction de la Statue de la Liberte",
+      "file": "(View of the workshop, with models of the Statue of Liberty - (3110144440).jpg",
+      "height": 570,
+      "license": "No restrictions",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:(View_of_the_workshop,_with_models_of_the_Statue_of_Liberty_-_(3110144440).jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/5/53/%28View_of_the_workshop%2C_with_models_of_the_Statue_of_Liberty_-_%283110144440%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/53/%28View_of_the_workshop%2C_with_models_of_the_Statue_of_Liberty_-_%283110144440%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 760
+    },
+    {
+      "article": "File:Statue of Liberty frontal 2.jpg",
+      "credit": "Daniel Schwen",
+      "description": "View of the Statue of Liberty from Liberty Island",
+      "file": "Statue of Liberty frontal 2.jpg",
+      "height": 8048,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Statue_of_Liberty_frontal_2.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Statue_of_Liberty_frontal_2.jpg/960px-Statue_of_Liberty_frontal_2.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Statue_of_Liberty_frontal_2.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3249
+    },
+    {
       "article": "File:Statue of Liberty, NY.jpg",
       "credit": "William Warby",
       "description": "Statue of Liberty (more formally, Liberty Enlightening the World, and more colloquially, Lady Liberty) is a structure located on Liberty Island in New York Harbor, presented to the United States on th",
@@ -3186,6 +3210,18 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/9/92/C-54_landing_at_Tempelhof.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
       "url": "https://upload.wikimedia.org/wikipedia/commons/9/92/C-54_landing_at_Tempelhof.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 766
+    },
+    {
+      "article": "File:RAF C-47s at Berlin-Tegel 1948.jpg",
+      "credit": "USAF",
+      "description": "Royal Air Force Douglas C-47 Dakota transports being unloaded in the beginning days of flight operations at Berlin Tegel airport. Flight operations at Tegel began on 5 November 1948.",
+      "file": "RAF C-47s at Berlin-Tegel 1948.jpg",
+      "height": 1338,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:RAF_C-47s_at_Berlin-Tegel_1948.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/RAF_C-47s_at_Berlin-Tegel_1948.jpg/960px-RAF_C-47s_at_Berlin-Tegel_1948.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/RAF_C-47s_at_Berlin-Tegel_1948.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1798
     },
     {
       "article": "File:C-54 dropping candy during Berlin Airlift c1949.jpg",
@@ -4754,6 +4790,18 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Jimmy_Carter_Library_and_Museum_99.JPG/960px-Jimmy_Carter_Library_and_Museum_99.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "url": "https://upload.wikimedia.org/wikipedia/commons/8/83/Jimmy_Carter_Library_and_Museum_99.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 2448
+    },
+    {
+      "article": "File:Hotlineroom.jpg",
+      "credit": "White House / NSA",
+      "description": "Terminal of the Washington-Moscow Hotline in the WHCA-communications center under the East Wing of the White House. With Teletype Corp. Model 28 ASR and Siemens T63 SU12 teletype equipment, each conne",
+      "file": "Hotlineroom.jpg",
+      "height": 494,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hotlineroom.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/9/94/Hotlineroom.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/94/Hotlineroom.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 558
     }
   ],
   "d-day-weather-forecast-and-inflatable-army-1944": [
@@ -4792,6 +4840,18 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Ghost_Army_dummy_tank%2C_International_Spy_Museum.jpg/960px-Ghost_Army_dummy_tank%2C_International_Spy_Museum.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "url": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Ghost_Army_dummy_tank%2C_International_Spy_Museum.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 4032
+    },
+    {
+      "article": "File:Inflatable tank, Laxfield High Street - geograph.org.uk - 1089473.jpg",
+      "credit": "John Goldsmith",
+      "description": "Inflatable tank, Laxfield High Street Even the military suffer from inflation. At the Festival of Tolerance, commemorating the death of Protestant martyr John Noyes in 1557.",
+      "file": "Inflatable tank, Laxfield High Street - geograph.org.uk - 1089473.jpg",
+      "height": 481,
+      "license": "CC BY-SA 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Inflatable_tank,_Laxfield_High_Street_-_geograph.org.uk_-_1089473.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/2/27/Inflatable_tank%2C_Laxfield_High_Street_-_geograph.org.uk_-_1089473.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/27/Inflatable_tank%2C_Laxfield_High_Street_-_geograph.org.uk_-_1089473.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 640
     },
     {
       "article": "File:Storm clouds above the sea 2.jpg",
@@ -6304,6 +6364,18 @@ window.PAGE_IMAGES = {
       "width": 3648
     },
     {
+      "article": "File:Dover Castle, secret wartime tunnels - geograph.org.uk - 2137840.jpg",
+      "credit": "Graham Horn",
+      "description": "Dover Castle, secret wartime tunnels",
+      "file": "Dover Castle, secret wartime tunnels - geograph.org.uk - 2137840.jpg",
+      "height": 428,
+      "license": "CC BY-SA 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dover_Castle,_secret_wartime_tunnels_-_geograph.org.uk_-_2137840.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Dover_Castle%2C_secret_wartime_tunnels_-_geograph.org.uk_-_2137840.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Dover_Castle%2C_secret_wartime_tunnels_-_geograph.org.uk_-_2137840.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 640
+    },
+    {
       "article": "File:East Mole Dunkirk.jpg",
       "credit": "Paul Reed - ww2battlefields.com",
       "description": "The remains of the East Mole at Dunkirk from where many British troops were rescued during the Battle of Dunkirk",
@@ -6534,6 +6606,18 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Hagia_Sophia_Mars_2013.jpg/960px-Hagia_Sophia_Mars_2013.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "url": "https://upload.wikimedia.org/wikipedia/commons/2/22/Hagia_Sophia_Mars_2013.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 5514
+    },
+    {
+      "article": "File:Biblioteca Marciana a Venezia facciata sud.jpg",
+      "credit": "This Photo was taken by Wolfgang Moroder. Feel free to use my photos, but…",
+      "description": "South Facade of the Biblioteca Marciana in Venice.",
+      "file": "Biblioteca Marciana a Venezia facciata sud.jpg",
+      "height": 6691,
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Biblioteca_Marciana_a_Venezia_facciata_sud.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Biblioteca_Marciana_a_Venezia_facciata_sud.jpg/960px-Biblioteca_Marciana_a_Venezia_facciata_sud.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/73/Biblioteca_Marciana_a_Venezia_facciata_sud.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 4328
     }
   ],
   "fall-of-the-berlin-wall-1989": [
@@ -6560,6 +6644,18 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/09_Brandenburg_1_Grenzwachturm_Bergfelde.JPG/960px-09_Brandenburg_1_Grenzwachturm_Bergfelde.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/09_Brandenburg_1_Grenzwachturm_Bergfelde.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 4320
+    },
+    {
+      "article": "File:Fluchttunnel57.jpg",
+      "credit": "N-Lange.de",
+      "description": "Markierung des Fluchttunnel 57 in der Bernauer Straße",
+      "file": "Fluchttunnel57.jpg",
+      "height": 3061,
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fluchttunnel57.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Fluchttunnel57.jpg/960px-Fluchttunnel57.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Fluchttunnel57.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2081
     },
     {
       "article": "File:Bundesarchiv Bild 183-1989-1023-022, Leipzig, Montagsdemonstration.jpg",
@@ -6596,6 +6692,18 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1c/West_and_East_Germans_at_the_Brandenburg_Gate_in_1989.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
       "url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/West_and_East_Germans_at_the_Brandenburg_Gate_in_1989.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 661
+    },
+    {
+      "article": "File:Berlin Wall fragment, Berlin, Germany, 1961.jpg",
+      "credit": "National Museum of American History",
+      "description": "Fragment, Berlin Wall. 2011.0015.01.",
+      "file": "Berlin Wall fragment, Berlin, Germany, 1961.jpg",
+      "height": 399,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Berlin_Wall_fragment,_Berlin,_Germany,_1961.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/4/44/Berlin_Wall_fragment%2C_Berlin%2C_Germany%2C_1961.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/44/Berlin_Wall_fragment%2C_Berlin%2C_Germany%2C_1961.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 600
     },
     {
       "article": "File:East side gallery, Berlin Wall (Ank Kumar, Infosys Limited ) 07.jpg",
@@ -7838,6 +7946,18 @@ window.PAGE_IMAGES = {
       "width": 3761
     },
     {
+      "article": "File:Carnavalet - Modèle réduit de la Bastille 03.jpg",
+      "credit": "Coyau",
+      "description": "",
+      "file": "Carnavalet - Modèle réduit de la Bastille 03.jpg",
+      "height": 2653,
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Carnavalet_-_Mod%C3%A8le_r%C3%A9duit_de_la_Bastille_03.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Carnavalet_-_Mod%C3%A8le_r%C3%A9duit_de_la_Bastille_03.jpg/960px-Carnavalet_-_Mod%C3%A8le_r%C3%A9duit_de_la_Bastille_03.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/78/Carnavalet_-_Mod%C3%A8le_r%C3%A9duit_de_la_Bastille_03.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 4716
+    },
+    {
       "article": "File:Declaration of the Rights of Man and of the Citizen in 1789 cropped header.jpg",
       "credit": "Localcosmos",
       "description": "Jean-Jacques-François Le Barbier (dit l'Aîné, attribué à, 1738-1826). \"Déclaration des droits de l'homme et du citoyen. La Monarchie, tenant les chaînes brisées de la Tyrannie, et le génie de la Natio",
@@ -8412,6 +8532,30 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Dandi_Beach.jpg/960px-Dandi_Beach.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Dandi_Beach.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 4000
+    },
+    {
+      "article": "File:Salinas del Carmen 01.jpg",
+      "credit": "H. Zell",
+      "description": "Evaporation ponds, Salinas del Carmen, Fuerteventura, Canary Islands",
+      "file": "Salinas del Carmen 01.jpg",
+      "height": 4472,
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Salinas_del_Carmen_01.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Salinas_del_Carmen_01.jpg/960px-Salinas_del_Carmen_01.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/21/Salinas_del_Carmen_01.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3168
+    },
+    {
+      "article": "File:INDIAN FLAG at RED FORT.JPG",
+      "credit": "Vishal shankar",
+      "description": "This is a photo of ASI monument number",
+      "file": "INDIAN FLAG at RED FORT.JPG",
+      "height": 2448,
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:INDIAN_FLAG_at_RED_FORT.JPG",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/INDIAN_FLAG_at_RED_FORT.JPG/960px-INDIAN_FLAG_at_RED_FORT.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a6/INDIAN_FLAG_at_RED_FORT.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3264
     },
     {
       "article": "File:Charkha (spinning wheel)1.jpg",
@@ -9114,6 +9258,18 @@ window.PAGE_IMAGES = {
       "width": 2288
     },
     {
+      "article": "File:Type case with movable types for letterpress printing in the Gutenberg Museum, Mainz, Germany (48988492232).jpg",
+      "credit": "dronepicr",
+      "description": "Mainz",
+      "file": "Type case with movable types for letterpress printing in the Gutenberg Museum, Mainz, Germany (48988492232).jpg",
+      "height": 3024,
+      "license": "CC BY 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Type_case_with_movable_types_for_letterpress_printing_in_the_Gutenberg_Museum,_Mainz,_Germany_(48988492232).jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Type_case_with_movable_types_for_letterpress_printing_in_the_Gutenberg_Museum%2C_Mainz%2C_Germany_%2848988492232%29.jpg/960px-Type_case_with_movable_types_for_letterpress_printing_in_the_Gutenberg_Museum%2C_Mainz%2C_Germany_%2848988492232%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Type_case_with_movable_types_for_letterpress_printing_in_the_Gutenberg_Museum%2C_Mainz%2C_Germany_%2848988492232%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 4032
+    },
+    {
       "article": "File:Prensa de Gutenberg. Réplica..png",
       "credit": "Graferocommons",
       "description": "Réplica de la Prensa de Gutenberg conservada en el Museo de la Imprenta de El Puig (Valencia-España).",
@@ -9136,6 +9292,18 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Gutenberg_Bible%2C_New_York_Public_Library%2C_USA._Pic_01.jpg/960px-Gutenberg_Bible%2C_New_York_Public_Library%2C_USA._Pic_01.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Gutenberg_Bible%2C_New_York_Public_Library%2C_USA._Pic_01.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 3504
+    },
+    {
+      "article": "File:Printer's workshop (18th century woodcut).jpg",
+      "credit": "Unknown authorUnknown author",
+      "description": "Printer's workshop (18th century woodcut)",
+      "file": "Printer's workshop (18th century woodcut).jpg",
+      "height": 449,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Printer%27s_workshop_(18th_century_woodcut).jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/d/db/Printer%27s_workshop_%2818th_century_woodcut%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/db/Printer%27s_workshop_%2818th_century_woodcut%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 600
     },
     {
       "article": "File:Strahov knihovna Teolog 2.jpg",
@@ -9186,6 +9354,18 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/3/32/G%C3%A9n%C3%A9ral_Toussaint_Louverture.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
       "url": "https://upload.wikimedia.org/wikipedia/commons/3/32/G%C3%A9n%C3%A9ral_Toussaint_Louverture.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 457
+    },
+    {
+      "article": "File:Roots of big old tree.jpg",
+      "credit": "Paolo Neo",
+      "description": "Roots of big old tree Image from Public domain images website, http://www.public-domain-image.com/full-image/flora-plants-public-domain-images-pictures/trees-public-domain-images-pictures/roots-of-big",
+      "file": "Roots of big old tree.jpg",
+      "height": 1536,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Roots_of_big_old_tree.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Roots_of_big_old_tree.jpg/960px-Roots_of_big_old_tree.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/24/Roots_of_big_old_tree.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2048
     },
     {
       "article": "File:Citadelle Laferrière Aerial View.jpg",
@@ -9518,6 +9698,18 @@ window.PAGE_IMAGES = {
       "width": 2816
     },
     {
+      "article": "File:Frosty moonlit winter night at RAF forest - Igors Jefimovs - Panoramio.jpg",
+      "credit": "Igors Jefimovs",
+      "description": "Frosty moonlit winter night at RAF forest",
+      "file": "Frosty moonlit winter night at RAF forest - Igors Jefimovs - Panoramio.jpg",
+      "height": 683,
+      "license": "CC BY 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Frosty_moonlit_winter_night_at_RAF_forest_-_Igors_Jefimovs_-_Panoramio.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Frosty_moonlit_winter_night_at_RAF_forest_-_Igors_Jefimovs_-_Panoramio.jpg/960px-Frosty_moonlit_winter_night_at_RAF_forest_-_Igors_Jefimovs_-_Panoramio.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/21/Frosty_moonlit_winter_night_at_RAF_forest_-_Igors_Jefimovs_-_Panoramio.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1024
+    },
+    {
       "article": "File:Harriet Tubman Civil War Woodcut.jpg",
       "credit": "John G. Darby, illustrator; W.J. Moses, printer; stereotyped by Dennis Bro's…",
       "description": "A woodcut image of Harriet Tubman",
@@ -9528,6 +9720,18 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Harriet_Tubman_Civil_War_Woodcut.jpg/960px-Harriet_Tubman_Civil_War_Woodcut.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "url": "https://upload.wikimedia.org/wikipedia/commons/5/58/Harriet_Tubman_Civil_War_Woodcut.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 1677
+    },
+    {
+      "article": "File:Combahee4opt.jpg",
+      "credit": "Jeff Grigg",
+      "description": "Combahee River view from Tar Bluff",
+      "file": "Combahee4opt.jpg",
+      "height": 248,
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Combahee4opt.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/1/11/Combahee4opt.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/11/Combahee4opt.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 330
     },
     {
       "article": "File:Emancipation Proclamation, 01-01-1863 (Page 5 of 5) (3695345254).jpg",
@@ -9896,6 +10100,18 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Camomille_sauvage_%28Matricaria_chamomilla%29%2C_coquelicots_%28Papaver_rhoeas%29_au_bord_d%27un_champ_d%27orge_%28Hordeum_vulgare%29.jpg/960px-Camomille_sauvage_%28Matricaria_chamomilla%29%2C_coquelicots_%28Papaver_rhoeas%29_au_bord_d%27un_champ_d%27orge_%28Hordeum_vulgare%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "url": "https://upload.wikimedia.org/wikipedia/commons/7/72/Camomille_sauvage_%28Matricaria_chamomilla%29%2C_coquelicots_%28Papaver_rhoeas%29_au_bord_d%27un_champ_d%27orge_%28Hordeum_vulgare%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 5994
+    },
+    {
+      "article": "File:A vintage Canadian Vetcraft Remembrance Poppy.jpg",
+      "credit": "Heatherannej",
+      "description": "A vintage Canadian Vetcraft Remembrance Poppy.",
+      "file": "A vintage Canadian Vetcraft Remembrance Poppy.jpg",
+      "height": 3562,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_vintage_Canadian_Vetcraft_Remembrance_Poppy.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/A_vintage_Canadian_Vetcraft_Remembrance_Poppy.jpg/960px-A_vintage_Canadian_Vetcraft_Remembrance_Poppy.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/42/A_vintage_Canadian_Vetcraft_Remembrance_Poppy.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3456
     }
   ],
   "hubble-andromeda-var-1923": [
@@ -10548,6 +10764,18 @@ window.PAGE_IMAGES = {
       "width": 864
     },
     {
+      "article": "File:Pacific Coast Peru (147410929).jpeg",
+      "credit": "Harald Johnsen",
+      "description": "500px provided description: Pacific Coast Peru []",
+      "file": "Pacific Coast Peru (147410929).jpeg",
+      "height": 995,
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pacific_Coast_Peru_(147410929).jpeg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Pacific_Coast_Peru_%28147410929%29.jpeg/960px-Pacific_Coast_Peru_%28147410929%29.jpeg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Pacific_Coast_Peru_%28147410929%29.jpeg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2048
+    },
+    {
       "article": "File:Inca Quipu.jpg",
       "credit": "Claus Ableiter nur hochgeladen aus enWiki",
       "description": "An Inca quipu, from the Larco Museum in Lima",
@@ -10558,6 +10786,18 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Inca_Quipu.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
       "url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Inca_Quipu.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 625
+    },
+    {
+      "article": "File:Ollantaytambo granaries Stevage.jpg",
+      "credit": "Stevage",
+      "description": "Ruins of granaries on the hillside over en:Ollantaytambo. Reportedly grain was tipped in the uphill window, then removed from the downhill side.",
+      "file": "Ollantaytambo granaries Stevage.jpg",
+      "height": 1727,
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ollantaytambo_granaries_Stevage.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Ollantaytambo_granaries_Stevage.jpg/960px-Ollantaytambo_granaries_Stevage.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/88/Ollantaytambo_granaries_Stevage.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3027
     },
     {
       "article": "File:Calle Inca Roca - Cusco - Peru - dry stone wall.jpg",
@@ -11800,6 +12040,30 @@ window.PAGE_IMAGES = {
       "width": 620
     },
     {
+      "article": "File:Aerial screw Da Vinci.jpg",
+      "credit": "This illustration was made by Citron You must credit this : Citron /…",
+      "description": "Aerial screw by Leonardo da Vinci 1",
+      "file": "Aerial screw Da Vinci.jpg",
+      "height": 1125,
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aerial_screw_Da_Vinci.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Aerial_screw_Da_Vinci.jpg/960px-Aerial_screw_Da_Vinci.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Aerial_screw_Da_Vinci.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1500
+    },
+    {
+      "article": "File:Leonardo flying machine.JPG",
+      "credit": "TTaylor",
+      "description": "V&A flying machine by Leonardo",
+      "file": "Leonardo flying machine.JPG",
+      "height": 910,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Leonardo_flying_machine.JPG",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Leonardo_flying_machine.JPG/960px-Leonardo_flying_machine.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Leonardo_flying_machine.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1061
+    },
+    {
       "article": "File:Conical Parachute, 1470s, British Museum Add. MSS 34,113, fol. 200v.jpg",
       "credit": "Francesco di Giorgio Martini",
       "description": "First known depiction of a parachute. The drawing (British Library Additional Manuscript 34,113, folio 200v.) comes from Italy and is dated at the 1470s, thus slightly preceding Leonardo da Vinci's pa",
@@ -12778,6 +13042,18 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Empty_classroom_2020.jpg/960px-Empty_classroom_2020.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Empty_classroom_2020.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 3777
+    },
+    {
+      "article": "File:Anna Green Winslow's diary entry in handwriting.png",
+      "credit": "Anna Green Winslow",
+      "description": "a photo of an entry in Anna Green Winslow's diary",
+      "file": "Anna Green Winslow's diary entry in handwriting.png",
+      "height": 484,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Anna_Green_Winslow%27s_diary_entry_in_handwriting.png",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Anna_Green_Winslow%27s_diary_entry_in_handwriting.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Anna_Green_Winslow%27s_diary_entry_in_handwriting.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 423
     },
     {
       "article": "File:Notebook with pen, August, 2019.jpg",
@@ -13958,6 +14234,18 @@ window.PAGE_IMAGES = {
       "width": 675
     },
     {
+      "article": "File:Mimeograph, 1918.png",
+      "credit": "Unknown authorUnknown author",
+      "description": "1918 illustration of a mimeograph machine. Out of Life magazine.",
+      "file": "Mimeograph, 1918.png",
+      "height": 420,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mimeograph,_1918.png",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Mimeograph%2C_1918.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Mimeograph%2C_1918.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 657
+    },
+    {
       "article": "File:1955 Montgomery Bus Boycott 37c USA stamp.gif",
       "credit": "These are low resolution depictions of postage stamps released to the public…",
       "description": "Part of the United States Postal Service postage stamp panel, February 2005, Black History Month: To Form a More Perfect Union. The 1955 Bus Boycott in Montgomery, Alabama, is represented by detail fr",
@@ -13992,6 +14280,18 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Dexter_Avenue_King_Memorial_Baptist_Church.jpg/960px-Dexter_Avenue_King_Memorial_Baptist_Church.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Dexter_Avenue_King_Memorial_Baptist_Church.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 3000
+    },
+    {
+      "article": "File:US Supreme Court - corrected.jpg",
+      "credit": "Jarek Tuszyński",
+      "description": "United States Supreme Court building in Washington D.C., USA. Front facade.",
+      "file": "US Supreme Court - corrected.jpg",
+      "height": 2418,
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:US_Supreme_Court_-_corrected.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/US_Supreme_Court_-_corrected.jpg/960px-US_Supreme_Court_-_corrected.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d7/US_Supreme_Court_-_corrected.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3434
     },
     {
       "article": "File:Exhibit at Henry Ford Museum about Rosa Parks bus.jpg",
@@ -14482,6 +14782,18 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Navajo_Code_Talkers_Statue.jpg/960px-Navajo_Code_Talkers_Statue.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Navajo_Code_Talkers_Statue.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 3024
+    },
+    {
+      "article": "File:Navajo hogan.jpg",
+      "credit": "Kaldari",
+      "description": "A Navajo hogan (with a woodshed on the right) on Navajo Nation",
+      "file": "Navajo hogan.jpg",
+      "height": 2400,
+      "license": "CC0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Navajo_hogan.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Navajo_hogan.jpg/960px-Navajo_hogan.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Navajo_hogan.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3200
     },
     {
       "article": "File:2000 Navajo Code Talkers Congressional Gold Medal.jpg",
@@ -16370,6 +16682,18 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Danish_Rescue_Boat_%28USHMM%29.jpg/960px-Danish_Rescue_Boat_%28USHMM%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Danish_Rescue_Boat_%28USHMM%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 8000
+    },
+    {
+      "article": "File:Nyboder, Copenhagen.JPG",
+      "credit": "Pudelek",
+      "description": "Nyboder, Copenhagen, Denmark",
+      "file": "Nyboder, Copenhagen.JPG",
+      "height": 2044,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nyboder,_Copenhagen.JPG",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Nyboder%2C_Copenhagen.JPG/960px-Nyboder%2C_Copenhagen.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Nyboder%2C_Copenhagen.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3336
     }
   ],
   "robert-hooke-cells-1665": [
@@ -16922,6 +17246,18 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Slater_and_Wilkinson_Mills_-_exterior_%26_water_power_systems.jpg/960px-Slater_and_Wilkinson_Mills_-_exterior_%26_water_power_systems.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "url": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Slater_and_Wilkinson_Mills_-_exterior_%26_water_power_systems.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 3460
+    },
+    {
+      "article": "File:Pawtucket slater mill.jpg",
+      "credit": "dougtone",
+      "description": "Historic Slater Mill in Pawtucket, Rhode Island.",
+      "file": "Pawtucket slater mill.jpg",
+      "height": 2048,
+      "license": "CC BY-SA 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pawtucket_slater_mill.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Pawtucket_slater_mill.jpg/960px-Pawtucket_slater_mill.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Pawtucket_slater_mill.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1536
     }
   ],
   "san-francisco-earthquake-1906": [
@@ -18136,6 +18472,18 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Flag_of_South_Africa_%28WFB_2013%29.gif?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
       "url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Flag_of_South_Africa_%28WFB_2013%29.gif?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 500
+    },
+    {
+      "article": "File:Springboks jersey 2019 Rugby World Cup Japan.jpg",
+      "credit": "SpesBona",
+      "description": "Springboks jersey at the 2019 Rugby World Cup in Japan",
+      "file": "Springboks jersey 2019 Rugby World Cup Japan.jpg",
+      "height": 3000,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Springboks_jersey_2019_Rugby_World_Cup_Japan.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Springboks_jersey_2019_Rugby_World_Cup_Japan.jpg/960px-Springboks_jersey_2019_Rugby_World_Cup_Japan.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Springboks_jersey_2019_Rugby_World_Cup_Japan.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 4000
     }
   ],
   "spanish-armada-1588": [
@@ -18150,6 +18498,18 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Invincible_Armada.jpg/960px-Invincible_Armada.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "url": "https://upload.wikimedia.org/wikipedia/commons/1/17/Invincible_Armada.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 2500
+    },
+    {
+      "article": "File:Cadiz aerea.jpg",
+      "credit": "fuente: COVT",
+      "description": "Foto aérea de Cádiz (España)",
+      "file": "Cadiz aerea.jpg",
+      "height": 412,
+      "license": "CC BY 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cadiz_aerea.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/3/35/Cadiz_aerea.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/35/Cadiz_aerea.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 604
     },
     {
       "article": "File:The track of the Armada around Britain and Ireland RMG D3301.tiff",
@@ -18174,6 +18534,18 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Spanish_Galleon_Firing_its_Cannon.jpg/960px-Spanish_Galleon_Firing_its_Cannon.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "url": "https://upload.wikimedia.org/wikipedia/commons/7/73/Spanish_Galleon_Firing_its_Cannon.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 5686
+    },
+    {
+      "article": "File:Bowls&Kitty.JPG",
+      "credit": "Mattinbgn",
+      "description": "Two lawn bowls and the kitty (or jack)",
+      "file": "Bowls&Kitty.JPG",
+      "height": 1704,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bowls%26Kitty.JPG",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Bowls%26Kitty.JPG/960px-Bowls%26Kitty.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/75/Bowls%26Kitty.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2272
     },
     {
       "article": "File:Spanish Armada fireships.jpg",
@@ -18716,6 +19088,18 @@ window.PAGE_IMAGES = {
       "width": 400
     },
     {
+      "article": "File:One of the four minarets of Taj Mahal.jpg",
+      "credit": "Dey.sandip",
+      "description": "This photograph captures one of the four minarets of Taj Mahal as morning light falls into it. The photograph attempts to capture the wonderful marble architecture.",
+      "file": "One of the four minarets of Taj Mahal.jpg",
+      "height": 4166,
+      "license": "CC BY 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:One_of_the_four_minarets_of_Taj_Mahal.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/One_of_the_four_minarets_of_Taj_Mahal.jpg/960px-One_of_the_four_minarets_of_Taj_Mahal.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/One_of_the_four_minarets_of_Taj_Mahal.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2583
+    },
+    {
       "article": "File:Taj Mahal Sunset.jpg",
       "credit": "Muhammad Mahdi Karim, Stitching assisted by Benh",
       "description": "Western side of vihaan jamenis like and subs Taj Mahal at the golden hour, Agra, India.",
@@ -18726,6 +19110,18 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Taj_Mahal_Sunset.jpg/960px-Taj_Mahal_Sunset.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "url": "https://upload.wikimedia.org/wikipedia/commons/6/65/Taj_Mahal_Sunset.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 12391
+    },
+    {
+      "article": "File:Agra Fort - View of rear side of Khas Mahal and Musamman Burj.jpg",
+      "credit": "Diego Delso",
+      "description": "View of rear side of Khas Mahal and Musamman Burj, Red Fort, Agra, India",
+      "file": "Agra Fort - View of rear side of Khas Mahal and Musamman Burj.jpg",
+      "height": 2362,
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Agra_Fort_-_View_of_rear_side_of_Khas_Mahal_and_Musamman_Burj.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Agra_Fort_-_View_of_rear_side_of_Khas_Mahal_and_Musamman_Burj.jpg/960px-Agra_Fort_-_View_of_rear_side_of_Khas_Mahal_and_Musamman_Burj.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Agra_Fort_-_View_of_rear_side_of_Khas_Mahal_and_Musamman_Burj.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3543
     },
     {
       "article": "File:El Taj Mahal-Agra India0028.JPG",
@@ -18778,6 +19174,18 @@ window.PAGE_IMAGES = {
       "width": 1520
     },
     {
+      "article": "File:Diego Rivera Mural of Mexican History Great Market at Tlatelolco (9779084913).jpg",
+      "credit": "Gary Todd from Xinzheng, China",
+      "description": "National Palace, Zocalo, Mexico City. Complete indexed photo collection at WorldHistoryPics.com.",
+      "file": "Diego Rivera Mural of Mexican History Great Market at Tlatelolco (9779084913).jpg",
+      "height": 3168,
+      "license": "CC0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Diego_Rivera_Mural_of_Mexican_History_Great_Market_at_Tlatelolco_(9779084913).jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Diego_Rivera_Mural_of_Mexican_History_Great_Market_at_Tlatelolco_%289779084913%29.jpg/960px-Diego_Rivera_Mural_of_Mexican_History_Great_Market_at_Tlatelolco_%289779084913%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/39/Diego_Rivera_Mural_of_Mexican_History_Great_Market_at_Tlatelolco_%289779084913%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 4752
+    },
+    {
       "article": "File:Spanish armor.jpg",
       "credit": "AnonymousUnknown author",
       "description": "Spanish Conquistador armor",
@@ -18812,6 +19220,18 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Coyolxauhqui_4095977415_b89d64f008-2.jpg/960px-Coyolxauhqui_4095977415_b89d64f008-2.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "url": "https://upload.wikimedia.org/wikipedia/commons/3/35/Coyolxauhqui_4095977415_b89d64f008-2.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 2048
+    },
+    {
+      "article": "File:Monumental Flag, Zocalo, Mexico 20250907 p1.jpg",
+      "credit": "Cvmontuy",
+      "description": "Mexican Flag at Zocalo, Mexico City",
+      "file": "Monumental Flag, Zocalo, Mexico 20250907 p1.jpg",
+      "height": 4147,
+      "license": "CC BY 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Monumental_Flag,_Zocalo,_Mexico_20250907_p1.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Monumental_Flag%2C_Zocalo%2C_Mexico_20250907_p1.jpg/960px-Monumental_Flag%2C_Zocalo%2C_Mexico_20250907_p1.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/51/Monumental_Flag%2C_Zocalo%2C_Mexico_20250907_p1.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2489
     }
   ],
   "terracotta-army-1974": [
