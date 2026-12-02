@@ -1069,30 +1069,6 @@ window.STORY_IMAGES = {
     "url": "https://upload.wikimedia.org/wikipedia/commons/5/58/Mars_helicopter_on_sol_46.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
     "width": 600
   },
-  "martha-last-passenger-pigeon": {
-    "article": "Passenger pigeon",
-    "credit": "J.G. Hubbard",
-    "description": "Profile view of a passenger pigeon. Part of a group of pigeons that lived in captivity in the aviary of Professor C.O. Whitman, professor of Zoology at the University of Chicago.",
-    "file": "Passenger_Pigeon_Profile_View_with_Shadow_(cropped).jpg",
-    "height": 2012,
-    "license": "Public domain",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Passenger_Pigeon_Profile_View_with_Shadow_(cropped).jpg",
-    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Passenger_Pigeon_Profile_View_with_Shadow_%28cropped%29.jpg/960px-Passenger_Pigeon_Profile_View_with_Shadow_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Passenger_Pigeon_Profile_View_with_Shadow_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-    "width": 1403
-  },
-  "mary-anning-ichthyosaur": {
-    "article": "Mary Anning",
-    "credit": "Credited to 'Mr. Grey' in Crispin Tickell's book 'Mary Anning of Lyme Regis'…",
-    "description": "Portrait of Mary Anning with her dog Tray and the Golden Cap outcrop in the background, Natural History Museum, London. This painting was owned by her brother Joseph, and presented to the museum in 19",
-    "file": "Mary_Anning_painting.jpg",
-    "height": 7283,
-    "license": "Public domain",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mary_Anning_painting.jpg",
-    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Mary_Anning_painting.jpg/960px-Mary_Anning_painting.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Mary_Anning_painting.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-    "width": 5633
-  },
   "michael-faraday-electromagnetic-induction-1831": {
     "article": "Electromagnetic induction",
     "credit": "Ponor",
@@ -1417,18 +1393,6 @@ window.STORY_IMAGES = {
     "url": "https://upload.wikimedia.org/wikipedia/commons/5/59/Pole-south.gif?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
     "width": 330
   },
-  "rediscovery-of-the-coelacanth-1938": {
-    "article": "Coelacanth",
-    "credit": "Bruce A.S. Henderson",
-    "description": "Coelacanth 69 m off Pumula on the KwaZulu-Natal South Coast, South Africa, on 22 November 2019 (photo: Bruce Henderson)",
-    "file": "Coelacanth_off_Pumula_on_the_KwaZulu-Natal_South_Coast,_South_Africa,_on_22_November_2019.png",
-    "height": 578,
-    "license": "CC BY 4.0",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Coelacanth_off_Pumula_on_the_KwaZulu-Natal_South_Coast,_South_Africa,_on_22_November_2019.png",
-    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Coelacanth_off_Pumula_on_the_KwaZulu-Natal_South_Coast%2C_South_Africa%2C_on_22_November_2019.png/960px-Coelacanth_off_Pumula_on_the_KwaZulu-Natal_South_Coast%2C_South_Africa%2C_on_22_November_2019.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Coelacanth_off_Pumula_on_the_KwaZulu-Natal_South_Coast%2C_South_Africa%2C_on_22_November_2019.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-    "width": 963
-  },
   "rescue-of-danish-jews-1943": {
     "article": "Rescue of the Danish Jews",
     "credit": "Nationalmuseet - National Museum of Denmark from Denmark",
@@ -1728,18 +1692,6 @@ window.STORY_IMAGES = {
     "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Draisine_or_Laufmaschine%2C_around_1820._Archetype_of_the_Bicycle._Pic_01.jpg/960px-Draisine_or_Laufmaschine%2C_around_1820._Archetype_of_the_Bicycle._Pic_01.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "url": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Draisine_or_Laufmaschine%2C_around_1820._Archetype_of_the_Bicycle._Pic_01.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
     "width": 2000
-  },
-  "the-bone-wars-cope-and-marsh": {
-    "article": "Stegosaurus",
-    "credit": "Susannah Maidment et al. & Natural History Museum, London",
-    "description": "Mounted skeleton of Stegosaurus stenops (specimen NHMUK PV R36730, \"Sophie\"/\"Sarah\") in right lateral view at the Natural History Museum, London.",
-    "file": "Journal.pone.0138352.g001A.jpg",
-    "height": 1176,
-    "license": "CC BY 4.0",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Journal.pone.0138352.g001A.jpg",
-    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Journal.pone.0138352.g001A.jpg/960px-Journal.pone.0138352.g001A.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Journal.pone.0138352.g001A.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-    "width": 1956
   },
   "the-potato-andes-to-europe-and-ireland": {
     "article": "History of the potato",
@@ -8828,6 +8780,80 @@ window.PAGE_IMAGES = {
       "width": 1202
     }
   ],
+  "iguanodon-thumb-on-its-nose": [
+    {
+      "article": "File:Iguanodon skeleton NHM.JPG",
+      "credit": "Ballista at English Wikipedia",
+      "description": "Iguanodon - Natural History Museum, London",
+      "file": "Iguanodon skeleton NHM.JPG",
+      "height": 1920,
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Iguanodon_skeleton_NHM.JPG",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Iguanodon_skeleton_NHM.JPG/960px-Iguanodon_skeleton_NHM.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/87/Iguanodon_skeleton_NHM.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2560
+    },
+    {
+      "article": "File:Iguanodon Teeth - Natural History Museum, London - Joy of Museums.jpg",
+      "credit": "Joyofmuseums",
+      "description": "Iguanodon Teeth - Natural History Museum, London - Joy of Museums - for details see www.joyofmuseums.com",
+      "file": "Iguanodon Teeth - Natural History Museum, London - Joy of Museums.jpg",
+      "height": 2435,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Iguanodon_Teeth_-_Natural_History_Museum,_London_-_Joy_of_Museums.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Iguanodon_Teeth_-_Natural_History_Museum%2C_London_-_Joy_of_Museums.jpg/960px-Iguanodon_Teeth_-_Natural_History_Museum%2C_London_-_Joy_of_Museums.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Iguanodon_Teeth_-_Natural_History_Museum%2C_London_-_Joy_of_Museums.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 5226
+    },
+    {
+      "article": "File:Iguanodon thumb spike.jpg",
+      "credit": "",
+      "description": "",
+      "file": "Iguanodon thumb spike.jpg",
+      "height": 408,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Iguanodon_thumb_spike.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/0/03/Iguanodon_thumb_spike.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/03/Iguanodon_thumb_spike.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 231
+    },
+    {
+      "article": "File:Iguanodon Crystal Palace Park 2026.jpg",
+      "credit": "A Cynical Idealist",
+      "description": "Two anachronistic sculptures of the ornithopod Iguanodon at Crystal Palace Park in London after being restored in 2026",
+      "file": "Iguanodon Crystal Palace Park 2026.jpg",
+      "height": 3024,
+      "license": "CC BY 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Iguanodon_Crystal_Palace_Park_2026.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Iguanodon_Crystal_Palace_Park_2026.jpg/960px-Iguanodon_Crystal_Palace_Park_2026.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/51/Iguanodon_Crystal_Palace_Park_2026.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 4032
+    },
+    {
+      "article": "File:Iguanodon.001 - MSNBrussel.JPG",
+      "credit": "Fernando Losada Rodríguez",
+      "description": "Iguanodon in Royal Belgian Institute of Natural Sciences, in Brussels (Belgium).",
+      "file": "Iguanodon.001 - MSNBrussel.JPG",
+      "height": 4160,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Iguanodon.001_-_MSNBrussel.JPG",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Iguanodon.001_-_MSNBrussel.JPG/960px-Iguanodon.001_-_MSNBrussel.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Iguanodon.001_-_MSNBrussel.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2340
+    },
+    {
+      "article": "File:Iguanodonte.jpg",
+      "credit": "",
+      "description": "",
+      "file": "Iguanodonte.jpg",
+      "height": 787,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Iguanodonte.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Iguanodonte.jpg/960px-Iguanodonte.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/88/Iguanodonte.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 993
+    }
+  ],
   "inca-empire-chasquis-and-atahualpa": [
     {
       "article": "File:The Sacred Valley, Peru-2 (8445855270).jpg",
@@ -10900,154 +10926,6 @@ window.PAGE_IMAGES = {
       "width": 640
     }
   ],
-  "martha-last-passenger-pigeon": [
-    {
-      "article": "File:Flock of passenger pigeons.jpg",
-      "credit": "Frank Bond",
-      "description": "Flock of passenger pigeons.",
-      "file": "Flock of passenger pigeons.jpg",
-      "height": 1399,
-      "license": "Public domain",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flock_of_passenger_pigeons.jpg",
-      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Flock_of_passenger_pigeons.jpg/960px-Flock_of_passenger_pigeons.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Flock_of_passenger_pigeons.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-      "width": 2416
-    },
-    {
-      "article": "File:John J. Audubon - Passenger Pigeon - Google Art Project.jpg",
-      "credit": "John James Audubon",
-      "description": "",
-      "file": "John J. Audubon - Passenger Pigeon - Google Art Project.jpg",
-      "height": 3813,
-      "license": "Public domain",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:John_J._Audubon_-_Passenger_Pigeon_-_Google_Art_Project.jpg",
-      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/John_J._Audubon_-_Passenger_Pigeon_-_Google_Art_Project.jpg/960px-John_J._Audubon_-_Passenger_Pigeon_-_Google_Art_Project.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/John_J._Audubon_-_Passenger_Pigeon_-_Google_Art_Project.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-      "width": 3001
-    },
-    {
-      "article": "File:Passenger pigeon shoot.jpg",
-      "credit": "Smith Bennett[1]",
-      "description": "Passenger pigeon flock being hunted in Louisiana. The Illustrated Shooting and Dramatic News.",
-      "file": "Passenger pigeon shoot.jpg",
-      "height": 3165,
-      "license": "Public domain",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Passenger_pigeon_shoot.jpg",
-      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Passenger_pigeon_shoot.jpg/960px-Passenger_pigeon_shoot.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/8/89/Passenger_pigeon_shoot.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-      "width": 4294
-    },
-    {
-      "article": "File:Lake at the Zoo, Cincinnati, Ohio (NYPL b12647398-69529).tiff",
-      "credit": "Detroit Publishing Company",
-      "description": "* 1907-1908. First series with divided backs (for message and address) exclusively.",
-      "file": "Lake at the Zoo, Cincinnati, Ohio (NYPL b12647398-69529).tiff",
-      "height": 1599,
-      "license": "Public domain",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lake_at_the_Zoo,_Cincinnati,_Ohio_(NYPL_b12647398-69529).tiff",
-      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Lake_at_the_Zoo%2C_Cincinnati%2C_Ohio_%28NYPL_b12647398-69529%29.tiff/lossy-page1-960px-Lake_at_the_Zoo%2C_Cincinnati%2C_Ohio_%28NYPL_b12647398-69529%29.tiff.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Lake_at_the_Zoo%2C_Cincinnati%2C_Ohio_%28NYPL_b12647398-69529%29.tiff?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-      "width": 2368
-    },
-    {
-      "article": "File:Martha last passenger pigeon 1912.jpg",
-      "credit": "Enno Meyer",
-      "description": "Martha the last passenger pigeon.",
-      "file": "Martha last passenger pigeon 1912.jpg",
-      "height": 2206,
-      "license": "Public domain",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Martha_last_passenger_pigeon_1912.jpg",
-      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Martha_last_passenger_pigeon_1912.jpg/960px-Martha_last_passenger_pigeon_1912.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Martha_last_passenger_pigeon_1912.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-      "width": 1587
-    },
-    {
-      "article": "File:Weisskopf Seeadler haliaeetus leucocephalus 8 amk.jpg",
-      "credit": "AngMoKio",
-      "description": "Bald eagle",
-      "file": "Weisskopf Seeadler haliaeetus leucocephalus 8 amk.jpg",
-      "height": 2675,
-      "license": "CC BY-SA 3.0",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Weisskopf_Seeadler_haliaeetus_leucocephalus_8_amk.jpg",
-      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Weisskopf_Seeadler_haliaeetus_leucocephalus_8_amk.jpg/960px-Weisskopf_Seeadler_haliaeetus_leucocephalus_8_amk.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Weisskopf_Seeadler_haliaeetus_leucocephalus_8_amk.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-      "width": 2000
-    }
-  ],
-  "mary-anning-ichthyosaur": [
-    {
-      "article": "File:Lias Cliff, West of Lyme Regis - geograph.org.uk - 771487.jpg",
-      "credit": "Nigel Chadwick",
-      "description": "Lias Cliff, West of Lyme Regis Excellent for Ammonites.",
-      "file": "Lias Cliff, West of Lyme Regis - geograph.org.uk - 771487.jpg",
-      "height": 480,
-      "license": "CC BY-SA 2.0",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lias_Cliff,_West_of_Lyme_Regis_-_geograph.org.uk_-_771487.jpg",
-      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Lias_Cliff%2C_West_of_Lyme_Regis_-_geograph.org.uk_-_771487.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Lias_Cliff%2C_West_of_Lyme_Regis_-_geograph.org.uk_-_771487.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-      "width": 640
-    },
-    {
-      "article": "File:Ammonite Fossil at Lyme Regis in England.jpg",
-      "credit": "Mark Ireland (https://www.flickr.com/people/mark_i_geo/)",
-      "description": "Ammonite fossil at Lyme Regis in England.",
-      "file": "Ammonite Fossil at Lyme Regis in England.jpg",
-      "height": 685,
-      "license": "CC BY 2.0",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ammonite_Fossil_at_Lyme_Regis_in_England.jpg",
-      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Ammonite_Fossil_at_Lyme_Regis_in_England.jpg/960px-Ammonite_Fossil_at_Lyme_Regis_in_England.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/9/99/Ammonite_Fossil_at_Lyme_Regis_in_England.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-      "width": 1024
-    },
-    {
-      "article": "File:Ichthyosaurus sp. skull.jpg",
-      "credit": "Gary Todd",
-      "description": "Natural History Museum, London, England, UK. Complete indexed photo collection at WorldHistoryPics.com.",
-      "file": "Ichthyosaurus sp. skull.jpg",
-      "height": 3456,
-      "license": "CC0",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ichthyosaurus_sp._skull.jpg",
-      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Ichthyosaurus_sp._skull.jpg/960px-Ichthyosaurus_sp._skull.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Ichthyosaurus_sp._skull.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-      "width": 5184
-    },
-    {
-      "article": "File:Ichthyosaurus sp 2.jpg",
-      "credit": "Ballista at English Wikipedia",
-      "description": "Photographer: User:Ballista from Dinosaurland, Lyme Regis, England",
-      "file": "Ichthyosaurus sp 2.jpg",
-      "height": 827,
-      "license": "CC BY-SA 3.0",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ichthyosaurus_sp_2.jpg",
-      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Ichthyosaurus_sp_2.jpg/960px-Ichthyosaurus_sp_2.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/4/45/Ichthyosaurus_sp_2.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-      "width": 2523
-    },
-    {
-      "article": "File:Ichthyosaur hharder.png",
-      "credit": "Heinrich Harder (1858-1935)",
-      "description": "This Painting shows a ichthyosaur of an undetermined genus and was made to illustrate one card of a set of 30 collector cards from \"Tiere der Urwelt\" (Animals of the Prehistoric World). From the serie",
-      "file": "Ichthyosaur hharder.png",
-      "height": 411,
-      "license": "Public domain",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ichthyosaur_hharder.png",
-      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Ichthyosaur_hharder.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Ichthyosaur_hharder.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-      "width": 660
-    },
-    {
-      "article": "File:Mary Anning painting.jpg",
-      "credit": "Credited to 'Mr. Grey' in Crispin Tickell's book 'Mary Anning of Lyme Regis'…",
-      "description": "Portrait of Mary Anning with her dog Tray and the Golden Cap outcrop in the background, Natural History Museum, London. This painting was owned by her brother Joseph, and presented to the museum in 19",
-      "file": "Mary Anning painting.jpg",
-      "height": 7283,
-      "license": "Public domain",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mary_Anning_painting.jpg",
-      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Mary_Anning_painting.jpg/960px-Mary_Anning_painting.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Mary_Anning_painting.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-      "width": 5633
-    }
-  ],
   "maya-code-knorozov": [
     {
       "article": "File:Tikal Temple II.jpg",
@@ -11194,6 +11072,80 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c4/DNA_double_helix_horizontal.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
       "url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/DNA_double_helix_horizontal.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 495
+    }
+  ],
+  "messenger-pigeons-siege-of-paris": [
+    {
+      "article": "File:A homing pigeon.jpg",
+      "credit": "Spanishguitar101",
+      "description": "A homing pigeon wearing an electronic ring",
+      "file": "A homing pigeon.jpg",
+      "height": 237,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_homing_pigeon.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ed/A_homing_pigeon.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/ed/A_homing_pigeon.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 260
+    },
+    {
+      "article": "File:Pigeon basket - geograph.org.uk - 2990575.jpg",
+      "credit": "Andrew H",
+      "description": "Pigeon basket",
+      "file": "Pigeon basket - geograph.org.uk - 2990575.jpg",
+      "height": 1600,
+      "license": "CC BY-SA 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pigeon_basket_-_geograph.org.uk_-_2990575.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Pigeon_basket_-_geograph.org.uk_-_2990575.jpg/960px-Pigeon_basket_-_geograph.org.uk_-_2990575.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/94/Pigeon_basket_-_geograph.org.uk_-_2990575.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1109
+    },
+    {
+      "article": "File:Pigeon post with messages small tube.jpg",
+      "credit": "Crocodile2020",
+      "description": "Pigeon post with messages small tube",
+      "file": "Pigeon post with messages small tube.jpg",
+      "height": 2224,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pigeon_post_with_messages_small_tube.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Pigeon_post_with_messages_small_tube.jpg/960px-Pigeon_post_with_messages_small_tube.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Pigeon_post_with_messages_small_tube.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2232
+    },
+    {
+      "article": "File:Siege of Paris 1870 Balloon.jpg",
+      "credit": "AnonymousUnknown author",
+      "description": "The Neptune, the first balloon used to carry mail during the en:Siege of Paris, being prepared for launching, 23 September 1870",
+      "file": "Siege of Paris 1870 Balloon.jpg",
+      "height": 1201,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Siege_of_Paris_1870_Balloon.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/7/74/Siege_of_Paris_1870_Balloon.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/74/Siege_of_Paris_1870_Balloon.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 937
+    },
+    {
+      "article": "File:NPM-pigeon-post-microfilm-0 260305 10 36 3 095.jpg",
+      "credit": "Northeast Document Conservation Center, 10/2022",
+      "description": "This microform is on collodion, a nitrocellulose-based film which was used in early photography. It contains dispatches conveyed through “pigeon post” (service des dépêches par pigeons voyageurs) conn",
+      "file": "NPM-pigeon-post-microfilm-0 260305 10 36 3 095.jpg",
+      "height": 5000,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:NPM-pigeon-post-microfilm-0_260305_10_36_3_095.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/NPM-pigeon-post-microfilm-0_260305_10_36_3_095.jpg/960px-NPM-pigeon-post-microfilm-0_260305_10_36_3_095.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/NPM-pigeon-post-microfilm-0_260305_10_36_3_095.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3777
+    },
+    {
+      "article": "File:Postduiven.jpg",
+      "credit": "Evanherk",
+      "description": "vlucht postduiven cirkelend voor ze door hun eigenaar naar binnen worden geroepen voor de avond",
+      "file": "Postduiven.jpg",
+      "height": 480,
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Postduiven.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/6/60/Postduiven.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/60/Postduiven.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 301
     }
   ],
   "michael-faraday-electromagnetic-induction-1831": [
@@ -13478,80 +13430,6 @@ window.PAGE_IMAGES = {
       "width": 3728
     }
   ],
-  "rediscovery-of-the-coelacanth-1938": [
-    {
-      "article": "File:Coelacanth from Painten.jpg",
-      "credit": "Dean Falk Schnabel",
-      "description": "Fossil of Coelacanth",
-      "file": "Coelacanth from Painten.jpg",
-      "height": 2322,
-      "license": "CC BY-SA 4.0",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Coelacanth_from_Painten.jpg",
-      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Coelacanth_from_Painten.jpg/960px-Coelacanth_from_Painten.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Coelacanth_from_Painten.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-      "width": 4128
-    },
-    {
-      "article": "File:'Trawlers' c.1935 (RAHS-Osborne Photograph Collection) (22171006342).jpg",
-      "credit": "Royal Australian Historical Society",
-      "description": "This image is part of the ‘Osborne Collection’ of images of Sydney in the 1920s and 1930s, which was kindly donated to the Royal Australian Historical Society by Lyle and Jennie Osborne in 2011. While",
-      "file": "'Trawlers' c.1935 (RAHS-Osborne Photograph Collection) (22171006342).jpg",
-      "height": 849,
-      "license": "No restrictions",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%27Trawlers%27_c.1935_(RAHS-Osborne_Photograph_Collection)_(22171006342).jpg",
-      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/%27Trawlers%27_c.1935_%28RAHS-Osborne_Photograph_Collection%29_%2822171006342%29.jpg/960px-%27Trawlers%27_c.1935_%28RAHS-Osborne_Photograph_Collection%29_%2822171006342%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/%27Trawlers%27_c.1935_%28RAHS-Osborne_Photograph_Collection%29_%2822171006342%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-      "width": 1000
-    },
-    {
-      "article": "File:Latimeria chalumnae (model) (coelacanth) 1 (15695435636).jpg",
-      "credit": "James St. John",
-      "description": "Latimeria chalumnae (model) - coelacanth (Cincinnati Museum of Natural History and Science; Cincinnati, Ohio, USA) The coelacanth (Latimeria chalumnae Smith, 1939) is one of the famous marine fish on ",
-      "file": "Latimeria chalumnae (model) (coelacanth) 1 (15695435636).jpg",
-      "height": 1849,
-      "license": "CC BY 2.0",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Latimeria_chalumnae_(model)_(coelacanth)_1_(15695435636).jpg",
-      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Latimeria_chalumnae_%28model%29_%28coelacanth%29_1_%2815695435636%29.jpg/960px-Latimeria_chalumnae_%28model%29_%28coelacanth%29_1_%2815695435636%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/9/93/Latimeria_chalumnae_%28model%29_%28coelacanth%29_1_%2815695435636%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-      "width": 2907
-    },
-    {
-      "article": "File:Coelacanth model, Devonian - Houston Museum of Natural Science - DSC01709.JPG",
-      "credit": "Daderot",
-      "description": "Exhibit in the Houston Museum of Natural Science, Houston, Texas, USA. Photography was permitted in the museum without restriction.",
-      "file": "Coelacanth model, Devonian - Houston Museum of Natural Science - DSC01709.JPG",
-      "height": 2122,
-      "license": "CC0",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Coelacanth_model,_Devonian_-_Houston_Museum_of_Natural_Science_-_DSC01709.JPG",
-      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Coelacanth_model%2C_Devonian_-_Houston_Museum_of_Natural_Science_-_DSC01709.JPG/960px-Coelacanth_model%2C_Devonian_-_Houston_Museum_of_Natural_Science_-_DSC01709.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Coelacanth_model%2C_Devonian_-_Houston_Museum_of_Natural_Science_-_DSC01709.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-      "width": 4288
-    },
-    {
-      "article": "File:Coelacanth off Pumula on the KwaZulu-Natal South Coast, South Africa, on 22 November 2019.png",
-      "credit": "Bruce A.S. Henderson",
-      "description": "Coelacanth 69 m off Pumula on the KwaZulu-Natal South Coast, South Africa, on 22 November 2019 (photo: Bruce Henderson)",
-      "file": "Coelacanth off Pumula on the KwaZulu-Natal South Coast, South Africa, on 22 November 2019.png",
-      "height": 578,
-      "license": "CC BY 4.0",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Coelacanth_off_Pumula_on_the_KwaZulu-Natal_South_Coast,_South_Africa,_on_22_November_2019.png",
-      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Coelacanth_off_Pumula_on_the_KwaZulu-Natal_South_Coast%2C_South_Africa%2C_on_22_November_2019.png/960px-Coelacanth_off_Pumula_on_the_KwaZulu-Natal_South_Coast%2C_South_Africa%2C_on_22_November_2019.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Coelacanth_off_Pumula_on_the_KwaZulu-Natal_South_Coast%2C_South_Africa%2C_on_22_November_2019.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-      "width": 963
-    },
-    {
-      "article": "File:LightningVolt Deep Blue Sea.jpg",
-      "credit": "Photo by Lars Lentz",
-      "description": "Deep blue sea",
-      "file": "LightningVolt Deep Blue Sea.jpg",
-      "height": 480,
-      "license": "CC BY-SA 1.0",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:LightningVolt_Deep_Blue_Sea.jpg",
-      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a5/LightningVolt_Deep_Blue_Sea.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/LightningVolt_Deep_Blue_Sea.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-      "width": 384
-    }
-  ],
   "rescue-of-danish-jews-1943": [
     {
       "article": "File:2018 - Nyhavn on sunset.jpg",
@@ -13628,6 +13506,18 @@ window.PAGE_IMAGES = {
   ],
   "robert-hooke-cells-1665": [
     {
+      "article": "File:Convex lens (magnifying glass) and upside-down image.jpg",
+      "credit": "AntanO",
+      "description": "Magnifying glass / biconvex lens creates a distant scene upside-down and smaller.",
+      "file": "Convex lens (magnifying glass) and upside-down image.jpg",
+      "height": 2310,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Convex_lens_(magnifying_glass)_and_upside-down_image.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Convex_lens_%28magnifying_glass%29_and_upside-down_image.jpg/960px-Convex_lens_%28magnifying_glass%29_and_upside-down_image.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Convex_lens_%28magnifying_glass%29_and_upside-down_image.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 4020
+    },
+    {
       "article": "File:Robert Hooke's microscope.png",
       "credit": "Robert Hooke (Life time: March 3rd, 1703)",
       "description": "microscope used by Robert Hooke to observe a \"cell\"",
@@ -13638,18 +13528,6 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/8/82/Robert_Hooke%27s_microscope.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
       "url": "https://upload.wikimedia.org/wikipedia/commons/8/82/Robert_Hooke%27s_microscope.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 541
-    },
-    {
-      "article": "File:HookeFlea01.jpg",
-      "credit": "Robert Hooke",
-      "description": "Schem. XXXIV - Of a Flea. An illustration of a flea.",
-      "file": "HookeFlea01.jpg",
-      "height": 1494,
-      "license": "Public domain",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:HookeFlea01.jpg",
-      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/HookeFlea01.jpg/960px-HookeFlea01.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f0/HookeFlea01.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-      "width": 1992
     },
     {
       "article": "File:Wine corks, Rostov-on-Don, Russia.jpg",
@@ -13688,16 +13566,16 @@ window.PAGE_IMAGES = {
       "width": 3120
     },
     {
-      "article": "File:Red Blood Cells.png",
-      "credit": "Aseedtolife",
-      "description": "Red Blood Cell png, blood cells together",
-      "file": "Red Blood Cells.png",
-      "height": 248,
+      "article": "File:Dividing Cell Fluorescence-uk.jpg",
+      "credit": "User:Lamiot",
+      "description": "Флуоресценція поділу клітини: на фото зображено поділ людської ракової клітини. Фото зроблене через об'єктив епіфлюоресцентного мікроскопа. Клітина зафіксована і забарвлена барвниками: DAPI (ДНК підсв",
+      "file": "Dividing Cell Fluorescence-uk.jpg",
+      "height": 554,
       "license": "CC BY-SA 4.0",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Red_Blood_Cells.png",
-      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Red_Blood_Cells.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Red_Blood_Cells.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-      "width": 350
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dividing_Cell_Fluorescence-uk.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/4/43/Dividing_Cell_Fluorescence-uk.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/43/Dividing_Cell_Fluorescence-uk.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 554
     }
   ],
   "rockets-that-land-booster-recovery": [
@@ -15918,80 +15796,6 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Abgestelltes_Kinder-Laufrad_%28nah%29.jpg/960px-Abgestelltes_Kinder-Laufrad_%28nah%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Abgestelltes_Kinder-Laufrad_%28nah%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 5581
-    }
-  ],
-  "the-bone-wars-cope-and-marsh": [
-    {
-      "article": "File:Washakie Badlands, Wyoming - NARA - 519556.jpg",
-      "credit": "Timothy H. O'Sullivan",
-      "description": "",
-      "file": "Washakie Badlands, Wyoming - NARA - 519556.jpg",
-      "height": 1832,
-      "license": "Public domain",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Washakie_Badlands,_Wyoming_-_NARA_-_519556.jpg",
-      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Washakie_Badlands%2C_Wyoming_-_NARA_-_519556.jpg/960px-Washakie_Badlands%2C_Wyoming_-_NARA_-_519556.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Washakie_Badlands%2C_Wyoming_-_NARA_-_519556.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-      "width": 3000
-    },
-    {
-      "article": "File:Cope Elasmosaurus.jpg",
-      "credit": "Edward Cope.",
-      "description": "The \"head-on-the-wrong-end\" version of Elasmosaurus platyurus published by Cope (1869, Pl. II, Fig. 1). The ten dorsal vertebrae shown in black approximate those noted by Cope to be missing from the t",
-      "file": "Cope Elasmosaurus.jpg",
-      "height": 405,
-      "license": "Public domain",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cope_Elasmosaurus.jpg",
-      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Cope_Elasmosaurus.jpg/960px-Cope_Elasmosaurus.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Cope_Elasmosaurus.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-      "width": 2581
-    },
-    {
-      "article": "File:Elasmosaurus skeletal.png",
-      "credit": "Wedel & Taylor",
-      "description": "Skeletal reconstruction of Elasmosaurus. Modified from Cope (1870).",
-      "file": "Elasmosaurus skeletal.png",
-      "height": 521,
-      "license": "CC BY-SA 3.0",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Elasmosaurus_skeletal.png",
-      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Elasmosaurus_skeletal.png/960px-Elasmosaurus_skeletal.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/5/56/Elasmosaurus_skeletal.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-      "width": 3750
-    },
-    {
-      "article": "File:Como Bluff.jpg",
-      "credit": "Anky-man at English Wikipedia (Original text: Ankyman)",
-      "description": "Como Bluff, Wyoming, site of numerous important dinosaur discoveries in the late 1800s.",
-      "file": "Como Bluff.jpg",
-      "height": 523,
-      "license": "CC BY-SA 3.0",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Como_Bluff.jpg",
-      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/1/13/Como_Bluff.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/1/13/Como_Bluff.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-      "width": 792
-    },
-    {
-      "article": "File:Stegosaurus skeleton at National Museum of Scotland.jpg",
-      "credit": "Mike Pennington",
-      "description": "Stegosaurus skeleton, National Museums of Scotland, Chambers Street, Edinburgh",
-      "file": "Stegosaurus skeleton at National Museum of Scotland.jpg",
-      "height": 679,
-      "license": "CC BY-SA 2.0",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Stegosaurus_skeleton_at_National_Museum_of_Scotland.jpg",
-      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/2/26/Stegosaurus_skeleton_at_National_Museum_of_Scotland.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/2/26/Stegosaurus_skeleton_at_National_Museum_of_Scotland.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-      "width": 901
-    },
-    {
-      "article": "File:Peabody Museum of Natural History - Triceratops and Friends.jpg",
-      "credit": "tosh chiang",
-      "description": "Peabody Museum of Natural History - Dinosaur Hall: Triceratops, Torosaurus and other Dinosaurs",
-      "file": "Peabody Museum of Natural History - Triceratops and Friends.jpg",
-      "height": 4160,
-      "license": "CC BY 2.0",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Peabody_Museum_of_Natural_History_-_Triceratops_and_Friends.jpg",
-      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Peabody_Museum_of_Natural_History_-_Triceratops_and_Friends.jpg/960px-Peabody_Museum_of_Natural_History_-_Triceratops_and_Friends.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Peabody_Museum_of_Natural_History_-_Triceratops_and_Friends.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-      "width": 6240
     }
   ],
   "the-potato-andes-to-europe-and-ireland": [
