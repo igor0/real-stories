@@ -1,119 +1,75 @@
 {
-  "robert-hooke-cells-1665__r4": [
+  "ibn-battuta-thirty-year-journeys__r5": [
     {
-      "line": "What are you made of? You have to look very, very closely to find out!",
+      "line": "He was going to Mecca, a holy city far away. He thought he’d be home soon.",
       "queries": [
-        "magnifying glass",
-        "magnifying glass on hand",
-        "child magnifying glass"
+        "Mecca Kaaba engraving",
+        "Mecca 19th century",
+        "Masjid al-Haram old painting"
       ]
     },
     {
-      "line": "Cells split in two to make new cells. That’s how you grow, and how a scrape heals!",
+      "line": "He got so sick on the way, he tied himself to his saddle to keep going!",
       "queries": [
-        "cell division mitosis",
-        "mitosis microscope",
-        "dividing cell"
-      ]
-    }
-  ],
-  "messenger-pigeons-siege-of-paris": [
-    {
-      "line": "A homing pigeon always flies back home, even from very far away!",
-      "queries": [
-        "homing pigeon",
-        "racing pigeon",
-        "pigeon flying"
+        "donkey rider desert",
+        "man on donkey painting orientalist",
+        "traveler on donkey"
       ]
     },
     {
-      "line": "So people took pigeons with them when they traveled.",
+      "line": "In Egypt, a wise old man told him: “You will travel to India and China.”",
       "queries": [
-        "pigeon basket",
-        "pigeon carrier basket",
-        "pigeons in cage"
+        "old man with beard painting orientalist",
+        "Alexandria old engraving",
+        "scholar orientalist painting"
       ]
     },
     {
-      "line": "To send news, they tied a tiny message to a pigeon’s leg, and let it go. It flew home!",
+      "line": "He reached Mecca. Then, instead of going home, he kept going!",
       "queries": [
-        "pigeon message capsule leg",
-        "pigeon with message",
-        "carrier pigeon message"
+        "pilgrim caravan painting",
+        "hajj caravan 19th century",
+        "Mecca pilgrims engraving"
       ]
     },
     {
-      "line": "Once, Paris was surrounded by an army. Balloons carried pigeons out of the city.",
+      "line": "In India, the sultan made him a judge, and paid him a fortune.",
       "queries": [
-        "Siege of Paris balloon 1870",
-        "balloon Siege of Paris",
-        "ballon monté"
+        "Delhi sultanate",
+        "Qutb Minar",
+        "Tughlaqabad fort"
       ]
     },
     {
-      "line": "The pigeons flew home with thousands of letters, shrunk onto tiny film!",
+      "line": "Then the sultan sent him to China, with a ship full of presents.",
       "queries": [
-        "pigeon post Paris 1870",
-        "Dagron microfilm pigeongram",
-        "pigeon post microfilm"
+        "Chinese junk ship painting",
+        "medieval junk ship",
+        "Indian Ocean dhow painting"
       ]
     },
     {
-      "line": "Today we send messages with phones. But people still race pigeons for fun!",
+      "line": "But a storm smashed the ship, and it sank! He lost everything.",
       "queries": [
-        "pigeon racing",
-        "pigeon loft",
-        "racing pigeons release"
-      ]
-    }
-  ],
-  "iguanodon-thumb-on-its-nose": [
-    {
-      "line": "How do we know what dinosaurs looked like? Nobody has ever seen one alive!",
-      "queries": [
-        "dinosaur skeleton museum",
-        "dinosaur fossil bones",
-        "Iguanodon skeleton"
+        "shipwreck storm painting",
+        "ship in storm painting",
+        "Aivazovsky storm"
       ]
     },
     {
-      "line": "Long ago, a doctor found giant teeth, like an iguana’s. He named the dinosaur Iguanodon.",
+      "line": "He kept going anyway. In China, he saw people pay with paper money!",
       "queries": [
-        "Iguanodon teeth",
-        "Iguanodon tooth Mantell",
-        "green iguana"
+        "Yuan dynasty paper money",
+        "Chinese banknote Yuan",
+        "Ming banknote"
       ]
     },
     {
-      "line": "He found a pointy bone too. He thought it was a horn on its nose!",
+      "line": "After twenty-four years, he came home. Then he crossed the Sahara to Timbuktu!",
       "queries": [
-        "Iguanodon thumb spike",
-        "Iguanodon Mantell sketch",
-        "Mantell Iguanodon reconstruction"
-      ]
-    },
-    {
-      "line": "People built a giant model, and had a dinner party inside it!",
-      "queries": [
-        "Iguanodon Crystal Palace",
-        "Crystal Palace dinner in the Iguanodon",
-        "Crystal Palace Iguanodon dinner"
-      ]
-    },
-    {
-      "line": "Then miners found a whole herd of Iguanodon skeletons, deep underground!",
-      "queries": [
-        "Bernissart Iguanodon",
-        "Iguanodon Brussels museum",
-        "Bernissart iguanodons museum"
-      ]
-    },
-    {
-      "line": "The pointy bone wasn’t on its nose. It was its thumb!",
-      "queries": [
-        "Iguanodon hand thumb spike",
-        "Iguanodon reconstruction",
-        "Iguanodon bernissartensis"
+        "Timbuktu Djinguereber mosque",
+        "Timbuktu",
+        "Sahara caravan"
       ]
     }
   ]
