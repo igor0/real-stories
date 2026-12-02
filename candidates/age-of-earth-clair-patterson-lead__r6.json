@@ -1,0 +1,61 @@
+[
+  {
+    "line": "Where did all that lead come from? He found it even in the snow of Greenland.",
+    "candidates": [
+      {
+        "file": "Gripdome.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/b/be/Gripdome.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 900,
+        "height": 600,
+        "description": "Greenland ice core project (GRIP) domes.",
+        "license": "CC BY-SA 3.0",
+        "query": "Greenland ice core"
+      },
+      {
+        "file": "GISP2 1855m ice core layers.png",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/3/31/GISP2_1855m_ice_core_layers.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 741,
+        "height": 335,
+        "description": "",
+        "license": "Public domain",
+        "query": "ice core sample"
+      },
+      {
+        "file": "CRREL engineers capture an ice core in Greenland - USACE-p15141coll5-654.jpeg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/CRREL_engineers_capture_an_ice_core_in_Greenland_-_USACE-p15141coll5-654.jpeg/960px-CRREL_engineers_capture_an_ice_core_in_Greenland_-_USACE-p15141coll5-654.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1033,
+        "height": 1365,
+        "description": "Engineers with the Cold Regions Research and Engineering Laboratory capture an ice core at Camp Century, Greenland. From 1961 to 1966, the research team, led by",
+        "license": "Public domain",
+        "query": "ice core drilling Greenland"
+      },
+      {
+        "file": "Ice core researchers from AWI drilling at the EastGRIP ice core site, Greenland 2.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Ice_core_researchers_from_AWI_drilling_at_the_EastGRIP_ice_core_site%2C_Greenland_2.jpg/960px-Ice_core_researchers_from_AWI_drilling_at_the_EastGRIP_ice_core_site%2C_Greenland_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 3168,
+        "height": 4752,
+        "description": "Ice core researchers from AWI drilling at the EastGRIP ice core site, Greenland",
+        "license": "CC BY 4.0",
+        "query": "Greenland ice core"
+      },
+      {
+        "file": "Ice core extracted at Talos Dome showing an ash layer corresponding to the Toba eruption.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Ice_core_extracted_at_Talos_Dome_showing_an_ash_layer_corresponding_to_the_Toba_eruption.jpg/960px-Ice_core_extracted_at_Talos_Dome_showing_an_ash_layer_corresponding_to_the_Toba_eruption.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1638,
+        "height": 1080,
+        "description": "Ice core extracted at Talos Dome showing an ash layer corresponding to the Toba supervolcano eruption in Indonesia about 75kY ago (see Toba_catastrophe_theory)",
+        "license": "CC BY-SA 4.0",
+        "query": "ice core sample"
+      },
+      {
+        "file": "Gentle grip of a baby Toque macaque under its mother's care.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Gentle_grip_of_a_baby_Toque_macaque_under_its_mother%27s_care.jpg/960px-Gentle_grip_of_a_baby_Toque_macaque_under_its_mother%27s_care.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1291,
+        "height": 1936,
+        "description": "A baby Toque macaque (Macaca sinica) nestled under its mother's care at Wilpattu National Park - Sri Lanka.",
+        "license": "CC BY-SA 4.0",
+        "query": "ice core drilling Greenland"
+      }
+    ]
+  }
+]

@@ -1,0 +1,61 @@
+[
+  {
+    "line": "It could prop itself up in shallow water, and poke its head out to breathe air!",
+    "candidates": [
+      {
+        "file": "Mudskipper in Sundarbans National Park March 2024 by Tisha Mukherjee 05.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Mudskipper_in_Sundarbans_National_Park_March_2024_by_Tisha_Mukherjee_05.jpg/960px-Mudskipper_in_Sundarbans_National_Park_March_2024_by_Tisha_Mukherjee_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 2997,
+        "height": 1998,
+        "description": "Oxudercinae fighting in Sundarbans National Park, West Bengal, India. Both their fins are in up position.",
+        "license": "CC BY-SA 4.0",
+        "query": "mudskipper"
+      },
+      {
+        "file": "Queensland Lungfish (Neoceratodus forsteri).jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/8/86/Queensland_Lungfish_%28Neoceratodus_forsteri%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 705,
+        "height": 400,
+        "description": "Queensland Lungfish (Neoceratodus forsteri) in Suma Aqualife Park",
+        "license": "CC BY-SA 2.5",
+        "query": "lungfish"
+      },
+      {
+        "file": "Nile bichir.png",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Nile_bichir.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 640,
+        "height": 274,
+        "description": "",
+        "license": "Public domain",
+        "query": "bichir fish"
+      },
+      {
+        "file": "Mudskipper in Sundarbans National Park March 2024 by Tisha Mukherjee 02.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Mudskipper_in_Sundarbans_National_Park_March_2024_by_Tisha_Mukherjee_02.jpg/960px-Mudskipper_in_Sundarbans_National_Park_March_2024_by_Tisha_Mukherjee_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 2769,
+        "height": 1846,
+        "description": "Oxudercinae fighting in Sundarbans National Park, West Bengal, India. The right one's fin is in up position.",
+        "license": "CC BY-SA 4.0",
+        "query": "mudskipper"
+      },
+      {
+        "file": "Australian-Lungfish.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/6/61/Australian-Lungfish.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 849,
+        "height": 347,
+        "description": "Australian lungfish (Neoceratodus forsteri)",
+        "license": "CC BY-SA 3.0",
+        "query": "lungfish"
+      },
+      {
+        "file": "Polypterus senegalus - Senegal-Flösselhecht - Albino.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Polypterus_senegalus_-_Senegal-Fl%C3%B6sselhecht_-_Albino.jpg/960px-Polypterus_senegalus_-_Senegal-Fl%C3%B6sselhecht_-_Albino.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 3096,
+        "height": 1672,
+        "description": "Ein Senegal-Flösselhecht (Polypterus senegalus), Albino.",
+        "license": "CC0",
+        "query": "bichir fish"
+      }
+    ]
+  }
+]

@@ -1,0 +1,61 @@
+[
+  {
+    "line": "Scientists in London didn’t believe him. So people in his town looked, and signed letters: it’s true!",
+    "candidates": [
+      {
+        "file": "View of Delft, by Johannes Vermeer.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/View_of_Delft%2C_by_Johannes_Vermeer.jpg/960px-View_of_Delft%2C_by_Johannes_Vermeer.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 6000,
+        "height": 4982,
+        "description": "View of Delft oil on canvas 96.5 x 115.7 cm signed b.l.: IVM 1660 - 1661",
+        "license": "Public domain",
+        "query": "View of Delft Vermeer"
+      },
+      {
+        "file": "Delft kiln waster 17th century VA C10-2005.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Delft_kiln_waster_17th_century_VA_C10-2005.jpg/960px-Delft_kiln_waster_17th_century_VA_C10-2005.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 2802,
+        "height": 3538,
+        "description": "Kiln waster, Delft, 17th century, Victoria and Albert Museum, London, museum no. C.10-2005 (Link)",
+        "license": "Public domain",
+        "query": "Delft 17th century"
+      },
+      {
+        "file": "Gezicht op de Markt, het stadhuis en de Nieuwe Kerk te Delft, 1743, RP-P-AO-11-26A.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Gezicht_op_de_Markt%2C_het_stadhuis_en_de_Nieuwe_Kerk_te_Delft%2C_1743%2C_RP-P-AO-11-26A.jpg/960px-Gezicht_op_de_Markt%2C_het_stadhuis_en_de_Nieuwe_Kerk_te_Delft%2C_1743%2C_RP-P-AO-11-26A.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 4208,
+        "height": 3462,
+        "description": "IdentificatieTitel(s): Gezicht op de Markt, het stadhuis en de Nieuwe Kerk te Delft, 1743 Gedeelte van het stadhuis, de Nieuwe Kerk en de Groote Markt te Delft ",
+        "license": "CC0",
+        "query": "Delft city hall market"
+      },
+      {
+        "file": "Vermeer-view-of-delft.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Vermeer-view-of-delft.jpg/960px-Vermeer-view-of-delft.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 3000,
+        "height": 2491,
+        "description": "",
+        "license": "Public domain",
+        "query": "View of Delft Vermeer"
+      },
+      {
+        "file": "17th century delft tile seamonster.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/0/03/17th_century_delft_tile_seamonster.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 450,
+        "height": 450,
+        "description": "17th century Dutch Delft blue and white tile with sea monster. Ox-head corner motif.",
+        "license": "CC BY-SA 3.0 nl",
+        "query": "Delft 17th century"
+      },
+      {
+        "file": "Gezicht op de Markt, de Nieuwe Kerk en het stadhuis te Delft, RP-P-1894-A-18390.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Gezicht_op_de_Markt%2C_de_Nieuwe_Kerk_en_het_stadhuis_te_Delft%2C_RP-P-1894-A-18390.jpg/960px-Gezicht_op_de_Markt%2C_de_Nieuwe_Kerk_en_het_stadhuis_te_Delft%2C_RP-P-1894-A-18390.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 6000,
+        "height": 4542,
+        "description": "IdentificatieTitel(s): Gezicht op de Markt, de Nieuwe Kerk en het stadhuis te Delft Gezicht van de Groote Markt Nieuwe Kerk en stad-huis te Delft / Vuë &amp; pe",
+        "license": "CC0",
+        "query": "Delft city hall market"
+      }
+    ]
+  }
+]

@@ -1,0 +1,120 @@
+[
+  {
+    "line": "Oil explorers found a giant buried ring under Mexico. It was the crater!",
+    "candidates": [
+      {
+        "file": "Chicxulub Free-Air Gravity anomaly.png",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Chicxulub_Free-Air_Gravity_anomaly.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 834,
+        "height": 620,
+        "description": "Chicxulub Free-Air Gravity anomaly from EGM2008 global dataset, from Klokočník at al. 2010 Figure 4. The arrow indicates a possible companion crater.",
+        "license": "CC BY 3.0",
+        "query": "Chicxulub crater gravity map"
+      },
+      {
+        "file": "Sediment off the Yucatan Peninsula.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Sediment_off_the_Yucatan_Peninsula.jpg/960px-Sediment_off_the_Yucatan_Peninsula.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 2400,
+        "height": 2000,
+        "description": "A burst of colour lights the shallow waters of the Gulf of Mexico off the Yucatan Peninsula. The swirls of tan, green, blue, and white are most likely sediment ",
+        "license": "Public domain",
+        "query": "Yucatan peninsula satellite"
+      },
+      {
+        "file": "Chicxulub-gravity-anomaly-m.png",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Chicxulub-gravity-anomaly-m.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 632,
+        "height": 632,
+        "description": "I created this image myself. As reference I used the map of the Chicxulub Crater area gravity anomaly that I found on this NASA page [1]",
+        "license": "Public domain",
+        "query": "Chicxulub crater gravity map"
+      },
+      {
+        "file": "Yucatan Peninsula captured by Envisat.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Yucatan_Peninsula_captured_by_Envisat.jpg/960px-Yucatan_Peninsula_captured_by_Envisat.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 2364,
+        "height": 2436,
+        "description": "Envisat captures the northern part of Mexico’s Yucatan Peninsula, a northeastern projection of Central America that is located between the Gulf of Mexico to the",
+        "license": "CC BY-SA 3.0 igo",
+        "query": "Yucatan peninsula satellite"
+      },
+      {
+        "file": "Chicxulub-Anomaly-Grav-3.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/3/30/Chicxulub-Anomaly-Grav-3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 418,
+        "height": 542,
+        "description": "Horizontal gradient map of the Bouguer gravity anomaly over the Chicxulub crater (North is up.). The coastline is shown as a white line. A striking series of co",
+        "license": "Public domain",
+        "query": "Chicxulub crater gravity map"
+      },
+      {
+        "file": "Dust or smoke over the Yucatan Peninsula (2268-400).jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Dust_or_smoke_over_the_Yucatan_Peninsula_%282268-400%29.jpg/960px-Dust_or_smoke_over_the_Yucatan_Peninsula_%282268-400%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1977,
+        "height": 1539,
+        "description": "Dust or smoke over the Yucatan Peninsula.",
+        "license": "Public domain",
+        "query": "Yucatan peninsula satellite"
+      }
+    ]
+  },
+  {
+    "line": "Dust blocked the Sun. It got cold and dark, and many plants and animals died.",
+    "candidates": [
+      {
+        "file": "Sky over NWS New York office covered by wildfire smoke July 15, 2026.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Sky_over_NWS_New_York_office_covered_by_wildfire_smoke_July_15%2C_2026.jpg/960px-Sky_over_NWS_New_York_office_covered_by_wildfire_smoke_July_15%2C_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 4032,
+        "height": 3024,
+        "description": "Photo of the sky obscured by smoke, turning it a warm, dark gray. In the center is the sun, turned dimmer and orange from the smoke. To the left is a flag pole.",
+        "license": "Public domain",
+        "query": "dark sky smoke sun"
+      },
+      {
+        "file": "Ash Cloud Spreads Out From Volcanic Eruption (CIRA 2024-04-18).png",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Ash_Cloud_Spreads_Out_From_Volcanic_Eruption_%28CIRA_2024-04-18%29.png/960px-Ash_Cloud_Spreads_Out_From_Volcanic_Eruption_%28CIRA_2024-04-18%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1920,
+        "height": 1080,
+        "description": "Once the sun rose over Indonesia, the ash cloud released from the Ruang volcano could be seen spreading out across the skies above nearby islands and surroundin",
+        "license": "Public domain",
+        "query": "volcanic ash sky sun"
+      },
+      {
+        "file": "Sun through smoke (54555742201).jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Sun_through_smoke_%2854555742201%29.jpg/960px-Sun_through_smoke_%2854555742201%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 8500,
+        "height": 5667,
+        "description": "The sun shines behind thick wildfire smoke in St. Louis County, Minnesota. Photo by Courtney Celley/USFWS.",
+        "license": "Public domain",
+        "query": "sun through smoke"
+      },
+      {
+        "file": "Sun during sunset.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Sun_during_sunset.jpg/960px-Sun_during_sunset.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 2448,
+        "height": 3264,
+        "description": "A vertical photograph of the sun, which appears as a pale, diffused orb against a hazy sky. The sun is framed by the dark silhouettes of ornate street lamps and",
+        "license": "CC BY 4.0",
+        "query": "dark sky smoke sun"
+      },
+      {
+        "file": "Ash Cloud Spreads Out From Volcanic Eruption (CIRA 2024-04-18 - nolabels).gif",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Ash_Cloud_Spreads_Out_From_Volcanic_Eruption_%28CIRA_2024-04-18_-_nolabels%29.gif/960px-Ash_Cloud_Spreads_Out_From_Volcanic_Eruption_%28CIRA_2024-04-18_-_nolabels%29.gif?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1920,
+        "height": 1080,
+        "description": "Once the sun rose over Indonesia, the ash cloud released from the Ruang volcano could be seen spreading out across the skies above nearby islands and surroundin",
+        "license": "Public domain",
+        "query": "volcanic ash sky sun"
+      },
+      {
+        "file": "Sun through smoke (54555928349).jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Sun_through_smoke_%2854555928349%29.jpg/960px-Sun_through_smoke_%2854555928349%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 8500,
+        "height": 5666,
+        "description": "The sun shines behind thick wildfire smoke in St. Louis County, Minnesota. Photo by Courtney Celley/USFWS.",
+        "license": "Public domain",
+        "query": "sun through smoke"
+      }
+    ]
+  }
+]
