@@ -911,15 +911,9 @@ window.STORIES = [
       "In a town far to the south, the noon Sun shone straight down a deep well.",
       "In his city, on the same day, a stick still made a shadow.",
       "That meant the ground curved between the two cities.",
-      "He measured the shadow and worked out the size of the Earth. He was almost right!"
-    ],
-    "story": [
-      "About 2,200 years ago, in the Egyptian city of Alexandria, there was a library so big that scholars came from all over the world to read in it. Its chief librarian was a Greek man named Eratosthenes, and he wondered about something nobody had ever measured: how big is the whole Earth?",
-      "Greek thinkers already knew the Earth was round. They had seen its curved shadow on the Moon during eclipses, and they had watched ships disappear hull-first over the horizon. But walking all the way around it was impossible.",
-      "Eratosthenes heard a curious report from Syene, a town far to the south, near today’s Aswan. At noon on the longest day of the year, the Sun shone straight down to the bottom of a deep well there, and upright posts cast no shadow at all. The Sun was directly overhead.",
-      "On that same day and hour, Eratosthenes looked at a tall upright stick in Alexandria. It did cast a short shadow. If the Earth were flat, the Sun would shine down the same way everywhere, and both places would have the same shadows. The only explanation was that the ground curved between the two cities.",
-      "He measured the angle of the shadow. It was about one-fiftieth of a full circle. That meant the distance from Alexandria to Syene must be one-fiftieth of the way around the whole Earth. Travellers said the two cities were about 5,000 stadia apart, so he multiplied by fifty and got about 250,000 stadia.",
-      "Nobody is quite sure how long his stadion was, but his answer was probably within a few thousand miles of the true distance around the Earth, about 25,000 miles. With a stick, a shadow and some clever thinking, he had measured the planet without leaving home. Seventeen centuries later, sailors were still arguing about his number, including a man named Christopher Columbus."
+      "The shadow showed the cities were one-fiftieth of the way around the Earth.",
+      "He knew how far apart the cities were. He multiplied by fifty, and got the whole Earth!",
+      "He was almost exactly right, with just a stick and a shadow!"
     ],
     "connectsTo": [
       "columbus-size-of-the-world-1492"
@@ -950,8 +944,24 @@ window.STORIES = [
         "File:Eratosthenes.png"
       ],
       [
+        "File:Eratosthenes measurement.jpg"
+      ],
+      [
+        "File:Egyptian camel transport3.jpg"
+      ],
+      [
         "File:The Earth seen from Apollo 17.jpg"
       ]
+    ],
+    "grown": [
+      "About 2,200 years ago, in the Egyptian city of Alexandria, there was a library so big that scholars came from all over the world to read in it. Its chief librarian was a Greek man named Eratosthenes, who was interested in everything: maps, poetry, mathematics and the stars.",
+      "He wondered about something nobody had ever measured: how big is the whole Earth? Greek thinkers already knew the Earth was round. They had seen its curved shadow on the Moon during eclipses. But walking all the way around it was impossible.",
+      "Eratosthenes heard a curious report from Syene, a town far to the south, near today’s Aswan. At noon on the longest day of the year, the Sun shone straight down to the bottom of a deep well there, and upright posts cast no shadow at all. The Sun was directly overhead.",
+      "On that same day and hour, Eratosthenes looked at a tall upright stick in Alexandria. It did cast a short shadow.",
+      "If the Earth were flat, the Sun’s rays would hit the ground the same way everywhere, and both places would have the same shadows. The only explanation was that the ground curved between the two cities, tilting the stick in Alexandria a little away from the Sun.",
+      "He measured the angle of the shadow. It was about one-fiftieth of a full circle. That meant the distance from Alexandria to Syene must be one-fiftieth of the way around the whole Earth.",
+      "Travelers said the two cities were about 5,000 stadia apart, a stadion being an old measure of length. So he multiplied by fifty and got about 250,000 stadia.",
+      "Nobody is quite sure how long his stadion was, but his answer was probably within a few thousand kilometers of the true distance around the Earth, about 40,000 kilometers. With a stick, a shadow and some clever thinking, he had measured the planet without leaving home."
     ]
   },
   {
@@ -962,9 +972,11 @@ window.STORIES = [
       "Long ago in China, people found a stone that pulled on iron.",
       "A needle rubbed on it always pointed north and south!",
       "Sailors used compasses to find their way, even in fog and clouds.",
-      "But why did the needle point north? A doctor named William Gilbert made a little Earth out of magnet stone.",
+      "Why north? A doctor named William Gilbert made a little Earth out of magnet stone to find out.",
       "He found out: the whole Earth is a giant magnet!",
-      "Near the poles, the Earth’s magnet helps make the northern lights!"
+      "Deep inside the Earth, hot liquid iron swirls around. That makes the Earth’s magnet!",
+      "Near the poles, the Earth’s magnet helps make the northern lights!",
+      "Some birds and sea turtles can feel the Earth’s magnet, and use it to find their way!"
     ],
     "kidPictures": [
       [
@@ -983,16 +995,14 @@ window.STORIES = [
         "File:Bar-magnets-attracting-iron-filings max.jpg"
       ],
       [
+        "File:Earth cutaway.png"
+      ],
+      [
         "File:Aurora borealis over Eielson Air Force Base, Alaska.jpg"
+      ],
+      [
+        "File:Loggerhead Sea Turtle (Caretta caretta) (3149756764).jpg"
       ]
-    ],
-    "story": [
-      "More than two thousand years ago, people in China noticed something strange about a kind of rock called lodestone. It attracted iron. And if a piece of lodestone was shaped like a spoon and set spinning on a smooth bronze plate, it always came to rest with its handle pointing south.",
-      "At first these \"south-pointers\" were used for fortune-telling and for deciding how to lay out buildings. Later, Chinese craftsmen found that an iron needle rubbed on lodestone would point north and south too. Around the year 1088, the scholar Shen Kuo described a magnetic needle hanging from a single silk thread. By about 1100, Chinese sailors were using compasses to find their way when clouds hid the Sun and stars. Within a century, sailors in Europe and the Islamic world were using them too.",
-      "But why did the needle point north? Some people thought it was pulled by the North Star, or by a magnetic mountain or island somewhere far in the north.",
-      "An English doctor, William Gilbert, who was physician to Queen Elizabeth I, decided to find out by experiment. He carved a ball out of lodestone, a little model of the Earth, which he called a terrella, \"little Earth\". When he moved a small compass needle over it, the needle pointed toward the ball’s poles, just as compasses do on Earth. Near the poles, the needle even tipped downward, toward the ground, exactly as sailors had seen compasses do in the far north.",
-      "In 1600, Gilbert published his book, On the Magnet. His conclusion: the Earth itself is a giant magnet. Today we know why. Deep inside the Earth, an ocean of hot liquid iron swirls around, making the Earth’s magnetism.",
-      "That magnetism does more than guide compasses. It stretches far out into space and shields us from a wind of tiny particles blowing from the Sun. Near the North and South Poles, some of those particles get through and make the air glow green, pink and purple: the northern and southern lights. Some animals use the Earth’s magnet too: birds, sea turtles and salmon may feel it to find their way on long journeys."
     ],
     "title": "The Earth Is a Giant Magnet",
     "chapter": "Planet Earth",
@@ -1007,6 +1017,16 @@ window.STORIES = [
         "title": "De Magnete",
         "url": "https://en.wikipedia.org/wiki/De_Magnete"
       }
+    ],
+    "grown": [
+      "More than two thousand years ago, people in China noticed something strange about a kind of rock called lodestone. It attracted iron. And if a piece of lodestone was shaped like a spoon and set spinning on a smooth bronze plate, it always came to rest with its handle pointing south.",
+      "At first these \"south-pointers\" were used for fortune-telling and for deciding how to lay out buildings. Later, Chinese craftsmen found that an iron needle rubbed on lodestone would point north and south too. Around the year 1088, the scholar Shen Kuo described a magnetic needle hanging from a single silk thread.",
+      "By about 1100, Chinese sailors were using compasses to find their way when clouds hid the Sun and stars. Within a century, sailors in Europe and the Islamic world were using them too.",
+      "But why did the needle point north? Some people thought it was pulled by the North Star, or by a magnetic mountain somewhere far in the north. An English doctor, William Gilbert, decided to find out by experiment. He carved a ball out of lodestone, a little model of the Earth. When he moved a small compass needle over it, the needle pointed toward the ball’s poles, and near the poles it tipped downward, exactly as sailors had seen compasses do in the far north.",
+      "In 1600, Gilbert published his book, On the Magnet. His conclusion: the Earth itself is a giant magnet.",
+      "Today we know why. Deep inside the Earth, around its solid center, is an ocean of hot liquid iron. As the Earth spins, the iron swirls and churns, and the moving metal makes the Earth’s magnetism, which stretches far out into space.",
+      "That magnetism shields us from a wind of tiny particles blowing from the Sun. Near the North and South Poles, some of those particles get through and make the air glow green, pink and purple: the northern and southern lights.",
+      "Some animals use the Earth’s magnet too. Young sea turtles hatch on a beach, swim across a whole ocean, and years later come back to the same beach to lay their eggs, partly by sensing the Earth’s magnetism. Birds, salmon and even some bacteria can feel it."
     ]
   },
   {
@@ -1018,8 +1038,10 @@ window.STORIES = [
       "How did they get there?",
       "In Switzerland, people saw that glaciers carry big rocks and scratch the ground.",
       "Louis Agassiz said: long ago, giant sheets of ice covered the land!",
-      "He lived in a hut on a glacier, to prove that ice slowly moves.",
-      "In the Ice Age, woolly mammoths walked on the cold land!"
+      "People laughed. So he lived in a hut on a glacier, to study the ice.",
+      "He pushed stakes into the ice. Later, they had moved! The glacier was slowly flowing.",
+      "In the Ice Age, woolly mammoths walked on the cold land!",
+      "When the ice melted, it left lakes, hills, and those lonely boulders."
     ],
     "kidPictures": [
       [
@@ -1038,16 +1060,14 @@ window.STORIES = [
         "File:Hotelneuchatelois2.jpg"
       ],
       [
+        "File:Grosser Aletschgletscher 3196.JPG"
+      ],
+      [
         "File:Woolly mammoth (Mammuthus primigenius) - Mauricio Antón.jpg"
+      ],
+      [
+        "File:Great Lakes from space crop labeled.jpg"
       ]
-    ],
-    "story": [
-      "In many parts of Europe and North America, there are giant boulders sitting alone in fields and forests, sometimes as big as a house. Often they are made of a completely different kind of rock from the ground around them, and the nearest matching rock is far away, sometimes hundreds of kilometers. How did they get there? People told stories of giants throwing them, or said they were carried by the great flood in the Bible.",
-      "In Switzerland, people who lived near the mountains had another idea. They watched their glaciers, huge rivers of ice that creep slowly down mountain valleys. Glaciers carry rocks along with them, and leave them behind when they melt. They also scrape and scratch the rock underneath. Some local people, and scientists like Ignaz Venetz and Jean de Charpentier, noticed similar scratches and boulders far from any glacier. Perhaps the glaciers had once been much bigger.",
-      "A young Swiss scientist named Louis Agassiz, an expert on fossil fish, went to see for himself, expecting to prove them wrong. Instead, he became convinced they were right, and then went further. In 1837, he gave a speech saying that long ago, a great sheet of ice had covered much of Europe, burying it like Greenland today. He called it an \"Ice Age.\"",
-      "Many scientists thought the idea was ridiculous. So Agassiz went to study glaciers up close. He built a stone hut on top of a glacier, which his friends jokingly called the \"Hotel of the Neuchâtelois,\" and lived there in the summers. He drove a line of stakes across the glacier and came back to measure how far they had moved, to prove that ice really flows, slowly, like very thick honey. He even had himself lowered on a rope deep into a glacier’s hole.",
-      "Later, Agassiz moved to America and found the same signs there: scratched rocks, boulders and hills of gravel left by melting ice. Slowly, other scientists agreed. We now know there have been many ice ages. During the last one, about twenty thousand years ago, ice more than a kilometer thick covered Canada and the northern United States, and much of northern Europe. Woolly mammoths and woolly rhinos roamed the cold lands nearby, and the sea was so much lower that people could walk from Asia to America.",
-      "When the ice melted, it left behind the Great Lakes, countless ponds, and those lonely boulders, called erratics, which means \"wanderers.\" If you find one, you are looking at a rock that rode on a glacier."
     ],
     "title": "When Ice Covered the Land",
     "chapter": "Planet Earth",
@@ -1062,6 +1082,16 @@ window.STORIES = [
         "title": "Glacial erratic",
         "url": "https://en.wikipedia.org/wiki/Glacial_erratic"
       }
+    ],
+    "grown": [
+      "In many parts of Europe and North America, there are giant boulders sitting alone in fields and forests, sometimes as big as a house. Often they are made of a completely different kind of rock from the ground around them, and the nearest matching rock is far away, sometimes hundreds of kilometers.",
+      "How did they get there? People told stories of giants throwing them, or said they were carried by the great flood in the Bible.",
+      "In Switzerland, people who lived near the mountains had another idea. They watched their glaciers, huge rivers of ice that creep slowly down mountain valleys. Glaciers carry rocks along with them, and leave them behind when they melt. They also scrape and scratch the rock underneath. Some locals and scientists noticed the same scratches and boulders far from any glacier. Perhaps the glaciers had once been much bigger.",
+      "A young Swiss scientist named Louis Agassiz, an expert on fossil fish, went to see, expecting to prove them wrong. Instead, he became convinced they were right, and went further. In 1837 he said that long ago, a great sheet of ice had covered much of Europe, burying it like Greenland today. He called it an \"Ice Age\".",
+      "Many scientists thought the idea was ridiculous. So Agassiz built a stone hut on top of a glacier, which his friends jokingly called the \"Hotel of the Neuchâtelois\", and lived there in the summers to study the ice up close. He even had himself lowered on a rope deep into a hole in the glacier.",
+      "He drove a line of stakes across the glacier and came back to measure them. The stakes had moved, the middle ones farthest, proving that ice really flows, slowly, like very thick honey.",
+      "Later Agassiz moved to America and found the same signs there. Slowly, other scientists agreed. During the last ice age, about twenty thousand years ago, ice more than a kilometer thick covered Canada, the northern United States and northern Europe. Woolly mammoths roamed the cold lands nearby, and the sea was so low that people could walk from Asia to America.",
+      "When the ice melted, it left behind the Great Lakes, countless ponds, hills of gravel and those lonely boulders, called erratics, which means \"wanderers\". If you find one, you are looking at a rock that rode on a glacier."
     ]
   },
   {
@@ -1071,6 +1101,7 @@ window.STORIES = [
     "kids": [
       "Long ago, nobody knew what the weather would be tomorrow.",
       "Storms caught ships at sea, and wrecked them.",
+      "In 1859, one terrible storm sank more than a hundred ships.",
       "Captain Robert FitzRoy wanted to warn sailors before a storm came.",
       "Weather stations sent him messages by telegraph every morning.",
       "He drew weather maps, and made the first weather forecast!",
@@ -1082,6 +1113,9 @@ window.STORIES = [
       ],
       [
         "File:Ivan Aivazovsky - Ship in the Stormy Sea.jpg"
+      ],
+      [
+        "File:StateLibQld 1 186783 Royal Charter (ship).jpg"
       ],
       [
         "File:FitzRoy Barometer (01).jpg"
@@ -1096,14 +1130,6 @@ window.STORIES = [
         "File:Himawari 8 Full Disk Aug 21 2015 0210Z.jpg"
       ]
     ],
-    "story": [
-      "For most of history, nobody knew what the weather would do tomorrow. Sailors and farmers watched the clouds and the wind, and repeated old sayings, like \"red sky at night, sailor’s delight.\" But storms often came without warning, and ships were caught at sea and wrecked.",
-      "Robert FitzRoy was a British navy captain. You may remember his ship, the Beagle, which carried Charles Darwin around the world. FitzRoy had spent years at sea, and he knew how dangerous storms could be. In 1854 he was put in charge of a new government office to collect weather information for sailors.",
-      "In October 1859, a terrible storm struck Britain. A ship called the Royal Charter, almost home from Australia, was wrecked on the coast of Wales, and around 450 people died. Altogether, more than a hundred ships were lost in that storm. FitzRoy was sure that if they had been warned, many could have stayed safely in port.",
-      "He had an idea. The new electric telegraph could carry messages across the country in minutes, much faster than a storm moves. So FitzRoy set up weather stations in towns around the coast. Every morning, they measured air pressure, with barometers, and wind and temperature, and sent their readings to London by telegraph. There FitzRoy drew maps of the weather and tried to work out where storms were going.",
-      "From 1861 he sent out storm warnings, and ports raised big black cones and drums on tall masts, which sailors could see from far away, to warn of gales. Then, on August 1, 1861, The Times newspaper printed his predictions for the next day, the first public weather forecast. FitzRoy invented the word \"forecast\" for it.",
-      "His forecasts weren’t always right, and newspapers made fun of him when he got it wrong. After he died, the forecasts were stopped. But people, especially sailors and fishermen, missed them so much that they soon started again. Today, weather forecasts use satellites and supercomputers, and the shipping forecast is still read on British radio. And forecasters still use the word FitzRoy invented."
-    ],
     "title": "The First Weather Forecast",
     "chapter": "Planet Earth",
     "year": 1861,
@@ -1117,6 +1143,15 @@ window.STORIES = [
         "title": "Royal Charter Storm",
         "url": "https://en.wikipedia.org/wiki/Royal_Charter_Storm"
       }
+    ],
+    "grown": [
+      "For most of history, nobody knew what the weather would do tomorrow. Sailors and farmers watched the clouds and the wind, and repeated old sayings, like \"red sky at night, sailor’s delight\".",
+      "But storms often came without warning. Ships were caught far from shelter, and many were wrecked.",
+      "In October 1859, a terrible storm struck Britain. A ship called the Royal Charter, almost home from Australia, was wrecked on the coast of Wales, and around 450 people died. Altogether, more than a hundred ships were lost.",
+      "Robert FitzRoy was a British navy captain: years before, his ship, the Beagle, had carried Charles Darwin around the world. He knew how dangerous storms could be, and he now ran a new government office collecting weather information for sailors. He was sure that if ships had been warned, many could have stayed safely in port.",
+      "He had an idea. The new electric telegraph could carry messages across the country in minutes, much faster than a storm moves. So FitzRoy set up weather stations around the coast. Every morning, they measured air pressure with barometers, as well as wind and temperature, and sent their readings to London by telegraph.",
+      "There FitzRoy drew maps of the weather and worked out where storms were going. On August 1, 1861, The Times newspaper printed his predictions for the next day, the first public weather forecast. FitzRoy invented the word \"forecast\" for it. He also sent storm warnings to the ports, which raised big black cones on tall masts that sailors could see from far away.",
+      "His forecasts weren’t always right, and newspapers made fun of him when he got it wrong. After he died they were stopped, but people missed them so much that they soon started again. Today, weather forecasts use satellites, which watch clouds and storms from space, and supercomputers. And forecasters still use the word FitzRoy invented."
     ]
   },
   {
@@ -1131,15 +1166,9 @@ window.STORIES = [
       "He said the continents were once joined, then drifted apart.",
       "Most scientists laughed. Wegener kept looking for proof, even in icy Greenland.",
       "Years later, Marie Tharp mapped the ocean floor and found a giant crack running through it.",
-      "Now we know the land moves, as slowly as your fingernails grow!"
-    ],
-    "story": [
-      "Look at a map of the world. The bulge of South America looks as if it would fit neatly into the curve of Africa, like two pieces of a jigsaw puzzle. People had noticed this for centuries, but it seemed like a coincidence. Continents are giant slabs of rock. They can’t move.",
-      "A German scientist named Alfred Wegener didn’t think it was a coincidence. He collected clues. Fossils of the same small freshwater reptile, called Mesosaurus, turned up in Brazil and in southern Africa, with a whole ocean between them. Mountain ranges and rock layers seemed to continue from one continent to the next. In 1912, he proposed that all the continents had once been joined in a single giant landmass, which he later called Pangaea, and had slowly drifted apart.",
-      "Most geologists laughed at him. Wegener couldn’t explain what force could push whole continents through the solid rock of the ocean floor. He kept searching for evidence for the rest of his life, and in 1930 he died during an expedition across the ice of Greenland. His idea seemed to have died with him.",
-      "The answer came from the bottom of the sea. After the Second World War, ships criss-crossed the oceans measuring the depth with echoes. In New York, a scientist named Marie Tharp turned the measurements into maps. As a woman she wasn’t allowed on the research ships at first, so she worked from the numbers. In the middle of the Atlantic she found a long mountain range with a deep valley running down its centre, like a giant crack. When she showed her colleague, he dismissed it at first as \"girl talk.\" But the crack was real.",
-      "In the 1960s, scientists discovered stripes of magnetism in the rock on either side of these ocean ridges, matching like mirror images. New sea floor was forming at the cracks and spreading outwards, carrying the continents with it. Wegener had been right about the movement, even if he had guessed wrong about how it worked.",
-      "Today we know the Earth’s surface is broken into giant plates that move a few centimetres a year, about as fast as your fingernails grow. Where they push, pull and grind past each other, we get mountains, earthquakes and volcanoes."
+      "In Iceland, you can stand in the crack, between two pieces of the Earth!",
+      "Now we know the land moves, as slowly as your fingernails grow!",
+      "When pieces of the Earth push together, they make giant mountains, like the Himalayas!"
     ],
     "connectsTo": [
       "mount-st-helens-eruption-1980",
@@ -1176,8 +1205,24 @@ window.STORIES = [
         "File:Iceland's Mid-Atlantic Ridge during snow.jpg"
       ],
       [
+        "File:Silfra Fissure.jpg"
+      ],
+      [
         "File:Tectonic plates.png"
+      ],
+      [
+        "File:Himalayas, Cholatse, Nepal.jpg"
       ]
+    ],
+    "grown": [
+      "Look at a map of the world. The bulge of South America looks as if it would fit neatly into the curve of Africa, like two pieces of a jigsaw puzzle. People had noticed this for centuries, but it seemed like a coincidence. Continents are giant slabs of rock. They can’t move.",
+      "A German scientist named Alfred Wegener didn’t think it was a coincidence. He collected clues. Fossils of the same small freshwater reptile, Mesosaurus, turned up in Brazil and in southern Africa, with a whole ocean between them. It couldn’t have swum across. Mountain ranges and rock layers seemed to continue from one continent to the next.",
+      "In 1912, he proposed that all the continents had once been joined in a single giant landmass, which he called Pangaea, \"all lands\", and had slowly drifted apart over millions of years.",
+      "Most geologists laughed at him. Wegener couldn’t explain what force could push whole continents through the solid rock of the ocean floor. He kept searching for evidence, and in 1930 he died during an expedition across the ice of Greenland. His idea seemed to have died with him.",
+      "The answer came from the bottom of the sea. After the Second World War, ships measured the ocean’s depth with echoes. In New York, Marie Tharp turned the measurements into maps; as a woman she wasn’t allowed on the research ships at first. In the middle of the Atlantic she found a long mountain range with a deep valley down its center, like a giant crack. Her colleague dismissed it at first as \"girl talk\". But the crack was real.",
+      "New sea floor was forming at the crack, as hot rock welled up and spread outwards, pushing the continents apart. In Iceland, the crack rises above the sea. You can walk through a rift valley there, or even dive in clear water between the American and European plates.",
+      "Today we know the Earth’s surface is broken into giant plates that move a few centimeters a year, about as fast as your fingernails grow. Wegener had been right that the continents move, even if he had guessed wrong about how.",
+      "Where plates push together, pull apart or grind past each other, we get mountains, earthquakes and volcanoes. The Himalayas, the highest mountains on Earth, are still being pushed up as India slowly crashes into the rest of Asia."
     ]
   },
   {
@@ -1190,6 +1235,7 @@ window.STORIES = [
       "But earthquakes send waves through the whole Earth, like ripples in a pond.",
       "Machines called seismographs record the waves all around the world.",
       "Inge Lehmann studied the waves, and found a hidden solid ball at the center!",
+      "The center is iron, as hot as the Sun’s surface! It’s squeezed so hard it stays solid.",
       "The Earth has layers, like a peach: a skin, the fruit, and a pit in the middle!"
     ],
     "kidPictures": [
@@ -1209,16 +1255,11 @@ window.STORIES = [
         "File:Earth-crust-cutaway-az.png"
       ],
       [
+        "File:Molten Metal Pouring from a Ladle.jpg"
+      ],
+      [
         "File:USDA Eat Healthy Food Group Gallery serving size half large peach.jpg"
       ]
-    ],
-    "story": [
-      "The Earth is hot inside. Miners find that the deeper they dig, the warmer the rock gets. Hot springs bubble up from underground. And volcanoes pour out rock so hot that it has melted and glows red, called lava. But what is really down there, thousands of kilometers below our feet?",
-      "Nobody can go and look. The deepest hole ever dug, in Russia, reached about twelve kilometers before the rock got too hot, about 180 degrees Celsius, and the drill had to stop. That is not even half of one percent of the way to the center, which is about 6,370 kilometers down.",
-      "But there is another way to see inside the Earth: earthquakes. When a big earthquake happens, it sends waves through the whole planet, like the ripples when you drop a stone in a pond. Instruments called seismographs, in places all around the world, record when the waves arrive. The waves bend and bounce when they pass from one kind of rock to another, a bit like light bending in water. So by studying when and where they arrive, scientists can work out what they passed through, a bit like an X-ray of the Earth.",
-      "In the early 1900s, scientists found that the Earth has a thin rocky crust, a thick layer of hot rock called the mantle, and a core in the middle made mostly of iron. Certain waves couldn’t travel through the core at all, so they decided the core must be liquid.",
-      "Inge Lehmann was a Danish scientist who studied earthquake records, at a time when few women were scientists. She noticed something odd in the records of a big earthquake in New Zealand in 1929: faint waves were arriving in places where, if the core were all liquid, there should have been almost none. In 1936 she wrote a famous paper with a very short title, just \"P′\". Her explanation: inside the liquid core there must be another, solid core, which was bouncing the waves.",
-      "She was right. Today we know the Earth has a solid ball of iron and nickel at its very center, almost as big as the Moon, and about as hot as the surface of the Sun. It stays solid only because it is squeezed so hard by the weight of everything above it. Around it swirls the liquid outer core, which makes the Earth’s magnetism. Inge Lehmann kept working into her old age, and lived to be 104."
     ],
     "title": "What’s Inside the Earth?",
     "chapter": "Planet Earth",
@@ -1233,6 +1274,15 @@ window.STORIES = [
         "title": "Earth's inner core",
         "url": "https://en.wikipedia.org/wiki/Earth's_inner_core"
       }
+    ],
+    "grown": [
+      "The Earth is hot inside. Miners find that the deeper they dig, the warmer the rock gets. Hot springs bubble up from underground. And volcanoes pour out rock so hot that it has melted and glows red. But what is really down there, thousands of kilometers below our feet?",
+      "Nobody can go and look. The deepest hole ever dug, in Russia, reached about twelve kilometers before the rock got too hot and the drill had to stop. That is not even half of one percent of the way to the center, about 6,370 kilometers down.",
+      "But there is another way to see inside the Earth: earthquakes. A big earthquake sends waves through the whole planet, like the ripples when you drop a stone in a pond. The waves bend and bounce when they pass from one kind of rock to another, a bit like light bending in water.",
+      "Instruments called seismographs, in places all around the world, record when the waves arrive. By studying when and where they arrive, scientists can work out what they passed through, a bit like an X-ray of the Earth. They found a thin rocky crust, a thick layer of hot rock called the mantle, and a core of iron in the middle, which they decided must be liquid.",
+      "Inge Lehmann was a Danish scientist who studied earthquake records, at a time when few women were scientists. In the records of a big earthquake in New Zealand in 1929, she noticed faint waves arriving where, if the core were all liquid, there should have been none. In 1936 she explained it: inside the liquid core there must be another, solid core, bouncing the waves.",
+      "She was right. Today we know the Earth has a solid ball of iron and nickel at its very center, about two-thirds as wide as the Moon, and about as hot as the surface of the Sun. It stays solid only because it is squeezed so hard by the weight of everything above it. Around it swirls the liquid outer core, which makes the Earth’s magnetism.",
+      "So the Earth is a bit like a peach: a thin skin, the crust, where we live; a thick middle, the mantle; and a hard pit in the center. Inge Lehmann kept working into her old age, and lived to be 104."
     ]
   },
   {
@@ -1247,16 +1297,9 @@ window.STORIES = [
       "But tiny bits of lead dust kept getting into his tests.",
       "So he built the cleanest lab in the world.",
       "The answer: the Earth is about four and a half billion years old!",
-      "He found the lead came from car fuel, and fought to take it out.",
+      "Where did all that lead come from? He found it even in the snow of Greenland.",
+      "It came from car fuel! He fought to take it out.",
       "Today, gasoline has no lead, and children are healthier."
-    ],
-    "story": [
-      "How old is the Earth? For a long time, nobody could say. Some people guessed a few thousand years; others guessed hundreds of millions. In the late 1940s, a young American scientist named Clair Patterson was given a job that would answer the question: measure the different kinds of lead inside very old rocks.",
-      "Some kinds of lead are made slowly by uranium, which breaks down at a steady rate, like a clock that has been ticking since the rock formed. Count the right kinds of lead, and you can work out the time. The best rocks to test were meteorites, chunks of space rock left over from when the planets formed, which had never been melted and changed the way rocks on Earth have.",
-      "But Patterson had a problem. Every time he measured, he found far too much lead, and the answers were nonsense. Lead was everywhere: in the air, in the dust, on the lab benches, even on his own skin and hair. It kept getting into his samples. So he built one of the cleanest laboratories in the world, scrubbing every surface, filtering the air and boiling his chemicals clean.",
-      "In 1953 he finally measured lead from a meteorite that had crashed in Arizona. The answer was that the Earth is about 4.55 billion years old. Patterson later said he was so excited that he drove to his mother’s house, and she thought he was having a heart attack. His number is still accepted today.",
-      "But Patterson couldn’t stop thinking about all that lead. Where was it coming from? He measured lead in deep ocean water, in snow from the middle of Greenland and in ancient ice, and found that the amount had shot up in recent decades. Most of it came from car exhaust: oil companies were adding lead to gasoline to make engines run smoothly. It was in the air children breathed.",
-      "The industry fought him hard, and he lost funding and was kept off a government committee on air pollution. He kept going anyway. In the 1970s the United States began removing lead from gasoline, and by 1996 it was banned for cars. The amount of lead in American children’s blood dropped by more than three-quarters. A scientist who set out to measure the age of the Earth ended up protecting millions of children."
     ],
     "connectsTo": [],
     "sources": [
@@ -1289,11 +1332,24 @@ window.STORIES = [
         "File:Earth imaged by DSCOVR in 2021.png"
       ],
       [
+        "File:GISP2 1855m ice core layers.png"
+      ],
+      [
         "File:EthylCorporationSign.jpg"
       ],
       [
         "File:UK Imperial gallon petrol pump C.1989.png"
       ]
+    ],
+    "grown": [
+      "How old is the Earth? For a long time, nobody could say. Some people guessed a few thousand years; others guessed hundreds of millions. In the late 1940s, a young American scientist named Clair Patterson was given a job that would answer the question.",
+      "Some kinds of lead are made slowly by uranium, which breaks down at a steady rate, like a clock that has been ticking since a rock formed. Count the right kinds of lead, and you can work out the time. The best rocks to test were meteorites, chunks of space rock left over from when the planets formed, which had never been melted and changed the way rocks on Earth have.",
+      "But every time Patterson measured, he found far too much lead, and the answers were nonsense. Lead was everywhere: in the air, in the dust, on the lab benches, even on his own skin and hair. It kept getting into his samples.",
+      "So he built one of the cleanest laboratories in the world, scrubbing every surface, filtering the air and boiling his chemicals clean.",
+      "In 1953 he finally measured lead from a meteorite that had crashed in Arizona. The answer was that the Earth is about 4.55 billion years old. Patterson later said he was so excited that he drove to his mother’s house, and she thought he was having a heart attack. His number is still accepted today.",
+      "But Patterson couldn’t stop thinking about all that lead. Where was it coming from? He measured lead in deep ocean water, and in layers of snow and ice from the middle of Greenland, where each year’s snow is kept like a page in a book. Old ice had almost no lead. Recent snow had hundreds of times more.",
+      "Most of it came from car exhaust: oil companies were adding lead to gasoline to make engines run smoothly. It was in the air children breathed, and lead harms growing brains. The industry fought him hard, and he lost funding, but he kept going.",
+      "In the 1970s the United States began removing lead from gasoline, and by 1996 it was banned for cars; today almost no country uses it. The amount of lead in American children’s blood dropped by more than three-quarters. A scientist who set out to measure the age of the Earth ended up protecting millions of children."
     ]
   },
   {
@@ -1307,16 +1363,10 @@ window.STORIES = [
       "Scientists found a thin layer of clay in the rocks, from just when the dinosaurs vanished.",
       "It was full of iridium, a metal that comes from space rocks.",
       "A giant asteroid must have hit the Earth!",
-      "The crater is buried under Mexico. Pools like this one dot its edge.",
+      "Oil explorers found a giant buried ring under Mexico. It was the crater!",
+      "Pools like this one dot the crater’s edge.",
+      "Dust blocked the Sun. It got cold and dark, and many plants and animals died.",
       "Some dinosaurs survived. Today we call them birds!"
-    ],
-    "story": [
-      "For 165 million years, dinosaurs ruled the Earth. Then, about 66 million years ago, they vanished, along with about three-quarters of all kinds of living things. For a long time, nobody knew why.",
-      "In the 1970s, a geologist named Walter Alvarez was studying rock layers in a gorge near the town of Gubbio, in Italy. Rock builds up in layers over millions of years, so going up the cliff is like going forward in time. Right at the point where the dinosaur-age fossils stopped, there was a thin layer of clay, about as thick as a finger.",
-      "Walter asked his father, Luis Alvarez, a Nobel-prize-winning physicist, to help him figure out how long that clay had taken to form. They decided to measure a rare metal called iridium, which falls to Earth slowly in space dust. To their surprise, the clay had far more iridium than it should, around thirty times the normal amount. On Earth’s surface iridium is rare, but it is common in asteroids. In 1980 they announced a startling idea: a giant asteroid, around six miles wide, had smashed into the Earth.",
-      "Many scientists doubted it. If an asteroid that big had hit, where was the crater? It turned out that part of the answer was already known. In 1978, two geophysicists working for Mexico’s state oil company, Glen Penfield and Antonio Camargo, had found a huge buried ring under the Yucatán Peninsula while searching for oil. Hardly anyone outside the oil industry noticed. It wasn’t until around 1990 that scientists connected the dots.",
-      "The crater, named Chicxulub after a nearby village, is about 110 miles wide, buried under more than half a mile of later rock. The impact set off fires and giant waves and threw so much dust and gas into the sky that the Sun was dimmed and the climate turned cold. Many plants died, and the animals that ate them starved.",
-      "Not everything died. Small mammals survived, and over millions of years their descendants grew into all kinds of animals, including us. Some dinosaurs survived too, the small feathered ones. Their descendants are still here today: they are called birds."
     ],
     "connectsTo": [],
     "sources": [
@@ -1346,11 +1396,27 @@ window.STORIES = [
         "File:Chicxulub impact - artist impression.jpg"
       ],
       [
+        "File:Chicxulub Free-Air Gravity anomaly.png"
+      ],
+      [
         "File:Cenote Zaci Yucatan 2008.jpg"
+      ],
+      [
+        "File:Sun through smoke (54555742201).jpg"
       ],
       [
         "File:Erithacus rubecula with cocked head.jpg"
       ]
+    ],
+    "grown": [
+      "For 165 million years, dinosaurs ruled the Earth. Then, about 66 million years ago, they vanished, along with about three-quarters of all kinds of living things. For a long time, nobody knew why.",
+      "In the 1970s, a geologist named Walter Alvarez was studying rock layers in a gorge in Italy. Rock builds up in layers over millions of years, so going up a cliff is like going forward in time. Right where the dinosaur-age fossils stopped, there was a thin layer of clay, about as thick as a finger. The same layer has since been found all over the world.",
+      "Walter and his father, Luis Alvarez, a Nobel-prize-winning physicist, measured a rare metal called iridium in the clay. To their surprise, it had around thirty times the normal amount. On Earth’s surface iridium is rare, but it is common in asteroids.",
+      "In 1980 they announced a startling idea: a giant asteroid, about ten kilometers wide, had smashed into the Earth. Many scientists doubted it. If an asteroid that big had hit, where was the crater?",
+      "Part of the answer was already known. In 1978, two geophysicists searching for oil for Mexico’s state oil company had found a huge buried ring under the Yucatán Peninsula, but hardly anyone else noticed. Around 1990, scientists connected the dots. The crater, named Chicxulub, is about 180 kilometers wide, buried under more than a kilometer of later rock.",
+      "On the surface, you can hardly see it. But along the rim of the buried crater, the rock is cracked, and there is a curved line of cenotes: deep, round pools of water where the ground has fallen in.",
+      "The impact set off fires and giant waves, and threw so much dust and gas into the sky that the Sun was dimmed for years and the climate turned cold. Many plants died, and the animals that ate them starved.",
+      "Not everything died. Small mammals survived, and over millions of years their descendants grew into all kinds of animals, including us. Some dinosaurs survived too, the small, feathered ones. Their descendants are still here today: we call them birds."
     ]
   },
   {
@@ -1360,8 +1426,10 @@ window.STORIES = [
     "kids": [
       "What are you made of? You have to look very, very closely to find out!",
       "Long ago, Robert Hooke built a microscope to see tiny things.",
-      "He looked at a very thin slice of cork, from tree bark.",
+      "He looked at everything: the point of a needle, snowflakes, a fly’s eye!",
+      "Then he looked at a very thin slice of cork, from tree bark.",
       "It was full of little boxes, like a honeycomb! He called them cells.",
+      "Later, people saw cells in leaves, onions, and blood. Living cells are full of busy stuff!",
       "Every plant and animal is made of cells. You have trillions of them!",
       "Cells split in two to make new cells. That’s how you grow, and how a scrape heals!"
     ],
@@ -1373,6 +1441,9 @@ window.STORIES = [
         "File:Robert Hooke's microscope.png"
       ],
       [
+        "File:Robert Hooke, Micrographia, head and eyes of drone-fly Wellcome L0034687.jpg"
+      ],
+      [
         "File:Wine corks, Rostov-on-Don, Russia.jpg"
       ],
       [
@@ -1382,16 +1453,11 @@ window.STORIES = [
         "File:Red onion cells (microscope observation).jpg"
       ],
       [
+        "File:Red Blood Cells observed with scanning electron microscope (SEM). Left spherocyte. Right normal red blood cell.png"
+      ],
+      [
         "File:Dividing Cell Fluorescence-uk.jpg"
       ]
-    ],
-    "story": [
-      "Look at the back of your hand. It looks smooth and all in one piece. But what is it really made of? For thousands of years, nobody could see small enough to find out.",
-      "In the 1660s, microscopes were a new invention. Robert Hooke, an English scientist who was brilliant at building instruments, made one of the best. It had several glass lenses in a tube, and to light up what he was looking at, he shone the light of an oil lamp through a glass ball full of water. He looked at everything he could find, and drew it all: the point of a needle, which turned out to be blunt and rough; snowflakes; mold; a fly’s eye, covered in hundreds of tiny lenses.",
-      "One day he cut a very thin slice of cork, the light, springy bark of the cork oak tree, which is used to stop bottles. Under the microscope it looked like a honeycomb: full of tiny empty boxes, packed side by side, each with walls around it. He called the little boxes \"cells,\" a word that then meant a small, plain room. Cork is light and springy, he worked out, because it is mostly these little boxes full of air.",
-      "In 1665 Hooke published his drawings in a big book called Micrographia, \"Small Drawings,\" and people were amazed by this hidden world. The cells he saw in cork were empty, because cork is made of dead cells. But over the next two hundred years, with better microscopes, scientists found cells everywhere they looked: in leaves, in onion skins, in muscles, in blood. Living cells are not empty. They are full of busy, moving stuff, and each one is alive.",
-      "In the 1830s, two German scientists, Matthias Schleiden and Theodor Schwann, put it all together: every plant and every animal is built out of cells. Then another German doctor, Rudolf Virchow, added one more important idea: new cells only come from other cells. A cell grows, and then splits in two, making two cells. Those split again, and again.",
-      "That is how you grow. You started as just one single cell, too small to see. It split, and split, and split, and now you are made of about thirty-seven trillion cells, of hundreds of different kinds: skin cells, bone cells, blood cells, nerve cells. When you scrape your knee, the cells around the scrape split to make new ones and patch it up. So you are not one thing at all. You are a gigantic team of tiny living cells, working together."
     ],
     "title": "What Are You Made Of?",
     "chapter": "Living Things",
@@ -1406,6 +1472,16 @@ window.STORIES = [
         "title": "Cell theory",
         "url": "https://en.wikipedia.org/wiki/Cell_theory"
       }
+    ],
+    "grown": [
+      "Look at the back of your hand. It looks smooth and all in one piece. But what is it really made of? For thousands of years, nobody could see small enough to find out.",
+      "In the 1660s, microscopes were a new invention. Robert Hooke, an English scientist who was brilliant at building instruments, made one of the best. It had several glass lenses in a tube, and to light up what he was looking at, he shone the light of an oil lamp through a glass ball full of water.",
+      "He looked at everything he could find, and drew it all in amazing detail: the point of a needle, which turned out to be blunt and rough; the edge of a razor; snowflakes; mold; and a fly’s eye, covered in hundreds of tiny lenses.",
+      "One day he cut a very thin slice of cork, the light, springy bark of the cork oak tree, which is used to stop bottles.",
+      "Under the microscope it looked like a honeycomb: full of tiny empty boxes, packed side by side, each with walls around it. He called them \"cells\", a word that then meant a small, plain room, like a monk’s. In 1665 he published his drawings in a big book called Micrographia, \"Small Drawings\", and people were amazed by this hidden world.",
+      "The cells in cork were empty, because cork is made of dead cells. But over the next two hundred years, with better microscopes, scientists found cells everywhere they looked: in leaves, in onion skins, in muscles, in blood. Living cells are not empty. They are full of busy, moving stuff, and each one is alive.",
+      "In the 1830s, two German scientists, Matthias Schleiden and Theodor Schwann, put it all together: every plant and every animal is built out of cells. You are made of about thirty-seven trillion of them, of hundreds of different kinds: skin cells, bone cells, blood cells, nerve cells.",
+      "Then a German doctor, Rudolf Virchow, added one more idea: new cells only come from other cells. A cell grows, then splits in two. You started as just one single cell, too small to see. It split, and split, and split. When you scrape your knee, the cells around the scrape split to make new ones and patch it up."
     ]
   },
   {
@@ -1419,16 +1495,9 @@ window.STORIES = [
       "He looked through them at a drop of lake water.",
       "It was full of tiny swimming creatures!",
       "He found them in rain, in pepper water, and even on his teeth.",
-      "Scientists in London didn’t believe him, until they saw them too.",
+      "Scientists in London didn’t believe him. So people in his town looked, and signed letters: it’s true!",
+      "At last, the scientists in London saw them too.",
       "Today we call them microbes. They are everywhere!"
-    ],
-    "story": [
-      "In the 1670s, in the Dutch town of Delft, there lived a cloth merchant named Antonie van Leeuwenhoek. Cloth sellers used small magnifying glasses to count the threads in fabric, and Leeuwenhoek became fascinated by lenses. He taught himself to make tiny ones, little beads of glass no bigger than a lentil, which he mounted between two small metal plates. You held one right up to your eye, almost touching it. His best lenses made things look more than two hundred times bigger, far better than any other microscope of his time.",
-      "He looked at everything: the eye of a bee, a strand of hair, a drop of blood. One day in 1674 he collected some cloudy water from a lake near Delft and looked at a drop. It was full of life. Tiny creatures were swimming, spinning and wriggling everywhere, so small that thousands of them could fit in a grain of sand. Nobody had ever seen anything like them. He called them \"animalcules,\" which means little animals.",
-      "He kept looking. He found them in rainwater that had stood in a pot, in water with crushed pepper soaked in it, and in the white stuff he scraped from between his own teeth. \"There are more animals living in the scum on the teeth in a man’s mouth,\" he wrote, \"than there are men in a whole kingdom.\" Some of what he saw were bacteria, which no person had ever seen before.",
-      "He wrote long, chatty letters about his discoveries to the Royal Society, the group of scientists in London. In 1676 he described the tiny animals in pepper water. The scientists didn’t believe him. Their own microscopes showed nothing of the kind, and Leeuwenhoek kept his lens-making methods secret. So he asked eight respectable people in Delft, including ministers and a lawyer, to look through his lenses and sign letters saying they had seen the creatures with their own eyes.",
-      "Finally, in November 1677, the scientist Robert Hooke built a microscope strong enough and showed the members of the Royal Society the little animals swimming in pepper water. They were convinced. A few years later they made Leeuwenhoek, the cloth seller who had never been to university, one of their members.",
-      "Leeuwenhoek kept looking through his lenses until he died at ninety, writing hundreds of letters. He had opened a door into a hidden world. Two hundred years later, scientists like Louis Pasteur showed that some of those tiny living things cause diseases, and that many others are helpful and keep us alive."
     ],
     "connectsTo": [
       "pasteur-rabies-joseph-meister-1885",
@@ -1457,11 +1526,23 @@ window.STORIES = [
         "File:Plate XXVIII - Illustrations to Leeuwenhoeks Letter on the animalcules found on Duckweed.jpg"
       ],
       [
+        "File:View of Delft, by Johannes Vermeer.jpg"
+      ],
+      [
         "File:Gresham College from Record of RS.jpg"
       ],
       [
         "File:Diatoms through the microscope.jpg"
       ]
+    ],
+    "grown": [
+      "In the 1670s, in the Dutch town of Delft, there lived a cloth merchant named Antonie van Leeuwenhoek. Cloth sellers used small magnifying glasses to count threads, and he became fascinated by lenses. He taught himself to make tiny ones, beads of glass no bigger than a lentil, mounted between two small metal plates. His best lenses made things look more than two hundred times bigger, far better than any other microscope of his time.",
+      "He looked at everything: the eye of a bee, a strand of hair, a drop of blood. One day in 1674 he collected some cloudy water from a lake near Delft and looked at a drop.",
+      "It was full of life. Tiny creatures were swimming, spinning and wriggling everywhere, so small that thousands could fit in a grain of sand. Nobody had ever seen anything like them. He called them \"animalcules\", little animals.",
+      "He kept looking. He found them in rainwater that had stood in a pot, in water with crushed pepper soaked in it, and in the white stuff he scraped from between his own teeth. \"There are more animals living in the scum on the teeth in a man’s mouth,\" he wrote, \"than there are men in a whole kingdom.\" Some of what he saw were bacteria, which no person had ever seen before.",
+      "He wrote long, chatty letters about his discoveries to the Royal Society, the group of scientists in London. They didn’t believe him: their own microscopes showed nothing of the kind, and he kept his lens-making methods secret. So he asked eight respectable people in Delft, including ministers and a lawyer, to look through his lenses and sign letters saying they had seen the creatures with their own eyes.",
+      "Finally, in November 1677, Robert Hooke built a microscope strong enough, and showed the members of the Royal Society the little animals swimming in pepper water. They were convinced. A few years later they made Leeuwenhoek, the cloth seller who had never been to university, one of their members.",
+      "Leeuwenhoek kept looking through his lenses until he died at ninety. He had opened a door into a hidden world. Two hundred years later, scientists showed that some of those tiny living things cause diseases, and that many more are helpful: they make soil, bread and cheese, and live in our own stomachs, keeping us healthy."
     ]
   },
   {
@@ -1475,16 +1556,10 @@ window.STORIES = [
       "On the Galápagos Islands, he saw giant tortoises.",
       "Each island had its own kinds of birds, with different beaks.",
       "He wondered: do living things slowly change?",
-      "Another explorer, Alfred Russel Wallace, had the same idea!",
+      "He spent twenty years collecting clues. He even raised fancy pigeons!",
+      "Then another explorer, Alfred Russel Wallace, had the same idea!",
+      "In 1859, Darwin published a book about it. People argued about it everywhere!",
       "Their idea explains how all living things are related."
-    ],
-    "story": [
-      "In 1831, a young Englishman named Charles Darwin set off on a ship called HMS Beagle. He was twenty-two. The ship was going to map the coasts of South America, and Darwin went along as a naturalist, collecting rocks, plants, insects, birds and fossils. The voyage was supposed to take two years. It took nearly five, and went all the way around the world.",
-      "In 1835 the Beagle stopped at the Galápagos Islands, far out in the Pacific Ocean. There were giant tortoises, lizards that swam in the sea, and birds so tame they let people walk right up to them. A local official told Darwin he could tell which island a tortoise came from just by the shape of its shell. Darwin noticed that the mockingbirds were different from island to island too. Back home, a bird expert showed him that the plain little birds he had collected there were many different kinds of finches, each with a beak suited to a different food.",
-      "Why would each island have its own kind? Darwin began to think that living things change over many generations. Animals have many more babies than can survive. Each one is a little different. The ones whose differences help them, like a beak just right for the seeds on their island, are more likely to survive and pass those differences to their young. Over a very long time, this can make new kinds of animals. He called it natural selection. In his notebook he drew a little branching tree, and above it wrote: \"I think.\"",
-      "But Darwin knew his idea would upset many people, and he wanted to be sure. For twenty years he gathered evidence. He bred pigeons, studied barnacles, and wrote to experts all over the world, but he didn’t publish.",
-      "Then, in June 1858, a letter arrived from Alfred Russel Wallace, a naturalist collecting animals on the islands of Southeast Asia. Wallace had worked out the very same idea, while lying sick with fever. Darwin was stunned. Friends arranged for both men’s ideas to be presented together at a meeting in London that July. Wallace was gracious about it for the rest of his life, and the two men respected each other.",
-      "The next year, 1859, Darwin finally published his book, On the Origin of Species. It was a sensation and caused fierce arguments. Today the idea that living things change over time, and are all related, like twigs on one enormous tree, is the foundation of modern biology."
     ],
     "connectsTo": [
       "tiktaalik-discovery-2004"
@@ -1520,11 +1595,27 @@ window.STORIES = [
         "File:Darwin tree cut.png"
       ],
       [
+        "File:Fantail(yellow self).jpg"
+      ],
+      [
         "File:Magnificent Bird of Paradise Mivart.png"
+      ],
+      [
+        "File:Origin of Species title page.jpg"
       ],
       [
         "File:Tree of life by Haeckel.jpg"
       ]
+    ],
+    "grown": [
+      "In 1831, a young Englishman named Charles Darwin set off on a ship called HMS Beagle. He was twenty-two. The ship was going to map the coasts of South America, and Darwin went along as a naturalist, collecting rocks, plants, insects, birds and fossils. The voyage was supposed to take two years. It took nearly five, and went all the way around the world.",
+      "In 1835 the Beagle stopped at the Galápagos Islands, far out in the Pacific Ocean. There were giant tortoises, lizards that swam in the sea, and birds so tame they let people walk right up to them. A local official told Darwin he could tell which island a tortoise came from just by the shape of its shell.",
+      "Back home, a bird expert showed Darwin that the plain little birds he had collected there were many different kinds of finches, each with a beak suited to a different food: thick beaks for cracking seeds, thin ones for catching insects.",
+      "Why would each island have its own kind? Darwin began to think that living things change over many generations. Animals have more babies than can survive, and each is a little different. The ones whose differences help them, like a beak just right for the seeds on their island, are more likely to survive and pass those differences on. Over a very long time, this can make new kinds of animals. He called it natural selection.",
+      "Darwin knew his idea would upset many people, and he wanted to be sure. For twenty years he gathered evidence. He studied barnacles, wrote to experts all over the world, and bred fancy pigeons, to show how much breeders could change an animal in just a few generations, by choosing which birds had babies.",
+      "Then, in June 1858, a letter arrived from Alfred Russel Wallace, a naturalist collecting animals, like these birds of paradise, on the islands of Southeast Asia. Wallace had worked out the very same idea, while lying sick with fever. Darwin was stunned. Friends arranged for both men’s ideas to be presented together, and the two men respected each other for the rest of their lives.",
+      "The next year, Darwin finally published his book, On the Origin of Species. It was a sensation and caused fierce arguments, in newspapers, in churches and among scientists.",
+      "Today, the idea that living things change over time, and are all related, like twigs on one enormous tree, is the foundation of modern biology. You are a distant cousin of chimpanzees, of birds, of fish, and even of the trees outside."
     ]
   },
   {
@@ -1537,7 +1628,8 @@ window.STORIES = [
       "He found a pointy bone too. He thought it was a horn on its nose!",
       "People built a giant model, and had a dinner party inside it!",
       "Then miners found a whole herd of Iguanodon skeletons, deep underground!",
-      "The pointy bone wasn’t on its nose. It was its thumb!"
+      "The pointy bone wasn’t on its nose. It was its thumb!",
+      "The old models are still in the park today, with the thumb still on the nose!"
     ],
     "kidPictures": [
       [
@@ -1557,15 +1649,10 @@ window.STORIES = [
       ],
       [
         "File:Iguanodonte.jpg"
+      ],
+      [
+        "File:Crystal Palace dinosaurs across the lake.jpg"
       ]
-    ],
-    "story": [
-      "How do we know what dinosaurs looked like? Nobody has ever seen one alive. All we have are their fossil bones, usually broken and scattered. Working out the whole animal from a few pieces is like doing a jigsaw puzzle with most of the pieces missing, and no picture on the box.",
-      "In the early 1820s, in southern England, a doctor named Gideon Mantell collected fossils. A family story says his wife, Mary Ann, found some unusual teeth in a pile of road-building stones. They were large, worn flat from chewing plants. Mantell noticed they looked like the teeth of an iguana, a plant-eating lizard, only many times bigger. In 1825 he named the animal Iguanodon, \"iguana tooth.\" It was one of the very first dinosaurs ever named.",
-      "Mantell imagined it as a giant lizard, as long as a bus. Among the bones was a pointed bone spike, shaped like a horn. Where did it go? Like a rhinoceros, he decided, on the end of its nose.",
-      "In 1854, in Crystal Palace Park in London, a sculptor named Benjamin Waterhouse Hawkins built the first life-size models of dinosaurs in the world, following the best ideas of the scientists of the time. His Iguanodon was a huge, heavy beast on four legs, like a scaly rhinoceros, with the spike on its nose. On New Year’s Eve 1853, before the model was finished, he held a dinner party for about twenty scientists inside the mold of the Iguanodon’s body. They ate, drank and sang songs inside the dinosaur.",
-      "Then, in 1878, coal miners in the village of Bernissart, in Belgium, were digging more than 300 meters underground when they hit fossil bones. It turned out to be a whole herd of Iguanodons, at least thirty-eight of them, many almost complete. For the first time, scientists could see the whole puzzle, and a Belgian scientist named Louis Dollo spent years putting the skeletons together.",
-      "The skeletons showed that the spike wasn’t on the nose at all. It was on the hand: a big, pointed thumb spike, one on each hand, perhaps for defense or for grabbing food. Iguanodon was not a giant lizard either; it could walk on four legs or on two. Its skeletons still stand in a museum in Brussels. And the old Crystal Palace dinosaurs are still in the park in London, wrong but much loved, with the thumb still on the nose, reminding us that scientists change their minds when they find new evidence."
     ],
     "title": "The Dinosaur with Its Thumb on Its Nose",
     "chapter": "Living Things",
@@ -1584,6 +1671,15 @@ window.STORIES = [
         "title": "Bernissart",
         "url": "https://en.wikipedia.org/wiki/Bernissart"
       }
+    ],
+    "grown": [
+      "How do we know what dinosaurs looked like? Nobody has ever seen one alive. All we have are their fossil bones, usually broken and scattered. Working out the whole animal from a few pieces is like doing a jigsaw puzzle with most of the pieces missing, and no picture on the box.",
+      "In the early 1820s, in southern England, a doctor named Gideon Mantell collected fossils. A family story says his wife, Mary Ann, found some unusual teeth in a pile of road-building stones. They were large, and worn flat from chewing plants, like the teeth of an iguana, a plant-eating lizard, only many times bigger. In 1825 he named the animal Iguanodon, \"iguana tooth\". It was one of the very first dinosaurs ever named.",
+      "Mantell imagined it as a giant lizard, as long as a bus. Among the bones was a pointed bone spike, shaped like a horn. Where did it go? Like a rhinoceros, he decided: on the end of its nose.",
+      "In 1854, in Crystal Palace Park in London, a sculptor named Benjamin Waterhouse Hawkins built the first life-size dinosaur models in the world, following the best ideas of the time. His Iguanodon was a huge, heavy beast on four legs, with the spike on its nose. On New Year’s Eve 1853, before it was finished, he held a dinner party for about twenty scientists inside the mold of its body. They ate, drank and sang songs inside the dinosaur.",
+      "Then, in 1878, coal miners in the village of Bernissart, in Belgium, digging more than 300 meters underground, hit fossil bones. It was a whole herd of Iguanodons, at least thirty-eight of them, many almost complete. For the first time, scientists could see the whole puzzle. A Belgian scientist named Louis Dollo spent years putting the skeletons together.",
+      "The skeletons showed that the spike wasn’t on the nose at all. It was on the hand: a big, pointed thumb spike, one on each hand, perhaps for defense or for grabbing food. Iguanodon was not a giant lizard either; it could walk on four legs or on two.",
+      "The skeletons still stand in a museum in Brussels. And the old Crystal Palace dinosaurs are still in the park in London, wrong but much loved, with the thumb still on the nose, reminding us that scientists change their minds when they find new evidence."
     ]
   },
   {
@@ -1596,6 +1692,7 @@ window.STORIES = [
       "He crossed tall pea plants with short ones.",
       "Their children were all tall. But some grandchildren were short again!",
       "He found rules for how living things pass on their features.",
+      "But nobody paid attention. Thirty-five years later, other scientists found his rules again!",
       "Today we know the instructions are in DNA, a twisty ladder in our cells!"
     ],
     "kidPictures": [
@@ -1615,16 +1712,11 @@ window.STORIES = [
         "File:Gregor Mendel - characteristics of pea plants - english.png"
       ],
       [
+        "File:Mendel, Gregor – Versuche über Pflanzen-hybriden, 1911 – BEIC 3921411.jpg"
+      ],
+      [
         "File:DNA double helix horizontal.png"
       ]
-    ],
-    "story": [
-      "Children often look like their parents: the same color hair, the same nose, the same laugh. But not exactly. A child can have a grandparent’s curly hair that neither parent has. People have always wondered how this works, but for a long time nobody could explain it.",
-      "Gregor Mendel was a monk at a monastery in Brno, in what is now the Czech Republic. He had studied science and mathematics, and in the monastery garden he set out to understand how plants pass things on to their offspring. He chose pea plants, which grow quickly and come in clear varieties: tall or short, with purple or white flowers, with round or wrinkled peas, with yellow or green peas.",
-      "Mendel carefully moved pollen from one plant to another with a small brush, to choose exactly which plants were the parents. When he crossed tall plants with short ones, all the children were tall. The short-ness seemed to have vanished. But when he let those tall children have children of their own, some of the grandchildren were short again! And it happened in a regular pattern: about three tall plants for every short one.",
-      "From 1856 to 1863, Mendel grew tens of thousands of pea plants and counted everything. He worked out that each plant carries two \"factors\" for each feature, one from each parent, which can hide but don’t disappear. In 1865, he presented his results to a local science society, and published them. Hardly anyone understood how important they were. Mendel became the abbot of his monastery and died in 1884, mostly unknown as a scientist.",
-      "In 1900, three other scientists, working separately, found the same rules, and then found Mendel’s paper, published 35 years earlier. Mendel’s \"factors\" came to be called genes. Scientists soon wanted to know: what are genes made of?",
-      "The answer is a long, twisty molecule called DNA. In 1953, using X-ray photographs of DNA taken by Rosalind Franklin, James Watson and Francis Crick worked out its shape: a twisted ladder, called a double helix. DNA is like an instruction book, written in a code of four letters, inside nearly every cell of your body. You got half of your instructions from your mother and half from your father. That is why you look like them, but not exactly like either one."
     ],
     "title": "Why You Look Like Your Parents",
     "chapter": "Living Things",
@@ -1639,6 +1731,15 @@ window.STORIES = [
         "title": "DNA",
         "url": "https://en.wikipedia.org/wiki/DNA"
       }
+    ],
+    "grown": [
+      "Children often look like their parents: the same color hair, the same nose, the same laugh. But not exactly. A child can have a grandparent’s curly hair that neither parent has. People have always wondered how this works, but for a long time nobody could explain it.",
+      "Gregor Mendel was a monk at a monastery in Brno, in what is now the Czech Republic. He had studied science and mathematics, and in the monastery garden he set out to understand how plants pass things on. He chose pea plants, which grow quickly and come in clear varieties: tall or short, with purple or white flowers, round or wrinkled peas, yellow or green peas.",
+      "Mendel carefully moved pollen from one plant to another with a small brush, so he could choose exactly which plants were the parents. He crossed tall plants with short ones.",
+      "All the children were tall. The shortness seemed to have vanished. But when he let those tall children have children of their own, some of the grandchildren were short again! And it happened in a regular pattern: about three tall plants for every short one.",
+      "From 1856 to 1863, Mendel grew tens of thousands of pea plants and counted everything. He worked out that each plant carries two \"factors\" for each feature, one from each parent. One can hide the other, but it doesn’t disappear, and can show up again in the grandchildren.",
+      "In 1865 he presented his results to a local science society, and published them. Hardly anyone understood how important they were. Mendel became the head of his monastery and died in 1884, unknown as a scientist. In 1900, three other scientists, working separately, found the same rules, and then found Mendel’s paper. His \"factors\" came to be called genes.",
+      "Genes are made of a long, twisty molecule called DNA. In 1953, using X-ray photographs taken by Rosalind Franklin, James Watson and Francis Crick worked out its shape: a twisted ladder, a double helix. DNA is an instruction book, written in a code of four letters, inside nearly every cell. You got half your instructions from your mother and half from your father. That is why you look like them, but not exactly like either one."
     ]
   },
   {
@@ -1649,8 +1750,10 @@ window.STORIES = [
       "A homing pigeon always flies back home, even from very far away!",
       "So people took pigeons with them when they traveled.",
       "To send news, they tied a tiny message to a pigeon’s leg, and let it go. It flew home!",
+      "Pigeons were fast! One man used them to send news faster than the train.",
       "Once, Paris was surrounded by an army. Balloons carried pigeons out of the city.",
       "The pigeons flew home with thousands of letters, shrunk onto tiny film!",
+      "In Paris, the tiny letters were shone big on a wall, and copied out for everyone.",
       "Today we send messages with phones. But people still race pigeons for fun!"
     ],
     "kidPictures": [
@@ -1664,22 +1767,20 @@ window.STORIES = [
         "File:Pigeon post with messages small tube.jpg"
       ],
       [
+        "File:Altes Komödienhaus (Aachen).jpg"
+      ],
+      [
         "File:Siege of Paris 1870 Balloon.jpg"
       ],
       [
         "File:NPM-pigeon-post-microfilm-0 260305 10 36 3 095.jpg"
       ],
       [
+        "File:Magic Lantern.jpg"
+      ],
+      [
         "File:Postduiven.jpg"
       ]
-    ],
-    "story": [
-      "Pigeons have an amazing talent. If you take a homing pigeon far away from its home, even hundreds of kilometers, to a place it has never been, and let it go, it will fly straight back home. Scientists still aren’t completely sure how they do it. They seem to use the position of the Sun, the Earth’s magnetism, smells, and even landmarks like roads and rivers.",
-      "People discovered this talent thousands of years ago, and used it to send messages. The trick works only one way: a pigeon always flies home. So you carry pigeons from your home in a cage on your journey, and when you have news to send, you tie a tiny message to a pigeon’s leg and let it go. It flies home with your message. The ancient Egyptians, Persians and Romans used pigeon messengers, and in ancient Greece, pigeons are said to have carried the news of Olympic winners home.",
-      "Pigeons were faster than any horse. In 1850, a businessman named Paul Julius Reuter used pigeons to carry stock prices between the German city of Aachen and Brussels, in Belgium, where the new telegraph lines didn’t yet connect. His pigeons carried the news hours faster than the train. His news business, Reuters, still exists.",
-      "Pigeons’ most famous job came in 1870, during a war between France and Prussia. The Prussian army surrounded Paris, cutting off the roads, the railways and the telegraph wires. Two million people inside were trapped, with no way to get news in or out. So the Parisians sent people out of the city in hot-air balloons, floating over the enemy lines, carrying cages full of Paris pigeons.",
-      "Outside the city, people wrote messages to friends and family inside Paris. To fit as many as possible onto a pigeon, a photographer named René Dagron shrank them onto tiny pieces of film, so small that thousands of messages fitted on a piece of film smaller than a stamp, rolled up inside a feather quill tied to a pigeon’s tail. The pigeons flew home to Paris. There, the film was shone through a magic lantern onto a big screen, the messages were copied out by hand, and delivered. Winter cold, hawks and enemy soldiers caught many pigeons, but those that made it home carried many thousands of messages during the four-month siege.",
-      "Pigeons kept carrying important messages in both World Wars. But as the telegraph, radio and telephones spread, people no longer needed them. Today, you can send a message across the world in a second with a phone. But many people still keep homing pigeons for fun, and hold pigeon races, letting them go far away and timing how fast they fly home."
     ],
     "title": "Messages by Pigeon",
     "chapter": "Living Things",
@@ -1698,6 +1799,16 @@ window.STORIES = [
         "title": "Siege of Paris (1870–1871)",
         "url": "https://en.wikipedia.org/wiki/Siege_of_Paris_(1870–1871)"
       }
+    ],
+    "grown": [
+      "Pigeons have an amazing talent. If you take a homing pigeon far from home, even hundreds of kilometers, to a place it has never been, and let it go, it will fly straight back. Scientists still aren’t completely sure how. They seem to use the position of the Sun, the Earth’s magnetism, smells, and even landmarks like roads and rivers.",
+      "People discovered this talent thousands of years ago. The trick works only one way: a pigeon always flies home. So you take pigeons from your home in a basket on your journey.",
+      "When you have news, you tie a tiny message to a pigeon’s leg and let it go, and it carries your message home. The ancient Egyptians, Persians and Romans used pigeon messengers, and in ancient Greece, pigeons are said to have carried news of Olympic winners home.",
+      "Pigeons were faster than any horse. In 1850, a businessman named Paul Julius Reuter used pigeons to carry news between the German city of Aachen and Brussels, in Belgium, where the new telegraph lines didn’t yet connect. His pigeons beat the train by hours. His news business, Reuters, still exists.",
+      "Pigeons’ most famous job came in 1870, during a war between France and Prussia. The Prussian army surrounded Paris, cutting off the roads, the railways and the telegraph wires. Two million people were trapped. So the Parisians sent people out of the city in hot-air balloons, floating over the enemy lines, carrying cages full of Paris pigeons.",
+      "Outside the city, people wrote messages to friends and family inside Paris. To fit as many as possible onto a pigeon, a photographer named René Dagron shrank them onto tiny pieces of film, so that thousands of messages fitted on a piece smaller than a stamp, rolled up in a feather quill tied to a pigeon’s tail.",
+      "In Paris, the film was shone through a magic lantern, an early projector, onto a big screen. Clerks copied the messages out by hand, and they were delivered. Cold, hawks and enemy soldiers caught many pigeons, but those that made it home carried many thousands of messages during the four-month siege.",
+      "Pigeons kept carrying important messages in both World Wars. But as telegraphs, radio and telephones spread, people no longer needed them. Today, you can send a message across the world in a second with a phone. But many people still keep homing pigeons for fun, and race them, timing how fast they fly home."
     ]
   },
   {
@@ -1710,6 +1821,7 @@ window.STORIES = [
       "He watched them inside a hive with glass walls.",
       "When a bee came back, it did a little dance!",
       "The dance was a map: it showed which way to fly, and how far.",
+      "Dancing straight up the honeycomb means: fly toward the Sun!",
       "The other bees followed the directions, and found the flowers!"
     ],
     "kidPictures": [
@@ -1729,16 +1841,11 @@ window.STORIES = [
         "File:National Pollinator Festival (20180622-FS-WashingtonDC-KTC-024).jpg"
       ],
       [
+        "File:Morning sun over field near Balloch - geograph.org.uk - 567459.jpg"
+      ],
+      [
         "File:Bee on Lavender Blossom 2.jpg"
       ]
-    ],
-    "story": [
-      "When one honeybee finds a good patch of flowers, soon many more bees from its hive arrive at the same flowers. How do they know where to go? Bees can’t talk, and they can’t draw maps. For a long time, nobody knew.",
-      "Karl von Frisch was an Austrian scientist who loved bees and spent his life studying them. He had already shown, with clever experiments, that bees can see colors, which many scientists had doubted. He set out small dishes of sugar water as feeding stations, and marked the bees that visited them with tiny dots of paint, so he could tell them apart.",
-      "He built special hives with glass walls, so he could watch what happened inside. When a marked bee came back from the sugar water, he saw it do something remarkable on the honeycomb: a little dance. Other bees crowded around, following and touching it. Then they flew off and found the food.",
-      "Over many years, he worked out the code. If the food was close, the bee did a \"round dance,\" circling one way and then the other, which meant: food is nearby, search around. If it was far away, the bee did a \"waggle dance\": it walked in a straight line, waggling its body from side to side, then looped back and did it again, tracing a figure eight.",
-      "The waggle dance was a map. The longer the bee waggled, the farther away the food was. And the direction of the straight run showed the direction to fly. Inside the dark hive, the bees danced on the up-and-down comb, and \"straight up\" meant \"fly toward the Sun.\" If the bee waggled a little to the right of straight up, the food was that much to the right of the Sun. Bees even adjust the angle as the Sun moves across the sky during the day.",
-      "Many scientists found it hard to believe that tiny insects could share such detailed information, but others repeated von Frisch’s experiments and found he was right. In 1973 he won the Nobel Prize. Today, scientists know that bees also use their dances when the whole colony is looking for a new home, and that some kinds of bees in other parts of the world have their own versions of the dance."
     ],
     "title": "The Dance of the Bees",
     "chapter": "Living Things",
@@ -1753,6 +1860,15 @@ window.STORIES = [
         "title": "Waggle dance",
         "url": "https://en.wikipedia.org/wiki/Waggle_dance"
       }
+    ],
+    "grown": [
+      "When one honeybee finds a good patch of flowers, soon many more bees from its hive arrive at the same flowers. How do they know where to go? Bees can’t talk, and they can’t draw maps. For a long time, nobody knew.",
+      "Karl von Frisch was an Austrian scientist who spent his life studying bees. He had already shown, with clever experiments, that bees can see colors, which many scientists doubted. He set out small dishes of sugar water, and marked the bees that visited them with tiny dots of paint, so he could tell them apart.",
+      "He built special hives with glass walls, so he could watch what happened inside.",
+      "When a marked bee came back from the sugar water, he saw it do something remarkable on the honeycomb: a little dance. Other bees crowded around, following it and touching it with their antennae. Then they flew off and found the food. If the food was close, the bee danced in small circles. If it was far away, it did a \"waggle dance\": a straight run, waggling its body from side to side, then a loop back, again and again, like a figure eight.",
+      "Over many years, he worked out the code. The waggle dance was a map. The longer the bee waggled on its straight run, the farther away the food was.",
+      "And the direction of the straight run showed which way to fly. Inside the dark hive, the bees dance on the up-and-down honeycomb, and \"straight up\" means \"fly toward the Sun\". If the bee waggles a little to the right of straight up, the food is that much to the right of the Sun. Bees even change the angle as the Sun moves across the sky during the day.",
+      "Many scientists found it hard to believe that tiny insects could share such detailed directions, but others repeated the experiments and found he was right. In 1973 von Frisch won the Nobel Prize. Bees also dance when the whole colony is choosing a new home, until they all agree."
     ]
   },
   {
@@ -1765,17 +1881,11 @@ window.STORIES = [
       "Jane Goodall went to an African forest to watch wild chimpanzees.",
       "At first, the chimps ran away from her.",
       "She waited patiently, day after day, until they trusted her.",
-      "She saw a chimp poke a stick into a termite mound.",
+      "The first chimp to trust her had a gray chin. She named him David Greybeard.",
+      "One day she saw him poke a stick into a termite mound.",
       "He pulled it out covered in termites, and ate them!",
-      "People had thought only humans could make tools."
-    ],
-    "story": [
-      "In 1960, a twenty-six-year-old Englishwoman named Jane Goodall arrived at Gombe, a forest on the shore of Lake Tanganyika, in what is now Tanzania. She had no university degree. She had loved animals since she was a little girl and had saved money to travel to Africa, where the famous scientist Louis Leakey hired her to study wild chimpanzees. The authorities would not let a young woman live in the forest alone, so for the first months her mother came with her.",
-      "At first the chimpanzees ran away whenever they saw her. For months she climbed the steep hills every day and sat quietly, watching through binoculars from far away. Slowly, the chimps got used to her and let her come a little closer.",
-      "The first one to trust her was an older male with a grey chin. She named him David Greybeard. Most scientists gave the animals they studied numbers, not names, but Jane saw each chimpanzee as an individual with its own personality.",
-      "One day in late 1960, she watched David Greybeard crouching by a termite mound. He picked a long stem of grass, poked it into a hole in the mound, and pulled it out covered with termites, which he ate. Then she saw him pick a leafy twig and strip off the leaves to make it into a tool. Scientists had believed that only humans made tools. Here was a wild animal doing it.",
-      "She sent a telegram to Louis Leakey with the news. He replied that now they would have to change the meaning of \"tool\", or change the meaning of \"human\", or accept chimpanzees as humans.",
-      "Jane Goodall kept studying the Gombe chimpanzees for decades, and scientists still study them today, making it one of the longest studies of wild animals ever. She discovered that chimpanzees hunt, hug, kiss, comfort each other and have families and friendships. Later she spent her life traveling the world, teaching people to protect chimpanzees and their forests."
+      "People had thought only humans could make tools.",
+      "She saw chimps hug, kiss, tickle, and comfort each other, just like a family."
     ],
     "connectsTo": [
       "lucy-and-laetoli-footprints"
@@ -1800,6 +1910,9 @@ window.STORIES = [
         "File:Jos Schippers - Portrait of a chimpanzee.jpg"
       ],
       [
+        "File:Chimpanzee close up - DPLA - 47b85f5fbaf5e83d6d63b35eceba643b.jpg"
+      ],
+      [
         "File:Termite mound-Tanzania.jpg"
       ],
       [
@@ -1807,7 +1920,20 @@ window.STORIES = [
       ],
       [
         "File:Chimpanzee mother with baby.jpg"
+      ],
+      [
+        "File:Chimpanzee mother and child (14682690082).jpg"
       ]
+    ],
+    "grown": [
+      "In 1960, a twenty-six-year-old Englishwoman named Jane Goodall arrived at Gombe, a forest on the shore of Lake Tanganyika, in what is now Tanzania. She had no university degree. She had loved animals since she was a little girl and had saved up to travel to Africa, where a famous scientist, Louis Leakey, hired her to study wild chimpanzees. The authorities wouldn’t let a young woman live in the forest alone, so for the first months her mother came with her.",
+      "At first the chimpanzees ran away whenever they saw her, even from far off.",
+      "For months she climbed the steep hills every day and sat quietly, watching through binoculars. Slowly, the chimps got used to her and let her come a little closer.",
+      "The first one to trust her was an older male with a gray chin. She named him David Greybeard. Most scientists gave the animals they studied numbers, not names, but Jane saw each chimpanzee as an individual with its own personality.",
+      "One day in late 1960, she watched David Greybeard crouching by a termite mound. He picked a long stem of grass and poked it carefully into a hole in the mound.",
+      "He pulled it out covered with termites, which had grabbed on, and ate them. Then she saw him pick a leafy twig and strip off the leaves to make it into a tool.",
+      "Scientists had believed that only humans made tools. Here was a wild animal doing it. She sent a telegram to Louis Leakey, who replied that now they would have to change the meaning of \"tool\", or change the meaning of \"human\", or accept chimpanzees as humans.",
+      "Jane Goodall studied the Gombe chimpanzees for decades, and scientists still study them today. She discovered that chimpanzees hunt, use tools, hug, kiss, tickle and comfort each other, and have families and friendships that last their whole lives. Later she traveled the world, teaching people to protect chimpanzees and their forests."
     ]
   },
   {
@@ -1820,17 +1946,11 @@ window.STORIES = [
       "Every autumn, monarch butterflies fly south. But where to?",
       "Scientists put tiny tags on butterfly wings.",
       "Thousands of helpers tagged butterflies and looked for them.",
-      "After many years, two explorers climbed a mountain in Mexico.",
-      "They found millions of butterflies covering the trees!",
+      "A man and a woman spent two years searching the mountains of Mexico.",
+      "At last, they found millions of butterflies covering the trees!",
+      "A branch fell. On it was a butterfly with a tag, from far away in Minnesota!",
+      "The butterflies that fly to Mexico have never been there. Their great-grandparents went!",
       "Each winter, the monarchs still fly to the same mountains."
-    ],
-    "story": [
-      "Every autumn, monarch butterflies, orange and black and lighter than a paperclip, fly south from Canada and the United States. Some travel more than four thousand kilometers. But for a long time, nobody knew where the eastern monarchs went for the winter. They seemed to vanish.",
-      "A Canadian scientist named Fred Urquhart had wondered about it since he was a boy. In the 1940s he and his wife Norah began sticking tiny paper tags on the wings of monarchs, each one asking whoever found it to send it back to the University of Toronto. They asked the public for help, and thousands of volunteers, many of them children and teachers, tagged butterflies and reported where tagged ones turned up. Year by year, the reports pointed south and southwest, toward Texas and then Mexico. But there the trail went cold.",
-      "In 1972 the Urquharts put an advertisement in Mexican newspapers asking for helpers. It was answered by Ken Brugger, an American living in Mexico City. He and Catalina Aguado, a young Mexican woman who had grown up in the state of Michoacán, spent two years driving the mountains in a camper, asking local people and following butterflies.",
-      "On January 2, 1975, they climbed a mountain called Cerro Pelón, more than three thousand meters high. Catalina got there first. In a forest of tall fir trees, she found millions of monarch butterflies. They covered the branches and trunks so thickly that the trees looked orange, and branches bent under their weight. People who lived nearby had known about them, but scientists had never seen it.",
-      "A year later, the Urquharts finally made the trip themselves. While they were there, a branch heavy with butterflies broke and fell, and one of the monarchs on it had a tag. It had been tagged the summer before by a volunteer in Minnesota. It was the proof they had searched for.",
-      "Here is the most amazing part. The butterflies that fly to Mexico have never been there before. They are the great-great-grandchildren of the monarchs that left the year before. Scientists are still trying to work out exactly how they find their way. Today the forests are protected, and every winter, millions of monarchs return to the same mountains."
     ],
     "connectsTo": [],
     "sources": [
@@ -1863,8 +1983,24 @@ window.STORIES = [
         "File:Monarch butterfly rush 2.jpg"
       ],
       [
+        "File:Monarch butterfly with tracking tag.jpg"
+      ],
+      [
+        "File:Monarch Butterfly Chrysalis (45553422001).jpg"
+      ],
+      [
         "File:Monarch butterflies cluster in SC 3.jpg"
       ]
+    ],
+    "grown": [
+      "Every autumn, monarch butterflies, orange and black and lighter than a paperclip, fly south from Canada and the United States. Some travel more than four thousand kilometers. But for a long time, nobody knew where the eastern monarchs went for the winter. They seemed to vanish.",
+      "A Canadian scientist named Fred Urquhart had wondered about it since he was a boy. In the 1940s he and his wife Norah began sticking tiny paper tags on the wings of monarchs, each asking whoever found it to send it back to the University of Toronto.",
+      "They asked the public for help, and thousands of volunteers, many of them children and teachers, tagged butterflies and reported where tagged ones turned up. Year by year, the reports pointed south and southwest, toward Texas and then Mexico. But there the trail went cold.",
+      "In 1972 the Urquharts put an advertisement in Mexican newspapers asking for helpers. It was answered by Ken Brugger, an American living in Mexico City. He and Catalina Aguado, a young Mexican woman, spent two years driving the mountains in a camper, asking local people and following butterflies.",
+      "On January 2, 1975, they climbed a mountain more than three thousand meters high. Catalina got there first. In a forest of tall fir trees, she found millions of monarch butterflies, covering the branches and trunks so thickly that the trees looked orange. People who lived nearby knew about them, but scientists had never seen it.",
+      "A year later, the Urquharts made the trip themselves. While they were there, a branch heavy with butterflies broke and fell, and one of the monarchs on it had a tag. It had been tagged the summer before by a volunteer in Minnesota. It was the proof they had searched for.",
+      "Here is the most amazing part. Monarchs live only a few weeks in summer, so it takes three or four generations, each hatching from an egg, growing as a caterpillar and changing inside a chrysalis, to fly north in spring. The butterflies that fly to Mexico in autumn have never been there. They are the great-great-grandchildren of the ones that left. Scientists are still working out how they find the way.",
+      "Today the forests are protected, and every winter, millions of monarchs return to the same mountains, to the same trees. You can help them by planting milkweed, the only plant their caterpillars eat."
     ]
   },
   {
@@ -1875,8 +2011,10 @@ window.STORIES = [
       "Deep, deep down in the ocean, it is completely dark.",
       "Scientists thought hardly anything could live there.",
       "In 1977, a little submarine dove down to look at warm water coming out of the sea floor.",
-      "They found giant clams, crabs, and huge red tube worms!",
+      "They turned on their lights, and saw giant clams, crabs, and huge red tube worms!",
+      "Nobody had expected to find life there. There wasn’t even a biologist on the trip!",
       "Tiny germs make food from chemicals in the hot water, instead of sunlight.",
+      "Later, they found chimneys pouring out black water, hotter than an oven!",
       "Maybe there is life in dark oceans on other worlds too!"
     ],
     "kidPictures": [
@@ -1893,19 +2031,17 @@ window.STORIES = [
         "File:Gollner Riftia pachyptila.png"
       ],
       [
+        "File:Fauna on hydrothermal vents.jpg"
+      ],
+      [
         "File:Loki's Castle Vent Chimney 2008-07-15.jpg"
+      ],
+      [
+        "File:The-Sound-Generated-by-Mid-Ocean-Ridge-Black-Smoker-Hydrothermal-Vents-pone.0000133.g002.jpg"
       ],
       [
         "File:PIA19048 realistic color Europa mosaic edited.jpg"
       ]
-    ],
-    "story": [
-      "Almost all life on Earth depends on sunlight. Plants use it to make food, and animals eat plants, or eat animals that eat plants. Deep in the ocean, below about a thousand meters, there is no sunlight at all. It is pitch dark and cold. Scientists thought the deep sea floor was mostly empty, like a desert, with only a few creatures living on scraps that drifted down from above.",
-      "In 1977, a team of geologists went to look at the sea floor near the Galápagos Islands in the Pacific Ocean. They weren’t looking for life at all. They were studying the giant cracks in the ocean floor where the Earth’s plates are pulling apart, and they wanted to find places where hot water was thought to be leaking out of the rock.",
-      "They towed a camera sled over the sea floor and found a spot where the water was slightly warmer, and the photos showed something odd: lots of white clams. So on February 17, 1977, three scientists squeezed into the little submarine Alvin and dove down about 2,500 meters, more than two kilometers.",
-      "When they reached the bottom and turned on their lights, they were amazed. Around cracks where warm, shimmering water seeped out of the rocks, there was a crowded oasis of life: clams as big as dinner plates, mussels, crabs, fish, and strange animals nobody had ever seen. Later expeditions found giant tube worms, as tall as a person, living in white tubes with bright red plumes at the top. There were no biologists on the expedition, and they had nothing to preserve the animals they collected, so they used Russian vodka from the ship’s supplies.",
-      "How could anything live there, with no sunlight? The answer turned out to be tiny bacteria. The hot water pouring out of the vents is full of chemicals from deep inside the Earth, including one that smells like rotten eggs. The bacteria use those chemicals to make food, instead of sunlight. The tube worms have no mouth or stomach: billions of bacteria live inside them and feed them. Two years later, scientists found \"black smokers,\" chimneys pouring out black water hotter than 350 degrees Celsius.",
-      "The discovery showed that life can exist in places once thought impossible. Some scientists now think that life on Earth may even have started at vents like these. And it makes them wonder whether there might be life in dark oceans hidden under the ice of moons like Jupiter’s Europa and Saturn’s Enceladus."
     ],
     "title": "Life Without Sunlight",
     "chapter": "Living Things",
@@ -1920,6 +2056,16 @@ window.STORIES = [
         "title": "Riftia pachyptila",
         "url": "https://en.wikipedia.org/wiki/Riftia_pachyptila"
       }
+    ],
+    "grown": [
+      "Almost all life on Earth depends on sunlight. Plants use it to make food, and animals eat plants, or eat animals that eat plants. Deep in the ocean, below about a thousand meters, there is no sunlight at all. It is pitch dark and cold.",
+      "Scientists thought the deep sea floor was mostly empty, like a desert, with only a few creatures living on scraps that drifted down from above.",
+      "In 1977, a team of geologists went to look at the sea floor near the Galápagos Islands, in the Pacific. They were studying the cracks where the Earth’s plates pull apart, and looking for places where hot water leaked out of the rock. On February 17, three scientists squeezed into the little submarine Alvin and dove down about 2,500 meters.",
+      "When they reached the bottom and turned on their lights, they were amazed. Around cracks where warm, shimmering water seeped out of the rocks, there was a crowded oasis of life: clams as big as dinner plates, mussels, crabs, fish, and strange animals nobody had ever seen. Later expeditions found giant tube worms, as tall as a person, with bright red plumes.",
+      "There were no biologists on the expedition, because nobody expected life. The geologists had nothing to preserve the animals they collected, so they used vodka from the ship’s supplies.",
+      "How could anything live there, with no sunlight? The answer turned out to be tiny bacteria. The hot water is full of chemicals from deep inside the Earth, including one that smells like rotten eggs. The bacteria use those chemicals to make food. The tube worms have no mouth or stomach: billions of bacteria live inside them and feed them.",
+      "Two years later, scientists found \"black smokers\": chimneys of minerals pouring out black, shimmering water hotter than 350 degrees Celsius. It doesn’t boil only because of the huge pressure of the ocean above.",
+      "The discovery showed that life can exist in places once thought impossible. Some scientists think life on Earth may even have started at vents like these. And it makes them wonder whether there might be life in dark oceans hidden under the ice of moons like Jupiter’s Europa and Saturn’s Enceladus."
     ]
   },
   {
@@ -1934,15 +2080,9 @@ window.STORIES = [
       "In 1995, people brought wolves back to the park.",
       "The wolves made families and spread through the park.",
       "The elk moved around more, and some trees grew tall again.",
-      "Beavers and birds came back too. Everything in nature is connected!"
-    ],
-    "story": [
-      "Yellowstone, in the western United States, became the world’s first national park in 1872. It has geysers, hot springs, bison, bears and elk. Wolves used to live there too. But for many years, people saw wolves as dangerous pests that killed cattle and sheep, and government hunters were paid to get rid of them. By 1926, the last wolves in Yellowstone were gone.",
-      "Without wolves, the elk had nothing to fear except people and the winter. The herds grew large and spent a lot of time in the river valleys, nibbling the young willow and aspen trees. In some places, the trees could hardly grow.",
-      "Over the years, scientists came to understand that predators like wolves are an important part of nature. After long arguments, the government decided to bring wolves back. In January 1995, fourteen wolves were caught in Canada and driven to Yellowstone in big metal crates. They were kept in large fenced pens for a few weeks to get used to their new home, and then, in March, the gates were opened. More wolves came the next year.",
-      "The wolves did well. They formed packs, had pups, and spread through the park. They hunted elk, and the elk herds got smaller and began to move around more, staying away from places where wolves could easily catch them.",
-      "In some valleys, willows and aspens began to grow taller again. More beavers made their homes along the streams, and songbirds came back to the trees. Scavengers like ravens, eagles and bears fed on what the wolves left behind. Scientists still argue about how much of this was caused by the wolves and how much by other things, like weather, bears, and people hunting elk outside the park.",
-      "What everyone agrees is that bringing wolves back helped people understand that in nature, everything is connected. Today about a hundred wolves live in Yellowstone, and visitors come from around the world hoping to see them."
+      "Beavers and birds came back too.",
+      "Ravens, eagles, and bears ate what the wolves left. Everything in nature is connected!",
+      "Today, people come from all over the world, hoping to see the wolves."
     ],
     "connectsTo": [
       "the-teddy-bear-1902"
@@ -1974,7 +2114,23 @@ window.STORIES = [
       ],
       [
         "File:Beaver, Yellowstone River (32977426504).jpg"
+      ],
+      [
+        "File:Raven portrait (89387).jpg"
+      ],
+      [
+        "File:Lamar Valley, Wyoming, 2007, looking east.jpg"
       ]
+    ],
+    "grown": [
+      "Yellowstone, in the western United States, became the world’s first national park in 1872. It has geysers, hot springs, bison, bears and elk. Wolves used to live there too. But people saw wolves as dangerous pests that killed cattle and sheep, and government hunters were paid to get rid of them. By 1926, the last wolves in Yellowstone were gone.",
+      "Without wolves, the elk had nothing to fear except people and the winter. The herds grew large and spent a lot of time in the river valleys, nibbling the young willow and aspen trees. In some places, the trees could hardly grow.",
+      "Over the years, scientists came to understand that predators like wolves are an important part of nature. After long arguments, the government decided to bring wolves back. In January 1995, fourteen wolves were caught in Canada and driven to Yellowstone in big metal crates. They were kept in large fenced pens for a few weeks to get used to their new home, and then the gates were opened.",
+      "The wolves did well. They formed packs, had pups, and spread through the park.",
+      "They hunted elk, and the elk herds got smaller and began to move around more, staying away from places where wolves could easily catch them. In some valleys, willows and aspens began to grow taller again.",
+      "More beavers made their homes along the streams, using the willows for food and dams, and songbirds came back to the trees.",
+      "Scavengers like ravens, eagles, coyotes and bears fed on what the wolves left behind. Scientists still argue about how much of all this was caused by the wolves, and how much by other things, like weather and people hunting elk outside the park. But everyone agrees that it helped people understand how everything in nature is connected.",
+      "Today about a hundred wolves live in Yellowstone. Visitors come from around the world, and wait with telescopes in the park’s wide valleys, hoping to see a pack."
     ]
   },
   {
@@ -1985,7 +2141,9 @@ window.STORIES = [
       "People used to think all dinosaurs looked like giant scaly lizards.",
       "Then workers found a fossil with teeth, claws, and feathers!",
       "Was it a dinosaur, or a bird? It was a bit of both!",
+      "Later, scientists found fast, light dinosaurs, built a lot like birds.",
       "In China, a farmer found a dinosaur covered in fluffy feathers!",
+      "Scientists even worked out its colors: a striped ginger tail, like a raccoon’s!",
       "Since then, people have found many feathered dinosaurs.",
       "Birds are dinosaurs too! A chicken is a living dinosaur!"
     ],
@@ -2000,7 +2158,13 @@ window.STORIES = [
         "File:Archaeopteryx model, Bristol Museum, England.jpg"
       ],
       [
+        "File:Deinonychus FMNH.jpg"
+      ],
+      [
         "File:Sinosauropteryx prima.JPG"
+      ],
+      [
+        "File:Sinosauropteryx color.jpg"
       ],
       [
         "File:Feathered theropod dinosaur model - Canadian Museum of Nature (2010).jpg"
@@ -2008,14 +2172,6 @@ window.STORIES = [
       [
         "File:Rooster04 adjusted.jpg"
       ]
-    ],
-    "story": [
-      "For a long time, people pictured dinosaurs as giant scaly lizards, dragging their tails on the ground. But a series of amazing fossils changed that picture completely.",
-      "In 1861, quarry workers near Solnhofen, in Germany, were splitting slabs of very fine limestone, used for printing pictures. In one slab they found a fossil about the size of a crow, 150 million years old. It had a long bony tail, teeth in its jaws and claws on its wings, like a small dinosaur. But all around it, pressed into the stone, were the clear outlines of feathers. It was named Archaeopteryx, \"ancient wing.\" It was found just two years after Charles Darwin published his book about how living things change, and it looked like an animal halfway between dinosaurs and birds.",
-      "The English scientist Thomas Henry Huxley noticed how similar Archaeopteryx and small meat-eating dinosaurs were, and suggested that birds came from dinosaurs. But for about a hundred years most experts thought that was unlikely. Then, in 1964, John Ostrom found a dinosaur in Montana called Deinonychus: fast, agile, with a light skeleton and long arms, very bird-like. The idea came back.",
-      "The proof came from China. In 1996, a farmer named Li Yumin, who collected fossils in Liaoning province, split open a slab of rock and found a small dinosaur, about a meter long, with a long tail. Along its back and tail were the traces of a fuzzy coat, like fluff or downy hair. It was named Sinosauropteryx. It was clearly a dinosaur, not a bird, and it had simple feathers.",
-      "Since then, scientists have found dozens of feathered dinosaurs in China and elsewhere: little Microraptor, which had long feathers on its arms and legs, like four wings; and Yutyrannus, a relative of Tyrannosaurus rex as long as a bus, covered in shaggy feathers. Scientists have even found tiny color-making structures in fossil feathers, and worked out that Sinosauropteryx had a ginger-and-white striped tail, like a raccoon’s.",
-      "Today, scientists agree: birds are a kind of dinosaur, the only dinosaurs that survived when the giant asteroid hit. So when you see a pigeon, a chicken or an eagle, you are looking at a living dinosaur."
     ],
     "title": "Dinosaurs with Feathers",
     "chapter": "Living Things",
@@ -2034,6 +2190,16 @@ window.STORIES = [
         "title": "Feathered dinosaur",
         "url": "https://en.wikipedia.org/wiki/Feathered_dinosaur"
       }
+    ],
+    "grown": [
+      "For a long time, people pictured dinosaurs as giant scaly lizards, dragging their tails on the ground. But a series of amazing fossils changed that picture completely.",
+      "In 1861, quarry workers near Solnhofen, in Germany, were splitting slabs of very fine limestone, used for printing pictures. In one slab they found a fossil about the size of a crow, 150 million years old. It had a long bony tail, teeth in its jaws and claws on its wings. But all around it, pressed into the stone, were the clear outlines of feathers.",
+      "It was named Archaeopteryx, \"ancient wing\". It was found just two years after Charles Darwin published his book about how living things change, and it looked like an animal halfway between dinosaurs and birds. The English scientist Thomas Henry Huxley suggested that birds came from dinosaurs. But for about a hundred years, most experts thought that was unlikely.",
+      "Then, in 1964, a scientist named John Ostrom found a dinosaur in Montana called Deinonychus: fast and agile, with a light skeleton, long arms and a big claw on each foot, very bird-like. The idea came back.",
+      "The proof came from China. In 1996, a farmer who collected fossils in Liaoning province split open a slab of rock and found a small dinosaur, about a meter long, with a long tail. Along its back and tail was a fuzzy coat, like fluff or downy hair. It was named Sinosauropteryx. It was clearly a dinosaur, not a bird, and it had simple feathers.",
+      "Later, scientists found tiny color-making structures still preserved in the fossil feathers, and compared them with those in living birds. They worked out that Sinosauropteryx had a ginger-brown back and a tail with ginger and white stripes, like a raccoon’s.",
+      "Since then, scientists have found dozens of feathered dinosaurs: little Microraptor, with long feathers on its arms and legs, like four wings; and Yutyrannus, a relative of Tyrannosaurus rex as long as a bus, covered in shaggy feathers.",
+      "Today, scientists agree: birds are a kind of dinosaur, the only dinosaurs that survived when the giant asteroid hit. So when you see a pigeon, a chicken or an eagle, you are looking at a living dinosaur."
     ]
   },
   {
@@ -2044,19 +2210,12 @@ window.STORIES = [
     "when": "2004",
     "kids": [
       "Long ago, some fish began to crawl out of the water.",
-      "Scientists went looking for one of those fish in the Arctic.",
+      "Scientists used a map of rocks to choose where to look: an island near the North Pole.",
       "It was very cold, and they had to watch out for polar bears.",
       "After four summers, they found a fossil snout poking out of the rock!",
       "They named it Tiktaalik. It had fins, but also a neck and strong arm bones.",
+      "It could prop itself up in shallow water, and poke its head out to breathe air!",
       "Your arm bones are a bit like Tiktaalik’s fin bones!"
-    ],
-    "story": [
-      "Long ago, all animals with backbones lived in water. Then, about 375 million years ago, some fish began crawling out onto land. All land animals with backbones, from frogs to dinosaurs to people, came from them. Scientists wanted to find a fossil of an animal from right in the middle of that change: part fish, part land animal.",
-      "Paleontologists Neil Shubin, Ted Daeschler and Farish Jenkins worked out where to look. They needed rocks of exactly the right age, about 375 million years old. They needed rocks that had formed in shallow rivers and streams, where such animals would have lived. And they needed those rocks to be exposed at the surface, not covered by soil, cities or forests. A geology map showed them a place that fit: Ellesmere Island, in the far north of Canada, near the North Pole.",
-      "Getting there wasn’t easy. The team could only work for a few weeks each summer, flown in by small plane. It was freezing, windy and snowy even in July, and they carried rifles in case of polar bears. They searched for four summers. They found some fish fossils, but not the one they were looking for.",
-      "Then, in July 2004, on their fourth expedition, they spotted a flat snout sticking out of the rock in a cliff. They cut out the block and took it home, and spent many months carefully chipping away the stone. Inside was the animal they had been hoping for.",
-      "It had scales and fins like a fish. But it also had a flat head like a crocodile, eyes on top of its head, and a neck, which fish don’t have. Inside its front fins were bones like the bones of an arm, with an elbow and a wrist. It could probably prop itself up in shallow water and even poke its head out to breathe air.",
-      "The team asked the elders of the Inuit people of Nunavut to name it. They chose Tiktaalik, which means \"large freshwater fish\" in their language. Inside your own arm, you have the same pattern of bones that Tiktaalik had in its fin."
     ],
     "connectsTo": [
       "darwin-wallace-natural-selection"
@@ -2087,8 +2246,20 @@ window.STORIES = [
         "File:Tiktaalik roseae life restor.jpg"
       ],
       [
+        "File:Mudskipper in Sundarbans National Park March 2024 by Tisha Mukherjee 05.jpg"
+      ],
+      [
         "File:Fins to hands.png"
       ]
+    ],
+    "grown": [
+      "Long ago, all animals with backbones lived in water. Then, about 375 million years ago, some fish began crawling out onto land. All land animals with backbones, from frogs to dinosaurs to people, came from them. Scientists wanted to find a fossil from right in the middle of that change: part fish, part land animal.",
+      "Paleontologists Neil Shubin, Ted Daeschler and Farish Jenkins worked out where to look. They needed rocks of exactly the right age, rocks that had formed in shallow streams where such animals lived, and rocks exposed at the surface, not covered by soil or forests. A geology map showed them a place that fit: Ellesmere Island, in the far north of Canada.",
+      "Getting there wasn’t easy. The team could only work for a few weeks each summer, flown in by small plane. It was freezing, windy and snowy even in July, and they carried rifles in case of polar bears. They searched for four summers, and found some fish fossils, but not the one they were looking for.",
+      "Then, in July 2004, they spotted a flat snout sticking out of the rock in a cliff. They cut out the block and took it home, and spent many months carefully chipping away the stone. Inside was the animal they had hoped for. The team asked the Inuit elders of Nunavut to name it. They chose Tiktaalik, \"large freshwater fish\".",
+      "It had scales and fins like a fish. But it also had a flat head like a crocodile, eyes on top of its head, and a neck, which fish don’t have. Inside its front fins were bones like the bones of an arm, with an elbow and a wrist.",
+      "It had gills, but also lungs. It could probably prop itself up in shallow water on its strong fins and poke its head out to breathe air, a bit like some fish alive today, such as mudskippers and lungfish.",
+      "Inside your own arm, you have the same pattern of bones that Tiktaalik had in its fin: one bone near the shoulder, then two bones, then lots of little bones in the wrist and fingers."
     ]
   },
   {
@@ -2101,17 +2272,10 @@ window.STORIES = [
       "Most of our food comes from plants that grow from seeds.",
       "People keep seeds in safe, cold places called seed banks.",
       "There is a backup seed vault deep inside a frozen mountain!",
+      "Inside, seeds from almost every country sit frozen, like a spare key kept with a friend.",
       "When war came to Syria, a seed bank there had to close.",
       "The seeds they had sent to the vault were sent back to them.",
       "They planted them and grew new seeds, saving their crops!"
-    ],
-    "story": [
-      "Most of our food comes from plants grown from seeds, and so does the food for the animals that give us milk, eggs and meat. Over thousands of years, farmers all over the world grew many different kinds of each crop: wheats that survive drought, rices that grow in floods, beans that resist disease. If one kind is lost, it can never be brought back. So countries keep collections of seeds, called seed banks, in cold storage.",
-      "But seed banks can be destroyed by floods, fires, power cuts or war. So in 2008, Norway opened a backup for all of them: the Svalbard Global Seed Vault. It is dug about 120 meters deep into a mountain on Svalbard, a group of icy islands far north of Norway, about 1,300 kilometers from the North Pole.",
-      "Inside, the seeds are sealed in foil packets in boxes on shelves, kept at minus eighteen degrees Celsius. Even if the power failed, the frozen ground of the mountain would keep them cold. Countries and seed banks send copies of their seeds there, like keeping a spare key with a friend. They still own them, and only they can take them back. Today it holds more than a million seed samples from almost every country in the world.",
-      "One of the important seed banks was in Aleppo, in Syria. It held seeds of wheat, barley, lentils and chickpeas that grow well in hot, dry places. When war came to Syria, the scientists had to leave, and they couldn’t look after the seeds.",
-      "Luckily, they had sent copies to Svalbard. In 2015, they asked for some of them back. It was the first time anyone had taken seeds out of the vault. They planted the seeds in fields in Lebanon and Morocco, grew new plants, collected fresh seeds, and rebuilt their collection. Then they sent new copies back to Svalbard.",
-      "The seed vault is a gift to the future. Even if something terrible happens, the seeds of the world’s crops will be waiting, frozen and safe inside the mountain."
     ],
     "connectsTo": [
       "the-potato-andes-to-europe-and-ireland"
@@ -2136,6 +2300,9 @@ window.STORIES = [
         "File:Entrance to the Seed Vault (cropped).jpg"
       ],
       [
+        "File:Agriculture Secretary Vilsack tours Genetic Resources Preservation (20131106-OSEC-LSC-0076).jpg"
+      ],
+      [
         "File:Beshindlaye (بشندلايا), Syria - Wheat field - PHBZ024 2016 5278 - Dumbarton Oaks.jpg"
       ],
       [
@@ -2144,6 +2311,15 @@ window.STORIES = [
       [
         "File:Sunset-over-the-wheat-field-featured.jpg"
       ]
+    ],
+    "grown": [
+      "Most of our food comes from plants grown from seeds, and so does the food for the animals that give us milk, eggs and meat. Over thousands of years, farmers all over the world grew many different kinds of each crop: wheats that survive drought, rices that grow in floods, beans that resist disease. If one kind is lost, it can never be brought back.",
+      "So countries keep collections of seeds, called seed banks, in cold storage, where seeds can stay alive for decades. But seed banks can be destroyed by floods, fires, power cuts or war.",
+      "So in 2008, Norway opened a backup for all of them: the Svalbard Global Seed Vault. It is dug about 120 meters deep into a mountain on Svalbard, a group of icy islands far north of Norway, about 1,300 kilometers from the North Pole.",
+      "Inside, the seeds are sealed in foil packets in boxes on shelves, kept at minus eighteen degrees Celsius. Even if the power failed, the frozen mountain would keep them cold. Countries send copies of their seeds there, like keeping a spare key with a friend. They still own them, and only they can take them back. It holds more than a million seed samples from almost every country.",
+      "One important seed bank was in Aleppo, in Syria. It held seeds of wheat, barley, lentils and chickpeas that grow well in hot, dry places. When war came to Syria, the scientists had to leave, and they couldn’t look after the seeds.",
+      "Luckily, they had sent copies to Svalbard. In 2015, they asked for some back. It was the first time anyone had taken seeds out of the vault.",
+      "They planted the seeds in fields in Lebanon and Morocco, grew new plants, collected fresh seeds, and rebuilt their collection. Then they sent new copies back to Svalbard. The vault is a gift to the future: even if something terrible happens, the seeds of the world’s crops will be waiting, frozen and safe."
     ]
   },
   {
