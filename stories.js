@@ -35,6 +35,7 @@ window.SHELVES = [
   {
     "name": "History",
     "chapters": [
+      "Prehistory",
       "Ancient World",
       "Middle Ages",
       "Renaissance and Discovery",
@@ -1185,61 +1186,6 @@ window.STORIES = [
     ]
   },
   {
-    "id": "eddington-1919-eclipse-einstein",
-    "title": "Starlight That Bends",
-    "chapter": "Stars and Planets",
-    "year": 1919,
-    "when": "1919",
-    "kids": [
-      "Einstein had a strange idea: the Sun can bend starlight.",
-      "But stars next to the Sun are too hard to see.",
-      "Except during a total eclipse, when the Moon covers the Sun!",
-      "In 1919, scientists sailed to an island near Africa to watch one.",
-      "Clouds covered the sky! Then, just in time, they began to clear.",
-      "The photos showed the stars had moved. Einstein was right!"
-    ],
-    "story": [
-      "In 1915, Albert Einstein published a new theory of gravity. It said that heavy objects like the Sun bend the space around them, and so a ray of starlight passing close to the Sun should be bent a tiny bit off course. It was a strange idea, and it made a prediction that could be checked.",
-      "The trouble is that you can’t see stars next to the Sun; its glare drowns them out. There is only one time you can: during a total solar eclipse, when the Moon covers the Sun completely and the sky goes dark in the middle of the day. If Einstein was right, stars near the edge of the darkened Sun would appear very slightly out of place, compared with photos of the same stars taken at night months later.",
-      "A total eclipse was coming on May 29, 1919. The British astronomer Arthur Eddington organised two expeditions: one to the island of Príncipe, off the west coast of Africa, and one to Sobral, in Brazil. It was a remarkable thing to do. The First World War had only just ended, and British scientists were going to great lengths to test the idea of a German-born scientist.",
-      "On Príncipe, the morning of the eclipse brought heavy rain and clouds. As the Moon slid in front of the Sun, Eddington could see almost nothing. He kept changing photographic plates anyway. Partway through the few minutes of darkness, the clouds began to thin, and a few of his photos caught stars beside the darkened Sun.",
-      "Back in England, the teams spent months measuring the tiny shifts on their plates. In November 1919, the results were announced: starlight really did bend by about the amount Einstein had predicted. Newspapers around the world reported the news, and Einstein went from a respected physicist to the most famous scientist on Earth."
-    ],
-    "connectsTo": [
-      "newton-gravity-apple-and-moon",
-      "gps-and-einsteins-clocks"
-    ],
-    "sources": [
-      {
-        "label": "Wikipedia — Eddington experiment",
-        "url": "https://en.wikipedia.org/wiki/Eddington_experiment"
-      }
-    ],
-    "imageArticles": [
-      "Eddington experiment"
-    ],
-    "kidPictures": [
-      [
-        "File:Gravitational Lensing Diagram (2018-23-4149-Image).png"
-      ],
-      [
-        "File:Glare (166534597).jpeg"
-      ],
-      [
-        "File:Solar eclipse 1999 4.jpg"
-      ],
-      [
-        "File:Principe.jpeg"
-      ],
-      [
-        "File:Sun breaking through clouds over ocean.jpg"
-      ],
-      [
-        "File:Highest resolution image of the 1919 solar eclipse.tif"
-      ]
-    ]
-  },
-  {
     "id": "hubble-andromeda-var-1923",
     "connectsTo": [],
     "imageArticles": [],
@@ -2052,8 +1998,7 @@ window.STORIES = [
     ],
     "connectsTo": [
       "copernicus-tycho-and-kepler",
-      "halleys-comet-prediction",
-      "eddington-1919-eclipse-einstein"
+      "halleys-comet-prediction"
     ],
     "sources": [
       {
@@ -2902,66 +2847,6 @@ window.STORIES = [
       ],
       [
         "File:Chimpanzee mother with baby.jpg"
-      ]
-    ]
-  },
-  {
-    "id": "lucy-and-laetoli-footprints",
-    "title": "The First Upright Walkers",
-    "chapter": "Living Things",
-    "year": 1974,
-    "when": "1974",
-    "kids": [
-      "How long ago did our ancestors start walking on two legs?",
-      "In 1974, scientists spotted a small bone in the dusty ground.",
-      "They found much of a skeleton, and named her Lucy.",
-      "Lucy lived more than three million years ago, and walked upright!",
-      "Later, scientists found footprints pressed into old volcano ash.",
-      "They look a lot like your footprints!"
-    ],
-    "story": [
-      "People walk on two legs. Chimpanzees and gorillas, our closest animal relatives, mostly walk on all fours. Scientists wondered: when did our ancient ancestors first start walking upright? Did they first grow big brains, and then stand up? Or the other way around? Two discoveries in East Africa helped answer it.",
-      "On November 24, 1974, scientists Donald Johanson and Tom Gray were searching a dry, crumbly gully near Hadar, in Ethiopia. It was hot, and they were about to head back to their camp when Johanson spotted a small piece of arm bone on the ground. Then they saw more: a bit of skull, a thigh bone, ribs, part of a hip.",
-      "Over the next weeks, the team gathered several hundred pieces, about forty percent of one skeleton. That was very rare: most ancient human-like fossils are just a tooth or a bit of jaw. That night in camp, everyone was celebrating, and a Beatles song, \"Lucy in the Sky with Diamonds\", kept playing. So they called the skeleton Lucy. In Ethiopia she is also called Dinkinesh, which means \"you are marvelous.\"",
-      "Lucy lived about 3.2 million years ago. She was small, about three and a half feet tall, with a small brain like a chimpanzee’s. But the shape of her hip and her knee showed that she walked upright on two legs.",
-      "A few years later, at Laetoli in Tanzania, Mary Leakey’s team made another amazing find. In 1976 some of the scientists were joking around, throwing dried elephant dung at each other. One of them, dodging, fell to the ground and noticed that the rock was full of fossil animal footprints. In 1978 the team found a trail of about seventy footprints made by upright walkers like Lucy. About 3.66 million years ago, they had walked across wet ash from a volcano. More ash covered their tracks, and they turned to stone.",
-      "The footprints look surprisingly like ours, with a heel and a big toe in line with the others. Together, Lucy and the Laetoli footprints showed that our ancestors walked upright long before they had big brains."
-    ],
-    "connectsTo": [
-      "jane-goodall-chimpanzees-gombe",
-      "otzi-the-iceman-1991"
-    ],
-    "sources": [
-      {
-        "label": "Wikipedia — Lucy (Australopithecus)",
-        "url": "https://en.wikipedia.org/wiki/Lucy_(Australopithecus)"
-      },
-      {
-        "label": "Wikipedia — Laetoli",
-        "url": "https://en.wikipedia.org/wiki/Laetoli"
-      }
-    ],
-    "imageArticles": [
-      "Lucy (Australopithecus)"
-    ],
-    "kidPictures": [
-      [
-        "File:Fonds Raymonde Bonnefille - Ethiopie, Hadar - Mission 1973 - Paysage Hadar avec voiture (MédiHAL 5354623).jpg"
-      ],
-      [
-        "File:Excavation of a large animal fossil bone at Nesher Ramla.jpg"
-      ],
-      [
-        "File:Reconstruction of the fossil skeleton of \"Lucy\" the Australopithecus afarensis.jpg"
-      ],
-      [
-        "File:\"Lucy\" Australopithecus.jpg"
-      ],
-      [
-        "File:NHM - Laetoli Fußspuren.jpg"
-      ],
-      [
-        "File:Footprints to follow at the beach of Gopalpur on the sea.jpg"
       ]
     ]
   },
@@ -4141,9 +4026,7 @@ window.STORIES = [
       "Eighty years later, the United States had a different problem. Every ten years the government counts everyone in the country, called the census. Counting the 1880 census by hand took about eight years. With the country growing fast, the next count might not be finished before it was time to start the one after that.",
       "A young engineer named Herman Hollerith had an idea, inspired, people say, by train conductors punching holes in tickets. Each person’s answers were punched as holes in a card. His machine pressed metal pins against the card; wherever a pin went through a hole and touched a cup of mercury underneath, it completed an electric circuit and moved a counting dial forward. The 1890 census was counted in about a year. Hollerith’s company later grew into IBM, and punched cards were used to feed programs into computers until the 1970s."
     ],
-    "connectsTo": [
-      "shannon-binary-logic-1s-and-0s"
-    ],
+    "connectsTo": [],
     "sources": [
       {
         "label": "Wikipedia — Jacquard machine",
@@ -4175,68 +4058,6 @@ window.STORIES = [
       ],
       [
         "File:IBM card storage.NARA.jpg"
-      ]
-    ]
-  },
-  {
-    "id": "shannon-binary-logic-1s-and-0s",
-    "title": "Ones and Zeros",
-    "chapter": "Computers",
-    "year": 1937,
-    "when": "1937",
-    "kids": [
-      "We count with ten numbers, 0 to 9, maybe because we have ten fingers.",
-      "But you can count with just two: 0 and 1!",
-      "A switch is either off or on. That’s like 0 and 1.",
-      "Claude Shannon showed that switches can do math and logic.",
-      "Computers are made of billions of tiny switches.",
-      "Pictures, songs, and words are all stored as 0s and 1s!"
-    ],
-    "story": [
-      "We count with ten digits, 0 to 9, probably because we have ten fingers. But you can count with just two: 0 and 1. That is called binary. One is 1, two is 10, three is 11, four is 100, and so on. More than three hundred years ago, the German thinker Gottfried Leibniz wrote about binary numbers and thought they were beautiful.",
-      "In the 1850s, an English teacher named George Boole showed that logic, the rules of true and false, could be written like algebra: something can be TRUE AND TRUE, or TRUE OR FALSE, or NOT TRUE. Few people thought it had any practical use.",
-      "In 1937, a 21-year-old student named Claude Shannon was working at the Massachusetts Institute of Technology on a giant machine full of electric switches called relays. Each switch was either on or off. Shannon realized that on and off are just like true and false, or 1 and 0. Wire two switches one after the other, and current flows only if the first AND the second are on. Wire them side by side, and current flows if one OR the other is on.",
-      "In his master’s thesis, a long paper for his degree, he showed that circuits of switches could do any logic that Boole had written down, and so could add, compare and calculate with binary numbers. People have called it one of the most important master’s theses ever written.",
-      "This is how every computer works. A computer is made of billions of tiny switches. Anything can be written in 1s and 0s if we agree on a code: the letter A is 01000001, a color is a few numbers, and a song is millions of numbers measuring the sound.",
-      "Shannon kept inventing all his life. He later worked out the mathematics of sending information, and he made popular the word \"bit\", short for binary digit, for a single 1 or 0. He also built a mechanical mouse that could learn its way through a maze, and he liked to ride a unicycle down the hallways while juggling."
-    ],
-    "connectsTo": [
-      "punch-cards-jacquard-and-hollerith",
-      "zero-and-our-numbers",
-      "vacuum-tubes-to-silicon-chip"
-    ],
-    "sources": [
-      {
-        "label": "Wikipedia — A Symbolic Analysis of Relay and Switching Circuits",
-        "url": "https://en.wikipedia.org/wiki/A_Symbolic_Analysis_of_Relay_and_Switching_Circuits"
-      },
-      {
-        "label": "Wikipedia — Binary number",
-        "url": "https://en.wikipedia.org/wiki/Binary_number"
-      }
-    ],
-    "imageArticles": [
-      "Relay",
-      "Binary number"
-    ],
-    "kidPictures": [
-      [
-        "File:Finger-counting to 15.png"
-      ],
-      [
-        "File:Binary number table.png"
-      ],
-      [
-        "File:A double toggle light switch.jpg"
-      ],
-      [
-        "File:Delta Electronics DPS-350FB A - board 1 - OEG SDT-SS-112M - case removed-3045.jpg"
-      ],
-      [
-        "File:Macro photograph of the RP2350 microcontroller on a Raspberry Pi Pico 2 board.jpg"
-      ],
-      [
-        "File:Landscape pixel art.png"
       ]
     ]
   },
@@ -4325,7 +4146,6 @@ window.STORIES = [
       "Since then, engineers have made transistors smaller and smaller. A chip the size of your fingernail can now hold billions of them, each far too small to see. The phone in a grown-up’s pocket is millions of times more powerful than ENIAC, which filled a room."
     ],
     "connectsTo": [
-      "shannon-binary-logic-1s-and-0s",
       "turing-and-enigma-code",
       "a-computer-in-every-home"
     ],
@@ -4511,7 +4331,6 @@ window.STORIES = [
       "GPS was built for the military, but since the 1980s it has been free for everyone to use. Today it helps planes, ships, farmers, delivery drivers, and families finding their way, and it is proof that Einstein was right."
     ],
     "connectsTo": [
-      "eddington-1919-eclipse-einstein",
       "john-harrison-longitude-clocks",
       "sputnik-1957"
     ],
@@ -7301,9 +7120,7 @@ window.STORIES = [
       "There was no body left, because the acidic sandy soil had dissolved it. But most experts think it was the grave of Raedwald, a king of the East Angles, who died around 624. The treasures showed that the so-called Dark Ages in England were not so dark after all: these people were skilled craftsmen who traded across Europe.",
       "The discovery came just weeks before the Second World War began, and the treasures were hidden for safety in a London Underground tunnel. Edith Pretty generously gave them all to the nation. Today they are in the British Museum, and the helmet, rebuilt from hundreds of rusty fragments, is one of the most famous objects in Britain."
     ],
-    "connectsTo": [
-      "why-english-has-two-words-cow-beef-pig-pork"
-    ],
+    "connectsTo": [],
     "sources": [
       {
         "label": "Wikipedia — Sutton Hoo",
@@ -7729,6 +7546,388 @@ window.STORIES = [
       [
         "File:Angkor Wat - 012 Moat (8580652653).jpg"
       ]
+    ]
+  },
+  {
+    "id": "first-stone-tools-lomekwi",
+    "connectsTo": [],
+    "imageArticles": [],
+    "kids": [
+      "Long, long ago, our ancestors had no knives or tools at all.",
+      "Someone hit one stone against another, and knocked off a sharp piece!",
+      "The sharp stone could cut, like a knife.",
+      "In 2011, scientists took a wrong turn, and found very old stone tools on the ground!",
+      "They were made more than three million years ago, the oldest tools ever found!",
+      "Later, people made better and better tools, like this hand axe."
+    ],
+    "kidPictures": [
+      [
+        "File:Turkana scrubland.jpg"
+      ],
+      [
+        "File:Flint-knapping Demonstration (27349458154).jpg"
+      ],
+      [
+        "File:Oldowan tradition chopper.jpg"
+      ],
+      [
+        "File:Turkana County, Naipekarr.jpg"
+      ],
+      [
+        "File:Olduvai gorge - Flickr - gailhampshire.jpg"
+      ],
+      [
+        "File:Acheulean hand axe (FindID 73844).jpg"
+      ]
+    ],
+    "story": [
+      "Long before there were cities, farms or even people quite like us, our ancestors lived in East Africa. They had no metal, no wheels and no fire to cook with. But at some point, one of them picked up a stone and hit it hard against another stone, knocking off a sharp flake. That flake could cut meat from a bone, or slice a tough plant. It was the first knife.",
+      "For a long time, the oldest stone tools known came from Olduvai Gorge in Tanzania, where Louis and Mary Leakey searched for decades. In the 1960s they found tools there about 1.8 million years old, along with the bones of an early human they called Homo habilis, \"handy man.\" People thought that toolmaking began with our own group, Homo, and that it helped make us human.",
+      "Then, one morning in July 2011, a team led by the archaeologists Sonia Harmand and Jason Lewis was driving across the dry, rocky land west of Lake Turkana in Kenya. They took a wrong turn along a dry riverbed. Stopping to look around, they climbed a slope, and within about an hour someone spotted stone flakes and cores lying on the ground, the kind left behind when people make tools.",
+      "They called the place Lomekwi 3, and over the next years they dug carefully into the hillside. The stones were big and heavy, and some had been struck again and again. Using the layers of volcanic ash around them, scientists worked out how old they were: about 3.3 million years. That is 700,000 years older than any stone tools found before, and older than the first members of Homo. Whoever made them was probably an earlier kind of ancestor, perhaps something like Lucy.",
+      "Stone tools changed everything for our ancestors. With sharp flakes, they could cut meat and get at the rich marrow inside bones. Over hundreds of thousands of years, they learned to shape stones more carefully, into beautiful teardrop-shaped hand axes, then spear points, scrapers, needles made of bone, and much later, tools of metal.",
+      "Every tool you use today, from a spoon to a computer, is a great-great-great-grandchild of a sharp stone flake knocked off in Africa more than three million years ago."
+    ],
+    "title": "The First Tools",
+    "chapter": "Prehistory",
+    "year": -3300000,
+    "when": "About 3.3 million years ago",
+    "sources": [
+      {
+        "title": "Lomekwi",
+        "url": "https://en.wikipedia.org/wiki/Lomekwi"
+      },
+      {
+        "title": "Oldowan",
+        "url": "https://en.wikipedia.org/wiki/Oldowan"
+      }
+    ]
+  },
+  {
+    "id": "lucy-and-laetoli-footprints",
+    "title": "The First Upright Walkers",
+    "chapter": "Prehistory",
+    "year": -3200000,
+    "when": "1974 (about 3.2 million years ago)",
+    "kids": [
+      "How long ago did our ancestors start walking on two legs?",
+      "In 1974, scientists spotted a small bone in the dusty ground.",
+      "They found much of a skeleton, and named her Lucy.",
+      "Lucy lived more than three million years ago, and walked upright!",
+      "Later, scientists found footprints pressed into old volcano ash.",
+      "They look a lot like your footprints!"
+    ],
+    "story": [
+      "People walk on two legs. Chimpanzees and gorillas, our closest animal relatives, mostly walk on all fours. Scientists wondered: when did our ancient ancestors first start walking upright? Did they first grow big brains, and then stand up? Or the other way around? Two discoveries in East Africa helped answer it.",
+      "On November 24, 1974, scientists Donald Johanson and Tom Gray were searching a dry, crumbly gully near Hadar, in Ethiopia. It was hot, and they were about to head back to their camp when Johanson spotted a small piece of arm bone on the ground. Then they saw more: a bit of skull, a thigh bone, ribs, part of a hip.",
+      "Over the next weeks, the team gathered several hundred pieces, about forty percent of one skeleton. That was very rare: most ancient human-like fossils are just a tooth or a bit of jaw. That night in camp, everyone was celebrating, and a Beatles song, \"Lucy in the Sky with Diamonds\", kept playing. So they called the skeleton Lucy. In Ethiopia she is also called Dinkinesh, which means \"you are marvelous.\"",
+      "Lucy lived about 3.2 million years ago. She was small, about three and a half feet tall, with a small brain like a chimpanzee’s. But the shape of her hip and her knee showed that she walked upright on two legs.",
+      "A few years later, at Laetoli in Tanzania, Mary Leakey’s team made another amazing find. In 1976 some of the scientists were joking around, throwing dried elephant dung at each other. One of them, dodging, fell to the ground and noticed that the rock was full of fossil animal footprints. In 1978 the team found a trail of about seventy footprints made by upright walkers like Lucy. About 3.66 million years ago, they had walked across wet ash from a volcano. More ash covered their tracks, and they turned to stone.",
+      "The footprints look surprisingly like ours, with a heel and a big toe in line with the others. Together, Lucy and the Laetoli footprints showed that our ancestors walked upright long before they had big brains."
+    ],
+    "connectsTo": [
+      "jane-goodall-chimpanzees-gombe",
+      "otzi-the-iceman-1991"
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia — Lucy (Australopithecus)",
+        "url": "https://en.wikipedia.org/wiki/Lucy_(Australopithecus)"
+      },
+      {
+        "label": "Wikipedia — Laetoli",
+        "url": "https://en.wikipedia.org/wiki/Laetoli"
+      }
+    ],
+    "imageArticles": [
+      "Lucy (Australopithecus)"
+    ],
+    "kidPictures": [
+      [
+        "File:Fonds Raymonde Bonnefille - Ethiopie, Hadar - Mission 1973 - Paysage Hadar avec voiture (MédiHAL 5354623).jpg"
+      ],
+      [
+        "File:Excavation of a large animal fossil bone at Nesher Ramla.jpg"
+      ],
+      [
+        "File:Reconstruction of the fossil skeleton of \"Lucy\" the Australopithecus afarensis.jpg"
+      ],
+      [
+        "File:\"Lucy\" Australopithecus.jpg"
+      ],
+      [
+        "File:NHM - Laetoli Fußspuren.jpg"
+      ],
+      [
+        "File:Footprints to follow at the beach of Gopalpur on the sea.jpg"
+      ]
+    ]
+  },
+  {
+    "id": "first-dogs-oberkassel-puppy",
+    "connectsTo": [],
+    "imageArticles": [],
+    "kids": [
+      "Long ago, there were no dogs, only wild wolves.",
+      "Some wolves came close to people’s camps, looking for scraps.",
+      "The friendliest ones stayed, and slowly became dogs.",
+      "Long ago in Germany, people buried a puppy with great care.",
+      "The puppy had been very sick, and people had looked after it.",
+      "Dogs have been people’s friends ever since!"
+    ],
+    "kidPictures": [
+      [
+        "File:Grey Wolf Portrait.jpg"
+      ],
+      [
+        "File:Guardians of the Forest. The Wolves and Bears of Finland. 15.png"
+      ],
+      [
+        "File:Sled dog on Svalbard with heterochromia.jpg"
+      ],
+      [
+        "File:Dog skeleton oberkassel.jpg"
+      ],
+      [
+        "File:Sleeping puppy 09212019.jpg"
+      ],
+      [
+        "File:Happy Dog (2593900179).jpg"
+      ]
+    ],
+    "story": [
+      "Dogs were the very first animals that people tamed, long before cows, sheep or horses, and long before anyone grew crops. Every dog alive today, from a tiny chihuahua to a huge Great Dane, comes from wolves that lived alongside people during the last Ice Age.",
+      "Nobody knows exactly how it happened. Scientists think that some wolves began hanging around the camps of hunter-gatherers, eating scraps and bones. The ones that were calmer and less afraid of people did best, and their pups grew up near humans. Over many generations, these wolves became tamer and friendlier, and people found them useful: they helped with hunting, guarded the camp, and kept people company. Slowly, wolves turned into dogs.",
+      "One of the oldest dogs we know about was found in 1914, near the village of Oberkassel in Germany, close to the city of Bonn. Workers at a stone quarry dug up a grave, about 14,000 years old, holding a man and a woman, some carved objects of bone and antler, and the bones of a dog. At first nobody paid much attention to the dog.",
+      "A century later, scientists studied its bones and teeth closely. It was a puppy, about seven months old. And its teeth showed that it had been very sick, with a dog disease called distemper, which is often deadly. Without help, a puppy that sick would have died within weeks.",
+      "But it hadn’t. It had lived for several more weeks, perhaps longer. The scientists concluded that people must have looked after it: keeping it warm, cleaning it, giving it food and water. The puppy couldn’t have been much use as a hunting helper. They cared for it, it seems, because they loved it. And when it died, it was buried with them.",
+      "Today, hundreds of millions of dogs live with people all over the world. They herd sheep, guide blind people, sniff out things lost under snow, and curl up on sofas. The friendship between people and dogs is the oldest friendship between people and any animal."
+    ],
+    "title": "The First Dogs",
+    "chapter": "Prehistory",
+    "year": -14000,
+    "when": "About 14,000 years ago",
+    "sources": [
+      {
+        "title": "Bonn–Oberkassel dog",
+        "url": "https://en.wikipedia.org/wiki/Bonn–Oberkassel_dog"
+      },
+      {
+        "title": "Domestication of the dog",
+        "url": "https://en.wikipedia.org/wiki/Domestication_of_the_dog"
+      }
+    ]
+  },
+  {
+    "id": "gobekli-tepe",
+    "connectsTo": [],
+    "imageArticles": [],
+    "kids": [
+      "On a hill in Turkey, farmers found big carved stones in their fields.",
+      "An archaeologist came to look. He stayed and dug for twenty years!",
+      "Under the hill were rings of giant stone pillars.",
+      "They were carved with foxes, boars, snakes, and birds!",
+      "They were built more than 11,000 years ago, even before people learned to farm!",
+      "It is the oldest temple we know of."
+    ],
+    "kidPictures": [
+      [
+        "File:Göbekli Tepe - landscape.jpg"
+      ],
+      [
+        "File:Göbeklitepe.jpg"
+      ],
+      [
+        "File:Standing T-shaped pillar with a relief in a stone wall, Göbekli Tepe, Şanlıurfa Province, Turkey, 2024.jpg"
+      ],
+      [
+        "File:Reliefs of animals, Göbekli Tepe Layer III, circa 9000 BCE.jpg"
+      ],
+      [
+        "File:Vulture Stone, Gobekli Tepe, Sanliurfa, South-east Anatolia, Turkey.jpg"
+      ],
+      [
+        "File:Göbekli Tepe, Urfa.jpg"
+      ]
+    ],
+    "story": [
+      "For a long time, archaeologists thought they knew the order of things. First, people learned to farm. Farming let them settle down in villages, with plenty of food. Only then did they have the time and the numbers of people to build big stone monuments and temples.",
+      "In southeastern Turkey, near the city of Şanlıurfa, there is a hill called Göbekli Tepe, which means \"potbelly hill.\" Farmers plowing there sometimes turned up big flat stones and bits of flint. Researchers surveying the area in the 1960s noticed it, but thought the stones were probably from a medieval graveyard, and moved on.",
+      "In 1994, a German archaeologist named Klaus Schmidt came to look again. When he saw the huge flat stones and the thousands of flint pieces scattered on the hill, he realized it was something much older and much more important. He later said he knew at once that he could either walk away and tell no one, or spend the rest of his life there. He stayed, and dug there for twenty years.",
+      "Under the hill, his team found great rings of massive stone pillars, shaped like the letter T. The biggest are more than five meters tall and weigh several tonnes, as much as an elephant. Many are carved with animals: foxes, wild boars, snakes, scorpions, cranes and vultures. Some pillars have carved arms and hands, as if the pillars were giant people.",
+      "The amazing thing was their age. Göbekli Tepe was built about 11,600 years ago, about seven thousand years before Stonehenge and the pyramids. And it was built by hunter-gatherers, people who did not yet farm. They hunted gazelles and wild animals and gathered wild plants, and they came together in large groups to carve and raise the pillars, perhaps for gatherings, feasts and ceremonies.",
+      "Not far from Göbekli Tepe, in the mountains nearby, is where scientists think wheat was first grown as a crop. Some archaeologists wonder whether gathering so many people together to build places like this may have helped push people toward farming, to feed everyone. Maybe it wasn’t only farming that led to temples. Maybe temples helped lead to farming."
+    ],
+    "title": "The Oldest Temple",
+    "chapter": "Prehistory",
+    "year": -9600,
+    "when": "About 11,600 years ago",
+    "sources": [
+      {
+        "title": "Göbekli Tepe",
+        "url": "https://en.wikipedia.org/wiki/Göbekli_Tepe"
+      }
+    ]
+  },
+  {
+    "id": "first-farmers-wheat",
+    "connectsTo": [],
+    "imageArticles": [],
+    "kids": [
+      "Long ago, people hunted animals and gathered wild plants to eat.",
+      "They picked the seeds of wild grasses, like wheat.",
+      "Then people started planting the seeds themselves. They were the first farmers!",
+      "They tamed animals too: goats, sheep, cows, and pigs.",
+      "In other places, people learned to grow rice, corn, and potatoes.",
+      "With farms, people could live in villages, and later, cities!"
+    ],
+    "kidPictures": [
+      [
+        "File:Colin Hunter (1841-1904) - Kelp Gatherers - 1991.63 - Burton at Bideford.jpg"
+      ],
+      [
+        "File:Triticum monococcum MHNT.BOT.2015.2.37.jpg"
+      ],
+      [
+        "File:Einkorn von Westen.jpg"
+      ],
+      [
+        "File:Goats herd in Nahal Hashiva (10).JPG"
+      ],
+      [
+        "File:Maize-teosinte.jpg"
+      ],
+      [
+        "File:Orkney Skara Brae.jpg"
+      ]
+    ],
+    "story": [
+      "For almost all of human history, people did not farm. They were hunter-gatherers: they hunted wild animals, fished, and gathered wild fruits, nuts, seeds and roots. Most moved from place to place with the seasons, following the food.",
+      "About 11,500 years ago, in a region of the Middle East that archaeologists call the Fertile Crescent, curving from what is now Israel and Jordan up through Syria and Turkey and down into Iraq, something changed. People there had been gathering wild grasses, like wild wheat and barley, for thousands of years, cutting the stalks with stone-bladed sickles and grinding the seeds into flour.",
+      "Wild wheat has a trick: when its seeds are ripe, the seed head shatters and the seeds fall to the ground, so new plants can grow. That makes them hard to gather. But once in a while, a plant has a seed head that doesn’t break apart. When people harvested, those plants were the ones that ended up in their baskets, and when they planted some of the seeds, they were mostly planting those. Over many generations, without meaning to, people changed the plants, until the wheat in their fields kept its seeds and waited to be harvested. The wheat now needed people to plant it, and people needed the wheat.",
+      "Around the same time and place, people tamed animals: wild goats and sheep first, then cattle from huge wild aurochs, and pigs from wild boar. Instead of hunting animals, they could keep them nearby, for meat, milk, wool and leather.",
+      "Farming was hard work, and early farmers were often less healthy than hunter-gatherers. But a field could feed many more people. People settled in villages, and the villages grew. Farming was invented separately in other places too: rice and millet in China, corn in Mexico, which grew from a wild grass called teosinte with a cob smaller than your little finger, potatoes in the Andes, and bananas and taro in New Guinea.",
+      "Farming changed everything. With more food, there were more people, and some of them could become potters, builders, priests or traders instead of farmers. Villages became towns, and towns became the first cities. Nearly everything you eat today comes from plants and animals that ancient farmers first tamed."
+    ],
+    "title": "The First Farmers",
+    "chapter": "Prehistory",
+    "year": -9500,
+    "when": "About 11,500 years ago",
+    "sources": [
+      {
+        "title": "Neolithic Revolution",
+        "url": "https://en.wikipedia.org/wiki/Neolithic_Revolution"
+      },
+      {
+        "title": "Einkorn wheat",
+        "url": "https://en.wikipedia.org/wiki/Einkorn_wheat"
+      }
+    ]
+  },
+  {
+    "id": "invention-of-writing-sumer",
+    "connectsTo": [],
+    "imageArticles": [],
+    "kids": [
+      "Long ago, in one of the first cities in the world, people needed to keep track of things.",
+      "How many sheep? How much grain? It was too much to remember!",
+      "First, they used little clay tokens to count.",
+      "Then they pressed marks into soft clay with a reed. It was the first writing!",
+      "Later, their writing turned into wedge-shaped marks called cuneiform.",
+      "With writing, people could remember things forever. That is where history begins!"
+    ],
+    "kidPictures": [
+      [
+        "File:Uruk Archaeological site at Warka.jpg"
+      ],
+      [
+        "File:Flock of sheep.jpg"
+      ],
+      [
+        "File:Clay accounting tokens Susa Louvre n1.jpg"
+      ],
+      [
+        "File:Proto cuneiform tablet OIM A12259.jpg"
+      ],
+      [
+        "File:Cuneiform script.jpg"
+      ],
+      [
+        "File:GilgameshTablet.jpg"
+      ]
+    ],
+    "story": [
+      "About 5,300 years ago, in Mesopotamia, the land between the Tigris and Euphrates rivers in what is now Iraq, there was a city called Uruk. It was one of the first cities in the world, with perhaps tens of thousands of people, great temples, and farms all around growing barley and keeping sheep and goats.",
+      "Running a city like that took a lot of keeping track. How much barley did each farmer bring to the temple? How many sheep were in each flock? How much bread and beer did each worker get as pay? It was far too much to remember.",
+      "For thousands of years, people in the region had kept count with little clay tokens, small cones, balls and disks, each standing for a certain amount of something, like a measure of grain or one sheep. Some archaeologists think that this led to writing: people started pressing marks into soft clay instead of handing over tokens.",
+      "At Uruk, by about 3300 BC, people were drawing little pictures and number marks into flat tablets of wet clay with a pointed reed: a picture of a sheep’s head for sheep, an ear of barley for barley, a bowl for food. Over time, the pictures became simpler, made by pressing the end of a reed into the clay to make little wedge shapes. This writing is called cuneiform, from the Latin for \"wedge-shaped.\" When a tablet dried in the sun, or was baked, it lasted for thousands of years.",
+      "Almost all the earliest tablets are lists and accounts, a bit like receipts and shopping lists. One of them, which records a large amount of barley over three years, is signed \"Kushim.\" Kushim may be the first person in history whose name we know from writing, and they were an accountant counting barley, perhaps for making beer.",
+      "Over the next centuries, scribes used cuneiform to write laws, letters, prayers, school lessons and stories, like the Epic of Gilgamesh, one of the oldest stories in the world. Writing was invented separately in Egypt, China and Central America too. With writing, people could remember things exactly, send messages far away, and leave words for people thousands of years in the future. That is where history begins."
+    ],
+    "title": "The First Writing",
+    "chapter": "Prehistory",
+    "year": -3300,
+    "when": "About 3300 BC",
+    "sources": [
+      {
+        "title": "Cuneiform",
+        "url": "https://en.wikipedia.org/wiki/Cuneiform"
+      },
+      {
+        "title": "Uruk",
+        "url": "https://en.wikipedia.org/wiki/Uruk"
+      }
+    ]
+  },
+  {
+    "id": "stonehenge",
+    "connectsTo": [],
+    "imageArticles": [],
+    "kids": [
+      "In England stands Stonehenge, a giant ring of huge stones.",
+      "It was built about 5,000 years ago, by people with no machines and no metal tools.",
+      "Some stones came from mountains far away, in Wales.",
+      "The biggest stones weigh as much as four elephants! People dragged them on wooden sledges.",
+      "On the longest day of the year, the Sun rises right over one stone.",
+      "People still gather there to watch the sunrise!"
+    ],
+    "kidPictures": [
+      [
+        "File:Stonehenge from the north.jpg"
+      ],
+      [
+        "File:Stonehenge trilithons.jpg"
+      ],
+      [
+        "File:Preseli.jpg"
+      ],
+      [
+        "File:Sarsen Stones at Stonehenge - geograph.org.uk - 1627241.jpg"
+      ],
+      [
+        "File:Sun behind the Heel Stone.jpg"
+      ],
+      [
+        "File:2024 Summer Solstice at Stonehenge (49).jpg"
+      ]
+    ],
+    "story": [
+      "On a wide, grassy plain in southern England stands Stonehenge: a great ring of enormous stones, some standing upright with others laid across their tops, like giant doorways. It was built and rebuilt over about a thousand years, starting about five thousand years ago, by farmers who had no metal tools, no wheels for heavy loads, and no writing.",
+      "The biggest stones, called sarsens, are as tall as two grown-ups and weigh about as much as four elephants each. Inside the ring are smaller \"bluestones,\" each still heavier than a car. How did people move them, and from where? For centuries, people told legends: one said the wizard Merlin flew the stones there by magic.",
+      "Scientists have found out where many of the stones came from. The bluestones came from the Preseli Hills in Wales, about 225 kilometers away. Archaeologists have even found the rocky outcrops where they were pried loose. People must have dragged them all that way, perhaps on wooden sledges sliding over log tracks, pulled by teams with ropes.",
+      "The sarsens were a mystery until 2019. In 1958, during repairs, workers drilled through one of the big stones, and one of them, Robert Phillips, kept a long piece of the drilled rock, a core, as a souvenir. Sixty years later, when he was nearly ninety, he decided to give it back. Scientists tested it and compared it with rocks around England. The match was West Woods, about 25 kilometers north of Stonehenge. And in 2024, scientists discovered that the big stone in the middle, the Altar Stone, came all the way from the northeast of Scotland, more than 700 kilometers away.",
+      "Stonehenge is lined up with the Sun. On the longest day of the year, in midsummer, the Sun rises right over a big stone outside the circle, called the Heel Stone, and shines into the middle. On the shortest day, in midwinter, the Sun sets exactly in line on the other side. Nearby, archaeologists found the remains of a huge village where people seem to have gathered for great midwinter feasts, roasting pigs.",
+      "Nobody knows for sure what Stonehenge was for. It may have been a temple, a place to mark the seasons, a place for burials, or a place to celebrate. Today, thousands of people still gather there to watch the sunrise at midsummer."
+    ],
+    "title": "Building Stonehenge",
+    "chapter": "Prehistory",
+    "year": -2500,
+    "when": "About 3000–2000 BC",
+    "sources": [
+      {
+        "title": "Stonehenge",
+        "url": "https://en.wikipedia.org/wiki/Stonehenge"
+      }
     ]
   },
   {
@@ -8277,7 +8476,6 @@ window.STORIES = [
     ],
     "connectsTo": [
       "terracotta-army-1974",
-      "last-emperor-of-china-puyi",
       "money-coins-and-paper-currency"
     ],
     "sources": [
@@ -8332,9 +8530,7 @@ window.STORIES = [
       "Still, Hannibal shocked Rome. For fifteen years he marched around Italy, winning famous battles, but he never captured the city of Rome itself. Rome kept raising new armies.",
       "Finally, a Roman general named Scipio invaded Africa and attacked Carthage itself, and Hannibal had to sail home to defend it. In 202 BC, at Zama, Scipio defeated him. Rome won the war, and went on to rule the whole Mediterranean. But Hannibal’s march over the Alps with elephants is still remembered as one of the boldest journeys in history."
     ],
-    "connectsTo": [
-      "assassination-of-julius-caesar-44-bc"
-    ],
+    "connectsTo": [],
     "sources": [
       {
         "label": "Wikipedia — Hannibal's crossing of the Alps",
@@ -8362,63 +8558,6 @@ window.STORIES = [
       ],
       [
         "File:African bush elephants (Loxodonta africana) female with six-week-old baby.jpg"
-      ]
-    ]
-  },
-  {
-    "id": "assassination-of-julius-caesar-44-bc",
-    "title": "The Ides of March",
-    "chapter": "Ancient World",
-    "year": -44,
-    "when": "44 BC",
-    "kids": [
-      "Long ago, Rome had no king. The Senate helped rule.",
-      "Julius Caesar was a famous general, and very powerful.",
-      "Some senators were afraid he wanted to be king.",
-      "A fortune-teller warned him: beware the Ides of March!",
-      "On March 15, the senators turned against him.",
-      "Soon after, Rome got its first emperor."
-    ],
-    "story": [
-      "For about five hundred years, Rome was a republic. It had no king. Instead, two leaders called consuls were chosen every year, and a council of important men, the Senate, helped govern. Romans hated the idea of a king.",
-      "Julius Caesar was a brilliant general and speaker, and very popular with ordinary Romans. He conquered Gaul, what is now France, and wrote books about his wars. But the Senate feared he was becoming too powerful and ordered him to give up his army. In 49 BC, Caesar led his army across the Rubicon, a small river that marked the border of Italy, which was against the law. He is said to have declared, \"The die is cast,\" meaning there was no going back. He won the civil war that followed.",
-      "Caesar made many changes. He gave land to poor soldiers and fixed the calendar, creating the leap year. But in early 44 BC he was named dictator for life. To many senators, that sounded like a king.",
-      "A group of about sixty senators made a secret plan to kill him, led by Gaius Cassius and Marcus Brutus. Brutus was a man Caesar had forgiven after the civil war, and even treated like a friend. They believed they were saving the Republic.",
-      "There were warnings, according to ancient writers. A fortune-teller had told Caesar to beware of danger until the Ides of March, the Roman name for March 15. The night before, his wife Calpurnia had a frightening dream and begged him to stay home. But on March 15, 44 BC, Caesar went to the Senate meeting. The plotters surrounded him there and stabbed him, and he died. In Shakespeare’s play, he says \"Et tu, Brute?\", \"You too, Brutus?\", but those words were made up by Shakespeare.",
-      "The plotters hoped to bring back the Republic, but it led to more civil wars instead. In the end, Caesar’s adopted son Octavian won, and became Augustus, the first Roman emperor. Rome never had a republic again. The month of July is still named after Julius Caesar."
-    ],
-    "connectsTo": [
-      "hannibal-war-elephants-alps-218-bc",
-      "calendar-and-missing-days-1582"
-    ],
-    "sources": [
-      {
-        "label": "Wikipedia — Assassination of Julius Caesar",
-        "url": "https://en.wikipedia.org/wiki/Assassination_of_Julius_Caesar"
-      }
-    ],
-    "imageArticles": [
-      "Curia Julia",
-      "Roman Forum"
-    ],
-    "kidPictures": [
-      [
-        "File:Forum romanum 6k (5760x2097).jpg"
-      ],
-      [
-        "File:The \"Tusculum portrait\", a rare bust of Julius Caesar in his lifetime, 45 - 43 BC, Moi, Auguste, Empereur de Rome exhibition, Grand Palais, Paris - 14628246546.jpg"
-      ],
-      [
-        "File:Roman relief, Forum Romanum, Decennalia Base, Rome (2005).jpg"
-      ],
-      [
-        "File:Ides of march coin.jpg"
-      ],
-      [
-        "File:Largo di Torre Argentina 4.jpg"
-      ],
-      [
-        "File:Statue-Augustus.jpg"
       ]
     ]
   },
@@ -8730,9 +8869,7 @@ window.STORIES = [
       "More victories followed, and in July 1429, Charles was crowned King Charles VII in the great cathedral of Reims, with Joan standing nearby holding her banner. She was seventeen.",
       "The next year, she was captured by the Burgundians and handed over to the English. They put her on trial, and in 1431, at the age of nineteen, she was put to death. Twenty-five years later, a new trial declared her innocent, and in 1920 the Catholic Church named her a saint. The French won the war in 1453, and Joan became one of the great heroes of France."
     ],
-    "connectsTo": [
-      "why-english-has-two-words-cow-beef-pig-pork"
-    ],
+    "connectsTo": [],
     "sources": [
       {
         "label": "Wikipedia — Joan of Arc",
@@ -9349,61 +9486,6 @@ window.STORIES = [
       ],
       [
         "File:Emancipation Proclamation, 01-01-1863 (Page 5 of 5) (3695345254).jpg"
-      ]
-    ]
-  },
-  {
-    "id": "last-emperor-of-china-puyi",
-    "title": "The Last Emperor",
-    "chapter": "The Modern World",
-    "year": 1908,
-    "when": "1908",
-    "kids": [
-      "For thousands of years, emperors ruled China.",
-      "In 1908, a little boy named Puyi became emperor. He was only two!",
-      "He lived in a giant palace called the Forbidden City.",
-      "Then people decided China should have no emperor.",
-      "Puyi grew up and lived as an ordinary man, working as a gardener.",
-      "Now, anyone can visit his palace!"
-    ],
-    "story": [
-      "For more than two thousand years, China was ruled by emperors. The last ruling family, the Qing dynasty, ruled from the Forbidden City in Beijing, a huge walled palace with nearly a thousand buildings, golden-yellow roofs, and red walls. Ordinary people were not allowed inside.",
-      "In November 1908, the powerful Empress Dowager Cixi, who had ruled China for decades, chose a little boy, her grandnephew Puyi, to be the next emperor. He was not yet three years old. At his coronation he cried and wanted to go home, and his father whispered to him, \"Don’t cry, it’ll be over soon.\" Some people later remembered those words as a bad omen.",
-      "Puyi grew up in the Forbidden City, surrounded by servants who did everything for him. He was treated like a god. Everything he wore was yellow, a color only the emperor could use. But China was in trouble. Foreign countries had forced it to give up land and trade rights, and many Chinese people wanted change.",
-      "In 1911, a revolution broke out. Its leaders, inspired by the ideas of a doctor named Sun Yat-sen, wanted to end the rule of emperors. In February 1912, Puyi, who was six, gave up the throne, and China became a republic. The emperors were gone after more than two thousand years. Puyi was allowed to keep living in the palace for a while, still treated as an emperor inside its walls, though he no longer ruled anything.",
-      "His later life was full of twists. In 1924 he was forced out of the Forbidden City. He became a puppet ruler for the Japanese, who had invaded northeastern China. After the Second World War he was captured, and spent years in prison. When he was released in 1959, he lived as an ordinary citizen in Beijing, working as a gardener at a botanical garden, and later as an editor. He even wrote a book about his life.",
-      "Today, the Forbidden City is a museum, called the Palace Museum, and millions of visitors walk through the halls that ordinary people were once forbidden to enter."
-    ],
-    "connectsTo": [
-      "first-emperor-of-china"
-    ],
-    "sources": [
-      {
-        "label": "Wikipedia — Puyi",
-        "url": "https://en.wikipedia.org/wiki/Puyi"
-      }
-    ],
-    "imageArticles": [
-      "Forbidden City"
-    ],
-    "kidPictures": [
-      [
-        "File:Sunset of the Forbidden City 2006.JPG"
-      ],
-      [
-        "File:DragonThrone.jpg"
-      ],
-      [
-        "File:Beijing forbidden city roof-20071018-RM-144550.jpg"
-      ],
-      [
-        "File:Flag of Republic of China(1912—1928).jpg"
-      ],
-      [
-        "File:Beijing Botanical Garden - Oct 09 - IMG 1193.jpg"
-      ],
-      [
-        "File:Forbidden City, Garden.jpg"
       ]
     ]
   },
@@ -10295,7 +10377,6 @@ window.STORIES = [
       "But over the next few hundred years, the Hindu-Arabic numbers won. Today, they are used all over the world, and zero, the number for nothing, is one of the most important ideas in mathematics. Every computer runs on just two digits: 0 and 1."
     ],
     "connectsTo": [
-      "shannon-binary-logic-1s-and-0s",
       "money-coins-and-paper-currency"
     ],
     "sources": [
@@ -10333,66 +10414,6 @@ window.STORIES = [
       ],
       [
         "File:Citizen SLD-100NR calculator.jpg"
-      ]
-    ]
-  },
-  {
-    "id": "why-english-has-two-words-cow-beef-pig-pork",
-    "title": "Cows and Beef, Pigs and Pork",
-    "chapter": "Everyday Things",
-    "year": 1066,
-    "when": "1066",
-    "kids": [
-      "Why is a cow called \"beef\" when we eat it?",
-      "Long ago, a duke from France sailed to England and became king.",
-      "The lords in the castles spoke French.",
-      "The farmers, who cared for the animals, spoke English: cow, pig, sheep.",
-      "The lords, who ate the meat, used French words: boeuf, porc, mouton.",
-      "So in English, we say beef, pork, and mutton!"
-    ],
-    "story": [
-      "In English, many farm animals have two names. When it’s alive and in the field, it’s a cow, a pig, a sheep or a calf. When it’s cooked on a plate, it’s beef, pork, mutton or veal. Why?",
-      "The answer goes back almost a thousand years, to 1066. That year, William, Duke of Normandy, in northern France, crossed the sea with an army, won the Battle of Hastings, and became King of England. People call him William the Conqueror. The Bayeux Tapestry, a long embroidered cloth about seventy meters long, tells the story in pictures.",
-      "William gave the land of England to his Norman lords. They spoke a kind of French, and for about three hundred years, the kings, nobles and lawyers of England spoke French, while most ordinary people, the farmers and shepherds, kept speaking English.",
-      "The people who looked after the animals used their old English words: cow, swine, sheep, calf, deer. But the people who ate the meat at grand tables in the castles used French words. In French, a cow was \"boeuf\", a pig \"porc\", a sheep \"mouton\", a calf \"veau\". Over time, those French words came into English, but only for the meat: beef, pork, mutton, veal. The writer Walter Scott pointed this out two hundred years ago in his novel Ivanhoe.",
-      "The pattern isn’t perfect. Chicken is the same alive or cooked, and nobody is quite sure every pair came about exactly this way. But it shows how history hides inside the words we use.",
-      "It wasn’t just food. Thousands of French words came into English after 1066, like castle, judge, prince, jury and dinner. That’s why English often has two words for similar things, a plainer old English one and a fancier French one: like \"ask\" and \"inquire\", or \"kingly\" and \"royal\"."
-    ],
-    "connectsTo": [
-      "joan-of-arc-1429-1431",
-      "sutton-hoo-ship-burial-1939"
-    ],
-    "sources": [
-      {
-        "label": "Wikipedia — Influence of French on English",
-        "url": "https://en.wikipedia.org/wiki/Influence_of_French_on_English"
-      },
-      {
-        "label": "Wikipedia — Norman Conquest",
-        "url": "https://en.wikipedia.org/wiki/Norman_Conquest"
-      }
-    ],
-    "imageArticles": [
-      "Bayeux Tapestry"
-    ],
-    "kidPictures": [
-      [
-        "File:Grazing cows near Ales Stenar.jpg"
-      ],
-      [
-        "File:Bayeux Tapestry Scene 34 (cropped).png"
-      ],
-      [
-        "File:Rochester Castle Keep and Bailey 0038stcp.JPG"
-      ],
-      [
-        "File:Pigs on a farm in Rust, Burgenland, Austria, 20220425 1354 5124.jpg"
-      ],
-      [
-        "File:15th century French banqueting.jpg"
-      ],
-      [
-        "File:Roast topside of beef.jpg"
       ]
     ]
   },
@@ -10530,8 +10551,7 @@ window.STORIES = [
       "Our calendar today, the Gregorian calendar, is off by only about one day every three thousand years."
     ],
     "connectsTo": [
-      "magellan-voyage-1519",
-      "assassination-of-julius-caesar-44-bc"
+      "magellan-voyage-1519"
     ],
     "sources": [
       {

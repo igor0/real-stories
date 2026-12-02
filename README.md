@@ -19,7 +19,7 @@ Every story comes in two parts:
 1. **Pages for your child.** Five or six short pages, one simple sentence on each, with a picture. Turn the pages together, and as your child learns to read, let them read them to you.
 2. **The story for you.** A fuller version, about five minutes long, to read aloud or retell in your own words. It fills in the people, the clues and the surprises, and gives you answers for the questions that follow.
 
-The stories are grouped into 18 chapters on five shelves: Science, Technology, Adventures, History and Culture. Within each chapter they run in the order they happened.
+The stories are grouped into 19 chapters on five shelves: Science, Technology, Adventures, History and Culture. Within each chapter they run in the order they happened.
 
 ## A note on accuracy
 

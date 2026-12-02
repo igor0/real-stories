@@ -13,13 +13,15 @@ window.COVERS = {
     'Explorers': ['race-to-the-south-pole-amundsen-scott', 3],
     'Disasters and Rescues': ['shackleton-endurance-expedition-1914', 1],
     'Lost and Found': ['tutankhamuns-tomb-1922', 6],
+    'Prehistory': ['stonehenge', 1],
     'Ancient World': ['building-great-pyramid-merer-logbook', 1],
     'Middle Ages': ['mansa-musa-pilgrimage-to-mecca-1324', 2],
     'Renaissance and Discovery': ['fall-of-constantinople-1453', 4],
     'Age of Revolutions': ['american-independence-and-statue-of-liberty', 6],
     'The Modern World': ['fall-of-the-berlin-wall-1989', 5],
     'Everyday Things': ['chocolate-cacao-to-chocolate-bar', 1],
-    'Art, Music, and Words': ['michelangelo-and-sistine-ceiling', 5]
+    'Art, Music, and Words': ['michelangelo-and-sistine-ceiling', 5],
+    'Prehistory': ['stonehenge', 1]
   },
   stories: {
     // Medicine
@@ -41,7 +43,6 @@ window.COVERS = {
     'halleys-comet-prediction': 6,
     'discovery-of-neptune-1846': 6,
     'plate-tectonics-wegener-tharp': 3,
-    'eddington-1919-eclipse-einstein': 3,
     'pluto-discovery-and-flyby': 4,
     'age-of-earth-clair-patterson-lead': 1,
     'chicxulub-impact-iridium-crater': 1,
@@ -85,7 +86,6 @@ window.COVERS = {
     'panama-canal-construction': 5,
     // Computers
     'punch-cards-jacquard-and-hollerith': 2,
-    'shannon-binary-logic-1s-and-0s': 6,
     'turing-and-enigma-code': 2,
     'vacuum-tubes-to-silicon-chip': 2,
     'packet-switching-lo-message-1969': 6,
@@ -112,7 +112,6 @@ window.COVERS = {
     'the-alphabet-phoenician-to-roman': 2,
     'money-coins-and-paper-currency': 3,
     'zero-and-our-numbers': 6,
-    'why-english-has-two-words-cow-beef-pig-pork': 2,
     'chocolate-cacao-to-chocolate-bar': 1,
     'the-potato-andes-to-europe-and-ireland': 2,
     'calendar-and-missing-days-1582': 3,
@@ -157,7 +156,6 @@ window.COVERS = {
     'ashoka-kalinga-and-rock-edicts': 6,
     'first-emperor-of-china': 6,
     'hannibal-war-elephants-alps-218-bc': 3,
-    'assassination-of-julius-caesar-44-bc': 4,
     // Middle Ages
     'secret-of-silk-silkworm-eggs': 3,
     'muhammad-and-the-hijra-622': 1,
@@ -185,7 +183,6 @@ window.COVERS = {
     'french-revolution-1789-to-napoleon': 3,
     'haitian-revolution-1791-1804': 5,
     'harriet-tubman-lincoln-and-end-of-slavery': 2,
-    'last-emperor-of-china-puyi': 1,
     'gandhis-salt-march-1930': 3,
     'montgomery-bus-boycott-1955-1956': 1,
     'fall-of-the-berlin-wall-1989': 5,
@@ -237,6 +234,13 @@ window.COVERS = {
     'panama-canal-construction': 2,
     'goddard-rocket-cabbage-field-1926': 3,
     'marconi-radio-and-titanic': 5,
-    'montgolfier-balloon-flights-1783': 6
+    'montgolfier-balloon-flights-1783': 6,
+    // Prehistory
+    'first-stone-tools-lomekwi': 6,
+    'first-dogs-oberkassel-puppy': 3,
+    'gobekli-tepe': 4,
+    'first-farmers-wheat': 2,
+    'stonehenge': 1,
+    'invention-of-writing-sumer': 4
   }
 };
