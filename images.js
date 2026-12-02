@@ -2318,6 +2318,18 @@ window.PAGE_IMAGES = {
       "width": 3648
     },
     {
+      "article": "File:41598 2021 84310 Fig4 HTML.jpg",
+      "credit": "Freeth, T., Higgon, D., Dacanalis, A. et al.",
+      "description": "Evidence from Fragments A & D. Reconstructed plates and gear. (a) Photograph of Fragment A, showing pillars on the periphery of b1 and features on Spokes A, B, C, D. (b) X-ray CT of long pillar. (c–d)",
+      "file": "41598 2021 84310 Fig4 HTML.jpg",
+      "height": 2437,
+      "license": "CC BY 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:41598_2021_84310_Fig4_HTML.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/41598_2021_84310_Fig4_HTML.jpg/960px-41598_2021_84310_Fig4_HTML.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/41598_2021_84310_Fig4_HTML.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2006
+    },
+    {
       "article": "File:Antikythera model front panel Mogi Vicentini 2007.JPG",
       "credit": "Mogi Vicentini",
       "description": "Antikythera Machine mechanical model",
@@ -2328,6 +2340,18 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Antikythera_model_front_panel_Mogi_Vicentini_2007.JPG/960px-Antikythera_model_front_panel_Mogi_Vicentini_2007.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "url": "https://upload.wikimedia.org/wikipedia/commons/7/76/Antikythera_model_front_panel_Mogi_Vicentini_2007.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 1944
+    },
+    {
+      "article": "File:Reconstruction of the Antikythera mechanism (7751351552).jpg",
+      "credit": "marsupium photography",
+      "description": "this Greek device was used to calculate astronomical positions. Check the description on http://en.wikipedia.org/wiki/Antikythera_mechanism",
+      "file": "Reconstruction of the Antikythera mechanism (7751351552).jpg",
+      "height": 3648,
+      "license": "CC BY-SA 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Reconstruction_of_the_Antikythera_mechanism_(7751351552).jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Reconstruction_of_the_Antikythera_mechanism_%287751351552%29.jpg/960px-Reconstruction_of_the_Antikythera_mechanism_%287751351552%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/55/Reconstruction_of_the_Antikythera_mechanism_%287751351552%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2736
     },
     {
       "article": "File:Archäologisches Nationalmuseum Athen.jpg",
@@ -4858,6 +4882,18 @@ window.PAGE_IMAGES = {
       "width": 983
     },
     {
+      "article": "File:Genesis 1 Dead Sea Scroll.jpg",
+      "credit": "KetefHinnomFan",
+      "description": "Dead Sea Scroll fragment 4Q7 with Genesis 1.",
+      "file": "Genesis 1 Dead Sea Scroll.jpg",
+      "height": 1200,
+      "license": "CC0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Genesis_1_Dead_Sea_Scroll.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Genesis_1_Dead_Sea_Scroll.jpg/960px-Genesis_1_Dead_Sea_Scroll.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/68/Genesis_1_Dead_Sea_Scroll.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1800
+    },
+    {
       "article": "File:Psalms Scroll 11Q5.jpg",
       "credit": "Unknown",
       "description": "Psalms Scroll 11Q5 / 11QPsa",
@@ -6468,6 +6504,18 @@ window.PAGE_IMAGES = {
       "width": 5568
     },
     {
+      "article": "File:Sail Scorpion.jpg",
+      "credit": "",
+      "description": "Wreck of USS Scorpion (SSN-589) View of the sunken submarine's sail, probably taken when Scorpion was located by USNS Mizar (T-AGOR-11) in October 1968, on the Atlantic Ocean floor 10,000 feet deep, s",
+      "file": "Sail Scorpion.jpg",
+      "height": 591,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sail_Scorpion.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/4/43/Sail_Scorpion.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/43/Sail_Scorpion.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 740
+    },
+    {
       "article": "File:RV Knorr-port side (2012 Woods Hole).jpg",
       "credit": "Masur",
       "description": "R/V Knorr at the WHOI dock in Woods Hole, MA",
@@ -6490,6 +6538,18 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Olympic%27s_boilers.jpg/960px-Olympic%27s_boilers.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "url": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Olympic%27s_boilers.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 1900
+    },
+    {
+      "article": "File:Wreath at the Titanic Memorial in Holyrood Church, Southampton.jpg",
+      "credit": "Ethan Doyle White",
+      "description": "Wreath at the Titanic Memorial in Holyrood Church, Southampton",
+      "file": "Wreath at the Titanic Memorial in Holyrood Church, Southampton.jpg",
+      "height": 3238,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wreath_at_the_Titanic_Memorial_in_Holyrood_Church,_Southampton.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Wreath_at_the_Titanic_Memorial_in_Holyrood_Church%2C_Southampton.jpg/960px-Wreath_at_the_Titanic_Memorial_in_Holyrood_Church%2C_Southampton.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/14/Wreath_at_the_Titanic_Memorial_in_Holyrood_Church%2C_Southampton.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 4562
     },
     {
       "article": "File:ALVIN submersible.jpg",
@@ -6664,6 +6724,18 @@ window.PAGE_IMAGES = {
       "width": 2448
     },
     {
+      "article": "File:Border collie penning at Ballogie.jpg",
+      "credit": "C Michael Hogan",
+      "description": "Border collie penning at Ballogie. This image was acquired at the 2008 Aboyne sheepdog trials held at en:Ballogie. This image is from the morning competitions.",
+      "file": "Border collie penning at Ballogie.jpg",
+      "height": 511,
+      "license": "CC BY-SA 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Border_collie_penning_at_Ballogie.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Border_collie_penning_at_Ballogie.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Border_collie_penning_at_Ballogie.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 640
+    },
+    {
       "article": "File:Happy Dog (2593900179).jpg",
       "credit": "Rennett Stowe from USA",
       "description": "Happy Dog",
@@ -6776,6 +6848,18 @@ window.PAGE_IMAGES = {
       "width": 5184
     },
     {
+      "article": "File:Wild wheat (Triticum dicoccoides).jpg",
+      "credit": "Davidbena",
+      "description": "Wild wheat growing in springtime in Israel (Triticum turgidum subsp. dicoccoides)",
+      "file": "Wild wheat (Triticum dicoccoides).jpg",
+      "height": 2432,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wild_wheat_(Triticum_dicoccoides).jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Wild_wheat_%28Triticum_dicoccoides%29.jpg/960px-Wild_wheat_%28Triticum_dicoccoides%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Wild_wheat_%28Triticum_dicoccoides%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3648
+    },
+    {
       "article": "File:Einkorn von Westen.jpg",
       "credit": "Jörg Braukmann",
       "description": "The Einkorn in the borough of Schwäbisch Hall, seen from the west",
@@ -6822,6 +6906,18 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/3/31/Orkney_Skara_Brae.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
       "url": "https://upload.wikimedia.org/wikipedia/commons/3/31/Orkney_Skara_Brae.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 800
+    },
+    {
+      "article": "File:Produce, Farmers' Market - Twickenham - London, UK - DSC07025.jpg",
+      "credit": "Daderot",
+      "description": "Farmers' Market - Twickenham - London, UK.",
+      "file": "Produce, Farmers' Market - Twickenham - London, UK - DSC07025.jpg",
+      "height": 3443,
+      "license": "CC0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Produce,_Farmers%27_Market_-_Twickenham_-_London,_UK_-_DSC07025.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Produce%2C_Farmers%27_Market_-_Twickenham_-_London%2C_UK_-_DSC07025.jpg/960px-Produce%2C_Farmers%27_Market_-_Twickenham_-_London%2C_UK_-_DSC07025.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/11/Produce%2C_Farmers%27_Market_-_Twickenham_-_London%2C_UK_-_DSC07025.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 4957
     }
   ],
   "first-photo-of-a-black-hole-2019": [
@@ -7058,18 +7154,6 @@ window.PAGE_IMAGES = {
       "width": 1356
     },
     {
-      "article": "File:Turkana County, Naipekarr.jpg",
-      "credit": "SellyDessy",
-      "description": "This is an image with the theme \"Africa on the Move or Transport\" from: Kenya",
-      "file": "Turkana County, Naipekarr.jpg",
-      "height": 2448,
-      "license": "CC BY-SA 4.0",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Turkana_County,_Naipekarr.jpg",
-      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Turkana_County%2C_Naipekarr.jpg/960px-Turkana_County%2C_Naipekarr.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Turkana_County%2C_Naipekarr.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-      "width": 3264
-    },
-    {
       "article": "File:Olduvai gorge - Flickr - gailhampshire.jpg",
       "credit": "gailhampshire from Cradley, Malvern, U.K",
       "description": "Olduvai gorge",
@@ -7082,6 +7166,30 @@ window.PAGE_IMAGES = {
       "width": 2308
     },
     {
+      "article": "File:Turkana County, Naipekarr.jpg",
+      "credit": "SellyDessy",
+      "description": "This is an image with the theme \"Africa on the Move or Transport\" from: Kenya",
+      "file": "Turkana County, Naipekarr.jpg",
+      "height": 2448,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Turkana_County,_Naipekarr.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Turkana_County%2C_Naipekarr.jpg/960px-Turkana_County%2C_Naipekarr.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Turkana_County%2C_Naipekarr.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3264
+    },
+    {
+      "article": "File:Oldowan Core or Chopper — Early Stone Tool Technology.jpg",
+      "credit": "Rachid Hamatou",
+      "description": "Bardo",
+      "file": "Oldowan Core or Chopper — Early Stone Tool Technology.jpg",
+      "height": 4656,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Oldowan_Core_or_Chopper_%E2%80%94_Early_Stone_Tool_Technology.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Oldowan_Core_or_Chopper_%E2%80%94_Early_Stone_Tool_Technology.jpg/960px-Oldowan_Core_or_Chopper_%E2%80%94_Early_Stone_Tool_Technology.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Oldowan_Core_or_Chopper_%E2%80%94_Early_Stone_Tool_Technology.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3496
+    },
+    {
       "article": "File:Acheulean hand axe (FindID 73844).jpg",
       "credit": "The Portable Antiquities Scheme, Julian Watters, 2004-09-02 13:29:23",
       "description": "Flint implement of Palaeolithic date. A heavy butted hand axe dating to the mid Acheulean period (c. 200,000 BP or earlier). The object is bifacially worked. It is made from a creamy/grey flint, and h",
@@ -7092,6 +7200,18 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Acheulean_hand_axe_%28FindID_73844%29.jpg/960px-Acheulean_hand_axe_%28FindID_73844%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "url": "https://upload.wikimedia.org/wikipedia/commons/5/53/Acheulean_hand_axe_%28FindID_73844%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 1410
+    },
+    {
+      "article": "File:FORK. KNIFE. SPOON..jpg",
+      "credit": "Ser Amantio di Nicolao",
+      "description": "Bozzelli's Deli, Spring Mall Square, Springfield, Virginia",
+      "file": "FORK. KNIFE. SPOON..jpg",
+      "height": 2494,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:FORK._KNIFE._SPOON..jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/FORK._KNIFE._SPOON..jpg/960px-FORK._KNIFE._SPOON..jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/0d/FORK._KNIFE._SPOON..jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3800
     }
   ],
   "first-weather-forecast-fitzroy": [
@@ -8250,6 +8370,18 @@ window.PAGE_IMAGES = {
       "width": 1948
     },
     {
+      "article": "File:Gobekli Tepe, enclosure D stela. Şanlıurfa Museum.jpg",
+      "credit": "Dosseman",
+      "description": "Gobekli Tepe, enclosure D stela. Şanlıurfa Museum",
+      "file": "Gobekli Tepe, enclosure D stela. Şanlıurfa Museum.jpg",
+      "height": 5334,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gobekli_Tepe,_enclosure_D_stela._%C5%9Eanl%C4%B1urfa_Museum.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Gobekli_Tepe%2C_enclosure_D_stela._%C5%9Eanl%C4%B1urfa_Museum.jpg/960px-Gobekli_Tepe%2C_enclosure_D_stela._%C5%9Eanl%C4%B1urfa_Museum.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/00/Gobekli_Tepe%2C_enclosure_D_stela._%C5%9Eanl%C4%B1urfa_Museum.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1845
+    },
+    {
       "article": "File:Vulture Stone, Gobekli Tepe, Sanliurfa, South-east Anatolia, Turkey.jpg",
       "credit": "Sue Fleckney",
       "description": "Vulture Stone, Gobekli Tepe, Sanliurfa, South-east Anatolia, Turkey The Vulture Stone is thought to be the world's first pictograph. It depicts a human head in the wing of a vulture and a headless hum",
@@ -8260,6 +8392,18 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Vulture_Stone%2C_Gobekli_Tepe%2C_Sanliurfa%2C_South-east_Anatolia%2C_Turkey.jpg/960px-Vulture_Stone%2C_Gobekli_Tepe%2C_Sanliurfa%2C_South-east_Anatolia%2C_Turkey.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Vulture_Stone%2C_Gobekli_Tepe%2C_Sanliurfa%2C_South-east_Anatolia%2C_Turkey.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 3689
+    },
+    {
+      "article": "File:Female goitered gazelle, Shirvan National Park, Azerbaijan.jpg",
+      "credit": "Elşad İbrahimov",
+      "description": "Female goitered gazelle (Gazella subgutturosa) at the Shirvan National Park, Azerbaijan",
+      "file": "Female goitered gazelle, Shirvan National Park, Azerbaijan.jpg",
+      "height": 3759,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Female_goitered_gazelle,_Shirvan_National_Park,_Azerbaijan.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Female_goitered_gazelle%2C_Shirvan_National_Park%2C_Azerbaijan.jpg/960px-Female_goitered_gazelle%2C_Shirvan_National_Park%2C_Azerbaijan.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/32/Female_goitered_gazelle%2C_Shirvan_National_Park%2C_Azerbaijan.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 5000
     },
     {
       "article": "File:Göbekli Tepe, Urfa.jpg",
@@ -9254,6 +9398,18 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Angkor_Wat_-_012_Moat_%288580652653%29.jpg/960px-Angkor_Wat_-_012_Moat_%288580652653%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "url": "https://upload.wikimedia.org/wikipedia/commons/1/18/Angkor_Wat_-_012_Moat_%288580652653%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 3072
+    },
+    {
+      "article": "File:El Tintal Plateau Lidar Map PAET.jpg",
+      "credit": "Carlos R. Chiriboga/PAET",
+      "description": "Map of the plateau where El Tintal archaeological site is located, with the settlement plan, generated with Lidar technology.",
+      "file": "El Tintal Plateau Lidar Map PAET.jpg",
+      "height": 3594,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:El_Tintal_Plateau_Lidar_Map_PAET.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/El_Tintal_Plateau_Lidar_Map_PAET.jpg/960px-El_Tintal_Plateau_Lidar_Map_PAET.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/99/El_Tintal_Plateau_Lidar_Map_PAET.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3594
     }
   ],
   "how-ai-learns-pretraining-posttraining": [
@@ -10348,6 +10504,18 @@ window.PAGE_IMAGES = {
       "width": 980
     },
     {
+      "article": "File:Kushim Illustration.png",
+      "credit": "Born25121642",
+      "description": "A user-generated digital illustration of the pre-cuneiform \"Kushim\" as seen on some ancient Sumerian clay tablets.",
+      "file": "Kushim Illustration.png",
+      "height": 1000,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kushim_Illustration.png",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Kushim_Illustration.png/960px-Kushim_Illustration.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Kushim_Illustration.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1000
+    },
+    {
       "article": "File:Cuneiform script.jpg",
       "credit": "",
       "description": "Cuneiform tablet describing religious devotion and civic achievements of Nebuchadnezzar II (BM 129397 reverse), British Museum, London.",
@@ -10888,6 +11056,18 @@ window.PAGE_IMAGES = {
       "width": 800
     },
     {
+      "article": "File:Richard III Visitor Centre - geograph.org.uk - 4394193.jpg",
+      "credit": "Richard Croft",
+      "description": "Richard III Visitor Centre",
+      "file": "Richard III Visitor Centre - geograph.org.uk - 4394193.jpg",
+      "height": 683,
+      "license": "CC BY-SA 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Richard_III_Visitor_Centre_-_geograph.org.uk_-_4394193.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Richard_III_Visitor_Centre_-_geograph.org.uk_-_4394193.jpg/960px-Richard_III_Visitor_Centre_-_geograph.org.uk_-_4394193.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/94/Richard_III_Visitor_Centre_-_geograph.org.uk_-_4394193.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1024
+    },
+    {
       "article": "File:DNA double helix horizontal.png",
       "credit": "Jerome Walker",
       "description": "DNA double helix horizontal",
@@ -11144,6 +11324,30 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Red_Ochre_2.jpg/960px-Red_Ochre_2.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "url": "https://upload.wikimedia.org/wikipedia/commons/3/34/Red_Ochre_2.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 4000
+    },
+    {
+      "article": "File:Montignac.jpg",
+      "credit": "Sébastien DEBARGE",
+      "description": "Montignac (rive droite) vue des quais de la Vézère",
+      "file": "Montignac.jpg",
+      "height": 3744,
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Montignac.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Montignac.jpg/960px-Montignac.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/37/Montignac.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 5616
+    },
+    {
+      "article": "File:Montignac - Grotte de Lascaux - PA00082696 - 001.jpg",
+      "credit": "Thesupermat",
+      "description": "Un monument historique de Montignac. L'entrée de Lascaux 1 protégée par une cloture.",
+      "file": "Montignac - Grotte de Lascaux - PA00082696 - 001.jpg",
+      "height": 3168,
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Montignac_-_Grotte_de_Lascaux_-_PA00082696_-_001.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Montignac_-_Grotte_de_Lascaux_-_PA00082696_-_001.jpg/960px-Montignac_-_Grotte_de_Lascaux_-_PA00082696_-_001.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/46/Montignac_-_Grotte_de_Lascaux_-_PA00082696_-_001.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 4752
     },
     {
       "article": "File:Lascaux II, Salle des taureaux-4970.jpg",
@@ -11858,6 +12062,30 @@ window.PAGE_IMAGES = {
       "width": 3000
     },
     {
+      "article": "File:National museum of Ethiopia New facility.JPG",
+      "credit": "Richard van Alphen",
+      "description": "New facility of the National Museum of Ethiopia, Addis Ababa, with the current offices on the right, and the museum gallery on the left.",
+      "file": "National museum of Ethiopia New facility.JPG",
+      "height": 2304,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:National_museum_of_Ethiopia_New_facility.JPG",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/National_museum_of_Ethiopia_New_facility.JPG/960px-National_museum_of_Ethiopia_New_facility.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/55/National_museum_of_Ethiopia_New_facility.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3072
+    },
+    {
+      "article": "File:Elephant feces in the wildlife.jpg",
+      "credit": "Alchemist-hp (talk) (www.pse-mendelejew.de)",
+      "description": "Elephant feces (dung) in the wildlife at the Koinachas Fountain waterhole, near fort Namutoni (Namibia).",
+      "file": "Elephant feces in the wildlife.jpg",
+      "height": 3744,
+      "license": "FAL",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Elephant_feces_in_the_wildlife.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Elephant_feces_in_the_wildlife.jpg/960px-Elephant_feces_in_the_wildlife.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/67/Elephant_feces_in_the_wildlife.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 5616
+    },
+    {
       "article": "File:NHM - Laetoli Fußspuren.jpg",
       "credit": "Wolfgang Sauber",
       "description": "Natural History Museum, Vienna ( Austria ). Casts of the Laetoli footprints.",
@@ -11908,6 +12136,30 @@ window.PAGE_IMAGES = {
       "width": 8688
     },
     {
+      "article": "File:Cusco Piedra de los doce angulos.jpg",
+      "credit": "Unukorno",
+      "description": "Cusco, street Hatun Rumiyoq (\"the one with the big stone\"), with its stone of 12 angles",
+      "file": "Cusco Piedra de los doce angulos.jpg",
+      "height": 2139,
+      "license": "CC BY 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cusco_Piedra_de_los_doce_angulos.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Cusco_Piedra_de_los_doce_angulos.jpg/960px-Cusco_Piedra_de_los_doce_angulos.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Cusco_Piedra_de_los_doce_angulos.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2851
+    },
+    {
+      "article": "File:079 Fountain Machu Picchu Peru 2337 (14976819640).jpg",
+      "credit": "bobistraveling",
+      "description": "079 Fountain Machu Picchu Peru 2337",
+      "file": "079 Fountain Machu Picchu Peru 2337 (14976819640).jpg",
+      "height": 4320,
+      "license": "CC BY 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:079_Fountain_Machu_Picchu_Peru_2337_(14976819640).jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/079_Fountain_Machu_Picchu_Peru_2337_%2814976819640%29.jpg/960px-079_Fountain_Machu_Picchu_Peru_2337_%2814976819640%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/54/079_Fountain_Machu_Picchu_Peru_2337_%2814976819640%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3240
+    },
+    {
       "article": "File:Peru Machu Picchu Sunrise.jpg",
       "credit": "Allard Schmidt (The Netherlands)",
       "description": "Allard Schmidt: \"This picture was taken at sunrise, after hiking ahead of the group towards Machu Picchu I found Machu Picchu empty, Wayne Pichu was covered in clouds. After waiting 10 minutes the clo",
@@ -11932,16 +12184,16 @@ window.PAGE_IMAGES = {
       "width": 2731
     },
     {
-      "article": "File:Hiram Bingham 1912 at Machu Picchu (cropped).jpg",
-      "credit": "Ellwood C. Erdis (sub Director of the North American Scientific Expedition)",
-      "description": "The main tent in the camp at Machu Picchu and the Director at the completion of the season's work",
-      "file": "Hiram Bingham 1912 at Machu Picchu (cropped).jpg",
-      "height": 1879,
+      "article": "File:Machu Picchu.png",
+      "credit": "Hiram Bingham III",
+      "description": "On the left are the western agricultural terraces. Above them is the Sacred Plaza, with the Chief Temple and the three-windowed temple to the right of it. Above these and connected with them by the fi",
+      "file": "Machu Picchu.png",
+      "height": 1910,
       "license": "Public domain",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hiram_Bingham_1912_at_Machu_Picchu_(cropped).jpg",
-      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Hiram_Bingham_1912_at_Machu_Picchu_%28cropped%29.jpg/960px-Hiram_Bingham_1912_at_Machu_Picchu_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Hiram_Bingham_1912_at_Machu_Picchu_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-      "width": 1493
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Machu_Picchu.png",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Machu_Picchu.png/960px-Machu_Picchu.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/88/Machu_Picchu.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3072
     },
     {
       "article": "File:Peru Machu Picchu Sunrise 2.jpg",
@@ -14534,6 +14786,30 @@ window.PAGE_IMAGES = {
       "width": 1980
     },
     {
+      "article": "File:Alpensteinbock Capra ibex-0801.jpg",
+      "credit": "Isiwal",
+      "description": "The Alpine ibex (Capra ibex) is a species of subfamily Caprinae native to the alps in Europe. This one lives in Cumberland Wildpark, Grünau im Almtal / Upper Austria.",
+      "file": "Alpensteinbock Capra ibex-0801.jpg",
+      "height": 3941,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Alpensteinbock_Capra_ibex-0801.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Alpensteinbock_Capra_ibex-0801.jpg/960px-Alpensteinbock_Capra_ibex-0801.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Alpensteinbock_Capra_ibex-0801.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3941
+    },
+    {
+      "article": "File:Fundstelle Ötzi.jpg",
+      "credit": "Mai-Sachme",
+      "description": "Die Fundstelle des Manns vom Tisenjoch (Ötzi) in der Gebirgswelt der Ötztaler Alpen. Das Bild wurde beim Aufstieg zum Similaun aufgenommen und zeigt den Blick Richtung Nordwesten. Die Gegend des Fundo",
+      "file": "Fundstelle Ötzi.jpg",
+      "height": 2448,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fundstelle_%C3%96tzi.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Fundstelle_%C3%96tzi.jpg/960px-Fundstelle_%C3%96tzi.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Fundstelle_%C3%96tzi.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3264
+    },
+    {
       "article": "File:SouthTyrolArchaeologyMuseum.JPG",
       "credit": "Augustgrahl at English Wikipedia",
       "description": "A photo of the South Tyrol Archaeology Museum, which I myself took in May of 2009. I hereby release it into the public domain.",
@@ -16202,6 +16478,18 @@ window.PAGE_IMAGES = {
       "width": 5184
     },
     {
+      "article": "File:Cartouche Ptolemy XII Kom Ombo.jpg",
+      "credit": "Kom_Ombo_32.jpg: Olaf Tausch derivative work: JMCC1 (talk)",
+      "description": "Cartouches of Ptolemy XII Auletes. Relief in Kom Ombo Temple, Egypt.",
+      "file": "Cartouche Ptolemy XII Kom Ombo.jpg",
+      "height": 852,
+      "license": "CC BY 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cartouche_Ptolemy_XII_Kom_Ombo.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Cartouche_Ptolemy_XII_Kom_Ombo.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Cartouche_Ptolemy_XII_Kom_Ombo.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 733
+    },
+    {
       "article": "File:Leon Cogniet - Jean-Francois Champollion.jpg",
       "credit": "Léon Cogniet",
       "description": "Portrait of Jean-François Champollion, 1831, by Léon Cogniet",
@@ -16212,6 +16500,18 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Leon_Cogniet_-_Jean-Francois_Champollion.jpg/960px-Leon_Cogniet_-_Jean-Francois_Champollion.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Leon_Cogniet_-_Jean-Francois_Champollion.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 1128
+    },
+    {
+      "article": "File:Champollion table.jpg",
+      "credit": "Jean-François Champollion",
+      "description": "Table of hieroglyphics and demotic phonetic signs",
+      "file": "Champollion table.jpg",
+      "height": 1969,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Champollion_table.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Champollion_table.jpg/960px-Champollion_table.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Champollion_table.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1628
     },
     {
       "article": "File:Edfu cartouche Cleopatra 2.JPG",
@@ -16446,6 +16746,30 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Walls_of_Troy_%282%29.jpg/960px-Walls_of_Troy_%282%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "url": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Walls_of_Troy_%282%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 1556
+    },
+    {
+      "article": "File:Priam's treasure (r).jpg",
+      "credit": "",
+      "description": "",
+      "file": "Priam's treasure (r).jpg",
+      "height": 582,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Priam%27s_treasure_(r).jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Priam%27s_treasure_%28r%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Priam%27s_treasure_%28r%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 388
+    },
+    {
+      "article": "File:Walls of Troy (3).jpg",
+      "credit": "CherryX",
+      "description": "Walls of Troy, Hisarlik, Turkey",
+      "file": "Walls of Troy (3).jpg",
+      "height": 1194,
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Walls_of_Troy_(3).jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Walls_of_Troy_%283%29.jpg/960px-Walls_of_Troy_%283%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/39/Walls_of_Troy_%283%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1592
     },
     {
       "article": "File:Troy ramp 2665.jpg",
@@ -17750,6 +18074,30 @@ window.PAGE_IMAGES = {
       "width": 3872
     },
     {
+      "article": "File:Sarsen stones, beside Delling Copse - geograph.org.uk - 408882.jpg",
+      "credit": "Andrew Smith",
+      "description": "Sarsen stones, beside Delling Copse The remains of the sandstone cap the once covered the area, particularly prolific here on the Marlborough Downs.",
+      "file": "Sarsen stones, beside Delling Copse - geograph.org.uk - 408882.jpg",
+      "height": 480,
+      "license": "CC BY-SA 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sarsen_stones,_beside_Delling_Copse_-_geograph.org.uk_-_408882.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/6/66/Sarsen_stones%2C_beside_Delling_Copse_-_geograph.org.uk_-_408882.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/66/Sarsen_stones%2C_beside_Delling_Copse_-_geograph.org.uk_-_408882.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 640
+    },
+    {
+      "article": "File:Stonehenge-Altar-Stone P1110732.jpg",
+      "credit": "The Stones of Stonehenge",
+      "description": "Altar Stone at Stonehenge",
+      "file": "Stonehenge-Altar-Stone P1110732.jpg",
+      "height": 1200,
+      "license": "CC BY 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Stonehenge-Altar-Stone_P1110732.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Stonehenge-Altar-Stone_P1110732.jpg/960px-Stonehenge-Altar-Stone_P1110732.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Stonehenge-Altar-Stone_P1110732.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1600
+    },
+    {
       "article": "File:Sun behind the Heel Stone.jpg",
       "credit": "Andrew Dunn",
       "description": "The sun behind the Heel Stone at Stonehenge, shortly after sunrise on the summer solstice. Keywords: Summer Solstice, Stonehenge, sunlight, Heel Stone.",
@@ -17834,6 +18182,18 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Replica_of_Sutton_Hoo_helmet_-_geograph.org.uk_-_7020637.jpg/960px-Replica_of_Sutton_Hoo_helmet_-_geograph.org.uk_-_7020637.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Replica_of_Sutton_Hoo_helmet_-_geograph.org.uk_-_7020637.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 1200
+    },
+    {
+      "article": "File:Aldwych tube station when open.jpg",
+      "credit": "original: Phillip Perry derivative work: DavidCane (talk)",
+      "description": "Aldwych tube station, London. Reduced to just peak-hour openings, taken shortly before its closure on 30 September 1994. This poorly used and badly treated former underground station is now used for f",
+      "file": "Aldwych tube station when open.jpg",
+      "height": 402,
+      "license": "CC BY-SA 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aldwych_tube_station_when_open.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/4/48/Aldwych_tube_station_when_open.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/48/Aldwych_tube_station_when_open.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 314
     },
     {
       "article": "File:British Museum Great Court, London, UK - Diliff.jpg",
@@ -18154,6 +18514,30 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Qin_Terracotta_Army_Horses%2C_Pit_1.jpg/960px-Qin_Terracotta_Army_Horses%2C_Pit_1.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Qin_Terracotta_Army_Horses%2C_Pit_1.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 4752
+    },
+    {
+      "article": "File:Painted Terracotta Warriors.jpg",
+      "credit": "edward stojakovic",
+      "description": "Painted Terracotta Warriors Emperor Qin's Terra Cotta Army The Museum of Qin Terra-cotta Warriors and Horses - Xi'an",
+      "file": "Painted Terracotta Warriors.jpg",
+      "height": 4000,
+      "license": "CC BY 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Painted_Terracotta_Warriors.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Painted_Terracotta_Warriors.jpg/960px-Painted_Terracotta_Warriors.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/Painted_Terracotta_Warriors.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3000
+    },
+    {
+      "article": "File:Tomb of the First Emperor Qin Shi Huang Di, Xi'an, China - panoramio.jpg",
+      "credit": "Aaron Zhu",
+      "description": "Tomb of the First Emperor Qin Shi Huang Di, Xi'an, China",
+      "file": "Tomb of the First Emperor Qin Shi Huang Di, Xi'an, China - panoramio.jpg",
+      "height": 1856,
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tomb_of_the_First_Emperor_Qin_Shi_Huang_Di,_Xi%27an,_China_-_panoramio.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Tomb_of_the_First_Emperor_Qin_Shi_Huang_Di%2C_Xi%27an%2C_China_-_panoramio.jpg/960px-Tomb_of_the_First_Emperor_Qin_Shi_Huang_Di%2C_Xi%27an%2C_China_-_panoramio.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/73/Tomb_of_the_First_Emperor_Qin_Shi_Huang_Di%2C_Xi%27an%2C_China_-_panoramio.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3456
     }
   ],
   "tham-luang-cave-rescue-2018": [
@@ -19288,6 +19672,18 @@ window.PAGE_IMAGES = {
       "width": 3072
     },
     {
+      "article": "File:Thebes, Luxor, Egypt, Valley of the Kings from above.jpg",
+      "credit": "Vyacheslav Argenberg",
+      "description": "Valley of the the Kings, a valley in Egypt where, for a period of 500+ years from the 16th to 11th century BC, rock cut tombs were excavated for the Pharaohs and powerful nobles of the New Kingdom of ",
+      "file": "Thebes, Luxor, Egypt, Valley of the Kings from above.jpg",
+      "height": 2048,
+      "license": "CC BY 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Thebes,_Luxor,_Egypt,_Valley_of_the_Kings_from_above.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Thebes%2C_Luxor%2C_Egypt%2C_Valley_of_the_Kings_from_above.jpg/960px-Thebes%2C_Luxor%2C_Egypt%2C_Valley_of_the_Kings_from_above.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Thebes%2C_Luxor%2C_Egypt%2C_Valley_of_the_Kings_from_above.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3072
+    },
+    {
       "article": "File:Tut-ench-Amun - ein agyptisches Konigsgrab Bd. 1 1924 (151709708).jpg",
       "credit": "Howard Carter",
       "description": "Adres wydawniczy: Leipzig : F. A. Brockhaus, 1924Współtwórcy: Mace, A C (1874-1928) Autor,Steindorff, Georg (1861-1951) Ägypten vor Tut-ench-AmunOpis fizyczny: 260 stron, 62 stron tablic : ilustracje,",
@@ -19322,6 +19718,18 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Tutankhamun_throne_3.jpg/960px-Tutankhamun_throne_3.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "url": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Tutankhamun_throne_3.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 2592
+    },
+    {
+      "article": "File:Senet game pieces (Tutankhamun).jpg",
+      "credit": "ddenisen (D. Denisenkov)",
+      "description": "A game box and pieces for playing the game of the Royal Game of Ur found within the intact KV62 tomb of king Tutankhamun. This object is today part of the permanent collection of the Cairo Museum of E",
+      "file": "Senet game pieces (Tutankhamun).jpg",
+      "height": 1067,
+      "license": "CC BY-SA 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Senet_game_pieces_(Tutankhamun).jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Senet_game_pieces_%28Tutankhamun%29.jpg/960px-Senet_game_pieces_%28Tutankhamun%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Senet_game_pieces_%28Tutankhamun%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1600
     },
     {
       "article": "File:Mask of Tutankhamun in 2025.jpg",
