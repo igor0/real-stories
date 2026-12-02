@@ -148,10 +148,6 @@
       (pic.sourceUrl ? ' (<a href="' + esc(pic.sourceUrl) + '" target="_blank" rel="noopener">source</a>)' : '');
   }
 
-  // Read-aloud mode shows the grown-up text under each picture; pictures mode shows only the children's lines.
-  function getMode() { try { return localStorage.getItem('rs-mode') || 'read'; } catch (e) { return 'read'; } }
-  function setMode(m) { try { localStorage.setItem('rs-mode', m); } catch (e) {} }
-
   function pictureHtml(p, eager) {
     if (!p) return '';
     var w = p.width || 4, h = p.height || 3;
@@ -198,17 +194,12 @@
       : '<div class="sp-end"><p class="sp-end-label">The end of ' + esc(c.name) + '</p>' +
           tile(chapterLink(c), chapterCover(c), 'Back to ' + c.name, c.stories.length + ' stories', 'tile-big') + '</div>';
 
-    var mode = getMode();
     show(
       '<a class="close" href="' + chapterLink(c) + '" aria-label="Close story">' +
         '<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg></a>' +
       '<header class="story-title">' +
         '<h1>' + esc(s.title) + '</h1>' +
         '<p class="when">' + esc(s.when) + '</p>' +
-        '<div class="mode-switch" role="group" aria-label="How to read">' +
-          '<button type="button" data-mode="pictures">Pictures</button>' +
-          '<button type="button" data-mode="read">Read aloud</button>' +
-        '</div>' +
       '</header>' +
       '<div class="story-pages" id="storyPages">' + pagesHtml + restHtml + '</div>' +
       endHtml +
@@ -219,17 +210,6 @@
     );
     app.classList.add('story-page');
 
-    function applyMode(m) {
-      app.classList.toggle('mode-pictures', m === 'pictures');
-      app.querySelectorAll('.mode-switch button').forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.mode === m)); });
-    }
-    applyMode(mode);
-    app.querySelector('.mode-switch').addEventListener('click', function (e) {
-      var b = e.target.closest('button');
-      if (!b) return;
-      setMode(b.dataset.mode);
-      applyMode(b.dataset.mode);
-    });
     document.getElementById('storyPages').addEventListener('click', function (e) {
       var img = e.target.closest('.sp-picture') && e.target.closest('.sp-picture').querySelector('img');
       if (img) openLightbox(img);

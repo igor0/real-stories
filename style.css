@@ -148,22 +148,6 @@ h1 { font-weight: normal; line-height: 1.2; }
   background: var(--card); color: var(--ink);
   box-shadow: 0 1px 6px rgba(0, 0, 0, 0.15);
 }
-.mode-switch {
-  display: inline-flex;
-  margin: 0.25rem 0 0.5rem;
-  padding: 3px;
-  border-radius: 999px;
-  background: var(--rule);
-  font-family: var(--sans);
-}
-.mode-switch button {
-  font: inherit; font-size: 0.9rem; font-weight: 600;
-  padding: 0.35rem 0.95rem;
-  border: 0; border-radius: 999px;
-  background: transparent; color: var(--muted); cursor: pointer;
-}
-.mode-switch button[aria-pressed="true"] { background: var(--card); color: var(--ink); box-shadow: 0 1px 3px rgba(0, 0, 0, 0.12); }
-
 .sp { padding: 2rem 0 1rem; }
 .sp-picture { display: flex; justify-content: center; position: relative; cursor: zoom-in; }
 .sp-picture .kid-frame { position: relative; display: block; max-width: 100%; }
@@ -178,7 +162,6 @@ h1 { font-weight: normal; line-height: 1.2; }
 .sp-grown { margin-top: 1rem; font-size: 1.05rem; line-height: 1.55; opacity: 0.85; }
 .sp-grown p { margin: 0 0 0.8rem; }
 .sp-whole { margin-top: 2.5rem; padding-top: 1.5rem; border-top: 1px solid var(--rule); }
-.mode-pictures .sp-grown { display: none; }
 
 /* After the last picture: the next story in the chapter. */
 .sp-end { padding: 2.5rem 0 0; }
