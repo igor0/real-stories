@@ -1,22 +1,51 @@
 {
-  "first-stone-tools-lomekwi__r7": [
+  "archimedes-crown-buoyancy__r8": [
     {
-      "line": "Someone hit one stone against another, and knocked off a sharp piece!",
+      "line": "The crown weighed exactly as much as the gold. So how could anyone tell?",
       "queries": [
-        "hammerstone flake",
-        "Oldowan flake stone tool",
-        "Lomekwi stone tools",
-        "knapped flint flake"
+        "ancient balance scale",
+        "Roman balance scale",
+        "antique balance scale brass"
       ]
-    }
-  ],
-  "theft-of-the-mona-lisa-1911__r7": [
+    },
     {
-      "line": "Look at her smile. When you look at her eyes, she smiles. Look at her mouth, and it fades!",
+      "line": "Gold is very heavy. Silver the same size weighs only about half as much!",
       "queries": [
-        "Mona Lisa detail face",
-        "Mona Lisa smile detail",
-        "Mona Lisa mouth detail"
+        "gold and silver bars",
+        "gold silver ingots",
+        "silver bar and gold bar"
+      ]
+    },
+    {
+      "line": "So silver would make the crown a bit bigger. But how do you measure a twisty crown?",
+      "queries": [
+        "gold oak wreath ancient Greek",
+        "gold wreath leaves detail",
+        "golden wreath Macedonian"
+      ]
+    },
+    {
+      "line": "“Eureka!” he shouted. “I found it!” Anything in water pushes out its own size in water.",
+      "queries": [
+        "Archimedes Eureka bath engraving",
+        "Archimedes in his bath",
+        "Eureka Archimedes illustration"
+      ]
+    },
+    {
+      "line": "He dipped the crown in a full bowl, then a lump of gold just as heavy.",
+      "queries": [
+        "overflow can displacement",
+        "Eureka can displacement water",
+        "water overflowing bowl"
+      ]
+    },
+    {
+      "line": "The crown spilled more water. It was too big! The goldsmith had mixed in silver.",
+      "queries": [
+        "Archimedes crown experiment illustration",
+        "Archimedes golden crown water",
+        "Archimedes crown Vitruvius"
       ]
     }
   ]
