@@ -121,18 +121,6 @@ window.STORY_IMAGES = {
     "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Ashoka_Lauriya_Areraj_inscription.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
     "width": 937
   },
-  "assassination-of-julius-caesar-44-bc": {
-    "article": "Curia Julia",
-    "credit": "Jensens",
-    "description": "Curia Iulia, Forum Romanum.",
-    "file": "Curia_Iulia_front.jpg",
-    "height": 2397,
-    "license": "Public domain",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Curia_Iulia_front.jpg",
-    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Curia_Iulia_front.jpg/960px-Curia_Iulia_front.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/0/00/Curia_Iulia_front.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-    "width": 2700
-  },
   "battle-of-marathon-490-bc": {
     "article": "Battle of Marathon",
     "credit": "John Steeple Davis",
@@ -408,18 +396,6 @@ window.STORY_IMAGES = {
     "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Xraymachine.JPG/960px-Xraymachine.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "url": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Xraymachine.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
     "width": 2336
-  },
-  "eddington-1919-eclipse-einstein": {
-    "article": "Eddington experiment",
-    "credit": "ESO/Landessternwarte Heidelberg-Königstuhl/F. W. Dyson, A. S. Eddington, &…",
-    "description": "Almost exactly 100 years ago, a remarkable event occurred: a total solar eclipse. This eclipse was special in more ways than one. Firstly, at just under seven minutes in duration, it was the longest s",
-    "file": "Highest_resolution_image_of_the_1919_solar_eclipse.tif",
-    "height": 14191,
-    "license": "CC BY 4.0",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Highest_resolution_image_of_the_1919_solar_eclipse.tif",
-    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Highest_resolution_image_of_the_1919_solar_eclipse.tif/lossy-page1-960px-Highest_resolution_image_of_the_1919_solar_eclipse.tif.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Highest_resolution_image_of_the_1919_solar_eclipse.tif?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-    "width": 23800
   },
   "edisons-phonograph-1877": {
     "article": "Phonograph cylinder",
@@ -948,18 +924,6 @@ window.STORY_IMAGES = {
     "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Lascaux_painting.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Lascaux_painting.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
     "width": 720
-  },
-  "last-emperor-of-china-puyi": {
-    "article": "Forbidden City",
-    "credit": "Pixelflake",
-    "description": "A (HDR-) photograph shot from the Jingshan Park (aka Coal Hill or Prospect Hill).",
-    "file": "The_Forbidden_City_-_View_from_Coal_Hill.jpg",
-    "height": 2046,
-    "license": "CC BY-SA 3.0",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Forbidden_City_-_View_from_Coal_Hill.jpg",
-    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/The_Forbidden_City_-_View_from_Coal_Hill.jpg/960px-The_Forbidden_City_-_View_from_Coal_Hill.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/The_Forbidden_City_-_View_from_Coal_Hill.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-    "width": 4092
   },
   "leeuwenhoek-microorganisms": {
     "article": "Antonie van Leeuwenhoek",
@@ -1609,18 +1573,6 @@ window.STORY_IMAGES = {
     "url": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Wenceslaus-Hollar-The-second-Globe-playhouse-detail.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
     "width": 670
   },
-  "shannon-binary-logic-1s-and-0s": {
-    "article": "Relay",
-    "credit": "Raimond Spekking",
-    "description": "Delta Electronics DPS-350FB A - board 1 - OEG SDT-SS-112M - case removed",
-    "file": "Delta_Electronics_DPS-350FB_A_-_board_1_-_OEG_SDT-SS-112M_-_case_removed-3045.jpg",
-    "height": 3834,
-    "license": "CC BY-SA 4.0",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Delta_Electronics_DPS-350FB_A_-_board_1_-_OEG_SDT-SS-112M_-_case_removed-3045.jpg",
-    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Delta_Electronics_DPS-350FB_A_-_board_1_-_OEG_SDT-SS-112M_-_case_removed-3045.jpg/960px-Delta_Electronics_DPS-350FB_A_-_board_1_-_OEG_SDT-SS-112M_-_case_removed-3045.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/3/38/Delta_Electronics_DPS-350FB_A_-_board_1_-_OEG_SDT-SS-112M_-_case_removed-3045.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-    "width": 3834
-  },
   "siddhartha-gautama-turning-point": {
     "article": "The Buddha",
     "credit": "พระมหาเทวประภาส วชิรญาณเมธี…",
@@ -1968,18 +1920,6 @@ window.STORY_IMAGES = {
     "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Voyager_probes_with_the_outer_worlds.jpg/960px-Voyager_probes_with_the_outer_worlds.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "url": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Voyager_probes_with_the_outer_worlds.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
     "width": 1927
-  },
-  "why-english-has-two-words-cow-beef-pig-pork": {
-    "article": "Bayeux Tapestry",
-    "credit": "",
-    "description": "",
-    "file": "Odo_bayeux_tapestry.png",
-    "height": 1088,
-    "license": "Public domain",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Odo_bayeux_tapestry.png",
-    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Odo_bayeux_tapestry.png/960px-Odo_bayeux_tapestry.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Odo_bayeux_tapestry.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-    "width": 1500
   },
   "wolves-return-to-yellowstone-1995": {
     "article": "History of wolves in Yellowstone",
@@ -2794,80 +2734,6 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Lion_Capital_of_Ashoka.jpg/960px-Lion_Capital_of_Ashoka.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "url": "https://upload.wikimedia.org/wikipedia/commons/6/60/Lion_Capital_of_Ashoka.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 2300
-    }
-  ],
-  "assassination-of-julius-caesar-44-bc": [
-    {
-      "article": "File:Forum romanum 6k (5760x2097).jpg",
-      "credit": "BeBo86",
-      "description": "The Forum Romanum in Rome. HDR panoramic view out of 9 pictures (3 exposures at 3 different angles). Picture taken from the Capitoline Museums.",
-      "file": "Forum romanum 6k (5760x2097).jpg",
-      "height": 2097,
-      "license": "CC BY-SA 3.0",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Forum_romanum_6k_(5760x2097).jpg",
-      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Forum_romanum_6k_%285760x2097%29.jpg/960px-Forum_romanum_6k_%285760x2097%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Forum_romanum_6k_%285760x2097%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-      "width": 5760
-    },
-    {
-      "article": "File:The \"Tusculum portrait\", a rare bust of Julius Caesar in his lifetime, 45 - 43 BC, Moi, Auguste, Empereur de Rome exhibition, Grand Palais, Paris - 14628246546.jpg",
-      "credit": "Following Hadrian",
-      "description": "Turin, Museum of Antiquities.",
-      "file": "The \"Tusculum portrait\", a rare bust of Julius Caesar in his lifetime, 45 - 43 BC, Moi, Auguste, Empereur de Rome exhibition, Grand Palais, Paris - 14628246546.jpg",
-      "height": 4595,
-      "license": "CC BY-SA 2.0",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_%22Tusculum_portrait%22,_a_rare_bust_of_Julius_Caesar_in_his_lifetime,_45_-_43_BC,_Moi,_Auguste,_Empereur_de_Rome_exhibition,_Grand_Palais,_Paris_-_14628246546.jpg",
-      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/The_%22Tusculum_portrait%22%2C_a_rare_bust_of_Julius_Caesar_in_his_lifetime%2C_45_-_43_BC%2C_Moi%2C_Auguste%2C_Empereur_de_Rome_exhibition%2C_Grand_Palais%2C_Paris_-_14628246546.jpg/960px-thumbnail.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/The_%22Tusculum_portrait%22%2C_a_rare_bust_of_Julius_Caesar_in_his_lifetime%2C_45_-_43_BC%2C_Moi%2C_Auguste%2C_Empereur_de_Rome_exhibition%2C_Grand_Palais%2C_Paris_-_14628246546.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-      "width": 2981
-    },
-    {
-      "article": "File:Roman relief, Forum Romanum, Decennalia Base, Rome (2005).jpg",
-      "credit": "",
-      "description": "",
-      "file": "Roman relief, Forum Romanum, Decennalia Base, Rome (2005).jpg",
-      "height": 1063,
-      "license": "CC BY-SA 3.0",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Roman_relief,_Forum_Romanum,_Decennalia_Base,_Rome_(2005).jpg",
-      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Roman_relief%2C_Forum_Romanum%2C_Decennalia_Base%2C_Rome_%282005%29.jpg/960px-Roman_relief%2C_Forum_Romanum%2C_Decennalia_Base%2C_Rome_%282005%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/8/83/Roman_relief%2C_Forum_Romanum%2C_Decennalia_Base%2C_Rome_%282005%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-      "width": 1417
-    },
-    {
-      "article": "File:Ides of march coin.jpg",
-      "credit": "British Museum",
-      "description": "Silver coin. (whole) (whole) Head of Brutus right, bearded; around, inscription; around, inscription. Border of dots. (obverse) (obverse) Pileus between two daggers; below, inscription. Border of dots",
-      "file": "Ides of march coin.jpg",
-      "height": 1767,
-      "license": "CC BY-SA 4.0",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ides_of_march_coin.jpg",
-      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Ides_of_march_coin.jpg/960px-Ides_of_march_coin.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Ides_of_march_coin.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-      "width": 2500
-    },
-    {
-      "article": "File:Largo di Torre Argentina 4.jpg",
-      "credit": "Wknight94",
-      "description": "Largo di Torre Argentina in Rome. Temple A is in the distant left, Temple B is in the nearer left, and steps leading towards Temple C are in the front.",
-      "file": "Largo di Torre Argentina 4.jpg",
-      "height": 2304,
-      "license": "CC BY-SA 3.0",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Largo_di_Torre_Argentina_4.jpg",
-      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Largo_di_Torre_Argentina_4.jpg/960px-Largo_di_Torre_Argentina_4.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Largo_di_Torre_Argentina_4.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-      "width": 3072
-    },
-    {
-      "article": "File:Statue-Augustus.jpg",
-      "credit": "Till Niermann",
-      "description": "front view",
-      "file": "Statue-Augustus.jpg",
-      "height": 2250,
-      "license": "Public domain",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Statue-Augustus.jpg",
-      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Statue-Augustus.jpg/960px-Statue-Augustus.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Statue-Augustus.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-      "width": 1500
     }
   ],
   "battle-of-marathon-490-bc": [
@@ -4744,80 +4610,6 @@ window.PAGE_IMAGES = {
       "width": 682
     }
   ],
-  "eddington-1919-eclipse-einstein": [
-    {
-      "article": "File:Gravitational Lensing Diagram (2018-23-4149-Image).png",
-      "credit": "IMAGE: NASA, ESA, Ann Feild (STScI), Frank Summers (STScI)",
-      "description": "This diagram illustrates how rays of light from a distant galaxy or star can be bent by the gravity of an intervening galaxy cluster. As a result, an observer on Earth sees the distant object appear b",
-      "file": "Gravitational Lensing Diagram (2018-23-4149-Image).png",
-      "height": 2100,
-      "license": "Public domain",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gravitational_Lensing_Diagram_(2018-23-4149-Image).png",
-      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Gravitational_Lensing_Diagram_%282018-23-4149-Image%29.png/960px-Gravitational_Lensing_Diagram_%282018-23-4149-Image%29.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Gravitational_Lensing_Diagram_%282018-23-4149-Image%29.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-      "width": 3000
-    },
-    {
-      "article": "File:Glare (166534597).jpeg",
-      "credit": "Tyto Albatraoz",
-      "description": "500px provided description: Practicing lens glare. Looking forward to natural shaft effect [#autumn ,#sky ,#sun ,#sunlight ,#light ,#tree ,#street lamp ,#glare ,#Tao Dan Park ,#tytoalbatraoz]",
-      "file": "Glare (166534597).jpeg",
-      "height": 1365,
-      "license": "CC BY 3.0",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Glare_(166534597).jpeg",
-      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Glare_%28166534597%29.jpeg/960px-Glare_%28166534597%29.jpeg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/9/97/Glare_%28166534597%29.jpeg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-      "width": 2048
-    },
-    {
-      "article": "File:Solar eclipse 1999 4.jpg",
-      "credit": "Luc Viatour",
-      "description": "Total Solar eclipse in France.",
-      "file": "Solar eclipse 1999 4.jpg",
-      "height": 3489,
-      "license": "CC BY-SA 3.0",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Solar_eclipse_1999_4.jpg",
-      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Solar_eclipse_1999_4.jpg/960px-Solar_eclipse_1999_4.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Solar_eclipse_1999_4.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-      "width": 3543
-    },
-    {
-      "article": "File:Principe.jpeg",
-      "credit": "unknown author",
-      "description": "Island of Principe (Sao Tome and Principe), 1727. The inscription says: \"The ISLAND of PRINCESS lies between the Islands of FERNANDO PO & St. THOMÉ in the Latitude of 1 Degree 30 Minutes N. all belong",
-      "file": "Principe.jpeg",
-      "height": 490,
-      "license": "Public domain",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Principe.jpeg",
-      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Principe.jpeg/960px-Principe.jpeg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Principe.jpeg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-      "width": 1000
-    },
-    {
-      "article": "File:Sun breaking through clouds over ocean.jpg",
-      "credit": "bigwavephoto",
-      "description": "",
-      "file": "Sun breaking through clouds over ocean.jpg",
-      "height": 2928,
-      "license": "CC BY-SA 4.0",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sun_breaking_through_clouds_over_ocean.jpg",
-      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Sun_breaking_through_clouds_over_ocean.jpg/960px-Sun_breaking_through_clouds_over_ocean.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Sun_breaking_through_clouds_over_ocean.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-      "width": 4392
-    },
-    {
-      "article": "File:Highest resolution image of the 1919 solar eclipse.tif",
-      "credit": "ESO/Landessternwarte Heidelberg-Königstuhl/F. W. Dyson, A. S. Eddington, &…",
-      "description": "Almost exactly 100 years ago, a remarkable event occurred: a total solar eclipse. This eclipse was special in more ways than one. Firstly, at just under seven minutes in duration, it was the longest s",
-      "file": "Highest resolution image of the 1919 solar eclipse.tif",
-      "height": 14191,
-      "license": "CC BY 4.0",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Highest_resolution_image_of_the_1919_solar_eclipse.tif",
-      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Highest_resolution_image_of_the_1919_solar_eclipse.tif/lossy-page1-960px-Highest_resolution_image_of_the_1919_solar_eclipse.tif.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Highest_resolution_image_of_the_1919_solar_eclipse.tif?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-      "width": 23800
-    }
-  ],
   "edisons-phonograph-1877": [
     {
       "article": "File:Phonautograph 1859.jpg",
@@ -5694,6 +5486,80 @@ window.PAGE_IMAGES = {
       "width": 3264
     }
   ],
+  "first-dogs-oberkassel-puppy": [
+    {
+      "article": "File:Grey Wolf Portrait.jpg",
+      "credit": "USFWS/Gary Kramer",
+      "description": "Grey wolf",
+      "file": "Grey Wolf Portrait.jpg",
+      "height": 4886,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Grey_Wolf_Portrait.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Grey_Wolf_Portrait.jpg/960px-Grey_Wolf_Portrait.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Grey_Wolf_Portrait.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3914
+    },
+    {
+      "article": "File:Guardians of the Forest. The Wolves and Bears of Finland. 15.png",
+      "credit": "zenfilmworks",
+      "description": "Wolf in northern Finland",
+      "file": "Guardians of the Forest. The Wolves and Bears of Finland. 15.png",
+      "height": 1080,
+      "license": "CC BY 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Guardians_of_the_Forest._The_Wolves_and_Bears_of_Finland._15.png",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Guardians_of_the_Forest._The_Wolves_and_Bears_of_Finland._15.png/960px-Guardians_of_the_Forest._The_Wolves_and_Bears_of_Finland._15.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/69/Guardians_of_the_Forest._The_Wolves_and_Bears_of_Finland._15.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1920
+    },
+    {
+      "article": "File:Sled dog on Svalbard with heterochromia.jpg",
+      "credit": "AWeith",
+      "description": "This Siberian husky, which was reared in a kennel in Longyearbyen, reveals an eye abnormality called heterochromia.",
+      "file": "Sled dog on Svalbard with heterochromia.jpg",
+      "height": 3071,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sled_dog_on_Svalbard_with_heterochromia.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Sled_dog_on_Svalbard_with_heterochromia.jpg/960px-Sled_dog_on_Svalbard_with_heterochromia.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/69/Sled_dog_on_Svalbard_with_heterochromia.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 5460
+    },
+    {
+      "article": "File:Dog skeleton oberkassel.jpg",
+      "credit": "Don Hitchcock",
+      "description": "Dog skeleton from Oberkassel.",
+      "file": "Dog skeleton oberkassel.jpg",
+      "height": 3680,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dog_skeleton_oberkassel.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Dog_skeleton_oberkassel.jpg/960px-Dog_skeleton_oberkassel.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/43/Dog_skeleton_oberkassel.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 6179
+    },
+    {
+      "article": "File:Sleeping puppy 09212019.jpg",
+      "credit": "Atsmgysy2254",
+      "description": "Sleeping Dachshund puppy",
+      "file": "Sleeping puppy 09212019.jpg",
+      "height": 2448,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sleeping_puppy_09212019.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Sleeping_puppy_09212019.jpg/960px-Sleeping_puppy_09212019.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Sleeping_puppy_09212019.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2448
+    },
+    {
+      "article": "File:Happy Dog (2593900179).jpg",
+      "credit": "Rennett Stowe from USA",
+      "description": "Happy Dog",
+      "file": "Happy Dog (2593900179).jpg",
+      "height": 2041,
+      "license": "CC BY 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Happy_Dog_(2593900179).jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Happy_Dog_%282593900179%29.jpg/960px-Happy_Dog_%282593900179%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Happy_Dog_%282593900179%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2359
+    }
+  ],
   "first-emperor-of-china": [
     {
       "article": "File:Warring States Bronze Map of Palace.jpg",
@@ -5766,6 +5632,80 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/51714-Terracota-Army.jpg/960px-51714-Terracota-Army.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "url": "https://upload.wikimedia.org/wikipedia/commons/8/88/51714-Terracota-Army.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 3000
+    }
+  ],
+  "first-farmers-wheat": [
+    {
+      "article": "File:Colin Hunter (1841-1904) - Kelp Gatherers - 1991.63 - Burton at Bideford.jpg",
+      "credit": "Colin Hunter",
+      "description": "",
+      "file": "Colin Hunter (1841-1904) - Kelp Gatherers - 1991.63 - Burton at Bideford.jpg",
+      "height": 559,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Colin_Hunter_(1841-1904)_-_Kelp_Gatherers_-_1991.63_-_Burton_at_Bideford.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Colin_Hunter_%281841-1904%29_-_Kelp_Gatherers_-_1991.63_-_Burton_at_Bideford.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Colin_Hunter_%281841-1904%29_-_Kelp_Gatherers_-_1991.63_-_Burton_at_Bideford.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 944
+    },
+    {
+      "article": "File:Triticum monococcum MHNT.BOT.2015.2.37.jpg",
+      "credit": "Roger Culos",
+      "description": "Triticum monococcum, Einkorn wheat, seeds",
+      "file": "Triticum monococcum MHNT.BOT.2015.2.37.jpg",
+      "height": 3456,
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Triticum_monococcum_MHNT.BOT.2015.2.37.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Triticum_monococcum_MHNT.BOT.2015.2.37.jpg/960px-Triticum_monococcum_MHNT.BOT.2015.2.37.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Triticum_monococcum_MHNT.BOT.2015.2.37.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 5184
+    },
+    {
+      "article": "File:Einkorn von Westen.jpg",
+      "credit": "Jörg Braukmann",
+      "description": "The Einkorn in the borough of Schwäbisch Hall, seen from the west",
+      "file": "Einkorn von Westen.jpg",
+      "height": 5000,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Einkorn_von_Westen.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Einkorn_von_Westen.jpg/960px-Einkorn_von_Westen.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Einkorn_von_Westen.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 8222
+    },
+    {
+      "article": "File:Goats herd in Nahal Hashiva (10).JPG",
+      "credit": "Hanay",
+      "description": "עדר עזים בנחל השבעה העובר ליד שדרך נוף יער בית קשת בקרב קיבוץ בית קשת. נחל השבעה קרוי על שם שבעת לוחמי הפלמ\"ח שנהרגו בקרב בית קשת",
+      "file": "Goats herd in Nahal Hashiva (10).JPG",
+      "height": 3456,
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Goats_herd_in_Nahal_Hashiva_(10).JPG",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Goats_herd_in_Nahal_Hashiva_%2810%29.JPG/960px-Goats_herd_in_Nahal_Hashiva_%2810%29.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Goats_herd_in_Nahal_Hashiva_%2810%29.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 4608
+    },
+    {
+      "article": "File:Maize-teosinte.jpg",
+      "credit": "John Doebley",
+      "description": "An image depicting Teosinte, Maize-teosinte hybrid, Maize.",
+      "file": "Maize-teosinte.jpg",
+      "height": 643,
+      "license": "CC BY 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Maize-teosinte.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Maize-teosinte.jpg/960px-Maize-teosinte.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Maize-teosinte.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1037
+    },
+    {
+      "article": "File:Orkney Skara Brae.jpg",
+      "credit": "Dr. John F. Burka",
+      "description": "Neolithic excavations at Skara Brae on Orkney in Scotland.",
+      "file": "Orkney Skara Brae.jpg",
+      "height": 533,
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Orkney_Skara_Brae.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/3/31/Orkney_Skara_Brae.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/31/Orkney_Skara_Brae.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 800
     }
   ],
   "first-photo-of-a-black-hole-2019": [
@@ -5914,6 +5854,80 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Sellers_translating_along_truss_during_EVA-3_on_STS-121.jpg/960px-Sellers_translating_along_truss_during_EVA-3_on_STS-121.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Sellers_translating_along_truss_during_EVA-3_on_STS-121.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 3024
+    }
+  ],
+  "first-stone-tools-lomekwi": [
+    {
+      "article": "File:Turkana scrubland.jpg",
+      "credit": "Jeremy Weate",
+      "description": "Turkana scrubland",
+      "file": "Turkana scrubland.jpg",
+      "height": 1008,
+      "license": "CC BY 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Turkana_scrubland.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Turkana_scrubland.jpg/960px-Turkana_scrubland.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Turkana_scrubland.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3536
+    },
+    {
+      "article": "File:Flint-knapping Demonstration (27349458154).jpg",
+      "credit": "Tonto National Monument",
+      "description": "(NPS photo)",
+      "file": "Flint-knapping Demonstration (27349458154).jpg",
+      "height": 3456,
+      "license": "CC BY 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flint-knapping_Demonstration_(27349458154).jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Flint-knapping_Demonstration_%2827349458154%29.jpg/960px-Flint-knapping_Demonstration_%2827349458154%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/94/Flint-knapping_Demonstration_%2827349458154%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 5184
+    },
+    {
+      "article": "File:Oldowan tradition chopper.jpg",
+      "credit": "José-Manuel Benito Álvarez (España) —> Locutus Borg",
+      "description": "Canto tallado de tradición Olduvayense",
+      "file": "Oldowan tradition chopper.jpg",
+      "height": 1356,
+      "license": "CC BY-SA 2.5",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Oldowan_tradition_chopper.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Oldowan_tradition_chopper.jpg/960px-Oldowan_tradition_chopper.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Oldowan_tradition_chopper.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1356
+    },
+    {
+      "article": "File:Turkana County, Naipekarr.jpg",
+      "credit": "SellyDessy",
+      "description": "This is an image with the theme \"Africa on the Move or Transport\" from: Kenya",
+      "file": "Turkana County, Naipekarr.jpg",
+      "height": 2448,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Turkana_County,_Naipekarr.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Turkana_County%2C_Naipekarr.jpg/960px-Turkana_County%2C_Naipekarr.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Turkana_County%2C_Naipekarr.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3264
+    },
+    {
+      "article": "File:Olduvai gorge - Flickr - gailhampshire.jpg",
+      "credit": "gailhampshire from Cradley, Malvern, U.K",
+      "description": "Olduvai gorge",
+      "file": "Olduvai gorge - Flickr - gailhampshire.jpg",
+      "height": 1672,
+      "license": "CC BY 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Olduvai_gorge_-_Flickr_-_gailhampshire.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Olduvai_gorge_-_Flickr_-_gailhampshire.jpg/960px-Olduvai_gorge_-_Flickr_-_gailhampshire.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Olduvai_gorge_-_Flickr_-_gailhampshire.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2308
+    },
+    {
+      "article": "File:Acheulean hand axe (FindID 73844).jpg",
+      "credit": "The Portable Antiquities Scheme, Julian Watters, 2004-09-02 13:29:23",
+      "description": "Flint implement of Palaeolithic date. A heavy butted hand axe dating to the mid Acheulean period (c. 200,000 BP or earlier). The object is bifacially worked. It is made from a creamy/grey flint, and h",
+      "file": "Acheulean hand axe (FindID 73844).jpg",
+      "height": 580,
+      "license": "CC BY-SA 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Acheulean_hand_axe_(FindID_73844).jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Acheulean_hand_axe_%28FindID_73844%29.jpg/960px-Acheulean_hand_axe_%28FindID_73844%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/53/Acheulean_hand_axe_%28FindID_73844%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1410
     }
   ],
   "first-weather-forecast-fitzroy": [
@@ -6814,6 +6828,80 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Caravan_Silk_Road.jpg/960px-Caravan_Silk_Road.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Caravan_Silk_Road.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 1754
+    }
+  ],
+  "gobekli-tepe": [
+    {
+      "article": "File:Göbekli Tepe - landscape.jpg",
+      "credit": "Radosław Botev",
+      "description": "Landscape surrounding Göbekli Tepe, Turkey",
+      "file": "Göbekli Tepe - landscape.jpg",
+      "height": 3000,
+      "license": "CC BY 3.0 pl",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:G%C3%B6bekli_Tepe_-_landscape.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/G%C3%B6bekli_Tepe_-_landscape.jpg/960px-G%C3%B6bekli_Tepe_-_landscape.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/ee/G%C3%B6bekli_Tepe_-_landscape.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 4000
+    },
+    {
+      "article": "File:Göbeklitepe.jpg",
+      "credit": "Beytullah eles",
+      "description": "Göbekli Tepe, Şanlıurfa il merkezinin yaklaşık olarak 22 km kuzeydoğusunda, Örencik Köyü yakınlarında[1] yer alan dünyanın bilinen en eski kült yapılar topluluğudur.[2] Bu yapıların ortak özelliği, T ",
+      "file": "Göbeklitepe.jpg",
+      "height": 3024,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:G%C3%B6beklitepe.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/G%C3%B6beklitepe.jpg/960px-G%C3%B6beklitepe.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/34/G%C3%B6beklitepe.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 4032
+    },
+    {
+      "article": "File:Standing T-shaped pillar with a relief in a stone wall, Göbekli Tepe, Şanlıurfa Province, Turkey, 2024.jpg",
+      "credit": "Middle East Minorities",
+      "description": "Standing T-shaped pillar with a relief in a stone wall, 30 May 2024.",
+      "file": "Standing T-shaped pillar with a relief in a stone wall, Göbekli Tepe, Şanlıurfa Province, Turkey, 2024.jpg",
+      "height": 3888,
+      "license": "CC BY 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Standing_T-shaped_pillar_with_a_relief_in_a_stone_wall,_G%C3%B6bekli_Tepe,_%C5%9Eanl%C4%B1urfa_Province,_Turkey,_2024.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Standing_T-shaped_pillar_with_a_relief_in_a_stone_wall%2C_G%C3%B6bekli_Tepe%2C_%C5%9Eanl%C4%B1urfa_Province%2C_Turkey%2C_2024.jpg/960px-Standing_T-shaped_pillar_with_a_relief_in_a_stone_wall%2C_G%C3%B6bekli_Tepe%2C_%C5%9Eanl%C4%B1urfa_Province%2C_Turkey%2C_2024.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/80/Standing_T-shaped_pillar_with_a_relief_in_a_stone_wall%2C_G%C3%B6bekli_Tepe%2C_%C5%9Eanl%C4%B1urfa_Province%2C_Turkey%2C_2024.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2592
+    },
+    {
+      "article": "File:Reliefs of animals, Göbekli Tepe Layer III, circa 9000 BCE.jpg",
+      "credit": "Klaus-Peter Simon",
+      "description": "Göbekli Tepe reliefs of animals",
+      "file": "Reliefs of animals, Göbekli Tepe Layer III, circa 9000 BCE.jpg",
+      "height": 3097,
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Reliefs_of_animals,_G%C3%B6bekli_Tepe_Layer_III,_circa_9000_BCE.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Reliefs_of_animals%2C_G%C3%B6bekli_Tepe_Layer_III%2C_circa_9000_BCE.jpg/960px-Reliefs_of_animals%2C_G%C3%B6bekli_Tepe_Layer_III%2C_circa_9000_BCE.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Reliefs_of_animals%2C_G%C3%B6bekli_Tepe_Layer_III%2C_circa_9000_BCE.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1948
+    },
+    {
+      "article": "File:Vulture Stone, Gobekli Tepe, Sanliurfa, South-east Anatolia, Turkey.jpg",
+      "credit": "Sue Fleckney",
+      "description": "Vulture Stone, Gobekli Tepe, Sanliurfa, South-east Anatolia, Turkey The Vulture Stone is thought to be the world's first pictograph. It depicts a human head in the wing of a vulture and a headless hum",
+      "file": "Vulture Stone, Gobekli Tepe, Sanliurfa, South-east Anatolia, Turkey.jpg",
+      "height": 2589,
+      "license": "CC BY-SA 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vulture_Stone,_Gobekli_Tepe,_Sanliurfa,_South-east_Anatolia,_Turkey.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Vulture_Stone%2C_Gobekli_Tepe%2C_Sanliurfa%2C_South-east_Anatolia%2C_Turkey.jpg/960px-Vulture_Stone%2C_Gobekli_Tepe%2C_Sanliurfa%2C_South-east_Anatolia%2C_Turkey.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Vulture_Stone%2C_Gobekli_Tepe%2C_Sanliurfa%2C_South-east_Anatolia%2C_Turkey.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3689
+    },
+    {
+      "article": "File:Göbekli Tepe, Urfa.jpg",
+      "credit": "Teomancimit",
+      "description": "Göbekli Tepe, Şanlıurfa",
+      "file": "Göbekli Tepe, Urfa.jpg",
+      "height": 2848,
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:G%C3%B6bekli_Tepe,_Urfa.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/G%C3%B6bekli_Tepe%2C_Urfa.jpg/960px-G%C3%B6bekli_Tepe%2C_Urfa.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/G%C3%B6bekli_Tepe%2C_Urfa.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 4288
     }
   ],
   "goddard-rocket-cabbage-field-1926": [
@@ -8296,6 +8384,80 @@ window.PAGE_IMAGES = {
       "width": 800
     }
   ],
+  "invention-of-writing-sumer": [
+    {
+      "article": "File:Uruk Archaeological site at Warka.jpg",
+      "credit": "SAC Andy Holmes (RAF)",
+      "description": "Uruk Archaeological site at Warka",
+      "file": "Uruk Archaeological site at Warka.jpg",
+      "height": 1993,
+      "license": "OGL v1.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Uruk_Archaeological_site_at_Warka.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Uruk_Archaeological_site_at_Warka.jpg/960px-Uruk_Archaeological_site_at_Warka.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Uruk_Archaeological_site_at_Warka.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3000
+    },
+    {
+      "article": "File:Flock of sheep.jpg",
+      "credit": "Keith Weller",
+      "description": "These particular sheep belong to a research flock at the US Sheep Experiment Station near Dubois, Idaho, USA",
+      "file": "Flock of sheep.jpg",
+      "height": 2700,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flock_of_sheep.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Flock_of_sheep.jpg/960px-Flock_of_sheep.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Flock_of_sheep.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1776
+    },
+    {
+      "article": "File:Clay accounting tokens Susa Louvre n1.jpg",
+      "credit": "",
+      "description": "Clay accounting tokens, Susa, Uruk period.",
+      "file": "Clay accounting tokens Susa Louvre n1.jpg",
+      "height": 1900,
+      "license": "CC BY 2.5",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Clay_accounting_tokens_Susa_Louvre_n1.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Clay_accounting_tokens_Susa_Louvre_n1.jpg/960px-Clay_accounting_tokens_Susa_Louvre_n1.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/16/Clay_accounting_tokens_Susa_Louvre_n1.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1950
+    },
+    {
+      "article": "File:Proto cuneiform tablet OIM A12259.jpg",
+      "credit": "Original: Daderot Derivative work : Zunkir",
+      "description": "Proto-cuneiform tablet, Uruk III/Jemdet Nasr period (ca 3200-3000 BC), found in Tell Asmar. Oriental Institute Museum, Chicago, A12259. CDLI P005481 https://cdli.ucla.edu/search/archival_view.php?Obje",
+      "file": "Proto cuneiform tablet OIM A12259.jpg",
+      "height": 735,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Proto_cuneiform_tablet_OIM_A12259.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Proto_cuneiform_tablet_OIM_A12259.jpg/960px-Proto_cuneiform_tablet_OIM_A12259.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/35/Proto_cuneiform_tablet_OIM_A12259.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 980
+    },
+    {
+      "article": "File:Cuneiform script.jpg",
+      "credit": "",
+      "description": "Cuneiform tablet describing religious devotion and civic achievements of Nebuchadnezzar II (BM 129397 reverse), British Museum, London.",
+      "file": "Cuneiform script.jpg",
+      "height": 1563,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cuneiform_script.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/5/57/Cuneiform_script.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/57/Cuneiform_script.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 921
+    },
+    {
+      "article": "File:GilgameshTablet.jpg",
+      "credit": "",
+      "description": "",
+      "file": "GilgameshTablet.jpg",
+      "height": 842,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:GilgameshTablet.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/2/26/GilgameshTablet.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/26/GilgameshTablet.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 750
+    }
+  ],
   "james-lind-scurvy-1747": [
     {
       "article": "File:Lady Penrhyn (sailing ship).jpg",
@@ -8886,80 +9048,6 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Lascaux_II%2C_Salle_des_taureaux-4970.jpg/960px-Lascaux_II%2C_Salle_des_taureaux-4970.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "url": "https://upload.wikimedia.org/wikipedia/commons/0/07/Lascaux_II%2C_Salle_des_taureaux-4970.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 6720
-    }
-  ],
-  "last-emperor-of-china-puyi": [
-    {
-      "article": "File:Sunset of the Forbidden City 2006.JPG",
-      "credit": "User:kallgan",
-      "description": "Sunset of the northwest corner of the Forbidden City.",
-      "file": "Sunset of the Forbidden City 2006.JPG",
-      "height": 1728,
-      "license": "CC BY-SA 3.0",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sunset_of_the_Forbidden_City_2006.JPG",
-      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Sunset_of_the_Forbidden_City_2006.JPG/960px-Sunset_of_the_Forbidden_City_2006.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/0/00/Sunset_of_the_Forbidden_City_2006.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-      "width": 2304
-    },
-    {
-      "article": "File:DragonThrone.jpg",
-      "credit": "The original uploader was Ancheta Wis at English Wikipedia.",
-      "description": "Detail of Dragon Throne, Qing dynasty, from Splendors of China's Forbidden City: The Glorious Reign of Emperor Qianlong exhibition on loan from Beijing. Picture taken at Field Museum of Natural Histor",
-      "file": "DragonThrone.jpg",
-      "height": 490,
-      "license": "CC BY 2.0",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:DragonThrone.jpg",
-      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c5/DragonThrone.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c5/DragonThrone.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-      "width": 702
-    },
-    {
-      "article": "File:Beijing forbidden city roof-20071018-RM-144550.jpg",
-      "credit": "Ermell",
-      "description": "Roofs in the forbidden city in Beijing",
-      "file": "Beijing forbidden city roof-20071018-RM-144550.jpg",
-      "height": 2689,
-      "license": "CC BY-SA 4.0",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Beijing_forbidden_city_roof-20071018-RM-144550.jpg",
-      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Beijing_forbidden_city_roof-20071018-RM-144550.jpg/960px-Beijing_forbidden_city_roof-20071018-RM-144550.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Beijing_forbidden_city_roof-20071018-RM-144550.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-      "width": 3585
-    },
-    {
-      "article": "File:Flag of Republic of China(1912—1928).jpg",
-      "credit": "中华民国北洋政府",
-      "description": "​中华民国北洋政府国旗",
-      "file": "Flag of Republic of China(1912—1928).jpg",
-      "height": 600,
-      "license": "Public domain",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Republic_of_China(1912%E2%80%941928).jpg",
-      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Flag_of_Republic_of_China%281912%E2%80%941928%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Flag_of_Republic_of_China%281912%E2%80%941928%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-      "width": 860
-    },
-    {
-      "article": "File:Beijing Botanical Garden - Oct 09 - IMG 1193.jpg",
-      "credit": "Daderot",
-      "description": "Beijing Botanical Garden (北京植物园), Beijing, China.",
-      "file": "Beijing Botanical Garden - Oct 09 - IMG 1193.jpg",
-      "height": 2448,
-      "license": "Public domain",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Beijing_Botanical_Garden_-_Oct_09_-_IMG_1193.jpg",
-      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Beijing_Botanical_Garden_-_Oct_09_-_IMG_1193.jpg/960px-Beijing_Botanical_Garden_-_Oct_09_-_IMG_1193.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Beijing_Botanical_Garden_-_Oct_09_-_IMG_1193.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-      "width": 3264
-    },
-    {
-      "article": "File:Forbidden City, Garden.jpg",
-      "credit": "World3000",
-      "description": "Forbidden City, Garden, 2012",
-      "file": "Forbidden City, Garden.jpg",
-      "height": 3000,
-      "license": "CC BY-SA 3.0",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Forbidden_City,_Garden.jpg",
-      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Forbidden_City%2C_Garden.jpg/960px-Forbidden_City%2C_Garden.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/4/46/Forbidden_City%2C_Garden.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-      "width": 4000
     }
   ],
   "leeuwenhoek-microorganisms": [
@@ -13464,80 +13552,6 @@ window.PAGE_IMAGES = {
       "width": 640
     }
   ],
-  "shannon-binary-logic-1s-and-0s": [
-    {
-      "article": "File:Finger-counting to 15.png",
-      "credit": "Justinkunimune",
-      "description": "Scheme for counting to 15 on a single hand (30 on both hands) using the joints of the fingers, including the ball of the thumb. The index finger of the opposite hand is used to point to each joint in ",
-      "file": "Finger-counting to 15.png",
-      "height": 1500,
-      "license": "CC0",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Finger-counting_to_15.png",
-      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Finger-counting_to_15.png/960px-Finger-counting_to_15.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Finger-counting_to_15.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-      "width": 1200
-    },
-    {
-      "article": "File:Binary number table.png",
-      "credit": "Elaz85",
-      "description": "binary table",
-      "file": "Binary number table.png",
-      "height": 254,
-      "license": "CC BY-SA 4.0",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Binary_number_table.png",
-      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/3/35/Binary_number_table.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/3/35/Binary_number_table.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-      "width": 180
-    },
-    {
-      "article": "File:A double toggle light switch.jpg",
-      "credit": "Freekhou5",
-      "description": "A double toggle light switch",
-      "file": "A double toggle light switch.jpg",
-      "height": 2769,
-      "license": "CC BY-SA 4.0",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_double_toggle_light_switch.jpg",
-      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/A_double_toggle_light_switch.jpg/960px-A_double_toggle_light_switch.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/A_double_toggle_light_switch.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-      "width": 2914
-    },
-    {
-      "article": "File:Delta Electronics DPS-350FB A - board 1 - OEG SDT-SS-112M - case removed-3045.jpg",
-      "credit": "Raimond Spekking",
-      "description": "Delta Electronics DPS-350FB A - board 1 - OEG SDT-SS-112M - case removed",
-      "file": "Delta Electronics DPS-350FB A - board 1 - OEG SDT-SS-112M - case removed-3045.jpg",
-      "height": 3834,
-      "license": "CC BY-SA 4.0",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Delta_Electronics_DPS-350FB_A_-_board_1_-_OEG_SDT-SS-112M_-_case_removed-3045.jpg",
-      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Delta_Electronics_DPS-350FB_A_-_board_1_-_OEG_SDT-SS-112M_-_case_removed-3045.jpg/960px-Delta_Electronics_DPS-350FB_A_-_board_1_-_OEG_SDT-SS-112M_-_case_removed-3045.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/3/38/Delta_Electronics_DPS-350FB_A_-_board_1_-_OEG_SDT-SS-112M_-_case_removed-3045.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-      "width": 3834
-    },
-    {
-      "article": "File:Macro photograph of the RP2350 microcontroller on a Raspberry Pi Pico 2 board.jpg",
-      "credit": "Profpcde",
-      "description": "A macro photograph focusing on the black, square RP2350 microcontroller chip soldered onto the green circuit board of a Raspberry Pi Pico 2. The chip is engraved with the Raspberry Pi logo and the ide",
-      "file": "Macro photograph of the RP2350 microcontroller on a Raspberry Pi Pico 2 board.jpg",
-      "height": 3024,
-      "license": "CC0",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Macro_photograph_of_the_RP2350_microcontroller_on_a_Raspberry_Pi_Pico_2_board.jpg",
-      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Macro_photograph_of_the_RP2350_microcontroller_on_a_Raspberry_Pi_Pico_2_board.jpg/960px-Macro_photograph_of_the_RP2350_microcontroller_on_a_Raspberry_Pi_Pico_2_board.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Macro_photograph_of_the_RP2350_microcontroller_on_a_Raspberry_Pi_Pico_2_board.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-      "width": 4032
-    },
-    {
-      "article": "File:Landscape pixel art.png",
-      "credit": "Fahmirayan",
-      "description": "It's a beautiful image of a landscape in pixel art",
-      "file": "Landscape pixel art.png",
-      "height": 1216,
-      "license": "CC BY-SA 4.0",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Landscape_pixel_art.png",
-      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Landscape_pixel_art.png/960px-Landscape_pixel_art.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Landscape_pixel_art.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-      "width": 1216
-    }
-  ],
   "siddhartha-gautama-turning-point": [
     {
       "article": "File:Siddardha Ragodayam.jpg",
@@ -14054,6 +14068,80 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Opening_Liverpool_and_Manchester_Railway.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
       "url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Opening_Liverpool_and_Manchester_Railway.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 741
+    }
+  ],
+  "stonehenge": [
+    {
+      "article": "File:Stonehenge from the north.jpg",
+      "credit": "Sumit Surai",
+      "description": "Stonehenge .mw-parser-output .messagebox{margin:4px 0;width:auto;border-collapse:collapse;border:2px solid var(--border-color-progressive,#6485d1);background-color:var(--background-color-neutral-subtl",
+      "file": "Stonehenge from the north.jpg",
+      "height": 3000,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Stonehenge_from_the_north.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Stonehenge_from_the_north.jpg/960px-Stonehenge_from_the_north.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Stonehenge_from_the_north.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 4500
+    },
+    {
+      "article": "File:Stonehenge trilithons.jpg",
+      "credit": "TobyEditor",
+      "description": "Birds on top of trilithons in Stonehenge",
+      "file": "Stonehenge trilithons.jpg",
+      "height": 4000,
+      "license": "CC BY 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Stonehenge_trilithons.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Stonehenge_trilithons.jpg/960px-Stonehenge_trilithons.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Stonehenge_trilithons.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 6000
+    },
+    {
+      "article": "File:Preseli.jpg",
+      "credit": "ceridwen",
+      "description": "Carn Edward with view to Cerrig Lladron.",
+      "file": "Preseli.jpg",
+      "height": 480,
+      "license": "CC BY-SA 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Preseli.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/6/68/Preseli.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/68/Preseli.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 640
+    },
+    {
+      "article": "File:Sarsen Stones at Stonehenge - geograph.org.uk - 1627241.jpg",
+      "credit": "Peter Trimming",
+      "description": "Sarsen Stones at Stonehenge A close view of these impressive standing stones, with the low winter sun bringing out the texture and colour. http://www.english-heritage.org.uk/server/show/nav.16472 Extr",
+      "file": "Sarsen Stones at Stonehenge - geograph.org.uk - 1627241.jpg",
+      "height": 2592,
+      "license": "CC BY-SA 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sarsen_Stones_at_Stonehenge_-_geograph.org.uk_-_1627241.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Sarsen_Stones_at_Stonehenge_-_geograph.org.uk_-_1627241.jpg/960px-Sarsen_Stones_at_Stonehenge_-_geograph.org.uk_-_1627241.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/55/Sarsen_Stones_at_Stonehenge_-_geograph.org.uk_-_1627241.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3872
+    },
+    {
+      "article": "File:Sun behind the Heel Stone.jpg",
+      "credit": "Andrew Dunn",
+      "description": "The sun behind the Heel Stone at Stonehenge, shortly after sunrise on the summer solstice. Keywords: Summer Solstice, Stonehenge, sunlight, Heel Stone.",
+      "file": "Sun behind the Heel Stone.jpg",
+      "height": 794,
+      "license": "CC BY-SA 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sun_behind_the_Heel_Stone.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Sun_behind_the_Heel_Stone.jpg/960px-Sun_behind_the_Heel_Stone.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Sun_behind_the_Heel_Stone.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1040
+    },
+    {
+      "article": "File:2024 Summer Solstice at Stonehenge (49).jpg",
+      "credit": "Doyle of London",
+      "description": "Crowds gathered around Stonehenge at the 2024 summer solstice.",
+      "file": "2024 Summer Solstice at Stonehenge (49).jpg",
+      "height": 3146,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2024_Summer_Solstice_at_Stonehenge_(49).jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/2024_Summer_Solstice_at_Stonehenge_%2849%29.jpg/960px-2024_Summer_Solstice_at_Stonehenge_%2849%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/14/2024_Summer_Solstice_at_Stonehenge_%2849%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 4362
     }
   ],
   "sutton-hoo-ship-burial-1939": [
@@ -15830,80 +15918,6 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/The_Sounds_of_Earth_Record_Cover_-_GPN-2000-001978.jpg/960px-The_Sounds_of_Earth_Record_Cover_-_GPN-2000-001978.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "url": "https://upload.wikimedia.org/wikipedia/commons/5/56/The_Sounds_of_Earth_Record_Cover_-_GPN-2000-001978.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 2215
-    }
-  ],
-  "why-english-has-two-words-cow-beef-pig-pork": [
-    {
-      "article": "File:Grazing cows near Ales Stenar.jpg",
-      "credit": "OleNeitzel",
-      "description": "Cattle grazing near Ales Stenar in Skåne, Sweden. The Baltic Sea in the background.",
-      "file": "Grazing cows near Ales Stenar.jpg",
-      "height": 3930,
-      "license": "CC BY 4.0",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Grazing_cows_near_Ales_Stenar.jpg",
-      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Grazing_cows_near_Ales_Stenar.jpg/960px-Grazing_cows_near_Ales_Stenar.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Grazing_cows_near_Ales_Stenar.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-      "width": 5895
-    },
-    {
-      "article": "File:Bayeux Tapestry Scene 34 (cropped).png",
-      "credit": "Université de Caen Normandie · CNRS · ENSICAEN d'après la campagne…",
-      "description": "Scène de la Tapisserie de Bayeux, aussi connue sous le nom de Tapisserie de la reine Mathilde, et plus anciennement « Telle du Conquest » (pour « toile de la Conquête ») est une broderie du XIe siècle",
-      "file": "Bayeux Tapestry Scene 34 (cropped).png",
-      "height": 3708,
-      "license": "Public domain",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bayeux_Tapestry_Scene_34_(cropped).png",
-      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Bayeux_Tapestry_Scene_34_%28cropped%29.png/960px-Bayeux_Tapestry_Scene_34_%28cropped%29.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Bayeux_Tapestry_Scene_34_%28cropped%29.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-      "width": 8866
-    },
-    {
-      "article": "File:Rochester Castle Keep and Bailey 0038stcp.JPG",
-      "credit": "Clem Rutter, Rochester, Kent",
-      "description": "Rochester Castle (Perspective fixed and cropped.) This is a photo of listed building number 1336100.",
-      "file": "Rochester Castle Keep and Bailey 0038stcp.JPG",
-      "height": 2003,
-      "license": "CC BY 3.0",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rochester_Castle_Keep_and_Bailey_0038stcp.JPG",
-      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Rochester_Castle_Keep_and_Bailey_0038stcp.JPG/960px-Rochester_Castle_Keep_and_Bailey_0038stcp.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/1/13/Rochester_Castle_Keep_and_Bailey_0038stcp.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-      "width": 3476
-    },
-    {
-      "article": "File:Pigs on a farm in Rust, Burgenland, Austria, 20220425 1354 5124.jpg",
-      "credit": "Jakub Hałun",
-      "description": "Pigs on a farm in Rust, Burgenland, Austria",
-      "file": "Pigs on a farm in Rust, Burgenland, Austria, 20220425 1354 5124.jpg",
-      "height": 2940,
-      "license": "CC BY-SA 4.0",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pigs_on_a_farm_in_Rust,_Burgenland,_Austria,_20220425_1354_5124.jpg",
-      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Pigs_on_a_farm_in_Rust%2C_Burgenland%2C_Austria%2C_20220425_1354_5124.jpg/960px-Pigs_on_a_farm_in_Rust%2C_Burgenland%2C_Austria%2C_20220425_1354_5124.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Pigs_on_a_farm_in_Rust%2C_Burgenland%2C_Austria%2C_20220425_1354_5124.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-      "width": 4404
-    },
-    {
-      "article": "File:15th century French banqueting.jpg",
-      "credit": "Attributed to Loyset Liédet",
-      "description": "Enluminure extraite d’Histoire d'Olivier de Castille et d'Artus d'Algarbe, folio 181v. La table d'honneur est isolée sous un dais, tandis que le gros des convives se répartit le long d'une table, dont",
-      "file": "15th century French banqueting.jpg",
-      "height": 595,
-      "license": "Public domain",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:15th_century_French_banqueting.jpg",
-      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a8/15th_century_French_banqueting.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/15th_century_French_banqueting.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-      "width": 600
-    },
-    {
-      "article": "File:Roast topside of beef.jpg",
-      "credit": "Acabashi",
-      "description": "Roast beef topside pre-marinaded with salt, cracked black pepper, paprika and cumin, in cornflower oil.Camera: Canon EOS 6D with Canon EF 24-105mm F4L IS USM lens.Software: RAW file lens-corrected, op",
-      "file": "Roast topside of beef.jpg",
-      "height": 3084,
-      "license": "CC BY-SA 4.0",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Roast_topside_of_beef.jpg",
-      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Roast_topside_of_beef.jpg/960px-Roast_topside_of_beef.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Roast_topside_of_beef.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-      "width": 3084
     }
   ],
   "william-harvey-heart-1628": [
