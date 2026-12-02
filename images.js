@@ -2368,6 +2368,18 @@ window.PAGE_IMAGES = {
       "width": 3011
     },
     {
+      "article": "File:Apollo DSKY CHM.agr.jpg",
+      "credit": "ArnoldReinhold",
+      "description": "Apollo Display and Keyboard (DSKY) at the Computer History Museum",
+      "file": "Apollo DSKY CHM.agr.jpg",
+      "height": 2733,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Apollo_DSKY_CHM.agr.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Apollo_DSKY_CHM.agr.jpg/960px-Apollo_DSKY_CHM.agr.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/62/Apollo_DSKY_CHM.agr.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2458
+    },
+    {
       "article": "File:Apollo 17 Harrison H. Schmitt and Tracy's Rock - AS17-140-21493+AS17-140-21497 2025.jpg",
       "credit": "Eugene A. CernanPhotomontage by User:Grunpfnul",
       "description": "\"Tracy's Rock\" (Split Rock), part of station 6 panorama by Apollo 17 commander Eugene A. Cernan on December 13, 1972 during the third EVA at the Taurus-Littrow landing site. Scientist-astronaut Harris",
@@ -2404,16 +2416,28 @@ window.PAGE_IMAGES = {
       "width": 699
     },
     {
-      "article": "File:Aldrin Apollo 11.jpg",
-      "credit": "Neil A. Armstrong",
-      "description": "Short description: Astronaut Buzz Aldrin on the Moon Full description: Astronaut Buzz Aldrin, Lunar Module pilot, walks on the surface of the Moon near the leg of the Lunar Module (LM) \"Eagle\" during ",
-      "file": "Aldrin Apollo 11.jpg",
-      "height": 2700,
+      "article": "File:Apollo 11 plaque closeup on Moon.jpg",
+      "credit": "NASA",
+      "description": "Photograph of the Apollo 11 lunar module EAGLE's ladder showing the stainless steel dedication plaque stating that this was the place that Man first walked on the lunar surface from NASA. Inscription:",
+      "file": "Apollo 11 plaque closeup on Moon.jpg",
+      "height": 822,
       "license": "Public domain",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aldrin_Apollo_11.jpg",
-      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Aldrin_Apollo_11.jpg/960px-Aldrin_Apollo_11.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Aldrin_Apollo_11.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-      "width": 2700
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Apollo_11_plaque_closeup_on_Moon.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/5/57/Apollo_11_plaque_closeup_on_Moon.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/57/Apollo_11_plaque_closeup_on_Moon.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 873
+    },
+    {
+      "article": "File:Apollo 11 Landing site 2xenlarge.png",
+      "credit": "NASA",
+      "description": "Apollo 11 landing site as seen by the LRO at higher resolution and magnification.",
+      "file": "Apollo 11 Landing site 2xenlarge.png",
+      "height": 512,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Apollo_11_Landing_site_2xenlarge.png",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Apollo_11_Landing_site_2xenlarge.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Apollo_11_Landing_site_2xenlarge.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 512
     }
   ],
   "apollo-13-1970": [
@@ -2598,6 +2622,18 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Earthrise_-_Apollo_8_%2839292646471%29.png/960px-Earthrise_-_Apollo_8_%2839292646471%29.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "url": "https://upload.wikimedia.org/wikipedia/commons/3/37/Earthrise_-_Apollo_8_%2839292646471%29.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 2027
+    },
+    {
+      "article": "File:Bush TV62 television set, UK, 1956.jpg",
+      "credit": "electromechanic812291",
+      "description": "vintage 12 inch TV from 1956 in bakelite cabinet. Mullard tube and valves, incorporates band 1/3 tuner for simple reception of both BBC and the new ITV channel, country-wide.",
+      "file": "Bush TV62 television set, UK, 1956.jpg",
+      "height": 1536,
+      "license": "CC BY 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bush_TV62_television_set,_UK,_1956.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Bush_TV62_television_set%2C_UK%2C_1956.jpg/960px-Bush_TV62_television_set%2C_UK%2C_1956.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Bush_TV62_television_set%2C_UK%2C_1956.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2048
     },
     {
       "article": "File:The Earth seen from Apollo 17.jpg",
@@ -3988,6 +4024,18 @@ window.PAGE_IMAGES = {
       "width": 2992
     },
     {
+      "article": "File:Tuna can (2).jpg",
+      "credit": "I would appreciate being notified if you use my work outside Wikimedia. Do…",
+      "description": "Tuna can",
+      "file": "Tuna can (2).jpg",
+      "height": 2904,
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tuna_can_(2).jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Tuna_can_%282%29.jpg/960px-Tuna_can_%282%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/83/Tuna_can_%282%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1986
+    },
+    {
       "article": "File:Geotechnical Drilling Rig at Desert - By Eng. Fadi Fayyadh Al Toubeh - panoramio.jpg",
       "credit": "Fadi Fayad Al Taoba",
       "description": "Geotechnical Drilling Rig at Desert - By Eng. Fadi Fayyadh Al Toubeh",
@@ -3998,6 +4046,18 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Geotechnical_Drilling_Rig_at_Desert_-_By_Eng._Fadi_Fayyadh_Al_Toubeh_-_panoramio.jpg/960px-Geotechnical_Drilling_Rig_at_Desert_-_By_Eng._Fadi_Fayyadh_Al_Toubeh_-_panoramio.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Geotechnical_Drilling_Rig_at_Desert_-_By_Eng._Fadi_Fayyadh_Al_Toubeh_-_panoramio.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 1920
+    },
+    {
+      "article": "File:Flag of Chile (1818) Variante.png",
+      "credit": "Luis Chang2011",
+      "description": "Utilizado a las afueras del museo historico nacional el 18 de septiembre de 1818",
+      "file": "Flag of Chile (1818) Variante.png",
+      "height": 1024,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Chile_(1818)_Variante.png",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Flag_of_Chile_%281818%29_Variante.png/960px-Flag_of_Chile_%281818%29_Variante.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/92/Flag_of_Chile_%281818%29_Variante.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1845
     },
     {
       "article": "File:Paisaje cerca de la mina de Collahuasi, Chile, 2016-02-10, DD 16-21 PAN.JPG",
@@ -5928,6 +5988,18 @@ window.PAGE_IMAGES = {
       "width": 640
     },
     {
+      "article": "File:Trireme.jpg",
+      "credit": "F. Mitchell, Department of History, United States Military Academy",
+      "description": "Depiction of a Greek trireme: this graphic was first published in May, Elmer; Stadler, Gerald; Votaw, John; Griess, Thomas (series ed) (1984) Ancient and Medieval Warfare: The History of the Strategie",
+      "file": "Trireme.jpg",
+      "height": 254,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Trireme.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Trireme.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Trireme.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 522
+    },
+    {
       "article": "File:Composition ruins Pompeii.jpg",
       "credit": "Jebulon",
       "description": "Composition with ruins in Pompeii, Italy.",
@@ -5938,6 +6010,18 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Composition_ruins_Pompeii.jpg/960px-Composition_ruins_Pompeii.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "url": "https://upload.wikimedia.org/wikipedia/commons/3/39/Composition_ruins_Pompeii.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 4592
+    },
+    {
+      "article": "File:Oven in the Bakery of Popidius Priscus (VI 2,22) excavated in the 1820s Pompeii Prowalk.jpg",
+      "credit": "Mary Harrsch",
+      "description": "Oven in the Bakery of Popidius Priscus (VI 2,22) excavated in the 1820s Pompeii Prowalk",
+      "file": "Oven in the Bakery of Popidius Priscus (VI 2,22) excavated in the 1820s Pompeii Prowalk.jpg",
+      "height": 716,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Oven_in_the_Bakery_of_Popidius_Priscus_(VI_2,22)_excavated_in_the_1820s_Pompeii_Prowalk.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Oven_in_the_Bakery_of_Popidius_Priscus_%28VI_2%2C22%29_excavated_in_the_1820s_Pompeii_Prowalk.jpg/960px-Oven_in_the_Bakery_of_Popidius_Priscus_%28VI_2%2C22%29_excavated_in_the_1820s_Pompeii_Prowalk.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Oven_in_the_Bakery_of_Popidius_Priscus_%28VI_2%2C22%29_excavated_in_the_1820s_Pompeii_Prowalk.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1281
     },
     {
       "article": "File:Cave Canem Poeta Trágico 03.jpg",
@@ -6482,6 +6566,18 @@ window.PAGE_IMAGES = {
       "width": 1443
     },
     {
+      "article": "File:Pushinka, USSR \"Immigration\" Photo.jpg",
+      "credit": "Unknown Soviet Union government employee",
+      "description": "This is a photo of Pushinka, taken by the government of the Soviet Union, appearing in a set of documents regarding her \"immigration\" to the United states.",
+      "file": "Pushinka, USSR \"Immigration\" Photo.jpg",
+      "height": 972,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pushinka,_USSR_%22Immigration%22_Photo.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/0/08/Pushinka%2C_USSR_%22Immigration%22_Photo.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/08/Pushinka%2C_USSR_%22Immigration%22_Photo.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 697
+    },
+    {
       "article": "File:Chimpanzee Ham in Biopack Couch - cropped.jpg",
       "credit": "NASA",
       "description": "A three-year-old chimpanzee, named Ham, in the biopack couch for the MR-2 suborbital test flight. On January 31, 1961, a Mercury-Redstone launch from Cape Canaveral carried the chimpanzee \"Ham\" over 6",
@@ -6886,6 +6982,30 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Voskhod-2_airlock_and_spacesuit.jpg/960px-Voskhod-2_airlock_and_spacesuit.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "url": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Voskhod-2_airlock_and_spacesuit.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 1704
+    },
+    {
+      "article": "File:Winter-boreal-forest-Trondheim.jpg",
+      "credit": "Orcaborealis",
+      "description": "Norwegian boreal forest in early winter. At some 350 meter (1100 ft) above sea level in the hills near Trondheim (Norway) the spruce trees are slim and grows in a spike shape, common in taiga forest.",
+      "file": "Winter-boreal-forest-Trondheim.jpg",
+      "height": 1944,
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Winter-boreal-forest-Trondheim.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Winter-boreal-forest-Trondheim.jpg/960px-Winter-boreal-forest-Trondheim.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/80/Winter-boreal-forest-Trondheim.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2592
+    },
+    {
+      "article": "File:Colored pencils chevre.jpg",
+      "credit": "Chevre",
+      "description": "An assortment of colored pencils",
+      "file": "Colored pencils chevre.jpg",
+      "height": 1712,
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Colored_pencils_chevre.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Colored_pencils_chevre.jpg/960px-Colored_pencils_chevre.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/08/Colored_pencils_chevre.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2288
     },
     {
       "article": "File:Sellers translating along truss during EVA-3 on STS-121.jpg",
@@ -8216,6 +8336,18 @@ window.PAGE_IMAGES = {
       "width": 3297
     },
     {
+      "article": "File:Dr. Goddard Series L-C rocket 1939 springs attached to swivel rocket mount.jpg",
+      "credit": "RainmakerUSA",
+      "description": "Springs that stabilize steerable rocket engine on Dr. Goddard’s 1939 series L-C rocket",
+      "file": "Dr. Goddard Series L-C rocket 1939 springs attached to swivel rocket mount.jpg",
+      "height": 3024,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dr._Goddard_Series_L-C_rocket_1939_springs_attached_to_swivel_rocket_mount.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Dr._Goddard_Series_L-C_rocket_1939_springs_attached_to_swivel_rocket_mount.jpg/960px-Dr._Goddard_Series_L-C_rocket_1939_springs_attached_to_swivel_rocket_mount.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Dr._Goddard_Series_L-C_rocket_1939_springs_attached_to_swivel_rocket_mount.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 4032
+    },
+    {
       "article": "File:Apollo 11 Launch - GPN-2000-000628.jpg",
       "credit": "NASA",
       "description": "The Apollo 11 Saturn V space vehicle climbs toward orbit after liftoff from Pad 39A at 9:32 a.m. EDT. In 2 1/2 minutes of powered flight, the S-IC booster lifts the vehicle to an altitude of about 39 ",
@@ -8226,6 +8358,18 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Apollo_11_Launch_-_GPN-2000-000628.jpg/960px-Apollo_11_Launch_-_GPN-2000-000628.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "url": "https://upload.wikimedia.org/wikipedia/commons/0/09/Apollo_11_Launch_-_GPN-2000-000628.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 2400
+    },
+    {
+      "article": "File:2016 Falcon 9 at Vandenberg Air Force Base.jpg",
+      "credit": "SpaceX",
+      "description": "Falcon 9 Vertical At Vandenberg Air Force Base",
+      "file": "2016 Falcon 9 at Vandenberg Air Force Base.jpg",
+      "height": 2000,
+      "license": "CC0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2016_Falcon_9_at_Vandenberg_Air_Force_Base.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/2016_Falcon_9_at_Vandenberg_Air_Force_Base.jpg/960px-2016_Falcon_9_at_Vandenberg_Air_Force_Base.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/72/2016_Falcon_9_at_Vandenberg_Air_Force_Base.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3000
     }
   ],
   "gps-and-einsteins-clocks": [
@@ -8376,6 +8520,18 @@ window.PAGE_IMAGES = {
       "width": 2105
     },
     {
+      "article": "File:The Great Fire of London, with Ludgate and Old St. Paul's.JPG",
+      "credit": "Unknown authorUnknown author",
+      "description": "",
+      "file": "The Great Fire of London, with Ludgate and Old St. Paul's.JPG",
+      "height": 3000,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Great_Fire_of_London,_with_Ludgate_and_Old_St._Paul%27s.JPG",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/The_Great_Fire_of_London%2C_with_Ludgate_and_Old_St._Paul%27s.JPG/960px-The_Great_Fire_of_London%2C_with_Ludgate_and_Old_St._Paul%27s.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/The_Great_Fire_of_London%2C_with_Ludgate_and_Old_St._Paul%27s.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2464
+    },
+    {
       "article": "File:Great Fire of London Map.png",
       "credit": "Bunchofgrapes derivative work Tom Fish · geo.fish · Fish Eye",
       "description": "Spread of the Great Fire of London based on Tinniswood (2003, p. 97) and Hollar (1666). This map is a part of a remake of a mapseries made by Bunchofgrapes in 2006 to fix accessability issues. The ori",
@@ -8398,6 +8554,18 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/St_Paul%27s_Cathedral_Dome_from_One_New_Change_-_Square_Crop.jpg/960px-St_Paul%27s_Cathedral_Dome_from_One_New_Change_-_Square_Crop.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "url": "https://upload.wikimedia.org/wikipedia/commons/4/43/St_Paul%27s_Cathedral_Dome_from_One_New_Change_-_Square_Crop.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 7514
+    },
+    {
+      "article": "File:The Monument, London 3.jpg",
+      "credit": "Photograph by Mike Peel (www.mikepeel.net).",
+      "description": "The Monument to the Great Fire of London, London.",
+      "file": "The Monument, London 3.jpg",
+      "height": 3888,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Monument,_London_3.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/The_Monument%2C_London_3.jpg/960px-The_Monument%2C_London_3.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b6/The_Monument%2C_London_3.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2592
     }
   ],
   "great-stink-london-sewers-1858": [
@@ -9528,6 +9696,18 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Pillars_of_creation_2014_HST_WFC3-UVIS_full-res_denoised.jpg/960px-Pillars_of_creation_2014_HST_WFC3-UVIS_full-res_denoised.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "url": "https://upload.wikimedia.org/wikipedia/commons/6/68/Pillars_of_creation_2014_HST_WFC3-UVIS_full-res_denoised.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 6780
+    },
+    {
+      "article": "File:The Hubble Deep Field (opo9601a1).jpg",
+      "credit": "Robert Williams and the Hubble Deep Field Team (STScI) and NASA/ESA",
+      "description": "Several hundred never before seen galaxies are visible in this 'deepest-ever' view of the universe, called the Hubble Deep Field (HDF), made with the Hubble Space Telescope.Besides the classical spira",
+      "file": "The Hubble Deep Field (opo9601a1).jpg",
+      "height": 1819,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Hubble_Deep_Field_(opo9601a1).jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/The_Hubble_Deep_Field_%28opo9601a1%29.jpg/960px-The_Hubble_Deep_Field_%28opo9601a1%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/ee/The_Hubble_Deep_Field_%28opo9601a1%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1771
     }
   ],
   "ibn-battuta-thirty-year-journeys": [
@@ -10328,6 +10508,18 @@ window.PAGE_IMAGES = {
       "width": 1500
     },
     {
+      "article": "File:Ariane 5 with James Webb Space Telescope Prelaunch (ariane 5 rollout with jwst a).tiff",
+      "credit": "Chris Gunn",
+      "description": "Arianespace's Ariane 5 rocket with NASA’s James Webb Space Telescope onboard, is seen at the launch pad, Thursday, Dec. 23, 2021, at Europe’s Spaceport, the Guiana Space Center in Kourou, French Guian",
+      "file": "Ariane 5 with James Webb Space Telescope Prelaunch (ariane 5 rollout with jwst a).tiff",
+      "height": 4143,
+      "license": "CC BY 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ariane_5_with_James_Webb_Space_Telescope_Prelaunch_(ariane_5_rollout_with_jwst_a).tiff",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Ariane_5_with_James_Webb_Space_Telescope_Prelaunch_%28ariane_5_rollout_with_jwst_a%29.tiff/lossy-page1-960px-Ariane_5_with_James_Webb_Space_Telescope_Prelaunch_%28ariane_5_rollout_with_jwst_a%29.tiff.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/32/Ariane_5_with_James_Webb_Space_Telescope_Prelaunch_%28ariane_5_rollout_with_jwst_a%29.tiff?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3315
+    },
+    {
       "article": "File:James Webb telescope sunshield.jpg",
       "credit": "Chris Gunn",
       "description": "NASA: The Sunshield on NASA's James Webb Space Telescope is the largest part of the observatory—five layers of thin membrane that must unfurl reliably in space to precise tolerances. Last week, for th",
@@ -10362,6 +10554,18 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/NASA%E2%80%99s_Webb_Reveals_Cosmic_Cliffs%2C_Glittering_Landscape_of_Star_Birth_-_Flickr_-_James_Webb_Space_Telescope_%281%29.png/960px-NASA%E2%80%99s_Webb_Reveals_Cosmic_Cliffs%2C_Glittering_Landscape_of_Star_Birth_-_Flickr_-_James_Webb_Space_Telescope_%281%29.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "url": "https://upload.wikimedia.org/wikipedia/commons/8/8c/NASA%E2%80%99s_Webb_Reveals_Cosmic_Cliffs%2C_Glittering_Landscape_of_Star_Birth_-_Flickr_-_James_Webb_Space_Telescope_%281%29.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 2000
+    },
+    {
+      "article": "File:Webb's First Deep Field.jpg",
+      "credit": "NASA, ESA, CSA, and STScI",
+      "description": "SMACS 0723-73 (1RXS J072319.7-732735, SMACS J0723.3-7327) NASA’s James Webb Space Telescope has produced the deepest and sharpest infrared image of the distant universe to date. Known as Webb’s First ",
+      "file": "Webb's First Deep Field.jpg",
+      "height": 4630,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Webb%27s_First_Deep_Field.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Webb%27s_First_Deep_Field.jpg/960px-Webb%27s_First_Deep_Field.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Webb%27s_First_Deep_Field.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 4537
     }
   ],
   "jane-goodall-chimpanzees-gombe": [
@@ -10768,6 +10972,18 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Vivid_evening_sky_over_Warton_-_geograph.org.uk_-_4645938.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
       "url": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Vivid_evening_sky_over_Warton_-_geograph.org.uk_-_4645938.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 600
+    },
+    {
+      "article": "File:Horse-drawn fire engine, 2018 Dombóvár.jpg",
+      "credit": "Globetrotter19",
+      "description": ": Historical hors-drawn fire engine front of the Köztársaság street fire station in Dombóvár, Tolna County, Hungary.",
+      "file": "Horse-drawn fire engine, 2018 Dombóvár.jpg",
+      "height": 1704,
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Horse-drawn_fire_engine,_2018_Domb%C3%B3v%C3%A1r.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Horse-drawn_fire_engine%2C_2018_Domb%C3%B3v%C3%A1r.jpg/960px-Horse-drawn_fire_engine%2C_2018_Domb%C3%B3v%C3%A1r.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Horse-drawn_fire_engine%2C_2018_Domb%C3%B3v%C3%A1r.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2272
     },
     {
       "article": "File:AnukKrakatau-volcanological-survey-of-Indonesia-1979.jpg",
@@ -12318,6 +12534,18 @@ window.PAGE_IMAGES = {
       "width": 3000
     },
     {
+      "article": "File:Airbags des rovers Spirit et Opportunity.jpg",
+      "credit": "NASA/JPL",
+      "description": "The airbag landing system used by the Mars Exploration Rovers Spirit and Opportunity.",
+      "file": "Airbags des rovers Spirit et Opportunity.jpg",
+      "height": 559,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Airbags_des_rovers_Spirit_et_Opportunity.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/d/db/Airbags_des_rovers_Spirit_et_Opportunity.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/db/Airbags_des_rovers_Spirit_et_Opportunity.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 746
+    },
+    {
       "article": "File:PIA22928-MarsOpportunityRover-BackTrackView-20100804.jpg",
       "credit": "NASA/JPL-Caltech",
       "description": "PIA22928: Looking Back on a Golden Opportunity https://photojournal.jpl.nasa.gov/catalog/PIA22928 In this navigation camera raw image, NASA's Opportunity Rover looks back over its own tracks on Aug. 4",
@@ -12340,6 +12568,18 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Blueberries_eagle.gif?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
       "url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Blueberries_eagle.gif?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 600
+    },
+    {
+      "article": "File:Sky Crane - Curiosity.jpg",
+      "credit": "NASA/JPL",
+      "description": "This drawing shows how the rover would be lowered on a tether during entry, descent, and landing (EDL). Image Credit: NASA/JPL",
+      "file": "Sky Crane - Curiosity.jpg",
+      "height": 257,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sky_Crane_-_Curiosity.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/2/20/Sky_Crane_-_Curiosity.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/20/Sky_Crane_-_Curiosity.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 221
     },
     {
       "article": "File:Mars 2020 selfie containing both perseverance rover and ingenuity.gif",
@@ -12810,6 +13050,18 @@ window.PAGE_IMAGES = {
       "width": 3461
     },
     {
+      "article": "File:Glider (sailplane) with front-end electric sustainer (FES).jpg",
+      "credit": "Jmcc150",
+      "description": "Glider (sailplane) showing front-end electric sustainer. Propeller blade is folded against the nose. The motor in the nose is driven by two battery packs. When it is switched on, the propeller blades ",
+      "file": "Glider (sailplane) with front-end electric sustainer (FES).jpg",
+      "height": 2520,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Glider_(sailplane)_with_front-end_electric_sustainer_(FES).jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Glider_%28sailplane%29_with_front-end_electric_sustainer_%28FES%29.jpg/960px-Glider_%28sailplane%29_with_front-end_electric_sustainer_%28FES%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Glider_%28sailplane%29_with_front-end_electric_sustainer_%28FES%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3776
+    },
+    {
       "article": "File:George Washington Bridge from Ross Point NJ1.jpg",
       "credit": "Acroterion",
       "description": "The George Washington Bridge from Ross Point, New Jersey",
@@ -12844,6 +13096,18 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/US_Air_Flight_1549_rescue_efforts.jpg/960px-US_Air_Flight_1549_rescue_efforts.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/US_Air_Flight_1549_rescue_efforts.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 3872
+    },
+    {
+      "article": "File:Orlando Airport 12.jpg",
+      "credit": "Maryamarce",
+      "description": "Like many others around the United States, MCO Airport was affected by the coronavirus outbreak; thousands of people stopped flying during the pandemic forcing airlines to cancel flights and reduce fl",
+      "file": "Orlando Airport 12.jpg",
+      "height": 1200,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Orlando_Airport_12.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Orlando_Airport_12.jpg/960px-Orlando_Airport_12.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Orlando_Airport_12.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1599
     },
     {
       "article": "File:N106US aviation museum.jpg",
@@ -13228,6 +13492,18 @@ window.PAGE_IMAGES = {
       "width": 1000
     },
     {
+      "article": "File:Mount St Helens North Face Collapse (Photo 4).png",
+      "credit": "Unknown authorUnknown author",
+      "description": "A photograph in a series of 10 showing the the north face of Mount St. Helens collapsing in a landslide. This collapse triggered an early start to a VEI 5 plinean eruption that went on to claim the li",
+      "file": "Mount St Helens North Face Collapse (Photo 4).png",
+      "height": 876,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mount_St_Helens_North_Face_Collapse_(Photo_4).png",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Mount_St_Helens_North_Face_Collapse_%28Photo_4%29.png/960px-Mount_St_Helens_North_Face_Collapse_%28Photo_4%29.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/90/Mount_St_Helens_North_Face_Collapse_%28Photo_4%29.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1179
+    },
+    {
       "article": "File:MSH80 st helens eruption plume 07-22-80.jpg",
       "credit": "Mike Doukas",
       "description": "After May 18th five more explosive eruptions of Mount St. Helens occurred in 1980, including this spectacular event of July 22nd. This eruption sent pumice and ash 6 to 11 miles (10-18 kilometers) int",
@@ -13250,6 +13526,18 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/800604-2-17_Blowdown%2C_Mount_St_Helens%2C_May_1980_-_Hughes_%2821851831898%29.jpg/960px-800604-2-17_Blowdown%2C_Mount_St_Helens%2C_May_1980_-_Hughes_%2821851831898%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/800604-2-17_Blowdown%2C_Mount_St_Helens%2C_May_1980_-_Hughes_%2821851831898%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 3600
+    },
+    {
+      "article": "File:060 Ash from Mt St Helens eruption blankets Yakima, WA 5-18-1980 (36209261665).jpg",
+      "credit": "U.S. Forest Service- Pacific Northwest Region",
+      "description": "060 Ash from Mt St Helens eruption blankets Yakima, WA 5-18-1980",
+      "file": "060 Ash from Mt St Helens eruption blankets Yakima, WA 5-18-1980 (36209261665).jpg",
+      "height": 3588,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:060_Ash_from_Mt_St_Helens_eruption_blankets_Yakima,_WA_5-18-1980_(36209261665).jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/060_Ash_from_Mt_St_Helens_eruption_blankets_Yakima%2C_WA_5-18-1980_%2836209261665%29.jpg/960px-060_Ash_from_Mt_St_Helens_eruption_blankets_Yakima%2C_WA_5-18-1980_%2836209261665%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/59/060_Ash_from_Mt_St_Helens_eruption_blankets_Yakima%2C_WA_5-18-1980_%2836209261665%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 5348
     },
     {
       "article": "File:061 Fireweed and MSH resize (21851945358).jpg",
@@ -15644,6 +15932,18 @@ window.PAGE_IMAGES = {
       "width": 3168
     },
     {
+      "article": "File:CRS-8 (26239020092).jpg",
+      "credit": "SpaceX Photos",
+      "description": "First stage of a Falcon 9 Full Thrust rocket on the autonomous spaceport drone ship (ASDS) Of Course I Still Love You. The stage landed successfully after launching the SpaceX CRS-8 resupply mission t",
+      "file": "CRS-8 (26239020092).jpg",
+      "height": 2000,
+      "license": "CC0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:CRS-8_(26239020092).jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/CRS-8_%2826239020092%29.jpg/960px-CRS-8_%2826239020092%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/54/CRS-8_%2826239020092%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3000
+    },
+    {
       "article": "File:Falcon Heavy Side Boosters landing on LZ1 and LZ2 - 2018 (25254688767).jpg",
       "credit": "SpaceX",
       "description": "Falcon Heavy Side Boosters landing on LZ1 and LZ2",
@@ -15826,6 +16126,30 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/8/87/Philae_s_first_touchdown_seen_by_Rosetta_s_NavCam.gif?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
       "url": "https://upload.wikimedia.org/wikipedia/commons/8/87/Philae_s_first_touchdown_seen_by_Rosetta_s_NavCam.gif?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 500
+    },
+    {
+      "article": "File:Philae found (36151637845).jpg",
+      "credit": "ESA_events",
+      "description": "After Philae's landing on comet 67P in November 2014, the final landing site was unknown - until Rosetta’s lander Philae was identified with these OSIRIS narrow-angle camera images taken on 2 Septembe",
+      "file": "Philae found (36151637845).jpg",
+      "height": 3333,
+      "license": "CC BY-SA 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Philae_found_(36151637845).jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Philae_found_%2836151637845%29.jpg/960px-Philae_found_%2836151637845%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Philae_found_%2836151637845%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 5333
+    },
+    {
+      "article": "File:Comet 67P True color.jpg",
+      "credit": "ESA/Rosetta/MPS for OSIRIS Team MPS/UPD/LAM/IAA/SSO/INTA/UPM/DASP/IDA",
+      "description": "A colour image of Comet 67P/Churyumov-Gerasimenko composed of three images taken with the Narrow Angle Camera (NAC) of the scientific imaging system OSIRIS in red (centred at 744 nm wavelength), green",
+      "file": "Comet 67P True color.jpg",
+      "height": 1920,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Comet_67P_True_color.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Comet_67P_True_color.jpg/960px-Comet_67P_True_color.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Comet_67P_True_color.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1920
     }
   ],
   "rosetta-stone-and-hieroglyphs": [
@@ -16024,6 +16348,18 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Camp_in_Golden_Gate_Park_Under_Military_Control_After_the_1906_San_Francisco_Earthquake.jpg/960px-Camp_in_Golden_Gate_Park_Under_Military_Control_After_the_1906_San_Francisco_Earthquake.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Camp_in_Golden_Gate_Park_Under_Military_Control_After_the_1906_San_Francisco_Earthquake.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 2483
+    },
+    {
+      "article": "File:Lotta's Fountain San Francisco.jpg",
+      "credit": "Rojer Wisner",
+      "description": "Lotta's fountain, at the intersection of Market, Geary and Kearny streets in downtown San Francisco, California. Picture taken on February 13, 2010.",
+      "file": "Lotta's Fountain San Francisco.jpg",
+      "height": 1024,
+      "license": "CC BY 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lotta%27s_Fountain_San_Francisco.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/5/54/Lotta%27s_Fountain_San_Francisco.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/54/Lotta%27s_Fountain_San_Francisco.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 768
     },
     {
       "article": "File:Palace of Fine Arts (16794p).jpg",
@@ -16874,6 +17210,18 @@ window.PAGE_IMAGES = {
       "width": 4134
     },
     {
+      "article": "File:Vasa lower gun deck.jpg",
+      "credit": "Anneli Karlsson / Vasamuseet",
+      "description": "The lower gun deck of Vasa, looking forward. This photo is taken just forward of the level of the mizzen mast, so shows most of the open length of this gun deck. Note the curving level of the deck, wh",
+      "file": "Vasa lower gun deck.jpg",
+      "height": 2662,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vasa_lower_gun_deck.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Vasa_lower_gun_deck.jpg/960px-Vasa_lower_gun_deck.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Vasa_lower_gun_deck.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 4000
+    },
+    {
       "article": "File:Harbour of Stockholm - Bonaventura Peeters (1636).jpg",
       "credit": "Bonaventura Peeters the Elder",
       "description": "",
@@ -16884,6 +17232,18 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Harbour_of_Stockholm_-_Bonaventura_Peeters_%281636%29.jpg/960px-Harbour_of_Stockholm_-_Bonaventura_Peeters_%281636%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "url": "https://upload.wikimedia.org/wikipedia/commons/9/98/Harbour_of_Stockholm_-_Bonaventura_Peeters_%281636%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 4699
+    },
+    {
+      "article": "File:Vasalyften.jpeg",
+      "credit": "Edward Clason",
+      "description": "Successive rising of Swedish warship Vasa year 1959",
+      "file": "Vasalyften.jpeg",
+      "height": 272,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vasalyften.jpeg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Vasalyften.jpeg/960px-Vasalyften.jpeg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Vasalyften.jpeg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 979
     },
     {
       "article": "File:Vasa 14 maj 1961.jpg",
@@ -17216,6 +17576,18 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Satellite_tracks_over_Germany_2018_%28ann19035b%29.jpg/960px-Satellite_tracks_over_Germany_2018_%28ann19035b%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Satellite_tracks_over_Germany_2018_%28ann19035b%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 2999
+    },
+    {
+      "article": "File:2014 Meteor.jpg",
+      "credit": "Jacek Halicki",
+      "description": "Meteor",
+      "file": "2014 Meteor.jpg",
+      "height": 1264,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2014_Meteor.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/2014_Meteor.jpg/960px-2014_Meteor.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/2014_Meteor.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1908
     },
     {
       "article": "File:STS-134 International Space Station after undocking.jpg",
@@ -17810,6 +18182,18 @@ window.PAGE_IMAGES = {
       "width": 3098
     },
     {
+      "article": "File:DARK CAVES,BELUM,AP - panoramio.jpg",
+      "credit": "rajaraman sundaram",
+      "description": "DARK CAVES,BELUM,AP",
+      "file": "DARK CAVES,BELUM,AP - panoramio.jpg",
+      "height": 3240,
+      "license": "CC BY 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:DARK_CAVES,BELUM,AP_-_panoramio.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/DARK_CAVES%2CBELUM%2CAP_-_panoramio.jpg/960px-DARK_CAVES%2CBELUM%2CAP_-_panoramio.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/94/DARK_CAVES%2CBELUM%2CAP_-_panoramio.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 4320
+    },
+    {
       "article": "File:Cave Diver.png",
       "credit": "Bailessa",
       "description": "cave diving",
@@ -17832,6 +18216,18 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Divers_in_Suhadolca_2021.jpg/960px-Divers_in_Suhadolca_2021.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "url": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Divers_in_Suhadolca_2021.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 1620
+    },
+    {
+      "article": "File:Water pumps and hoses are laid out in anticipation of flooding in Calgary, Alberta, Canada in June 2022.jpg",
+      "credit": "Dwayne Reilander",
+      "description": "In June 2022 heavy rain and a higher than usual snowpack in the Rocky Mountains caused rivers across southern Alberta, Canada to swell to flood levels. On June 13th The City of Calgary declared a stat",
+      "file": "Water pumps and hoses are laid out in anticipation of flooding in Calgary, Alberta, Canada in June 2022.jpg",
+      "height": 3456,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Water_pumps_and_hoses_are_laid_out_in_anticipation_of_flooding_in_Calgary,_Alberta,_Canada_in_June_2022.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Water_pumps_and_hoses_are_laid_out_in_anticipation_of_flooding_in_Calgary%2C_Alberta%2C_Canada_in_June_2022.jpg/960px-Water_pumps_and_hoses_are_laid_out_in_anticipation_of_flooding_in_Calgary%2C_Alberta%2C_Canada_in_June_2022.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Water_pumps_and_hoses_are_laid_out_in_anticipation_of_flooding_in_Calgary%2C_Alberta%2C_Canada_in_June_2022.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 5184
     },
     {
       "article": "File:Full face diving mask - ocean reef.JPG",
@@ -18488,6 +18884,18 @@ window.PAGE_IMAGES = {
   ],
   "tilly-smith-2004-tsunami": [
     {
+      "article": "File:2004 Indonesia Tsunami Complete.gif",
+      "credit": "Animation fournie par Vasily V. Titov, Sous-directeur du Service de…",
+      "description": "Animation of 2004 Indonesia tsunami Source: National Oceanic and Atmospheri Adme, video, Wayback Machine Animation provided by Vasily V. Titov, Associate Director, Tsunami Inundation Mapping Efforts (",
+      "file": "2004 Indonesia Tsunami Complete.gif",
+      "height": 276,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2004_Indonesia_Tsunami_Complete.gif",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/4/47/2004_Indonesia_Tsunami_Complete.gif?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/47/2004_Indonesia_Tsunami_Complete.gif?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 300
+    },
+    {
       "article": "File:Banana beach Phuket 2017 - 06.jpg",
       "credit": "This photo was taken by Anton Zelenov. Please credit this with : Photo :…",
       "description": "Sunrize over Banana beach, Phuket, Thailand early in the morning.",
@@ -18632,6 +19040,30 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/9/91/RMS_Olympic_arriving_Jarrow_for_scrapping.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
       "url": "https://upload.wikimedia.org/wikipedia/commons/9/91/RMS_Olympic_arriving_Jarrow_for_scrapping.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 800
+    },
+    {
+      "article": "File:Ice Patrol DVIDS1113963.jpg",
+      "credit": "U.S. Coast Guard photo by Petty Officer 1st Class Brandon Brewer",
+      "description": "NEW YORK -?A Coast Guard C-130, based out of Air Station Elizabeth City, N.C., and carrying members of the International Ice Patrol, stationed in New London, Conn., flies past an iceberg in the waters",
+      "file": "Ice Patrol DVIDS1113963.jpg",
+      "height": 3000,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ice_Patrol_DVIDS1113963.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Ice_Patrol_DVIDS1113963.jpg/960px-Ice_Patrol_DVIDS1113963.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Ice_Patrol_DVIDS1113963.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 4475
+    },
+    {
+      "article": "File:HMHS Britannic.jpg",
+      "credit": "Allan C. Green",
+      "description": "HMHS Britannic seen during World War I",
+      "file": "HMHS Britannic.jpg",
+      "height": 2892,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:HMHS_Britannic.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/HMHS_Britannic.jpg/960px-HMHS_Britannic.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/48/HMHS_Britannic.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 5026
     }
   ],
   "transatlantic-telegraph-cable-1858-1866": [
@@ -19344,6 +19776,30 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/The_Sounds_of_Earth_Record_Cover_-_GPN-2000-001978.jpg/960px-The_Sounds_of_Earth_Record_Cover_-_GPN-2000-001978.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "url": "https://upload.wikimedia.org/wikipedia/commons/5/56/The_Sounds_of_Earth_Record_Cover_-_GPN-2000-001978.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 2215
+    },
+    {
+      "article": "File:Pale Blue Dot.png",
+      "credit": "Voyager 1",
+      "description": "Original caption: This narrow-angle color image of the Earth, dubbed ‘Pale Blue Dot’, is a part of the first ever ‘portrait’ of the solar system taken by Voyager 1. The spacecraft acquired a total of ",
+      "file": "Pale Blue Dot.png",
+      "height": 614,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pale_Blue_Dot.png",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/7/73/Pale_Blue_Dot.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/73/Pale_Blue_Dot.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 453
+    },
+    {
+      "article": "File:Goldstone DSN antenna.jpg",
+      "credit": "",
+      "description": "",
+      "file": "Goldstone DSN antenna.jpg",
+      "height": 1116,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Goldstone_DSN_antenna.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Goldstone_DSN_antenna.jpg/960px-Goldstone_DSN_antenna.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Goldstone_DSN_antenna.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1415
     }
   ],
   "we-are-made-of-star-stuff": [
@@ -19972,6 +20428,18 @@ window.PAGE_IMAGES = {
       "width": 540
     },
     {
+      "article": "File:Vostok1 descent module (cropped).jpg",
+      "credit": "Errabee",
+      "description": "Vostok 1 descent module on display at the RKK Energiya Museum in Moscow",
+      "file": "Vostok1 descent module (cropped).jpg",
+      "height": 1298,
+      "license": "CC BY-SA 2.5",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vostok1_descent_module_(cropped).jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Vostok1_descent_module_%28cropped%29.jpg/960px-Vostok1_descent_module_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Vostok1_descent_module_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1024
+    },
+    {
       "article": "File:Капсула в мемориале на месте приземления первого в мире космонавта Гагарина Ю. А.JPG",
       "credit": "Insider",
       "description": "Мемориал на месте приземления первого в мире космонавта Гагарина Ю.А.: с-з \"Ленинский путь\" (бывш.), Энгельсский район, Саратовская область",
@@ -19982,6 +20450,18 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/%D0%9A%D0%B0%D0%BF%D1%81%D1%83%D0%BB%D0%B0_%D0%B2_%D0%BC%D0%B5%D0%BC%D0%BE%D1%80%D0%B8%D0%B0%D0%BB%D0%B5_%D0%BD%D0%B0_%D0%BC%D0%B5%D1%81%D1%82%D0%B5_%D0%BF%D1%80%D0%B8%D0%B7%D0%B5%D0%BC%D0%BB%D0%B5%D0%BD%D0%B8%D1%8F_%D0%BF%D0%B5%D1%80%D0%B2%D0%BE%D0%B3%D0%BE_%D0%B2_%D0%BC%D0%B8%D1%80%D0%B5_%D0%BA%D0%BE%D1%81%D0%BC%D0%BE%D0%BD%D0%B0%D0%B2%D1%82%D0%B0_%D0%93%D0%B0%D0%B3%D0%B0%D1%80%D0%B8%D0%BD%D0%B0_%D0%AE._%D0%90.JPG/960px-%D0%9A%D0%B0%D0%BF%D1%81%D1%83%D0%BB%D0%B0_%D0%B2_%D0%BC%D0%B5%D0%BC%D0%BE%D1%80%D0%B8%D0%B0%D0%BB%D0%B5_%D0%BD%D0%B0_%D0%BC%D0%B5%D1%81%D1%82%D0%B5_%D0%BF%D1%80%D0%B8%D0%B7%D0%B5%D0%BC%D0%BB%D0%B5%D0%BD%D0%B8%D1%8F_%D0%BF%D0%B5%D1%80%D0%B2%D0%BE%D0%B3%D0%BE_%D0%B2_%D0%BC%D0%B8%D1%80%D0%B5_%D0%BA%D0%BE%D1%81%D0%BC%D0%BE%D0%BD%D0%B0%D0%B2%D1%82%D0%B0_%D0%93%D0%B0%D0%B3%D0%B0%D1%80%D0%B8%D0%BD%D0%B0_%D0%AE._%D0%90.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "url": "https://upload.wikimedia.org/wikipedia/commons/2/2d/%D0%9A%D0%B0%D0%BF%D1%81%D1%83%D0%BB%D0%B0_%D0%B2_%D0%BC%D0%B5%D0%BC%D0%BE%D1%80%D0%B8%D0%B0%D0%BB%D0%B5_%D0%BD%D0%B0_%D0%BC%D0%B5%D1%81%D1%82%D0%B5_%D0%BF%D1%80%D0%B8%D0%B7%D0%B5%D0%BC%D0%BB%D0%B5%D0%BD%D0%B8%D1%8F_%D0%BF%D0%B5%D1%80%D0%B2%D0%BE%D0%B3%D0%BE_%D0%B2_%D0%BC%D0%B8%D1%80%D0%B5_%D0%BA%D0%BE%D1%81%D0%BC%D0%BE%D0%BD%D0%B0%D0%B2%D1%82%D0%B0_%D0%93%D0%B0%D0%B3%D0%B0%D1%80%D0%B8%D0%BD%D0%B0_%D0%AE._%D0%90.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 5184
+    },
+    {
+      "article": "File:Atkarsky District, Saratov Oblast, Russia - panoramio.jpg",
+      "credit": "sdv.sar",
+      "description": "Atkarsky District, Saratov Oblast, Russia",
+      "file": "Atkarsky District, Saratov Oblast, Russia - panoramio.jpg",
+      "height": 1024,
+      "license": "CC BY 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Atkarsky_District,_Saratov_Oblast,_Russia_-_panoramio.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Atkarsky_District%2C_Saratov_Oblast%2C_Russia_-_panoramio.jpg/960px-Atkarsky_District%2C_Saratov_Oblast%2C_Russia_-_panoramio.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Atkarsky_District%2C_Saratov_Oblast%2C_Russia_-_panoramio.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1280
     }
   ],
   "zero-and-our-numbers": [
