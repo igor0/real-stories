@@ -1,75 +1,377 @@
 {
-  "ibn-battuta-thirty-year-journeys__r5": [
+  "magellan-voyage-1519__r5": [
     {
-      "line": "He was going to Mecca, a holy city far away. He thought he’d be home soon.",
+      "line": "They sailed down South America, looking for a way through to the other side.",
       "queries": [
-        "Mecca Kaaba engraving",
-        "Mecca 19th century",
-        "Masjid al-Haram old painting"
+        "Patagonia coast",
+        "Tierra del Fuego coast",
+        "South America 16th century map"
       ]
     },
     {
-      "line": "He got so sick on the way, he tied himself to his saddle to keep going!",
+      "line": "Some captains tried to take over the ships! Magellan stopped them.",
       "queries": [
-        "donkey rider desert",
-        "man on donkey painting orientalist",
-        "traveler on donkey"
+        "carrack painting 16th century",
+        "Portuguese carrack painting",
+        "ships at anchor 16th century painting"
       ]
     },
     {
-      "line": "In Egypt, a wise old man told him: “You will travel to India and China.”",
+      "line": "One ship was wrecked on the rocks, and another sailed back home.",
       "queries": [
-        "old man with beard painting orientalist",
-        "Alexandria old engraving",
-        "scholar orientalist painting"
+        "shipwreck on rocks painting",
+        "ship wrecked coast painting",
+        "wreck sailing ship rocks"
       ]
     },
     {
-      "line": "He reached Mecca. Then, instead of going home, he kept going!",
+      "line": "But the Pacific was enormous! For three months, they saw almost no land.",
       "queries": [
-        "pilgrim caravan painting",
-        "hajj caravan 19th century",
-        "Mecca pilgrims engraving"
+        "open ocean horizon",
+        "Pacific Ocean horizon",
+        "empty sea horizon"
       ]
     },
     {
-      "line": "In India, the sultan made him a judge, and paid him a fortune.",
+      "line": "They ran out of food. They even ate leather, soaked in seawater!",
       "queries": [
-        "Delhi sultanate",
-        "Qutb Minar",
-        "Tughlaqabad fort"
+        "ship biscuit hardtack",
+        "hardtack",
+        "old leather strap"
       ]
     },
     {
-      "line": "Then the sultan sent him to China, with a ship full of presents.",
+      "line": "Magellan was killed in a battle in the Philippines. The others sailed on.",
       "queries": [
-        "Chinese junk ship painting",
-        "medieval junk ship",
-        "Indian Ocean dhow painting"
+        "Mactan island",
+        "Lapu-Lapu monument Mactan",
+        "Mactan shrine"
       ]
     },
     {
-      "line": "But a storm smashed the ship, and it sank! He lost everything.",
+      "line": "Their logbook said Wednesday. At home, it was Thursday! Sailing with the Sun, they’d lost a day.",
       "queries": [
-        "shipwreck storm painting",
-        "ship in storm painting",
-        "Aivazovsky storm"
+        "sunrise over the ocean",
+        "sunset over sea",
+        "International Date Line map"
+      ]
+    }
+  ],
+  "lewis-and-clark-and-sacagawea__r5": [
+    {
+      "line": "In 1803, America bought a giant piece of land. Almost nobody from the East had seen it.",
+      "queries": [
+        "Louisiana Purchase map",
+        "Louisiana Purchase",
+        "Great Plains landscape"
       ]
     },
     {
-      "line": "He kept going anyway. In China, he saw people pay with paper money!",
+      "line": "She carried her baby on her back. It showed people they came in peace.",
       "queries": [
-        "Yuan dynasty paper money",
-        "Chinese banknote Yuan",
-        "Ming banknote"
+        "Sacagawea dollar",
+        "Sacagawea coin",
+        "cradleboard"
       ]
     },
     {
-      "line": "After twenty-four years, he came home. Then he crossed the Sahara to Timbuktu!",
+      "line": "Once, a grizzly bear chased the men right into the river!",
       "queries": [
-        "Timbuktu Djinguereber mosque",
-        "Timbuktu",
-        "Sahara caravan"
+        "grizzly bear",
+        "grizzly bear standing",
+        "grizzly bear river"
+      ]
+    },
+    {
+      "line": "A giant waterfall blocked the river. They carried the boats around it for a month!",
+      "queries": [
+        "Great Falls of the Missouri",
+        "Great Falls Missouri River",
+        "Black Eagle Falls"
+      ]
+    },
+    {
+      "line": "He gave them horses. They crossed snowy mountains, and nearly starved.",
+      "queries": [
+        "Bitterroot Mountains snow",
+        "Lolo Trail",
+        "Bitterroot Range winter"
+      ]
+    },
+    {
+      "line": "Everyone voted on where to spend the winter, even Sacagawea, when women in America couldn’t vote.",
+      "queries": [
+        "Fort Clatsop",
+        "Fort Clatsop replica",
+        "Fort Clatsop interior"
+      ]
+    }
+  ],
+  "race-to-the-south-pole-amundsen-scott__r5": [
+    {
+      "line": "The Norwegian leader had learned from Arctic peoples how to live in the cold.",
+      "queries": [
+        "Inuit fur clothing",
+        "Inuit dog sled historical",
+        "Arctic fur parka"
+      ]
+    },
+    {
+      "line": "The British team brought motor sledges and ponies.",
+      "queries": [
+        "Terra Nova Expedition motor sledge",
+        "Terra Nova Expedition ponies",
+        "Scott motor sledge"
+      ]
+    },
+    {
+      "line": "But the sledges broke, and the ponies suffered in the cold. So the men pulled the sleds themselves.",
+      "queries": [
+        "man-hauling sledge Antarctica",
+        "Terra Nova Expedition sledging",
+        "man hauling sledge"
+      ]
+    },
+    {
+      "line": "The Norwegians got home safely. The British team was caught by storms on the way back, and none survived.",
+      "queries": [
+        "Antarctic blizzard",
+        "Antarctica storm snow",
+        "Antarctic plateau"
+      ]
+    }
+  ],
+  "shackleton-endurance-expedition-1914__r5": [
+    {
+      "line": "For months they waited. They played football on the ice, and trained the sled dogs.",
+      "queries": [
+        "Endurance football ice Hurley",
+        "Endurance expedition dogs",
+        "Endurance expedition sled dogs Hurley"
+      ]
+    },
+    {
+      "line": "Then the ice squeezed, and crushed the ship. It sank!",
+      "queries": [
+        "Endurance crushed ice",
+        "Endurance wreck 1915",
+        "Endurance sinking Hurley"
+      ]
+    },
+    {
+      "line": "Nobody would ever look for them there. So six men set off in a tiny boat to get help.",
+      "queries": [
+        "James Caird boat",
+        "James Caird replica",
+        "launching the James Caird"
+      ]
+    },
+    {
+      "line": "Then they hiked over icy mountains for a day and a half, with screws in their boots for grip!",
+      "queries": [
+        "South Georgia mountains",
+        "South Georgia glacier",
+        "South Georgia Allardyce Range"
+      ]
+    },
+    {
+      "line": "In 2022, explorers found the Endurance, deep under the sea, with its name still on it!",
+      "queries": [
+        "Endurance wreck 2022",
+        "Weddell Sea ice",
+        "Endurance22 expedition"
+      ]
+    }
+  ],
+  "apollo-13-1970__r5": [
+    {
+      "line": "Their ship was losing air, power, and water. Now they just had to get home.",
+      "queries": [
+        "Apollo 13 Odyssey",
+        "Apollo command module",
+        "Apollo 13 command module"
+      ]
+    },
+    {
+      "line": "They couldn’t turn around. They had to swing around the Moon to head back.",
+      "queries": [
+        "Apollo 13 Moon AS13",
+        "Moon far side Apollo",
+        "Apollo 13 lunar flyby"
+      ]
+    },
+    {
+      "line": "To save power, they turned almost everything off. It got as cold as a fridge!",
+      "queries": [
+        "lunar module cockpit",
+        "Apollo lunar module interior",
+        "lunar module control panel"
+      ]
+    },
+    {
+      "line": "Their breath was filling the air with a bad gas, and the air filters didn’t fit!",
+      "queries": [
+        "Apollo lithium hydroxide canister",
+        "Apollo 13 CO2 scrubber",
+        "square peg round hole"
+      ]
+    },
+    {
+      "line": "At last they fell back through the air, in a fiery ride. The radio went silent.",
+      "queries": [
+        "Apollo reentry",
+        "Apollo command module reentry",
+        "spacecraft reentry plasma"
+      ]
+    }
+  ],
+  "napoleon-march-to-moscow-1812__r5": [
+    {
+      "line": "Russia’s emperor wouldn’t do what Napoleon wanted. So Napoleon decided to invade.",
+      "queries": [
+        "Alexander I of Russia portrait",
+        "Tsar Alexander I painting",
+        "Alexander I Dawe"
+      ]
+    },
+    {
+      "line": "As they went, they burned the crops, so the French army couldn’t find food.",
+      "queries": [
+        "burning village 1812 painting",
+        "Russian village burning painting",
+        "Smolensk 1812 fire painting"
+      ]
+    },
+    {
+      "line": "Near Moscow, the armies fought a huge battle. Nobody really won.",
+      "queries": [
+        "Battle of Borodino painting",
+        "Borodino panorama",
+        "Borodino 1812 Lejeune"
+      ]
+    },
+    {
+      "line": "He waited for Russia’s emperor to give up. He never did.",
+      "queries": [
+        "Moscow Kremlin 19th century painting",
+        "Kremlin painting 1800s",
+        "Moscow Kremlin winter painting"
+      ]
+    },
+    {
+      "line": "At an icy river, brave engineers stood in freezing water to build bridges.",
+      "queries": [
+        "Berezina crossing painting",
+        "Berezina 1812",
+        "Berezina bridge"
+      ]
+    },
+    {
+      "line": "Today, orchestras play the 1812 Overture, with real cannons going BOOM!",
+      "queries": [
+        "1812 Overture cannons",
+        "cannon salute",
+        "cannons concert"
+      ]
+    }
+  ],
+  "hannibal-war-elephants-alps-218-bc__r5": [
+    {
+      "line": "Rome expected him to attack by sea. Instead, he marched from Spain, the long way!",
+      "queries": [
+        "Hannibal route map",
+        "Second Punic War map",
+        "Hannibal route of invasion"
+      ]
+    },
+    {
+      "line": "But the elephants were scared to cross a wide river.",
+      "queries": [
+        "Hannibal elephants crossing the Rhone",
+        "Rhone river",
+        "Hannibal Rhone crossing"
+      ]
+    },
+    {
+      "line": "So soldiers built rafts covered with dirt, so they looked like solid ground!",
+      "queries": [
+        "Hannibal elephants raft Rhone",
+        "Henri-Paul Motte Hannibal",
+        "elephant raft"
+      ]
+    },
+    {
+      "line": "The story goes that a giant rock blocked the way, so they cracked it with fire!",
+      "queries": [
+        "boulder mountain path",
+        "Alps boulder",
+        "rockfall mountain road"
+      ]
+    },
+    {
+      "line": "After fifteen days, they came down into Italy. Rome was shocked!",
+      "queries": [
+        "Po Valley from the Alps",
+        "Susa valley",
+        "Italian Alps valley"
+      ]
+    },
+    {
+      "line": "Hannibal won battles for years. But Rome never gave up, and won in the end.",
+      "queries": [
+        "Battle of Zama painting",
+        "Battle of Zama",
+        "Scipio Zama tapestry"
+      ]
+    }
+  ],
+  "brooklyn-bridge-emily-warren-roebling__r5": [
+    {
+      "line": "But before building began, he died in an accident. His son, Washington, took over.",
+      "queries": [
+        "Brooklyn Bridge construction 1870s",
+        "Brooklyn Bridge tower construction",
+        "Brooklyn Bridge under construction"
+      ]
+    },
+    {
+      "line": "Coming up too fast made many workers very sick.",
+      "queries": [
+        "Brooklyn Bridge caisson interior",
+        "caisson workers engraving",
+        "Brooklyn Bridge caisson"
+      ]
+    },
+    {
+      "line": "Washington got so sick, he couldn’t go to the bridge anymore.",
+      "queries": [
+        "Brooklyn Bridge tower 1870s",
+        "Brooklyn Bridge 1877",
+        "Brooklyn Bridge footbridge 1877"
+      ]
+    },
+    {
+      "line": "Washington watched the bridge grow, through a telescope at his window.",
+      "queries": [
+        "antique brass telescope",
+        "telescope window",
+        "Brooklyn Bridge 1881"
+      ]
+    },
+    {
+      "line": "Workers spun the giant cables from thousands of thin steel wires.",
+      "queries": [
+        "Brooklyn Bridge cable",
+        "Brooklyn Bridge cable wires",
+        "Brooklyn Bridge cable spinning"
+      ]
+    },
+    {
+      "line": "To show it was strong, twenty-one elephants walked across!",
+      "queries": [
+        "elephants walking in line",
+        "elephant walking",
+        "circus elephants 19th century"
       ]
     }
   ]
