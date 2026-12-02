@@ -1,403 +1,377 @@
 {
-  "cai-lun-paper__r6": [
+  "goddard-rocket-cabbage-field-1926__r6": [
     {
-      "line": "Papermaking spread slowly, from China all the way to Baghdad, and then to Europe.",
+      "line": "He built bigger and bigger rockets in the desert, with fins to steer them.",
       "queries": [
-        "Jost Amman papermaker",
-        "medieval papermaking woodcut",
-        "Der Papyrer"
+        "Goddard rocket Roswell",
+        "Goddard rocket 1930s",
+        "Goddard rocket museum"
       ]
     },
     {
-      "line": "Today, paper is made from trees, in giant machines. But it’s the same idea!",
+      "line": "Today, rockets fly to space all the time!",
       "queries": [
-        "paper machine",
-        "paper mill rolls",
-        "paper rolls factory"
+        "rocket launch night",
+        "Falcon 9 launch",
+        "rocket launch"
+      ]
+    }
+  ],
+  "sputnik-1957__r6": [
+    {
+      "line": "After three months, it fell back down, and burned up like a shooting star.",
+      "queries": [
+        "meteor shooting star",
+        "Perseid meteor",
+        "meteor streak night sky"
+      ]
+    }
+  ],
+  "first-animals-in-orbit-laika-and-enos__r6": [
+    {
+      "line": "Later, Strelka had puppies. One was a present for the American president’s daughter!",
+      "queries": [
+        "Pushinka dog",
+        "Pushinka",
+        "small white dog puppy"
+      ]
+    }
+  ],
+  "yuri-gagarin-vostok-1-1961__r6": [
+    {
+      "line": "Coming back, the outside of his spaceship got so hot it glowed!",
+      "queries": [
+        "Vostok descent module",
+        "Vostok capsule museum",
+        "Vostok 1 capsule"
       ]
     },
     {
-      "line": "Books, drawings, and birthday cards all started with his idea!",
+      "line": "A farmer saw him. “Don’t be afraid,” he said. “I’ve come from space!”",
       "queries": [
-        "crayon drawing on paper",
-        "crayons and paper",
-        "colored pencils drawing"
+        "Russian countryside field",
+        "Volga steppe field",
+        "Saratov Oblast field"
       ]
     }
   ],
-  "john-harrison-longitude-clocks__r6": [
+  "first-spacewalk-alexei-leonov-1965__r6": [
     {
-      "line": "The government offered a giant prize to anyone who could solve it.",
+      "line": "Then they landed in the wrong place: a snowy forest! They waited two cold nights for help.",
       "queries": [
-        "Royal Observatory Greenwich",
-        "Longitude Act 1714",
-        "Board of Longitude"
+        "taiga winter forest",
+        "snowy forest Ural",
+        "Ural taiga winter"
       ]
     },
     {
-      "line": "His first sea clock was big and heavy, full of springs and swinging balances.",
+      "line": "He had taken colored pencils, and made the first drawing in space!",
       "queries": [
-        "Harrison H1",
-        "Harrison H1 marine timekeeper",
-        "H1 Harrison Greenwich"
+        "colored pencils",
+        "coloured pencils set",
+        "colored pencils box"
       ]
     }
   ],
-  "steam-engine-watt-and-rainhill-trials__r6": [
+  "apollo-8-and-earthrise-1968__r6": [
     {
-      "line": "One racer wasn’t a steam engine at all. It was a horse, walking on a moving floor!",
+      "line": "On Christmas Eve, millions of people watched them on TV, from the Moon!",
       "queries": [
-        "Cycloped locomotive",
-        "Cycloped Rainhill",
-        "horse treadmill"
+        "television 1960s",
+        "vintage television set",
+        "old television"
+      ]
+    }
+  ],
+  "apollo-11-first-moon-landing-1969__r6": [
+    {
+      "line": "On the way down, the computer kept beeping alarms! Engineers said: keep going!",
+      "queries": [
+        "Apollo Guidance Computer DSKY",
+        "Apollo DSKY",
+        "Apollo guidance computer"
       ]
     },
     {
-      "line": "The favorite, called Novelty, was fast, but it kept breaking down.",
+      "line": "They left a sign: “We came in peace for all mankind.”",
       "queries": [
-        "Novelty locomotive",
-        "Novelty replica Rainhill",
-        "Novelty locomotive museum"
-      ]
-    }
-  ],
-  "montgolfier-balloon-flights-1783__r6": [
-    {
-      "line": "Sparks burned little holes in the balloon! They put them out with wet sponges.",
-      "queries": [
-        "first manned balloon flight 1783",
-        "Montgolfier balloon 1783 engraving",
-        "Pilatre de Rozier balloon"
+        "Apollo 11 lunar plaque",
+        "Apollo 11 plaque replica",
+        "Apollo 11 plaque"
       ]
     },
     {
-      "line": "Ten days later, another man flew a balloon filled with a very light gas, hydrogen.",
+      "line": "Their footprints are still there. A spacecraft has even photographed their tracks!",
       "queries": [
-        "Charles hydrogen balloon 1783",
-        "Jacques Charles balloon Tuileries",
-        "hydrogen balloon 1783"
+        "Apollo 11 landing site LRO",
+        "Tranquility Base LRO",
+        "Apollo landing site from orbit"
       ]
     }
   ],
-  "ice-king-frederic-tudor__r6": [
+  "voyager-missions-grand-tour__r6": [
     {
-      "line": "He gave away cold drinks, and taught people to make ice cream!",
+      "line": "From far away, Voyager took a picture of Earth: a tiny pale blue dot!",
       "queries": [
-        "ice cream bowl",
-        "ice cream scoop",
-        "iced drink glass"
+        "Pale Blue Dot",
+        "Pale Blue Dot revisited",
+        "Voyager 1 Earth pale blue dot"
       ]
     },
     {
-      "line": "His ice even sailed to India, four months away. Much of it arrived still frozen!",
+      "line": "The Voyagers are still flying between the stars, almost fifty years later!",
       "queries": [
-        "Calcutta 1830s painting",
-        "Calcutta 19th century",
-        "Calcutta Ice House"
+        "Deep Space Network antenna",
+        "Voyager interstellar space illustration",
+        "Goldstone antenna"
       ]
     }
   ],
-  "elisha-otis-safety-elevator-1854__r6": [
+  "hubble-space-telescope-repair-1993__r6": [
     {
-      "line": "In 1857, the first safe elevator for people went into a store in New York.",
+      "line": "It looked at a tiny dark patch of sky for ten days, and found thousands of galaxies!",
       "queries": [
-        "Haughwout Building",
-        "E. V. Haughwout Building",
-        "Haughwout Building Broadway"
+        "Hubble Deep Field",
+        "Hubble Deep Field 1995",
+        "HDF Hubble"
       ]
     }
   ],
-  "transatlantic-telegraph-cable-1858-1866__r6": [
+  "mars-rovers-and-ingenuity-helicopter__r6": [
     {
-      "line": "In 1858, it worked! A message took sixteen hours. Then the cable went silent.",
+      "line": "They landed inside giant airbags, bouncing across the ground like beach balls!",
       "queries": [
-        "Atlantic cable 1858 celebration",
-        "Atlantic cable 1858 fireworks",
-        "Atlantic cable 1858 souvenir"
+        "Mars Exploration Rover airbags",
+        "Mars Pathfinder airbags",
+        "MER airbag test"
       ]
     },
     {
-      "line": "When it broke, they fished it up from two miles deep, with a hook!",
+      "line": "A bigger rover was lowered down on ropes by a flying rocket crane!",
       "queries": [
-        "Great Eastern grappling cable",
-        "grapnel Atlantic cable",
-        "Great Eastern 1866 cable grappling"
+        "Curiosity rover selfie",
+        "Curiosity rover",
+        "sky crane Mars illustration"
       ]
     }
   ],
-  "the-telephone-sound-to-wire-1876__r6": [
+  "rosetta-and-philae-comet-landing-2014__r6": [
     {
-      "line": "On the very same day Bell got his papers in, another inventor came with the same idea!",
+      "line": "Then its battery ran out. Two years later, Rosetta spotted it, stuck in a dark crack.",
       "queries": [
-        "Elisha Gray telephone",
-        "Elisha Gray caveat drawing",
-        "Gray telephone transmitter"
+        "Philae found Rosetta",
+        "Philae lander located",
+        "Philae lander found 2016"
       ]
     },
     {
-      "line": "At a big fair, visitors were amazed to hear voices coming out of a wire!",
+      "line": "At the end, Rosetta gently landed on the comet too, next to its little friend.",
       "queries": [
-        "Centennial Exposition 1876",
-        "Centennial Exposition Philadelphia main building",
-        "Centennial Exhibition 1876 Philadelphia"
+        "Rosetta final image comet",
+        "comet 67P surface close-up",
+        "comet 67P surface Rosetta"
       ]
     }
   ],
-  "muybridge-horse-in-motion-1878__r6": [
+  "rockets-that-land-booster-recovery__r6": [
     {
-      "line": "But cameras then were slow. Anything moving came out as a blur.",
+      "line": "Some even land on a ship, far out in the ocean!",
       "queries": [
-        "motion blur horse",
-        "blurred horse photograph",
-        "motion blur galloping horse"
+        "Falcon 9 droneship landing",
+        "autonomous spaceport drone ship",
+        "drone ship rocket landing"
       ]
     }
   ],
-  "light-bulb-and-war-of-the-currents__r6": [
+  "james-webb-space-telescope-unfolding__r6": [
     {
-      "line": "Then they tried bamboo. It glowed for more than a thousand hours!",
+      "line": "It launched on Christmas Day, far beyond the Moon. Nobody could go there to fix it!",
       "queries": [
-        "bamboo",
-        "bamboo stalks",
-        "bamboo filament lamp"
+        "Ariane 5 JWST launch",
+        "JWST launch Ariane",
+        "Ariane 5 launch"
       ]
     },
     {
-      "line": "Then they built power stations and wires, to bring electricity to homes.",
+      "line": "It sees galaxies so far away, their light set off soon after the universe began!",
       "queries": [
-        "Edison Jumbo dynamo",
-        "Pearl Street Station",
-        "Edison dynamo"
+        "Webb first deep field",
+        "SMACS 0723 Webb",
+        "Webb deep field"
       ]
     }
   ],
-  "eiffel-tower-1889-survival__r6": [
+  "eruption-of-vesuvius-ad-79-pliny__r6": [
     {
-      "line": "Workers climbed high in the wind, fitting the pieces together like a giant puzzle.",
+      "line": "His uncle, an admiral, sailed across the bay with warships, to rescue people.",
       "queries": [
-        "Eiffel Tower construction 1888",
-        "Eiffel Tower under construction",
-        "Tour Eiffel construction 1888"
-      ]
-    }
-  ],
-  "marconi-radio-and-titanic__r6": [
-    {
-      "line": "He built a giant station in England, with tall towers, to send a signal across the ocean.",
-      "queries": [
-        "Poldhu wireless station",
-        "Poldhu Marconi",
-        "Poldhu Cornwall Marconi"
+        "Roman warship relief",
+        "Roman galley",
+        "trireme"
       ]
     },
     {
-      "line": "Soon, ships carried radios, and could call for help. It saved many lives.",
+      "line": "Diggers found bread still in an oven, and drawings people had scratched on the walls!",
       "queries": [
-        "ship wireless room 1912",
-        "Marconi room ship",
-        "ship radio room"
+        "Pompeii carbonized bread",
+        "Pompeii bakery",
+        "Pompeii graffiti"
       ]
     }
   ],
-  "wright-brothers-first-powered-flights-1903__r6": [
+  "sinking-and-recovery-of-the-vasa__r6": [
     {
-      "line": "When they were boys, their father gave them a toy that flew. They never forgot it!",
+      "line": "Sailors ran across the deck to test it. It rocked so much, they had to stop!",
       "queries": [
-        "Penaud helicopter toy",
-        "rubber band helicopter toy",
-        "toy helicopter 19th century"
+        "Vasa upper deck",
+        "Vasa ship deck museum",
+        "Vasa gun deck"
       ]
     },
     {
-      "line": "No one made a light enough engine, so their mechanic built one in six weeks.",
+      "line": "Three hundred years later, a man searching the harbor pulled up a bit of old black wood.",
       "queries": [
-        "Wright Flyer engine",
-        "Wright 1903 engine",
-        "Wright brothers engine replica"
+        "Vasa wreck 1959",
+        "Vasa salvage divers",
+        "Vasa ship hull underwater"
       ]
     }
   ],
-  "panama-canal-construction__r6": [
+  "great-fire-of-london-1666__r6": [
     {
-      "line": "First, a team from France tried. Jungle, mud, and sickness made them give up.",
+      "line": "Sailors blew up houses with gunpowder, to make gaps the fire couldn’t jump.",
       "queries": [
-        "French Panama Canal excavator",
-        "Panama Canal French 1880s",
-        "French canal Panama machinery"
+        "Great Fire of London 1666 painting",
+        "Great Fire of London painting",
+        "Great Fire London Old St Paul"
       ]
     },
     {
-      "line": "Workers blasted a path through the mountains, with dynamite and steam shovels.",
+      "line": "A tall column marks the spot. It is as tall as it is far from the bakery!",
       "queries": [
-        "Culebra Cut 1913",
-        "Culebra Cut construction",
-        "Gaillard Cut construction"
+        "Monument to the Great Fire of London",
+        "The Monument London",
+        "Monument London column"
       ]
     }
   ],
-  "ford-model-t-assembly-line__r6": [
+  "krakatoa-eruption-1883__r6": [
     {
-      "line": "He paid his workers more, so they could buy cars too.",
+      "line": "In America, the sky glowed so red that people called the fire engines!",
       "queries": [
-        "Highland Park Ford Plant 1914 workers",
-        "Ford Highland Park plant",
-        "Ford workers 1910s"
+        "steam fire engine",
+        "horse-drawn fire engine",
+        "fire engine 19th century"
+      ]
+    }
+  ],
+  "san-francisco-earthquake-1906__r6": [
+    {
+      "line": "Lost friends left messages at a fountain. People still meet there every year!",
+      "queries": [
+        "Lotta’s Fountain",
+        "Lotta Fountain San Francisco",
+        "Lotta’s Fountain Market Street"
+      ]
+    }
+  ],
+  "titanic-and-its-sister-ships__r6": [
+    {
+      "line": "Now planes and ships watch for icebergs, and warn other ships.",
+      "queries": [
+        "International Ice Patrol",
+        "International Ice Patrol iceberg",
+        "iceberg North Atlantic aerial"
       ]
     },
     {
-      "line": "For a while, they only came in black, because black paint dried fastest!",
+      "line": "One woman was on all three sister ships when they had accidents, and survived every time!",
       "queries": [
-        "black Ford Model T",
-        "Ford Model T black",
-        "Model T Ford 1920s"
+        "HMHS Britannic",
+        "Britannic hospital ship",
+        "HMHS Britannic painting"
       ]
     }
   ],
-  "breaking-the-sound-barrier-1947__r6": [
+  "mount-st-helens-eruption-1980__r6": [
     {
-      "line": "Engineers built a rocket plane shaped like a bullet, because bullets fly faster than sound.",
+      "line": "Scientists saw its side swelling up. They warned everyone to leave.",
       "queries": [
-        "Bell X-1 Smithsonian",
-        "Bell X-1 museum",
-        "X-1 Glamorous Glennis"
+        "Mount St Helens bulge 1980",
+        "Mount St Helens April 1980",
+        "Mount St Helens north face 1980"
       ]
     },
     {
-      "line": "The pilot had broken ribs! A friend gave him a broom handle to close the door.",
+      "line": "Ash fell on towns far away. In some places, it was dark at noon!",
       "queries": [
-        "broom handle",
-        "broomstick",
-        "wooden broom"
+        "volcanic ash fall street",
+        "Mount St Helens ash Yakima",
+        "ash covered car"
       ]
     }
   ],
-  "punch-cards-jacquard-and-hollerith__r6": [
+  "tilly-smith-2004-tsunami__r6": [
     {
-      "line": "One woven picture needed 24,000 cards!",
+      "line": "Far away, an earthquake under the sea pushed up the water. Giant waves raced across the ocean.",
       "queries": [
-        "Jacquard woven silk portrait",
-        "portrait of Jacquard woven",
-        "woven portrait Jacquard 1839"
+        "2004 Indian Ocean tsunami map",
+        "tsunami propagation Indian Ocean",
+        "Indian Ocean map"
+      ]
+    }
+  ],
+  "miracle-on-the-hudson-2009__r6": [
+    {
+      "line": "The captain also flew gliders, planes with no engines at all!",
+      "queries": [
+        "glider sailplane",
+        "sailplane in flight",
+        "glider flying"
       ]
     },
     {
-      "line": "Ada Lovelace said a machine with cards could weave numbers, the way a loom weaves flowers.",
+      "line": "Before leaving, the captain checked the cabin twice, to make sure no one was left.",
       "queries": [
-        "Babbage Analytical Engine",
-        "Analytical Engine trial model",
-        "Babbage difference engine"
+        "airplane cabin empty",
+        "aircraft cabin aisle",
+        "empty airplane seats"
       ]
     }
   ],
-  "turing-and-enigma-code__r6": [
+  "chilean-mine-rescue-2010__r6": [
     {
-      "line": "The trick: guess some of the words. Weather reports always started the same way!",
+      "line": "They had food for just a few days. Every two days, each got one spoonful of tuna!",
       "queries": [
-        "weather map 1940s",
-        "synoptic chart 1940s",
-        "weather report map"
+        "canned tuna",
+        "tuna can open",
+        "tinned tuna"
       ]
     },
     {
-      "line": "Thousands of people worked there, mostly women. They kept it secret for thirty years!",
+      "line": "Their families waited at the top, in a camp they called Camp Hope.",
       "queries": [
-        "Bletchley Park huts",
-        "Bletchley Park Hut 6",
-        "Bletchley Park Block B"
+        "Campamento Esperanza",
+        "Camp Hope Chile mine",
+        "Chilean flags"
       ]
     }
   ],
-  "vacuum-tubes-to-silicon-chip__r6": [
+  "tham-luang-cave-rescue-2018__r6": [
     {
-      "line": "To give it a new job, people plugged in hundreds of cables by hand!",
+      "line": "Deep inside, their coach taught them to sit quietly and stay calm, to save energy.",
       "queries": [
-        "ENIAC panel",
-        "ENIAC Penn",
-        "ENIAC programming cables"
+        "limestone cave chamber",
+        "cave interior dark",
+        "cave passage mud"
       ]
     },
     {
-      "line": "A phone is millions of times more powerful than that room-sized computer!",
+      "line": "Workers pumped water out of the cave. Farmers let their fields flood, to help.",
       "queries": [
-        "smartphone",
-        "smartphone on table",
-        "mobile phone screen"
-      ]
-    }
-  ],
-  "packet-switching-lo-message-1969__r6": [
-    {
-      "line": "A student typed, while talking on the phone to the other computer’s room.",
-      "queries": [
-        "Boelter Hall UCLA",
-        "Kleinrock Internet Heritage Site",
-        "UCLA Boelter Hall 3420"
-      ]
-    }
-  ],
-  "a-computer-in-every-home__r6": [
-    {
-      "line": "To buy the parts, one sold his van, and the other sold his calculator!",
-      "queries": [
-        "Volkswagen Type 2 1970s",
-        "VW bus",
-        "HP-65 calculator"
-      ]
-    }
-  ],
-  "gps-and-einsteins-clocks__r6": [
-    {
-      "line": "As it came closer, the beeps sounded higher, like a passing ambulance siren!",
-      "queries": [
-        "ambulance",
-        "ambulance siren lights",
-        "Doppler effect diagram"
-      ]
-    },
-    {
-      "line": "Einstein said clocks up high tick a tiny bit faster. GPS has to fix that every day!",
-      "queries": [
-        "gravitational time dilation",
-        "spacetime curvature illustration",
-        "relativity clocks"
-      ]
-    }
-  ],
-  "undersea-fiber-optic-cables__r6": [
-    {
-      "line": "Sharks have even been seen biting the cables!",
-      "queries": [
-        "blue shark",
-        "shark underwater",
-        "shark swimming"
-      ]
-    }
-  ],
-  "world-wide-web-1989__r6": [
-    {
-      "line": "His boss wrote on his idea: “Vague but exciting.” And let him try!",
-      "queries": [
-        "Information Management: A Proposal",
-        "Berners-Lee proposal 1989",
-        "CERN proposal Berners-Lee"
-      ]
-    }
-  ],
-  "how-ai-learns-pretraining-posttraining__r6": [
-    {
-      "line": "First, a computer reads a giant library, guessing the next word, over and over.",
-      "queries": [
-        "library bookshelves",
-        "big library books",
-        "library interior shelves"
-      ]
-    },
-    {
-      "line": "But they still make mistakes. So people check their work!",
-      "queries": [
-        "magnifying glass on paper",
-        "checklist",
-        "proofreading red pen"
+        "flooded rice field",
+        "rice paddy flooded",
+        "water pump hose"
       ]
     }
   ]
