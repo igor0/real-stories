@@ -5158,7 +5158,7 @@ window.STORIES = [
         "File:Jacquard loom, 6 of 6.jpg"
       ],
       [
-        "File:Panel of lace-patterned silk MET DP266807.jpg"
+        "File:Jacquard loom cards.jpg"
       ],
       [
         "File:Jacquard Joseph Marie woven silk.jpg"
