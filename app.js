@@ -148,12 +148,26 @@
       (pic.sourceUrl ? ' (<a href="' + esc(pic.sourceUrl) + '" target="_blank" rel="noopener">source</a>)' : '');
   }
 
+  // Read-aloud mode shows the grown-up text under each picture; pictures mode shows only the children's lines.
+  function getMode() { try { return localStorage.getItem('rs-mode') || 'read'; } catch (e) { return 'read'; } }
+  function setMode(m) { try { localStorage.setItem('rs-mode', m); } catch (e) {} }
+
+  function pictureHtml(p, eager) {
+    if (!p) return '';
+    var w = p.width || 4, h = p.height || 3;
+    // Reserve the picture's space before it loads, so the text below doesn't jump.
+    var box = 'width:min(100%, calc(22rem * ' + (w / h).toFixed(4) + '));aspect-ratio:' + w + ' / ' + h;
+    return '<div class="sp-picture"><span class="kid-frame" style="' + box + '">' +
+      '<img src="' + esc(p.thumbUrl || p.url) + '" data-big="' + esc(bigUrl(p)) + '" alt="' + esc(p.description || '') + '"' + (eager ? '' : ' loading="lazy"') + ' />' +
+      '<span class="zoom-hint" aria-hidden="true">⤢</span></span></div>';
+  }
+
   function renderStory(s) {
     var c = chapterByName[s.chapter];
     var pos = c.stories.indexOf(s);
-    var prev = c.stories[pos - 1] || null;
     var next = c.stories[pos + 1] || null;
     var kids = s.kids || [];
+    var grown = s.grown || [];
     var storyPic = storyPicture(s);
 
     // A picture for each children's page; without those, the story picture goes on page 1.
@@ -165,124 +179,63 @@
     var credits = [];
     function addCredit(pic, label) { if (pic) credits.push('<li>' + label + ': ' + creditHtml(pic) + '</li>'); }
 
-    // The last page of the children's book points to the next story in the chapter.
-    var endPage = next
-      ? '<div class="kid-page kid-end" hidden><p class="kid-end-label">Next story</p>' +
-          tile(storyLink(next), coverPicture(next), next.title, next.when, 'tile-big') + '</div>'
-      : '<div class="kid-page kid-end" hidden><p class="kid-end-label">The end of ' + esc(c.name) + '</p>' +
+    var pagesHtml = kids.map(function (line, i) {
+      var p = pagePics[i];
+      addCredit(p, 'Picture ' + (i + 1));
+      return '<section class="sp">' +
+        pictureHtml(p, i < 2) +
+        '<p class="sp-kid">' + esc(line) + '</p>' +
+        (grown[i] ? '<div class="sp-grown">' + [].concat(grown[i]).map(function (t) { return '<p>' + esc(t) + '</p>'; }).join('') + '</div>' : '') +
+      '</section>';
+    }).join('');
+
+    // Stories not yet split per picture keep their grown-up story in one piece, after the pictures.
+    var restHtml = grown.length ? '' :
+      '<div class="sp-grown sp-whole">' + (s.story || []).map(function (t) { return '<p>' + esc(t) + '</p>'; }).join('') + '</div>';
+
+    var endHtml = next
+      ? '<div class="sp-end"><p class="sp-end-label">Next story</p>' + tile(storyLink(next), coverPicture(next), next.title, next.when, 'tile-big') + '</div>'
+      : '<div class="sp-end"><p class="sp-end-label">The end of ' + esc(c.name) + '</p>' +
           tile(chapterLink(c), chapterCover(c), 'Back to ' + c.name, c.stories.length + ' stories', 'tile-big') + '</div>';
 
-    var bookHtml = '';
-    if (kids.length) {
-      bookHtml =
-        '<section class="kid-book" aria-label="Story pages">' +
-          '<div class="kid-controls">' +
-            '<button type="button" class="kid-turn" id="kidPrev" aria-label="Previous page"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>' +
-            '<span class="kid-dots" id="kidDots" aria-hidden="true">' +
-              kids.map(function () { return '<span class="kid-dot"></span>'; }).join('') +
-              '<span class="kid-dot kid-dot-end" title="Next story"></span>' +
-            '</span>' +
-            '<button type="button" class="kid-turn" id="kidNext" aria-label="Next page"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>' +
-          '</div>' +
-          '<div class="kid-pages" id="kidPages">' +
-            kids.map(function (line, i) {
-              var p = pagePics[i];
-              addCredit(p, 'Page ' + (i + 1));
-              return '<div class="kid-page"' + (i ? ' hidden' : '') + '>' +
-                '<div class="kid-picture">' +
-                  (p ? '<span class="kid-frame"><img src="' + esc(p.thumbUrl || p.url) + '" data-big="' + esc(bigUrl(p)) + '" alt="' + esc(p.description || '') + '"' + (i ? ' loading="lazy"' : '') + ' />' +
-                    '<span class="zoom-hint" aria-hidden="true">⤢</span></span>' : '') +
-                '</div>' +
-                '<p class="kid-line">' + esc(line) + '</p>' +
-              '</div>';
-            }).join('') +
-            endPage +
-          '</div>' +
-        '</section>';
-    } else if (storyPic) {
-      addCredit(storyPic, 'Picture');
-      bookHtml = '<div class="kid-picture solo"><img src="' + esc(storyPic.thumbUrl || storyPic.url) + '" alt="' + esc(storyPic.description || '') + '" /></div>';
-    }
-
-    var pager =
-      '<nav class="story-pager" aria-label="More stories">' +
-        (prev
-          ? '<a class="pager-link prev" href="' + storyLink(prev) + '"><span>← Previous story</span>' + esc(prev.title) + '</a>'
-          : '<a class="pager-link prev" href="' + chapterLink(c) + '"><span>← Chapter</span>' + esc(c.name) + '</a>') +
-        (next
-          ? '<a class="pager-link next" href="' + storyLink(next) + '"><span>Next story →</span>' + esc(next.title) + '</a>'
-          : '<a class="pager-link next" href="#/"><span>All topics →</span>Real Stories</a>') +
-      '</nav>';
-
+    var mode = getMode();
     show(
-      '<nav class="topbar">' +
-        '<a class="back" href="' + chapterLink(c) + '">← ' + esc(c.name) + '</a>' +
-      '</nav>' +
+      '<a class="close" href="' + chapterLink(c) + '" aria-label="Close story">' +
+        '<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg></a>' +
       '<header class="story-title">' +
         '<h1>' + esc(s.title) + '</h1>' +
         '<p class="when">' + esc(s.when) + '</p>' +
+        '<div class="mode-switch" role="group" aria-label="How to read">' +
+          '<button type="button" data-mode="pictures">Pictures</button>' +
+          '<button type="button" data-mode="read">Read aloud</button>' +
+        '</div>' +
       '</header>' +
-      bookHtml +
-      '<article class="grown-up">' +
-        (s.story || []).map(function (p) { return '<p>' + esc(p) + '</p>'; }).join('') +
-      '</article>' +
-      pager +
+      '<div class="story-pages" id="storyPages">' + pagesHtml + restHtml + '</div>' +
+      endHtml +
       (credits.length
         ? '<details class="credits"><summary>Picture credits</summary><ul>' + credits.join('') + '</ul></details>'
         : ''),
       s.title
     );
+    app.classList.add('story-page');
 
-    if (kids.length) setUpBook(kids.length);
-  }
-
-  function setUpBook(count) {
-    var pagesEl = document.getElementById('kidPages');
-    var pages = pagesEl.querySelectorAll('.kid-page');
-    var prev = document.getElementById('kidPrev');
-    var next = document.getElementById('kidNext');
-    var dots = document.getElementById('kidDots').children;
-    var current = 0;
-
-    var last = pages.length - 1; // the "next story" page after the story's own pages
-
-    function go(i) {
-      current = Math.max(0, Math.min(last, i));
-      for (var n = 0; n < pages.length; n++) pages[n].hidden = n !== current;
-      for (var d = 0; d < dots.length; d++) dots[d].classList.toggle('on', d === current);
-      prev.disabled = current === 0;
-      next.disabled = current === last;
-      // On the story's last page, the forward button invites you on to the next story.
-      next.classList.toggle('to-next-story', current === count - 1);
-      next.setAttribute('aria-label', current === count - 1 ? 'Next story' : 'Next page');
+    function applyMode(m) {
+      app.classList.toggle('mode-pictures', m === 'pictures');
+      app.querySelectorAll('.mode-switch button').forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.mode === m)); });
     }
-
-    prev.addEventListener('click', function () { go(current - 1); });
-    next.addEventListener('click', function () { go(current + 1); });
-
-    // Tap the right two-thirds of the page to turn forward, the left third to go back.
-    pagesEl.addEventListener('click', function (e) {
-      if (e.target.closest('a')) return; // the next-story tile is a link
-      var pic = e.target.closest('.kid-picture');
-      if (pic && pic.querySelector('img')) { openLightbox(pic.querySelector('img')); return; }
-      var rect = pagesEl.getBoundingClientRect();
-      go(e.clientX - rect.left > rect.width / 3 ? current + 1 : current - 1);
+    applyMode(mode);
+    app.querySelector('.mode-switch').addEventListener('click', function (e) {
+      var b = e.target.closest('button');
+      if (!b) return;
+      setMode(b.dataset.mode);
+      applyMode(b.dataset.mode);
     });
-
-    // Swipe on touch screens.
-    var startX = null;
-    pagesEl.addEventListener('touchstart', function (e) { startX = e.touches[0].clientX; }, { passive: true });
-    pagesEl.addEventListener('touchend', function (e) {
-      if (startX === null) return;
-      var dx = e.changedTouches[0].clientX - startX;
-      if (Math.abs(dx) > 40) { go(dx < 0 ? current + 1 : current - 1); e.preventDefault(); }
-      startX = null;
+    document.getElementById('storyPages').addEventListener('click', function (e) {
+      var img = e.target.closest('.sp-picture') && e.target.closest('.sp-picture').querySelector('img');
+      if (img) openLightbox(img);
     });
-
-    go(0);
   }
 
-  // A bigger copy of a Wikimedia picture, for looking closely.
   function bigUrl(p) {
     var t = p.thumbUrl || p.url;
     if (/\/\d+px-/.test(t) && p.width > 960) return t.replace(/\/\d+px-/, '/' + (p.width >= 1920 ? 1920 : 1280) + 'px-');
@@ -326,9 +279,6 @@
 
   document.addEventListener('keydown', function (e) {
     if (box) { if (e.key === 'Escape') closeLightbox(); return; }
-    if (!document.getElementById('kidPages')) return;
-    if (e.key === 'ArrowRight') document.getElementById('kidNext').click();
-    if (e.key === 'ArrowLeft') document.getElementById('kidPrev').click();
   });
 
   // ---------- Routing ----------
