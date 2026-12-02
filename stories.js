@@ -55,864 +55,6 @@ window.CHAPTERS = window.SHELVES.reduce(function (all, shelf) { return all.conca
 
 window.STORIES = [
   {
-    "id": "william-harvey-heart-1628",
-    "connectsTo": [],
-    "imageArticles": [],
-    "kids": [
-      "Put your hand on your chest. Can you feel your heart beating?",
-      "Long ago, doctors thought blood was made in the body and then used up.",
-      "A doctor named William Harvey studied hearts, and saw that the heart is a pump.",
-      "He worked out that the heart pumps too much blood for it to be used up.",
-      "With a band on someone’s arm, he showed blood flows only one way, back to the heart.",
-      "The same blood goes around and around your body, all day long!"
-    ],
-    "kidPictures": [
-      [
-        "File:Heart anterior normal anatomy.jpg"
-      ],
-      [
-        "File:Galen detail.jpg"
-      ],
-      [
-        "File:'De Motu Cordis', by William Harvey, Frankfurt, Germany, 162 Wellcome L0060483.jpg"
-      ],
-      [
-        "File:Circulation of blood through the heart.png"
-      ],
-      [
-        "File:William Harvey, De Motu Cordis- valves in veins (11291149393).jpg"
-      ],
-      [
-        "File:Sankey diagram human circulatory system esp.png"
-      ]
-    ],
-    "story": [
-      "Put your hand on your chest, and you can feel your heart beating. It beats about a hundred thousand times every day. But what is it doing? For about 1,400 years, doctors in Europe and the Middle East followed the ideas of a famous Greek doctor named Galen. He taught that blood was made fresh in the liver from the food we eat, flowed out to the body, and was used up there, like water soaking into a garden.",
-      "William Harvey was an English doctor who served King James I and King Charles I. He studied hearts in every animal he could, from fish and frogs to snakes and deer, and he watched the slow-beating hearts of cold animals, which were easier to see. He became convinced that the heart is a pump, squeezing blood out with every beat.",
-      "Then he did a simple calculation. He estimated how much blood the heart pushes out with each beat, and multiplied by the number of beats. The answer was astonishing: in just an hour, the heart pumps out more blood than the weight of a whole person. Nobody could eat enough food to make that much new blood every hour. So the blood couldn’t be used up. It must go round and round, the same blood, again and again.",
-      "He showed it with a clever experiment you can see on your own arm. He tied a band around a person’s upper arm. The veins below the band swelled up, because blood was flowing into the arm but couldn’t get back. When he pressed his finger along a vein, he found the blood would only flow one way, toward the heart. Little valves inside the veins work like one-way doors.",
-      "In 1628 Harvey published his discovery in a short book, On the Motion of the Heart and Blood. Many doctors refused to believe it, and Harvey said he lost patients because people thought he was crazy. But over time, the evidence won. One piece was missing: how did blood get from the arteries, carrying it out, to the veins, bringing it back? Harvey guessed there must be tiny passages. In 1661, after his death, the Italian scientist Marcello Malpighi saw them with a microscope: tiny tubes thinner than a hair, called capillaries.",
-      "Today we know your heart pumps blood out through arteries to every part of your body, carrying oxygen and food, and veins bring it back to the heart and lungs to pick up more. The whole trip takes about a minute."
-    ],
-    "title": "How Blood Goes Around",
-    "chapter": "Medicine",
-    "year": 1628,
-    "when": "1628",
-    "sources": [
-      {
-        "title": "William Harvey",
-        "url": "https://en.wikipedia.org/wiki/William_Harvey"
-      },
-      {
-        "title": "De Motu Cordis",
-        "url": "https://en.wikipedia.org/wiki/De_Motu_Cordis"
-      }
-    ]
-  },
-  {
-    "id": "james-lind-scurvy-1747",
-    "title": "The Sailors Who Needed Oranges",
-    "chapter": "Medicine",
-    "year": 1747,
-    "when": "1747",
-    "kids": [
-      "Long ago, sailors spent months and months at sea.",
-      "There was no fresh food, only hard, dry biscuits.",
-      "Many sailors got sick with a sickness called scurvy.",
-      "A ship’s doctor named James Lind tried giving them different foods.",
-      "The sailors who ate oranges and lemons got better fast!",
-      "Fruit has vitamin C, which keeps us healthy."
-    ],
-    "kidPictures": [
-      [
-        "File:Lady Penrhyn (sailing ship).jpg"
-      ],
-      [
-        "File:SU-1 Hardtack 9048.jpg"
-      ],
-      [
-        "File:James Lind-conqueror of scurvy.jpg"
-      ],
-      [
-        "File:James Lind by Chalmers.jpg"
-      ],
-      [
-        "File:Citrus fruits.jpg"
-      ],
-      [
-        "File:20241117 Fruit Platter anagoria.jpg"
-      ]
-    ],
-    "story": [
-      "Three hundred years ago, the most dangerous thing about a long sea voyage was not storms or battles. It was a sickness called scurvy. After a few months without fresh food, sailors grew tired and weak, their gums bled, and old wounds opened up again. On some voyages, more than half the crew died of it.",
-      "Nobody knew what caused scurvy, so everyone had a favourite cure. In 1747, a Scottish ship’s surgeon named James Lind decided to test the cures instead of guessing. Aboard the warship HMS Salisbury, he took twelve sailors who all had scurvy, gave them the same meals, and split them into six pairs.",
-      "Each pair got one extra treatment every day: cider, a few drops of a weak acid, vinegar, seawater, a spicy paste, or two oranges and a lemon. Within six days, one of the two sailors eating citrus fruit was fit for duty again, and the other was well enough to help nurse the rest. The others barely improved.",
-      "Comparing treatments side by side like this, with everything else kept the same, is called a fair test, and Lind’s is one of the first we know of. But he didn’t understand why the fruit worked, and the navy was slow to act. It took nearly fifty years before British sailors were given lemon juice every day. Much later, in the 1930s, scientists found the reason: fresh fruit contains vitamin C, which our bodies need and cannot make."
-    ],
-    "connectsTo": [
-      "magellan-voyage-1519",
-      "captain-cook-transit-of-venus-and-tupaia"
-    ],
-    "sources": [
-      {
-        "label": "Wikipedia — James Lind",
-        "url": "https://en.wikipedia.org/wiki/James_Lind"
-      },
-      {
-        "label": "Wikipedia — Scurvy",
-        "url": "https://en.wikipedia.org/wiki/Scurvy"
-      }
-    ],
-    "imageArticles": [
-      "James Lind"
-    ]
-  },
-  {
-    "id": "smallpox-jenner-to-1977",
-    "title": "How We Got Rid of Smallpox",
-    "chapter": "Medicine",
-    "year": 1796,
-    "when": "1796–1977",
-    "kids": [
-      "Long ago, a sickness called smallpox spread all over the world.",
-      "Milkmaids sometimes caught cowpox from their cows. It was like smallpox, but much milder.",
-      "People noticed: milkmaids who had had cowpox never caught smallpox!",
-      "Doctor Jenner gave cowpox to a boy named James.",
-      "James never got smallpox. It was the first vaccine!",
-      "Health workers took the vaccine everywhere. In 1977, smallpox was gone!"
-    ],
-    "kidPictures": [
-      [
-        "File:1794 Samuel Dunn Wall Map of the World in Hemispheres - Geographicus - World2-dunn-1794.jpg"
-      ],
-      [
-        "File:George Morland (1763-1804) - Cowherd and Milkmaid - N02640 - National Gallery.jpg"
-      ],
-      [
-        "File:Johann Georg Pforr - A landscape with a young woman milking a cow.jpg"
-      ],
-      [
-        "File:Edward Jenner vaccinating a boy. Oil painting by E.-E. Hille Wellcome L0029094 (cropped).jpg"
-      ],
-      [
-        "File:Statue of Edward Jenner - geograph.org.uk - 1452436.jpg"
-      ],
-      [
-        "File:United Nations 1978 Postage Stamp - Global Smallpox Eradication.png"
-      ]
-    ],
-    "story": [
-      "For thousands of years, smallpox was one of the most feared sicknesses on Earth. It spread from person to person, covered the body in painful spots, and killed about three out of every ten people who caught it. Those who survived were often left with scars.",
-      "In the English countryside, people had noticed something curious. Milkmaids often caught cowpox, a mild sickness, from the cows they milked, and afterwards they never seemed to get smallpox. A country doctor named Edward Jenner decided to test this. In May 1796, he took a little material from a cowpox sore on the hand of a milkmaid named Sarah Nelmes and scratched it into the arm of James Phipps, the eight-year-old son of his gardener. James had a slight fever and recovered.",
-      "Weeks later, Jenner exposed James to smallpox itself. James did not get sick. Jenner called his method vaccination, from vacca, the Latin word for cow. Every vaccine we have today takes its name from those cows.",
-      "Vaccination spread around the world, but smallpox didn’t give up easily. In the 1960s and 1970s, health workers began a worldwide campaign: whenever a case appeared, they found everyone nearby and vaccinated them, closing a ring around the sickness. In October 1977, a hospital cook in Somalia named Ali Maow Maalin caught smallpox. He recovered, and he was the last person in the world to catch it naturally. In 1980, smallpox was declared gone for good, the first human disease ever wiped out."
-    ],
-    "connectsTo": [
-      "pasteur-rabies-joseph-meister-1885",
-      "polio-vaccine-salk-1954",
-      "tenochtitlan-and-cortes-1519-1521"
-    ],
-    "sources": [
-      {
-        "label": "Wikipedia — Edward Jenner",
-        "url": "https://en.wikipedia.org/wiki/Edward_Jenner"
-      },
-      {
-        "label": "Wikipedia — Eradication of smallpox",
-        "url": "https://en.wikipedia.org/wiki/Eradication_of_smallpox"
-      }
-    ],
-    "imageArticles": [
-      "Edward Jenner"
-    ]
-  },
-  {
-    "id": "laennec-stethoscope-1816",
-    "connectsTo": [],
-    "imageArticles": [],
-    "kids": [
-      "Long ago, doctors listened to people’s hearts with an ear on their chest.",
-      "Doctor Laennec remembered children playing with a long piece of wood.",
-      "One scratched one end. The other could hear it at the far end!",
-      "He rolled up some paper into a tube, and listened to a heart through it.",
-      "He could hear much better! He made a wooden one, called a stethoscope.",
-      "Today, doctors still listen to your heart with a stethoscope."
-    ],
-    "kidPictures": [
-      [
-        "File:Egbert van Heemskerck II (1634-1635-1704) - Interior with a Doctor, an Assistant, an Old Woman and a Girl - 44706i - Wellcome Collection.jpg"
-      ],
-      [
-        "File:Two children playing with a dog.jpg"
-      ],
-      [
-        "File:Pine log cross-sections, Teutendorf, 2016-09-17.jpg"
-      ],
-      [
-        "File:Laennec - Théobald Chartran.jpg"
-      ],
-      [
-        "File:Stethoscope, Laennac type. Wellcome M0003245.jpg"
-      ],
-      [
-        "File:2023 Stetoskop.jpg"
-      ]
-    ],
-    "story": [
-      "Two hundred years ago, doctors had very few ways to find out what was wrong inside a person’s chest. They could ask questions, look, feel the pulse, and tap the chest to hear whether it sounded hollow or full. Sometimes they pressed an ear right against the patient’s chest to listen to the heart and lungs.",
-      "René Laennec was a young doctor at a hospital in Paris. He was also a skilled flute player and woodworker. One day in 1816, a young woman came to him with chest pains. Tapping her chest didn’t tell him much, and he felt it would be awkward and impolite to put his ear on a young woman’s chest.",
-      "Then he remembered something he had seen while walking through the courtyard of the Louvre palace: children playing with a long piece of wood. One child scratched one end of the wood with a pin, and another child, with an ear pressed to the other end, could hear the scratch clearly. Sound travels well through solid things.",
-      "Laennec took a few sheets of paper, rolled them up tightly into a tube, and put one end on the patient’s chest and the other to his ear. He was amazed: he could hear her heartbeat much more clearly than he ever had with his ear alone.",
-      "He spent the next three years making better tubes out of wood, and listening carefully to the chests of hundreds of patients. He learned to recognize the different sounds of healthy and sick hearts and lungs, the crackles, wheezes and rattles, and he checked his findings against what was found in patients who died. He named his invention the stethoscope, from Greek words meaning \"chest\" and \"to look\": a way to look inside the chest with your ears. In 1819 he published a book about it, and doctors everywhere began to use it.",
-      "Laennec’s stethoscope was a single wooden tube. Later inventors added rubber tubes and two earpieces, making the stethoscope doctors wear around their necks today. When a doctor listens to your chest and says \"breathe in,\" they are doing what Laennec did with his rolled-up paper."
-    ],
-    "title": "Listening to the Heart",
-    "chapter": "Medicine",
-    "year": 1816,
-    "when": "1816",
-    "sources": [
-      {
-        "title": "René Laennec",
-        "url": "https://en.wikipedia.org/wiki/René_Laennec"
-      },
-      {
-        "title": "Stethoscope",
-        "url": "https://en.wikipedia.org/wiki/Stethoscope"
-      }
-    ]
-  },
-  {
-    "id": "ether-day-1846",
-    "title": "The Day Surgery Stopped Hurting",
-    "chapter": "Medicine",
-    "year": 1846,
-    "when": "1846",
-    "kids": [
-      "Long ago, people were wide awake during operations. Ouch!",
-      "A dentist named William Morton made a glass jar for a gas called ether.",
-      "A patient breathed in the ether and fell into a deep sleep.",
-      "The doctors operated, and he didn’t feel a thing!",
-      "Today, people sleep through operations, and don’t feel any pain."
-    ],
-    "kidPictures": [
-      [
-        "File:BLW 19th Century Operating Table.jpg"
-      ],
-      [
-        "File:Copy of Morton's inhaler, England, 1870-1920 Wellcome L0058159.jpg"
-      ],
-      [
-        "File:Morton Ether 1846.jpg"
-      ],
-      [
-        "File:Ether Day, or The First Operation with Ether by Robert C. Hinckley.jpg"
-      ],
-      [
-        "File:Inside the Ether Dome at Massachusetts General Hospital.jpg"
-      ]
-    ],
-    "story": [
-      "Imagine needing an operation and being wide awake for it. Before 1846, that is how surgery worked. Patients were held down, and the best surgeons were the fastest ones, because every second hurt. Many people chose to stay sick rather than face the knife.",
-      "A Boston dentist named William Morton had been experimenting with ether, a liquid whose vapour could make people unconscious. He asked to show it in front of the doctors at Massachusetts General Hospital. On October 16, 1846, in a round operating room under a high dome, a young man named Edward Gilbert Abbott waited to have a lump removed from his neck. Morton arrived late, still fixing the glass flask he would use.",
-      "Abbott breathed the ether vapour and drifted into a deep sleep. The surgeon, John Collins Warren, began to operate, and Abbott didn’t cry out or move. When he woke, he said he had felt hardly anything. Warren turned to the doctors packed into the seats and said, \"Gentlemen, this is no humbug,\" meaning it was no trick.",
-      "News spread across the Atlantic within weeks, and soon surgeons everywhere were putting patients to sleep before operating. Today, anyone who needs an operation is given medicine so they sleep through it or feel nothing, and doctors who specialize in this are called anesthesiologists. The room where it happened is still at the hospital, and people call it the Ether Dome."
-    ],
-    "connectsTo": [
-      "semmelweis-handwashing-childbed-fever"
-    ],
-    "sources": [
-      {
-        "label": "Wikipedia — Ether Dome",
-        "url": "https://en.wikipedia.org/wiki/Ether_Dome"
-      },
-      {
-        "label": "Wikipedia — William T. G. Morton",
-        "url": "https://en.wikipedia.org/wiki/William_T._G._Morton"
-      }
-    ],
-    "imageArticles": [
-      "Ether Dome"
-    ]
-  },
-  {
-    "id": "semmelweis-handwashing-childbed-fever",
-    "title": "Why Doctors Wash Their Hands",
-    "chapter": "Medicine",
-    "year": 1847,
-    "when": "1847",
-    "kids": [
-      "In a big hospital in Vienna, many new mothers got sick.",
-      "In one room, far more mothers got sick than in the other.",
-      "Doctor Semmelweis wanted to find out why.",
-      "Germs were travelling on the doctors’ hands.",
-      "So he made every doctor wash their hands.",
-      "After that, far fewer mothers got sick."
-    ],
-    "kidPictures": [
-      [
-        "File:Wiener AKH zur Zeit der Eroffnung im Jahre 1784.jpg"
-      ],
-      [
-        "File:Hedon Road Maternity Hospital in Kingston upon Hull.jpg"
-      ],
-      [
-        "File:Monument à la gloire de Semmelweis à BUDAPEST.jpg"
-      ],
-      [
-        "File:Methicillin-Resistant Staphylococcus Aureus (MRSA) Bacteria colorized scanning electron micrograph - 11.jpg"
-      ],
-      [
-        "File:Washing hands with soap (1).jpg"
-      ],
-      [
-        "File:Wilhelm Alexander Meyerheim Mother and baby in an interior.jpg"
-      ]
-    ],
-    "story": [
-      "In the 1840s, the big hospital in Vienna had two rooms where mothers gave birth. In one, the babies were delivered by midwives. In the other, they were delivered by doctors and medical students. Strangely, in the doctors’ room, about one mother in ten caught a deadly fever, far more than in the midwives’ room. Women begged not to be sent there.",
-      "A young doctor named Ignaz Semmelweis was determined to find out why. He checked everything: the beds, the food, even the way the priest walked through the wards. Nothing explained it.",
-      "Then, in 1847, a doctor friend of his cut his finger while studying a body in the hospital’s autopsy room, and soon died of an illness that looked just like the mothers’ fever. Semmelweis had his clue. The doctors and students went straight from the autopsy room to the mothers, and something invisible was travelling on their hands. The midwives never went to the autopsy room.",
-      "Semmelweis ordered every doctor to scrub their hands in a strong chlorine solution before touching a mother. Deaths in the doctors’ room fell sharply, to about the same as in the midwives’ room. Yet many doctors refused to believe him, partly because nobody had yet discovered germs. It took another twenty years, and the work of scientists like Louis Pasteur, before the world understood what Semmelweis had seen. That is why doctors and nurses wash their hands so carefully today."
-    ],
-    "connectsTo": [
-      "london-cholera-1854",
-      "pasteur-rabies-joseph-meister-1885",
-      "florence-nightingale-hospital-reform",
-      "ether-day-1846"
-    ],
-    "sources": [
-      {
-        "label": "Wikipedia — Ignaz Semmelweis",
-        "url": "https://en.wikipedia.org/wiki/Ignaz_Semmelweis"
-      }
-    ],
-    "imageArticles": [
-      "Vienna General Hospital"
-    ]
-  },
-  {
-    "id": "london-cholera-1854",
-    "title": "The Water Pump That Made People Sick",
-    "chapter": "Medicine",
-    "year": 1854,
-    "when": "1854",
-    "kids": [
-      "One summer in London, many people suddenly got very sick.",
-      "Most doctors thought bad smells made people sick.",
-      "Doctor John Snow thought the water from the street pumps was to blame.",
-      "Almost all the sick families drank from one pump on Broad Street.",
-      "The town took the handle off the pump.",
-      "Doctor Snow was right. Today, cities keep their water clean."
-    ],
-    "kidPictures": [
-      [
-        "File:Rookery St Giles.jpg"
-      ],
-      [
-        "File:111418-25-History-Poverty-Victorian-England-London-768x989.jpg"
-      ],
-      [
-        "File:Victorian Water Pump - Queen Square, WC1 - geograph.org.uk - 2356566.jpg"
-      ],
-      [
-        "File:Snow-cholera-map-1.jpg"
-      ],
-      [
-        "File:John Snow memorial and pub.jpg"
-      ],
-      [
-        "File:Providing clean, safe water (7179618715).jpg"
-      ]
-    ],
-    "story": [
-      "At the end of August 1854, a terrible sickness called cholera swept through Soho, a crowded part of London. People who felt fine in the morning were dangerously ill by the afternoon, and within days hundreds of people living near Broad Street had died.",
-      "Most doctors believed cholera spread through \"miasma,\" the bad-smelling air that hung over dirty streets. A doctor named John Snow disagreed. Cholera attacked the stomach, not the lungs, so he thought people must be swallowing it, most likely in their water.",
-      "Few homes had taps in those days. Families carried buckets to iron hand pumps on the street corners. Snow went door to door, asking where each sick family got its water, and almost every trail led to one pump on Broad Street.",
-      "Two puzzles nearly spoiled his idea. First, a brewery right next to the pump had about seventy workers, and none of them died. Snow found that the brewery had its own well, and the workers mostly drank beer. Second, a widow living miles away, in a clean part of London, died of cholera. Snow learned that she had once lived near Broad Street and liked the taste of its water so much that a cart brought her bottles of it every day. Both puzzles pointed back to the pump.",
-      "On September 7, Snow showed his findings to the local officials, and the next day they took the handle off the pump. The outbreak was already fading, partly because so many people had fled. But later, workers found a leaking cesspit just a few feet from the well. Snow had been right, and his careful detective work is one reason cities today keep sewage far away from drinking water."
-    ],
-    "connectsTo": [
-      "great-stink-london-sewers-1858",
-      "semmelweis-handwashing-childbed-fever"
-    ],
-    "sources": [
-      {
-        "label": "UCLA Fielding School of Public Health — John Snow Archive",
-        "url": "https://www.ph.ucla.edu/epi/snow.html"
-      },
-      {
-        "label": "Wikipedia — 1854 Broad Street cholera outbreak",
-        "url": "https://en.wikipedia.org/wiki/1854_Broad_Street_cholera_outbreak"
-      }
-    ],
-    "imageArticles": [],
-    "images": [
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/2/27/Snow-cholera-map-1.jpg",
-        "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/Snow-cholera-map-1.jpg/640px-Snow-cholera-map-1.jpg",
-        "width": 2493,
-        "height": 2352,
-        "caption": "John Snow's spot map (drawn for his report after the outbreak): black bars stack up near the Broad Street pump.",
-        "credit": "John Snow (1854), Public domain",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Snow-cholera-map-1.jpg"
-      }
-    ]
-  },
-  {
-    "id": "florence-nightingale-hospital-reform",
-    "title": "The Nurse with the Lamp",
-    "chapter": "Medicine",
-    "year": 1854,
-    "when": "1854",
-    "kids": [
-      "Soldiers were hurt and sick in a war far from home.",
-      "They were sent to a big hospital, but it was so dirty that many got even sicker.",
-      "Florence Nightingale and her nurses cleaned and cared for them, day and night.",
-      "But the real danger was hidden under the hospital: broken drains.",
-      "Workers fixed the drains and let in fresh air. Soon, far fewer soldiers died.",
-      "Florence’s chart showed that dirt had killed more soldiers than battles.",
-      "Since then, hospitals everywhere have worked hard to stay clean."
-    ],
-    "kidPictures": [
-      [
-        "File:The Crimean War 1854-1856 Q69792.jpg"
-      ],
-      [
-        "File:'One of the wards in the hospital at Scutari'. Wellcome M0007724 - restoration, cropped.jpg"
-      ],
-      [
-        "File:Florence Nightingale. Coloured lithograph. Wellcome V0006579.jpg"
-      ],
-      [
-        "File:Sketch of the Barrack Hospital, Scutari Wellcome L0017911.jpg"
-      ],
-      [
-        "File:New Barrack-Hospital at Scutari. Wellcome L0000970.jpg"
-      ],
-      [
-        "File:Nightingale-mortality.jpg"
-      ],
-      [
-        "File:\"Florence Nightingale\" ward, St. Thomas's Hospital Wellcome L0014151.jpg"
-      ]
-    ],
-    "story": [
-      "In 1854, Britain was at war in Crimea, on the far side of the Black Sea. Wounded and sick soldiers were shipped across the sea to a huge army hospital at Scutari, in what is now Istanbul. They were sent there to get better. Instead, the hospital was one of the most dangerous places they could be.",
-      "The building sat on top of broken, clogged sewers, and the smell filled the wards. Men lay in their filthy uniforms, crawling with lice, often without blankets or proper food. Sicknesses like cholera and dysentery spread from bed to bed. In the worst month of that winter, about four in every ten soldiers brought to the hospital died there.",
-      "Florence Nightingale arrived that November with thirty-eight nurses. The army doctors didn’t want them at first, but soon there were far too many patients to turn help away. The nurses scrubbed floors, set up a laundry and a kitchen, and bought shirts, blankets and food with money sent from home. At night Nightingale walked the long, dark corridors with a lamp, checking on the men, and the soldiers called her \"the Lady with the Lamp.\"",
-      "Even so, soldiers kept dying all that winter. The real killer was hidden in the building itself. In March 1855, a team of engineers sent by the government arrived. They flushed out the sewers, cleaned up the water supply, whitewashed the walls and opened up the wards to fresh air. Within a few months, deaths at the hospital fell to a small fraction of what they had been.",
-      "After the war, Nightingale studied the army’s records with a statistician named William Farr, and the numbers told a shocking story. Far more soldiers had died from diseases spread by dirt than from wounds in battle, including many in her own hospital. She turned the numbers into colourful circle diagrams so that anyone could see it at a glance, and used them to persuade the Queen and the government to change how army hospitals were built and run.",
-      "She also founded a school to train nurses, and nursing became a respected profession. Her rules sound simple now: fresh air, clean water, working drains, cleanliness and light. In her time, they saved thousands of lives, and hospitals still follow them today."
-    ],
-    "connectsTo": [
-      "semmelweis-handwashing-childbed-fever"
-    ],
-    "sources": [
-      {
-        "label": "Wikipedia — Florence Nightingale",
-        "url": "https://en.wikipedia.org/wiki/Florence_Nightingale"
-      }
-    ],
-    "imageArticles": [
-      "Selimiye Barracks"
-    ]
-  },
-  {
-    "id": "pasteur-swan-neck-flasks",
-    "connectsTo": [],
-    "imageArticles": [],
-    "kids": [
-      "Leave soup out for a few days, and it gets full of germs.",
-      "Long ago, people thought germs just popped up out of nothing.",
-      "Louis Pasteur boiled some broth in flasks with long, bendy necks.",
-      "Germs from the air got stuck in the bend, and the broth stayed clear!",
-      "When he broke the neck, germs got in, and the broth went cloudy.",
-      "So germs come from other germs. That’s why we keep food covered and clean!"
-    ],
-    "kidPictures": [
-      [
-        "File:02026 Tomato soup with Italian pasta on a bone broth base.jpg"
-      ],
-      [
-        "File:Воздух. Колонии бактерий.tif"
-      ],
-      [
-        "File:Swan neck Flask replica in the Museum Meiji Mura.png"
-      ],
-      [
-        "File:Swan-necked flask used by Pasteur. Wellcome M0012521.jpg"
-      ],
-      [
-        "File:Albert Edelfelt - Louis Pasteur - 1885.jpg"
-      ],
-      [
-        "File:Glass Milk Bottles.tif"
-      ]
-    ],
-    "story": [
-      "Leave a bowl of soup out for a few days, and it goes cloudy and smelly. Under a microscope, it is full of tiny living things: germs. For a long time, many people believed that germs, and even maggots, mice and frogs, could appear by themselves out of things like rotting food or mud. This idea was called spontaneous generation.",
-      "Some scientists had doubted it. In 1668 an Italian doctor, Francesco Redi, showed that if you covered meat with fine cloth, no maggots appeared, because flies couldn’t lay their eggs on it. But tiny germs were harder. Did they come from the air, or did they really appear from nothing? Scientists argued about it for two hundred years.",
-      "Louis Pasteur, a French chemist, decided to settle it. He knew that heating a liquid kills the germs in it. So he boiled broth in glass flasks. But he did something clever with the flasks first. He heated their long necks in a flame and bent them into an S shape, like the neck of a swan. Air could still get in and out freely. But dust and germs floating in the air would get stuck in the low bend of the neck, and never reach the broth.",
-      "He waited. Days passed, then weeks. The broth in the swan-neck flasks stayed perfectly clear. But when he snapped off the neck of a flask, or tipped it so the broth touched the dusty bend, it soon turned cloudy, full of germs. The germs had not appeared from nothing. They came from other germs, carried in the air and dust.",
-      "In 1864, Pasteur showed his results to a crowd of scientists and important people at the Sorbonne in Paris. \"Never will the doctrine of spontaneous generation recover from the mortal blow of this simple experiment,\" he declared. Some of his original flasks are still on display at the Pasteur Institute in Paris, and the broth inside is said to be clear more than 150 years later.",
-      "Knowing that germs come from other germs changed everything. It explains why we cover food and keep it cold, why doctors clean their tools and wash their hands, and why milk is heated to kill germs, a process named after Pasteur: pasteurization."
-    ],
-    "title": "Where Do Germs Come From?",
-    "chapter": "Medicine",
-    "year": 1859,
-    "when": "1859–1862",
-    "sources": [
-      {
-        "title": "Swan neck flask",
-        "url": "https://en.wikipedia.org/wiki/Swan_neck_flask"
-      },
-      {
-        "title": "Spontaneous generation",
-        "url": "https://en.wikipedia.org/wiki/Spontaneous_generation"
-      }
-    ]
-  },
-  {
-    "id": "pasteur-rabies-joseph-meister-1885",
-    "title": "Saving a Boy from Rabies",
-    "chapter": "Medicine",
-    "year": 1885,
-    "when": "1885",
-    "kids": [
-      "A boy named Joseph was bitten by a sick dog.",
-      "The dog had rabies, a very dangerous sickness.",
-      "Louis Pasteur had a medicine he had tested on dogs.",
-      "He had never tried it on a person before.",
-      "Joseph got thirteen small shots in ten days.",
-      "Joseph never got rabies. When he grew up, he worked right here!"
-    ],
-    "kidPictures": [
-      [
-        "File:India, Company School, 19th century - Dog - 2005.74 - Cleveland Museum of Art.jpg"
-      ],
-      [
-        "File:Colorized transmission electron micrograph of rabies virus particles (green) image captured at the NIAID Integrated Research Facility in Fort Detrick, Maryland - 2.jpg"
-      ],
-      [
-        "File:Albert Edelfelt - Louis Pasteur - 1885.jpg"
-      ],
-      [
-        "File:Louis Pasteur and his rabies patients. Wood engraving, 1886. Wellcome V0016522.jpg"
-      ],
-      [
-        "File:Alexander Wood's Hypodermic syringe, 19th century Wellcome S0004181.jpg"
-      ],
-      [
-        "File:Institut Pasteur, Paris 28 November 2016.jpg"
-      ]
-    ],
-    "story": [
-      "In the 1880s, the French scientist Louis Pasteur was busy proving an idea that changed medicine: that many diseases are caused by germs too small to see. He had also learned how to make vaccines by weakening germs, and he was working on one for rabies, a disease spread by bites from infected animals. Once someone showed signs of rabies, it was almost always fatal.",
-      "On July 6, 1885, a mother arrived at Pasteur’s laboratory in Paris with her nine-year-old son, Joseph Meister. Two days earlier, a rabid dog had knocked Joseph down and bitten him many times. Pasteur’s vaccine had protected dogs, but it had never been given to a human. Pasteur was a chemist, not a doctor, and he knew what could happen if it failed.",
-      "After talking with two doctors, Pasteur decided to try. The vaccine was made from rabbits that had been given rabies, weakened by drying. The doctors gave Joseph thirteen injections over ten days, starting with the weakest and ending with the strongest.",
-      "Joseph never developed rabies. He went home to his family, and news of the treatment spread quickly. People bitten by rabid animals soon arrived from around the world, and the Pasteur Institute was built in Paris to make the vaccine. When Joseph grew up, he went to work there as its caretaker."
-    ],
-    "connectsTo": [
-      "semmelweis-handwashing-childbed-fever",
-      "smallpox-jenner-to-1977",
-      "food-in-cans-appert-and-can-opener",
-      "leeuwenhoek-microorganisms"
-    ],
-    "sources": [
-      {
-        "label": "Wikipedia — Louis Pasteur",
-        "url": "https://en.wikipedia.org/wiki/Louis_Pasteur"
-      },
-      {
-        "label": "Wikipedia — Rabies vaccine",
-        "url": "https://en.wikipedia.org/wiki/Rabies_vaccine"
-      }
-    ],
-    "imageArticles": [
-      "Pasteur Institute",
-      "Rabies vaccine"
-    ]
-  },
-  {
-    "id": "ronald-ross-mosquitoes-malaria",
-    "connectsTo": [],
-    "imageArticles": [],
-    "kids": [
-      "Long ago, a sickness called malaria gave people terrible fevers.",
-      "People thought it came from bad, smelly air. \"Mal aria\" means \"bad air.\"",
-      "Doctor Ronald Ross thought mosquitoes might spread it.",
-      "For two years, he looked inside mosquitoes with a microscope, and found nothing.",
-      "Then, inside one kind of mosquito, he found the malaria germs!",
-      "Now people sleep under nets to keep mosquitoes away."
-    ],
-    "kidPictures": [
-      [
-        "File:Болотные Кипарисы.jpg"
-      ],
-      [
-        "File:(1)Asgard Swamp 107 morning mist B&W.jpg"
-      ],
-      [
-        "File:Mosquito 2007-2.jpg"
-      ],
-      [
-        "File:Man with microscope in lab.jpg"
-      ],
-      [
-        "File:Anopheles gambiae mosquito feeding 1354.p lores.jpg"
-      ],
-      [
-        "File:Children under mosquito net (26483462482).jpg"
-      ]
-    ],
-    "story": [
-      "Malaria is a sickness that causes terrible fevers and chills. For thousands of years it was one of the deadliest diseases in the world, especially in hot, swampy places. People thought it came from bad, smelly air rising from swamps. Its name even comes from the Italian \"mala aria,\" which means \"bad air.\"",
-      "In 1880, a French army doctor in Algeria, Alphonse Laveran, looked at the blood of sick soldiers under a microscope and saw tiny living parasites inside their blood cells. That was the cause. But how did the parasites get from one person to another? A Scottish doctor named Patrick Manson had a guess: mosquitoes.",
-      "Ronald Ross was a British army doctor working in India. He had wanted to be a writer and poet, but his father made him study medicine. Manson told him about the mosquito idea, and Ross set out to prove it. It was slow, frustrating work. In the heat, he caught mosquitoes, let them bite patients with malaria, and then cut the tiny mosquitoes open, one by one, to search their insides under his microscope for the parasites. Sweat dripped onto his microscope, and mosquitoes bit him while he worked. For two years he found nothing. He had been studying the wrong kind of mosquito.",
-      "Then he tried a different kind, which he called \"dapple-winged,\" which we now call Anopheles. On August 20, 1897, in the city of Secunderabad, he looked into the stomach wall of one of these mosquitoes, several days after it had bitten a patient, and found round cells containing the same dark specks as the malaria parasites. He had found the malaria parasite growing inside a mosquito. That night he wrote a poem about it.",
-      "The next year, studying malaria in birds, Ross traced the parasite’s whole journey: from an infected bird into a mosquito, growing in its stomach, then moving to the mosquito’s mouth, ready to be passed to the next bird with a bite. In 1902 he won the Nobel Prize. He called August 20 \"Mosquito Day,\" and it is still celebrated as World Mosquito Day.",
-      "Knowing that mosquitoes spread malaria meant people could fight back: draining the puddles where mosquitoes breed, putting screens on windows, and sleeping under mosquito nets. Malaria has been wiped out in many countries, and new vaccines are helping children in Africa, where it is still common."
-    ],
-    "title": "The Mosquito Mystery",
-    "chapter": "Medicine",
-    "year": 1897,
-    "when": "1897",
-    "sources": [
-      {
-        "title": "Ronald Ross",
-        "url": "https://en.wikipedia.org/wiki/Ronald_Ross"
-      },
-      {
-        "title": "Malaria",
-        "url": "https://en.wikipedia.org/wiki/Malaria"
-      }
-    ]
-  },
-  {
-    "id": "discovery-of-insulin-1921-1922",
-    "title": "A Medicine Called Insulin",
-    "chapter": "Medicine",
-    "year": 1921,
-    "when": "1921–1922",
-    "kids": [
-      "Some children had a sickness called diabetes.",
-      "Doctors could only give them a tiny bit of food, so they got very thin.",
-      "Then doctors in Toronto made a new medicine called insulin.",
-      "A very sick five-year-old named Teddy took the train to Toronto to get it.",
-      "Insulin worked! Teddy could eat real meals again and grew strong.",
-      "A year later, he wrote: I can climb a tree!",
-      "Today, insulin helps millions of people."
-    ],
-    "kidPictures": [
-      [
-        "File:Blausen 0301 Diabetes GlucoseMonitoring.png"
-      ],
-      [
-        "File:Empty plate with fork.jpg"
-      ],
-      [
-        "File:InsulinMultimediaExhibit.jpg"
-      ],
-      [
-        "File:Steam locomotive hauling a passenger train ATLIB 340453.png"
-      ],
-      [
-        "File:NCI Visuals Food Meal Dinner.jpg"
-      ],
-      [
-        "File:Muchachos trepando a un árbol.jpg"
-      ],
-      [
-        "File:Inzulínová pera.jpg"
-      ]
-    ],
-    "story": [
-      "A hundred years ago, a child who got the most serious kind of diabetes had little hope. Their body had stopped making insulin, which lets us use the sugar in our food. Without it, the sugar built up in the blood while the body slowly starved. The only treatment was a diet with barely any food, which bought a little time but left children terribly thin and weak.",
-      "In 1921, in Toronto, a young surgeon named Frederick Banting and a student named Charles Best set out to collect insulin from the pancreas, working in the laboratory of Professor John Macleod. A chemist named James Collip joined the team to make the extract pure enough to use. In January 1922, fourteen-year-old Leonard Thompson, who weighed only 65 pounds, became the first person treated. With a purer second dose twelve days later, his blood sugar fell almost to normal and he began to recover.",
-      "News spread fast, and desperate families wrote to Toronto. One of them was the family of Teddy Ryder from New Jersey. Teddy was five years old. He had been on a near-starvation diet for more than a year, weighed only 26 pounds, and could barely take a few steps on his own. Banting replied that there wasn’t enough insulin yet and asked them to come in September. Teddy’s uncle, a doctor, wrote back: \"He won’t be alive in September.\"",
-      "Banting agreed to treat him. Teddy and his mother took the train to Toronto, and on July 10, 1922, he had his first injection of insulin. He could eat real meals again. By the autumn he was strong enough to go home, and the next year he sent Banting a letter: \"I am a fat boy now and I feel fine. I can climb a tree.\"",
-      "Teddy Ryder lived with diabetes for more than seventy years and died in 1993, at the age of seventy-six. The discoverers sold their patent rights to the University of Toronto for one dollar, so that insulin could be made for everyone who needed it. Millions of people with diabetes use it today.",
-      "You may hear a famous story about doctors walking down a hospital ward of children in comas, giving each one insulin, and the first children waking up before the doctors reached the last bed. It’s a lovely story, but there is no record that it happened. Teddy’s story is true."
-    ],
-    "connectsTo": [
-      "penicillin-fleming-and-oxford"
-    ],
-    "sources": [
-      {
-        "label": "Wikipedia — Frederick Banting",
-        "url": "https://en.wikipedia.org/wiki/Frederick_Banting"
-      },
-      {
-        "label": "Wikipedia — Insulin (medication)",
-        "url": "https://en.wikipedia.org/wiki/Insulin_(medication)"
-      }
-    ],
-    "imageArticles": [
-      "Insulin (medication)"
-    ]
-  },
-  {
-    "id": "nome-serum-run-1925",
-    "title": "The Dog Sled Race to Save the Children",
-    "chapter": "Medicine",
-    "year": 1925,
-    "when": "1925",
-    "kids": [
-      "In a snowy town in Alaska, children were getting sick.",
-      "The medicine was far away, and planes couldn’t fly in the storm.",
-      "So twenty dog sled teams raced it across the snow.",
-      "A dog named Togo ran the longest, hardest part.",
-      "A dog named Balto led the last team into town.",
-      "The medicine arrived in time, and Balto got a statue!"
-    ],
-    "kidPictures": [
-      [
-        "File:Front St in winter, Nome, Alaska, ca 1901 (HEGG 478).jpeg"
-      ],
-      [
-        "File:Streets of Nome after winter storm, Nome, Alaska, circa 1909 (AL+CA 5824).jpg"
-      ],
-      [
-        "File:Dog sled team in the snow, Alaska, between 1914 and 1924 (AL+CA 2661).jpg"
-      ],
-      [
-        "File:20130606-Leonhard-Seppala-Statyn - Leonhard-&-Constance.jpg"
-      ],
-      [
-        "File:Balto 1925.jpg"
-      ],
-      [
-        "File:Balto (4688256007).jpg"
-      ]
-    ],
-    "story": [
-      "In January 1925, a doctor in Nome, a small town on the frozen coast of Alaska, realised that a dangerous throat sickness called diphtheria was spreading among the children. There was a medicine that could stop it, but the town’s supply was old and almost gone.",
-      "The nearest medicine was in Anchorage, about a thousand miles away. The sea was frozen, so no ship could reach Nome, and in the bitter winter storms the few small planes of the time could not fly safely. The medicine went by train as far as the tracks went, to a town called Nenana. That still left 674 miles of snow and ice.",
-      "So the people of Alaska organised a relay of dog sleds. Twenty mushers and about 150 dogs passed the package from team to team, day and night, in temperatures far below freezing. The longest and most dangerous stretch was run by Leonhard Seppala and his lead dog, Togo, who crossed miles of sea ice that could break apart in the wind.",
-      "The last team was driven by Gunnar Kaasen, with a dog named Balto in front. In a blizzard so thick that Kaasen could hardly see his dogs, Balto kept to the trail, and on February 2 the team pulled into Nome. The whole journey took less than six days. The medicine stopped the outbreak, and a statue of Balto still stands in Central Park in New York."
-    ],
-    "connectsTo": [
-      "race-to-the-south-pole-amundsen-scott"
-    ],
-    "sources": [
-      {
-        "label": "Wikipedia — 1925 serum run to Nome",
-        "url": "https://en.wikipedia.org/wiki/1925_serum_run_to_Nome"
-      }
-    ],
-    "imageArticles": [
-      "Balto",
-      "1925 serum run to Nome"
-    ]
-  },
-  {
-    "id": "penicillin-fleming-and-oxford",
-    "title": "The Mold That Kills Germs",
-    "chapter": "Medicine",
-    "year": 1928,
-    "when": "1928",
-    "kids": [
-      "Alexander Fleming came back from holiday to a messy lab.",
-      "Fuzzy mould had grown on one of his dishes.",
-      "Around the mould, the germs had disappeared!",
-      "The mould made a germ-killer called penicillin.",
-      "Years later, factories learned to make lots of it.",
-      "Penicillin has saved millions of lives."
-    ],
-    "kidPictures": [
-      [
-        "File:YPD petri dishes.jpg"
-      ],
-      [
-        "File:Penicillium sp. Bytom.jpg"
-      ],
-      [
-        "File:Growth inhibition zone of Aspergillus.jpg"
-      ],
-      [
-        "File:Penicillin Past, Present and Future- the Development and Production of Penicillin, England, 1943 D16959.jpg"
-      ],
-      [
-        "File:A Penicillin Factory, Girls filling bottles (1945) (Art.IWM ART LD 5020).jpg"
-      ],
-      [
-        "File:Penicillin poster 5.40.tif"
-      ]
-    ],
-    "story": [
-      "In September 1928, a scientist in London named Alexander Fleming came back from a holiday and began sorting through a pile of glass dishes he had left in his lab. He had been growing bacteria in them, the kind that cause infections. On one dish, a blob of greenish mould had grown, and all around it, the bacteria had vanished.",
-      "Fleming realised the mould was making something that killed bacteria. He called it penicillin. But it was very hard to collect in any useful amount, and for years it was mostly a curiosity.",
-      "Ten years later, a team at Oxford University led by Howard Florey and Ernst Chain took up the puzzle again. With the Second World War under way, they had little money, so the team improvised, growing mould in bedpans and milk churns. In 1941, they treated their first patient, a policeman with a badly infected scratch. He began to recover, but they simply did not have enough penicillin to finish his treatment, and sadly he did not survive.",
-      "The challenge now was to make far more. Scientists in the United States searched for a mould that made more penicillin, and one of the best came from a mouldy cantaloupe melon bought at a market in Illinois. Factories began making it in huge tanks, and by 1944 there was enough to treat soldiers wounded in battle. Penicillin became the first antibiotic made in large amounts, and medicines like it have saved millions of lives."
-    ],
-    "connectsTo": [
-      "leeuwenhoek-microorganisms",
-      "discovery-of-insulin-1921-1922"
-    ],
-    "sources": [
-      {
-        "label": "Wikipedia — History of penicillin",
-        "url": "https://en.wikipedia.org/wiki/History_of_penicillin"
-      }
-    ],
-    "imageArticles": [
-      "History of penicillin"
-    ]
-  },
-  {
-    "id": "polio-vaccine-salk-1954",
-    "title": "Stopping Polio",
-    "chapter": "Medicine",
-    "year": 1954,
-    "when": "1954",
-    "kids": [
-      "Every summer, parents worried about a sickness called polio.",
-      "Polio could make it hard for children to walk, or even breathe.",
-      "Jonas Salk made a vaccine, and children lined up to test it.",
-      "In 1955, the news came: the vaccine worked!",
-      "Today, polio is almost gone from the world."
-    ],
-    "kidPictures": [
-      [
-        "File:Ahvenisto open air swimming pool 1955 (JOKAUAS6C-83).tif"
-      ],
-      [
-        "File:Iron Lung (PSF).png"
-      ],
-      [
-        "File:NFB Photostory 003 - Canada Will Start Trials of Polio Vaccine April 18.jpg"
-      ],
-      [
-        "File:Salk headlines.jpg"
-      ],
-      [
-        "File:Polio Vaccination Campaign - Pakistan (16435085363).jpg"
-      ]
-    ],
-    "story": [
-      "In the 1940s and early 1950s, summer was a worrying time for American parents. That was when polio spread, a sickness that could paralyse children’s legs, or even the muscles they used to breathe. Some children had to live inside machines called iron lungs that breathed for them. Swimming pools and summer camps closed, and families kept children at home.",
-      "A scientist named Jonas Salk, working in Pittsburgh, made a vaccine using polio germs that had been killed with a chemical. A vaccine has to be tested carefully before it is given to everyone, so in 1954 the country held one of the biggest medical tests in history. About 1.8 million schoolchildren took part. They were called Polio Pioneers, and many got a little badge.",
-      "On April 12, 1955, scientists announced the results: the vaccine was safe and it worked. Church bells rang, and newspapers printed the news in giant letters. When a television reporter asked Salk who owned the patent, he answered that it belonged to the people. \"Could you patent the sun?\" he asked.",
-      "Vaccination campaigns spread around the world, later using a second vaccine that could be given as drops on the tongue. Polio has now disappeared from almost every country on Earth."
-    ],
-    "connectsTo": [
-      "smallpox-jenner-to-1977"
-    ],
-    "sources": [
-      {
-        "label": "Wikipedia — Polio vaccine",
-        "url": "https://en.wikipedia.org/wiki/Polio_vaccine"
-      },
-      {
-        "label": "Wikipedia — Jonas Salk",
-        "url": "https://en.wikipedia.org/wiki/Jonas_Salk"
-      }
-    ],
-    "imageArticles": [
-      "Polio vaccine"
-    ]
-  },
-  {
     "id": "how-big-is-the-sky",
     "connectsTo": [],
     "imageArticles": [],
@@ -2043,10 +1185,7 @@ window.STORIES = [
       "The crater, named Chicxulub after a nearby village, is about 110 miles wide, buried under more than half a mile of later rock. The impact set off fires and giant waves and threw so much dust and gas into the sky that the Sun was dimmed and the climate turned cold. Many plants died, and the animals that ate them starved.",
       "Not everything died. Small mammals survived, and over millions of years their descendants grew into all kinds of animals, including us. Some dinosaurs survived too, the small feathered ones. Their descendants are still here today: they are called birds."
     ],
-    "connectsTo": [
-      "the-bone-wars-cope-and-marsh",
-      "rediscovery-of-the-coelacanth-1938"
-    ],
+    "connectsTo": [],
     "sources": [
       {
         "label": "Wikipedia — Chicxulub crater",
@@ -2079,6 +1218,1657 @@ window.STORIES = [
       [
         "File:Erithacus rubecula with cocked head.jpg"
       ]
+    ]
+  },
+  {
+    "id": "robert-hooke-cells-1665",
+    "connectsTo": [],
+    "imageArticles": [],
+    "kids": [
+      "What are you made of? You have to look very, very closely to find out!",
+      "Long ago, Robert Hooke built a microscope to see tiny things.",
+      "He looked at a very thin slice of cork, from tree bark.",
+      "It was full of little boxes, like a honeycomb! He called them cells.",
+      "Every plant and animal is made of cells. You have trillions of them!",
+      "Cells split in two to make new cells. That’s how you grow, and how a scrape heals!"
+    ],
+    "kidPictures": [
+      [
+        "File:Convex lens (magnifying glass) and upside-down image.jpg"
+      ],
+      [
+        "File:Robert Hooke's microscope.png"
+      ],
+      [
+        "File:Wine corks, Rostov-on-Don, Russia.jpg"
+      ],
+      [
+        "File:RobertHookeMicrographia1665.jpg"
+      ],
+      [
+        "File:Red onion cells (microscope observation).jpg"
+      ],
+      [
+        "File:Dividing Cell Fluorescence-uk.jpg"
+      ]
+    ],
+    "story": [
+      "Look at the back of your hand. It looks smooth and all in one piece. But what is it really made of? For thousands of years, nobody could see small enough to find out.",
+      "In the 1660s, microscopes were a new invention. Robert Hooke, an English scientist who was brilliant at building instruments, made one of the best. It had several glass lenses in a tube, and to light up what he was looking at, he shone the light of an oil lamp through a glass ball full of water. He looked at everything he could find, and drew it all: the point of a needle, which turned out to be blunt and rough; snowflakes; mold; a fly’s eye, covered in hundreds of tiny lenses.",
+      "One day he cut a very thin slice of cork, the light, springy bark of the cork oak tree, which is used to stop bottles. Under the microscope it looked like a honeycomb: full of tiny empty boxes, packed side by side, each with walls around it. He called the little boxes \"cells,\" a word that then meant a small, plain room. Cork is light and springy, he worked out, because it is mostly these little boxes full of air.",
+      "In 1665 Hooke published his drawings in a big book called Micrographia, \"Small Drawings,\" and people were amazed by this hidden world. The cells he saw in cork were empty, because cork is made of dead cells. But over the next two hundred years, with better microscopes, scientists found cells everywhere they looked: in leaves, in onion skins, in muscles, in blood. Living cells are not empty. They are full of busy, moving stuff, and each one is alive.",
+      "In the 1830s, two German scientists, Matthias Schleiden and Theodor Schwann, put it all together: every plant and every animal is built out of cells. Then another German doctor, Rudolf Virchow, added one more important idea: new cells only come from other cells. A cell grows, and then splits in two, making two cells. Those split again, and again.",
+      "That is how you grow. You started as just one single cell, too small to see. It split, and split, and split, and now you are made of about thirty-seven trillion cells, of hundreds of different kinds: skin cells, bone cells, blood cells, nerve cells. When you scrape your knee, the cells around the scrape split to make new ones and patch it up. So you are not one thing at all. You are a gigantic team of tiny living cells, working together."
+    ],
+    "title": "What Are You Made Of?",
+    "chapter": "Living Things",
+    "year": 1665,
+    "when": "1665",
+    "sources": [
+      {
+        "title": "Micrographia",
+        "url": "https://en.wikipedia.org/wiki/Micrographia"
+      },
+      {
+        "title": "Cell theory",
+        "url": "https://en.wikipedia.org/wiki/Cell_theory"
+      }
+    ]
+  },
+  {
+    "id": "leeuwenhoek-microorganisms",
+    "title": "Tiny Creatures in a Drop of Water",
+    "chapter": "Living Things",
+    "year": 1676,
+    "when": "1670s",
+    "kids": [
+      "Antonie van Leeuwenhoek made tiny, tiny glass lenses.",
+      "He looked through them at a drop of lake water.",
+      "It was full of tiny swimming creatures!",
+      "He found them in rain, in pepper water, and even on his teeth.",
+      "Scientists in London didn’t believe him, until they saw them too.",
+      "Today we call them microbes. They are everywhere!"
+    ],
+    "story": [
+      "In the 1670s, in the Dutch town of Delft, there lived a cloth merchant named Antonie van Leeuwenhoek. Cloth sellers used small magnifying glasses to count the threads in fabric, and Leeuwenhoek became fascinated by lenses. He taught himself to make tiny ones, little beads of glass no bigger than a lentil, which he mounted between two small metal plates. You held one right up to your eye, almost touching it. His best lenses made things look more than two hundred times bigger, far better than any other microscope of his time.",
+      "He looked at everything: the eye of a bee, a strand of hair, a drop of blood. One day in 1674 he collected some cloudy water from a lake near Delft and looked at a drop. It was full of life. Tiny creatures were swimming, spinning and wriggling everywhere, so small that thousands of them could fit in a grain of sand. Nobody had ever seen anything like them. He called them \"animalcules,\" which means little animals.",
+      "He kept looking. He found them in rainwater that had stood in a pot, in water with crushed pepper soaked in it, and in the white stuff he scraped from between his own teeth. \"There are more animals living in the scum on the teeth in a man’s mouth,\" he wrote, \"than there are men in a whole kingdom.\" Some of what he saw were bacteria, which no person had ever seen before.",
+      "He wrote long, chatty letters about his discoveries to the Royal Society, the group of scientists in London. In 1676 he described the tiny animals in pepper water. The scientists didn’t believe him. Their own microscopes showed nothing of the kind, and Leeuwenhoek kept his lens-making methods secret. So he asked eight respectable people in Delft, including ministers and a lawyer, to look through his lenses and sign letters saying they had seen the creatures with their own eyes.",
+      "Finally, in November 1677, the scientist Robert Hooke built a microscope strong enough and showed the members of the Royal Society the little animals swimming in pepper water. They were convinced. A few years later they made Leeuwenhoek, the cloth seller who had never been to university, one of their members.",
+      "Leeuwenhoek kept looking through his lenses until he died at ninety, writing hundreds of letters. He had opened a door into a hidden world. Two hundred years later, scientists like Louis Pasteur showed that some of those tiny living things cause diseases, and that many others are helpful and keep us alive."
+    ],
+    "connectsTo": [
+      "pasteur-rabies-joseph-meister-1885",
+      "penicillin-fleming-and-oxford"
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia — Antonie van Leeuwenhoek",
+        "url": "https://en.wikipedia.org/wiki/Antonie_van_Leeuwenhoek"
+      }
+    ],
+    "imageArticles": [
+      "Antonie van Leeuwenhoek"
+    ],
+    "kidPictures": [
+      [
+        "File:Réplica del microscopio de Leeuwenhoek.jpg"
+      ],
+      [
+        "File:Delft lake in febr..JPG"
+      ],
+      [
+        "File:Mikrofoto.de-Vorticella 4.jpg"
+      ],
+      [
+        "File:Plate XXVIII - Illustrations to Leeuwenhoeks Letter on the animalcules found on Duckweed.jpg"
+      ],
+      [
+        "File:Gresham College from Record of RS.jpg"
+      ],
+      [
+        "File:Diatoms through the microscope.jpg"
+      ]
+    ]
+  },
+  {
+    "id": "darwin-wallace-natural-selection",
+    "title": "How Living Things Change",
+    "chapter": "Living Things",
+    "year": 1835,
+    "when": "1835–1859",
+    "kids": [
+      "Charles Darwin sailed around the world on a ship called the Beagle.",
+      "On the Galápagos Islands, he saw giant tortoises.",
+      "Each island had its own kinds of birds, with different beaks.",
+      "He wondered: do living things slowly change?",
+      "Another explorer, Alfred Russel Wallace, had the same idea!",
+      "Their idea explains how all living things are related."
+    ],
+    "story": [
+      "In 1831, a young Englishman named Charles Darwin set off on a ship called HMS Beagle. He was twenty-two. The ship was going to map the coasts of South America, and Darwin went along as a naturalist, collecting rocks, plants, insects, birds and fossils. The voyage was supposed to take two years. It took nearly five, and went all the way around the world.",
+      "In 1835 the Beagle stopped at the Galápagos Islands, far out in the Pacific Ocean. There were giant tortoises, lizards that swam in the sea, and birds so tame they let people walk right up to them. A local official told Darwin he could tell which island a tortoise came from just by the shape of its shell. Darwin noticed that the mockingbirds were different from island to island too. Back home, a bird expert showed him that the plain little birds he had collected there were many different kinds of finches, each with a beak suited to a different food.",
+      "Why would each island have its own kind? Darwin began to think that living things change over many generations. Animals have many more babies than can survive. Each one is a little different. The ones whose differences help them, like a beak just right for the seeds on their island, are more likely to survive and pass those differences to their young. Over a very long time, this can make new kinds of animals. He called it natural selection. In his notebook he drew a little branching tree, and above it wrote: \"I think.\"",
+      "But Darwin knew his idea would upset many people, and he wanted to be sure. For twenty years he gathered evidence. He bred pigeons, studied barnacles, and wrote to experts all over the world, but he didn’t publish.",
+      "Then, in June 1858, a letter arrived from Alfred Russel Wallace, a naturalist collecting animals on the islands of Southeast Asia. Wallace had worked out the very same idea, while lying sick with fever. Darwin was stunned. Friends arranged for both men’s ideas to be presented together at a meeting in London that July. Wallace was gracious about it for the rest of his life, and the two men respected each other.",
+      "The next year, 1859, Darwin finally published his book, On the Origin of Species. It was a sensation and caused fierce arguments. Today the idea that living things change over time, and are all related, like twigs on one enormous tree, is the foundation of modern biology."
+    ],
+    "connectsTo": [
+      "tiktaalik-discovery-2004"
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia — Second voyage of HMS Beagle",
+        "url": "https://en.wikipedia.org/wiki/Second_voyage_of_HMS_Beagle"
+      },
+      {
+        "label": "Wikipedia — Alfred Russel Wallace",
+        "url": "https://en.wikipedia.org/wiki/Alfred_Russel_Wallace"
+      },
+      {
+        "label": "Wikipedia — On the Origin of Species",
+        "url": "https://en.wikipedia.org/wiki/On_the_Origin_of_Species"
+      }
+    ],
+    "imageArticles": [
+      "HMS Beagle"
+    ],
+    "kidPictures": [
+      [
+        "File:HMS Beagle by Conrad Martens.jpg"
+      ],
+      [
+        "File:Galápagos tortoise (Chelonoidis nigra) Santa Cruz.jpg"
+      ],
+      [
+        "File:Darwin's finches by Gould.jpg"
+      ],
+      [
+        "File:Darwin tree cut.png"
+      ],
+      [
+        "File:Magnificent Bird of Paradise Mivart.png"
+      ],
+      [
+        "File:Tree of life by Haeckel.jpg"
+      ]
+    ]
+  },
+  {
+    "id": "iguanodon-thumb-on-its-nose",
+    "connectsTo": [],
+    "imageArticles": [],
+    "kids": [
+      "How do we know what dinosaurs looked like? Nobody has ever seen one alive!",
+      "Long ago, a doctor found giant teeth, like an iguana’s. He named the dinosaur Iguanodon.",
+      "He found a pointy bone too. He thought it was a horn on its nose!",
+      "People built a giant model, and had a dinner party inside it!",
+      "Then miners found a whole herd of Iguanodon skeletons, deep underground!",
+      "The pointy bone wasn’t on its nose. It was its thumb!"
+    ],
+    "kidPictures": [
+      [
+        "File:Iguanodon skeleton NHM.JPG"
+      ],
+      [
+        "File:Iguanodon Teeth - Natural History Museum, London - Joy of Museums.jpg"
+      ],
+      [
+        "File:Iguanodon thumb spike.jpg"
+      ],
+      [
+        "File:Iguanodon Crystal Palace Park 2026.jpg"
+      ],
+      [
+        "File:Iguanodon.001 - MSNBrussel.JPG"
+      ],
+      [
+        "File:Iguanodonte.jpg"
+      ]
+    ],
+    "story": [
+      "How do we know what dinosaurs looked like? Nobody has ever seen one alive. All we have are their fossil bones, usually broken and scattered. Working out the whole animal from a few pieces is like doing a jigsaw puzzle with most of the pieces missing, and no picture on the box.",
+      "In the early 1820s, in southern England, a doctor named Gideon Mantell collected fossils. A family story says his wife, Mary Ann, found some unusual teeth in a pile of road-building stones. They were large, worn flat from chewing plants. Mantell noticed they looked like the teeth of an iguana, a plant-eating lizard, only many times bigger. In 1825 he named the animal Iguanodon, \"iguana tooth.\" It was one of the very first dinosaurs ever named.",
+      "Mantell imagined it as a giant lizard, as long as a bus. Among the bones was a pointed bone spike, shaped like a horn. Where did it go? Like a rhinoceros, he decided, on the end of its nose.",
+      "In 1854, in Crystal Palace Park in London, a sculptor named Benjamin Waterhouse Hawkins built the first life-size models of dinosaurs in the world, following the best ideas of the scientists of the time. His Iguanodon was a huge, heavy beast on four legs, like a scaly rhinoceros, with the spike on its nose. On New Year’s Eve 1853, before the model was finished, he held a dinner party for about twenty scientists inside the mold of the Iguanodon’s body. They ate, drank and sang songs inside the dinosaur.",
+      "Then, in 1878, coal miners in the village of Bernissart, in Belgium, were digging more than 300 meters underground when they hit fossil bones. It turned out to be a whole herd of Iguanodons, at least thirty-eight of them, many almost complete. For the first time, scientists could see the whole puzzle, and a Belgian scientist named Louis Dollo spent years putting the skeletons together.",
+      "The skeletons showed that the spike wasn’t on the nose at all. It was on the hand: a big, pointed thumb spike, one on each hand, perhaps for defense or for grabbing food. Iguanodon was not a giant lizard either; it could walk on four legs or on two. Its skeletons still stand in a museum in Brussels. And the old Crystal Palace dinosaurs are still in the park in London, wrong but much loved, with the thumb still on the nose, reminding us that scientists change their minds when they find new evidence."
+    ],
+    "title": "The Dinosaur with Its Thumb on Its Nose",
+    "chapter": "Living Things",
+    "year": 1853,
+    "when": "1822–1878",
+    "sources": [
+      {
+        "title": "Iguanodon",
+        "url": "https://en.wikipedia.org/wiki/Iguanodon"
+      },
+      {
+        "title": "Crystal Palace Dinosaurs",
+        "url": "https://en.wikipedia.org/wiki/Crystal_Palace_Dinosaurs"
+      },
+      {
+        "title": "Bernissart",
+        "url": "https://en.wikipedia.org/wiki/Bernissart"
+      }
+    ]
+  },
+  {
+    "id": "mendel-peas-and-dna",
+    "connectsTo": [],
+    "imageArticles": [],
+    "kids": [
+      "Why do children look like their parents, but not exactly?",
+      "A monk named Gregor Mendel grew peas in his garden to find out.",
+      "He crossed tall pea plants with short ones.",
+      "Their children were all tall. But some grandchildren were short again!",
+      "He found rules for how living things pass on their features.",
+      "Today we know the instructions are in DNA, a twisty ladder in our cells!"
+    ],
+    "kidPictures": [
+      [
+        "File:Hands with Fingers Outstretched.png"
+      ],
+      [
+        "File:Mendel´s statue.jpg"
+      ],
+      [
+        "File:Pisum sativum MHNT.BOT.2010.12.9.jpg"
+      ],
+      [
+        "File:Green pea pods.jpg"
+      ],
+      [
+        "File:Gregor Mendel - characteristics of pea plants - english.png"
+      ],
+      [
+        "File:DNA double helix horizontal.png"
+      ]
+    ],
+    "story": [
+      "Children often look like their parents: the same color hair, the same nose, the same laugh. But not exactly. A child can have a grandparent’s curly hair that neither parent has. People have always wondered how this works, but for a long time nobody could explain it.",
+      "Gregor Mendel was a monk at a monastery in Brno, in what is now the Czech Republic. He had studied science and mathematics, and in the monastery garden he set out to understand how plants pass things on to their offspring. He chose pea plants, which grow quickly and come in clear varieties: tall or short, with purple or white flowers, with round or wrinkled peas, with yellow or green peas.",
+      "Mendel carefully moved pollen from one plant to another with a small brush, to choose exactly which plants were the parents. When he crossed tall plants with short ones, all the children were tall. The short-ness seemed to have vanished. But when he let those tall children have children of their own, some of the grandchildren were short again! And it happened in a regular pattern: about three tall plants for every short one.",
+      "From 1856 to 1863, Mendel grew tens of thousands of pea plants and counted everything. He worked out that each plant carries two \"factors\" for each feature, one from each parent, which can hide but don’t disappear. In 1865, he presented his results to a local science society, and published them. Hardly anyone understood how important they were. Mendel became the abbot of his monastery and died in 1884, mostly unknown as a scientist.",
+      "In 1900, three other scientists, working separately, found the same rules, and then found Mendel’s paper, published 35 years earlier. Mendel’s \"factors\" came to be called genes. Scientists soon wanted to know: what are genes made of?",
+      "The answer is a long, twisty molecule called DNA. In 1953, using X-ray photographs of DNA taken by Rosalind Franklin, James Watson and Francis Crick worked out its shape: a twisted ladder, called a double helix. DNA is like an instruction book, written in a code of four letters, inside nearly every cell of your body. You got half of your instructions from your mother and half from your father. That is why you look like them, but not exactly like either one."
+    ],
+    "title": "Why You Look Like Your Parents",
+    "chapter": "Living Things",
+    "year": 1865,
+    "when": "1856–1865 and 1953",
+    "sources": [
+      {
+        "title": "Gregor Mendel",
+        "url": "https://en.wikipedia.org/wiki/Gregor_Mendel"
+      },
+      {
+        "title": "DNA",
+        "url": "https://en.wikipedia.org/wiki/DNA"
+      }
+    ]
+  },
+  {
+    "id": "messenger-pigeons-siege-of-paris",
+    "connectsTo": [],
+    "imageArticles": [],
+    "kids": [
+      "A homing pigeon always flies back home, even from very far away!",
+      "So people took pigeons with them when they traveled.",
+      "To send news, they tied a tiny message to a pigeon’s leg, and let it go. It flew home!",
+      "Once, Paris was surrounded by an army. Balloons carried pigeons out of the city.",
+      "The pigeons flew home with thousands of letters, shrunk onto tiny film!",
+      "Today we send messages with phones. But people still race pigeons for fun!"
+    ],
+    "kidPictures": [
+      [
+        "File:A homing pigeon.jpg"
+      ],
+      [
+        "File:Pigeon basket - geograph.org.uk - 2990575.jpg"
+      ],
+      [
+        "File:Pigeon post with messages small tube.jpg"
+      ],
+      [
+        "File:Siege of Paris 1870 Balloon.jpg"
+      ],
+      [
+        "File:NPM-pigeon-post-microfilm-0 260305 10 36 3 095.jpg"
+      ],
+      [
+        "File:Postduiven.jpg"
+      ]
+    ],
+    "story": [
+      "Pigeons have an amazing talent. If you take a homing pigeon far away from its home, even hundreds of kilometers, to a place it has never been, and let it go, it will fly straight back home. Scientists still aren’t completely sure how they do it. They seem to use the position of the Sun, the Earth’s magnetism, smells, and even landmarks like roads and rivers.",
+      "People discovered this talent thousands of years ago, and used it to send messages. The trick works only one way: a pigeon always flies home. So you carry pigeons from your home in a cage on your journey, and when you have news to send, you tie a tiny message to a pigeon’s leg and let it go. It flies home with your message. The ancient Egyptians, Persians and Romans used pigeon messengers, and in ancient Greece, pigeons are said to have carried the news of Olympic winners home.",
+      "Pigeons were faster than any horse. In 1850, a businessman named Paul Julius Reuter used pigeons to carry stock prices between the German city of Aachen and Brussels, in Belgium, where the new telegraph lines didn’t yet connect. His pigeons carried the news hours faster than the train. His news business, Reuters, still exists.",
+      "Pigeons’ most famous job came in 1870, during a war between France and Prussia. The Prussian army surrounded Paris, cutting off the roads, the railways and the telegraph wires. Two million people inside were trapped, with no way to get news in or out. So the Parisians sent people out of the city in hot-air balloons, floating over the enemy lines, carrying cages full of Paris pigeons.",
+      "Outside the city, people wrote messages to friends and family inside Paris. To fit as many as possible onto a pigeon, a photographer named René Dagron shrank them onto tiny pieces of film, so small that thousands of messages fitted on a piece of film smaller than a stamp, rolled up inside a feather quill tied to a pigeon’s tail. The pigeons flew home to Paris. There, the film was shone through a magic lantern onto a big screen, the messages were copied out by hand, and delivered. Winter cold, hawks and enemy soldiers caught many pigeons, but those that made it home carried many thousands of messages during the four-month siege.",
+      "Pigeons kept carrying important messages in both World Wars. But as the telegraph, radio and telephones spread, people no longer needed them. Today, you can send a message across the world in a second with a phone. But many people still keep homing pigeons for fun, and hold pigeon races, letting them go far away and timing how fast they fly home."
+    ],
+    "title": "Messages by Pigeon",
+    "chapter": "Living Things",
+    "year": 1870,
+    "when": "Ancient times to 1871",
+    "sources": [
+      {
+        "title": "Homing pigeon",
+        "url": "https://en.wikipedia.org/wiki/Homing_pigeon"
+      },
+      {
+        "title": "Pigeon post",
+        "url": "https://en.wikipedia.org/wiki/Pigeon_post"
+      },
+      {
+        "title": "Siege of Paris (1870–1871)",
+        "url": "https://en.wikipedia.org/wiki/Siege_of_Paris_(1870–1871)"
+      }
+    ]
+  },
+  {
+    "id": "bee-dance-von-frisch",
+    "connectsTo": [],
+    "imageArticles": [],
+    "kids": [
+      "When one bee finds flowers, soon many bees come. How do they know where to go?",
+      "A scientist named Karl von Frisch marked bees with little dots of paint.",
+      "He watched them inside a hive with glass walls.",
+      "When a bee came back, it did a little dance!",
+      "The dance was a map: it showed which way to fly, and how far.",
+      "The other bees followed the directions, and found the flowers!"
+    ],
+    "kidPictures": [
+      [
+        "File:Honeybee landing on milkthistle02.jpg"
+      ],
+      [
+        "File:Apis mellifera scutellata 1355021.jpg"
+      ],
+      [
+        "File:Display Hive, Cumberland House - 55465763241.jpg"
+      ],
+      [
+        "File:Waggle dance photo.png"
+      ],
+      [
+        "File:National Pollinator Festival (20180622-FS-WashingtonDC-KTC-024).jpg"
+      ],
+      [
+        "File:Bee on Lavender Blossom 2.jpg"
+      ]
+    ],
+    "story": [
+      "When one honeybee finds a good patch of flowers, soon many more bees from its hive arrive at the same flowers. How do they know where to go? Bees can’t talk, and they can’t draw maps. For a long time, nobody knew.",
+      "Karl von Frisch was an Austrian scientist who loved bees and spent his life studying them. He had already shown, with clever experiments, that bees can see colors, which many scientists had doubted. He set out small dishes of sugar water as feeding stations, and marked the bees that visited them with tiny dots of paint, so he could tell them apart.",
+      "He built special hives with glass walls, so he could watch what happened inside. When a marked bee came back from the sugar water, he saw it do something remarkable on the honeycomb: a little dance. Other bees crowded around, following and touching it. Then they flew off and found the food.",
+      "Over many years, he worked out the code. If the food was close, the bee did a \"round dance,\" circling one way and then the other, which meant: food is nearby, search around. If it was far away, the bee did a \"waggle dance\": it walked in a straight line, waggling its body from side to side, then looped back and did it again, tracing a figure eight.",
+      "The waggle dance was a map. The longer the bee waggled, the farther away the food was. And the direction of the straight run showed the direction to fly. Inside the dark hive, the bees danced on the up-and-down comb, and \"straight up\" meant \"fly toward the Sun.\" If the bee waggled a little to the right of straight up, the food was that much to the right of the Sun. Bees even adjust the angle as the Sun moves across the sky during the day.",
+      "Many scientists found it hard to believe that tiny insects could share such detailed information, but others repeated von Frisch’s experiments and found he was right. In 1973 he won the Nobel Prize. Today, scientists know that bees also use their dances when the whole colony is looking for a new home, and that some kinds of bees in other parts of the world have their own versions of the dance."
+    ],
+    "title": "The Dance of the Bees",
+    "chapter": "Living Things",
+    "year": 1945,
+    "when": "1919–1946",
+    "sources": [
+      {
+        "title": "Karl von Frisch",
+        "url": "https://en.wikipedia.org/wiki/Karl_von_Frisch"
+      },
+      {
+        "title": "Waggle dance",
+        "url": "https://en.wikipedia.org/wiki/Waggle_dance"
+      }
+    ]
+  },
+  {
+    "id": "jane-goodall-chimpanzees-gombe",
+    "title": "Chimpanzees That Use Tools",
+    "chapter": "Living Things",
+    "year": 1960,
+    "when": "1960",
+    "kids": [
+      "Jane Goodall went to an African forest to watch wild chimpanzees.",
+      "At first, the chimps ran away from her.",
+      "She waited patiently, day after day, until they trusted her.",
+      "She saw a chimp poke a stick into a termite mound.",
+      "He pulled it out covered in termites, and ate them!",
+      "People had thought only humans could make tools."
+    ],
+    "story": [
+      "In 1960, a twenty-six-year-old Englishwoman named Jane Goodall arrived at Gombe, a forest on the shore of Lake Tanganyika, in what is now Tanzania. She had no university degree. She had loved animals since she was a little girl and had saved money to travel to Africa, where the famous scientist Louis Leakey hired her to study wild chimpanzees. The authorities would not let a young woman live in the forest alone, so for the first months her mother came with her.",
+      "At first the chimpanzees ran away whenever they saw her. For months she climbed the steep hills every day and sat quietly, watching through binoculars from far away. Slowly, the chimps got used to her and let her come a little closer.",
+      "The first one to trust her was an older male with a grey chin. She named him David Greybeard. Most scientists gave the animals they studied numbers, not names, but Jane saw each chimpanzee as an individual with its own personality.",
+      "One day in late 1960, she watched David Greybeard crouching by a termite mound. He picked a long stem of grass, poked it into a hole in the mound, and pulled it out covered with termites, which he ate. Then she saw him pick a leafy twig and strip off the leaves to make it into a tool. Scientists had believed that only humans made tools. Here was a wild animal doing it.",
+      "She sent a telegram to Louis Leakey with the news. He replied that now they would have to change the meaning of \"tool\", or change the meaning of \"human\", or accept chimpanzees as humans.",
+      "Jane Goodall kept studying the Gombe chimpanzees for decades, and scientists still study them today, making it one of the longest studies of wild animals ever. She discovered that chimpanzees hunt, hug, kiss, comfort each other and have families and friendships. Later she spent her life traveling the world, teaching people to protect chimpanzees and their forests."
+    ],
+    "connectsTo": [
+      "lucy-and-laetoli-footprints"
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia — Jane Goodall",
+        "url": "https://en.wikipedia.org/wiki/Jane_Goodall"
+      }
+    ],
+    "imageArticles": [
+      "Gombe Stream National Park"
+    ],
+    "kidPictures": [
+      [
+        "File:Lake Tanganyika shores.jpg"
+      ],
+      [
+        "File:Chimpanzee Tree.jpg"
+      ],
+      [
+        "File:Jos Schippers - Portrait of a chimpanzee.jpg"
+      ],
+      [
+        "File:Termite mound-Tanzania.jpg"
+      ],
+      [
+        "File:Stick tool use by chimpanzees.png"
+      ],
+      [
+        "File:Chimpanzee mother with baby.jpg"
+      ]
+    ]
+  },
+  {
+    "id": "monarch-butterfly-migration-urquhart",
+    "title": "Where the Butterflies Go",
+    "chapter": "Living Things",
+    "year": 1975,
+    "when": "1975",
+    "kids": [
+      "Every autumn, monarch butterflies fly south. But where to?",
+      "Scientists put tiny tags on butterfly wings.",
+      "Thousands of helpers tagged butterflies and looked for them.",
+      "After many years, two explorers climbed a mountain in Mexico.",
+      "They found millions of butterflies covering the trees!",
+      "Each winter, the monarchs still fly to the same mountains."
+    ],
+    "story": [
+      "Every autumn, monarch butterflies, orange and black and lighter than a paperclip, fly south from Canada and the United States. Some travel more than four thousand kilometers. But for a long time, nobody knew where the eastern monarchs went for the winter. They seemed to vanish.",
+      "A Canadian scientist named Fred Urquhart had wondered about it since he was a boy. In the 1940s he and his wife Norah began sticking tiny paper tags on the wings of monarchs, each one asking whoever found it to send it back to the University of Toronto. They asked the public for help, and thousands of volunteers, many of them children and teachers, tagged butterflies and reported where tagged ones turned up. Year by year, the reports pointed south and southwest, toward Texas and then Mexico. But there the trail went cold.",
+      "In 1972 the Urquharts put an advertisement in Mexican newspapers asking for helpers. It was answered by Ken Brugger, an American living in Mexico City. He and Catalina Aguado, a young Mexican woman who had grown up in the state of Michoacán, spent two years driving the mountains in a camper, asking local people and following butterflies.",
+      "On January 2, 1975, they climbed a mountain called Cerro Pelón, more than three thousand meters high. Catalina got there first. In a forest of tall fir trees, she found millions of monarch butterflies. They covered the branches and trunks so thickly that the trees looked orange, and branches bent under their weight. People who lived nearby had known about them, but scientists had never seen it.",
+      "A year later, the Urquharts finally made the trip themselves. While they were there, a branch heavy with butterflies broke and fell, and one of the monarchs on it had a tag. It had been tagged the summer before by a volunteer in Minnesota. It was the proof they had searched for.",
+      "Here is the most amazing part. The butterflies that fly to Mexico have never been there before. They are the great-great-grandchildren of the monarchs that left the year before. Scientists are still trying to work out exactly how they find their way. Today the forests are protected, and every winter, millions of monarchs return to the same mountains."
+    ],
+    "connectsTo": [],
+    "sources": [
+      {
+        "label": "Wikipedia — Monarch butterfly migration",
+        "url": "https://en.wikipedia.org/wiki/Monarch_butterfly_migration"
+      },
+      {
+        "label": "Wikipedia — Fred Urquhart",
+        "url": "https://en.wikipedia.org/wiki/Fred_Urquhart"
+      }
+    ],
+    "imageArticles": [
+      "Monarch butterfly migration"
+    ],
+    "kidPictures": [
+      [
+        "File:Monarch Butterfly Danaus plexippus on Milkweed Hybrid 2800px.jpg"
+      ],
+      [
+        "File:Monarch Tagging - Summer of 2019 (e627dbc5-0e5c-45b8-a30e-792d63175c98).jpg"
+      ],
+      [
+        "File:Monarch Migration map.jpg"
+      ],
+      [
+        "File:Cerro Pelón (San Luis de la Paz, Guanajuato).jpg"
+      ],
+      [
+        "File:Monarch butterfly rush 2.jpg"
+      ],
+      [
+        "File:Monarch butterflies cluster in SC 3.jpg"
+      ]
+    ]
+  },
+  {
+    "id": "deep-sea-vents-1977",
+    "connectsTo": [],
+    "imageArticles": [],
+    "kids": [
+      "Deep, deep down in the ocean, it is completely dark.",
+      "Scientists thought hardly anything could live there.",
+      "In 1977, a little submarine dove down to look at warm water coming out of the sea floor.",
+      "They found giant clams, crabs, and huge red tube worms!",
+      "Tiny germs make food from chemicals in the hot water, instead of sunlight.",
+      "Maybe there is life in dark oceans on other worlds too!"
+    ],
+    "kidPictures": [
+      [
+        "File:Deep sea corals, Wagner Seamount.jpg"
+      ],
+      [
+        "File:The fauna of the deep sea (1894) (14576801340).jpg"
+      ],
+      [
+        "File:ALVIN submersible.jpg"
+      ],
+      [
+        "File:Gollner Riftia pachyptila.png"
+      ],
+      [
+        "File:Loki's Castle Vent Chimney 2008-07-15.jpg"
+      ],
+      [
+        "File:PIA19048 realistic color Europa mosaic edited.jpg"
+      ]
+    ],
+    "story": [
+      "Almost all life on Earth depends on sunlight. Plants use it to make food, and animals eat plants, or eat animals that eat plants. Deep in the ocean, below about a thousand meters, there is no sunlight at all. It is pitch dark and cold. Scientists thought the deep sea floor was mostly empty, like a desert, with only a few creatures living on scraps that drifted down from above.",
+      "In 1977, a team of geologists went to look at the sea floor near the Galápagos Islands in the Pacific Ocean. They weren’t looking for life at all. They were studying the giant cracks in the ocean floor where the Earth’s plates are pulling apart, and they wanted to find places where hot water was thought to be leaking out of the rock.",
+      "They towed a camera sled over the sea floor and found a spot where the water was slightly warmer, and the photos showed something odd: lots of white clams. So on February 17, 1977, three scientists squeezed into the little submarine Alvin and dove down about 2,500 meters, more than two kilometers.",
+      "When they reached the bottom and turned on their lights, they were amazed. Around cracks where warm, shimmering water seeped out of the rocks, there was a crowded oasis of life: clams as big as dinner plates, mussels, crabs, fish, and strange animals nobody had ever seen. Later expeditions found giant tube worms, as tall as a person, living in white tubes with bright red plumes at the top. There were no biologists on the expedition, and they had nothing to preserve the animals they collected, so they used Russian vodka from the ship’s supplies.",
+      "How could anything live there, with no sunlight? The answer turned out to be tiny bacteria. The hot water pouring out of the vents is full of chemicals from deep inside the Earth, including one that smells like rotten eggs. The bacteria use those chemicals to make food, instead of sunlight. The tube worms have no mouth or stomach: billions of bacteria live inside them and feed them. Two years later, scientists found \"black smokers,\" chimneys pouring out black water hotter than 350 degrees Celsius.",
+      "The discovery showed that life can exist in places once thought impossible. Some scientists now think that life on Earth may even have started at vents like these. And it makes them wonder whether there might be life in dark oceans hidden under the ice of moons like Jupiter’s Europa and Saturn’s Enceladus."
+    ],
+    "title": "Life Without Sunlight",
+    "chapter": "Living Things",
+    "year": 1977,
+    "when": "1977",
+    "sources": [
+      {
+        "title": "Hydrothermal vent",
+        "url": "https://en.wikipedia.org/wiki/Hydrothermal_vent"
+      },
+      {
+        "title": "Riftia pachyptila",
+        "url": "https://en.wikipedia.org/wiki/Riftia_pachyptila"
+      }
+    ]
+  },
+  {
+    "id": "wolves-return-to-yellowstone-1995",
+    "title": "Wolves Come Home to Yellowstone",
+    "chapter": "Living Things",
+    "year": 1995,
+    "when": "1995",
+    "kids": [
+      "Long ago, people got rid of all the wolves in Yellowstone Park.",
+      "Without wolves, elk nibbled the young trees in the valleys.",
+      "In 1995, people brought wolves back to the park.",
+      "The wolves made families and spread through the park.",
+      "The elk moved around more, and some trees grew tall again.",
+      "Beavers and birds came back too. Everything in nature is connected!"
+    ],
+    "story": [
+      "Yellowstone, in the western United States, became the world’s first national park in 1872. It has geysers, hot springs, bison, bears and elk. Wolves used to live there too. But for many years, people saw wolves as dangerous pests that killed cattle and sheep, and government hunters were paid to get rid of them. By 1926, the last wolves in Yellowstone were gone.",
+      "Without wolves, the elk had nothing to fear except people and the winter. The herds grew large and spent a lot of time in the river valleys, nibbling the young willow and aspen trees. In some places, the trees could hardly grow.",
+      "Over the years, scientists came to understand that predators like wolves are an important part of nature. After long arguments, the government decided to bring wolves back. In January 1995, fourteen wolves were caught in Canada and driven to Yellowstone in big metal crates. They were kept in large fenced pens for a few weeks to get used to their new home, and then, in March, the gates were opened. More wolves came the next year.",
+      "The wolves did well. They formed packs, had pups, and spread through the park. They hunted elk, and the elk herds got smaller and began to move around more, staying away from places where wolves could easily catch them.",
+      "In some valleys, willows and aspens began to grow taller again. More beavers made their homes along the streams, and songbirds came back to the trees. Scavengers like ravens, eagles and bears fed on what the wolves left behind. Scientists still argue about how much of this was caused by the wolves and how much by other things, like weather, bears, and people hunting elk outside the park.",
+      "What everyone agrees is that bringing wolves back helped people understand that in nature, everything is connected. Today about a hundred wolves live in Yellowstone, and visitors come from around the world hoping to see them."
+    ],
+    "connectsTo": [
+      "the-teddy-bear-1902"
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia — History of wolves in Yellowstone",
+        "url": "https://en.wikipedia.org/wiki/History_of_wolves_in_Yellowstone"
+      }
+    ],
+    "imageArticles": [
+      "History of wolves in Yellowstone"
+    ],
+    "kidPictures": [
+      [
+        "File:Hayden Valley Yellowstone River 01.jpg"
+      ],
+      [
+        "File:Elk herd (7545398724).jpg"
+      ],
+      [
+        "File:Reintroduced wolves being carried to acclimation pens, Yellowstone National Park, January, 1995.jpg"
+      ],
+      [
+        "File:Yellowstone Delta Pack wolf (15273417887).jpg"
+      ],
+      [
+        "File:Fig. 1 -Riparian willow recovery (26485120926).jpg"
+      ],
+      [
+        "File:Beaver, Yellowstone River (32977426504).jpg"
+      ]
+    ]
+  },
+  {
+    "id": "dinosaurs-had-feathers",
+    "connectsTo": [],
+    "imageArticles": [],
+    "kids": [
+      "People used to think all dinosaurs looked like giant scaly lizards.",
+      "Then workers found a fossil with teeth, claws, and feathers!",
+      "Was it a dinosaur, or a bird? It was a bit of both!",
+      "In China, a farmer found a dinosaur covered in fluffy feathers!",
+      "Since then, people have found many feathered dinosaurs.",
+      "Birds are dinosaurs too! A chicken is a living dinosaur!"
+    ],
+    "kidPictures": [
+      [
+        "File:Iguanodon Crystal Palace Park 2026.jpg"
+      ],
+      [
+        "File:Berlin Archaeopteryx.jpg"
+      ],
+      [
+        "File:Archaeopteryx model, Bristol Museum, England.jpg"
+      ],
+      [
+        "File:Sinosauropteryx prima.JPG"
+      ],
+      [
+        "File:Feathered theropod dinosaur model - Canadian Museum of Nature (2010).jpg"
+      ],
+      [
+        "File:Rooster04 adjusted.jpg"
+      ]
+    ],
+    "story": [
+      "For a long time, people pictured dinosaurs as giant scaly lizards, dragging their tails on the ground. But a series of amazing fossils changed that picture completely.",
+      "In 1861, quarry workers near Solnhofen, in Germany, were splitting slabs of very fine limestone, used for printing pictures. In one slab they found a fossil about the size of a crow, 150 million years old. It had a long bony tail, teeth in its jaws and claws on its wings, like a small dinosaur. But all around it, pressed into the stone, were the clear outlines of feathers. It was named Archaeopteryx, \"ancient wing.\" It was found just two years after Charles Darwin published his book about how living things change, and it looked like an animal halfway between dinosaurs and birds.",
+      "The English scientist Thomas Henry Huxley noticed how similar Archaeopteryx and small meat-eating dinosaurs were, and suggested that birds came from dinosaurs. But for about a hundred years most experts thought that was unlikely. Then, in 1964, John Ostrom found a dinosaur in Montana called Deinonychus: fast, agile, with a light skeleton and long arms, very bird-like. The idea came back.",
+      "The proof came from China. In 1996, a farmer named Li Yumin, who collected fossils in Liaoning province, split open a slab of rock and found a small dinosaur, about a meter long, with a long tail. Along its back and tail were the traces of a fuzzy coat, like fluff or downy hair. It was named Sinosauropteryx. It was clearly a dinosaur, not a bird, and it had simple feathers.",
+      "Since then, scientists have found dozens of feathered dinosaurs in China and elsewhere: little Microraptor, which had long feathers on its arms and legs, like four wings; and Yutyrannus, a relative of Tyrannosaurus rex as long as a bus, covered in shaggy feathers. Scientists have even found tiny color-making structures in fossil feathers, and worked out that Sinosauropteryx had a ginger-and-white striped tail, like a raccoon’s.",
+      "Today, scientists agree: birds are a kind of dinosaur, the only dinosaurs that survived when the giant asteroid hit. So when you see a pigeon, a chicken or an eagle, you are looking at a living dinosaur."
+    ],
+    "title": "Dinosaurs with Feathers",
+    "chapter": "Living Things",
+    "year": 1996,
+    "when": "1861 and 1996",
+    "sources": [
+      {
+        "title": "Archaeopteryx",
+        "url": "https://en.wikipedia.org/wiki/Archaeopteryx"
+      },
+      {
+        "title": "Sinosauropteryx",
+        "url": "https://en.wikipedia.org/wiki/Sinosauropteryx"
+      },
+      {
+        "title": "Feathered dinosaur",
+        "url": "https://en.wikipedia.org/wiki/Feathered_dinosaur"
+      }
+    ]
+  },
+  {
+    "id": "tiktaalik-discovery-2004",
+    "title": "When Fish Came onto Land",
+    "chapter": "Living Things",
+    "year": 2004,
+    "when": "2004",
+    "kids": [
+      "Long ago, some fish began to crawl out of the water.",
+      "Scientists went looking for one of those fish in the Arctic.",
+      "It was very cold, and they had to watch out for polar bears.",
+      "After four summers, they found a fossil snout poking out of the rock!",
+      "They named it Tiktaalik. It had fins, but also a neck and strong arm bones.",
+      "Your arm bones are a bit like Tiktaalik’s fin bones!"
+    ],
+    "story": [
+      "Long ago, all animals with backbones lived in water. Then, about 375 million years ago, some fish began crawling out onto land. All land animals with backbones, from frogs to dinosaurs to people, came from them. Scientists wanted to find a fossil of an animal from right in the middle of that change: part fish, part land animal.",
+      "Paleontologists Neil Shubin, Ted Daeschler and Farish Jenkins worked out where to look. They needed rocks of exactly the right age, about 375 million years old. They needed rocks that had formed in shallow rivers and streams, where such animals would have lived. And they needed those rocks to be exposed at the surface, not covered by soil, cities or forests. A geology map showed them a place that fit: Ellesmere Island, in the far north of Canada, near the North Pole.",
+      "Getting there wasn’t easy. The team could only work for a few weeks each summer, flown in by small plane. It was freezing, windy and snowy even in July, and they carried rifles in case of polar bears. They searched for four summers. They found some fish fossils, but not the one they were looking for.",
+      "Then, in July 2004, on their fourth expedition, they spotted a flat snout sticking out of the rock in a cliff. They cut out the block and took it home, and spent many months carefully chipping away the stone. Inside was the animal they had been hoping for.",
+      "It had scales and fins like a fish. But it also had a flat head like a crocodile, eyes on top of its head, and a neck, which fish don’t have. Inside its front fins were bones like the bones of an arm, with an elbow and a wrist. It could probably prop itself up in shallow water and even poke its head out to breathe air.",
+      "The team asked the elders of the Inuit people of Nunavut to name it. They chose Tiktaalik, which means \"large freshwater fish\" in their language. Inside your own arm, you have the same pattern of bones that Tiktaalik had in its fin."
+    ],
+    "connectsTo": [
+      "darwin-wallace-natural-selection"
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia — Tiktaalik",
+        "url": "https://en.wikipedia.org/wiki/Tiktaalik"
+      }
+    ],
+    "imageArticles": [
+      "Tiktaalik"
+    ],
+    "kidPictures": [
+      [
+        "File:Ichthyostega BW (flipped).jpg"
+      ],
+      [
+        "File:Ellesmere Island 03.jpg"
+      ],
+      [
+        "File:Polar Bear - Alaska.jpg"
+      ],
+      [
+        "File:Tiktaalik fossil.JPG"
+      ],
+      [
+        "File:Tiktaalik roseae life restor.jpg"
+      ],
+      [
+        "File:Fins to hands.png"
+      ]
+    ]
+  },
+  {
+    "id": "svalbard-global-seed-vault",
+    "title": "The Seed Vault in the Ice",
+    "chapter": "Living Things",
+    "year": 2008,
+    "when": "2008–2015",
+    "kids": [
+      "Most of our food comes from plants that grow from seeds.",
+      "People keep seeds in safe, cold places called seed banks.",
+      "There is a backup seed vault deep inside a frozen mountain!",
+      "When war came to Syria, a seed bank there had to close.",
+      "The seeds they had sent to the vault were sent back to them.",
+      "They planted them and grew new seeds, saving their crops!"
+    ],
+    "story": [
+      "Most of our food comes from plants grown from seeds, and so does the food for the animals that give us milk, eggs and meat. Over thousands of years, farmers all over the world grew many different kinds of each crop: wheats that survive drought, rices that grow in floods, beans that resist disease. If one kind is lost, it can never be brought back. So countries keep collections of seeds, called seed banks, in cold storage.",
+      "But seed banks can be destroyed by floods, fires, power cuts or war. So in 2008, Norway opened a backup for all of them: the Svalbard Global Seed Vault. It is dug about 120 meters deep into a mountain on Svalbard, a group of icy islands far north of Norway, about 1,300 kilometers from the North Pole.",
+      "Inside, the seeds are sealed in foil packets in boxes on shelves, kept at minus eighteen degrees Celsius. Even if the power failed, the frozen ground of the mountain would keep them cold. Countries and seed banks send copies of their seeds there, like keeping a spare key with a friend. They still own them, and only they can take them back. Today it holds more than a million seed samples from almost every country in the world.",
+      "One of the important seed banks was in Aleppo, in Syria. It held seeds of wheat, barley, lentils and chickpeas that grow well in hot, dry places. When war came to Syria, the scientists had to leave, and they couldn’t look after the seeds.",
+      "Luckily, they had sent copies to Svalbard. In 2015, they asked for some of them back. It was the first time anyone had taken seeds out of the vault. They planted the seeds in fields in Lebanon and Morocco, grew new plants, collected fresh seeds, and rebuilt their collection. Then they sent new copies back to Svalbard.",
+      "The seed vault is a gift to the future. Even if something terrible happens, the seeds of the world’s crops will be waiting, frozen and safe inside the mountain."
+    ],
+    "connectsTo": [
+      "the-potato-andes-to-europe-and-ireland"
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia — Svalbard Global Seed Vault",
+        "url": "https://en.wikipedia.org/wiki/Svalbard_Global_Seed_Vault"
+      }
+    ],
+    "imageArticles": [
+      "Svalbard Global Seed Vault"
+    ],
+    "kidPictures": [
+      [
+        "File:Seed variety.jpg"
+      ],
+      [
+        "File:Beans in gene bank, with closeup.jpg"
+      ],
+      [
+        "File:Entrance to the Seed Vault (cropped).jpg"
+      ],
+      [
+        "File:Beshindlaye (بشندلايا), Syria - Wheat field - PHBZ024 2016 5278 - Dumbarton Oaks.jpg"
+      ],
+      [
+        "File:Svalbard Global Seed Vault, inside the vault - panoramio - Dag Endresen.jpg"
+      ],
+      [
+        "File:Sunset-over-the-wheat-field-featured.jpg"
+      ]
+    ]
+  },
+  {
+    "id": "william-harvey-heart-1628",
+    "connectsTo": [],
+    "imageArticles": [],
+    "kids": [
+      "Put your hand on your chest. Can you feel your heart beating?",
+      "Long ago, doctors thought blood was made in the body and then used up.",
+      "A doctor named William Harvey studied hearts, and saw that the heart is a pump.",
+      "He worked out that the heart pumps too much blood for it to be used up.",
+      "With a band on someone’s arm, he showed blood flows only one way, back to the heart.",
+      "The same blood goes around and around your body, all day long!"
+    ],
+    "kidPictures": [
+      [
+        "File:Heart anterior normal anatomy.jpg"
+      ],
+      [
+        "File:Galen detail.jpg"
+      ],
+      [
+        "File:'De Motu Cordis', by William Harvey, Frankfurt, Germany, 162 Wellcome L0060483.jpg"
+      ],
+      [
+        "File:Circulation of blood through the heart.png"
+      ],
+      [
+        "File:William Harvey, De Motu Cordis- valves in veins (11291149393).jpg"
+      ],
+      [
+        "File:Sankey diagram human circulatory system esp.png"
+      ]
+    ],
+    "story": [
+      "Put your hand on your chest, and you can feel your heart beating. It beats about a hundred thousand times every day. But what is it doing? For about 1,400 years, doctors in Europe and the Middle East followed the ideas of a famous Greek doctor named Galen. He taught that blood was made fresh in the liver from the food we eat, flowed out to the body, and was used up there, like water soaking into a garden.",
+      "William Harvey was an English doctor who served King James I and King Charles I. He studied hearts in every animal he could, from fish and frogs to snakes and deer, and he watched the slow-beating hearts of cold animals, which were easier to see. He became convinced that the heart is a pump, squeezing blood out with every beat.",
+      "Then he did a simple calculation. He estimated how much blood the heart pushes out with each beat, and multiplied by the number of beats. The answer was astonishing: in just an hour, the heart pumps out more blood than the weight of a whole person. Nobody could eat enough food to make that much new blood every hour. So the blood couldn’t be used up. It must go round and round, the same blood, again and again.",
+      "He showed it with a clever experiment you can see on your own arm. He tied a band around a person’s upper arm. The veins below the band swelled up, because blood was flowing into the arm but couldn’t get back. When he pressed his finger along a vein, he found the blood would only flow one way, toward the heart. Little valves inside the veins work like one-way doors.",
+      "In 1628 Harvey published his discovery in a short book, On the Motion of the Heart and Blood. Many doctors refused to believe it, and Harvey said he lost patients because people thought he was crazy. But over time, the evidence won. One piece was missing: how did blood get from the arteries, carrying it out, to the veins, bringing it back? Harvey guessed there must be tiny passages. In 1661, after his death, the Italian scientist Marcello Malpighi saw them with a microscope: tiny tubes thinner than a hair, called capillaries.",
+      "Today we know your heart pumps blood out through arteries to every part of your body, carrying oxygen and food, and veins bring it back to the heart and lungs to pick up more. The whole trip takes about a minute."
+    ],
+    "title": "How Blood Goes Around",
+    "chapter": "Medicine",
+    "year": 1628,
+    "when": "1628",
+    "sources": [
+      {
+        "title": "William Harvey",
+        "url": "https://en.wikipedia.org/wiki/William_Harvey"
+      },
+      {
+        "title": "De Motu Cordis",
+        "url": "https://en.wikipedia.org/wiki/De_Motu_Cordis"
+      }
+    ]
+  },
+  {
+    "id": "james-lind-scurvy-1747",
+    "title": "The Sailors Who Needed Oranges",
+    "chapter": "Medicine",
+    "year": 1747,
+    "when": "1747",
+    "kids": [
+      "Long ago, sailors spent months and months at sea.",
+      "There was no fresh food, only hard, dry biscuits.",
+      "Many sailors got sick with a sickness called scurvy.",
+      "A ship’s doctor named James Lind tried giving them different foods.",
+      "The sailors who ate oranges and lemons got better fast!",
+      "Fruit has vitamin C, which keeps us healthy."
+    ],
+    "kidPictures": [
+      [
+        "File:Lady Penrhyn (sailing ship).jpg"
+      ],
+      [
+        "File:SU-1 Hardtack 9048.jpg"
+      ],
+      [
+        "File:James Lind-conqueror of scurvy.jpg"
+      ],
+      [
+        "File:James Lind by Chalmers.jpg"
+      ],
+      [
+        "File:Citrus fruits.jpg"
+      ],
+      [
+        "File:20241117 Fruit Platter anagoria.jpg"
+      ]
+    ],
+    "story": [
+      "Three hundred years ago, the most dangerous thing about a long sea voyage was not storms or battles. It was a sickness called scurvy. After a few months without fresh food, sailors grew tired and weak, their gums bled, and old wounds opened up again. On some voyages, more than half the crew died of it.",
+      "Nobody knew what caused scurvy, so everyone had a favourite cure. In 1747, a Scottish ship’s surgeon named James Lind decided to test the cures instead of guessing. Aboard the warship HMS Salisbury, he took twelve sailors who all had scurvy, gave them the same meals, and split them into six pairs.",
+      "Each pair got one extra treatment every day: cider, a few drops of a weak acid, vinegar, seawater, a spicy paste, or two oranges and a lemon. Within six days, one of the two sailors eating citrus fruit was fit for duty again, and the other was well enough to help nurse the rest. The others barely improved.",
+      "Comparing treatments side by side like this, with everything else kept the same, is called a fair test, and Lind’s is one of the first we know of. But he didn’t understand why the fruit worked, and the navy was slow to act. It took nearly fifty years before British sailors were given lemon juice every day. Much later, in the 1930s, scientists found the reason: fresh fruit contains vitamin C, which our bodies need and cannot make."
+    ],
+    "connectsTo": [
+      "magellan-voyage-1519",
+      "captain-cook-transit-of-venus-and-tupaia"
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia — James Lind",
+        "url": "https://en.wikipedia.org/wiki/James_Lind"
+      },
+      {
+        "label": "Wikipedia — Scurvy",
+        "url": "https://en.wikipedia.org/wiki/Scurvy"
+      }
+    ],
+    "imageArticles": [
+      "James Lind"
+    ]
+  },
+  {
+    "id": "smallpox-jenner-to-1977",
+    "title": "How We Got Rid of Smallpox",
+    "chapter": "Medicine",
+    "year": 1796,
+    "when": "1796–1977",
+    "kids": [
+      "Long ago, a sickness called smallpox spread all over the world.",
+      "Milkmaids sometimes caught cowpox from their cows. It was like smallpox, but much milder.",
+      "People noticed: milkmaids who had had cowpox never caught smallpox!",
+      "Doctor Jenner gave cowpox to a boy named James.",
+      "James never got smallpox. It was the first vaccine!",
+      "Health workers took the vaccine everywhere. In 1977, smallpox was gone!"
+    ],
+    "kidPictures": [
+      [
+        "File:1794 Samuel Dunn Wall Map of the World in Hemispheres - Geographicus - World2-dunn-1794.jpg"
+      ],
+      [
+        "File:George Morland (1763-1804) - Cowherd and Milkmaid - N02640 - National Gallery.jpg"
+      ],
+      [
+        "File:Johann Georg Pforr - A landscape with a young woman milking a cow.jpg"
+      ],
+      [
+        "File:Edward Jenner vaccinating a boy. Oil painting by E.-E. Hille Wellcome L0029094 (cropped).jpg"
+      ],
+      [
+        "File:Statue of Edward Jenner - geograph.org.uk - 1452436.jpg"
+      ],
+      [
+        "File:United Nations 1978 Postage Stamp - Global Smallpox Eradication.png"
+      ]
+    ],
+    "story": [
+      "For thousands of years, smallpox was one of the most feared sicknesses on Earth. It spread from person to person, covered the body in painful spots, and killed about three out of every ten people who caught it. Those who survived were often left with scars.",
+      "In the English countryside, people had noticed something curious. Milkmaids often caught cowpox, a mild sickness, from the cows they milked, and afterwards they never seemed to get smallpox. A country doctor named Edward Jenner decided to test this. In May 1796, he took a little material from a cowpox sore on the hand of a milkmaid named Sarah Nelmes and scratched it into the arm of James Phipps, the eight-year-old son of his gardener. James had a slight fever and recovered.",
+      "Weeks later, Jenner exposed James to smallpox itself. James did not get sick. Jenner called his method vaccination, from vacca, the Latin word for cow. Every vaccine we have today takes its name from those cows.",
+      "Vaccination spread around the world, but smallpox didn’t give up easily. In the 1960s and 1970s, health workers began a worldwide campaign: whenever a case appeared, they found everyone nearby and vaccinated them, closing a ring around the sickness. In October 1977, a hospital cook in Somalia named Ali Maow Maalin caught smallpox. He recovered, and he was the last person in the world to catch it naturally. In 1980, smallpox was declared gone for good, the first human disease ever wiped out."
+    ],
+    "connectsTo": [
+      "pasteur-rabies-joseph-meister-1885",
+      "polio-vaccine-salk-1954",
+      "tenochtitlan-and-cortes-1519-1521"
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia — Edward Jenner",
+        "url": "https://en.wikipedia.org/wiki/Edward_Jenner"
+      },
+      {
+        "label": "Wikipedia — Eradication of smallpox",
+        "url": "https://en.wikipedia.org/wiki/Eradication_of_smallpox"
+      }
+    ],
+    "imageArticles": [
+      "Edward Jenner"
+    ]
+  },
+  {
+    "id": "laennec-stethoscope-1816",
+    "connectsTo": [],
+    "imageArticles": [],
+    "kids": [
+      "Long ago, doctors listened to people’s hearts with an ear on their chest.",
+      "Doctor Laennec remembered children playing with a long piece of wood.",
+      "One scratched one end. The other could hear it at the far end!",
+      "He rolled up some paper into a tube, and listened to a heart through it.",
+      "He could hear much better! He made a wooden one, called a stethoscope.",
+      "Today, doctors still listen to your heart with a stethoscope."
+    ],
+    "kidPictures": [
+      [
+        "File:Egbert van Heemskerck II (1634-1635-1704) - Interior with a Doctor, an Assistant, an Old Woman and a Girl - 44706i - Wellcome Collection.jpg"
+      ],
+      [
+        "File:Two children playing with a dog.jpg"
+      ],
+      [
+        "File:Pine log cross-sections, Teutendorf, 2016-09-17.jpg"
+      ],
+      [
+        "File:Laennec - Théobald Chartran.jpg"
+      ],
+      [
+        "File:Stethoscope, Laennac type. Wellcome M0003245.jpg"
+      ],
+      [
+        "File:2023 Stetoskop.jpg"
+      ]
+    ],
+    "story": [
+      "Two hundred years ago, doctors had very few ways to find out what was wrong inside a person’s chest. They could ask questions, look, feel the pulse, and tap the chest to hear whether it sounded hollow or full. Sometimes they pressed an ear right against the patient’s chest to listen to the heart and lungs.",
+      "René Laennec was a young doctor at a hospital in Paris. He was also a skilled flute player and woodworker. One day in 1816, a young woman came to him with chest pains. Tapping her chest didn’t tell him much, and he felt it would be awkward and impolite to put his ear on a young woman’s chest.",
+      "Then he remembered something he had seen while walking through the courtyard of the Louvre palace: children playing with a long piece of wood. One child scratched one end of the wood with a pin, and another child, with an ear pressed to the other end, could hear the scratch clearly. Sound travels well through solid things.",
+      "Laennec took a few sheets of paper, rolled them up tightly into a tube, and put one end on the patient’s chest and the other to his ear. He was amazed: he could hear her heartbeat much more clearly than he ever had with his ear alone.",
+      "He spent the next three years making better tubes out of wood, and listening carefully to the chests of hundreds of patients. He learned to recognize the different sounds of healthy and sick hearts and lungs, the crackles, wheezes and rattles, and he checked his findings against what was found in patients who died. He named his invention the stethoscope, from Greek words meaning \"chest\" and \"to look\": a way to look inside the chest with your ears. In 1819 he published a book about it, and doctors everywhere began to use it.",
+      "Laennec’s stethoscope was a single wooden tube. Later inventors added rubber tubes and two earpieces, making the stethoscope doctors wear around their necks today. When a doctor listens to your chest and says \"breathe in,\" they are doing what Laennec did with his rolled-up paper."
+    ],
+    "title": "Listening to the Heart",
+    "chapter": "Medicine",
+    "year": 1816,
+    "when": "1816",
+    "sources": [
+      {
+        "title": "René Laennec",
+        "url": "https://en.wikipedia.org/wiki/René_Laennec"
+      },
+      {
+        "title": "Stethoscope",
+        "url": "https://en.wikipedia.org/wiki/Stethoscope"
+      }
+    ]
+  },
+  {
+    "id": "ether-day-1846",
+    "title": "The Day Surgery Stopped Hurting",
+    "chapter": "Medicine",
+    "year": 1846,
+    "when": "1846",
+    "kids": [
+      "Long ago, people were wide awake during operations. Ouch!",
+      "A dentist named William Morton made a glass jar for a gas called ether.",
+      "A patient breathed in the ether and fell into a deep sleep.",
+      "The doctors operated, and he didn’t feel a thing!",
+      "Today, people sleep through operations, and don’t feel any pain."
+    ],
+    "kidPictures": [
+      [
+        "File:BLW 19th Century Operating Table.jpg"
+      ],
+      [
+        "File:Copy of Morton's inhaler, England, 1870-1920 Wellcome L0058159.jpg"
+      ],
+      [
+        "File:Morton Ether 1846.jpg"
+      ],
+      [
+        "File:Ether Day, or The First Operation with Ether by Robert C. Hinckley.jpg"
+      ],
+      [
+        "File:Inside the Ether Dome at Massachusetts General Hospital.jpg"
+      ]
+    ],
+    "story": [
+      "Imagine needing an operation and being wide awake for it. Before 1846, that is how surgery worked. Patients were held down, and the best surgeons were the fastest ones, because every second hurt. Many people chose to stay sick rather than face the knife.",
+      "A Boston dentist named William Morton had been experimenting with ether, a liquid whose vapour could make people unconscious. He asked to show it in front of the doctors at Massachusetts General Hospital. On October 16, 1846, in a round operating room under a high dome, a young man named Edward Gilbert Abbott waited to have a lump removed from his neck. Morton arrived late, still fixing the glass flask he would use.",
+      "Abbott breathed the ether vapour and drifted into a deep sleep. The surgeon, John Collins Warren, began to operate, and Abbott didn’t cry out or move. When he woke, he said he had felt hardly anything. Warren turned to the doctors packed into the seats and said, \"Gentlemen, this is no humbug,\" meaning it was no trick.",
+      "News spread across the Atlantic within weeks, and soon surgeons everywhere were putting patients to sleep before operating. Today, anyone who needs an operation is given medicine so they sleep through it or feel nothing, and doctors who specialize in this are called anesthesiologists. The room where it happened is still at the hospital, and people call it the Ether Dome."
+    ],
+    "connectsTo": [
+      "semmelweis-handwashing-childbed-fever"
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia — Ether Dome",
+        "url": "https://en.wikipedia.org/wiki/Ether_Dome"
+      },
+      {
+        "label": "Wikipedia — William T. G. Morton",
+        "url": "https://en.wikipedia.org/wiki/William_T._G._Morton"
+      }
+    ],
+    "imageArticles": [
+      "Ether Dome"
+    ]
+  },
+  {
+    "id": "semmelweis-handwashing-childbed-fever",
+    "title": "Why Doctors Wash Their Hands",
+    "chapter": "Medicine",
+    "year": 1847,
+    "when": "1847",
+    "kids": [
+      "In a big hospital in Vienna, many new mothers got sick.",
+      "In one room, far more mothers got sick than in the other.",
+      "Doctor Semmelweis wanted to find out why.",
+      "Germs were travelling on the doctors’ hands.",
+      "So he made every doctor wash their hands.",
+      "After that, far fewer mothers got sick."
+    ],
+    "kidPictures": [
+      [
+        "File:Wiener AKH zur Zeit der Eroffnung im Jahre 1784.jpg"
+      ],
+      [
+        "File:Hedon Road Maternity Hospital in Kingston upon Hull.jpg"
+      ],
+      [
+        "File:Monument à la gloire de Semmelweis à BUDAPEST.jpg"
+      ],
+      [
+        "File:Methicillin-Resistant Staphylococcus Aureus (MRSA) Bacteria colorized scanning electron micrograph - 11.jpg"
+      ],
+      [
+        "File:Washing hands with soap (1).jpg"
+      ],
+      [
+        "File:Wilhelm Alexander Meyerheim Mother and baby in an interior.jpg"
+      ]
+    ],
+    "story": [
+      "In the 1840s, the big hospital in Vienna had two rooms where mothers gave birth. In one, the babies were delivered by midwives. In the other, they were delivered by doctors and medical students. Strangely, in the doctors’ room, about one mother in ten caught a deadly fever, far more than in the midwives’ room. Women begged not to be sent there.",
+      "A young doctor named Ignaz Semmelweis was determined to find out why. He checked everything: the beds, the food, even the way the priest walked through the wards. Nothing explained it.",
+      "Then, in 1847, a doctor friend of his cut his finger while studying a body in the hospital’s autopsy room, and soon died of an illness that looked just like the mothers’ fever. Semmelweis had his clue. The doctors and students went straight from the autopsy room to the mothers, and something invisible was travelling on their hands. The midwives never went to the autopsy room.",
+      "Semmelweis ordered every doctor to scrub their hands in a strong chlorine solution before touching a mother. Deaths in the doctors’ room fell sharply, to about the same as in the midwives’ room. Yet many doctors refused to believe him, partly because nobody had yet discovered germs. It took another twenty years, and the work of scientists like Louis Pasteur, before the world understood what Semmelweis had seen. That is why doctors and nurses wash their hands so carefully today."
+    ],
+    "connectsTo": [
+      "london-cholera-1854",
+      "pasteur-rabies-joseph-meister-1885",
+      "florence-nightingale-hospital-reform",
+      "ether-day-1846"
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia — Ignaz Semmelweis",
+        "url": "https://en.wikipedia.org/wiki/Ignaz_Semmelweis"
+      }
+    ],
+    "imageArticles": [
+      "Vienna General Hospital"
+    ]
+  },
+  {
+    "id": "london-cholera-1854",
+    "title": "The Water Pump That Made People Sick",
+    "chapter": "Medicine",
+    "year": 1854,
+    "when": "1854",
+    "kids": [
+      "One summer in London, many people suddenly got very sick.",
+      "Most doctors thought bad smells made people sick.",
+      "Doctor John Snow thought the water from the street pumps was to blame.",
+      "Almost all the sick families drank from one pump on Broad Street.",
+      "The town took the handle off the pump.",
+      "Doctor Snow was right. Today, cities keep their water clean."
+    ],
+    "kidPictures": [
+      [
+        "File:Rookery St Giles.jpg"
+      ],
+      [
+        "File:111418-25-History-Poverty-Victorian-England-London-768x989.jpg"
+      ],
+      [
+        "File:Victorian Water Pump - Queen Square, WC1 - geograph.org.uk - 2356566.jpg"
+      ],
+      [
+        "File:Snow-cholera-map-1.jpg"
+      ],
+      [
+        "File:John Snow memorial and pub.jpg"
+      ],
+      [
+        "File:Providing clean, safe water (7179618715).jpg"
+      ]
+    ],
+    "story": [
+      "At the end of August 1854, a terrible sickness called cholera swept through Soho, a crowded part of London. People who felt fine in the morning were dangerously ill by the afternoon, and within days hundreds of people living near Broad Street had died.",
+      "Most doctors believed cholera spread through \"miasma,\" the bad-smelling air that hung over dirty streets. A doctor named John Snow disagreed. Cholera attacked the stomach, not the lungs, so he thought people must be swallowing it, most likely in their water.",
+      "Few homes had taps in those days. Families carried buckets to iron hand pumps on the street corners. Snow went door to door, asking where each sick family got its water, and almost every trail led to one pump on Broad Street.",
+      "Two puzzles nearly spoiled his idea. First, a brewery right next to the pump had about seventy workers, and none of them died. Snow found that the brewery had its own well, and the workers mostly drank beer. Second, a widow living miles away, in a clean part of London, died of cholera. Snow learned that she had once lived near Broad Street and liked the taste of its water so much that a cart brought her bottles of it every day. Both puzzles pointed back to the pump.",
+      "On September 7, Snow showed his findings to the local officials, and the next day they took the handle off the pump. The outbreak was already fading, partly because so many people had fled. But later, workers found a leaking cesspit just a few feet from the well. Snow had been right, and his careful detective work is one reason cities today keep sewage far away from drinking water."
+    ],
+    "connectsTo": [
+      "great-stink-london-sewers-1858",
+      "semmelweis-handwashing-childbed-fever"
+    ],
+    "sources": [
+      {
+        "label": "UCLA Fielding School of Public Health — John Snow Archive",
+        "url": "https://www.ph.ucla.edu/epi/snow.html"
+      },
+      {
+        "label": "Wikipedia — 1854 Broad Street cholera outbreak",
+        "url": "https://en.wikipedia.org/wiki/1854_Broad_Street_cholera_outbreak"
+      }
+    ],
+    "imageArticles": [],
+    "images": [
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/27/Snow-cholera-map-1.jpg",
+        "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/Snow-cholera-map-1.jpg/640px-Snow-cholera-map-1.jpg",
+        "width": 2493,
+        "height": 2352,
+        "caption": "John Snow's spot map (drawn for his report after the outbreak): black bars stack up near the Broad Street pump.",
+        "credit": "John Snow (1854), Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Snow-cholera-map-1.jpg"
+      }
+    ]
+  },
+  {
+    "id": "florence-nightingale-hospital-reform",
+    "title": "The Nurse with the Lamp",
+    "chapter": "Medicine",
+    "year": 1854,
+    "when": "1854",
+    "kids": [
+      "Soldiers were hurt and sick in a war far from home.",
+      "They were sent to a big hospital, but it was so dirty that many got even sicker.",
+      "Florence Nightingale and her nurses cleaned and cared for them, day and night.",
+      "But the real danger was hidden under the hospital: broken drains.",
+      "Workers fixed the drains and let in fresh air. Soon, far fewer soldiers died.",
+      "Florence’s chart showed that dirt had killed more soldiers than battles.",
+      "Since then, hospitals everywhere have worked hard to stay clean."
+    ],
+    "kidPictures": [
+      [
+        "File:The Crimean War 1854-1856 Q69792.jpg"
+      ],
+      [
+        "File:'One of the wards in the hospital at Scutari'. Wellcome M0007724 - restoration, cropped.jpg"
+      ],
+      [
+        "File:Florence Nightingale. Coloured lithograph. Wellcome V0006579.jpg"
+      ],
+      [
+        "File:Sketch of the Barrack Hospital, Scutari Wellcome L0017911.jpg"
+      ],
+      [
+        "File:New Barrack-Hospital at Scutari. Wellcome L0000970.jpg"
+      ],
+      [
+        "File:Nightingale-mortality.jpg"
+      ],
+      [
+        "File:\"Florence Nightingale\" ward, St. Thomas's Hospital Wellcome L0014151.jpg"
+      ]
+    ],
+    "story": [
+      "In 1854, Britain was at war in Crimea, on the far side of the Black Sea. Wounded and sick soldiers were shipped across the sea to a huge army hospital at Scutari, in what is now Istanbul. They were sent there to get better. Instead, the hospital was one of the most dangerous places they could be.",
+      "The building sat on top of broken, clogged sewers, and the smell filled the wards. Men lay in their filthy uniforms, crawling with lice, often without blankets or proper food. Sicknesses like cholera and dysentery spread from bed to bed. In the worst month of that winter, about four in every ten soldiers brought to the hospital died there.",
+      "Florence Nightingale arrived that November with thirty-eight nurses. The army doctors didn’t want them at first, but soon there were far too many patients to turn help away. The nurses scrubbed floors, set up a laundry and a kitchen, and bought shirts, blankets and food with money sent from home. At night Nightingale walked the long, dark corridors with a lamp, checking on the men, and the soldiers called her \"the Lady with the Lamp.\"",
+      "Even so, soldiers kept dying all that winter. The real killer was hidden in the building itself. In March 1855, a team of engineers sent by the government arrived. They flushed out the sewers, cleaned up the water supply, whitewashed the walls and opened up the wards to fresh air. Within a few months, deaths at the hospital fell to a small fraction of what they had been.",
+      "After the war, Nightingale studied the army’s records with a statistician named William Farr, and the numbers told a shocking story. Far more soldiers had died from diseases spread by dirt than from wounds in battle, including many in her own hospital. She turned the numbers into colourful circle diagrams so that anyone could see it at a glance, and used them to persuade the Queen and the government to change how army hospitals were built and run.",
+      "She also founded a school to train nurses, and nursing became a respected profession. Her rules sound simple now: fresh air, clean water, working drains, cleanliness and light. In her time, they saved thousands of lives, and hospitals still follow them today."
+    ],
+    "connectsTo": [
+      "semmelweis-handwashing-childbed-fever"
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia — Florence Nightingale",
+        "url": "https://en.wikipedia.org/wiki/Florence_Nightingale"
+      }
+    ],
+    "imageArticles": [
+      "Selimiye Barracks"
+    ]
+  },
+  {
+    "id": "pasteur-swan-neck-flasks",
+    "connectsTo": [],
+    "imageArticles": [],
+    "kids": [
+      "Leave soup out for a few days, and it gets full of germs.",
+      "Long ago, people thought germs just popped up out of nothing.",
+      "Louis Pasteur boiled some broth in flasks with long, bendy necks.",
+      "Germs from the air got stuck in the bend, and the broth stayed clear!",
+      "When he broke the neck, germs got in, and the broth went cloudy.",
+      "So germs come from other germs. That’s why we keep food covered and clean!"
+    ],
+    "kidPictures": [
+      [
+        "File:02026 Tomato soup with Italian pasta on a bone broth base.jpg"
+      ],
+      [
+        "File:Воздух. Колонии бактерий.tif"
+      ],
+      [
+        "File:Swan neck Flask replica in the Museum Meiji Mura.png"
+      ],
+      [
+        "File:Swan-necked flask used by Pasteur. Wellcome M0012521.jpg"
+      ],
+      [
+        "File:Albert Edelfelt - Louis Pasteur - 1885.jpg"
+      ],
+      [
+        "File:Glass Milk Bottles.tif"
+      ]
+    ],
+    "story": [
+      "Leave a bowl of soup out for a few days, and it goes cloudy and smelly. Under a microscope, it is full of tiny living things: germs. For a long time, many people believed that germs, and even maggots, mice and frogs, could appear by themselves out of things like rotting food or mud. This idea was called spontaneous generation.",
+      "Some scientists had doubted it. In 1668 an Italian doctor, Francesco Redi, showed that if you covered meat with fine cloth, no maggots appeared, because flies couldn’t lay their eggs on it. But tiny germs were harder. Did they come from the air, or did they really appear from nothing? Scientists argued about it for two hundred years.",
+      "Louis Pasteur, a French chemist, decided to settle it. He knew that heating a liquid kills the germs in it. So he boiled broth in glass flasks. But he did something clever with the flasks first. He heated their long necks in a flame and bent them into an S shape, like the neck of a swan. Air could still get in and out freely. But dust and germs floating in the air would get stuck in the low bend of the neck, and never reach the broth.",
+      "He waited. Days passed, then weeks. The broth in the swan-neck flasks stayed perfectly clear. But when he snapped off the neck of a flask, or tipped it so the broth touched the dusty bend, it soon turned cloudy, full of germs. The germs had not appeared from nothing. They came from other germs, carried in the air and dust.",
+      "In 1864, Pasteur showed his results to a crowd of scientists and important people at the Sorbonne in Paris. \"Never will the doctrine of spontaneous generation recover from the mortal blow of this simple experiment,\" he declared. Some of his original flasks are still on display at the Pasteur Institute in Paris, and the broth inside is said to be clear more than 150 years later.",
+      "Knowing that germs come from other germs changed everything. It explains why we cover food and keep it cold, why doctors clean their tools and wash their hands, and why milk is heated to kill germs, a process named after Pasteur: pasteurization."
+    ],
+    "title": "Where Do Germs Come From?",
+    "chapter": "Medicine",
+    "year": 1859,
+    "when": "1859–1862",
+    "sources": [
+      {
+        "title": "Swan neck flask",
+        "url": "https://en.wikipedia.org/wiki/Swan_neck_flask"
+      },
+      {
+        "title": "Spontaneous generation",
+        "url": "https://en.wikipedia.org/wiki/Spontaneous_generation"
+      }
+    ]
+  },
+  {
+    "id": "pasteur-rabies-joseph-meister-1885",
+    "title": "Saving a Boy from Rabies",
+    "chapter": "Medicine",
+    "year": 1885,
+    "when": "1885",
+    "kids": [
+      "A boy named Joseph was bitten by a sick dog.",
+      "The dog had rabies, a very dangerous sickness.",
+      "Louis Pasteur had a medicine he had tested on dogs.",
+      "He had never tried it on a person before.",
+      "Joseph got thirteen small shots in ten days.",
+      "Joseph never got rabies. When he grew up, he worked right here!"
+    ],
+    "kidPictures": [
+      [
+        "File:India, Company School, 19th century - Dog - 2005.74 - Cleveland Museum of Art.jpg"
+      ],
+      [
+        "File:Colorized transmission electron micrograph of rabies virus particles (green) image captured at the NIAID Integrated Research Facility in Fort Detrick, Maryland - 2.jpg"
+      ],
+      [
+        "File:Albert Edelfelt - Louis Pasteur - 1885.jpg"
+      ],
+      [
+        "File:Louis Pasteur and his rabies patients. Wood engraving, 1886. Wellcome V0016522.jpg"
+      ],
+      [
+        "File:Alexander Wood's Hypodermic syringe, 19th century Wellcome S0004181.jpg"
+      ],
+      [
+        "File:Institut Pasteur, Paris 28 November 2016.jpg"
+      ]
+    ],
+    "story": [
+      "In the 1880s, the French scientist Louis Pasteur was busy proving an idea that changed medicine: that many diseases are caused by germs too small to see. He had also learned how to make vaccines by weakening germs, and he was working on one for rabies, a disease spread by bites from infected animals. Once someone showed signs of rabies, it was almost always fatal.",
+      "On July 6, 1885, a mother arrived at Pasteur’s laboratory in Paris with her nine-year-old son, Joseph Meister. Two days earlier, a rabid dog had knocked Joseph down and bitten him many times. Pasteur’s vaccine had protected dogs, but it had never been given to a human. Pasteur was a chemist, not a doctor, and he knew what could happen if it failed.",
+      "After talking with two doctors, Pasteur decided to try. The vaccine was made from rabbits that had been given rabies, weakened by drying. The doctors gave Joseph thirteen injections over ten days, starting with the weakest and ending with the strongest.",
+      "Joseph never developed rabies. He went home to his family, and news of the treatment spread quickly. People bitten by rabid animals soon arrived from around the world, and the Pasteur Institute was built in Paris to make the vaccine. When Joseph grew up, he went to work there as its caretaker."
+    ],
+    "connectsTo": [
+      "semmelweis-handwashing-childbed-fever",
+      "smallpox-jenner-to-1977",
+      "food-in-cans-appert-and-can-opener",
+      "leeuwenhoek-microorganisms"
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia — Louis Pasteur",
+        "url": "https://en.wikipedia.org/wiki/Louis_Pasteur"
+      },
+      {
+        "label": "Wikipedia — Rabies vaccine",
+        "url": "https://en.wikipedia.org/wiki/Rabies_vaccine"
+      }
+    ],
+    "imageArticles": [
+      "Pasteur Institute",
+      "Rabies vaccine"
+    ]
+  },
+  {
+    "id": "ronald-ross-mosquitoes-malaria",
+    "connectsTo": [],
+    "imageArticles": [],
+    "kids": [
+      "Long ago, a sickness called malaria gave people terrible fevers.",
+      "People thought it came from bad, smelly air. \"Mal aria\" means \"bad air.\"",
+      "Doctor Ronald Ross thought mosquitoes might spread it.",
+      "For two years, he looked inside mosquitoes with a microscope, and found nothing.",
+      "Then, inside one kind of mosquito, he found the malaria germs!",
+      "Now people sleep under nets to keep mosquitoes away."
+    ],
+    "kidPictures": [
+      [
+        "File:Болотные Кипарисы.jpg"
+      ],
+      [
+        "File:(1)Asgard Swamp 107 morning mist B&W.jpg"
+      ],
+      [
+        "File:Mosquito 2007-2.jpg"
+      ],
+      [
+        "File:Man with microscope in lab.jpg"
+      ],
+      [
+        "File:Anopheles gambiae mosquito feeding 1354.p lores.jpg"
+      ],
+      [
+        "File:Children under mosquito net (26483462482).jpg"
+      ]
+    ],
+    "story": [
+      "Malaria is a sickness that causes terrible fevers and chills. For thousands of years it was one of the deadliest diseases in the world, especially in hot, swampy places. People thought it came from bad, smelly air rising from swamps. Its name even comes from the Italian \"mala aria,\" which means \"bad air.\"",
+      "In 1880, a French army doctor in Algeria, Alphonse Laveran, looked at the blood of sick soldiers under a microscope and saw tiny living parasites inside their blood cells. That was the cause. But how did the parasites get from one person to another? A Scottish doctor named Patrick Manson had a guess: mosquitoes.",
+      "Ronald Ross was a British army doctor working in India. He had wanted to be a writer and poet, but his father made him study medicine. Manson told him about the mosquito idea, and Ross set out to prove it. It was slow, frustrating work. In the heat, he caught mosquitoes, let them bite patients with malaria, and then cut the tiny mosquitoes open, one by one, to search their insides under his microscope for the parasites. Sweat dripped onto his microscope, and mosquitoes bit him while he worked. For two years he found nothing. He had been studying the wrong kind of mosquito.",
+      "Then he tried a different kind, which he called \"dapple-winged,\" which we now call Anopheles. On August 20, 1897, in the city of Secunderabad, he looked into the stomach wall of one of these mosquitoes, several days after it had bitten a patient, and found round cells containing the same dark specks as the malaria parasites. He had found the malaria parasite growing inside a mosquito. That night he wrote a poem about it.",
+      "The next year, studying malaria in birds, Ross traced the parasite’s whole journey: from an infected bird into a mosquito, growing in its stomach, then moving to the mosquito’s mouth, ready to be passed to the next bird with a bite. In 1902 he won the Nobel Prize. He called August 20 \"Mosquito Day,\" and it is still celebrated as World Mosquito Day.",
+      "Knowing that mosquitoes spread malaria meant people could fight back: draining the puddles where mosquitoes breed, putting screens on windows, and sleeping under mosquito nets. Malaria has been wiped out in many countries, and new vaccines are helping children in Africa, where it is still common."
+    ],
+    "title": "The Mosquito Mystery",
+    "chapter": "Medicine",
+    "year": 1897,
+    "when": "1897",
+    "sources": [
+      {
+        "title": "Ronald Ross",
+        "url": "https://en.wikipedia.org/wiki/Ronald_Ross"
+      },
+      {
+        "title": "Malaria",
+        "url": "https://en.wikipedia.org/wiki/Malaria"
+      }
+    ]
+  },
+  {
+    "id": "discovery-of-insulin-1921-1922",
+    "title": "A Medicine Called Insulin",
+    "chapter": "Medicine",
+    "year": 1921,
+    "when": "1921–1922",
+    "kids": [
+      "Some children had a sickness called diabetes.",
+      "Doctors could only give them a tiny bit of food, so they got very thin.",
+      "Then doctors in Toronto made a new medicine called insulin.",
+      "A very sick five-year-old named Teddy took the train to Toronto to get it.",
+      "Insulin worked! Teddy could eat real meals again and grew strong.",
+      "A year later, he wrote: I can climb a tree!",
+      "Today, insulin helps millions of people."
+    ],
+    "kidPictures": [
+      [
+        "File:Blausen 0301 Diabetes GlucoseMonitoring.png"
+      ],
+      [
+        "File:Empty plate with fork.jpg"
+      ],
+      [
+        "File:InsulinMultimediaExhibit.jpg"
+      ],
+      [
+        "File:Steam locomotive hauling a passenger train ATLIB 340453.png"
+      ],
+      [
+        "File:NCI Visuals Food Meal Dinner.jpg"
+      ],
+      [
+        "File:Muchachos trepando a un árbol.jpg"
+      ],
+      [
+        "File:Inzulínová pera.jpg"
+      ]
+    ],
+    "story": [
+      "A hundred years ago, a child who got the most serious kind of diabetes had little hope. Their body had stopped making insulin, which lets us use the sugar in our food. Without it, the sugar built up in the blood while the body slowly starved. The only treatment was a diet with barely any food, which bought a little time but left children terribly thin and weak.",
+      "In 1921, in Toronto, a young surgeon named Frederick Banting and a student named Charles Best set out to collect insulin from the pancreas, working in the laboratory of Professor John Macleod. A chemist named James Collip joined the team to make the extract pure enough to use. In January 1922, fourteen-year-old Leonard Thompson, who weighed only 65 pounds, became the first person treated. With a purer second dose twelve days later, his blood sugar fell almost to normal and he began to recover.",
+      "News spread fast, and desperate families wrote to Toronto. One of them was the family of Teddy Ryder from New Jersey. Teddy was five years old. He had been on a near-starvation diet for more than a year, weighed only 26 pounds, and could barely take a few steps on his own. Banting replied that there wasn’t enough insulin yet and asked them to come in September. Teddy’s uncle, a doctor, wrote back: \"He won’t be alive in September.\"",
+      "Banting agreed to treat him. Teddy and his mother took the train to Toronto, and on July 10, 1922, he had his first injection of insulin. He could eat real meals again. By the autumn he was strong enough to go home, and the next year he sent Banting a letter: \"I am a fat boy now and I feel fine. I can climb a tree.\"",
+      "Teddy Ryder lived with diabetes for more than seventy years and died in 1993, at the age of seventy-six. The discoverers sold their patent rights to the University of Toronto for one dollar, so that insulin could be made for everyone who needed it. Millions of people with diabetes use it today.",
+      "You may hear a famous story about doctors walking down a hospital ward of children in comas, giving each one insulin, and the first children waking up before the doctors reached the last bed. It’s a lovely story, but there is no record that it happened. Teddy’s story is true."
+    ],
+    "connectsTo": [
+      "penicillin-fleming-and-oxford"
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia — Frederick Banting",
+        "url": "https://en.wikipedia.org/wiki/Frederick_Banting"
+      },
+      {
+        "label": "Wikipedia — Insulin (medication)",
+        "url": "https://en.wikipedia.org/wiki/Insulin_(medication)"
+      }
+    ],
+    "imageArticles": [
+      "Insulin (medication)"
+    ]
+  },
+  {
+    "id": "nome-serum-run-1925",
+    "title": "The Dog Sled Race to Save the Children",
+    "chapter": "Medicine",
+    "year": 1925,
+    "when": "1925",
+    "kids": [
+      "In a snowy town in Alaska, children were getting sick.",
+      "The medicine was far away, and planes couldn’t fly in the storm.",
+      "So twenty dog sled teams raced it across the snow.",
+      "A dog named Togo ran the longest, hardest part.",
+      "A dog named Balto led the last team into town.",
+      "The medicine arrived in time, and Balto got a statue!"
+    ],
+    "kidPictures": [
+      [
+        "File:Front St in winter, Nome, Alaska, ca 1901 (HEGG 478).jpeg"
+      ],
+      [
+        "File:Streets of Nome after winter storm, Nome, Alaska, circa 1909 (AL+CA 5824).jpg"
+      ],
+      [
+        "File:Dog sled team in the snow, Alaska, between 1914 and 1924 (AL+CA 2661).jpg"
+      ],
+      [
+        "File:20130606-Leonhard-Seppala-Statyn - Leonhard-&-Constance.jpg"
+      ],
+      [
+        "File:Balto 1925.jpg"
+      ],
+      [
+        "File:Balto (4688256007).jpg"
+      ]
+    ],
+    "story": [
+      "In January 1925, a doctor in Nome, a small town on the frozen coast of Alaska, realised that a dangerous throat sickness called diphtheria was spreading among the children. There was a medicine that could stop it, but the town’s supply was old and almost gone.",
+      "The nearest medicine was in Anchorage, about a thousand miles away. The sea was frozen, so no ship could reach Nome, and in the bitter winter storms the few small planes of the time could not fly safely. The medicine went by train as far as the tracks went, to a town called Nenana. That still left 674 miles of snow and ice.",
+      "So the people of Alaska organised a relay of dog sleds. Twenty mushers and about 150 dogs passed the package from team to team, day and night, in temperatures far below freezing. The longest and most dangerous stretch was run by Leonhard Seppala and his lead dog, Togo, who crossed miles of sea ice that could break apart in the wind.",
+      "The last team was driven by Gunnar Kaasen, with a dog named Balto in front. In a blizzard so thick that Kaasen could hardly see his dogs, Balto kept to the trail, and on February 2 the team pulled into Nome. The whole journey took less than six days. The medicine stopped the outbreak, and a statue of Balto still stands in Central Park in New York."
+    ],
+    "connectsTo": [
+      "race-to-the-south-pole-amundsen-scott"
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia — 1925 serum run to Nome",
+        "url": "https://en.wikipedia.org/wiki/1925_serum_run_to_Nome"
+      }
+    ],
+    "imageArticles": [
+      "Balto",
+      "1925 serum run to Nome"
+    ]
+  },
+  {
+    "id": "penicillin-fleming-and-oxford",
+    "title": "The Mold That Kills Germs",
+    "chapter": "Medicine",
+    "year": 1928,
+    "when": "1928",
+    "kids": [
+      "Alexander Fleming came back from holiday to a messy lab.",
+      "Fuzzy mould had grown on one of his dishes.",
+      "Around the mould, the germs had disappeared!",
+      "The mould made a germ-killer called penicillin.",
+      "Years later, factories learned to make lots of it.",
+      "Penicillin has saved millions of lives."
+    ],
+    "kidPictures": [
+      [
+        "File:YPD petri dishes.jpg"
+      ],
+      [
+        "File:Penicillium sp. Bytom.jpg"
+      ],
+      [
+        "File:Growth inhibition zone of Aspergillus.jpg"
+      ],
+      [
+        "File:Penicillin Past, Present and Future- the Development and Production of Penicillin, England, 1943 D16959.jpg"
+      ],
+      [
+        "File:A Penicillin Factory, Girls filling bottles (1945) (Art.IWM ART LD 5020).jpg"
+      ],
+      [
+        "File:Penicillin poster 5.40.tif"
+      ]
+    ],
+    "story": [
+      "In September 1928, a scientist in London named Alexander Fleming came back from a holiday and began sorting through a pile of glass dishes he had left in his lab. He had been growing bacteria in them, the kind that cause infections. On one dish, a blob of greenish mould had grown, and all around it, the bacteria had vanished.",
+      "Fleming realised the mould was making something that killed bacteria. He called it penicillin. But it was very hard to collect in any useful amount, and for years it was mostly a curiosity.",
+      "Ten years later, a team at Oxford University led by Howard Florey and Ernst Chain took up the puzzle again. With the Second World War under way, they had little money, so the team improvised, growing mould in bedpans and milk churns. In 1941, they treated their first patient, a policeman with a badly infected scratch. He began to recover, but they simply did not have enough penicillin to finish his treatment, and sadly he did not survive.",
+      "The challenge now was to make far more. Scientists in the United States searched for a mould that made more penicillin, and one of the best came from a mouldy cantaloupe melon bought at a market in Illinois. Factories began making it in huge tanks, and by 1944 there was enough to treat soldiers wounded in battle. Penicillin became the first antibiotic made in large amounts, and medicines like it have saved millions of lives."
+    ],
+    "connectsTo": [
+      "leeuwenhoek-microorganisms",
+      "discovery-of-insulin-1921-1922"
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia — History of penicillin",
+        "url": "https://en.wikipedia.org/wiki/History_of_penicillin"
+      }
+    ],
+    "imageArticles": [
+      "History of penicillin"
+    ]
+  },
+  {
+    "id": "polio-vaccine-salk-1954",
+    "title": "Stopping Polio",
+    "chapter": "Medicine",
+    "year": 1954,
+    "when": "1954",
+    "kids": [
+      "Every summer, parents worried about a sickness called polio.",
+      "Polio could make it hard for children to walk, or even breathe.",
+      "Jonas Salk made a vaccine, and children lined up to test it.",
+      "In 1955, the news came: the vaccine worked!",
+      "Today, polio is almost gone from the world."
+    ],
+    "kidPictures": [
+      [
+        "File:Ahvenisto open air swimming pool 1955 (JOKAUAS6C-83).tif"
+      ],
+      [
+        "File:Iron Lung (PSF).png"
+      ],
+      [
+        "File:NFB Photostory 003 - Canada Will Start Trials of Polio Vaccine April 18.jpg"
+      ],
+      [
+        "File:Salk headlines.jpg"
+      ],
+      [
+        "File:Polio Vaccination Campaign - Pakistan (16435085363).jpg"
+      ]
+    ],
+    "story": [
+      "In the 1940s and early 1950s, summer was a worrying time for American parents. That was when polio spread, a sickness that could paralyse children’s legs, or even the muscles they used to breathe. Some children had to live inside machines called iron lungs that breathed for them. Swimming pools and summer camps closed, and families kept children at home.",
+      "A scientist named Jonas Salk, working in Pittsburgh, made a vaccine using polio germs that had been killed with a chemical. A vaccine has to be tested carefully before it is given to everyone, so in 1954 the country held one of the biggest medical tests in history. About 1.8 million schoolchildren took part. They were called Polio Pioneers, and many got a little badge.",
+      "On April 12, 1955, scientists announced the results: the vaccine was safe and it worked. Church bells rang, and newspapers printed the news in giant letters. When a television reporter asked Salk who owned the patent, he answered that it belonged to the people. \"Could you patent the sun?\" he asked.",
+      "Vaccination campaigns spread around the world, later using a second vaccine that could be given as drops on the tongue. Polio has now disappeared from almost every country on Earth."
+    ],
+    "connectsTo": [
+      "smallpox-jenner-to-1977"
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia — Polio vaccine",
+        "url": "https://en.wikipedia.org/wiki/Polio_vaccine"
+      },
+      {
+        "label": "Wikipedia — Jonas Salk",
+        "url": "https://en.wikipedia.org/wiki/Jonas_Salk"
+      }
+    ],
+    "imageArticles": [
+      "Polio vaccine"
     ]
   },
   {
@@ -2662,920 +3452,6 @@ window.STORIES = [
       ],
       [
         "File:Anteroposterior ankle radiograph showing the comminuted Salter-Harris three distal tibia fracture, with a depressed articular ‘die-punch’fragment.jpg"
-      ]
-    ]
-  },
-  {
-    "id": "robert-hooke-cells-1665",
-    "connectsTo": [],
-    "imageArticles": [],
-    "kids": [
-      "Robert Hooke built a microscope to look at tiny things.",
-      "He drew everything he saw, like a flea, giant-sized!",
-      "Then he looked at a thin slice of cork.",
-      "It was full of tiny boxes, like little rooms. He called them cells!",
-      "Later, people found that all living things are made of cells.",
-      "Your body is made of trillions of tiny cells!"
-    ],
-    "kidPictures": [
-      [
-        "File:Robert Hooke's microscope.png"
-      ],
-      [
-        "File:HookeFlea01.jpg"
-      ],
-      [
-        "File:Wine corks, Rostov-on-Don, Russia.jpg"
-      ],
-      [
-        "File:RobertHookeMicrographia1665.jpg"
-      ],
-      [
-        "File:Red onion cells (microscope observation).jpg"
-      ],
-      [
-        "File:Red Blood Cells.png"
-      ]
-    ],
-    "story": [
-      "In the 1660s, microscopes were new and exciting. Robert Hooke, an English scientist who was brilliant at building instruments, made one of the best. It had several lenses in a tube, and to light up what he was looking at, he focused the light of an oil lamp through a glass ball full of water.",
-      "Hooke looked at everything he could find: the point of a needle, which looked blunt and rough; the edge of a razor; snowflakes; mold; the eye of a fly, covered in hundreds of tiny lenses. He was also a skilled artist, and he drew what he saw in great detail.",
-      "One day he cut a very thin slice of cork, the bark of the cork oak tree that is used to stop bottles. Under the microscope it looked like a honeycomb, full of tiny empty boxes with walls between them. They reminded him of the small rooms that monks lived in, called cells. So he called them cells. Cork, he worked out, is light and springy because it is mostly these little boxes of air.",
-      "In 1665, Hooke published his drawings in a big book called Micrographia, \"Small Drawings.\" It was a sensation. Readers were amazed by a huge, fold-out picture of a flea, about forty centimeters across, with its armor plates, hairy legs and claws, and a giant louse clinging to a hair. The diarist Samuel Pepys stayed up until two in the morning reading it, and called it the most ingenious book he had ever read.",
-      "The cells Hooke saw in cork were empty, because cork is made of dead cells. Living cells are full of busy stuff. Over the next two hundred years, with better microscopes, scientists found cells in leaves, in muscles, in blood and in every living thing they looked at. In the 1830s, two German scientists, Matthias Schleiden and Theodor Schwann, put it together: all plants and animals are built of cells, and new cells come from old cells dividing in two.",
-      "You are made of cells too: about thirty-seven trillion of them, of hundreds of different kinds. Skin cells, bone cells, blood cells, nerve cells. Each one is far too small to see without a microscope, and each one is alive."
-    ],
-    "title": "Tiny Rooms Called Cells",
-    "chapter": "Living Things",
-    "year": 1665,
-    "when": "1665",
-    "sources": [
-      {
-        "title": "Micrographia",
-        "url": "https://en.wikipedia.org/wiki/Micrographia"
-      },
-      {
-        "title": "Cell theory",
-        "url": "https://en.wikipedia.org/wiki/Cell_theory"
-      }
-    ]
-  },
-  {
-    "id": "leeuwenhoek-microorganisms",
-    "title": "Tiny Creatures in a Drop of Water",
-    "chapter": "Living Things",
-    "year": 1676,
-    "when": "1670s",
-    "kids": [
-      "Antonie van Leeuwenhoek made tiny, tiny glass lenses.",
-      "He looked through them at a drop of lake water.",
-      "It was full of tiny swimming creatures!",
-      "He found them in rain, in pepper water, and even on his teeth.",
-      "Scientists in London didn’t believe him, until they saw them too.",
-      "Today we call them microbes. They are everywhere!"
-    ],
-    "story": [
-      "In the 1670s, in the Dutch town of Delft, there lived a cloth merchant named Antonie van Leeuwenhoek. Cloth sellers used small magnifying glasses to count the threads in fabric, and Leeuwenhoek became fascinated by lenses. He taught himself to make tiny ones, little beads of glass no bigger than a lentil, which he mounted between two small metal plates. You held one right up to your eye, almost touching it. His best lenses made things look more than two hundred times bigger, far better than any other microscope of his time.",
-      "He looked at everything: the eye of a bee, a strand of hair, a drop of blood. One day in 1674 he collected some cloudy water from a lake near Delft and looked at a drop. It was full of life. Tiny creatures were swimming, spinning and wriggling everywhere, so small that thousands of them could fit in a grain of sand. Nobody had ever seen anything like them. He called them \"animalcules,\" which means little animals.",
-      "He kept looking. He found them in rainwater that had stood in a pot, in water with crushed pepper soaked in it, and in the white stuff he scraped from between his own teeth. \"There are more animals living in the scum on the teeth in a man’s mouth,\" he wrote, \"than there are men in a whole kingdom.\" Some of what he saw were bacteria, which no person had ever seen before.",
-      "He wrote long, chatty letters about his discoveries to the Royal Society, the group of scientists in London. In 1676 he described the tiny animals in pepper water. The scientists didn’t believe him. Their own microscopes showed nothing of the kind, and Leeuwenhoek kept his lens-making methods secret. So he asked eight respectable people in Delft, including ministers and a lawyer, to look through his lenses and sign letters saying they had seen the creatures with their own eyes.",
-      "Finally, in November 1677, the scientist Robert Hooke built a microscope strong enough and showed the members of the Royal Society the little animals swimming in pepper water. They were convinced. A few years later they made Leeuwenhoek, the cloth seller who had never been to university, one of their members.",
-      "Leeuwenhoek kept looking through his lenses until he died at ninety, writing hundreds of letters. He had opened a door into a hidden world. Two hundred years later, scientists like Louis Pasteur showed that some of those tiny living things cause diseases, and that many others are helpful and keep us alive."
-    ],
-    "connectsTo": [
-      "pasteur-rabies-joseph-meister-1885",
-      "penicillin-fleming-and-oxford"
-    ],
-    "sources": [
-      {
-        "label": "Wikipedia — Antonie van Leeuwenhoek",
-        "url": "https://en.wikipedia.org/wiki/Antonie_van_Leeuwenhoek"
-      }
-    ],
-    "imageArticles": [
-      "Antonie van Leeuwenhoek"
-    ],
-    "kidPictures": [
-      [
-        "File:Réplica del microscopio de Leeuwenhoek.jpg"
-      ],
-      [
-        "File:Delft lake in febr..JPG"
-      ],
-      [
-        "File:Mikrofoto.de-Vorticella 4.jpg"
-      ],
-      [
-        "File:Plate XXVIII - Illustrations to Leeuwenhoeks Letter on the animalcules found on Duckweed.jpg"
-      ],
-      [
-        "File:Gresham College from Record of RS.jpg"
-      ],
-      [
-        "File:Diatoms through the microscope.jpg"
-      ]
-    ]
-  },
-  {
-    "id": "mary-anning-ichthyosaur",
-    "title": "The Sea Dragon in the Cliff",
-    "chapter": "Living Things",
-    "year": 1811,
-    "when": "1811",
-    "kids": [
-      "Mary Anning lived by the sea, under cliffs full of fossils.",
-      "After storms, she searched the beach for stony shells and bones.",
-      "Her brother found a strange skull with a long, toothy snout.",
-      "Mary, who was about twelve, found the rest of the skeleton!",
-      "It was a sea reptile from the time of the dinosaurs.",
-      "Mary became one of the greatest fossil hunters ever."
-    ],
-    "story": [
-      "Mary Anning was born in 1799 in Lyme Regis, a small seaside town in the south of England. The cliffs there are made of soft grey rock full of fossils: curly ammonite shells, stony \"devil’s fingers\" and bones. Every winter storms tore at the cliffs, and chunks fell onto the beach, uncovering new fossils. Mary’s father, a carpenter, collected them with his children and sold them to tourists as curiosities.",
-      "When Mary was eleven, her father died and left the family poor and in debt. Hunting fossils became the way they earned money. It was hard and dangerous work. The best time to look was right after a storm, before the sea washed the new finds away, and the cliffs could collapse without warning.",
-      "In 1811 Mary’s older brother Joseph found a strange skull in the cliff, about four feet long, with a long snout full of teeth and a huge eye socket. It looked a bit like a crocodile’s. A year later, Mary, who was about twelve, found the rest of the skeleton, and the family hired workers to dig it out of the rock. It was a long, sleek animal with paddles instead of legs. Nobody had seen anything like it. It was later named Ichthyosaurus, \"fish lizard\": a sea reptile that lived at the same time as the dinosaurs, around two hundred million years ago.",
-      "Mary kept searching for the rest of her life, and she became one of the best fossil hunters in the world. In 1823 she found the first complete skeleton of a plesiosaur, a sea reptile with a tiny head on a very long neck. Some experts were so surprised they thought it was a fake, until they checked it and agreed she was right. In 1828 she found the first flying reptile ever discovered in Britain.",
-      "Famous scientists came to Lyme Regis to walk the beach with her and to learn from her. But as a woman, she was not allowed to join the scientific societies, and the men who bought her fossils usually wrote about them without mentioning her name. Mary didn’t stop. She read everything she could, cut open modern fish and animals to understand the bones she found, and knew more than many of the experts.",
-      "Her discoveries helped convince people that the Earth is very old, and that whole kinds of animals had lived and then disappeared long before people. Today her fossils are in the Natural History Museum in London, and there is a statue of her in Lyme Regis, with her hammer and her dog. Some people say the tongue twister \"She sells seashells by the seashore\" was written about her, but nobody knows if that is true."
-    ],
-    "connectsTo": [
-      "the-bone-wars-cope-and-marsh",
-      "darwin-wallace-natural-selection"
-    ],
-    "sources": [
-      {
-        "label": "Wikipedia — Mary Anning",
-        "url": "https://en.wikipedia.org/wiki/Mary_Anning"
-      }
-    ],
-    "imageArticles": [
-      "Mary Anning"
-    ],
-    "kidPictures": [
-      [
-        "File:Lias Cliff, West of Lyme Regis - geograph.org.uk - 771487.jpg"
-      ],
-      [
-        "File:Ammonite Fossil at Lyme Regis in England.jpg"
-      ],
-      [
-        "File:Ichthyosaurus sp. skull.jpg"
-      ],
-      [
-        "File:Ichthyosaurus sp 2.jpg"
-      ],
-      [
-        "File:Ichthyosaur hharder.png"
-      ],
-      [
-        "File:Mary Anning painting.jpg"
-      ]
-    ]
-  },
-  {
-    "id": "darwin-wallace-natural-selection",
-    "title": "How Living Things Change",
-    "chapter": "Living Things",
-    "year": 1835,
-    "when": "1835–1859",
-    "kids": [
-      "Charles Darwin sailed around the world on a ship called the Beagle.",
-      "On the Galápagos Islands, he saw giant tortoises.",
-      "Each island had its own kinds of birds, with different beaks.",
-      "He wondered: do living things slowly change?",
-      "Another explorer, Alfred Russel Wallace, had the same idea!",
-      "Their idea explains how all living things are related."
-    ],
-    "story": [
-      "In 1831, a young Englishman named Charles Darwin set off on a ship called HMS Beagle. He was twenty-two. The ship was going to map the coasts of South America, and Darwin went along as a naturalist, collecting rocks, plants, insects, birds and fossils. The voyage was supposed to take two years. It took nearly five, and went all the way around the world.",
-      "In 1835 the Beagle stopped at the Galápagos Islands, far out in the Pacific Ocean. There were giant tortoises, lizards that swam in the sea, and birds so tame they let people walk right up to them. A local official told Darwin he could tell which island a tortoise came from just by the shape of its shell. Darwin noticed that the mockingbirds were different from island to island too. Back home, a bird expert showed him that the plain little birds he had collected there were many different kinds of finches, each with a beak suited to a different food.",
-      "Why would each island have its own kind? Darwin began to think that living things change over many generations. Animals have many more babies than can survive. Each one is a little different. The ones whose differences help them, like a beak just right for the seeds on their island, are more likely to survive and pass those differences to their young. Over a very long time, this can make new kinds of animals. He called it natural selection. In his notebook he drew a little branching tree, and above it wrote: \"I think.\"",
-      "But Darwin knew his idea would upset many people, and he wanted to be sure. For twenty years he gathered evidence. He bred pigeons, studied barnacles, and wrote to experts all over the world, but he didn’t publish.",
-      "Then, in June 1858, a letter arrived from Alfred Russel Wallace, a naturalist collecting animals on the islands of Southeast Asia. Wallace had worked out the very same idea, while lying sick with fever. Darwin was stunned. Friends arranged for both men’s ideas to be presented together at a meeting in London that July. Wallace was gracious about it for the rest of his life, and the two men respected each other.",
-      "The next year, 1859, Darwin finally published his book, On the Origin of Species. It was a sensation and caused fierce arguments. Today the idea that living things change over time, and are all related, like twigs on one enormous tree, is the foundation of modern biology."
-    ],
-    "connectsTo": [
-      "mary-anning-ichthyosaur",
-      "tiktaalik-discovery-2004",
-      "rediscovery-of-the-coelacanth-1938"
-    ],
-    "sources": [
-      {
-        "label": "Wikipedia — Second voyage of HMS Beagle",
-        "url": "https://en.wikipedia.org/wiki/Second_voyage_of_HMS_Beagle"
-      },
-      {
-        "label": "Wikipedia — Alfred Russel Wallace",
-        "url": "https://en.wikipedia.org/wiki/Alfred_Russel_Wallace"
-      },
-      {
-        "label": "Wikipedia — On the Origin of Species",
-        "url": "https://en.wikipedia.org/wiki/On_the_Origin_of_Species"
-      }
-    ],
-    "imageArticles": [
-      "HMS Beagle"
-    ],
-    "kidPictures": [
-      [
-        "File:HMS Beagle by Conrad Martens.jpg"
-      ],
-      [
-        "File:Galápagos tortoise (Chelonoidis nigra) Santa Cruz.jpg"
-      ],
-      [
-        "File:Darwin's finches by Gould.jpg"
-      ],
-      [
-        "File:Darwin tree cut.png"
-      ],
-      [
-        "File:Magnificent Bird of Paradise Mivart.png"
-      ],
-      [
-        "File:Tree of life by Haeckel.jpg"
-      ]
-    ]
-  },
-  {
-    "id": "mendel-peas-and-dna",
-    "connectsTo": [],
-    "imageArticles": [],
-    "kids": [
-      "Why do children look like their parents, but not exactly?",
-      "A monk named Gregor Mendel grew peas in his garden to find out.",
-      "He crossed tall pea plants with short ones.",
-      "Their children were all tall. But some grandchildren were short again!",
-      "He found rules for how living things pass on their features.",
-      "Today we know the instructions are in DNA, a twisty ladder in our cells!"
-    ],
-    "kidPictures": [
-      [
-        "File:Hands with Fingers Outstretched.png"
-      ],
-      [
-        "File:Mendel´s statue.jpg"
-      ],
-      [
-        "File:Pisum sativum MHNT.BOT.2010.12.9.jpg"
-      ],
-      [
-        "File:Green pea pods.jpg"
-      ],
-      [
-        "File:Gregor Mendel - characteristics of pea plants - english.png"
-      ],
-      [
-        "File:DNA double helix horizontal.png"
-      ]
-    ],
-    "story": [
-      "Children often look like their parents: the same color hair, the same nose, the same laugh. But not exactly. A child can have a grandparent’s curly hair that neither parent has. People have always wondered how this works, but for a long time nobody could explain it.",
-      "Gregor Mendel was a monk at a monastery in Brno, in what is now the Czech Republic. He had studied science and mathematics, and in the monastery garden he set out to understand how plants pass things on to their offspring. He chose pea plants, which grow quickly and come in clear varieties: tall or short, with purple or white flowers, with round or wrinkled peas, with yellow or green peas.",
-      "Mendel carefully moved pollen from one plant to another with a small brush, to choose exactly which plants were the parents. When he crossed tall plants with short ones, all the children were tall. The short-ness seemed to have vanished. But when he let those tall children have children of their own, some of the grandchildren were short again! And it happened in a regular pattern: about three tall plants for every short one.",
-      "From 1856 to 1863, Mendel grew tens of thousands of pea plants and counted everything. He worked out that each plant carries two \"factors\" for each feature, one from each parent, which can hide but don’t disappear. In 1865, he presented his results to a local science society, and published them. Hardly anyone understood how important they were. Mendel became the abbot of his monastery and died in 1884, mostly unknown as a scientist.",
-      "In 1900, three other scientists, working separately, found the same rules, and then found Mendel’s paper, published 35 years earlier. Mendel’s \"factors\" came to be called genes. Scientists soon wanted to know: what are genes made of?",
-      "The answer is a long, twisty molecule called DNA. In 1953, using X-ray photographs of DNA taken by Rosalind Franklin, James Watson and Francis Crick worked out its shape: a twisted ladder, called a double helix. DNA is like an instruction book, written in a code of four letters, inside nearly every cell of your body. You got half of your instructions from your mother and half from your father. That is why you look like them, but not exactly like either one."
-    ],
-    "title": "Why You Look Like Your Parents",
-    "chapter": "Living Things",
-    "year": 1865,
-    "when": "1856–1865 and 1953",
-    "sources": [
-      {
-        "title": "Gregor Mendel",
-        "url": "https://en.wikipedia.org/wiki/Gregor_Mendel"
-      },
-      {
-        "title": "DNA",
-        "url": "https://en.wikipedia.org/wiki/DNA"
-      }
-    ]
-  },
-  {
-    "id": "the-bone-wars-cope-and-marsh",
-    "title": "The Great Dinosaur Race",
-    "chapter": "Living Things",
-    "year": 1872,
-    "when": "1870s–1890s",
-    "kids": [
-      "Two fossil hunters, Cope and Marsh, started out as friends.",
-      "Cope put a sea reptile’s head on the end of its tail. Oops!",
-      "Marsh pointed out the mistake, and they became enemies.",
-      "They raced to dig up dinosaur bones in the American West.",
-      "They found Stegosaurus, Triceratops, and many more!",
-      "Their dinosaurs are still in museums today."
-    ],
-    "story": [
-      "In the 1860s, two American scientists named Edward Drinker Cope and Othniel Charles Marsh were friends. Both loved fossils, and they even named animals after each other. But they were also both proud and competitive, and the friendship soured.",
-      "One famous quarrel began with a sea reptile called Elasmosaurus, with a very long neck. When Cope put its skeleton together, he put the head on the end of the tail. Marsh noticed the mistake and made sure people knew about it. Cope was so embarrassed he tried to buy back every copy of the article showing his error. After that, the two men were enemies.",
-      "In the 1870s, railways opened up the American West, and huge fossil beds were found in places like Colorado and Wyoming. Cope and Marsh both rushed to claim them. They hired teams of diggers, bribed each other’s workers, spied on each other’s quarries, and were said to have smashed fossils to keep them away from the other. They raced to name new dinosaurs first, sometimes sending descriptions by telegram.",
-      "Their race caused mistakes. Marsh put the wrong head on a big long-necked dinosaur he called Brontosaurus, and for decades museums showed it with a head that belonged to a different animal.",
-      "But the race also found an amazing number of dinosaurs. Between them, Cope and Marsh named more than a hundred and thirty new kinds of prehistoric animals, including Stegosaurus, Triceratops, Allosaurus and Diplodocus. Before them, only a handful of dinosaurs were known in America.",
-      "The feud ruined them both. In 1890 they attacked each other in the newspapers, and both spent their fortunes. But their fossils filled museums, and the dinosaurs they found are the ones children love today."
-    ],
-    "connectsTo": [
-      "chicxulub-impact-iridium-crater",
-      "mary-anning-ichthyosaur"
-    ],
-    "sources": [
-      {
-        "label": "Wikipedia — Bone Wars",
-        "url": "https://en.wikipedia.org/wiki/Bone_Wars"
-      }
-    ],
-    "imageArticles": [
-      "Stegosaurus"
-    ],
-    "kidPictures": [
-      [
-        "File:Washakie Badlands, Wyoming - NARA - 519556.jpg"
-      ],
-      [
-        "File:Cope Elasmosaurus.jpg"
-      ],
-      [
-        "File:Elasmosaurus skeletal.png"
-      ],
-      [
-        "File:Como Bluff.jpg"
-      ],
-      [
-        "File:Stegosaurus skeleton at National Museum of Scotland.jpg"
-      ],
-      [
-        "File:Peabody Museum of Natural History - Triceratops and Friends.jpg"
-      ]
-    ]
-  },
-  {
-    "id": "martha-last-passenger-pigeon",
-    "title": "The Last Passenger Pigeon",
-    "chapter": "Living Things",
-    "year": 1914,
-    "when": "1914",
-    "kids": [
-      "Long ago, flocks of passenger pigeons filled the sky.",
-      "There were billions of them. People thought they could never run out.",
-      "But too many were caught, and their forests were cut down.",
-      "Soon, only a few were left, living in zoos.",
-      "The very last one was named Martha.",
-      "Her story taught people to protect wild animals."
-    ],
-    "story": [
-      "Two hundred years ago, the passenger pigeon was probably the most common bird in North America, and maybe in the whole world. There were billions of them. They traveled in enormous flocks that could take hours, or even days, to pass overhead. The bird artist John James Audubon wrote that in 1813 a flock darkened the sky like an eclipse, and the beating of their wings sounded like thunder.",
-      "People thought there were so many that they could never run out. In the 1800s, as cities grew and railways spread, hunters followed the flocks and caught them by the million, packing them into barrels and sending them by train to be sold as cheap food. At the same time, the great forests where the pigeons nested and fed were being cut down for farms.",
-      "Passenger pigeons needed to live in huge crowds. When the flocks became small, they stopped nesting successfully. The numbers fell faster than anyone expected. By the 1890s, wild passenger pigeons were rare. The last confirmed wild one was shot in 1900.",
-      "A few lived on in zoos. One of them, at the Cincinnati Zoo in Ohio, was a female named Martha, after Martha Washington. By 1910 she was the only passenger pigeon left in the world. The zoo offered a reward to anyone who could find her a mate, but no one ever did. Visitors came to see her, and she became famous.",
-      "On September 1, 1914, at about one o’clock in the afternoon, Martha died of old age. She was around twenty-nine. A whole kind of bird, once so many that they filled the sky, was gone forever. Her body was sent to the Smithsonian museum in Washington, where she can still be seen.",
-      "Martha’s story changed how people thought about nature. It showed that even something there seems to be endless of can disappear, and it helped lead to new laws to protect wild birds. Since then, people have saved many animals that were in trouble, like the bald eagle and the American bison."
-    ],
-    "connectsTo": [
-      "wolves-return-to-yellowstone-1995",
-      "monarch-butterfly-migration-urquhart"
-    ],
-    "sources": [
-      {
-        "label": "Wikipedia — Martha (pigeon)",
-        "url": "https://en.wikipedia.org/wiki/Martha_(pigeon)"
-      },
-      {
-        "label": "Wikipedia — Passenger pigeon",
-        "url": "https://en.wikipedia.org/wiki/Passenger_pigeon"
-      }
-    ],
-    "imageArticles": [
-      "Passenger pigeon"
-    ],
-    "kidPictures": [
-      [
-        "File:Flock of passenger pigeons.jpg"
-      ],
-      [
-        "File:John J. Audubon - Passenger Pigeon - Google Art Project.jpg"
-      ],
-      [
-        "File:Passenger pigeon shoot.jpg"
-      ],
-      [
-        "File:Lake at the Zoo, Cincinnati, Ohio (NYPL b12647398-69529).tiff"
-      ],
-      [
-        "File:Martha last passenger pigeon 1912.jpg"
-      ],
-      [
-        "File:Weisskopf Seeadler haliaeetus leucocephalus 8 amk.jpg"
-      ]
-    ]
-  },
-  {
-    "id": "rediscovery-of-the-coelacanth-1938",
-    "title": "The Fish from the Age of Dinosaurs",
-    "chapter": "Living Things",
-    "year": 1938,
-    "when": "1938",
-    "kids": [
-      "Scientists thought coelacanth fish had died out with the dinosaurs.",
-      "Then, in 1938, a fishing boat came into a harbor in South Africa.",
-      "A museum curator found a strange blue fish in the catch.",
-      "It had fins that stuck out almost like little legs.",
-      "It was a living coelacanth! A fish from the age of dinosaurs.",
-      "They still live today, deep in the ocean."
-    ],
-    "story": [
-      "Coelacanths are an ancient kind of fish. Scientists knew them from fossils in rocks hundreds of millions of years old, but the youngest fossils were about sixty-six million years old, from the time of the last dinosaurs. Everyone thought coelacanths had died out then.",
-      "In 1938, Marjorie Courtenay-Latimer was the curator of a small museum in East London, a port town in South Africa. She was thirty-two, loved nature, and had asked the local fishermen to call her whenever they caught something unusual. On December 22, 1938, Captain Hendrik Goosen’s fishing boat came in, and she went down to the dock to look at the catch.",
-      "Under a pile of fish, she saw a blue fin. She pulled out a big fish, about five feet long, steel blue with shining white spots. It had heavy scales like armor and strange fins that stuck out on stalks, almost like little legs. She had never seen anything like it. She loaded it into a taxi, after arguing with the driver, and took it back to the museum.",
-      "It was summer in South Africa, and the fish was starting to rot. She couldn’t find a fridge big enough, so she had it stuffed to save what she could. She made a sketch and sent it to a fish expert named James Leonard Brierley Smith, a chemistry teacher who studied fish. He was away on holiday and didn’t get her letter until January.",
-      "When Smith saw the drawing, he could hardly believe it. When he finally saw the fish in February, he said he would not have been more amazed if he had met a dinosaur walking down the street. It was a living coelacanth, a \"living fossil\" from a family everyone thought had vanished sixty-six million years earlier. He named it Latimeria, after Marjorie.",
-      "For fourteen years, no one could find another. Smith put up reward posters around the Indian Ocean, and in 1952 a second coelacanth was caught near the Comoro Islands. Today we know they live in deep, dark water and hide in underwater caves during the day. Some of them can live for about a hundred years."
-    ],
-    "connectsTo": [
-      "chicxulub-impact-iridium-crater",
-      "darwin-wallace-natural-selection",
-      "tiktaalik-discovery-2004"
-    ],
-    "sources": [
-      {
-        "label": "Wikipedia — Coelacanth",
-        "url": "https://en.wikipedia.org/wiki/Coelacanth"
-      },
-      {
-        "label": "Wikipedia — Marjorie Courtenay-Latimer",
-        "url": "https://en.wikipedia.org/wiki/Marjorie_Courtenay-Latimer"
-      }
-    ],
-    "imageArticles": [
-      "Coelacanth"
-    ],
-    "kidPictures": [
-      [
-        "File:Coelacanth from Painten.jpg"
-      ],
-      [
-        "File:'Trawlers' c.1935 (RAHS-Osborne Photograph Collection) (22171006342).jpg"
-      ],
-      [
-        "File:Latimeria chalumnae (model) (coelacanth) 1 (15695435636).jpg"
-      ],
-      [
-        "File:Coelacanth model, Devonian - Houston Museum of Natural Science - DSC01709.JPG"
-      ],
-      [
-        "File:Coelacanth off Pumula on the KwaZulu-Natal South Coast, South Africa, on 22 November 2019.png"
-      ],
-      [
-        "File:LightningVolt Deep Blue Sea.jpg"
-      ]
-    ]
-  },
-  {
-    "id": "bee-dance-von-frisch",
-    "connectsTo": [],
-    "imageArticles": [],
-    "kids": [
-      "When one bee finds flowers, soon many bees come. How do they know where to go?",
-      "A scientist named Karl von Frisch marked bees with little dots of paint.",
-      "He watched them inside a hive with glass walls.",
-      "When a bee came back, it did a little dance!",
-      "The dance was a map: it showed which way to fly, and how far.",
-      "The other bees followed the directions, and found the flowers!"
-    ],
-    "kidPictures": [
-      [
-        "File:Honeybee landing on milkthistle02.jpg"
-      ],
-      [
-        "File:Apis mellifera scutellata 1355021.jpg"
-      ],
-      [
-        "File:Display Hive, Cumberland House - 55465763241.jpg"
-      ],
-      [
-        "File:Waggle dance photo.png"
-      ],
-      [
-        "File:National Pollinator Festival (20180622-FS-WashingtonDC-KTC-024).jpg"
-      ],
-      [
-        "File:Bee on Lavender Blossom 2.jpg"
-      ]
-    ],
-    "story": [
-      "When one honeybee finds a good patch of flowers, soon many more bees from its hive arrive at the same flowers. How do they know where to go? Bees can’t talk, and they can’t draw maps. For a long time, nobody knew.",
-      "Karl von Frisch was an Austrian scientist who loved bees and spent his life studying them. He had already shown, with clever experiments, that bees can see colors, which many scientists had doubted. He set out small dishes of sugar water as feeding stations, and marked the bees that visited them with tiny dots of paint, so he could tell them apart.",
-      "He built special hives with glass walls, so he could watch what happened inside. When a marked bee came back from the sugar water, he saw it do something remarkable on the honeycomb: a little dance. Other bees crowded around, following and touching it. Then they flew off and found the food.",
-      "Over many years, he worked out the code. If the food was close, the bee did a \"round dance,\" circling one way and then the other, which meant: food is nearby, search around. If it was far away, the bee did a \"waggle dance\": it walked in a straight line, waggling its body from side to side, then looped back and did it again, tracing a figure eight.",
-      "The waggle dance was a map. The longer the bee waggled, the farther away the food was. And the direction of the straight run showed the direction to fly. Inside the dark hive, the bees danced on the up-and-down comb, and \"straight up\" meant \"fly toward the Sun.\" If the bee waggled a little to the right of straight up, the food was that much to the right of the Sun. Bees even adjust the angle as the Sun moves across the sky during the day.",
-      "Many scientists found it hard to believe that tiny insects could share such detailed information, but others repeated von Frisch’s experiments and found he was right. In 1973 he won the Nobel Prize. Today, scientists know that bees also use their dances when the whole colony is looking for a new home, and that some kinds of bees in other parts of the world have their own versions of the dance."
-    ],
-    "title": "The Dance of the Bees",
-    "chapter": "Living Things",
-    "year": 1945,
-    "when": "1919–1946",
-    "sources": [
-      {
-        "title": "Karl von Frisch",
-        "url": "https://en.wikipedia.org/wiki/Karl_von_Frisch"
-      },
-      {
-        "title": "Waggle dance",
-        "url": "https://en.wikipedia.org/wiki/Waggle_dance"
-      }
-    ]
-  },
-  {
-    "id": "jane-goodall-chimpanzees-gombe",
-    "title": "Chimpanzees That Use Tools",
-    "chapter": "Living Things",
-    "year": 1960,
-    "when": "1960",
-    "kids": [
-      "Jane Goodall went to an African forest to watch wild chimpanzees.",
-      "At first, the chimps ran away from her.",
-      "She waited patiently, day after day, until they trusted her.",
-      "She saw a chimp poke a stick into a termite mound.",
-      "He pulled it out covered in termites, and ate them!",
-      "People had thought only humans could make tools."
-    ],
-    "story": [
-      "In 1960, a twenty-six-year-old Englishwoman named Jane Goodall arrived at Gombe, a forest on the shore of Lake Tanganyika, in what is now Tanzania. She had no university degree. She had loved animals since she was a little girl and had saved money to travel to Africa, where the famous scientist Louis Leakey hired her to study wild chimpanzees. The authorities would not let a young woman live in the forest alone, so for the first months her mother came with her.",
-      "At first the chimpanzees ran away whenever they saw her. For months she climbed the steep hills every day and sat quietly, watching through binoculars from far away. Slowly, the chimps got used to her and let her come a little closer.",
-      "The first one to trust her was an older male with a grey chin. She named him David Greybeard. Most scientists gave the animals they studied numbers, not names, but Jane saw each chimpanzee as an individual with its own personality.",
-      "One day in late 1960, she watched David Greybeard crouching by a termite mound. He picked a long stem of grass, poked it into a hole in the mound, and pulled it out covered with termites, which he ate. Then she saw him pick a leafy twig and strip off the leaves to make it into a tool. Scientists had believed that only humans made tools. Here was a wild animal doing it.",
-      "She sent a telegram to Louis Leakey with the news. He replied that now they would have to change the meaning of \"tool\", or change the meaning of \"human\", or accept chimpanzees as humans.",
-      "Jane Goodall kept studying the Gombe chimpanzees for decades, and scientists still study them today, making it one of the longest studies of wild animals ever. She discovered that chimpanzees hunt, hug, kiss, comfort each other and have families and friendships. Later she spent her life traveling the world, teaching people to protect chimpanzees and their forests."
-    ],
-    "connectsTo": [
-      "lucy-and-laetoli-footprints"
-    ],
-    "sources": [
-      {
-        "label": "Wikipedia — Jane Goodall",
-        "url": "https://en.wikipedia.org/wiki/Jane_Goodall"
-      }
-    ],
-    "imageArticles": [
-      "Gombe Stream National Park"
-    ],
-    "kidPictures": [
-      [
-        "File:Lake Tanganyika shores.jpg"
-      ],
-      [
-        "File:Chimpanzee Tree.jpg"
-      ],
-      [
-        "File:Jos Schippers - Portrait of a chimpanzee.jpg"
-      ],
-      [
-        "File:Termite mound-Tanzania.jpg"
-      ],
-      [
-        "File:Stick tool use by chimpanzees.png"
-      ],
-      [
-        "File:Chimpanzee mother with baby.jpg"
-      ]
-    ]
-  },
-  {
-    "id": "monarch-butterfly-migration-urquhart",
-    "title": "Where the Butterflies Go",
-    "chapter": "Living Things",
-    "year": 1975,
-    "when": "1975",
-    "kids": [
-      "Every autumn, monarch butterflies fly south. But where to?",
-      "Scientists put tiny tags on butterfly wings.",
-      "Thousands of helpers tagged butterflies and looked for them.",
-      "After many years, two explorers climbed a mountain in Mexico.",
-      "They found millions of butterflies covering the trees!",
-      "Each winter, the monarchs still fly to the same mountains."
-    ],
-    "story": [
-      "Every autumn, monarch butterflies, orange and black and lighter than a paperclip, fly south from Canada and the United States. Some travel more than four thousand kilometers. But for a long time, nobody knew where the eastern monarchs went for the winter. They seemed to vanish.",
-      "A Canadian scientist named Fred Urquhart had wondered about it since he was a boy. In the 1940s he and his wife Norah began sticking tiny paper tags on the wings of monarchs, each one asking whoever found it to send it back to the University of Toronto. They asked the public for help, and thousands of volunteers, many of them children and teachers, tagged butterflies and reported where tagged ones turned up. Year by year, the reports pointed south and southwest, toward Texas and then Mexico. But there the trail went cold.",
-      "In 1972 the Urquharts put an advertisement in Mexican newspapers asking for helpers. It was answered by Ken Brugger, an American living in Mexico City. He and Catalina Aguado, a young Mexican woman who had grown up in the state of Michoacán, spent two years driving the mountains in a camper, asking local people and following butterflies.",
-      "On January 2, 1975, they climbed a mountain called Cerro Pelón, more than three thousand meters high. Catalina got there first. In a forest of tall fir trees, she found millions of monarch butterflies. They covered the branches and trunks so thickly that the trees looked orange, and branches bent under their weight. People who lived nearby had known about them, but scientists had never seen it.",
-      "A year later, the Urquharts finally made the trip themselves. While they were there, a branch heavy with butterflies broke and fell, and one of the monarchs on it had a tag. It had been tagged the summer before by a volunteer in Minnesota. It was the proof they had searched for.",
-      "Here is the most amazing part. The butterflies that fly to Mexico have never been there before. They are the great-great-grandchildren of the monarchs that left the year before. Scientists are still trying to work out exactly how they find their way. Today the forests are protected, and every winter, millions of monarchs return to the same mountains."
-    ],
-    "connectsTo": [
-      "martha-last-passenger-pigeon"
-    ],
-    "sources": [
-      {
-        "label": "Wikipedia — Monarch butterfly migration",
-        "url": "https://en.wikipedia.org/wiki/Monarch_butterfly_migration"
-      },
-      {
-        "label": "Wikipedia — Fred Urquhart",
-        "url": "https://en.wikipedia.org/wiki/Fred_Urquhart"
-      }
-    ],
-    "imageArticles": [
-      "Monarch butterfly migration"
-    ],
-    "kidPictures": [
-      [
-        "File:Monarch Butterfly Danaus plexippus on Milkweed Hybrid 2800px.jpg"
-      ],
-      [
-        "File:Monarch Tagging - Summer of 2019 (e627dbc5-0e5c-45b8-a30e-792d63175c98).jpg"
-      ],
-      [
-        "File:Monarch Migration map.jpg"
-      ],
-      [
-        "File:Cerro Pelón (San Luis de la Paz, Guanajuato).jpg"
-      ],
-      [
-        "File:Monarch butterfly rush 2.jpg"
-      ],
-      [
-        "File:Monarch butterflies cluster in SC 3.jpg"
-      ]
-    ]
-  },
-  {
-    "id": "deep-sea-vents-1977",
-    "connectsTo": [],
-    "imageArticles": [],
-    "kids": [
-      "Deep, deep down in the ocean, it is completely dark.",
-      "Scientists thought hardly anything could live there.",
-      "In 1977, a little submarine dove down to look at warm water coming out of the sea floor.",
-      "They found giant clams, crabs, and huge red tube worms!",
-      "Tiny germs make food from chemicals in the hot water, instead of sunlight.",
-      "Maybe there is life in dark oceans on other worlds too!"
-    ],
-    "kidPictures": [
-      [
-        "File:Deep sea corals, Wagner Seamount.jpg"
-      ],
-      [
-        "File:The fauna of the deep sea (1894) (14576801340).jpg"
-      ],
-      [
-        "File:ALVIN submersible.jpg"
-      ],
-      [
-        "File:Gollner Riftia pachyptila.png"
-      ],
-      [
-        "File:Loki's Castle Vent Chimney 2008-07-15.jpg"
-      ],
-      [
-        "File:PIA19048 realistic color Europa mosaic edited.jpg"
-      ]
-    ],
-    "story": [
-      "Almost all life on Earth depends on sunlight. Plants use it to make food, and animals eat plants, or eat animals that eat plants. Deep in the ocean, below about a thousand meters, there is no sunlight at all. It is pitch dark and cold. Scientists thought the deep sea floor was mostly empty, like a desert, with only a few creatures living on scraps that drifted down from above.",
-      "In 1977, a team of geologists went to look at the sea floor near the Galápagos Islands in the Pacific Ocean. They weren’t looking for life at all. They were studying the giant cracks in the ocean floor where the Earth’s plates are pulling apart, and they wanted to find places where hot water was thought to be leaking out of the rock.",
-      "They towed a camera sled over the sea floor and found a spot where the water was slightly warmer, and the photos showed something odd: lots of white clams. So on February 17, 1977, three scientists squeezed into the little submarine Alvin and dove down about 2,500 meters, more than two kilometers.",
-      "When they reached the bottom and turned on their lights, they were amazed. Around cracks where warm, shimmering water seeped out of the rocks, there was a crowded oasis of life: clams as big as dinner plates, mussels, crabs, fish, and strange animals nobody had ever seen. Later expeditions found giant tube worms, as tall as a person, living in white tubes with bright red plumes at the top. There were no biologists on the expedition, and they had nothing to preserve the animals they collected, so they used Russian vodka from the ship’s supplies.",
-      "How could anything live there, with no sunlight? The answer turned out to be tiny bacteria. The hot water pouring out of the vents is full of chemicals from deep inside the Earth, including one that smells like rotten eggs. The bacteria use those chemicals to make food, instead of sunlight. The tube worms have no mouth or stomach: billions of bacteria live inside them and feed them. Two years later, scientists found \"black smokers,\" chimneys pouring out black water hotter than 350 degrees Celsius.",
-      "The discovery showed that life can exist in places once thought impossible. Some scientists now think that life on Earth may even have started at vents like these. And it makes them wonder whether there might be life in dark oceans hidden under the ice of moons like Jupiter’s Europa and Saturn’s Enceladus."
-    ],
-    "title": "Life Without Sunlight",
-    "chapter": "Living Things",
-    "year": 1977,
-    "when": "1977",
-    "sources": [
-      {
-        "title": "Hydrothermal vent",
-        "url": "https://en.wikipedia.org/wiki/Hydrothermal_vent"
-      },
-      {
-        "title": "Riftia pachyptila",
-        "url": "https://en.wikipedia.org/wiki/Riftia_pachyptila"
-      }
-    ]
-  },
-  {
-    "id": "wolves-return-to-yellowstone-1995",
-    "title": "Wolves Come Home to Yellowstone",
-    "chapter": "Living Things",
-    "year": 1995,
-    "when": "1995",
-    "kids": [
-      "Long ago, people got rid of all the wolves in Yellowstone Park.",
-      "Without wolves, elk nibbled the young trees in the valleys.",
-      "In 1995, people brought wolves back to the park.",
-      "The wolves made families and spread through the park.",
-      "The elk moved around more, and some trees grew tall again.",
-      "Beavers and birds came back too. Everything in nature is connected!"
-    ],
-    "story": [
-      "Yellowstone, in the western United States, became the world’s first national park in 1872. It has geysers, hot springs, bison, bears and elk. Wolves used to live there too. But for many years, people saw wolves as dangerous pests that killed cattle and sheep, and government hunters were paid to get rid of them. By 1926, the last wolves in Yellowstone were gone.",
-      "Without wolves, the elk had nothing to fear except people and the winter. The herds grew large and spent a lot of time in the river valleys, nibbling the young willow and aspen trees. In some places, the trees could hardly grow.",
-      "Over the years, scientists came to understand that predators like wolves are an important part of nature. After long arguments, the government decided to bring wolves back. In January 1995, fourteen wolves were caught in Canada and driven to Yellowstone in big metal crates. They were kept in large fenced pens for a few weeks to get used to their new home, and then, in March, the gates were opened. More wolves came the next year.",
-      "The wolves did well. They formed packs, had pups, and spread through the park. They hunted elk, and the elk herds got smaller and began to move around more, staying away from places where wolves could easily catch them.",
-      "In some valleys, willows and aspens began to grow taller again. More beavers made their homes along the streams, and songbirds came back to the trees. Scavengers like ravens, eagles and bears fed on what the wolves left behind. Scientists still argue about how much of this was caused by the wolves and how much by other things, like weather, bears, and people hunting elk outside the park.",
-      "What everyone agrees is that bringing wolves back helped people understand that in nature, everything is connected. Today about a hundred wolves live in Yellowstone, and visitors come from around the world hoping to see them."
-    ],
-    "connectsTo": [
-      "martha-last-passenger-pigeon",
-      "the-teddy-bear-1902"
-    ],
-    "sources": [
-      {
-        "label": "Wikipedia — History of wolves in Yellowstone",
-        "url": "https://en.wikipedia.org/wiki/History_of_wolves_in_Yellowstone"
-      }
-    ],
-    "imageArticles": [
-      "History of wolves in Yellowstone"
-    ],
-    "kidPictures": [
-      [
-        "File:Hayden Valley Yellowstone River 01.jpg"
-      ],
-      [
-        "File:Elk herd (7545398724).jpg"
-      ],
-      [
-        "File:Reintroduced wolves being carried to acclimation pens, Yellowstone National Park, January, 1995.jpg"
-      ],
-      [
-        "File:Yellowstone Delta Pack wolf (15273417887).jpg"
-      ],
-      [
-        "File:Fig. 1 -Riparian willow recovery (26485120926).jpg"
-      ],
-      [
-        "File:Beaver, Yellowstone River (32977426504).jpg"
-      ]
-    ]
-  },
-  {
-    "id": "dinosaurs-had-feathers",
-    "connectsTo": [],
-    "imageArticles": [],
-    "kids": [
-      "People used to think all dinosaurs looked like giant scaly lizards.",
-      "Then workers found a fossil with teeth, claws, and feathers!",
-      "Was it a dinosaur, or a bird? It was a bit of both!",
-      "In China, a farmer found a dinosaur covered in fluffy feathers!",
-      "Since then, people have found many feathered dinosaurs.",
-      "Birds are dinosaurs too! A chicken is a living dinosaur!"
-    ],
-    "kidPictures": [
-      [
-        "File:Iguanodon Crystal Palace Park 2026.jpg"
-      ],
-      [
-        "File:Berlin Archaeopteryx.jpg"
-      ],
-      [
-        "File:Archaeopteryx model, Bristol Museum, England.jpg"
-      ],
-      [
-        "File:Sinosauropteryx prima.JPG"
-      ],
-      [
-        "File:Feathered theropod dinosaur model - Canadian Museum of Nature (2010).jpg"
-      ],
-      [
-        "File:Rooster04 adjusted.jpg"
-      ]
-    ],
-    "story": [
-      "For a long time, people pictured dinosaurs as giant scaly lizards, dragging their tails on the ground. But a series of amazing fossils changed that picture completely.",
-      "In 1861, quarry workers near Solnhofen, in Germany, were splitting slabs of very fine limestone, used for printing pictures. In one slab they found a fossil about the size of a crow, 150 million years old. It had a long bony tail, teeth in its jaws and claws on its wings, like a small dinosaur. But all around it, pressed into the stone, were the clear outlines of feathers. It was named Archaeopteryx, \"ancient wing.\" It was found just two years after Charles Darwin published his book about how living things change, and it looked like an animal halfway between dinosaurs and birds.",
-      "The English scientist Thomas Henry Huxley noticed how similar Archaeopteryx and small meat-eating dinosaurs were, and suggested that birds came from dinosaurs. But for about a hundred years most experts thought that was unlikely. Then, in 1964, John Ostrom found a dinosaur in Montana called Deinonychus: fast, agile, with a light skeleton and long arms, very bird-like. The idea came back.",
-      "The proof came from China. In 1996, a farmer named Li Yumin, who collected fossils in Liaoning province, split open a slab of rock and found a small dinosaur, about a meter long, with a long tail. Along its back and tail were the traces of a fuzzy coat, like fluff or downy hair. It was named Sinosauropteryx. It was clearly a dinosaur, not a bird, and it had simple feathers.",
-      "Since then, scientists have found dozens of feathered dinosaurs in China and elsewhere: little Microraptor, which had long feathers on its arms and legs, like four wings; and Yutyrannus, a relative of Tyrannosaurus rex as long as a bus, covered in shaggy feathers. Scientists have even found tiny color-making structures in fossil feathers, and worked out that Sinosauropteryx had a ginger-and-white striped tail, like a raccoon’s.",
-      "Today, scientists agree: birds are a kind of dinosaur, the only dinosaurs that survived when the giant asteroid hit. So when you see a pigeon, a chicken or an eagle, you are looking at a living dinosaur."
-    ],
-    "title": "Dinosaurs with Feathers",
-    "chapter": "Living Things",
-    "year": 1996,
-    "when": "1861 and 1996",
-    "sources": [
-      {
-        "title": "Archaeopteryx",
-        "url": "https://en.wikipedia.org/wiki/Archaeopteryx"
-      },
-      {
-        "title": "Sinosauropteryx",
-        "url": "https://en.wikipedia.org/wiki/Sinosauropteryx"
-      },
-      {
-        "title": "Feathered dinosaur",
-        "url": "https://en.wikipedia.org/wiki/Feathered_dinosaur"
-      }
-    ]
-  },
-  {
-    "id": "tiktaalik-discovery-2004",
-    "title": "When Fish Came onto Land",
-    "chapter": "Living Things",
-    "year": 2004,
-    "when": "2004",
-    "kids": [
-      "Long ago, some fish began to crawl out of the water.",
-      "Scientists went looking for one of those fish in the Arctic.",
-      "It was very cold, and they had to watch out for polar bears.",
-      "After four summers, they found a fossil snout poking out of the rock!",
-      "They named it Tiktaalik. It had fins, but also a neck and strong arm bones.",
-      "Your arm bones are a bit like Tiktaalik’s fin bones!"
-    ],
-    "story": [
-      "Long ago, all animals with backbones lived in water. Then, about 375 million years ago, some fish began crawling out onto land. All land animals with backbones, from frogs to dinosaurs to people, came from them. Scientists wanted to find a fossil of an animal from right in the middle of that change: part fish, part land animal.",
-      "Paleontologists Neil Shubin, Ted Daeschler and Farish Jenkins worked out where to look. They needed rocks of exactly the right age, about 375 million years old. They needed rocks that had formed in shallow rivers and streams, where such animals would have lived. And they needed those rocks to be exposed at the surface, not covered by soil, cities or forests. A geology map showed them a place that fit: Ellesmere Island, in the far north of Canada, near the North Pole.",
-      "Getting there wasn’t easy. The team could only work for a few weeks each summer, flown in by small plane. It was freezing, windy and snowy even in July, and they carried rifles in case of polar bears. They searched for four summers. They found some fish fossils, but not the one they were looking for.",
-      "Then, in July 2004, on their fourth expedition, they spotted a flat snout sticking out of the rock in a cliff. They cut out the block and took it home, and spent many months carefully chipping away the stone. Inside was the animal they had been hoping for.",
-      "It had scales and fins like a fish. But it also had a flat head like a crocodile, eyes on top of its head, and a neck, which fish don’t have. Inside its front fins were bones like the bones of an arm, with an elbow and a wrist. It could probably prop itself up in shallow water and even poke its head out to breathe air.",
-      "The team asked the elders of the Inuit people of Nunavut to name it. They chose Tiktaalik, which means \"large freshwater fish\" in their language. Inside your own arm, you have the same pattern of bones that Tiktaalik had in its fin."
-    ],
-    "connectsTo": [
-      "darwin-wallace-natural-selection",
-      "rediscovery-of-the-coelacanth-1938"
-    ],
-    "sources": [
-      {
-        "label": "Wikipedia — Tiktaalik",
-        "url": "https://en.wikipedia.org/wiki/Tiktaalik"
-      }
-    ],
-    "imageArticles": [
-      "Tiktaalik"
-    ],
-    "kidPictures": [
-      [
-        "File:Ichthyostega BW (flipped).jpg"
-      ],
-      [
-        "File:Ellesmere Island 03.jpg"
-      ],
-      [
-        "File:Polar Bear - Alaska.jpg"
-      ],
-      [
-        "File:Tiktaalik fossil.JPG"
-      ],
-      [
-        "File:Tiktaalik roseae life restor.jpg"
-      ],
-      [
-        "File:Fins to hands.png"
-      ]
-    ]
-  },
-  {
-    "id": "svalbard-global-seed-vault",
-    "title": "The Seed Vault in the Ice",
-    "chapter": "Living Things",
-    "year": 2008,
-    "when": "2008–2015",
-    "kids": [
-      "Most of our food comes from plants that grow from seeds.",
-      "People keep seeds in safe, cold places called seed banks.",
-      "There is a backup seed vault deep inside a frozen mountain!",
-      "When war came to Syria, a seed bank there had to close.",
-      "The seeds they had sent to the vault were sent back to them.",
-      "They planted them and grew new seeds, saving their crops!"
-    ],
-    "story": [
-      "Most of our food comes from plants grown from seeds, and so does the food for the animals that give us milk, eggs and meat. Over thousands of years, farmers all over the world grew many different kinds of each crop: wheats that survive drought, rices that grow in floods, beans that resist disease. If one kind is lost, it can never be brought back. So countries keep collections of seeds, called seed banks, in cold storage.",
-      "But seed banks can be destroyed by floods, fires, power cuts or war. So in 2008, Norway opened a backup for all of them: the Svalbard Global Seed Vault. It is dug about 120 meters deep into a mountain on Svalbard, a group of icy islands far north of Norway, about 1,300 kilometers from the North Pole.",
-      "Inside, the seeds are sealed in foil packets in boxes on shelves, kept at minus eighteen degrees Celsius. Even if the power failed, the frozen ground of the mountain would keep them cold. Countries and seed banks send copies of their seeds there, like keeping a spare key with a friend. They still own them, and only they can take them back. Today it holds more than a million seed samples from almost every country in the world.",
-      "One of the important seed banks was in Aleppo, in Syria. It held seeds of wheat, barley, lentils and chickpeas that grow well in hot, dry places. When war came to Syria, the scientists had to leave, and they couldn’t look after the seeds.",
-      "Luckily, they had sent copies to Svalbard. In 2015, they asked for some of them back. It was the first time anyone had taken seeds out of the vault. They planted the seeds in fields in Lebanon and Morocco, grew new plants, collected fresh seeds, and rebuilt their collection. Then they sent new copies back to Svalbard.",
-      "The seed vault is a gift to the future. Even if something terrible happens, the seeds of the world’s crops will be waiting, frozen and safe inside the mountain."
-    ],
-    "connectsTo": [
-      "the-potato-andes-to-europe-and-ireland"
-    ],
-    "sources": [
-      {
-        "label": "Wikipedia — Svalbard Global Seed Vault",
-        "url": "https://en.wikipedia.org/wiki/Svalbard_Global_Seed_Vault"
-      }
-    ],
-    "imageArticles": [
-      "Svalbard Global Seed Vault"
-    ],
-    "kidPictures": [
-      [
-        "File:Seed variety.jpg"
-      ],
-      [
-        "File:Beans in gene bank, with closeup.jpg"
-      ],
-      [
-        "File:Entrance to the Seed Vault (cropped).jpg"
-      ],
-      [
-        "File:Beshindlaye (بشندلايا), Syria - Wheat field - PHBZ024 2016 5278 - Dumbarton Oaks.jpg"
-      ],
-      [
-        "File:Svalbard Global Seed Vault, inside the vault - panoramio - Dag Endresen.jpg"
-      ],
-      [
-        "File:Sunset-over-the-wheat-field-featured.jpg"
       ]
     ]
   },

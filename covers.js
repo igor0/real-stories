@@ -65,12 +65,8 @@ window.COVERS = {
     'michael-faraday-electromagnetic-induction-1831': 5,
     'discovery-of-x-rays-rontgen-1895': 4,
     // Living Things
-    'leeuwenhoek-microorganisms': 1,
-    'mary-anning-ichthyosaur': 6,
+    'leeuwenhoek-microorganisms': 3,
     'darwin-wallace-natural-selection': 2,
-    'the-bone-wars-cope-and-marsh': 5,
-    'martha-last-passenger-pigeon': 2,
-    'rediscovery-of-the-coelacanth-1938': 5,
     'jane-goodall-chimpanzees-gombe': 6,
     'lucy-and-laetoli-footprints': 4,
     'monarch-butterfly-migration-urquhart': 5,
@@ -229,7 +225,7 @@ window.COVERS = {
     'inside-the-earth-inge-lehmann': 1,
     'ice-ages-louis-agassiz': 6,
     'first-weather-forecast-fitzroy': 6,
-    'robert-hooke-cells-1665': 2,
+    'robert-hooke-cells-1665': 4,
     'mendel-peas-and-dna': 6,
     'william-harvey-heart-1628': 1,
     'pasteur-swan-neck-flasks': 4,
@@ -269,6 +265,9 @@ window.COVERS = {
     'lego-billund': 5,
     'samuel-slater-mill': 3,
     'new-zealand-women-vote-1893': 4,
-    'taj-mahal': 6
+    'taj-mahal': 6,
+    // Living Things
+    'messenger-pigeons-siege-of-paris': 1,
+    'iguanodon-thumb-on-its-nose': 4
   }
 };
