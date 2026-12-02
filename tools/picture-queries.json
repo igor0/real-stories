@@ -1,215 +1,22 @@
 {
-  "the-alphabet-phoenician-to-roman__r6": [
+  "first-stone-tools-lomekwi__r7": [
     {
-      "line": "Only a few people, called scribes, learned to read them.",
+      "line": "Someone hit one stone against another, and knocked off a sharp piece!",
       "queries": [
-        "Egyptian seated scribe statue Louvre",
-        "Seated Scribe Louvre",
-        "Egyptian scribe palette"
+        "hammerstone flake",
+        "Oldowan flake stone tool",
+        "Lomekwi stone tools",
+        "knapped flint flake"
       ]
     }
   ],
-  "money-coins-and-paper-currency__r6": [
+  "theft-of-the-mona-lisa-1911__r7": [
     {
-      "line": "In China, coins had square holes, so you could string them together!",
+      "line": "Look at her smile. When you look at her eyes, she smiles. Look at her mouth, and it fades!",
       "queries": [
-        "Chinese cash coins string",
-        "Chinese cash coin square hole",
-        "ancient Chinese coins"
-      ]
-    }
-  ],
-  "zero-and-our-numbers__r6": [
-    {
-      "line": "A scholar in Baghdad wrote a book about the new numbers.",
-      "queries": [
-        "House of Wisdom Baghdad manuscript",
-        "al-Khwarizmi algebra manuscript",
-        "Abbasid Baghdad scholars manuscript"
-      ]
-    }
-  ],
-  "chocolate-cacao-to-chocolate-bar__r6": [
-    {
-      "line": "A Dutch chemist made a press that turned cacao into cocoa powder.",
-      "queries": [
-        "cocoa powder",
-        "cocoa powder spoon",
-        "cocoa press"
-      ]
-    },
-    {
-      "line": "In Switzerland, people added milk, and made it smooth and melty.",
-      "queries": [
-        "milk chocolate pieces",
-        "conche chocolate machine",
-        "melted chocolate"
-      ]
-    }
-  ],
-  "the-potato-andes-to-europe-and-ireland__r6": [
-    {
-      "line": "They froze potatoes at night and dried them in the sun, so they kept for years.",
-      "queries": [
-        "chuño freeze-dried potatoes",
-        "chuño Peru",
-        "chuño Bolivia"
-      ]
-    }
-  ],
-  "calendar-and-missing-days-1582__r6": [
-    {
-      "line": "Julius Caesar fixed the calendar. One year was 445 days long!",
-      "queries": [
-        "Julius Caesar bust",
-        "Tusculum portrait Caesar",
-        "Julius Caesar marble"
-      ]
-    }
-  ],
-  "food-in-cans-appert-and-can-opener__r6": [
-    {
-      "line": "Explorers took cans on long trips to the icy Arctic.",
-      "queries": [
-        "Arctic expedition ship ice 19th century painting",
-        "HMS Hecla ice painting",
-        "Parry expedition Arctic"
-      ]
-    }
-  ],
-  "the-bicycle-karl-drais-1817__r6": [
-    {
-      "line": "One bike had a giant front wheel. It was a long way to fall!",
-      "queries": [
-        "penny-farthing bicycle",
-        "penny farthing high wheeler",
-        "ordinary bicycle high wheel"
-      ]
-    }
-  ],
-  "great-stink-london-sewers-1858__r6": [
-    {
-      "line": "He made them extra big, so the city could grow.",
-      "queries": [
-        "Bazalgette sewer construction 1860s",
-        "Victorian sewer tunnel brick",
-        "London sewer construction engraving"
-      ]
-    },
-    {
-      "line": "On top of the tunnels, he built new riverside roads and gardens.",
-      "queries": [
-        "Victoria Embankment",
-        "Victoria Embankment Gardens",
-        "Thames Embankment"
-      ]
-    }
-  ],
-  "the-teddy-bear-1902__r6": [
-    {
-      "line": "A shop owner sewed a soft bear, and put it in her shop window.",
-      "queries": [
-        "antique teddy bear",
-        "early teddy bear 1900s",
-        "Ideal teddy bear 1903"
-      ]
-    }
-  ],
-  "velcro-george-de-mestral-1941__r6": [
-    {
-      "line": "It took years! Finally, he found that nylon thread worked.",
-      "queries": [
-        "nylon thread spools",
-        "nylon thread",
-        "spools of thread"
-      ]
-    }
-  ],
-  "lego-billund__r6": [
-    {
-      "line": "He wanted toys made well. Once, he sent his son to fix some ducks!",
-      "queries": [
-        "wooden toy duck pull",
-        "wooden duck toy",
-        "varnished wooden toy"
-      ]
-    }
-  ],
-  "michelangelo-and-sistine-ceiling__r6": [
-    {
-      "line": "He carved a giant statue named David, taller than three grown-ups!",
-      "queries": [
-        "Michelangelo David Accademia",
-        "David Michelangelo Galleria dell Accademia",
-        "replica of David Piazza della Signoria"
-      ]
-    },
-    {
-      "line": "Long after, people cleaned off the dark soot, and the bright colors came back!",
-      "queries": [
-        "Sistine Chapel ceiling restoration",
-        "Sistine Chapel ceiling detail colors",
-        "Sistine Chapel Delphic Sibyl"
-      ]
-    }
-  ],
-  "shakespeare-globe-and-first-folio-1623__r6": [
-    {
-      "line": "Poor people paid a penny to stand and watch. They cheered and shouted!",
-      "queries": [
-        "Globe Theatre yard groundlings",
-        "Shakespeare Globe audience yard",
-        "Globe Theatre interior stage yard"
-      ]
-    }
-  ],
-  "sequoyah-and-cherokee-writing-system__r6": [
-    {
-      "line": "First he tried a picture for every word. There were far too many!",
-      "queries": [
-        "Cherokee syllabary chart",
-        "Sequoyah syllabary table",
-        "Cherokee syllabary"
-      ]
-    }
-  ],
-  "beethovens-ninth-symphony-1824__r6": [
-    {
-      "line": "People wrote in notebooks to talk to him.",
-      "queries": [
-        "Beethoven conversation book",
-        "Beethoven Konversationsheft",
-        "Beethoven conversation notebook"
-      ]
-    }
-  ],
-  "louis-braille-and-raised-dot-writing__r6": [
-    {
-      "line": "He was clever, and went to a special school for blind children in Paris.",
-      "queries": [
-        "Institut National des Jeunes Aveugles Paris",
-        "Institut national des jeunes aveugles building",
-        "National Institute for Blind Youth Paris"
-      ]
-    }
-  ],
-  "edisons-phonograph-1877__r6": [
-    {
-      "line": "When you talked into it, a needle made tiny dents in the foil.",
-      "queries": [
-        "phonograph needle diaphragm",
-        "Edison phonograph mouthpiece",
-        "tinfoil phonograph detail"
-      ]
-    }
-  ],
-  "theft-of-the-mona-lisa-1911__r6": [
-    {
-      "line": "Crowds came to the museum, just to look at the empty space!",
-      "queries": [
-        "Louvre Salon Carré",
-        "Salon Carre Louvre painting",
-        "Louvre gallery 19th century painting"
+        "Mona Lisa detail face",
+        "Mona Lisa smile detail",
+        "Mona Lisa mouth detail"
       ]
     }
   ]
