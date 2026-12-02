@@ -2330,8 +2330,10 @@ window.STORIES = [
       "Put your hand on your chest. Can you feel your heart beating?",
       "Long ago, doctors thought blood was made in the body and then used up.",
       "A doctor named William Harvey studied hearts, and saw that the heart is a pump.",
-      "He worked out that the heart pumps too much blood for it to be used up.",
+      "He worked out that in one hour, the heart pumps more blood than a whole person weighs!",
       "With a band on someone’s arm, he showed blood flows only one way, back to the heart.",
+      "Many doctors didn’t believe him. Some people even thought he was crazy!",
+      "Later, a microscope showed tiny tubes, thinner than a hair, joining it all up.",
       "The same blood goes around and around your body, all day long!"
     ],
     "kidPictures": [
@@ -2351,16 +2353,14 @@ window.STORIES = [
         "File:William Harvey, De Motu Cordis- valves in veins (11291149393).jpg"
       ],
       [
+        "File:William Harvey demonstrating his theory of circulation of th Wellcome M0000851.jpg"
+      ],
+      [
+        "File:Marcello Malpighi, De pulmonibus observation Wellcome L0031660.jpg"
+      ],
+      [
         "File:Sankey diagram human circulatory system esp.png"
       ]
-    ],
-    "story": [
-      "Put your hand on your chest, and you can feel your heart beating. It beats about a hundred thousand times every day. But what is it doing? For about 1,400 years, doctors in Europe and the Middle East followed the ideas of a famous Greek doctor named Galen. He taught that blood was made fresh in the liver from the food we eat, flowed out to the body, and was used up there, like water soaking into a garden.",
-      "William Harvey was an English doctor who served King James I and King Charles I. He studied hearts in every animal he could, from fish and frogs to snakes and deer, and he watched the slow-beating hearts of cold animals, which were easier to see. He became convinced that the heart is a pump, squeezing blood out with every beat.",
-      "Then he did a simple calculation. He estimated how much blood the heart pushes out with each beat, and multiplied by the number of beats. The answer was astonishing: in just an hour, the heart pumps out more blood than the weight of a whole person. Nobody could eat enough food to make that much new blood every hour. So the blood couldn’t be used up. It must go round and round, the same blood, again and again.",
-      "He showed it with a clever experiment you can see on your own arm. He tied a band around a person’s upper arm. The veins below the band swelled up, because blood was flowing into the arm but couldn’t get back. When he pressed his finger along a vein, he found the blood would only flow one way, toward the heart. Little valves inside the veins work like one-way doors.",
-      "In 1628 Harvey published his discovery in a short book, On the Motion of the Heart and Blood. Many doctors refused to believe it, and Harvey said he lost patients because people thought he was crazy. But over time, the evidence won. One piece was missing: how did blood get from the arteries, carrying it out, to the veins, bringing it back? Harvey guessed there must be tiny passages. In 1661, after his death, the Italian scientist Marcello Malpighi saw them with a microscope: tiny tubes thinner than a hair, called capillaries.",
-      "Today we know your heart pumps blood out through arteries to every part of your body, carrying oxygen and food, and veins bring it back to the heart and lungs to pick up more. The whole trip takes about a minute."
     ],
     "title": "How Blood Goes Around",
     "chapter": "Medicine",
@@ -2375,6 +2375,16 @@ window.STORIES = [
         "title": "De Motu Cordis",
         "url": "https://en.wikipedia.org/wiki/De_Motu_Cordis"
       }
+    ],
+    "grown": [
+      "Put your hand on your chest, and you can feel your heart beating. It beats about a hundred thousand times every day. But what is it doing?",
+      "For about 1,400 years, doctors in Europe and the Middle East followed the ideas of a famous Greek doctor named Galen. He taught that blood was made fresh in the liver from the food we eat, flowed out to the body, and was used up there, like water soaking into a garden.",
+      "William Harvey was an English doctor who served King James I and King Charles I. He studied hearts in every animal he could, from fish and frogs to snakes and deer, and watched the slow-beating hearts of cold animals, which were easier to see. He became convinced that the heart is a pump, squeezing blood out with every beat.",
+      "Then he did a simple calculation. He estimated how much blood the heart pushes out with each beat, and multiplied by the number of beats. In just an hour, the heart pumps out more blood than the weight of a whole person. Nobody could eat enough food to make that much new blood. So the blood couldn’t be used up. It must go around and around.",
+      "He showed it with an experiment you can try on your own arm. He tied a band around a person’s upper arm, and the veins below it swelled up. When he pressed his finger along a vein, the blood would only flow one way: toward the heart. Little valves inside the veins work like one-way doors.",
+      "In 1628 Harvey published his discovery in a short book. Many doctors refused to believe it, because it went against everything they had been taught, and Harvey said he lost patients because people thought he was crazy. He even showed King Charles the beating heart of a deer. Slowly, the evidence won.",
+      "One piece was missing: how did blood get from the arteries, carrying it out, to the veins, bringing it back? Harvey guessed there must be tiny passages. In 1661, after his death, the Italian scientist Marcello Malpighi saw them with a microscope in a frog’s lung: tiny tubes thinner than a hair, called capillaries.",
+      "Today we know your heart pumps blood out through arteries to every part of your body, carrying oxygen and food, and veins bring it back to the heart and lungs to pick up more. The whole trip around your body takes about a minute."
     ]
   },
   {
@@ -2388,7 +2398,9 @@ window.STORIES = [
       "There was no fresh food, only hard, dry biscuits.",
       "Many sailors got sick with a sickness called scurvy.",
       "A ship’s doctor named James Lind tried giving them different foods.",
+      "One pair got cider, one got vinegar, one got seawater, and one got oranges and lemons!",
       "The sailors who ate oranges and lemons got better fast!",
+      "It took fifty years, but then every navy sailor got lemon juice every day!",
       "Fruit has vitamin C, which keeps us healthy."
     ],
     "kidPictures": [
@@ -2405,17 +2417,17 @@ window.STORIES = [
         "File:James Lind by Chalmers.jpg"
       ],
       [
+        "File:02023 0257 Apple cider vinegar.jpg"
+      ],
+      [
         "File:Citrus fruits.jpg"
+      ],
+      [
+        "File:A ROYAL NAVY FOURTH-RATE SHIP OF THE LINE HEADING UP TO ANCHOR IN THE DOWNS OFF DEAL, KENT .jpg"
       ],
       [
         "File:20241117 Fruit Platter anagoria.jpg"
       ]
-    ],
-    "story": [
-      "Three hundred years ago, the most dangerous thing about a long sea voyage was not storms or battles. It was a sickness called scurvy. After a few months without fresh food, sailors grew tired and weak, their gums bled, and old wounds opened up again. On some voyages, more than half the crew died of it.",
-      "Nobody knew what caused scurvy, so everyone had a favourite cure. In 1747, a Scottish ship’s surgeon named James Lind decided to test the cures instead of guessing. Aboard the warship HMS Salisbury, he took twelve sailors who all had scurvy, gave them the same meals, and split them into six pairs.",
-      "Each pair got one extra treatment every day: cider, a few drops of a weak acid, vinegar, seawater, a spicy paste, or two oranges and a lemon. Within six days, one of the two sailors eating citrus fruit was fit for duty again, and the other was well enough to help nurse the rest. The others barely improved.",
-      "Comparing treatments side by side like this, with everything else kept the same, is called a fair test, and Lind’s is one of the first we know of. But he didn’t understand why the fruit worked, and the navy was slow to act. It took nearly fifty years before British sailors were given lemon juice every day. Much later, in the 1930s, scientists found the reason: fresh fruit contains vitamin C, which our bodies need and cannot make."
     ],
     "connectsTo": [
       "magellan-voyage-1519",
@@ -2433,6 +2445,16 @@ window.STORIES = [
     ],
     "imageArticles": [
       "James Lind"
+    ],
+    "grown": [
+      "Three hundred years ago, sailors spent months or even years at sea, on voyages of exploration, trade and war. The most dangerous thing about a long voyage was often not storms or battles.",
+      "There were no fridges, so ships carried food that wouldn’t rot: salted meat, dried peas, and hard, dry biscuits, often full of weevils. After a few weeks, there was no fresh fruit or vegetables at all.",
+      "After a few months, sailors got a sickness called scurvy. They grew tired and weak, their gums bled, and old wounds opened up again. On some voyages, more than half the crew died of it. Nobody knew what caused it, so everyone had a favorite cure.",
+      "In 1747, a Scottish ship’s surgeon named James Lind decided to test the cures instead of guessing. Aboard the warship HMS Salisbury, he took twelve sailors who all had scurvy, gave them all the same meals, and split them into six pairs.",
+      "Each pair got one extra treatment every day: cider, a few drops of a weak acid, vinegar, seawater, a spicy paste, or two oranges and a lemon.",
+      "Within six days, one of the two sailors eating citrus fruit was fit for duty again, and the other was well enough to help nurse the rest. The others barely improved. Comparing treatments side by side like this, with everything else kept the same, is called a fair test, and Lind’s is one of the first we know of.",
+      "But Lind didn’t understand why the fruit worked, and the navy was slow to act. It took nearly fifty years before British sailors were given lemon juice every day. Later, they used lime juice, and that is why British sailors got the nickname \"limeys\".",
+      "In the 1930s, scientists found the reason: fresh fruit and vegetables contain vitamin C, which our bodies need and cannot make for themselves. Oranges, strawberries, peppers and broccoli are all full of it."
     ]
   },
   {
@@ -2446,8 +2468,10 @@ window.STORIES = [
       "Milkmaids sometimes caught cowpox from their cows. It was like smallpox, but much milder.",
       "People noticed: milkmaids who had had cowpox never caught smallpox!",
       "Doctor Jenner gave cowpox to a boy named James.",
-      "James never got smallpox. It was the first vaccine!",
-      "Health workers took the vaccine everywhere. In 1977, smallpox was gone!"
+      "James never got smallpox. Jenner named it after the Latin word for cow: vaccine!",
+      "Some people were scared it would turn them into cows! But the vaccine spread everywhere.",
+      "Health workers went village to village, giving the vaccine to everyone near a sick person.",
+      "In 1977, the last person caught smallpox. It was gone for good!"
     ],
     "kidPictures": [
       [
@@ -2466,14 +2490,14 @@ window.STORIES = [
         "File:Statue of Edward Jenner - geograph.org.uk - 1452436.jpg"
       ],
       [
+        "File:The cow pock.jpg"
+      ],
+      [
+        "File:Smallpox vaccine.jpg"
+      ],
+      [
         "File:United Nations 1978 Postage Stamp - Global Smallpox Eradication.png"
       ]
-    ],
-    "story": [
-      "For thousands of years, smallpox was one of the most feared sicknesses on Earth. It spread from person to person, covered the body in painful spots, and killed about three out of every ten people who caught it. Those who survived were often left with scars.",
-      "In the English countryside, people had noticed something curious. Milkmaids often caught cowpox, a mild sickness, from the cows they milked, and afterwards they never seemed to get smallpox. A country doctor named Edward Jenner decided to test this. In May 1796, he took a little material from a cowpox sore on the hand of a milkmaid named Sarah Nelmes and scratched it into the arm of James Phipps, the eight-year-old son of his gardener. James had a slight fever and recovered.",
-      "Weeks later, Jenner exposed James to smallpox itself. James did not get sick. Jenner called his method vaccination, from vacca, the Latin word for cow. Every vaccine we have today takes its name from those cows.",
-      "Vaccination spread around the world, but smallpox didn’t give up easily. In the 1960s and 1970s, health workers began a worldwide campaign: whenever a case appeared, they found everyone nearby and vaccinated them, closing a ring around the sickness. In October 1977, a hospital cook in Somalia named Ali Maow Maalin caught smallpox. He recovered, and he was the last person in the world to catch it naturally. In 1980, smallpox was declared gone for good, the first human disease ever wiped out."
     ],
     "connectsTo": [
       "pasteur-rabies-joseph-meister-1885",
@@ -2492,6 +2516,16 @@ window.STORIES = [
     ],
     "imageArticles": [
       "Edward Jenner"
+    ],
+    "grown": [
+      "For thousands of years, smallpox was one of the most feared sicknesses on Earth. It spread from person to person, covered the body in painful spots, and killed about three out of every ten people who caught it. Those who survived were often left with scars.",
+      "In the English countryside, milkmaids often caught cowpox from the cows they milked. Cowpox is a cousin of smallpox, but much milder: a few sores on the hands, a slight fever, and then you get better.",
+      "People had noticed something curious: milkmaids who had had cowpox never seemed to get smallpox. A country doctor named Edward Jenner decided to test this.",
+      "In May 1796, he took a little material from a cowpox sore on the hand of a milkmaid named Sarah Nelmes and scratched it into the arm of James Phipps, the eight-year-old son of his gardener. James had a slight fever and recovered. (Doctors would never test something on a child this way today.)",
+      "Weeks later, Jenner exposed James to smallpox itself. James did not get sick. Having cowpox had taught his body to fight smallpox. Jenner called his method vaccination, from vacca, the Latin word for cow. Every vaccine we have today takes its name from those cows.",
+      "Some people were frightened of putting something from a cow into a person, and a famous cartoon showed vaccinated people sprouting little cows. But vaccination worked, and within a few years it had spread around the world.",
+      "Still, smallpox didn’t give up easily. In the 1960s and 1970s, health workers from many countries began a worldwide campaign. Whenever a case appeared, they found everyone nearby and vaccinated them, closing a ring around the sickness so it had nowhere to go.",
+      "In October 1977, a hospital cook in Somalia named Ali Maow Maalin caught smallpox. He recovered, and he was the last person in the world to catch it naturally. In 1980, smallpox was declared gone for good, the first human disease ever wiped out."
     ]
   },
   {
@@ -2504,6 +2538,7 @@ window.STORIES = [
       "One scratched one end. The other could hear it at the far end!",
       "He rolled up some paper into a tube, and listened to a heart through it.",
       "He could hear much better! He made a wooden one, called a stethoscope.",
+      "He learned the sounds of sick hearts and lungs: crackles, wheezes, and rattles.",
       "Today, doctors still listen to your heart with a stethoscope."
     ],
     "kidPictures": [
@@ -2523,16 +2558,11 @@ window.STORIES = [
         "File:Stethoscope, Laennac type. Wellcome M0003245.jpg"
       ],
       [
+        "File:Laennec stethoscope lungs.jpg"
+      ],
+      [
         "File:2023 Stetoskop.jpg"
       ]
-    ],
-    "story": [
-      "Two hundred years ago, doctors had very few ways to find out what was wrong inside a person’s chest. They could ask questions, look, feel the pulse, and tap the chest to hear whether it sounded hollow or full. Sometimes they pressed an ear right against the patient’s chest to listen to the heart and lungs.",
-      "René Laennec was a young doctor at a hospital in Paris. He was also a skilled flute player and woodworker. One day in 1816, a young woman came to him with chest pains. Tapping her chest didn’t tell him much, and he felt it would be awkward and impolite to put his ear on a young woman’s chest.",
-      "Then he remembered something he had seen while walking through the courtyard of the Louvre palace: children playing with a long piece of wood. One child scratched one end of the wood with a pin, and another child, with an ear pressed to the other end, could hear the scratch clearly. Sound travels well through solid things.",
-      "Laennec took a few sheets of paper, rolled them up tightly into a tube, and put one end on the patient’s chest and the other to his ear. He was amazed: he could hear her heartbeat much more clearly than he ever had with his ear alone.",
-      "He spent the next three years making better tubes out of wood, and listening carefully to the chests of hundreds of patients. He learned to recognize the different sounds of healthy and sick hearts and lungs, the crackles, wheezes and rattles, and he checked his findings against what was found in patients who died. He named his invention the stethoscope, from Greek words meaning \"chest\" and \"to look\": a way to look inside the chest with your ears. In 1819 he published a book about it, and doctors everywhere began to use it.",
-      "Laennec’s stethoscope was a single wooden tube. Later inventors added rubber tubes and two earpieces, making the stethoscope doctors wear around their necks today. When a doctor listens to your chest and says \"breathe in,\" they are doing what Laennec did with his rolled-up paper."
     ],
     "title": "Listening to the Heart",
     "chapter": "Medicine",
@@ -2547,6 +2577,15 @@ window.STORIES = [
         "title": "Stethoscope",
         "url": "https://en.wikipedia.org/wiki/Stethoscope"
       }
+    ],
+    "grown": [
+      "Two hundred years ago, doctors had very few ways to find out what was wrong inside a person’s chest. They could ask questions, look, feel the pulse, and tap the chest to hear whether it sounded hollow or full. Sometimes they pressed an ear right against the patient’s chest to listen to the heart and lungs.",
+      "René Laennec was a young doctor at a hospital in Paris, and also a flute player and woodworker. One day in 1816, a young woman came to him with chest pains. Tapping her chest didn’t tell him much, and it would have been awkward to put his ear on her chest. Then he remembered something he had seen in the courtyard of the Louvre palace: children playing with a long piece of wood.",
+      "One child scratched one end of the wood with a pin, and another child, with an ear pressed to the other end, could hear the scratch clearly. Sound travels well through solid things.",
+      "Laennec took a few sheets of paper, rolled them up tightly into a tube, and put one end on the patient’s chest and the other to his ear.",
+      "He was amazed: he could hear her heartbeat much more clearly than he ever had with his ear alone. He spent the next three years making better tubes out of wood. He named his invention the stethoscope, from Greek words meaning \"chest\" and \"to look\": a way to look inside the chest with your ears.",
+      "He listened carefully to the chests of hundreds of patients, and learned to recognize the different sounds of healthy and sick hearts and lungs: crackles, wheezes and rattles. In 1819 he published a book about it, and doctors everywhere began to use it.",
+      "Laennec’s stethoscope was a single wooden tube. Later inventors added rubber tubes and two earpieces, making the stethoscope doctors wear around their necks today. When a doctor listens to your chest and says \"breathe in\", they are doing what Laennec did with his rolled-up paper."
     ]
   },
   {
@@ -2560,6 +2599,8 @@ window.STORIES = [
       "A dentist named William Morton made a glass jar for a gas called ether.",
       "A patient breathed in the ether and fell into a deep sleep.",
       "The doctors operated, and he didn’t feel a thing!",
+      "The surgeon told the crowd of doctors: “This is no trick!”",
+      "The news crossed the ocean, and soon doctors everywhere used it.",
       "Today, people sleep through operations, and don’t feel any pain."
     ],
     "kidPictures": [
@@ -2576,14 +2617,14 @@ window.STORIES = [
         "File:Ether Day, or The First Operation with Ether by Robert C. Hinckley.jpg"
       ],
       [
+        "File:Bulfinch Building at Massachusetts General Hospital, 2024.jpg"
+      ],
+      [
+        "File:Snow's Chloroform Inhaler Wellcome L0018260.jpg"
+      ],
+      [
         "File:Inside the Ether Dome at Massachusetts General Hospital.jpg"
       ]
-    ],
-    "story": [
-      "Imagine needing an operation and being wide awake for it. Before 1846, that is how surgery worked. Patients were held down, and the best surgeons were the fastest ones, because every second hurt. Many people chose to stay sick rather than face the knife.",
-      "A Boston dentist named William Morton had been experimenting with ether, a liquid whose vapour could make people unconscious. He asked to show it in front of the doctors at Massachusetts General Hospital. On October 16, 1846, in a round operating room under a high dome, a young man named Edward Gilbert Abbott waited to have a lump removed from his neck. Morton arrived late, still fixing the glass flask he would use.",
-      "Abbott breathed the ether vapour and drifted into a deep sleep. The surgeon, John Collins Warren, began to operate, and Abbott didn’t cry out or move. When he woke, he said he had felt hardly anything. Warren turned to the doctors packed into the seats and said, \"Gentlemen, this is no humbug,\" meaning it was no trick.",
-      "News spread across the Atlantic within weeks, and soon surgeons everywhere were putting patients to sleep before operating. Today, anyone who needs an operation is given medicine so they sleep through it or feel nothing, and doctors who specialize in this are called anesthesiologists. The room where it happened is still at the hospital, and people call it the Ether Dome."
     ],
     "connectsTo": [
       "semmelweis-handwashing-childbed-fever"
@@ -2600,6 +2641,15 @@ window.STORIES = [
     ],
     "imageArticles": [
       "Ether Dome"
+    ],
+    "grown": [
+      "Imagine needing an operation and being wide awake for it. Before 1846, that is how surgery worked. Patients were held down, and the best surgeons were the fastest ones, because every second hurt. Many people chose to stay sick rather than face the knife.",
+      "A Boston dentist named William Morton had been experimenting with ether, a liquid whose vapor could make people unconscious. He made a glass flask with a mouthpiece to breathe it through, and asked to show it in front of the doctors at Massachusetts General Hospital.",
+      "On October 16, 1846, in a round operating room under a high dome, a young man named Edward Gilbert Abbott waited to have a lump removed from his neck. Morton arrived late, still fixing his glass flask. Abbott breathed the ether vapor and drifted into a deep sleep.",
+      "The surgeon, John Collins Warren, began to operate, and Abbott didn’t cry out or move. When he woke, he said he had felt hardly anything.",
+      "Warren turned to the doctors packed into the seats and said, \"Gentlemen, this is no humbug,\" meaning it was no trick. Many in the room had seen other demonstrations fail before.",
+      "News spread across the Atlantic within weeks. Soon surgeons everywhere were putting patients to sleep before operating, with ether and then another gas, chloroform. Queen Victoria herself was given chloroform when she had a baby, and after that, many more people accepted it.",
+      "Today, anyone who needs an operation is given medicine so they sleep through it or feel nothing, and doctors who specialize in this are called anesthesiologists. The room where it happened is still at the hospital, and people call it the Ether Dome."
     ]
   },
   {
@@ -2611,10 +2661,12 @@ window.STORIES = [
     "kids": [
       "In a big hospital in Vienna, many new mothers got sick.",
       "In one room, far more mothers got sick than in the other.",
-      "Doctor Semmelweis wanted to find out why.",
-      "Germs were travelling on the doctors’ hands.",
+      "Doctor Semmelweis checked everything: the beds, the food, even the priest’s bell!",
+      "Then a doctor friend cut his finger while studying a dead body, and got the same fever.",
+      "The doctors came straight from studying bodies. Germs were traveling on their hands!",
       "So he made every doctor wash their hands.",
-      "After that, far fewer mothers got sick."
+      "After that, far fewer mothers got sick.",
+      "Many doctors didn’t believe him. But today, doctors and nurses wash their hands all the time."
     ],
     "kidPictures": [
       [
@@ -2627,6 +2679,9 @@ window.STORIES = [
         "File:Monument à la gloire de Semmelweis à BUDAPEST.jpg"
       ],
       [
+        "File:The Anatomy Lecture Theatre (geograph 2615701).jpg"
+      ],
+      [
         "File:Methicillin-Resistant Staphylococcus Aureus (MRSA) Bacteria colorized scanning electron micrograph - 11.jpg"
       ],
       [
@@ -2634,13 +2689,10 @@ window.STORIES = [
       ],
       [
         "File:Wilhelm Alexander Meyerheim Mother and baby in an interior.jpg"
+      ],
+      [
+        "File:OldCharityHospitalSurgeonsLavatory1906.jpg"
       ]
-    ],
-    "story": [
-      "In the 1840s, the big hospital in Vienna had two rooms where mothers gave birth. In one, the babies were delivered by midwives. In the other, they were delivered by doctors and medical students. Strangely, in the doctors’ room, about one mother in ten caught a deadly fever, far more than in the midwives’ room. Women begged not to be sent there.",
-      "A young doctor named Ignaz Semmelweis was determined to find out why. He checked everything: the beds, the food, even the way the priest walked through the wards. Nothing explained it.",
-      "Then, in 1847, a doctor friend of his cut his finger while studying a body in the hospital’s autopsy room, and soon died of an illness that looked just like the mothers’ fever. Semmelweis had his clue. The doctors and students went straight from the autopsy room to the mothers, and something invisible was travelling on their hands. The midwives never went to the autopsy room.",
-      "Semmelweis ordered every doctor to scrub their hands in a strong chlorine solution before touching a mother. Deaths in the doctors’ room fell sharply, to about the same as in the midwives’ room. Yet many doctors refused to believe him, partly because nobody had yet discovered germs. It took another twenty years, and the work of scientists like Louis Pasteur, before the world understood what Semmelweis had seen. That is why doctors and nurses wash their hands so carefully today."
     ],
     "connectsTo": [
       "london-cholera-1854",
@@ -2656,6 +2708,16 @@ window.STORIES = [
     ],
     "imageArticles": [
       "Vienna General Hospital"
+    ],
+    "grown": [
+      "In the 1840s, the big hospital in Vienna had two rooms where mothers gave birth. In one, the babies were delivered by midwives. In the other, they were delivered by doctors and medical students.",
+      "Strangely, in the doctors’ room, about one mother in ten caught a deadly fever after giving birth, far more than in the midwives’ room. Women begged not to be sent there.",
+      "A young doctor named Ignaz Semmelweis was determined to find out why. He checked everything: the beds, the food, the way mothers lay when giving birth, even the priest who walked through the wards ringing a bell. Nothing explained it.",
+      "Then, in 1847, a doctor friend of his cut his finger with a student’s knife while studying a body in the hospital’s autopsy room, and soon died of an illness that looked just like the mothers’ fever. Semmelweis had his clue.",
+      "The doctors and students went straight from the autopsy room to the mothers, without washing. Something invisible was traveling on their hands. The midwives never went to the autopsy room.",
+      "Semmelweis ordered every doctor and student to scrub their hands in a strong chlorine solution before touching a mother.",
+      "Deaths in the doctors’ room fell sharply, to about the same as in the midwives’ room.",
+      "Yet many doctors refused to believe him. Nobody had yet discovered germs, and some were insulted at the idea that their own hands were dirty. It took another twenty years, and the work of scientists like Louis Pasteur, before the world understood what Semmelweis had seen. That is why doctors and nurses wash their hands so carefully today."
     ]
   },
   {
@@ -2668,8 +2730,10 @@ window.STORIES = [
       "One summer in London, many people suddenly got very sick.",
       "Most doctors thought bad smells made people sick.",
       "Doctor John Snow thought the water from the street pumps was to blame.",
-      "Almost all the sick families drank from one pump on Broad Street.",
+      "He asked every sick family where they got water. Almost all used one pump!",
+      "Workers at the brewery next door didn’t get sick. They drank beer, not pump water!",
       "The town took the handle off the pump.",
+      "Later, workers found dirty sewage leaking into the well, right next to the pump.",
       "Doctor Snow was right. Today, cities keep their water clean."
     ],
     "kidPictures": [
@@ -2686,18 +2750,17 @@ window.STORIES = [
         "File:Snow-cholera-map-1.jpg"
       ],
       [
+        "File:19th century brewery.jpg"
+      ],
+      [
         "File:John Snow memorial and pub.jpg"
+      ],
+      [
+        "File:Sewage pipes under London, 19th century Wellcome L0000616.jpg"
       ],
       [
         "File:Providing clean, safe water (7179618715).jpg"
       ]
-    ],
-    "story": [
-      "At the end of August 1854, a terrible sickness called cholera swept through Soho, a crowded part of London. People who felt fine in the morning were dangerously ill by the afternoon, and within days hundreds of people living near Broad Street had died.",
-      "Most doctors believed cholera spread through \"miasma,\" the bad-smelling air that hung over dirty streets. A doctor named John Snow disagreed. Cholera attacked the stomach, not the lungs, so he thought people must be swallowing it, most likely in their water.",
-      "Few homes had taps in those days. Families carried buckets to iron hand pumps on the street corners. Snow went door to door, asking where each sick family got its water, and almost every trail led to one pump on Broad Street.",
-      "Two puzzles nearly spoiled his idea. First, a brewery right next to the pump had about seventy workers, and none of them died. Snow found that the brewery had its own well, and the workers mostly drank beer. Second, a widow living miles away, in a clean part of London, died of cholera. Snow learned that she had once lived near Broad Street and liked the taste of its water so much that a cart brought her bottles of it every day. Both puzzles pointed back to the pump.",
-      "On September 7, Snow showed his findings to the local officials, and the next day they took the handle off the pump. The outbreak was already fading, partly because so many people had fled. But later, workers found a leaking cesspit just a few feet from the well. Snow had been right, and his careful detective work is one reason cities today keep sewage far away from drinking water."
     ],
     "connectsTo": [
       "great-stink-london-sewers-1858",
@@ -2724,6 +2787,16 @@ window.STORIES = [
         "credit": "John Snow (1854), Public domain",
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:Snow-cholera-map-1.jpg"
       }
+    ],
+    "grown": [
+      "At the end of August 1854, a terrible sickness called cholera swept through Soho, a crowded part of London. People who felt fine in the morning were dangerously ill by the afternoon, and within days hundreds of people living near Broad Street had died.",
+      "Most doctors believed cholera spread through \"miasma\", the bad-smelling air that hung over dirty streets. London did smell terrible.",
+      "A doctor named John Snow disagreed. Cholera attacked the stomach, not the lungs, so he thought people must be swallowing it, most likely in their water. Few homes had taps in those days. Families carried buckets to iron hand pumps on the street corners.",
+      "Snow went door to door, asking where each sick family got its water, and marked each death on a map. Almost every trail led to one pump on Broad Street.",
+      "Two puzzles nearly spoiled his idea. A brewery right next to the pump had about seventy workers, and none died: the brewery had its own well, and the workers mostly drank beer. And a widow living miles away died of cholera: she had once lived near Broad Street and liked its water so much that a cart brought her bottles of it every day. Both puzzles pointed back to the pump.",
+      "On September 7, Snow showed his findings to the local officials, and the next day they took the handle off the pump. The outbreak was already fading, partly because so many people had fled.",
+      "Later, workers dug down beside the well and found a leaking cesspit, a pit for toilet waste, just a few feet away. A baby in a house next door had fallen sick with cholera just before the outbreak began, and the waste had seeped into the drinking water.",
+      "Snow’s careful detective work is one reason cities today keep sewage far away from drinking water, and clean their water before it reaches our taps. A copy of the Broad Street pump, without a handle, still stands in London."
     ]
   },
   {
@@ -2764,14 +2837,6 @@ window.STORIES = [
         "File:\"Florence Nightingale\" ward, St. Thomas's Hospital Wellcome L0014151.jpg"
       ]
     ],
-    "story": [
-      "In 1854, Britain was at war in Crimea, on the far side of the Black Sea. Wounded and sick soldiers were shipped across the sea to a huge army hospital at Scutari, in what is now Istanbul. They were sent there to get better. Instead, the hospital was one of the most dangerous places they could be.",
-      "The building sat on top of broken, clogged sewers, and the smell filled the wards. Men lay in their filthy uniforms, crawling with lice, often without blankets or proper food. Sicknesses like cholera and dysentery spread from bed to bed. In the worst month of that winter, about four in every ten soldiers brought to the hospital died there.",
-      "Florence Nightingale arrived that November with thirty-eight nurses. The army doctors didn’t want them at first, but soon there were far too many patients to turn help away. The nurses scrubbed floors, set up a laundry and a kitchen, and bought shirts, blankets and food with money sent from home. At night Nightingale walked the long, dark corridors with a lamp, checking on the men, and the soldiers called her \"the Lady with the Lamp.\"",
-      "Even so, soldiers kept dying all that winter. The real killer was hidden in the building itself. In March 1855, a team of engineers sent by the government arrived. They flushed out the sewers, cleaned up the water supply, whitewashed the walls and opened up the wards to fresh air. Within a few months, deaths at the hospital fell to a small fraction of what they had been.",
-      "After the war, Nightingale studied the army’s records with a statistician named William Farr, and the numbers told a shocking story. Far more soldiers had died from diseases spread by dirt than from wounds in battle, including many in her own hospital. She turned the numbers into colourful circle diagrams so that anyone could see it at a glance, and used them to persuade the Queen and the government to change how army hospitals were built and run.",
-      "She also founded a school to train nurses, and nursing became a respected profession. Her rules sound simple now: fresh air, clean water, working drains, cleanliness and light. In her time, they saved thousands of lives, and hospitals still follow them today."
-    ],
     "connectsTo": [
       "semmelweis-handwashing-childbed-fever"
     ],
@@ -2783,6 +2848,15 @@ window.STORIES = [
     ],
     "imageArticles": [
       "Selimiye Barracks"
+    ],
+    "grown": [
+      "In 1854, Britain was at war in Crimea, on the far side of the Black Sea. Wounded and sick soldiers were shipped across the sea to a huge army hospital at Scutari, in what is now Istanbul.",
+      "They were sent there to get better. Instead, it was one of the most dangerous places they could be. Men lay in filthy uniforms, crawling with lice, often without blankets or proper food, and sicknesses spread from bed to bed. In the worst month of that winter, about four in every ten soldiers brought there died.",
+      "Florence Nightingale arrived that November with thirty-eight nurses. The army doctors didn’t want them at first, but soon there were far too many patients to turn help away. The nurses scrubbed floors, set up a laundry and a kitchen, and bought shirts, blankets and food. At night Nightingale walked the long, dark corridors with a lamp, and the soldiers called her \"the Lady with the Lamp\".",
+      "Even so, soldiers kept dying all that winter. The real killer was hidden in the building itself: it sat on top of broken, clogged sewers, and the smell filled the wards.",
+      "In March 1855, a team of engineers sent by the government arrived. They flushed out the sewers, cleaned up the water supply, whitewashed the walls and opened up the wards to fresh air. Within a few months, deaths at the hospital fell to a small fraction of what they had been.",
+      "After the war, Nightingale studied the army’s records with a statistician named William Farr. The numbers told a shocking story: far more soldiers had died from diseases spread by dirt than from wounds in battle. She turned the numbers into colorful circle diagrams so that anyone could see it at a glance, and used them to persuade the Queen and the government to change how army hospitals were built and run.",
+      "She also founded a school to train nurses, and nursing became a respected profession. Her rules sound simple now: fresh air, clean water, working drains, cleanliness and light. In her time they saved thousands of lives, and hospitals still follow them today."
     ]
   },
   {
@@ -2792,10 +2866,12 @@ window.STORIES = [
     "kids": [
       "Leave soup out for a few days, and it gets full of germs.",
       "Long ago, people thought germs just popped up out of nothing.",
+      "Long ago, a doctor covered meat with cloth. Flies couldn’t get in, and no maggots grew!",
       "Louis Pasteur boiled some broth in flasks with long, bendy necks.",
       "Germs from the air got stuck in the bend, and the broth stayed clear!",
       "When he broke the neck, germs got in, and the broth went cloudy.",
-      "So germs come from other germs. That’s why we keep food covered and clean!"
+      "So germs come from other germs. That’s why we keep food covered and clean!",
+      "Some of his flasks are still clear today, more than 150 years later!"
     ],
     "kidPictures": [
       [
@@ -2803,6 +2879,9 @@ window.STORIES = [
       ],
       [
         "File:Воздух. Колонии бактерий.tif"
+      ],
+      [
+        "File:Esperimento abiogenesi.jpg"
       ],
       [
         "File:Swan neck Flask replica in the Museum Meiji Mura.png"
@@ -2815,15 +2894,10 @@ window.STORIES = [
       ],
       [
         "File:Glass Milk Bottles.tif"
+      ],
+      [
+        "File:Glass flask used by Louis Pasteur, 1860s. (9660573541).jpg"
       ]
-    ],
-    "story": [
-      "Leave a bowl of soup out for a few days, and it goes cloudy and smelly. Under a microscope, it is full of tiny living things: germs. For a long time, many people believed that germs, and even maggots, mice and frogs, could appear by themselves out of things like rotting food or mud. This idea was called spontaneous generation.",
-      "Some scientists had doubted it. In 1668 an Italian doctor, Francesco Redi, showed that if you covered meat with fine cloth, no maggots appeared, because flies couldn’t lay their eggs on it. But tiny germs were harder. Did they come from the air, or did they really appear from nothing? Scientists argued about it for two hundred years.",
-      "Louis Pasteur, a French chemist, decided to settle it. He knew that heating a liquid kills the germs in it. So he boiled broth in glass flasks. But he did something clever with the flasks first. He heated their long necks in a flame and bent them into an S shape, like the neck of a swan. Air could still get in and out freely. But dust and germs floating in the air would get stuck in the low bend of the neck, and never reach the broth.",
-      "He waited. Days passed, then weeks. The broth in the swan-neck flasks stayed perfectly clear. But when he snapped off the neck of a flask, or tipped it so the broth touched the dusty bend, it soon turned cloudy, full of germs. The germs had not appeared from nothing. They came from other germs, carried in the air and dust.",
-      "In 1864, Pasteur showed his results to a crowd of scientists and important people at the Sorbonne in Paris. \"Never will the doctrine of spontaneous generation recover from the mortal blow of this simple experiment,\" he declared. Some of his original flasks are still on display at the Pasteur Institute in Paris, and the broth inside is said to be clear more than 150 years later.",
-      "Knowing that germs come from other germs changed everything. It explains why we cover food and keep it cold, why doctors clean their tools and wash their hands, and why milk is heated to kill germs, a process named after Pasteur: pasteurization."
     ],
     "title": "Where Do Germs Come From?",
     "chapter": "Medicine",
@@ -2838,6 +2912,16 @@ window.STORIES = [
         "title": "Spontaneous generation",
         "url": "https://en.wikipedia.org/wiki/Spontaneous_generation"
       }
+    ],
+    "grown": [
+      "Leave a bowl of soup out for a few days, and it goes cloudy and smelly. Under a microscope, it is full of tiny living things: germs.",
+      "For a long time, many people believed that germs, and even maggots, mice and frogs, could appear by themselves out of things like rotting food or mud. This idea was called spontaneous generation.",
+      "Some scientists doubted it. In 1668 an Italian doctor, Francesco Redi, put meat in jars. Some he left open; some he covered with fine cloth. Flies landed on the open meat, and maggots appeared. On the covered meat, there were none: maggots hatch from flies’ eggs. But tiny germs were harder. Did they come from the air, or from nothing? Scientists argued for two hundred years.",
+      "Louis Pasteur, a French chemist, decided to settle it. He knew that heating a liquid kills the germs in it. So he boiled broth in glass flasks. But first he heated their long necks in a flame and bent them into an S shape, like the neck of a swan. Air could still get in and out freely.",
+      "But dust and germs floating in the air got stuck in the low bend of the neck, and never reached the broth. He waited. Days passed, then weeks. The broth stayed perfectly clear.",
+      "When he snapped off the neck of a flask, or tipped it so the broth touched the dusty bend, it soon turned cloudy, full of germs. The germs had not appeared from nothing. They came from other germs, carried in the air and dust.",
+      "Knowing that germs come from other germs changed everything. It explains why we cover food and keep it cold, why doctors clean their tools and wash their hands, and why milk is heated to kill germs, a process named after Pasteur: pasteurization.",
+      "In 1864, Pasteur showed his results to a crowd at the Sorbonne in Paris. \"Never will the doctrine of spontaneous generation recover from the mortal blow of this simple experiment,\" he declared. Some of his flasks are kept in a museum at the Pasteur Institute in Paris, and the broth inside is said to be clear still."
     ]
   },
   {
@@ -2852,7 +2936,8 @@ window.STORIES = [
       "Louis Pasteur had a medicine he had tested on dogs.",
       "He had never tried it on a person before.",
       "Joseph got thirteen small shots in ten days.",
-      "Joseph never got rabies. When he grew up, he worked right here!"
+      "Joseph never got rabies! Soon people came from all over the world for the medicine.",
+      "When Joseph grew up, he worked right here!"
     ],
     "kidPictures": [
       [
@@ -2871,14 +2956,11 @@ window.STORIES = [
         "File:Alexander Wood's Hypodermic syringe, 19th century Wellcome S0004181.jpg"
       ],
       [
+        "File:Institut Pasteur médaille Roty.jpg"
+      ],
+      [
         "File:Institut Pasteur, Paris 28 November 2016.jpg"
       ]
-    ],
-    "story": [
-      "In the 1880s, the French scientist Louis Pasteur was busy proving an idea that changed medicine: that many diseases are caused by germs too small to see. He had also learned how to make vaccines by weakening germs, and he was working on one for rabies, a disease spread by bites from infected animals. Once someone showed signs of rabies, it was almost always fatal.",
-      "On July 6, 1885, a mother arrived at Pasteur’s laboratory in Paris with her nine-year-old son, Joseph Meister. Two days earlier, a rabid dog had knocked Joseph down and bitten him many times. Pasteur’s vaccine had protected dogs, but it had never been given to a human. Pasteur was a chemist, not a doctor, and he knew what could happen if it failed.",
-      "After talking with two doctors, Pasteur decided to try. The vaccine was made from rabbits that had been given rabies, weakened by drying. The doctors gave Joseph thirteen injections over ten days, starting with the weakest and ending with the strongest.",
-      "Joseph never developed rabies. He went home to his family, and news of the treatment spread quickly. People bitten by rabid animals soon arrived from around the world, and the Pasteur Institute was built in Paris to make the vaccine. When Joseph grew up, he went to work there as its caretaker."
     ],
     "connectsTo": [
       "semmelweis-handwashing-childbed-fever",
@@ -2899,6 +2981,15 @@ window.STORIES = [
     "imageArticles": [
       "Pasteur Institute",
       "Rabies vaccine"
+    ],
+    "grown": [
+      "On July 6, 1885, a mother arrived at Louis Pasteur’s laboratory in Paris with her nine-year-old son, Joseph Meister. Two days earlier, a dog had knocked Joseph down and bitten him many times.",
+      "The dog had rabies, a disease spread by bites from infected animals. Once someone showed signs of rabies, it was almost always fatal. There was no cure.",
+      "Pasteur, a French scientist, had shown that many diseases are caused by germs, and had learned how to make vaccines by weakening germs. He had been working on one for rabies, made from the dried spinal cords of rabbits that had been given rabies, and it had protected dogs.",
+      "But it had never been given to a human. Pasteur was a chemist, not a doctor, and he knew what could happen if it failed. After talking with two doctors, who thought Joseph would surely die otherwise, he decided to try.",
+      "The doctors gave Joseph thirteen injections over ten days, starting with the weakest and ending with the strongest. Rabies grows slowly after a bite, so the vaccine had time to teach Joseph’s body to fight it.",
+      "Joseph never developed rabies, and went home to his family. News of the treatment spread quickly. People bitten by rabid animals soon arrived from around the world, including a group of Russians bitten by a rabid wolf, and money was raised to build the Pasteur Institute in Paris.",
+      "When Joseph grew up, he went to work at the Pasteur Institute as its caretaker, for most of his life. The institute still makes vaccines and studies diseases today."
     ]
   },
   {
@@ -2907,10 +2998,12 @@ window.STORIES = [
     "imageArticles": [],
     "kids": [
       "Long ago, a sickness called malaria gave people terrible fevers.",
-      "People thought it came from bad, smelly air. \"Mal aria\" means \"bad air.\"",
+      "People thought it came from bad, smelly air. “Mal aria” means “bad air.”",
+      "Then a doctor saw tiny germs inside the blood of sick people. But how did they spread?",
       "Doctor Ronald Ross thought mosquitoes might spread it.",
       "For two years, he looked inside mosquitoes with a microscope, and found nothing.",
-      "Then, inside one kind of mosquito, he found the malaria germs!",
+      "Then, inside a different kind of mosquito, he found the malaria germs!",
+      "The germs travel to the mosquito’s mouth, ready for its next bite.",
       "Now people sleep under nets to keep mosquitoes away."
     ],
     "kidPictures": [
@@ -2919,6 +3012,9 @@ window.STORIES = [
       ],
       [
         "File:(1)Asgard Swamp 107 morning mist B&W.jpg"
+      ],
+      [
+        "File:Malaria parasites in blood smear.jpg"
       ],
       [
         "File:Mosquito 2007-2.jpg"
@@ -2930,16 +3026,11 @@ window.STORIES = [
         "File:Anopheles gambiae mosquito feeding 1354.p lores.jpg"
       ],
       [
+        "File:Proboscis Penetration.jpg"
+      ],
+      [
         "File:Children under mosquito net (26483462482).jpg"
       ]
-    ],
-    "story": [
-      "Malaria is a sickness that causes terrible fevers and chills. For thousands of years it was one of the deadliest diseases in the world, especially in hot, swampy places. People thought it came from bad, smelly air rising from swamps. Its name even comes from the Italian \"mala aria,\" which means \"bad air.\"",
-      "In 1880, a French army doctor in Algeria, Alphonse Laveran, looked at the blood of sick soldiers under a microscope and saw tiny living parasites inside their blood cells. That was the cause. But how did the parasites get from one person to another? A Scottish doctor named Patrick Manson had a guess: mosquitoes.",
-      "Ronald Ross was a British army doctor working in India. He had wanted to be a writer and poet, but his father made him study medicine. Manson told him about the mosquito idea, and Ross set out to prove it. It was slow, frustrating work. In the heat, he caught mosquitoes, let them bite patients with malaria, and then cut the tiny mosquitoes open, one by one, to search their insides under his microscope for the parasites. Sweat dripped onto his microscope, and mosquitoes bit him while he worked. For two years he found nothing. He had been studying the wrong kind of mosquito.",
-      "Then he tried a different kind, which he called \"dapple-winged,\" which we now call Anopheles. On August 20, 1897, in the city of Secunderabad, he looked into the stomach wall of one of these mosquitoes, several days after it had bitten a patient, and found round cells containing the same dark specks as the malaria parasites. He had found the malaria parasite growing inside a mosquito. That night he wrote a poem about it.",
-      "The next year, studying malaria in birds, Ross traced the parasite’s whole journey: from an infected bird into a mosquito, growing in its stomach, then moving to the mosquito’s mouth, ready to be passed to the next bird with a bite. In 1902 he won the Nobel Prize. He called August 20 \"Mosquito Day,\" and it is still celebrated as World Mosquito Day.",
-      "Knowing that mosquitoes spread malaria meant people could fight back: draining the puddles where mosquitoes breed, putting screens on windows, and sleeping under mosquito nets. Malaria has been wiped out in many countries, and new vaccines are helping children in Africa, where it is still common."
     ],
     "title": "The Mosquito Mystery",
     "chapter": "Medicine",
@@ -2954,6 +3045,16 @@ window.STORIES = [
         "title": "Malaria",
         "url": "https://en.wikipedia.org/wiki/Malaria"
       }
+    ],
+    "grown": [
+      "Malaria is a sickness that causes terrible fevers and chills. For thousands of years it was one of the deadliest diseases in the world, especially in hot, swampy places.",
+      "People thought it came from bad, smelly air rising from swamps. Its name even comes from the Italian \"mala aria\", which means \"bad air\".",
+      "In 1880, a French army doctor in Algeria, Alphonse Laveran, looked at the blood of sick soldiers under a microscope and saw tiny living parasites inside their blood cells. That was the cause. But how did the parasites get from one person to another? A Scottish doctor named Patrick Manson had a guess: mosquitoes.",
+      "Ronald Ross was a British army doctor working in India. He had wanted to be a writer and poet, but his father made him study medicine. Manson told him about the mosquito idea, and Ross set out to prove it.",
+      "It was slow, frustrating work. In the heat, he caught mosquitoes, let them bite patients with malaria, and then cut the tiny mosquitoes open, one by one, to search their insides under his microscope. Sweat dripped onto his microscope, and mosquitoes bit him while he worked. For two years he found nothing. He had been studying the wrong kind of mosquito.",
+      "Then he tried a different kind, which he called \"dapple-winged\", now called Anopheles. On August 20, 1897, he looked into the stomach of one of these mosquitoes, several days after it had bitten a patient, and found the malaria parasite growing there. That night he wrote a poem about it. August 20 is still celebrated as World Mosquito Day.",
+      "The next year, studying malaria in birds, Ross traced the parasite’s whole journey: into a mosquito with a bite, growing in its stomach, then moving to its mouth, ready to be passed on with the next bite. In 1902 he won the Nobel Prize.",
+      "Knowing that mosquitoes spread malaria meant people could fight back: draining the puddles where mosquitoes breed, putting screens on windows, and sleeping under mosquito nets. Malaria has been wiped out in many countries, and new vaccines are helping children in Africa, where it is still common."
     ]
   },
   {
@@ -2994,14 +3095,6 @@ window.STORIES = [
         "File:Inzulínová pera.jpg"
       ]
     ],
-    "story": [
-      "A hundred years ago, a child who got the most serious kind of diabetes had little hope. Their body had stopped making insulin, which lets us use the sugar in our food. Without it, the sugar built up in the blood while the body slowly starved. The only treatment was a diet with barely any food, which bought a little time but left children terribly thin and weak.",
-      "In 1921, in Toronto, a young surgeon named Frederick Banting and a student named Charles Best set out to collect insulin from the pancreas, working in the laboratory of Professor John Macleod. A chemist named James Collip joined the team to make the extract pure enough to use. In January 1922, fourteen-year-old Leonard Thompson, who weighed only 65 pounds, became the first person treated. With a purer second dose twelve days later, his blood sugar fell almost to normal and he began to recover.",
-      "News spread fast, and desperate families wrote to Toronto. One of them was the family of Teddy Ryder from New Jersey. Teddy was five years old. He had been on a near-starvation diet for more than a year, weighed only 26 pounds, and could barely take a few steps on his own. Banting replied that there wasn’t enough insulin yet and asked them to come in September. Teddy’s uncle, a doctor, wrote back: \"He won’t be alive in September.\"",
-      "Banting agreed to treat him. Teddy and his mother took the train to Toronto, and on July 10, 1922, he had his first injection of insulin. He could eat real meals again. By the autumn he was strong enough to go home, and the next year he sent Banting a letter: \"I am a fat boy now and I feel fine. I can climb a tree.\"",
-      "Teddy Ryder lived with diabetes for more than seventy years and died in 1993, at the age of seventy-six. The discoverers sold their patent rights to the University of Toronto for one dollar, so that insulin could be made for everyone who needed it. Millions of people with diabetes use it today.",
-      "You may hear a famous story about doctors walking down a hospital ward of children in comas, giving each one insulin, and the first children waking up before the doctors reached the last bed. It’s a lovely story, but there is no record that it happened. Teddy’s story is true."
-    ],
     "connectsTo": [
       "penicillin-fleming-and-oxford"
     ],
@@ -3017,6 +3110,15 @@ window.STORIES = [
     ],
     "imageArticles": [
       "Insulin (medication)"
+    ],
+    "grown": [
+      "A hundred years ago, a child who got the most serious kind of diabetes had little hope. Their body had stopped making insulin, which lets us use the sugar in our food. Without it, the sugar built up in the blood while the body slowly starved.",
+      "The only treatment was a diet with barely any food, which bought a little time but left children terribly thin and weak.",
+      "In 1921, in Toronto, a young surgeon named Frederick Banting and a student named Charles Best set out to collect insulin from the pancreas of animals, working in the laboratory of Professor John Macleod. A chemist named James Collip joined the team to make the extract pure enough to use. In January 1922, fourteen-year-old Leonard Thompson, who weighed only 65 pounds, became the first person treated. With a purer second dose twelve days later, his blood sugar fell almost to normal and he began to recover. News spread fast, and desperate families wrote to Toronto.",
+      "One was the family of Teddy Ryder, from New Jersey. Teddy was five. He had been on a near-starvation diet for more than a year, weighed only 26 pounds, and could barely walk. Banting replied that there wasn’t enough insulin yet, and asked them to come in September. Teddy’s uncle, a doctor, wrote back: \"He won’t be alive in September.\" So Teddy and his mother took the train to Toronto.",
+      "On July 10, 1922, Teddy had his first injection of insulin. He could eat real meals again. By the autumn he was strong enough to go home.",
+      "The next year he sent Banting a letter: \"I am a fat boy now and I feel fine. I can climb a tree.\" Teddy lived with diabetes for more than seventy years.",
+      "The discoverers sold their patent rights to the University of Toronto for one dollar each, so that insulin could be made for everyone who needed it. Millions of people with diabetes use it today, often with small pens instead of syringes."
     ]
   },
   {
@@ -3028,10 +3130,12 @@ window.STORIES = [
     "kids": [
       "In a snowy town in Alaska, children were getting sick.",
       "The medicine was far away, and planes couldn’t fly in the storm.",
-      "So twenty dog sled teams raced it across the snow.",
-      "A dog named Togo ran the longest, hardest part.",
-      "A dog named Balto led the last team into town.",
-      "The medicine arrived in time, and Balto got a statue!"
+      "A train took the medicine part of the way. That still left 674 miles of snow!",
+      "So twenty dog sled teams raced it across the snow, passing it from team to team.",
+      "A dog named Togo led his team across cracking sea ice, the longest, hardest part.",
+      "In a blizzard, a dog named Balto led the last team into town.",
+      "In less than six days, the medicine arrived, and the children were saved!",
+      "Balto got a statue in New York. Today, Togo has one too!"
     ],
     "kidPictures": [
       [
@@ -3039,6 +3143,9 @@ window.STORIES = [
       ],
       [
         "File:Streets of Nome after winter storm, Nome, Alaska, circa 1909 (AL+CA 5824).jpg"
+      ],
+      [
+        "File:NENANA DEPOT.jpg"
       ],
       [
         "File:Dog sled team in the snow, Alaska, between 1914 and 1924 (AL+CA 2661).jpg"
@@ -3050,14 +3157,11 @@ window.STORIES = [
         "File:Balto 1925.jpg"
       ],
       [
+        "File:Diphtheria antitoxin 1925 (cropped).jpg"
+      ],
+      [
         "File:Balto (4688256007).jpg"
       ]
-    ],
-    "story": [
-      "In January 1925, a doctor in Nome, a small town on the frozen coast of Alaska, realised that a dangerous throat sickness called diphtheria was spreading among the children. There was a medicine that could stop it, but the town’s supply was old and almost gone.",
-      "The nearest medicine was in Anchorage, about a thousand miles away. The sea was frozen, so no ship could reach Nome, and in the bitter winter storms the few small planes of the time could not fly safely. The medicine went by train as far as the tracks went, to a town called Nenana. That still left 674 miles of snow and ice.",
-      "So the people of Alaska organised a relay of dog sleds. Twenty mushers and about 150 dogs passed the package from team to team, day and night, in temperatures far below freezing. The longest and most dangerous stretch was run by Leonhard Seppala and his lead dog, Togo, who crossed miles of sea ice that could break apart in the wind.",
-      "The last team was driven by Gunnar Kaasen, with a dog named Balto in front. In a blizzard so thick that Kaasen could hardly see his dogs, Balto kept to the trail, and on February 2 the team pulled into Nome. The whole journey took less than six days. The medicine stopped the outbreak, and a statue of Balto still stands in Central Park in New York."
     ],
     "connectsTo": [
       "race-to-the-south-pole-amundsen-scott"
@@ -3071,6 +3175,16 @@ window.STORIES = [
     "imageArticles": [
       "Balto",
       "1925 serum run to Nome"
+    ],
+    "grown": [
+      "In January 1925, a doctor in Nome, a small town on the frozen coast of Alaska, realized that a dangerous throat sickness called diphtheria was spreading among the children. There was a medicine that could stop it, but the town’s supply was old and almost gone.",
+      "The nearest medicine was in Anchorage, about a thousand miles away. The sea was frozen, so no ship could reach Nome, and in the bitter winter storms the few small planes of the time could not fly safely.",
+      "The medicine went by train as far as the tracks went, to a town called Nenana. That still left 674 miles of snow and ice to Nome, along an old mail trail.",
+      "So the people of Alaska organized a relay of dog sleds. Twenty mushers and about 150 dogs passed the package from team to team, day and night, in temperatures far below freezing. The mushers wrapped it in fur to keep it from freezing.",
+      "The longest and most dangerous stretch was run by Leonhard Seppala and his lead dog, Togo, who was twelve years old. They crossed miles of frozen sea, where the ice could break apart in the wind and carry them out to sea.",
+      "The last team was driven by Gunnar Kaasen, with a dog named Balto in front. In a blizzard so thick that Kaasen could hardly see his own dogs, Balto kept to the trail, and on February 2 the team pulled into Nome.",
+      "The whole journey took less than six days; mail usually took about twenty-five. The medicine stopped the outbreak. Newspapers all over the world followed the race.",
+      "A statue of Balto was put up in Central Park in New York that same year, and it still stands there; children climb on it. Many mushers felt Togo deserved more of the credit, and today there is a statue of Togo in New York too. The Iditarod sled dog race still follows part of the old trail."
     ]
   },
   {
@@ -3081,10 +3195,12 @@ window.STORIES = [
     "when": "1928",
     "kids": [
       "Alexander Fleming came back from holiday to a messy lab.",
-      "Fuzzy mould had grown on one of his dishes.",
-      "Around the mould, the germs had disappeared!",
-      "The mould made a germ-killer called penicillin.",
-      "Years later, factories learned to make lots of it.",
+      "Fuzzy mold had grown on one of his dishes.",
+      "Around the mold, the germs had disappeared!",
+      "The mold made a germ-killer called penicillin. But it was very hard to collect.",
+      "Years later, a team in Oxford grew the mold in bedpans and milk cans!",
+      "The best mold for making lots of it came from a moldy melon at a market!",
+      "Then factories learned to make lots of it.",
       "Penicillin has saved millions of lives."
     ],
     "kidPictures": [
@@ -3101,17 +3217,17 @@ window.STORIES = [
         "File:Penicillin Past, Present and Future- the Development and Production of Penicillin, England, 1943 D16959.jpg"
       ],
       [
+        "File:Old Milk Churns.jpg"
+      ],
+      [
+        "File:Cantaloupe cut and whole.jpg"
+      ],
+      [
         "File:A Penicillin Factory, Girls filling bottles (1945) (Art.IWM ART LD 5020).jpg"
       ],
       [
         "File:Penicillin poster 5.40.tif"
       ]
-    ],
-    "story": [
-      "In September 1928, a scientist in London named Alexander Fleming came back from a holiday and began sorting through a pile of glass dishes he had left in his lab. He had been growing bacteria in them, the kind that cause infections. On one dish, a blob of greenish mould had grown, and all around it, the bacteria had vanished.",
-      "Fleming realised the mould was making something that killed bacteria. He called it penicillin. But it was very hard to collect in any useful amount, and for years it was mostly a curiosity.",
-      "Ten years later, a team at Oxford University led by Howard Florey and Ernst Chain took up the puzzle again. With the Second World War under way, they had little money, so the team improvised, growing mould in bedpans and milk churns. In 1941, they treated their first patient, a policeman with a badly infected scratch. He began to recover, but they simply did not have enough penicillin to finish his treatment, and sadly he did not survive.",
-      "The challenge now was to make far more. Scientists in the United States searched for a mould that made more penicillin, and one of the best came from a mouldy cantaloupe melon bought at a market in Illinois. Factories began making it in huge tanks, and by 1944 there was enough to treat soldiers wounded in battle. Penicillin became the first antibiotic made in large amounts, and medicines like it have saved millions of lives."
     ],
     "connectsTo": [
       "leeuwenhoek-microorganisms",
@@ -3125,6 +3241,16 @@ window.STORIES = [
     ],
     "imageArticles": [
       "History of penicillin"
+    ],
+    "grown": [
+      "In September 1928, a scientist in London named Alexander Fleming came back from a holiday and began sorting through a pile of glass dishes he had left in his lab. He had been growing bacteria in them, the kind that cause infections.",
+      "On one dish, a blob of greenish mold had grown. A mold spore had probably floated in from a lab downstairs.",
+      "All around the mold, the bacteria had vanished. Fleming realized the mold was making something that killed bacteria.",
+      "He called it penicillin. But it was very hard to collect in any useful amount, and it didn’t last long, so for years it was mostly a curiosity.",
+      "Ten years later, a team at Oxford University led by Howard Florey and Ernst Chain took up the puzzle again. With the Second World War under way, they had little money, so they improvised, growing mold in bedpans, milk churns and bathtubs. In 1941 they treated their first patient, a policeman with a badly infected scratch. He began to recover, but they ran out of penicillin, and sadly he did not survive.",
+      "They needed far more. Scientists in the United States searched for a mold that made more penicillin, and asked people to bring in moldy food. One of the best came from a moldy cantaloupe melon bought at a market in Illinois. Most penicillin today comes from the descendants of that mold.",
+      "Factories began making it in huge tanks, and by 1944 there was enough to treat soldiers wounded in battle.",
+      "Penicillin became the first antibiotic made in large amounts. Before it, a scratch or a sore throat could kill. Medicines like it have saved many millions of lives. But germs can learn to resist antibiotics, so doctors say to use them only when needed, and finish the whole course."
     ]
   },
   {
@@ -3138,6 +3264,8 @@ window.STORIES = [
       "Polio could make it hard for children to walk, or even breathe.",
       "Jonas Salk made a vaccine, and children lined up to test it.",
       "In 1955, the news came: the vaccine worked!",
+      "He didn’t sell it for money. “Could you patent the sun?” he asked.",
+      "Later, another polio vaccine came as drops, on a lump of sugar!",
       "Today, polio is almost gone from the world."
     ],
     "kidPictures": [
@@ -3154,14 +3282,14 @@ window.STORIES = [
         "File:Salk headlines.jpg"
       ],
       [
+        "File:Solar Orbiter’s widest high-res view of the Sun ESA508430.jpg"
+      ],
+      [
+        "File:Bundesarchiv B 145 Bild-F025952-0015, Bonn, Gesundheitsamt, Schutzimpfung.jpg"
+      ],
+      [
         "File:Polio Vaccination Campaign - Pakistan (16435085363).jpg"
       ]
-    ],
-    "story": [
-      "In the 1940s and early 1950s, summer was a worrying time for American parents. That was when polio spread, a sickness that could paralyse children’s legs, or even the muscles they used to breathe. Some children had to live inside machines called iron lungs that breathed for them. Swimming pools and summer camps closed, and families kept children at home.",
-      "A scientist named Jonas Salk, working in Pittsburgh, made a vaccine using polio germs that had been killed with a chemical. A vaccine has to be tested carefully before it is given to everyone, so in 1954 the country held one of the biggest medical tests in history. About 1.8 million schoolchildren took part. They were called Polio Pioneers, and many got a little badge.",
-      "On April 12, 1955, scientists announced the results: the vaccine was safe and it worked. Church bells rang, and newspapers printed the news in giant letters. When a television reporter asked Salk who owned the patent, he answered that it belonged to the people. \"Could you patent the sun?\" he asked.",
-      "Vaccination campaigns spread around the world, later using a second vaccine that could be given as drops on the tongue. Polio has now disappeared from almost every country on Earth."
     ],
     "connectsTo": [
       "smallpox-jenner-to-1977"
@@ -3178,6 +3306,15 @@ window.STORIES = [
     ],
     "imageArticles": [
       "Polio vaccine"
+    ],
+    "grown": [
+      "In the 1940s and early 1950s, summer was a worrying time for American parents. That was when polio spread. Swimming pools and summer camps closed, and families kept children at home.",
+      "Polio could paralyze children’s legs, or even the muscles they used to breathe. Some children had to live inside big machines called iron lungs, which breathed for them.",
+      "A scientist named Jonas Salk, working in Pittsburgh, made a vaccine using polio germs that had been killed with a chemical. A vaccine has to be tested carefully before it is given to everyone, so in 1954 the country held one of the biggest medical tests in history. About 1.8 million schoolchildren took part. They were called Polio Pioneers, and many got a little badge.",
+      "On April 12, 1955, scientists announced the results: the vaccine was safe and it worked. Church bells rang, and newspapers printed the news in giant letters.",
+      "When a television reporter asked Salk who owned the patent, he answered that it belonged to the people. \"Could you patent the sun?\" he asked.",
+      "A few years later, another scientist, Albert Sabin, made a polio vaccine that could be swallowed instead of injected, as drops, often given on a sugar cube. It was cheap and easy to give, which helped vaccinate children all over the world.",
+      "Health workers have carried polio vaccines to almost every village on Earth, and polio has disappeared from almost every country. Only a few places still have cases."
     ]
   },
   {
@@ -3191,16 +3328,9 @@ window.STORIES = [
       "He worried that the goldsmith had cheated and mixed in silver.",
       "He asked a clever man named Archimedes to find out.",
       "Climbing into his bath, Archimedes saw the water rise.",
-      "He shouted \"Eureka!\" That means \"I found it!\"",
-      "A crown with silver in it pushes away more water. The goldsmith had cheated!"
-    ],
-    "story": [
-      "More than 2,200 years ago, King Hiero of Syracuse, a Greek city on the island of Sicily, gave a goldsmith a lump of pure gold to make a golden crown, a wreath of leaves to offer to the gods. When the crown came back it was beautiful, and it weighed exactly the same as the gold. But the king had heard a rumour: maybe the goldsmith had kept some of the gold and mixed in cheaper silver instead.",
-      "How could anyone tell, without melting down a sacred crown? The king asked the cleverest man in the city, Archimedes.",
-      "The famous story, written down about two hundred years later, says that Archimedes was puzzling over it as he climbed into a full bath. As he sank in, water spilled over the sides. Suddenly he saw the answer. Anything you put into water pushes some water out of the way, exactly as much as its own size. Silver is lighter than gold, so a lump of silver is bigger than a lump of gold of the same weight. A crown with silver mixed in would be a little bigger than pure gold, and would push away more water.",
-      "According to the story, Archimedes was so excited that he jumped out of the bath and ran through the streets without his clothes, shouting \"Eureka!\", which means \"I have found it!\" He tested the crown, and it pushed away more water than the same weight of pure gold. The goldsmith had cheated.",
-      "Historians aren’t sure the bath part really happened, and Archimedes may have used a cleverer method with a balance held under water. But the idea behind it is real, and it is one of his greatest discoveries. Water pushes up on anything in it, and an object floats if it can push aside its own weight of water before it sinks. That is why a giant steel ship can float: its hollow shape pushes aside a huge amount of water.",
-      "Archimedes was also a great mathematician and inventor. When Roman ships attacked Syracuse, he designed machines to defend the city. He is said to have boasted: \"Give me a place to stand, and I will move the Earth,\" meaning that with a long enough lever, you could lift anything."
+      "He shouted “Eureka!” That means “I found it!”",
+      "A crown with silver in it pushes away more water. The goldsmith had cheated!",
+      "Water pushes up on things. That’s how a giant steel ship can float!"
     ],
     "connectsTo": [
       "sinking-and-recovery-of-the-vasa"
@@ -3236,7 +3366,19 @@ window.STORIES = [
       ],
       [
         "File:Arashmidos Test.png"
+      ],
+      [
+        "File:MSC HARMONY III (container ship, 2006) in Port Koper (SIKOP, 2024).jpg"
       ]
+    ],
+    "grown": [
+      "More than 2,200 years ago, King Hiero of Syracuse, a Greek city on the island of Sicily, gave a goldsmith a lump of pure gold to make a golden crown, a wreath of leaves to offer to the gods. When the crown came back it was beautiful, and it weighed exactly the same as the gold.",
+      "But the king had heard a rumor: maybe the goldsmith had kept some of the gold and mixed in cheaper silver instead. How could anyone tell, without melting down a sacred crown?",
+      "The king asked the cleverest man in the city, Archimedes, a mathematician and inventor.",
+      "The famous story, written down about two hundred years later, says that Archimedes was puzzling over it as he climbed into a full bath. As he sank in, water spilled over the sides. Anything you put into water pushes some water out of the way, exactly as much as its own size.",
+      "Suddenly he saw the answer. According to the story, he was so excited that he jumped out of the bath and ran through the streets without his clothes, shouting \"Eureka!\", \"I have found it!\"",
+      "Silver is lighter than gold, so a lump of silver is bigger than a lump of gold of the same weight. A crown with silver mixed in would be a little bigger than pure gold, and would push away more water. Archimedes tested it, and it did. The goldsmith had cheated. Historians aren’t sure the bath part happened, but the idea is real.",
+      "Archimedes also worked out that water pushes up on anything in it, and an object floats if it can push aside its own weight of water before it sinks. That is why a giant steel ship can float: its hollow shape pushes aside a huge amount of water. You feel the same push when you float in a pool."
     ]
   },
   {
@@ -3251,15 +3393,8 @@ window.STORIES = [
       "He rolled balls down long ramps to test it.",
       "A story says he dropped balls from the Leaning Tower of Pisa.",
       "In 1971, an astronaut dropped a hammer and a feather on the Moon, where there is no air.",
-      "They landed at exactly the same time!"
-    ],
-    "story": [
-      "Drop a stone and a feather, and the stone hits the ground first. For about two thousand years, people believed the great Greek thinker Aristotle, who taught that heavy things fall faster than light things, and that something twice as heavy falls twice as fast. It seemed obvious.",
-      "In the late 1500s, a young Italian professor named Galileo Galilei wasn’t so sure. He came up with a clever puzzle. Imagine tying a heavy ball to a light ball. If light things fall slowly, the light ball should hold the heavy one back, so the pair falls slower. But the pair together is heavier than the heavy ball alone, so it should fall faster. It can’t do both. Galileo decided that, apart from the push of the air, everything must fall at the same speed.",
-      "He tested falling by rolling balls down long, smooth ramps, which slowed things down enough to time them with water clocks. A famous story, told by one of his students, says he also dropped balls of different weights from the top of the Leaning Tower of Pisa in front of a crowd. Nobody knows if that really happened, but his ramp experiments did.",
-      "The feather still falls slowly, of course. That’s because air pushes against it. To prove Galileo right completely, you would need a place with no air at all.",
-      "In 1971, astronaut David Scott stood on the Moon during the Apollo 15 mission. There is no air on the Moon. In front of the TV camera, he held up a geology hammer in one hand and a falcon feather in the other, and let go. They fell side by side and hit the dusty ground at the same moment. \"Mr. Galileo was correct,\" he said.",
-      "You can try a version at home: drop a book and a flat sheet of paper side by side, and the book wins. Then put the paper on top of the book and drop them together. With the book blocking the air, the paper falls just as fast."
+      "They landed at exactly the same time!",
+      "Try it! Drop a book and a paper. Then put the paper on the book, and drop them together!"
     ],
     "connectsTo": [
       "galileo-moons-of-jupiter-1610",
@@ -3292,7 +3427,19 @@ window.STORIES = [
       ],
       [
         "File:A single white feather closeup.jpg"
+      ],
+      [
+        "File:Falling Paper Pieces.jpg"
       ]
+    ],
+    "grown": [
+      "Drop a stone and a feather, and the stone hits the ground first. For about two thousand years, people believed the great Greek thinker Aristotle, who taught that heavy things fall faster than light things, and that something twice as heavy falls twice as fast. It seemed obvious.",
+      "In the late 1500s, a young Italian professor named Galileo Galilei wasn’t so sure. He came up with a clever puzzle. Tie a heavy ball to a light ball. If light things fall slowly, the light ball should hold the heavy one back. But the pair together is heavier, so it should fall faster. It can’t do both. Galileo decided that, apart from the push of the air, everything must fall at the same speed.",
+      "Falling things are too fast to time by eye, so he slowed them down by rolling balls down long, smooth ramps, and timed them with water clocks, weighing how much water dripped out.",
+      "A famous story, told by one of his students, says he also dropped balls of different weights from the top of the Leaning Tower of Pisa. Nobody knows if that really happened, but his ramp experiments did. A feather still falls slowly, because air pushes against it. To prove Galileo right completely, you would need a place with no air at all.",
+      "In 1971, astronaut David Scott stood on the Moon during the Apollo 15 mission. There is no air on the Moon. In front of the TV camera, he held up a geology hammer in one hand and a falcon feather in the other, and let go.",
+      "They fell side by side and hit the dusty ground at the same moment. \"Mr. Galileo was correct,\" he said.",
+      "You can try a version at home. Drop a book and a flat sheet of paper side by side, and the book wins. Then put the paper on top of the book and drop them together. With the book blocking the air, the paper falls just as fast. Crumple the paper into a ball, and it falls almost as fast on its own."
     ]
   },
   {
@@ -3307,15 +3454,8 @@ window.STORIES = [
       "He put two metal bowls together and pumped out the air inside.",
       "Then teams of horses tried to pull the bowls apart.",
       "They couldn’t! The air outside was pressing the bowls together.",
-      "When he let the air back in, the bowls came apart easily."
-    ],
-    "story": [
-      "We walk around inside air all day without feeling it push us around, so it's easy to forget that air is made of real stuff with real weight.",
-      "In the 1650s, a German inventor and mayor named Otto von Guericke built a machine to pump air out of containers—creating a space with almost no air inside, called a vacuum.",
-      "To show what that meant, he joined two large hollow metal half-spheres together with a greased leather seal and used his pump to suck the air out from the inside.",
-      "Nothing held the two metal bowls together with glue, bolts, or locks. Yet when teams of horses were hitched to rings on each half-sphere and whipped to pull in opposite directions, the halves stayed locked tight.",
-      "Why? Because outside the metal ball, a tall column of air reaching high above Earth was pressing inward on every inch of the outside surface, while very little air was left inside to push back.",
-      "As soon as Guericke opened a valve and let air rush back inside, the two halves came apart easily. He had proved that the invisible air around us presses with tremendous force."
+      "When he let the air back in, the bowls came apart easily.",
+      "A suction cup sticks the same way: the air pushes it against the wall!"
     ],
     "connectsTo": [
       "apollo-13-1970",
@@ -3349,7 +3489,19 @@ window.STORIES = [
       ],
       [
         "File:Magdeburg hemispheres small.png"
+      ],
+      [
+        "File:Suction Cup Arrow Stuck to Window.jpg"
       ]
+    ],
+    "grown": [
+      "We walk around inside air all day without feeling it, so it’s easy to forget that air is real stuff, with real weight. Above us is a layer of air many kilometers thick, pressing down on everything. We don’t feel it because it pushes on us from every side, and from inside us too.",
+      "In the 1650s, a German inventor named Otto von Guericke, who was also the mayor of the city of Magdeburg, built a machine to pump the air out of a container, leaving a space with almost no air inside: a vacuum. Many people at the time thought a vacuum was impossible.",
+      "To show what it meant, he made two large hollow copper bowls that fitted together into a ball, with a greased leather ring between them to seal it. Then he used his pump to suck the air out from inside. Nothing held the two bowls together: no glue, no bolts, no locks.",
+      "In 1654, in front of the emperor and his court, teams of horses were hitched to rings on each bowl, and whipped to pull in opposite directions.",
+      "The horses strained and pulled, and the bowls stayed locked tight. Outside the ball, the air was pressing inward on every bit of its surface, while there was almost no air inside to push back. The force was like the weight of a car or two.",
+      "Then von Guericke opened a little valve and let the air rush back inside. Now the air pushed equally from inside and out, and the two halves came apart in his hands. He had proved that the invisible air around us presses with tremendous force.",
+      "You can see the same thing with a suction cup. When you press it flat, you squeeze the air out from underneath. Then the air outside pushes it against the wall and holds it there. Drinking through a straw works the same way: you suck out the air in the straw, and the air pushing on your drink pushes it up into your mouth."
     ]
   },
   {
@@ -3364,15 +3516,9 @@ window.STORIES = [
       "Does the same pull reach all the way up to the Moon?",
       "Imagine a cannon on a giant mountain, firing faster and faster.",
       "Fire fast enough, and the ball falls all the way around the Earth!",
-      "The Moon is falling around the Earth too. That’s gravity!"
-    ],
-    "story": [
-      "In 1665, a terrible plague swept through England, and Cambridge University closed its doors. A young student named Isaac Newton went home to his family’s farmhouse at Woolsthorpe, in the countryside. With no teachers and no lectures, he spent the next year and a half thinking, and it turned into one of the most extraordinary periods of discovery in history.",
-      "Many years later, Newton told a friend how one idea started. He was sitting in the garden when an apple fell from a tree. Why, he wondered, does an apple always fall straight down, towards the centre of the Earth? Something must be pulling it. And then the bigger question: how far up does that pull reach? To the top of the tree? To the clouds? All the way to the Moon?",
-      "Here is the clever part. Imagine a cannon on top of an impossibly tall mountain, firing a cannonball sideways. The ball curves down and lands some distance away. Fire it faster, and it lands farther. Fire it fast enough, and the ground curves away beneath it as fast as it falls, so it never lands at all. It keeps falling all the way around the Earth. That is an orbit.",
-      "Newton realised the Moon is doing exactly that. It is falling towards the Earth all the time, pulled by the same force that pulls the apple, but it is moving sideways so fast that it keeps missing. He worked out that this pull gets weaker with distance in a precise way, and that the numbers for the apple and the Moon fitted together.",
-      "He kept most of this to himself for twenty years. Then the astronomer Edmond Halley persuaded him to write it all down, and in 1687 Newton published a book explaining that one law of gravity rules falling apples, the Moon, the planets and comets alike. In that same year at the farm he had also invented new mathematics and discovered that white light is a mixture of all the colours of the rainbow.",
-      "Today, the space station and hundreds of satellites circle the Earth exactly as Newton’s cannonball does: always falling, always missing."
+      "The Moon is falling around the Earth too. That’s gravity!",
+      "Twenty years later, Newton wrote it all down in a famous book.",
+      "Today, satellites and the space station fall around the Earth, just like Newton’s cannonball!"
     ],
     "connectsTo": [
       "copernicus-tycho-and-kepler",
@@ -3409,7 +3555,23 @@ window.STORIES = [
       ],
       [
         "File:NASA-Apollo8-Dec24-Earthrise.jpg"
+      ],
+      [
+        "File:Newton's Annotated copy of his Principia Mathematica.jpg"
+      ],
+      [
+        "File:STS-134 International Space Station after undocking.jpg"
       ]
+    ],
+    "grown": [
+      "In 1665, a terrible plague swept through England, and Cambridge University closed its doors. A young student named Isaac Newton went home to his family’s farmhouse at Woolsthorpe, in the countryside. With no teachers and no lectures, he spent the next year and a half thinking, and it turned into one of the most extraordinary times of discovery in history.",
+      "Many years later, Newton told a friend how one idea started. He was sitting in the garden when an apple fell from a tree. Why, he wondered, does an apple always fall straight down, toward the center of the Earth? Something must be pulling it.",
+      "And then the bigger question: how far up does that pull reach? To the top of the tree? To the clouds? All the way to the Moon? And if it does, why doesn’t the Moon fall down?",
+      "Here is the clever part. Imagine a cannon on top of an impossibly tall mountain, above the air, firing a cannonball sideways. The ball curves down and lands some distance away. Fire it faster, and it lands farther away.",
+      "Fire it fast enough, and the ground curves away beneath it as fast as it falls, so it never lands at all. It keeps falling all the way around the Earth. That is an orbit.",
+      "Newton realized the Moon is doing exactly that. It is falling toward the Earth all the time, pulled by the same force that pulls the apple, but it is moving sideways so fast that it keeps missing. He worked out that the pull gets weaker with distance in a precise way, and that the numbers for the apple and the Moon fitted together.",
+      "He kept most of this to himself for twenty years. Then the astronomer Edmond Halley persuaded him to write it all down, and in 1687 Newton published a book explaining that one law of gravity rules falling apples, the Moon, the planets and comets alike.",
+      "Today, the space station and thousands of satellites circle the Earth exactly as Newton’s cannonball does: about 28,000 kilometers an hour, always falling, always missing. Astronauts float inside because they are falling along with the station."
     ]
   },
   {
@@ -3420,7 +3582,8 @@ window.STORIES = [
       "People used to think sunlight was plain white light.",
       "Isaac Newton made a tiny hole in his window, to let in a beam of sunlight.",
       "He held up a glass prism, and a rainbow appeared on the wall!",
-      "He found that all the colors are hidden inside white light!",
+      "He let just the red light through to a second prism. It stayed red!",
+      "So all the colors were hidden inside white light all along!",
       "Red, orange, yellow, green, blue, indigo, violet!",
       "Raindrops do the same thing. That’s how rainbows are made!"
     ],
@@ -3435,6 +3598,9 @@ window.STORIES = [
         "File:Prism flat rainbow (cropped).jpg"
       ],
       [
+        "File:Newton's Experimentum Crucis (Grusche 2015).jpg"
+      ],
+      [
         "File:Light dispersion conceptual waves.gif"
       ],
       [
@@ -3443,14 +3609,6 @@ window.STORIES = [
       [
         "File:WhereRainbowRises.jpg"
       ]
-    ],
-    "story": [
-      "For thousands of years, people wondered about rainbows. And when glass was cut into a triangle-shaped block, called a prism, sunlight shining through it made rainbow colors too. Most thinkers believed that sunlight was pure and white, and that the glass somehow added the colors, or stained the light, like a colored window.",
-      "Isaac Newton was a young student at Cambridge, in England. In 1665, a plague closed the university, and he went home to his family’s farm, the same time he wondered about the falling apple. He had bought a glass prism at a country fair, and he began to experiment with it.",
-      "He darkened his room and made a small round hole in the window shutter, so a single narrow beam of sunlight came in. He put the prism in the beam. On the far wall appeared a band of colors: red, orange, yellow, green, blue and violet. Newton noticed something odd. The hole was round, but the patch of color was long, about five times longer than it was wide. The glass was bending each color by a different amount, spreading them out.",
-      "Then came his cleverest experiment. He let the rainbow fall on a board with a small hole in it, so that only one color, say red, got through. Then he put a second prism in that red beam. If prisms added colors, the second prism should have made more colors. But the red stayed red. The colors weren’t made by the glass. They were already in the sunlight. White light is a mixture of all the colors together.",
-      "To prove it, he turned it around: with a lens and another prism, he brought all the colors back together, and they made white light again. Newton named seven colors in the rainbow, adding \"indigo,\" between blue and violet, partly because he liked the number seven, like the seven notes of a musical scale.",
-      "This also explains rainbows in the sky. When the Sun shines from behind you onto falling rain, each raindrop acts like a tiny prism, bending the sunlight and splitting it into its colors. Newton’s discovery led to better telescopes, and to spectroscopes, which split the light of stars into rainbows. That is how astronomers later found out what stars are made of."
     ],
     "title": "The Rainbow Hidden in Light",
     "chapter": "Physics and Chemistry",
@@ -3465,6 +3623,15 @@ window.STORIES = [
         "title": "Isaac Newton's prism experiments",
         "url": "https://en.wikipedia.org/wiki/Isaac_Newton's_prism_experiments"
       }
+    ],
+    "grown": [
+      "For thousands of years, people wondered about rainbows. When glass was cut into a triangle-shaped block, called a prism, sunlight shining through it made rainbow colors too. Most thinkers believed that sunlight was pure and white, and that the glass somehow added the colors, or stained the light, like a colored window.",
+      "Isaac Newton was a young student at Cambridge, in England. In 1665, a plague closed the university, and he went home to his family’s farm. He had bought a glass prism at a country fair. He darkened his room and made a small round hole in the window shutter, so a single narrow beam of sunlight came in.",
+      "He put the prism in the beam. On the far wall appeared a band of colors: red, orange, yellow, green, blue and violet. The hole was round, but the patch of color was long, about five times longer than wide. The glass was bending each color by a different amount, spreading them out.",
+      "Then came his cleverest experiment. He let the rainbow fall on a board with a small hole in it, so only one color, say red, got through. Then he put a second prism in that red beam. If prisms added colors, the second prism should have made more. But the red stayed red.",
+      "The colors weren’t made by the glass. They were already in the sunlight. White light is a mixture of all the colors together. To prove it, he turned it around: with a lens and another prism, he brought all the colors back together, and they made white light again.",
+      "Newton named seven colors in the rainbow, adding \"indigo\", between blue and violet, partly because he liked the number seven, like the seven notes of a musical scale.",
+      "This explains rainbows in the sky. When the Sun shines from behind you onto falling rain, each raindrop acts like a tiny prism, bending the sunlight and splitting it into its colors. Newton’s discovery also led to spectroscopes, which split the light of stars into rainbows, and showed astronomers what stars are made of."
     ]
   },
   {
@@ -3475,19 +3642,12 @@ window.STORIES = [
     "when": "1752",
     "kids": [
       "Long ago, lightning set houses and churches on fire.",
+      "People rang church bells to scare the lightning away. It didn’t work!",
       "Ben Franklin wondered: is lightning a giant electric spark?",
       "In a storm, he flew a kite with a metal key on the string.",
       "A spark jumped from the key. Lightning is electricity!",
       "It was very dangerous. Never, ever try it!",
       "He invented the lightning rod to keep buildings safe."
-    ],
-    "story": [
-      "In the 1700s, lightning was a terrible danger. It struck church towers and houses and set them on fire, and nobody knew how to stop it. Many people rang church bells during storms, believing the sound would drive the lightning away. Bell-ringers, standing in tall towers holding wet ropes, were sometimes killed.",
-      "In Philadelphia, a printer and inventor named Benjamin Franklin had been experimenting with electricity, which people made by rubbing glass tubes and stored in special jars. The sparks crackled and snapped, and they were bright and zigzagged. Franklin thought: lightning looks just like a giant version of that spark. Maybe lightning is electricity.",
-      "He suggested a way to test it, using a tall iron rod to draw electricity down from a storm cloud. In May 1752, scientists in France tried his experiment and it worked. That summer, Franklin, who didn’t have a tall enough building, tried a different way. During a thunderstorm, he and his grown-up son William flew a silk kite with a pointed wire at the top. At the bottom of the wet string, Franklin tied a metal key, and he held the kite by a dry silk ribbon while standing in a doorway to stay dry.",
-      "As the storm passed over, the loose threads of the string began to stand on end. Franklin moved his knuckle near the key, and a spark jumped across. Lightning was electricity.",
-      "It was terribly dangerous. If lightning had struck the kite directly, Franklin would almost certainly have been killed, and the next year a scientist in Russia was killed doing a similar experiment. Nobody should ever try it.",
-      "Franklin put his discovery to use straight away. He invented the lightning rod: a pointed metal rod on top of a building, connected by a wire down into the ground. When lightning strikes, the electricity runs harmlessly down the wire into the earth instead of through the wooden roof. Lightning rods spread across America and Europe and saved countless buildings. You can still see them on church spires and tall buildings today."
     ],
     "connectsTo": [
       "galvani-frog-legs-volta-battery",
@@ -3511,6 +3671,9 @@ window.STORIES = [
         "File:Lightning striking the Eiffel Tower - NOAA.jpg"
       ],
       [
+        "File:Bell ropes, St Mary's, Wallasey.jpg"
+      ],
+      [
         "File:Joseph Siffrein Duplessis - Benjamin Franklin - Google Art Project.jpg"
       ],
       [
@@ -3525,6 +3688,15 @@ window.STORIES = [
       [
         "File:Lightning rod, Woodland Plantation House, LaPlace, Louisiana.jpg"
       ]
+    ],
+    "grown": [
+      "In the 1700s, lightning was a terrible danger. It struck church towers and houses and set them on fire, and nobody knew how to stop it.",
+      "Many people rang church bells during storms, believing the sound would drive the lightning away. Bell-ringers, standing in tall towers holding wet ropes, were sometimes killed.",
+      "In Philadelphia, a printer and inventor named Benjamin Franklin had been experimenting with electricity, which people made by rubbing glass tubes and stored in special jars. The sparks crackled and snapped, bright and zigzagging. Franklin thought: lightning looks just like a giant version of that spark. Maybe lightning is electricity.",
+      "He suggested a way to test it, and in May 1752, scientists in France tried it, and it worked. That summer, Franklin and his grown-up son William flew a silk kite in a thunderstorm, with a pointed wire at the top. At the bottom of the wet string, Franklin tied a metal key, and he held the kite by a dry silk ribbon, standing in a doorway to stay dry.",
+      "As the storm passed over, the loose threads of the string began to stand on end. Franklin moved his knuckle near the key, and a spark jumped across. Lightning was electricity.",
+      "It was terribly dangerous. If lightning had struck the kite directly, Franklin would almost certainly have been killed, and the next year a scientist in Russia was killed doing a similar experiment. Nobody should ever try it.",
+      "Franklin put his discovery to use straight away. He invented the lightning rod: a pointed metal rod on top of a building, connected by a wire down into the ground. When lightning strikes, the electricity runs harmlessly down the wire into the earth instead of through the roof. Lightning rods saved countless buildings, and you can still see them on church spires and tall buildings today."
     ]
   },
   {
@@ -3538,15 +3710,9 @@ window.STORIES = [
       "He heated a red powder, and a new gas came out.",
       "In this gas, a candle burned extra bright!",
       "A mouse in a jar of this gas stayed lively for a long time.",
-      "A French scientist named Lavoisier called the gas oxygen.",
+      "A French scientist named Lavoisier weighed everything carefully. He called the gas oxygen.",
+      "When things burn or rust, they join up with oxygen from the air, and get heavier!",
       "Oxygen is in the air we breathe, every moment of every day!"
-    ],
-    "story": [
-      "In the 1770s, scientists knew that air was needed for fires to burn and for animals to breathe, but nobody knew what air actually was. Most chemists believed that burning things gave off an invisible substance they called \"phlogiston.\"",
-      "In England, a minister and scientist named Joseph Priestley loved experimenting with \"airs,\" as gases were called then. In August 1774, he took a red powder made from mercury, put it under a glass jar, and focused sunlight on it with a big lens, the way you might focus sunlight with a magnifying glass. The powder gave off a gas.",
-      "Priestley put a candle in the gas, and it burned with a dazzling, extra-bright flame. He put a mouse in a sealed jar of the gas, and it stayed lively far longer than a mouse in a jar of ordinary air. Then he breathed some himself. His chest, he wrote, felt \"peculiarly light and easy,\" and he joked that it might one day become a fancy luxury.",
-      "That autumn, Priestley visited Paris and described his new air at a dinner with a brilliant French chemist, Antoine Lavoisier. Lavoisier repeated the experiments, but he did something Priestley didn’t: he weighed everything, very precisely, with the help of his wife Marie-Anne, who kept his records and drew his equipment. He showed that when things burn, they don’t lose phlogiston. They combine with part of the air, and get heavier. That part of the air was Priestley’s gas, and Lavoisier named it oxygen.",
-      "It was the beginning of modern chemistry. (A Swedish chemist, Carl Scheele, had actually made oxygen a little earlier, but his report was published late.) Both Priestley and Lavoisier were caught up in the revolutions of their time: an angry mob burned Priestley’s house and laboratory, and he moved to America, while Lavoisier was executed during the French Revolution. Oxygen makes up about a fifth of the air, and every breath you take brings it into your body."
     ],
     "connectsTo": [
       "apollo-13-1970",
@@ -3582,8 +3748,20 @@ window.STORIES = [
         "File:Portrait of Antoine-Laurent Lavoisier and his wife.jpg"
       ],
       [
+        "File:Burning steel wool.jpg"
+      ],
+      [
         "File:Forest and river, air and water.jpg"
       ]
+    ],
+    "grown": [
+      "In the 1770s, scientists knew that air was needed for fires to burn and for animals to breathe, but nobody knew what air actually was. In England, a minister and scientist named Joseph Priestley loved experimenting with \"airs\", as gases were called then. He used a big lens to focus sunlight, the way you might with a magnifying glass, to heat things up very hot.",
+      "In August 1774, he took a red powder made from the metal mercury, put it under a glass jar, and focused sunlight on it. The powder gave off a gas.",
+      "Priestley put a candle in the gas, and it burned with a dazzling, extra-bright flame.",
+      "He put a mouse in a sealed jar of the gas, and it stayed lively far longer than a mouse in a jar of ordinary air. Then he breathed some himself. His chest, he wrote, felt \"peculiarly light and easy\", and he joked that it might one day become a fancy luxury.",
+      "That autumn, Priestley described his new air at a dinner in Paris with a brilliant French chemist, Antoine Lavoisier. Lavoisier repeated the experiments, but he did something Priestley didn’t: he weighed everything very precisely, with the help of his wife Marie-Anne, who kept his records and drew his equipment. He named the gas oxygen.",
+      "Most chemists believed that burning things gave off an invisible substance called \"phlogiston\". Lavoisier showed the opposite: when things burn, or rust, they combine with part of the air, the oxygen, and get heavier. Burning wool made of fine iron wire really does get heavier. It was the beginning of modern chemistry.",
+      "Oxygen makes up about a fifth of the air. Every breath you take brings it into your body, where your blood carries it to every cell. Plants put it back into the air. (A Swedish chemist, Carl Scheele, had actually made oxygen a little earlier, but his report was published late.)"
     ]
   },
   {
@@ -3597,15 +3775,10 @@ window.STORIES = [
       "When metal touched a frog’s leg, the leg kicked!",
       "Galvani thought the electricity came from the frog.",
       "Alessandro Volta said: no, it comes from two different metals.",
+      "Volta put silver and tin on his tongue. When they touched, it tingled!",
       "He stacked metal discs with salty cloth in between. It was the first battery!",
+      "You can make a little battery from a lemon!",
       "Today, batteries power toys, flashlights, phones, and even cars."
-    ],
-    "story": [
-      "In the 1780s, in Bologna, Italy, a doctor named Luigi Galvani was studying frogs. One day, as an assistant touched a frog’s leg with a metal scalpel near a machine making electric sparks, the dead frog’s leg suddenly kicked.",
-      "Galvani was fascinated. He tried again and again. He found the legs would twitch during thunderstorms, and even on a clear day when he hung them by brass hooks on an iron railing. Galvani decided the electricity must come from the frog itself. He called it \"animal electricity,\" a hidden life force stored in the body.",
-      "Another Italian scientist, Alessandro Volta, read Galvani’s work and was excited at first. But the more he experimented, the more he disagreed. The legs twitched when they touched two different metals, he noticed. Maybe the electricity came from the metals, and the frog’s leg was just a very sensitive detector. Volta tested this on himself: when he put a piece of silver and a piece of tin on his tongue and touched them together, he felt a sour tingle.",
-      "The two scientists argued for years. To prove his point, Volta built something new. In 1800, he made a tall stack of discs: copper, then zinc, then a piece of cardboard soaked in salty water, then copper, zinc, cardboard, again and again. Connect a wire from the top to the bottom, and electricity flowed, steadily, for as long as the stack lasted. It was the first battery.",
-      "Suddenly scientists had a steady supply of electricity to experiment with, and discoveries came fast. The volt, the unit we use to measure batteries, is named after Volta. And Galvani was partly right after all: our nerves and muscles really do work with tiny electrical signals. You can even make a little battery yourself, from a lemon, a copper coin and a zinc-coated nail."
     ],
     "connectsTo": [
       "franklin-kite-and-lightning-rod",
@@ -3638,11 +3811,27 @@ window.STORIES = [
         "File:ETH-BIB-Volta, Alessandro (1745-1827)-Portrait-Portr 02303.tif"
       ],
       [
+        "File:17th century silver spoon TMK393.tif"
+      ],
+      [
         "File:Voltaic pile 2.jpg"
+      ],
+      [
+        "File:Lemon battery experiment.JPG"
       ],
       [
         "File:Batteries.jpg"
       ]
+    ],
+    "grown": [
+      "In the 1780s, in Bologna, Italy, a doctor named Luigi Galvani was studying how frogs’ legs move.",
+      "One day, as an assistant touched a frog’s leg with a metal scalpel near a machine making electric sparks, the frog’s leg suddenly kicked, even though the frog was dead. Galvani tried again and again. He found the legs would twitch during thunderstorms, and even on a clear day when he hung them by brass hooks on an iron railing.",
+      "Galvani decided the electricity must come from the frog itself. He called it \"animal electricity\", a hidden life force stored in the body.",
+      "Another Italian scientist, Alessandro Volta, read Galvani’s work and was excited at first. But the more he experimented, the more he disagreed. The legs twitched when they touched two different metals, he noticed. Maybe the electricity came from the metals, and the frog’s leg was just a very sensitive detector.",
+      "Volta tested this on himself: when he put a piece of silver and a piece of tin on his tongue and touched them together, he felt a sour tingle. The two scientists argued for years.",
+      "To prove his point, Volta built something new. In 1800, he made a tall stack of discs: copper, then zinc, then cardboard soaked in salty water, then copper, zinc, cardboard, again and again. Connect a wire from the top to the bottom, and electricity flowed, steadily, for as long as the stack lasted. It was the first battery, and the volt is named after him.",
+      "You can make one yourself. Push a copper coin and a zinc-coated nail into a lemon. The lemon juice does the job of Volta’s salty cardboard, and a few lemons joined together can light a tiny bulb. And Galvani was partly right after all: our nerves and muscles really do work with tiny electrical signals.",
+      "Suddenly scientists had a steady supply of electricity to experiment with, and discoveries came fast. Today, batteries power toys, flashlights, phones and even cars."
     ]
   },
   {
@@ -3657,15 +3846,8 @@ window.STORIES = [
       "People knew electricity could make a magnet. Could a magnet make electricity?",
       "For years he tried, and nothing happened.",
       "Then he pushed a magnet into a coil of wire, and electricity flowed!",
+      "He spun a copper disc next to a magnet. It made electricity, on and on!",
       "Power stations still make electricity this way today."
-    ],
-    "story": [
-      "Michael Faraday was born in 1791 into a poor family in London; his father was a blacksmith. He left school early, and at fourteen he became an apprentice to a bookbinder. It turned out to be the perfect job for him: he read the books he was binding, especially the ones about science, and did experiments in the back of the shop with whatever he could afford.",
-      "When he was twenty, a customer gave him tickets to hear lectures by Humphry Davy, the most famous scientist in London. Faraday wrote careful notes, bound them into a beautiful book, and sent it to Davy, asking for a job. A few months later, Davy needed an assistant, and Faraday got the chance he had dreamed of. He started by washing bottles.",
-      "In 1820, a Danish scientist discovered that an electric current flowing through a wire could make a nearby compass needle swing. Electricity could make magnetism. Faraday asked the opposite question: could magnetism make electricity? For years, nothing worked.",
-      "Then, in the summer of 1831, he wound two coils of wire around an iron ring. When he switched on the current in one coil, the needle on a meter attached to the other coil flickered, just for a moment. A few weeks later, he pushed a bar magnet into a coil of wire, and the needle jumped. Pulled it out, and it jumped the other way. A moving magnet made electricity flow.",
-      "Faraday quickly built a copper disc that spun between the poles of a magnet and made a steady current, the first electric generator. He had no university education and very little mathematics, so he explained his ideas with drawings of invisible \"lines of force\" around magnets, an idea that later scientists turned into the theory of electricity and magnetism we use today.",
-      "Every power station, whether it burns coal, uses falling water, or catches the wind, still works on Faraday’s discovery: spin magnets near coils of wire, and electricity flows. The lights in your home come from an idea a bookbinder’s apprentice proved in 1831."
     ],
     "connectsTo": [
       "galvani-frog-legs-volta-battery",
@@ -3701,8 +3883,20 @@ window.STORIES = [
         "File:Induction experiment.png"
       ],
       [
+        "File:Gleichstrom-Unipolar-Maschine.jpg"
+      ],
+      [
         "File:2013-10-03 Fierza Hydroelectric Power Station, Albania 0632.jpg"
       ]
+    ],
+    "grown": [
+      "Michael Faraday was born in 1791 into a poor family in London; his father was a blacksmith. At fourteen he became an apprentice to a bookbinder. It was the perfect job for him: he read the books he was binding, especially the ones about science, and did experiments in the back of the shop.",
+      "When he was twenty, a customer gave him tickets to hear lectures by Humphry Davy, the most famous scientist in London. Faraday wrote careful notes, bound them into a beautiful book, and sent it to Davy, asking for a job. A few months later, Davy needed an assistant, and Faraday got his chance. He started by washing bottles.",
+      "In 1820, a Danish scientist discovered that an electric current flowing through a wire could make a nearby compass needle swing. Electricity could make magnetism. Faraday asked the opposite question: could magnetism make electricity?",
+      "For years, nothing worked. He tried putting magnets near wires, and wires near magnets, and the meters stayed still.",
+      "Then, in the summer of 1831, he found the secret: the magnet has to move. He pushed a bar magnet into a coil of wire, and the needle on his meter jumped. He pulled it out, and it jumped the other way. A moving magnet made electricity flow.",
+      "Faraday quickly built a copper disc that spun between the poles of a magnet and made a steady current, the first electric generator. He had very little mathematics, so he explained his ideas with drawings of invisible \"lines of force\" around magnets, an idea later scientists turned into the theory of electricity we use today.",
+      "Every power station, whether it burns coal, uses falling water, or catches the wind, still works on Faraday’s discovery: spin magnets near coils of wire, and electricity flows. The lights in your home come from an idea a bookbinder’s apprentice proved in 1831."
     ]
   },
   {
@@ -3717,14 +3911,8 @@ window.STORIES = [
       "Invisible rays were passing right through paper and wood!",
       "He took a picture of his wife’s hand. It showed her bones and her ring!",
       "He called them X-rays, because X means “unknown.”",
+      "At first, people didn’t know lots of X-rays can hurt. Now we use tiny, safe amounts.",
       "Today, doctors use X-rays to see broken bones."
-    ],
-    "story": [
-      "On the evening of November 8, 1895, a German physicist named Wilhelm Röntgen was working alone in his darkened laboratory in Würzburg. He was experimenting with a glass tube that glowed when electricity passed through it. To block that glow, he had covered the tube completely in black cardboard.",
-      "When he switched the current on, he noticed something strange: a screen coated with a special chemical, lying on a bench across the room, began to glow. No light could be escaping from the covered tube. Something invisible was crossing the room.",
-      "Röntgen didn’t tell anyone. For weeks he ate and even slept in his laboratory, testing the mysterious rays. They passed through paper, wood, cloth and even a thick book. Metal stopped them. And when he held his hand in front of the screen, he saw something astonishing: the dark shadows of the bones inside his own fingers.",
-      "Just before Christmas, he asked his wife, Anna Bertha, to put her hand on a photographic plate while he switched on the rays. The picture showed her finger bones and her wedding ring as a dark band. She is said to have exclaimed, \"I have seen my death!\" It was the first X-ray photograph of a human body. He called the rays X-rays, because in mathematics \"x\" stands for something unknown.",
-      "When Röntgen announced his discovery, the news flew around the world. Within weeks, doctors were using X-rays to find broken bones and swallowed objects without cutting anyone open. Röntgen refused to patent his discovery so that everyone could use it, and he won the very first Nobel Prize in Physics. Early on, people didn’t realise X-rays could be harmful in large doses, and some were badly burned; today X-ray machines use tiny, carefully controlled amounts."
     ],
     "connectsTo": [
       "antikythera-mechanism-1901"
@@ -3760,8 +3948,20 @@ window.STORIES = [
         "File:Jaccoud arthropathy hand x-ray front.jpg"
       ],
       [
+        "File:Darby X-Ray apron 20230316 105852.jpg"
+      ],
+      [
         "File:Anteroposterior ankle radiograph showing the comminuted Salter-Harris three distal tibia fracture, with a depressed articular ‘die-punch’fragment.jpg"
       ]
+    ],
+    "grown": [
+      "On the evening of November 8, 1895, a German physicist named Wilhelm Röntgen was working alone in his darkened laboratory in Würzburg. He was experimenting with a glass tube that glowed when electricity passed through it. To block that glow, he had covered the tube completely in black cardboard.",
+      "When he switched the current on, he noticed something strange: a screen coated with a special chemical, lying on a bench across the room, began to glow. No light could be escaping from the covered tube. Something invisible was crossing the room.",
+      "Röntgen didn’t tell anyone. For weeks he ate and even slept in his laboratory, testing the mysterious rays. They passed through paper, wood, cloth and even a thick book. Metal stopped them. And when he held his hand in front of the screen, he saw the dark shadows of the bones inside his own fingers.",
+      "Just before Christmas, he asked his wife, Anna Bertha, to put her hand on a photographic plate while he switched on the rays. The picture showed her finger bones and her wedding ring as a dark band. She is said to have exclaimed, \"I have seen my death!\" It was the first X-ray photograph of a human body.",
+      "He called the rays X-rays, because in mathematics \"x\" stands for something unknown. When he announced his discovery, the news flew around the world, and within weeks doctors were using X-rays to find broken bones and swallowed objects without cutting anyone open. Röntgen refused to patent it, so that everyone could use it, and he won the very first Nobel Prize in Physics.",
+      "Early on, people didn’t realize that X-rays could be harmful in large amounts, and some doctors and scientists who used them every day were badly burned. Today X-ray machines use tiny, carefully controlled amounts, and the people who work with them stand behind shields.",
+      "Today, X-rays help doctors see broken bones, dentists check teeth, and airports look inside suitcases. Hospitals have machines that take X-ray pictures from all around the body, to see inside in three dimensions."
     ]
   },
   {
