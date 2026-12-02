@@ -1,0 +1,61 @@
+[
+  {
+    "line": "It is the oldest light there is. It has traveled for almost 14 billion years!",
+    "candidates": [
+      {
+        "file": "Cosmic Microwave Background (CMB).jpeg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Cosmic_Microwave_Background_%28CMB%29.jpeg/960px-Cosmic_Microwave_Background_%28CMB%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 2649,
+        "height": 1325,
+        "description": "This map of the Cosmic Microwave Background radiation, imprinted on the sky when the universe was 370,000 years old, shows tiny temperature fluctuations that co",
+        "license": "CC BY 4.0",
+        "query": "Planck CMB map"
+      },
+      {
+        "file": "Model of the Planck Satellite.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Model_of_the_Planck_Satellite.jpg/960px-Model_of_the_Planck_Satellite.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 2569,
+        "height": 2569,
+        "description": "Model of the Planck Satellite. Photographed at the Royal Astronomical Society's National Annual Meeting 2009.",
+        "license": "CC BY-SA 4.0",
+        "query": "Planck satellite"
+      },
+      {
+        "file": "WMAP spacecraft model.png",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/WMAP_spacecraft_model.png/960px-WMAP_spacecraft_model.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1747,
+        "height": 1850,
+        "description": "Image of the WMAP spacecraft with transparent background.",
+        "license": "Public domain",
+        "query": "WMAP spacecraft"
+      },
+      {
+        "file": "ESA-PLANCK-CMB-DATEN.JPG",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/4/48/ESA-PLANCK-CMB-DATEN.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 731,
+        "height": 400,
+        "description": "ESA veröffentlicht neue PLANCK-CMB-Daten",
+        "license": "Copyrighted free use",
+        "query": "Planck CMB map"
+      },
+      {
+        "file": "Model of the Planck Satellite 1.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Model_of_the_Planck_Satellite_1.jpg/960px-Model_of_the_Planck_Satellite_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 2592,
+        "height": 3063,
+        "description": "Model of the Planck Satellite. Photographed at the Royal Astronomical Society's National Annual Meeting 2009.",
+        "license": "CC BY-SA 4.0",
+        "query": "Planck satellite"
+      },
+      {
+        "file": "WMAP spacecraft with background.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/WMAP_spacecraft_with_background.jpg/960px-WMAP_spacecraft_with_background.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1048,
+        "height": 1110,
+        "description": "NASA-created illustration of the WMAP spacecraft, with background",
+        "license": "Public domain",
+        "query": "WMAP spacecraft"
+      }
+    ]
+  }
+]
