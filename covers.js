@@ -153,7 +153,7 @@ window.COVERS = {
     'building-great-pyramid-merer-logbook': 1,
     'deir-el-medina-workers-strike': 3,
     'siddhartha-gautama-turning-point': 6,
-    'battle-of-marathon-490-bc': 7,
+    'battle-of-marathon-490-bc': 5,
     'thermopylae-and-salamis-480-bc': 7,
     'alexander-the-great-conquests': 1,
     'ashoka-kalinga-and-rock-edicts': 8,

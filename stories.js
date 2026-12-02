@@ -10025,13 +10025,12 @@ window.STORIES = [
     "year": -490,
     "when": "490 BC",
     "kids": [
-      "Long ago, a huge army sailed across the sea to attack the Greek city of Athens.",
+      "Long ago, a huge Persian army sailed across the sea to attack the Greek city of Athens.",
       "They landed at a beach called Marathon.",
-      "A runner went to Sparta for help. He ran 240 kilometers in two days!",
       "The Athenians were outnumbered, but they were brave and clever.",
       "They won!",
-      "Then they marched straight home, in time to stop the enemy ships from attacking Athens!",
-      "A story says a runner raced all the way to Athens to tell the news.",
+      "A story says a runner raced all the way to Athens, to shout: “We won!”",
+      "Then the army marched home too, just in time to stop the enemy ships from attacking Athens!",
       "That’s why a long race today is called a marathon!"
     ],
     "connectsTo": [
@@ -10050,13 +10049,10 @@ window.STORIES = [
     ],
     "kidPictures": [
       [
-        "File:The trireme Olympias on 23 February 2019.jpg"
+        "File:Archers frieze Darius 1st Palace Suse Louvre AOD 488 a.jpg"
       ],
       [
         "File:Marathon, Greece (1).jpg"
-      ],
-      [
-        "File:Grèce. Vue de Sparte Avec le Taygete LCCN2017658135.jpg"
       ],
       [
         "File:Corinthian helmet 15153 NAMAthens.jpg"
@@ -10065,24 +10061,23 @@ window.STORIES = [
         "File:Tumulus (tomb) in Marathon.jpg"
       ],
       [
-        "File:1029 Acropolis of Athens in Greece at night Photo by Giles Laurent.jpg"
+        "File:Statue of Pheidippides along the Marathon Road.jpg"
       ],
       [
-        "File:Statue of Pheidippides along the Marathon Road.jpg"
+        "File:1029 Acropolis of Athens in Greece at night Photo by Giles Laurent.jpg"
       ],
       [
         "File:Athens Marathon 1980-01.jpg"
       ]
     ],
     "grown": [
-      "In 490 BC, the Persian Empire was the largest empire the world had ever seen, stretching from Egypt to India. Its king, Darius, was angry with Athens, a small Greek city that had helped a rebellion against him. He sent a great fleet across the Aegean Sea.",
+      "In 490 BC, the Persian Empire was the largest empire the world had ever seen, stretching from Egypt to India. Its soldiers came from many lands, like the archers in this ancient Persian picture made of glazed bricks. Its king, Darius, was angry with Athens, a small Greek city that had helped a rebellion against him. He sent a great fleet across the Aegean Sea.",
       "It landed on a beach at Marathon, about forty kilometers from Athens. The Athenian army hurried to Marathon and camped in the hills above the beach.",
-      "They also sent a runner, a messenger named Pheidippides, to the city of Sparta to ask for help. According to the historian Herodotus, he ran about 240 kilometers in two days. But the Spartans said they were in the middle of a religious festival and couldn’t march until the full moon.",
       "The Athenians, with a small group from the town of Plataea, were outnumbered. For several days the armies watched each other. Then the Athenian generals decided to attack. They made the middle of their line thin and the two ends strong. Wearing heavy bronze armor and carrying big round shields, they ran across the plain toward the Persians.",
       "The Persians pushed back the thin center, but the strong Greek wings beat the Persians on either side, then turned inward. The Persians ran back to their ships and sailed away.",
-      "But the Persian fleet was sailing around the coast toward Athens itself, which was now unguarded. So the tired Athenian army marched straight back home, about forty kilometers, and arrived in time. When the Persians saw them waiting, they gave up and sailed home.",
-      "A famous story, written down hundreds of years later, says a messenger ran all the way from Marathon to Athens to announce the victory, shouted \"We have won!\", and then collapsed. Historians aren’t sure it really happened.",
-      "When the modern Olympic Games began in Athens in 1896, organizers created a long race from Marathon to Athens to remember the story. A Greek water carrier, Spyridon Louis, won it. Ever since, a long running race, today 42 kilometers, has been called a marathon."
+      "A famous story says a messenger ran all the way from Marathon to Athens, about forty kilometers, without stopping, burst in, shouted \"We have won!\", and then collapsed. The story was written down more than five hundred years later, so historians aren’t sure it really happened, but it has been told ever since.",
+      "The Persian fleet was sailing around the coast toward Athens itself, which was now unguarded. So the tired Athenian army marched straight back home, and arrived in time. When the Persians saw them waiting, they gave up and sailed home.",
+      "When the modern Olympic Games began in Athens in 1896, organizers created a long race from Marathon to Athens to remember the runner’s story. A Greek water carrier, Spyridon Louis, won it. Ever since, a long running race, today 42 kilometers, has been called a marathon."
     ]
   },
   {
