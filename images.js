@@ -1974,6 +1974,18 @@ window.PAGE_IMAGES = {
       "width": 4941
     },
     {
+      "article": "File:1973 Volkswagen Type 2 (T2) facelift 1.7.jpg",
+      "credit": "Vauxford",
+      "description": "1973 Volkswagen Type 2 (T2) facelift 1.7 Taken at the British Motor Museum, Gaydon",
+      "file": "1973 Volkswagen Type 2 (T2) facelift 1.7.jpg",
+      "height": 1621,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:1973_Volkswagen_Type_2_(T2)_facelift_1.7.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/1973_Volkswagen_Type_2_%28T2%29_facelift_1.7.jpg/960px-1973_Volkswagen_Type_2_%28T2%29_facelift_1.7.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/54/1973_Volkswagen_Type_2_%28T2%29_facelift_1.7.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2758
+    },
+    {
       "article": "File:Jobsmovie Los Altos.JPG",
       "credit": "Haha169",
       "description": "Filming at Steve Jobs' childhood home at 2066 Crist Drive, Los Altos.",
@@ -3192,6 +3204,18 @@ window.PAGE_IMAGES = {
       "width": 2100
     },
     {
+      "article": "File:Bell X-1 \"Glamorous Glennis\" (10437170016).jpg",
+      "credit": "Gary Todd from Xinzheng, China",
+      "description": "Chuck Yeager's 1947 sound-barrier breaking plane. Air and Space Museum, Smithsonian Institution, Washington, D.C. Complete indexed photo collection at WorldHistoryPics.com.",
+      "file": "Bell X-1 \"Glamorous Glennis\" (10437170016).jpg",
+      "height": 2592,
+      "license": "CC0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bell_X-1_%22Glamorous_Glennis%22_(10437170016).jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Bell_X-1_%22Glamorous_Glennis%22_%2810437170016%29.jpg/960px-Bell_X-1_%22Glamorous_Glennis%22_%2810437170016%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/24/Bell_X-1_%22Glamorous_Glennis%22_%2810437170016%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3888
+    },
+    {
       "article": "File:X-1-2 mated to B-29 (E49-007).jpg",
       "credit": "NASA",
       "description": "A roll-out of the Boeing B-29 Superfortress bomber with the Bell Aircraft Corporation X-1-2 mated and ready for flight. NACA Flight 33 was flown on September 23, 1949, as a pilot familiarization fligh",
@@ -3202,6 +3226,18 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/X-1-2_mated_to_B-29_%28E49-007%29.jpg/960px-X-1-2_mated_to_B-29_%28E49-007%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "url": "https://upload.wikimedia.org/wikipedia/commons/c/cb/X-1-2_mated_to_B-29_%28E49-007%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 1041
+    },
+    {
+      "article": "File:A wooden broom in Sebele.jpg",
+      "credit": "Chandapiwa Malema",
+      "description": "This is an image with the theme \"Farm to Plate\" from:",
+      "file": "A wooden broom in Sebele.jpg",
+      "height": 4032,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_wooden_broom_in_Sebele.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/A_wooden_broom_in_Sebele.jpg/960px-A_wooden_broom_in_Sebele.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/80/A_wooden_broom_in_Sebele.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3024
     },
     {
       "article": "File:Bell X-1 46-062 (in flight).jpg",
@@ -3596,6 +3632,18 @@ window.PAGE_IMAGES = {
       "width": 453
     },
     {
+      "article": "File:Stände Amman Der Papyrer.png",
+      "credit": "",
+      "description": "",
+      "file": "Stände Amman Der Papyrer.png",
+      "height": 929,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:St%C3%A4nde_Amman_Der_Papyrer.png",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b0/St%C3%A4nde_Amman_Der_Papyrer.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/St%C3%A4nde_Amman_Der_Papyrer.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 702
+    },
+    {
       "article": "File:Old book bindings.jpg",
       "credit": "Tom Murphy VII",
       "description": "Old book bindings at the Merton College library.",
@@ -3608,16 +3656,28 @@ window.PAGE_IMAGES = {
       "width": 3072
     },
     {
-      "article": "File:Child engaged in drawing activity with colorful crayons at a wooden table.jpg",
-      "credit": "Shixart1985",
-      "description": "Child engaged in drawing activity with colorful crayons at a wooden table",
-      "file": "Child engaged in drawing activity with colorful crayons at a wooden table.jpg",
-      "height": 4024,
-      "license": "CC BY 2.0",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Child_engaged_in_drawing_activity_with_colorful_crayons_at_a_wooden_table.jpg",
-      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Child_engaged_in_drawing_activity_with_colorful_crayons_at_a_wooden_table.jpg/960px-Child_engaged_in_drawing_activity_with_colorful_crayons_at_a_wooden_table.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/1/15/Child_engaged_in_drawing_activity_with_colorful_crayons_at_a_wooden_table.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-      "width": 6048
+      "article": "File:Fourdrinier paper machine, Frogmore Mills - geograph.org.uk - 1544694.jpg",
+      "credit": "Chris Allen",
+      "description": "Fourdrinier paper machine, Frogmore Mills This is a very historic site and was apparently where this machine (not this particular one) was first used in the UK in 1803. This more modern machine is ope",
+      "file": "Fourdrinier paper machine, Frogmore Mills - geograph.org.uk - 1544694.jpg",
+      "height": 427,
+      "license": "CC BY-SA 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fourdrinier_paper_machine,_Frogmore_Mills_-_geograph.org.uk_-_1544694.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/2/21/Fourdrinier_paper_machine%2C_Frogmore_Mills_-_geograph.org.uk_-_1544694.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/21/Fourdrinier_paper_machine%2C_Frogmore_Mills_-_geograph.org.uk_-_1544694.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 640
+    },
+    {
+      "article": "File:Colored wood pencils 01.jpg",
+      "credit": "Pinakpani",
+      "description": "Colored wood drawing pencils of India",
+      "file": "Colored wood pencils 01.jpg",
+      "height": 4000,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Colored_wood_pencils_01.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Colored_wood_pencils_01.jpg/960px-Colored_wood_pencils_01.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/09/Colored_wood_pencils_01.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 6000
     }
   ],
   "calendar-and-missing-days-1582": [
@@ -5586,6 +5646,18 @@ window.PAGE_IMAGES = {
       "width": 1200
     },
     {
+      "article": "File:Tour Eiffel, Juillet 1888.jpg",
+      "credit": "Louis Rousselet",
+      "description": "Vue sur la Tour Eiffel en construction en juillet 1888.",
+      "file": "Tour Eiffel, Juillet 1888.jpg",
+      "height": 1593,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tour_Eiffel,_Juillet_1888.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Tour_Eiffel%2C_Juillet_1888.jpg/960px-Tour_Eiffel%2C_Juillet_1888.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Tour_Eiffel%2C_Juillet_1888.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2228
+    },
+    {
       "article": "File:Antenne tour Eiffel 1914.jpg",
       "credit": "Unknown",
       "description": "Eiffel Tower antenna, 1914",
@@ -5682,6 +5754,18 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Elisha_OTIS_1854.jpg/960px-Elisha_OTIS_1854.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Elisha_OTIS_1854.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 3567
+    },
+    {
+      "article": "File:Haughwout Building 1859.jpg",
+      "credit": "Unknown authorUnknown author",
+      "description": "\"Broadway: The Store of Messrs. E.V. Haughwout and Co.\" Woodcut from Illustrated London News, April 2, 1859",
+      "file": "Haughwout Building 1859.jpg",
+      "height": 511,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Haughwout_Building_1859.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Haughwout_Building_1859.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Haughwout_Building_1859.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 640
     },
     {
       "article": "File:New York City (New York, USA), Empire State Building -- 2012 -- 6440.jpg",
@@ -7198,6 +7282,30 @@ window.PAGE_IMAGES = {
       "width": 5184
     },
     {
+      "article": "File:Ford Motor Company change of worker shift.jpg",
+      "credit": "Detroit Publishing Company",
+      "description": "4 o'clock shift at the Ford Motor Company assembly plant in Detroit (1910s).",
+      "file": "Ford Motor Company change of worker shift.jpg",
+      "height": 3834,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ford_Motor_Company_change_of_worker_shift.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Ford_Motor_Company_change_of_worker_shift.jpg/960px-Ford_Motor_Company_change_of_worker_shift.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Ford_Motor_Company_change_of_worker_shift.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 4788
+    },
+    {
+      "article": "File:Ford \"Model T\" - 1922.jpg",
+      "credit": "loudumo",
+      "description": "Ford \"Model T\" - 1922",
+      "file": "Ford \"Model T\" - 1922.jpg",
+      "height": 1200,
+      "license": "CC BY 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ford_%22Model_T%22_-_1922.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Ford_%22Model_T%22_-_1922.jpg/960px-Ford_%22Model_T%22_-_1922.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/71/Ford_%22Model_T%22_-_1922.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1800
+    },
+    {
       "article": "File:Family and Ford Model T (4586513789).jpg",
       "credit": "William Creswell from Bremerton, Washington, USA",
       "description": "Unidentified family in a Ford Model T.",
@@ -8146,6 +8254,18 @@ window.PAGE_IMAGES = {
       "width": 2219
     },
     {
+      "article": "File:Bedford J1 Ambulance 1966.jpg",
+      "credit": "DeFacto",
+      "description": "A 1966 Bedford TJ ambulance in the livery of the Birmingham Fire and Ambulance Service of that era",
+      "file": "Bedford J1 Ambulance 1966.jpg",
+      "height": 2145,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bedford_J1_Ambulance_1966.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Bedford_J1_Ambulance_1966.jpg/960px-Bedford_J1_Ambulance_1966.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/86/Bedford_J1_Ambulance_1966.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3065
+    },
+    {
       "article": "File:Navstar-2F.jpg",
       "credit": "USAF",
       "description": "Navstar-2F satellite of the Global Positioning System (GPS)",
@@ -8180,6 +8300,18 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Ytterbium_Optical_Lattice_Clock_purple_and_green_light.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
       "url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Ytterbium_Optical_Lattice_Clock_purple_and_green_light.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 450
+    },
+    {
+      "article": "File:Spacetime curvature.png",
+      "credit": "Johnstone at English Wikipedia Original text: Created by User Johnstone…",
+      "description": "Illustration of spacetime curvature.",
+      "file": "Spacetime curvature.png",
+      "height": 291,
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Spacetime_curvature.png",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/2/22/Spacetime_curvature.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/22/Spacetime_curvature.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 660
     },
     {
       "article": "File:Olkhon Island, GPS navigation, Smartphone, Lake Baikal, Russia.jpg",
@@ -8994,6 +9126,18 @@ window.PAGE_IMAGES = {
       "width": 1257
     },
     {
+      "article": "File:Bookshelves in Hove Library 2025-08-20.jpg",
+      "credit": "Andy Li",
+      "description": "Bookshelves in Hove Library",
+      "file": "Bookshelves in Hove Library 2025-08-20.jpg",
+      "height": 8160,
+      "license": "CC0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bookshelves_in_Hove_Library_2025-08-20.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Bookshelves_in_Hove_Library_2025-08-20.jpg/960px-Bookshelves_in_Hove_Library_2025-08-20.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Bookshelves_in_Hove_Library_2025-08-20.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 6144
+    },
+    {
       "article": "File:Go (13×13) -- 2021 -- 6737.jpg",
       "credit": "Dietmar Rabich",
       "description": "Go (game) with game piecesThe board with 13×13 nodes is suitable for short games or for training. A common game board is 19×19 in size.",
@@ -9028,6 +9172,18 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Toy_Robot%2C_large.jpg/960px-Toy_Robot%2C_large.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "url": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Toy_Robot%2C_large.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 2856
+    },
+    {
+      "article": "File:Magnifying glass with focus on paper.png",
+      "credit": "Niabot",
+      "description": "Magnifying glass with focus on paper. Text in the background is from the public domain work Die Baukunst, issue 11, page 8, written by Max Hasak. Rendered with a development version of Cycles in Blend",
+      "file": "Magnifying glass with focus on paper.png",
+      "height": 1620,
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Magnifying_glass_with_focus_on_paper.png",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Magnifying_glass_with_focus_on_paper.png/960px-Magnifying_glass_with_focus_on_paper.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Magnifying_glass_with_focus_on_paper.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2880
     }
   ],
   "how-big-is-the-sky": [
@@ -9668,6 +9824,18 @@ window.PAGE_IMAGES = {
       "width": 1844
     },
     {
+      "article": "File:Bowl ~ Ice cream.jpg",
+      "credit": "Mitchellhobbs",
+      "description": "Strawberry ~ Chocolate ~ Vanilla",
+      "file": "Bowl ~ Ice cream.jpg",
+      "height": 3264,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bowl_~_Ice_cream.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Bowl_~_Ice_cream.jpg/960px-Bowl_~_Ice_cream.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Bowl_~_Ice_cream.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2448
+    },
+    {
       "article": "File:Cutting Ice on the river.jpg",
       "credit": "John Boyd",
       "description": "Cutting ice from the river, Toronto, Canada",
@@ -9678,6 +9846,18 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/2/28/Cutting_Ice_on_the_river.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
       "url": "https://upload.wikimedia.org/wikipedia/commons/2/28/Cutting_Ice_on_the_river.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 792
+    },
+    {
+      "article": "File:The Ice House Calcutta by Frederick Fiebig 1851.jpg",
+      "credit": "Frederick Fiebig",
+      "description": "\"The Ice House, Calcutta,\" hand-coloured photographic print by Frederick Fiebig, dated 1851. Courtesy of the British Library, London.",
+      "file": "The Ice House Calcutta by Frederick Fiebig 1851.jpg",
+      "height": 2863,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Ice_House_Calcutta_by_Frederick_Fiebig_1851.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/The_Ice_House_Calcutta_by_Frederick_Fiebig_1851.jpg/960px-The_Ice_House_Calcutta_by_Frederick_Fiebig_1851.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/The_Ice_House_Calcutta_by_Frederick_Fiebig_1851.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 4000
     },
     {
       "article": "File:Peoples Ice and Cold Storage, Co., Omaha, Nebraska (Architect and engineer, 1909).jpg",
@@ -10394,6 +10574,18 @@ window.PAGE_IMAGES = {
       "width": 5184
     },
     {
+      "article": "File:View of the Royal Observatory Greenwich from One Tree Hill in Greenwich Park, London, 20260719 0940 4508.jpg",
+      "credit": "Jakub Hałun",
+      "description": "View of the Royal Observatory Greenwich from One Tree Hill in Greenwich Park, London",
+      "file": "View of the Royal Observatory Greenwich from One Tree Hill in Greenwich Park, London, 20260719 0940 4508.jpg",
+      "height": 3084,
+      "license": "CC BY 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:View_of_the_Royal_Observatory_Greenwich_from_One_Tree_Hill_in_Greenwich_Park,_London,_20260719_0940_4508.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/View_of_the_Royal_Observatory_Greenwich_from_One_Tree_Hill_in_Greenwich_Park%2C_London%2C_20260719_0940_4508.jpg/960px-View_of_the_Royal_Observatory_Greenwich_from_One_Tree_Hill_in_Greenwich_Park%2C_London%2C_20260719_0940_4508.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/View_of_the_Royal_Observatory_Greenwich_from_One_Tree_Hill_in_Greenwich_Park%2C_London%2C_20260719_0940_4508.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 4628
+    },
+    {
       "article": "File:John Harrison Uhrmacher.jpg",
       "credit": "Philippe Joseph Tassaert (1732-1803) After Thomas King († circa 1796date…",
       "description": "Portrait of John Harrison (1693-1776), English clockmaker",
@@ -10404,6 +10596,18 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/1/12/John_Harrison_Uhrmacher.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
       "url": "https://upload.wikimedia.org/wikipedia/commons/1/12/John_Harrison_Uhrmacher.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 355
+    },
+    {
+      "article": "File:H1 low 250.jpg",
+      "credit": "Phantom Photographer",
+      "description": "John Harrison's H1 marine chronometer. It took Harrison about five years to develop this chronometer. Its sea trial was in 1735 on HMS Centurion to Lisbon and HMS Orford returning to England. It weigh",
+      "file": "H1 low 250.jpg",
+      "height": 294,
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:H1_low_250.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/b/bf/H1_low_250.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/H1_low_250.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 250
     },
     {
       "article": "File:Harrison H4 chronometer.jpg",
@@ -11178,6 +11382,30 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Incandescent_Lamp_Filament.jpg/960px-Incandescent_Lamp_Filament.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "url": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Incandescent_Lamp_Filament.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 3072
+    },
+    {
+      "article": "File:Light Bulb Bamboo.jpg",
+      "credit": "Original: WiscoBoy91. Crop and contrast: Alex:D",
+      "description": "Edison lamp with bamboo filament @ National Museum of American History, Behring Center. about 1882. \"The design and materials of this early electric lamp, practical for home and office use, reflect ea",
+      "file": "Light Bulb Bamboo.jpg",
+      "height": 661,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Light_Bulb_Bamboo.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Light_Bulb_Bamboo.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Light_Bulb_Bamboo.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 518
+    },
+    {
+      "article": "File:Edisons Jumbo dynamo in Pearl Street NYC.jpg",
+      "credit": "Unknown authorUnknown author",
+      "description": "Edison's \"Jumbo\" dynamo (named after a popular circus elephant) with 27 tons and an output power of 100 kW. Located in Edison's first electrical power plant, Pearl Street, New York City",
+      "file": "Edisons Jumbo dynamo in Pearl Street NYC.jpg",
+      "height": 432,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Edisons_Jumbo_dynamo_in_Pearl_Street_NYC.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Edisons_Jumbo_dynamo_in_Pearl_Street_NYC.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Edisons_Jumbo_dynamo_in_Pearl_Street_NYC.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 640
     },
     {
       "article": "File:City Lights of the United States 2012.jpg",
@@ -12016,6 +12244,18 @@ window.PAGE_IMAGES = {
       "width": 1435
     },
     {
+      "article": "File:Poldhu radio station.jpg",
+      "credit": "\"Gibson & Sons\"",
+      "description": "Marconi radio station at Poldhu",
+      "file": "Poldhu radio station.jpg",
+      "height": 383,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Poldhu_radio_station.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Poldhu_radio_station.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Poldhu_radio_station.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 600
+    },
+    {
       "article": "File:Marconi at newfoundland.jpg",
       "credit": "James M. Vey",
       "description": "Photograph of Guglielmo Marconi and associates raising the receiving antenna by kite at St. John's, Newfoundland in December, 1901 in preparation for his historic first transatlantic radio transmissio",
@@ -12026,6 +12266,18 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Marconi_at_newfoundland.jpg/960px-Marconi_at_newfoundland.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "url": "https://upload.wikimedia.org/wikipedia/commons/2/27/Marconi_at_newfoundland.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 1280
+    },
+    {
+      "article": "File:Telefunken ship radio room 1919.jpg",
+      "credit": "Rupert Stanley",
+      "description": "Radio room on passenger ship from about 1917 equipped with Telefunken Type D spark wireless telegraphy set. It has an input power of 1.5 kW, and transmits on 600 - 200 meters (500 - 1500 kHz) with an ",
+      "file": "Telefunken ship radio room 1919.jpg",
+      "height": 1011,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Telefunken_ship_radio_room_1919.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Telefunken_ship_radio_room_1919.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Telefunken_ship_radio_room_1919.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 853
     },
     {
       "article": "File:AM radio transmission towers for WWRC and WSBN ESPN sports radio (3 June 2025).jpg",
@@ -12840,6 +13092,30 @@ window.PAGE_IMAGES = {
       "width": 972
     },
     {
+      "article": "File:Montgolfier 1783 LA2-Blitz-0246.jpg",
+      "credit": "Meyers Blitz-Lexikon, Leipzig, 1932",
+      "description": "Hot-air balloon by Montgolfier brothers 1783. Lossless crop from scan of Meyers Blitz-Lexikon, Leipzig, 1932.",
+      "file": "Montgolfier 1783 LA2-Blitz-0246.jpg",
+      "height": 832,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Montgolfier_1783_LA2-Blitz-0246.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Montgolfier_1783_LA2-Blitz-0246.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Montgolfier_1783_LA2-Blitz-0246.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 584
+    },
+    {
+      "article": "File:First gas balloon Charles (1783).jpg",
+      "credit": "Jacques Charles",
+      "description": "Print depicting the Inflation of First Hydrogen Balloon, by J. A. C. Charles, August 26-27, 1783. Print shows four men inflating the first hydrogen balloon (created by Jacques Charles) on August 26-27",
+      "file": "First gas balloon Charles (1783).jpg",
+      "height": 1209,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:First_gas_balloon_Charles_(1783).jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/8/85/First_gas_balloon_Charles_%281783%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/85/First_gas_balloon_Charles_%281783%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 900
+    },
+    {
       "article": "File:Flames from burner in hot air balloon.JPG",
       "credit": "Sunridin",
       "description": "Flames from burner in hot air balloon",
@@ -13098,6 +13374,18 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Le_Derby_de_1821_%C3%A0_Epsom_-_Th%C3%A9odore_G%C3%A9ricault_-_Mus%C3%A9e_du_Louvre_Peintures_MI_708_-_photo_2.jpg/960px-Le_Derby_de_1821_%C3%A0_Epsom_-_Th%C3%A9odore_G%C3%A9ricault_-_Mus%C3%A9e_du_Louvre_Peintures_MI_708_-_photo_2.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "url": "https://upload.wikimedia.org/wikipedia/commons/0/03/Le_Derby_de_1821_%C3%A0_Epsom_-_Th%C3%A9odore_G%C3%A9ricault_-_Mus%C3%A9e_du_Louvre_Peintures_MI_708_-_photo_2.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 11171
+    },
+    {
+      "article": "File:04 rodeo motion blur experimental digital photography by Rick Doble.jpg",
+      "credit": "Rick Doble",
+      "description": "Candid handheld photograph at a slow shutter speed shot under available light (see EXIF data below). Effects were created with photography and not created with computer graphics. Experimental digital ",
+      "file": "04 rodeo motion blur experimental digital photography by Rick Doble.jpg",
+      "height": 1536,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:04_rodeo_motion_blur_experimental_digital_photography_by_Rick_Doble.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/04_rodeo_motion_blur_experimental_digital_photography_by_Rick_Doble.jpg/960px-04_rodeo_motion_blur_experimental_digital_photography_by_Rick_Doble.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f0/04_rodeo_motion_blur_experimental_digital_photography_by_Rick_Doble.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2048
     },
     {
       "article": "File:Muybridge – General view of experiment track, background and cameras (1881).png",
@@ -14020,6 +14308,18 @@ window.PAGE_IMAGES = {
       "width": 4000
     },
     {
+      "article": "File:Boelter Hall, UCLA.jpg",
+      "credit": "legge_e_mare",
+      "description": "Boelter Hall, UCLA",
+      "file": "Boelter Hall, UCLA.jpg",
+      "height": 1932,
+      "license": "CC BY 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Boelter_Hall,_UCLA.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Boelter_Hall%2C_UCLA.jpg/960px-Boelter_Hall%2C_UCLA.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/df/Boelter_Hall%2C_UCLA.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2580
+    },
+    {
       "article": "File:First-arpanet-imp-log.jpg",
       "credit": "Charles S. Kline",
       "description": "First ARPANET IMP log. The initials \"CSK\" in the log stand for Charles S. Kline. Charley was the first person to ever login to a remote host via the ARPANET. His supervising professor was Leonard Klei",
@@ -14070,6 +14370,18 @@ window.PAGE_IMAGES = {
       "width": 2187
     },
     {
+      "article": "File:Old machinery from French Canal (3608379286).jpg",
+      "credit": "The Field Museum Library",
+      "description": "Old machinery from the French Canal, near Colon. 1912. Name of Expedition: Panama Canal Zone Participants: Seth E. Meek, Samuel F. Hildebrand Expedition Start Date: 1911 Expedition End Date: 1912 Purp",
+      "file": "Old machinery from French Canal (3608379286).jpg",
+      "height": 591,
+      "license": "No restrictions",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Old_machinery_from_French_Canal_(3608379286).jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/0/09/Old_machinery_from_French_Canal_%283608379286%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/09/Old_machinery_from_French_Canal_%283608379286%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 700
+    },
+    {
       "article": "File:Aedes aegypti.jpg",
       "credit": "Muhammad Mahdi Karim",
       "description": "Aedes aegypti in Dar es Salaam, Tanzania",
@@ -14092,6 +14404,18 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/227a-Steam_Shovel_Loading_Flat_cars.jpg/960px-227a-Steam_Shovel_Loading_Flat_cars.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/227a-Steam_Shovel_Loading_Flat_cars.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 1221
+    },
+    {
+      "article": "File:Labourers at work on the panama canal at Culebra Cut 1904.jpg",
+      "credit": "Unknown authorUnknown author",
+      "description": "Labourers at work on the panama canal at Culebra Cut 1904",
+      "file": "Labourers at work on the panama canal at Culebra Cut 1904.jpg",
+      "height": 2572,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Labourers_at_work_on_the_panama_canal_at_Culebra_Cut_1904.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Labourers_at_work_on_the_panama_canal_at_Culebra_Cut_1904.jpg/960px-Labourers_at_work_on_the_panama_canal_at_Culebra_Cut_1904.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Labourers_at_work_on_the_panama_canal_at_Culebra_Cut_1904.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2360
     },
     {
       "article": "File:Panama Canal Gatun Locks opening.jpg",
@@ -14902,6 +15226,30 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Panel_of_lace-patterned_silk_MET_DP266807.jpg/960px-Panel_of_lace-patterned_silk_MET_DP266807.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "url": "https://upload.wikimedia.org/wikipedia/commons/1/17/Panel_of_lace-patterned_silk_MET_DP266807.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 1964
+    },
+    {
+      "article": "File:Jacquard Joseph Marie woven silk.jpg",
+      "credit": "woven by Michel-Marie Carquillat (1803–1884) Claude Bonnefond (1796–1860)",
+      "description": "Portrait of Joseph Marie Jacquard (1752-1834)",
+      "file": "Jacquard Joseph Marie woven silk.jpg",
+      "height": 465,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jacquard_Joseph_Marie_woven_silk.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Jacquard_Joseph_Marie_woven_silk.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Jacquard_Joseph_Marie_woven_silk.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 308
+    },
+    {
+      "article": "File:Babbages Analytical Engine, 1834-1871. (9660574685).jpg",
+      "credit": "Charles Babbage",
+      "description": "This was the first fully-automatic calculating machine. British computing pioneer Charles Babbage (1791-1871) first conceived the idea of an advanced calculating machine to calculate and print mathema",
+      "file": "Babbages Analytical Engine, 1834-1871. (9660574685).jpg",
+      "height": 978,
+      "license": "CC BY-SA 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Babbages_Analytical_Engine,_1834-1871._(9660574685).jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Babbages_Analytical_Engine%2C_1834-1871._%289660574685%29.jpg/960px-Babbages_Analytical_Engine%2C_1834-1871._%289660574685%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Babbages_Analytical_Engine%2C_1834-1871._%289660574685%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1250
     },
     {
       "article": "File:Hollerith punched card.jpg",
@@ -16932,6 +17280,30 @@ window.PAGE_IMAGES = {
       "width": 960
     },
     {
+      "article": "File:Cycloped horse-powered locomotive.jpg",
+      "credit": "Elijah Galloway",
+      "description": "The horse-powered locomotive \"Cycloped\", built by Thomas Shaw Brandreth in 1829 and entered in the Rainhill Trials",
+      "file": "Cycloped horse-powered locomotive.jpg",
+      "height": 517,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cycloped_horse-powered_locomotive.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/0/02/Cycloped_horse-powered_locomotive.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/02/Cycloped_horse-powered_locomotive.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 839
+    },
+    {
+      "article": "File:Novelty locomotive.jpg",
+      "credit": "",
+      "description": "",
+      "file": "Novelty locomotive.jpg",
+      "height": 341,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Novelty_locomotive.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Novelty_locomotive.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Novelty_locomotive.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 502
+    },
+    {
       "article": "File:Rocket (locomotive) close up of the boiler lagging.jpg",
       "credit": "Tony Hisgett from Birmingham, UK",
       "description": "Close up of the boiler covered with wooden staves (lagging), on the steam locomotive, Rocket. This is from a replica of Stephenson's 1829 Rocket.",
@@ -17832,6 +18204,18 @@ window.PAGE_IMAGES = {
       "width": 843
     },
     {
+      "article": "File:Gray-telephone-notebook.gif",
+      "credit": "Elisha Gray",
+      "description": "Excerpt from Elisha Gray's notebooks showing the first diagram of the telephone.",
+      "file": "Gray-telephone-notebook.gif",
+      "height": 362,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gray-telephone-notebook.gif",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/1/16/Gray-telephone-notebook.gif?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/16/Gray-telephone-notebook.gif?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 605
+    },
+    {
       "article": "File:Alexander-graham-bell-telephone-notebook.jpg",
       "credit": "Alexander Graham Bell",
       "description": "Page from Alexander Graham Bell's notebook.",
@@ -17842,6 +18226,18 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Alexander-graham-bell-telephone-notebook.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
       "url": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Alexander-graham-bell-telephone-notebook.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 819
+    },
+    {
+      "article": "File:Main Exhibition Building and Memorial Hall, Centennial Exposition, Philadelphia (LOC).jpg",
+      "credit": "The Library of Congress",
+      "description": "Main Exhibition Building and Memorial Hall, Centennial Exposition, Philadelphia, Pennsylvania, USA. [between 1860 and 1928] 1 photograph : print ; mount 9 x 18 cm (stereograph format) Notes: Title dev",
+      "file": "Main Exhibition Building and Memorial Hall, Centennial Exposition, Philadelphia (LOC).jpg",
+      "height": 531,
+      "license": "No restrictions",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Main_Exhibition_Building_and_Memorial_Hall,_Centennial_Exposition,_Philadelphia_(LOC).jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Main_Exhibition_Building_and_Memorial_Hall%2C_Centennial_Exposition%2C_Philadelphia_%28LOC%29.jpg/960px-Main_Exhibition_Building_and_Memorial_Hall%2C_Centennial_Exposition%2C_Philadelphia_%28LOC%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Main_Exhibition_Building_and_Memorial_Hall%2C_Centennial_Exposition%2C_Philadelphia_%28LOC%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1024
     },
     {
       "article": "File:Telephone operators at Weiss Collection.jpg",
@@ -18276,6 +18672,18 @@ window.PAGE_IMAGES = {
       "width": 1100
     },
     {
+      "article": "File:The celebration in San Francisco ; In commemoration of the successful laying of the Atlantic telegraph cable, Monday, September 27th, 1858 - - Sterett & Butler, printers, engravers and LCCN2011661687.jpg",
+      "credit": "Sterett & Butler, printer; Kutcher, Ben, 1895-1967, artist",
+      "description": "Title: The celebration in San Francisco ; In commemoration of the successful laying of the Atlantic telegraph cable, Monday, September 27th, 1858 / / Sterett & Butler, printers, engravers and publishe",
+      "file": "The celebration in San Francisco ; In commemoration of the successful laying of the Atlantic telegraph cable, Monday, September 27th, 1858 - - Sterett & Butler, printers, engravers and LCCN2011661687.jpg",
+      "height": 10155,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_celebration_in_San_Francisco_;_In_commemoration_of_the_successful_laying_of_the_Atlantic_telegraph_cable,_Monday,_September_27th,_1858_-_-_Sterett_%26_Butler,_printers,_engravers_and_LCCN2011661687.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/The_celebration_in_San_Francisco_%3B_In_commemoration_of_the_successful_laying_of_the_Atlantic_telegraph_cable%2C_Monday%2C_September_27th%2C_1858_-_-_Sterett_%26_Butler%2C_printers%2C_engravers_and_LCCN2011661687.jpg/960px-thumbnail.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/06/The_celebration_in_San_Francisco_%3B_In_commemoration_of_the_successful_laying_of_the_Atlantic_telegraph_cable%2C_Monday%2C_September_27th%2C_1858_-_-_Sterett_%26_Butler%2C_printers%2C_engravers_and_LCCN2011661687.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 6628
+    },
+    {
       "article": "File:The steamship Great Eastern laying the first successful Atlantic cable RMG BHC3380.tiff",
       "credit": "Henry Clifford",
       "description": "The steamship Great Eastern laying the first successful Atlantic cable The 'Great Eastern', or Leviathan, launched in 1858, was much larger than any previous ship and was not equalled in size for anot",
@@ -18286,6 +18694,18 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/The_steamship_Great_Eastern_laying_the_first_successful_Atlantic_cable_RMG_BHC3380.tiff/lossy-page1-960px-The_steamship_Great_Eastern_laying_the_first_successful_Atlantic_cable_RMG_BHC3380.tiff.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "url": "https://upload.wikimedia.org/wikipedia/commons/e/e4/The_steamship_Great_Eastern_laying_the_first_successful_Atlantic_cable_RMG_BHC3380.tiff?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 5011
+    },
+    {
+      "article": "File:Grappling for the Lost Cable MET ep92.10.45.bw.R.jpg",
+      "credit": "Robert Charles Dudley",
+      "description": "",
+      "file": "Grappling for the Lost Cable MET ep92.10.45.bw.R.jpg",
+      "height": 2387,
+      "license": "CC0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Grappling_for_the_Lost_Cable_MET_ep92.10.45.bw.R.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Grappling_for_the_Lost_Cable_MET_ep92.10.45.bw.R.jpg/960px-Grappling_for_the_Lost_Cable_MET_ep92.10.45.bw.R.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Grappling_for_the_Lost_Cable_MET_ep92.10.45.bw.R.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3475
     },
     {
       "article": "File:Heart's Content Cable Station.JPG",
@@ -18372,6 +18792,30 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/The_Bombe_in_Bletchley_Park_in_2022.jpg/960px-The_Bombe_in_Bletchley_Park_in_2022.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "url": "https://upload.wikimedia.org/wikipedia/commons/4/42/The_Bombe_in_Bletchley_Park_in_2022.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 2592
+    },
+    {
+      "article": "File:June 23, 1944 weather map.png",
+      "credit": "United States Weather Bureau, E.M. Rampey",
+      "description": "A weather map with data from the morning of June 23, 1944.",
+      "file": "June 23, 1944 weather map.png",
+      "height": 4543,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:June_23,_1944_weather_map.png",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/June_23%2C_1944_weather_map.png/960px-June_23%2C_1944_weather_map.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/0f/June_23%2C_1944_weather_map.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 5783
+    },
+    {
+      "article": "File:Hut 8, Bletchley Park - geograph.org.uk - 956566.jpg",
+      "credit": "M J Richardson",
+      "description": "Hut 8, Bletchley Park One of the historic buildings at the National Codes Centre Museum near Milton Keynes, where Alan Turing worked, and now a special exhibitions area. .mw-parser-output .messagebox{",
+      "file": "Hut 8, Bletchley Park - geograph.org.uk - 956566.jpg",
+      "height": 480,
+      "license": "CC BY-SA 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hut_8,_Bletchley_Park_-_geograph.org.uk_-_956566.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Hut_8%2C_Bletchley_Park_-_geograph.org.uk_-_956566.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Hut_8%2C_Bletchley_Park_-_geograph.org.uk_-_956566.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 640
     },
     {
       "article": "File:Statue of Alan Turing, Bletchley Park, Milton Keynes, Buckinghamshire - geograph.org.uk - 4407971.jpg",
@@ -18522,6 +18966,18 @@ window.PAGE_IMAGES = {
       "width": 6016
     },
     {
+      "article": "File:Tiburón azul (Prionace glauca), canal Fayal-Pico, islas Azores, Portugal, 2020-07-27, DD 14.jpg",
+      "credit": "Diego Delso",
+      "description": "Blue shark (Prionace glauca), Faial-Pico Channel, Azores Islands, Portugal. The blue shark is a species of requiem shark, in the family Carcharhinidae, that inhabits deep waters (images taken though b",
+      "file": "Tiburón azul (Prionace glauca), canal Fayal-Pico, islas Azores, Portugal, 2020-07-27, DD 14.jpg",
+      "height": 2846,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tibur%C3%B3n_azul_(Prionace_glauca),_canal_Fayal-Pico,_islas_Azores,_Portugal,_2020-07-27,_DD_14.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Tibur%C3%B3n_azul_%28Prionace_glauca%29%2C_canal_Fayal-Pico%2C_islas_Azores%2C_Portugal%2C_2020-07-27%2C_DD_14.jpg/960px-Tibur%C3%B3n_azul_%28Prionace_glauca%29%2C_canal_Fayal-Pico%2C_islas_Azores%2C_Portugal%2C_2020-07-27%2C_DD_14.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/71/Tibur%C3%B3n_azul_%28Prionace_glauca%29%2C_canal_Fayal-Pico%2C_islas_Azores%2C_Portugal%2C_2020-07-27%2C_DD_14.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 4269
+    },
+    {
       "article": "File:Network equipment and cables organized in a server rack at a modern office environment during the afternoon.jpg",
       "credit": "Shixart1985",
       "description": "Various network devices and cables are arranged in a server rack at an office, showcasing the complexity of modern networking infrastructure in the afternoon light.",
@@ -18558,6 +19014,18 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Glowing_vacuum_tubes_of_Reussenzehn_tube_audio_amplifier_c._from_1990s_%28cropped%29.jpg/960px-Glowing_vacuum_tubes_of_Reussenzehn_tube_audio_amplifier_c._from_1990s_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Glowing_vacuum_tubes_of_Reussenzehn_tube_audio_amplifier_c._from_1990s_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 2025
+    },
+    {
+      "article": "File:Eniac-panel.jpg",
+      "credit": "No machine-readable author provided. J7uy5 assumed (based on copyright claims).",
+      "description": "A close-up view of a control panel from ENIAC; this is from a panel on display at the University of Michigan. I took this picture myself, yesterday (16 September 2006). I release this to the public do",
+      "file": "Eniac-panel.jpg",
+      "height": 332,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eniac-panel.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Eniac-panel.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Eniac-panel.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 443
     },
     {
       "article": "File:First Computer Bug, 1947.jpg",
@@ -18606,6 +19074,18 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Hot_off_the_press_%E2%80%94_the_latest_D-Wave_wafer_of_quantum_processors_and_TIME_cover_story.jpg/960px-Hot_off_the_press_%E2%80%94_the_latest_D-Wave_wafer_of_quantum_processors_and_TIME_cover_story.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Hot_off_the_press_%E2%80%94_the_latest_D-Wave_wafer_of_quantum_processors_and_TIME_cover_story.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 3839
+    },
+    {
+      "article": "File:White work table with notes, smartphone and laptop (Unsplash).jpg",
+      "credit": "JESHOOTS.COM jeshoots",
+      "description": "Flint, Spojené státy americké",
+      "file": "White work table with notes, smartphone and laptop (Unsplash).jpg",
+      "height": 3067,
+      "license": "CC0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:White_work_table_with_notes,_smartphone_and_laptop_(Unsplash).jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/White_work_table_with_notes%2C_smartphone_and_laptop_%28Unsplash%29.jpg/960px-White_work_table_with_notes%2C_smartphone_and_laptop_%28Unsplash%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/White_work_table_with_notes%2C_smartphone_and_laptop_%28Unsplash%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 4600
     }
   ],
   "velcro-george-de-mestral-1941": [
@@ -19296,6 +19776,18 @@ window.PAGE_IMAGES = {
       "width": 3416
     },
     {
+      "article": "File:CERN Computer Center 01.jpg",
+      "credit": "SimonWaldherr",
+      "description": "Guided Tour trough the CERN Computer Center | Le Centre de calcul du CERN | CERN Rechenzentrum",
+      "file": "CERN Computer Center 01.jpg",
+      "height": 3822,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:CERN_Computer_Center_01.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/CERN_Computer_Center_01.jpg/960px-CERN_Computer_Center_01.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e5/CERN_Computer_Center_01.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 4777
+    },
+    {
       "article": "File:First Web Server.jpg",
       "credit": "User:Coolcaesar at en.wikipedia",
       "description": "* This NeXT workstation (a NeXTcube, monitor Cern 57503) was used by Tim Berners-Lee as the first Web server on the World Wide Web. It is shown here as displayed in 2005 at Microcosm, the public scien",
@@ -19380,6 +19872,18 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Wright_Brothers_Wind_Tunnel_Replica.jpg/960px-Wright_Brothers_Wind_Tunnel_Replica.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Wright_Brothers_Wind_Tunnel_Replica.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 3804
+    },
+    {
+      "article": "File:Wright 1903 engine-02.jpg",
+      "credit": "Unknown tagged as Glass Negative - Wright Brothers First Aero Engine, 1903.",
+      "description": "Wright Brothers First Aero Engine, 1903.",
+      "file": "Wright 1903 engine-02.jpg",
+      "height": 262,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wright_1903_engine-02.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Wright_1903_engine-02.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Wright_1903_engine-02.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 400
     },
     {
       "article": "File:First flight3.jpg",
