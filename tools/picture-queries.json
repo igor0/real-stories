@@ -1,305 +1,349 @@
 {
-  "building-great-pyramid-merer-logbook__r6": [
+  "gutenberg-movable-type-and-jikji__r6": [
     {
-      "line": "They dragged blocks on wooden sledges, pouring water on the sand to make it slide!",
+      "line": "Each page was built from little letters, set backwards, like in a mirror!",
       "queries": [
-        "Djehutihotep colossus transport",
-        "Egyptian sledge transport painting",
-        "Djehutihotep statue sledge"
+        "printing type case",
+        "composing stick type",
+        "letterpress type"
       ]
     },
     {
-      "line": "Once, the pyramid was covered in smooth white stone that gleamed in the sun!",
+      "line": "Soon there were printing shops in hundreds of cities!",
       "queries": [
-        "Pyramid of Khafre casing stones",
-        "Khafre pyramid top",
-        "pyramid casing stones"
+        "Stradanus printing workshop",
+        "printing press 16th century engraving",
+        "printing workshop woodcut"
       ]
     }
   ],
-  "deir-el-medina-workers-strike__r6": [
+  "fall-of-constantinople-1453__r6": [
     {
-      "line": "Another missed work because a scorpion stung him!",
+      "line": "Scholars fled to Italy with old books, helping start a new time of art and science.",
       "queries": [
-        "scorpion",
-        "Egyptian scorpion",
-        "deathstalker scorpion"
+        "Byzantine manuscript",
+        "Greek manuscript Bessarion",
+        "Biblioteca Marciana"
       ]
     }
   ],
-  "olympic-games-ancient-and-modern__r6": [
+  "leonardo-da-vinci-flying-machines__r6": [
     {
-      "line": "During the Games, wars stopped, so people could travel safely to watch.",
+      "line": "He even drew a spinning screw that might lift into the air, like a helicopter!",
       "queries": [
-        "Temple of Zeus Olympia",
-        "Olympia Greece ruins",
-        "Olympia palaestra"
+        "Leonardo aerial screw model",
+        "aerial screw Leonardo",
+        "Leonardo helicopter model"
       ]
     },
     {
-      "line": "After a thousand years, the Games stopped. Floods buried Olympia for centuries.",
+      "line": "His flapping machines couldn’t work: people’s arms aren’t strong enough. But he kept dreaming!",
       "queries": [
-        "Olympia stadium entrance tunnel",
-        "Olympia Krypte",
-        "Olympia excavation"
+        "Leonardo ornithopter model",
+        "Leonardo flying machine model museum",
+        "ornithopter model"
       ]
     }
   ],
-  "siddhartha-gautama-turning-point__r6": [
+  "tenochtitlan-and-cortes-1519-1521__r6": [
     {
-      "line": "He tried eating almost nothing. It didn’t help. So he chose a middle way.",
+      "line": "Its giant market sold corn, feathers, and cocoa beans, which were used like money!",
       "queries": [
-        "kheer rice pudding",
-        "rice pudding bowl",
-        "Sujata offering Buddha"
-      ]
-    }
-  ],
-  "battle-of-marathon-490-bc__r6": [
-    {
-      "line": "Athens sent a runner to Sparta, to ask for help. He ran 240 kilometers in two days!",
-      "queries": [
-        "Taygetus mountains Sparta",
-        "Sparta Greece landscape",
-        "ancient Sparta ruins"
+        "cacao beans",
+        "Tlatelolco market mural",
+        "cocoa beans pod"
       ]
     },
     {
-      "line": "Then they marched straight home, in time to stop the enemy ships from attacking Athens!",
+      "line": "Today, the eagle on the cactus is on Mexico’s flag.",
       "queries": [
-        "Acropolis of Athens",
-        "Athens Acropolis view",
-        "Acropolis Athens sunset"
+        "Flag of Mexico",
+        "Mexican flag Zocalo",
+        "Mexico flag waving"
       ]
     }
   ],
-  "thermopylae-and-salamis-480-bc__r6": [
+  "inca-empire-chasquis-and-atahualpa__r6": [
     {
-      "line": "“Their arrows will block out the Sun!” “Good,” said a Spartan. “Then we’ll fight in the shade.”",
+      "line": "People said the emperor could eat fresh fish, carried up from the sea by runners!",
       "queries": [
-        "hoplite shield",
-        "ancient Greek hoplite helmet shield",
-        "Corinthian helmet"
+        "Peru coast fishing boats",
+        "fresh fish Peru market",
+        "Pacific coast Peru"
       ]
     },
     {
-      "line": "The Persian king sat on a golden throne to watch. He saw his ships lose!",
+      "line": "Along the roads were storehouses full of food and cloth, for hard times.",
       "queries": [
-        "Strait of Salamis Mount Aigaleo",
-        "Aigaleo mountain",
-        "Salamis strait view"
+        "qollqa storehouses",
+        "Inca storehouses Ollantaytambo",
+        "Inca granary"
       ]
     }
   ],
-  "democracy-in-athens-and-ostracism__r6": [
+  "spanish-armada-1588__r6": [
     {
-      "line": "Some jobs were picked by lottery, with a stone machine, so everyone took turns!",
+      "line": "The year before, an English captain sneaked into a Spanish harbor and burned their ships!",
       "queries": [
-        "kleroterion",
-        "kleroterion Agora Museum",
-        "allotment machine Athens"
+        "Cadiz bay",
+        "Cádiz harbour old",
+        "Cadiz Spain coast"
       ]
     },
     {
-      "line": "A man asked Aristides to write a name for him: “Aristides!” And he did!",
+      "line": "A story says the English captain insisted on finishing his game of bowls first!",
       "queries": [
-        "ostracon Aristides",
-        "ostraka Agora Athens",
-        "ostracon name"
+        "lawn bowls",
+        "bowling green bowls",
+        "lawn bowls jack"
       ]
     }
   ],
-  "alexander-the-great-conquests__r6": [
+  "taj-mahal__r6": [
     {
-      "line": "People said: whoever unties this knot will rule Asia. Alexander cut it with his sword!",
+      "line": "Its towers lean out a tiny bit, so they’d fall away from the tomb!",
       "queries": [
-        "Gordian knot",
-        "Alexander cuts the Gordian Knot painting",
-        "knotted rope"
+        "Taj Mahal minaret",
+        "Taj Mahal minarets",
+        "Taj Mahal minaret close up"
       ]
     },
     {
-      "line": "He started many cities named Alexandria. The biggest is still a great city today!",
+      "line": "When he was old, Shah Jahan could only see it from a window far away.",
       "queries": [
-        "Alexandria Egypt Corniche",
-        "Bibliotheca Alexandrina",
-        "Alexandria harbor Egypt"
+        "Taj Mahal from Agra Fort",
+        "Agra Fort Musamman Burj",
+        "Agra Fort view Taj Mahal"
       ]
     }
   ],
-  "ashoka-kalinga-and-rock-edicts__r6": [
+  "american-independence-and-statue-of-liberty__r6": [
     {
-      "line": "He sent his own children far away, to teach the Buddha’s ideas.",
+      "line": "It was taken apart, and shipped across the ocean in 214 boxes!",
       "queries": [
-        "Ruwanwelisaya",
-        "Anuradhapura stupa",
-        "Sri Lanka stupa"
+        "Statue of Liberty construction Paris",
+        "Statue of Liberty workshop 1880s",
+        "Statue of Liberty arm Philadelphia 1876"
       ]
     },
     {
-      "line": "Later, people forgot how to read his writing. In 1837, a scholar finally figured it out!",
+      "line": "More than 120,000 people, even children, sent coins to build its base!",
       "queries": [
-        "Ashoka edict inscription",
-        "Brahmi script inscription",
-        "Ashoka Brahmi"
+        "Statue of Liberty pedestal",
+        "Liberty Island pedestal",
+        "Statue of Liberty base"
       ]
     }
   ],
-  "first-emperor-of-china__r6": [
+  "french-revolution-1789-to-napoleon__r6": [
     {
-      "line": "Even carts had to be the same width, to fit the same tracks in the road!",
+      "line": "Then they took it apart, stone by stone!",
       "queries": [
-        "Qin bronze chariot",
-        "Terracotta Army bronze chariot",
-        "ancient Chinese chariot"
+        "Place de la Bastille",
+        "Bastille stone model",
+        "Bastille fortress model"
+      ]
+    }
+  ],
+  "samuel-slater-mill__r6": [
+    {
+      "line": "His first workers were children. Later, laws said children should go to school instead.",
+      "queries": [
+        "Slater Mill Pawtucket",
+        "Old Slater Mill",
+        "Slater Mill Blackstone River"
+      ]
+    }
+  ],
+  "haitian-revolution-1791-1804__r6": [
+    {
+      "line": "He was captured. He said: the tree of freedom has deep roots. It will grow back!",
+      "queries": [
+        "tree roots",
+        "big tree roots",
+        "banyan roots"
+      ]
+    }
+  ],
+  "harriet-tubman-lincoln-and-end-of-slavery__r6": [
+    {
+      "line": "She left on Saturday nights, so “wanted” posters couldn’t come out until Monday!",
+      "queries": [
+        "moonlit forest night",
+        "winter night forest",
+        "night forest path"
       ]
     },
     {
-      "line": "His tomb, under a giant hill, has never been opened. Stories say it has rivers of mercury!",
+      "line": "In the war, she helped lead a raid on boats that freed more than 700 people!",
       "queries": [
-        "liquid mercury",
-        "mercury droplets",
-        "mercury metal"
+        "Combahee River",
+        "Combahee River South Carolina",
+        "Combahee Ferry"
       ]
     }
   ],
-  "frontinus-water-of-rome__r6": [
+  "new-zealand-women-vote-1893__r6": [
     {
-      "line": "The water flowed downhill all the way, so the slope had to be just right!",
+      "line": "Today, Kate Sheppard is on New Zealand’s ten-dollar note, with white camellias.",
       "queries": [
-        "Roman aqueduct channel",
-        "Eifel aqueduct channel",
-        "aqueduct specus"
+        "New Zealand ten dollar note",
+        "New Zealand $10 note",
+        "NZ ten dollar banknote"
+      ]
+    }
+  ],
+  "how-first-world-war-began-1914__r6": [
+    {
+      "line": "Today, people wear red poppies to remember the soldiers.",
+      "queries": [
+        "remembrance poppy",
+        "remembrance poppies wreath",
+        "poppy pin"
+      ]
+    }
+  ],
+  "christmas-truce-1914__r6": [
+    {
+      "line": "They showed each other photos of their families.",
+      "queries": [
+        "vintage family photograph 1910s",
+        "sepia family photograph",
+        "old family portrait photograph"
+      ]
+    }
+  ],
+  "gandhis-salt-march-1930__r6": [
+    {
+      "line": "All over India, people made their own salt from seawater. Many were sent to jail.",
+      "queries": [
+        "sea salt crystals",
+        "salt crystals",
+        "coarse sea salt"
       ]
     },
     {
-      "line": "A man named Frontinus measured the water coming in and going out. Lots was missing!",
+      "line": "Years later, in 1947, India became free.",
       "queries": [
-        "castellum divisorum",
-        "Roman water distribution tank",
-        "Roman lead pipe"
+        "Flag of India",
+        "Indian flag Red Fort",
+        "India flag waving"
       ]
     }
   ],
-  "secret-of-silk-silkworm-eggs__r6": [
+  "evacuation-of-dunkirk-1940__r6": [
     {
-      "line": "People unwind the cocoons, and twist the threads together to weave cloth.",
+      "line": "The rescue was planned from secret tunnels inside the white cliffs of England.",
       "queries": [
-        "silk reeling cocoons",
-        "silk reeling",
-        "silk thread spinning cocoons"
+        "Dover Castle secret wartime tunnels",
+        "Dover Castle tunnels",
+        "White Cliffs of Dover"
+      ]
+    }
+  ],
+  "navajo-code-talkers-wwii__r6": [
+    {
+      "line": "As children, many had been punished at school for speaking Navajo. Now it helped win!",
+      "queries": [
+        "Navajo hogan",
+        "hogan traditional Navajo dwelling",
+        "Navajo Nation landscape"
+      ]
+    }
+  ],
+  "rescue-of-danish-jews-1943__r6": [
+    {
+      "line": "When they came home, many found their neighbors had looked after their homes and pets.",
+      "queries": [
+        "Copenhagen Nyboder",
+        "Copenhagen old street houses",
+        "Copenhagen colorful houses"
+      ]
+    }
+  ],
+  "d-day-weather-forecast-and-inflatable-army-1944__r6": [
+    {
+      "line": "The tanks were so light that four soldiers could lift one!",
+      "queries": [
+        "inflatable tank decoy",
+        "dummy tank inflatable",
+        "Ghost Army inflatable"
+      ]
+    }
+  ],
+  "berlin-airlift-1948-1949__r6": [
+    {
+      "line": "Berliners built a whole new airport in just three months, partly by hand!",
+      "queries": [
+        "Berlin Tegel airport",
+        "Flughafen Tegel",
+        "Tegel airport 1948"
+      ]
+    }
+  ],
+  "montgomery-bus-boycott-1955-1956__r6": [
+    {
+      "line": "That night, a teacher and her students printed notes: don’t ride the bus Monday!",
+      "queries": [
+        "mimeograph machine",
+        "leaflets stack",
+        "mimeograph duplicator"
       ]
     },
     {
-      "line": "Some people far away thought silk grew on trees, like fluffy leaves!",
+      "line": "The highest court in the country said: those bus rules are against the law!",
       "queries": [
-        "white mulberry tree",
-        "mulberry leaves",
-        "mulberry tree"
+        "Supreme Court building",
+        "United States Supreme Court building",
+        "Supreme Court Washington"
       ]
     }
   ],
-  "muhammad-and-the-hijra-622__r6": [
+  "cuban-missile-crisis-arkhipov-1962__r6": [
     {
-      "line": "A story says they hid in a cave. A spider spun a web over the door, so searchers passed by!",
+      "line": "Afterwards, they set up a special line, so leaders could talk fast in an emergency.",
       "queries": [
-        "spider web",
-        "spider web dew",
-        "spider web cave entrance"
+        "Moscow–Washington hotline",
+        "hotline teletype",
+        "red telephone"
       ]
     }
   ],
-  "maya-code-knorozov__r6": [
+  "fall-of-the-berlin-wall-1989__r6": [
     {
-      "line": "A bishop asked a Maya man to write down their letters. But it didn’t make sense!",
+      "line": "Some escaped in clever ways: tunnels, hidden in cars, even in a homemade balloon!",
       "queries": [
-        "Landa alphabet",
-        "Relación de las cosas de Yucatán",
-        "Diego de Landa Maya alphabet"
+        "Berlin Wall escape balloon",
+        "Checkpoint Charlie museum escape car",
+        "Berlin wall escape tunnel"
       ]
     },
     {
-      "line": "Then a woman showed that the carvings told the lives of real kings and queens!",
+      "line": "People chipped off pieces of the wall, to keep!",
       "queries": [
-        "Piedras Negras Stela 14",
-        "Piedras Negras stela",
-        "Maya stela"
+        "Berlin Wall fragment",
+        "Berlin Wall pieces",
+        "Mauerspecht"
       ]
     }
   ],
-  "genghis-khan-and-mongol-empire__r6": [
+  "south-africa-1994-election__r6": [
     {
-      "line": "Messengers changed to fresh horses at stations, and carried news very fast!",
+      "line": "When South Africa won a rugby cup, Mandela wore the team’s shirt, to bring everyone together.",
       "queries": [
-        "Mongol paiza",
-        "paiza Yuan dynasty",
-        "Mongol messenger"
-      ]
-    },
-    {
-      "line": "Today, a giant silver statue of him on a horse stands on the grasslands.",
-      "queries": [
-        "Genghis Khan Equestrian Statue",
-        "Chinggis Khaan statue complex",
-        "Genghis Khan statue Tsonjin Boldog"
+        "Springbok rugby jersey",
+        "rugby ball",
+        "Ellis Park Stadium"
       ]
     }
   ],
-  "magna-carta-1215__r6": [
+  "malala-yousafzai-right-to-education__r6": [
     {
-      "line": "Four copies from long ago still exist. You can go and see them!",
+      "line": "She wrote a diary under a secret name, telling the world what was happening.",
       "queries": [
-        "Magna Carta Lincoln Castle",
-        "Magna Carta Salisbury Cathedral",
-        "Magna Carta 1215 Lincoln"
-      ]
-    }
-  ],
-  "siege-of-rochester-castle-1215__r6": [
-    {
-      "line": "Later, cannons could knock walls down. Many castles became homes, or ruins you can explore.",
-      "queries": [
-        "castle ruins England",
-        "castle ruin",
-        "Kenilworth Castle ruins"
-      ]
-    }
-  ],
-  "great-zimbabwe__r6": [
-    {
-      "line": "Inside stands a tall stone tower, shaped like a cone. Nobody knows what it was for!",
-      "queries": [
-        "Great Zimbabwe conical tower",
-        "Great Zimbabwe tower",
-        "Great Enclosure tower"
-      ]
-    }
-  ],
-  "mansa-musa-pilgrimage-to-mecca-1324__r6": [
-    {
-      "line": "Camels carried gold north across the desert, and brought back salt, which was precious too!",
-      "queries": [
-        "salt slabs Taoudenni",
-        "salt caravan Mali",
-        "rock salt slabs Timbuktu"
-      ]
-    },
-    {
-      "line": "In 2012, librarians secretly carried thousands of the old books to safety!",
-      "queries": [
-        "Timbuktu manuscripts",
-        "Ahmed Baba Institute Timbuktu",
-        "Timbuktu manuscript library"
-      ]
-    }
-  ],
-  "joan-of-arc-1429-1431__r6": [
-    {
-      "line": "She was hurt by an arrow, but came back to the fight!",
-      "queries": [
-        "medieval arrows",
-        "longbow arrows",
-        "arrow medieval bodkin"
+        "diary handwriting",
+        "old diary open",
+        "handwritten diary"
       ]
     }
   ]
