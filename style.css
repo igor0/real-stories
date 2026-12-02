@@ -153,18 +153,22 @@ h1 { font-weight: normal; line-height: 1.2; }
   font-family: var(--sans);
 }
 .kid-turn {
-  font: inherit;
-  font-size: 1.7rem;
-  line-height: 1;
-  width: 3.25rem;
-  height: 3.25rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.75rem;
+  height: 2.75rem;
+  padding: 0;
   border-radius: 50%;
-  border: 1px solid var(--rule);
-  background: var(--paper);
+  border: none;
+  background: var(--rule);
   color: var(--ink);
   cursor: pointer;
+  transition: background 0.2s, color 0.2s;
 }
-.kid-turn:disabled { opacity: 0.25; cursor: default; }
+.kid-turn svg { display: block; }
+/* On the first page there is nowhere to go back to: hide the button but keep its space. */
+.kid-turn:disabled { visibility: hidden; }
 .kid-dots { display: flex; align-items: center; gap: 0.45rem; }
 .kid-dot {
   width: 0.6rem;
@@ -188,7 +192,6 @@ h1 { font-weight: normal; line-height: 1.2; }
 .kid-dot-end.on { background: none; border-left-color: var(--accent); }
 .kid-turn.to-next-story {
   background: var(--accent);
-  border-color: var(--accent);
   color: var(--paper);
 }
 
