@@ -2672,6 +2672,18 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/9/97/Arashmidos_Test.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
       "url": "https://upload.wikimedia.org/wikipedia/commons/9/97/Arashmidos_Test.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 224
+    },
+    {
+      "article": "File:MSC HARMONY III (container ship, 2006) in Port Koper (SIKOP, 2024).jpg",
+      "credit": "Petar Milošević",
+      "description": "MSC HARMONY III (container ship, 2006, IMO 9309411) in Port Koper (SIKOP, 2024)",
+      "file": "MSC HARMONY III (container ship, 2006) in Port Koper (SIKOP, 2024).jpg",
+      "height": 3426,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:MSC_HARMONY_III_(container_ship,_2006)_in_Port_Koper_(SIKOP,_2024).jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/MSC_HARMONY_III_%28container_ship%2C_2006%29_in_Port_Koper_%28SIKOP%2C_2024%29.jpg/960px-MSC_HARMONY_III_%28container_ship%2C_2006%29_in_Port_Koper_%28SIKOP%2C_2024%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/62/MSC_HARMONY_III_%28container_ship%2C_2006%29_in_Port_Koper_%28SIKOP%2C_2024%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 5212
     }
   ],
   "ashoka-kalinga-and-rock-edicts": [
@@ -5438,6 +5450,18 @@ window.PAGE_IMAGES = {
       "width": 462
     },
     {
+      "article": "File:Darby X-Ray apron 20230316 105852.jpg",
+      "credit": "Kiran891",
+      "description": "Darby X-Ray apron (lilac, lead-lined, vinyl backed)",
+      "file": "Darby X-Ray apron 20230316 105852.jpg",
+      "height": 2625,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Darby_X-Ray_apron_20230316_105852.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Darby_X-Ray_apron_20230316_105852.jpg/960px-Darby_X-Ray_apron_20230316_105852.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/81/Darby_X-Ray_apron_20230316_105852.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1969
+    },
+    {
       "article": "File:Anteroposterior ankle radiograph showing the comminuted Salter-Harris three distal tibia fracture, with a depressed articular ‘die-punch’fragment.jpg",
       "credit": "Kennedy et al.",
       "description": "Figure 5 Anteroposterior ankle radiograph showing the comminuted Salter-Harris three distal tibia fracture, with a depressed articular ‘die-punch’fragment.",
@@ -5892,6 +5916,30 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Ether_Day%2C_or_The_First_Operation_with_Ether_by_Robert_C._Hinckley.jpg/960px-Ether_Day%2C_or_The_First_Operation_with_Ether_by_Robert_C._Hinckley.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "url": "https://upload.wikimedia.org/wikipedia/commons/2/22/Ether_Day%2C_or_The_First_Operation_with_Ether_by_Robert_C._Hinckley.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 2048
+    },
+    {
+      "article": "File:Bulfinch Building at Massachusetts General Hospital, 2024.jpg",
+      "credit": "Kenneth C. Zirkel",
+      "description": "Bulfinch Building at Massachusetts General Hospital, taken 2024",
+      "file": "Bulfinch Building at Massachusetts General Hospital, 2024.jpg",
+      "height": 1367,
+      "license": "CC BY 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bulfinch_Building_at_Massachusetts_General_Hospital,_2024.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Bulfinch_Building_at_Massachusetts_General_Hospital%2C_2024.jpg/960px-Bulfinch_Building_at_Massachusetts_General_Hospital%2C_2024.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Bulfinch_Building_at_Massachusetts_General_Hospital%2C_2024.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3600
+    },
+    {
+      "article": "File:Snow's Chloroform Inhaler Wellcome L0018260.jpg",
+      "credit": "",
+      "description": "Chamber and tube of John Snow's chloroform inhaler. Wellcome Images Keywords: ANAESTHETIC; Chloroform; John Snow",
+      "file": "Snow's Chloroform Inhaler Wellcome L0018260.jpg",
+      "height": 1078,
+      "license": "CC BY 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Snow%27s_Chloroform_Inhaler_Wellcome_L0018260.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Snow%27s_Chloroform_Inhaler_Wellcome_L0018260.jpg/960px-Snow%27s_Chloroform_Inhaler_Wellcome_L0018260.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Snow%27s_Chloroform_Inhaler_Wellcome_L0018260.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1768
     },
     {
       "article": "File:Inside the Ether Dome at Massachusetts General Hospital.jpg",
@@ -7176,6 +7224,18 @@ window.PAGE_IMAGES = {
       "width": 1072
     },
     {
+      "article": "File:Bell ropes, St Mary's, Wallasey.jpg",
+      "credit": "Rodhullandemu",
+      "description": "The bell ropes above the ringing area at the bottom of the tower of St Mary's, Wallasey. Each passes through a guide ring mounted on a metal frame.",
+      "file": "Bell ropes, St Mary's, Wallasey.jpg",
+      "height": 3336,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bell_ropes,_St_Mary%27s,_Wallasey.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Bell_ropes%2C_St_Mary%27s%2C_Wallasey.jpg/960px-Bell_ropes%2C_St_Mary%27s%2C_Wallasey.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Bell_ropes%2C_St_Mary%27s%2C_Wallasey.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 4662
+    },
+    {
       "article": "File:Joseph Siffrein Duplessis - Benjamin Franklin - Google Art Project.jpg",
       "credit": "Joseph-Siffred Duplessis",
       "description": "A painting of Benjamin Franklin ca. 1785",
@@ -7456,6 +7516,18 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/A_single_white_feather_closeup.jpg/960px-A_single_white_feather_closeup.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "url": "https://upload.wikimedia.org/wikipedia/commons/4/48/A_single_white_feather_closeup.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 1024
+    },
+    {
+      "article": "File:Falling Paper Pieces.jpg",
+      "credit": "Kurt Schwitters",
+      "description": "",
+      "file": "Falling Paper Pieces.jpg",
+      "height": 1023,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Falling_Paper_Pieces.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/7/79/Falling_Paper_Pieces.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/79/Falling_Paper_Pieces.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 857
     }
   ],
   "galileo-moons-of-jupiter-1610": [
@@ -7704,6 +7776,18 @@ window.PAGE_IMAGES = {
       "width": 1572
     },
     {
+      "article": "File:17th century silver spoon TMK393.tif",
+      "credit": "Turun museokeskus",
+      "description": "Kultaseppä Zacharias Witten vuonna 1647 valmistama hopealusikka, jossa on Turun pormestari Nicolaus Arvidsson Lietzen (k.1691) ja hänen ensimmäinen vaimonsa Catharina Wernle (k. 1657) nimikirjaimet. L",
+      "file": "17th century silver spoon TMK393.tif",
+      "height": 1704,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:17th_century_silver_spoon_TMK393.tif",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/17th_century_silver_spoon_TMK393.tif/lossy-page1-960px-17th_century_silver_spoon_TMK393.tif.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/08/17th_century_silver_spoon_TMK393.tif?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2560
+    },
+    {
       "article": "File:Voltaic pile 2.jpg",
       "credit": "Tiia Monto",
       "description": "Voltaic pile, first chemical storage battery in Deutsches Museum, Munich.",
@@ -7714,6 +7798,18 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Voltaic_pile_2.jpg/960px-Voltaic_pile_2.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "url": "https://upload.wikimedia.org/wikipedia/commons/8/84/Voltaic_pile_2.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 1620
+    },
+    {
+      "article": "File:Lemon battery experiment.JPG",
+      "credit": "ChristianSW",
+      "description": "lemon battery experiment",
+      "file": "Lemon battery experiment.JPG",
+      "height": 3672,
+      "license": "CC BY 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lemon_battery_experiment.JPG",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Lemon_battery_experiment.JPG/960px-Lemon_battery_experiment.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Lemon_battery_experiment.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 4896
     },
     {
       "article": "File:Batteries.jpg",
@@ -9966,6 +10062,18 @@ window.PAGE_IMAGES = {
       "width": 468
     },
     {
+      "article": "File:02023 0257 Apple cider vinegar.jpg",
+      "credit": "Silar",
+      "description": "Apple cider vinegar",
+      "file": "02023 0257 Apple cider vinegar.jpg",
+      "height": 2609,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:02023_0257_Apple_cider_vinegar.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/02023_0257_Apple_cider_vinegar.jpg/960px-02023_0257_Apple_cider_vinegar.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/02023_0257_Apple_cider_vinegar.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3981
+    },
+    {
       "article": "File:Citrus fruits.jpg",
       "credit": "Scott Bauer, USDA",
       "description": "Citrus fruits More than 70 percent of all citrus fruits grown in the United States are varieties developed by the ARS citrus breeding program. In Florida, the ARS has developed citrus varieties that a",
@@ -9976,6 +10084,18 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Citrus_fruits.jpg/960px-Citrus_fruits.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Citrus_fruits.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 2700
+    },
+    {
+      "article": "File:A ROYAL NAVY FOURTH-RATE SHIP OF THE LINE HEADING UP TO ANCHOR IN THE DOWNS OFF DEAL, KENT .jpg",
+      "credit": "Thomas Buttersworth",
+      "description": "",
+      "file": "A ROYAL NAVY FOURTH-RATE SHIP OF THE LINE HEADING UP TO ANCHOR IN THE DOWNS OFF DEAL, KENT .jpg",
+      "height": 564,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_ROYAL_NAVY_FOURTH-RATE_SHIP_OF_THE_LINE_HEADING_UP_TO_ANCHOR_IN_THE_DOWNS_OFF_DEAL,_KENT_.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2b/A_ROYAL_NAVY_FOURTH-RATE_SHIP_OF_THE_LINE_HEADING_UP_TO_ANCHOR_IN_THE_DOWNS_OFF_DEAL%2C_KENT_.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/A_ROYAL_NAVY_FOURTH-RATE_SHIP_OF_THE_LINE_HEADING_UP_TO_ANCHOR_IN_THE_DOWNS_OFF_DEAL%2C_KENT_.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 800
     },
     {
       "article": "File:20241117 Fruit Platter anagoria.jpg",
@@ -10518,6 +10638,18 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Stethoscope%2C_Laennac_type._Wellcome_M0003245.jpg/960px-Stethoscope%2C_Laennac_type._Wellcome_M0003245.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "url": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Stethoscope%2C_Laennac_type._Wellcome_M0003245.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 4055
+    },
+    {
+      "article": "File:Laennec stethoscope lungs.jpg",
+      "credit": "McLeod",
+      "description": "René Théophile Hyacinthe Laennec (1781-1825): De l’auscultation médiate, 1819.",
+      "file": "Laennec stethoscope lungs.jpg",
+      "height": 582,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Laennec_stethoscope_lungs.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Laennec_stethoscope_lungs.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Laennec_stethoscope_lungs.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 728
     },
     {
       "article": "File:2023 Stetoskop.jpg",
@@ -11110,6 +11242,18 @@ window.PAGE_IMAGES = {
       "width": 20124
     },
     {
+      "article": "File:19th century brewery.jpg",
+      "credit": "Dmytro Petishkin",
+      "description": "19th century brewery",
+      "file": "19th century brewery.jpg",
+      "height": 2386,
+      "license": "CC BY 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:19th_century_brewery.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/19th_century_brewery.jpg/960px-19th_century_brewery.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/8c/19th_century_brewery.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3643
+    },
+    {
       "article": "File:John Snow memorial and pub.jpg",
       "credit": "Justinc",
       "description": "John Snow memorial and pub on Broadwick Street, Soho, London. The replica pump has since been moved next to the pub.",
@@ -11120,6 +11264,18 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/John_Snow_memorial_and_pub.jpg/960px-John_Snow_memorial_and_pub.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "url": "https://upload.wikimedia.org/wikipedia/commons/c/cb/John_Snow_memorial_and_pub.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 1920
+    },
+    {
+      "article": "File:Sewage pipes under London, 19th century Wellcome L0000616.jpg",
+      "credit": "",
+      "description": "Sewage pipes under London General Collections Keywords: sewage: nineteenth century.",
+      "file": "Sewage pipes under London, 19th century Wellcome L0000616.jpg",
+      "height": 1219,
+      "license": "CC BY 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sewage_pipes_under_London,_19th_century_Wellcome_L0000616.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Sewage_pipes_under_London%2C_19th_century_Wellcome_L0000616.jpg/960px-Sewage_pipes_under_London%2C_19th_century_Wellcome_L0000616.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/88/Sewage_pipes_under_London%2C_19th_century_Wellcome_L0000616.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1534
     },
     {
       "article": "File:Providing clean, safe water (7179618715).jpg",
@@ -11428,6 +11584,18 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Magdeburg_hemispheres_small.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
       "url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Magdeburg_hemispheres_small.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 245
+    },
+    {
+      "article": "File:Suction Cup Arrow Stuck to Window.jpg",
+      "credit": "Noah Wulf",
+      "description": "A suction cup arrow stuck to a window.",
+      "file": "Suction Cup Arrow Stuck to Window.jpg",
+      "height": 2848,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Suction_Cup_Arrow_Stuck_to_Window.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Suction_Cup_Arrow_Stuck_to_Window.jpg/960px-Suction_Cup_Arrow_Stuck_to_Window.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/45/Suction_Cup_Arrow_Stuck_to_Window.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 4272
     }
   ],
   "magellan-voyage-1519": [
@@ -12264,6 +12432,18 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Induction_experiment.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
       "url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Induction_experiment.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 826
+    },
+    {
+      "article": "File:Gleichstrom-Unipolar-Maschine.jpg",
+      "credit": "Deutsches Museum",
+      "description": "Gleichstrom-Unipolar-Maschine, Siemens & Halske Inventarnummer: 3579 Hersteller: Siemens & Halske Objektmaß (H x B x L/T): 380 x 365 x 410 mm Masse: 116 kg",
+      "file": "Gleichstrom-Unipolar-Maschine.jpg",
+      "height": 891,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gleichstrom-Unipolar-Maschine.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/6/62/Gleichstrom-Unipolar-Maschine.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/62/Gleichstrom-Unipolar-Maschine.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 747
     },
     {
       "article": "File:2013-10-03 Fierza Hydroelectric Power Station, Albania 0632.jpg",
@@ -13432,6 +13612,30 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/NASA-Apollo8-Dec24-Earthrise.jpg/960px-NASA-Apollo8-Dec24-Earthrise.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/NASA-Apollo8-Dec24-Earthrise.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 2400
+    },
+    {
+      "article": "File:Newton's Annotated copy of his Principia Mathematica.jpg",
+      "credit": "Billthom",
+      "description": "Isaac Newton's personal copy of the first edition of Philosophiæ Naturalis Principia Mathematica annotated by him for the second edition",
+      "file": "Newton's Annotated copy of his Principia Mathematica.jpg",
+      "height": 3021,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Newton%27s_Annotated_copy_of_his_Principia_Mathematica.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Newton%27s_Annotated_copy_of_his_Principia_Mathematica.jpg/960px-Newton%27s_Annotated_copy_of_his_Principia_Mathematica.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Newton%27s_Annotated_copy_of_his_Principia_Mathematica.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 4025
+    },
+    {
+      "article": "File:STS-134 International Space Station after undocking.jpg",
+      "credit": "NASA",
+      "description": "The International Space Station is featured in this image photographed by an STS-134 crew member on the space shuttle Endeavour after the station and shuttle began their post-undocking relative separa",
+      "file": "STS-134 International Space Station after undocking.jpg",
+      "height": 2848,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:STS-134_International_Space_Station_after_undocking.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/STS-134_International_Space_Station_after_undocking.jpg/960px-STS-134_International_Space_Station_after_undocking.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c9/STS-134_International_Space_Station_after_undocking.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 4288
     }
   ],
   "newton-prism-rainbow": [
@@ -13470,6 +13674,18 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Prism_flat_rainbow_%28cropped%29.jpg/960px-Prism_flat_rainbow_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Prism_flat_rainbow_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 3056
+    },
+    {
+      "article": "File:Newton's Experimentum Crucis (Grusche 2015).jpg",
+      "credit": "Sascha Grusche",
+      "description": "Isaac Newton performing his crucial prism experiment - the 'experimentum crucis' - in his Woolsthorpe Manor bedroom. Acrylic painting by Sascha Grusche (17 Dec 2015)",
+      "file": "Newton's Experimentum Crucis (Grusche 2015).jpg",
+      "height": 2395,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Newton%27s_Experimentum_Crucis_(Grusche_2015).jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Newton%27s_Experimentum_Crucis_%28Grusche_2015%29.jpg/960px-Newton%27s_Experimentum_Crucis_%28Grusche_2015%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Newton%27s_Experimentum_Crucis_%28Grusche_2015%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 5532
     },
     {
       "article": "File:Light dispersion conceptual waves.gif",
@@ -13534,6 +13750,18 @@ window.PAGE_IMAGES = {
       "width": 768
     },
     {
+      "article": "File:NENANA DEPOT.jpg",
+      "credit": "JERRYE & ROY KLOTZ MD",
+      "description": "RAILWAY COMPLETED IN 1923 WHERE PRESIDENT HARDING DROVE THE GOLDEN SPIKE THAT COMPLETED THE ALASKA RAILROAD FROM ANCHORAGE TO FAIRBANKS;",
+      "file": "NENANA DEPOT.jpg",
+      "height": 3583,
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:NENANA_DEPOT.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/NENANA_DEPOT.jpg/960px-NENANA_DEPOT.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/NENANA_DEPOT.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 5303
+    },
+    {
       "article": "File:Dog sled team in the snow, Alaska, between 1914 and 1924 (AL+CA 2661).jpg",
       "credit": "Unknown authorUnknown author",
       "description": "Handwritten on verso: This is Billie and his dog train, same dog team. PH Coll 3.11 Clay and Relta Nichols Cooke spent their early years in Bellingham, Washington before spending several years teachin",
@@ -13568,6 +13796,18 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/1/18/Balto_1925.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
       "url": "https://upload.wikimedia.org/wikipedia/commons/1/18/Balto_1925.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 500
+    },
+    {
+      "article": "File:Diphtheria antitoxin 1925 (cropped).jpg",
+      "credit": "Popular Science editors",
+      "description": "vial of diptheria antitoxin",
+      "file": "Diphtheria antitoxin 1925 (cropped).jpg",
+      "height": 249,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Diphtheria_antitoxin_1925_(cropped).jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Diphtheria_antitoxin_1925_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Diphtheria_antitoxin_1925_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 416
     },
     {
       "article": "File:Balto (4688256007).jpg",
@@ -13940,6 +14180,18 @@ window.PAGE_IMAGES = {
       "width": 1134
     },
     {
+      "article": "File:Institut Pasteur médaille Roty.jpg",
+      "credit": "Louis-Oscar Roty",
+      "description": "Médaille gravée en 1888 par Oscar Roty. Des exemplaires en bronze et en argent frappés par la La Monnaie de Paris seront vendus pour financer la construction de l' Institut Pasteur.",
+      "file": "Institut Pasteur médaille Roty.jpg",
+      "height": 2619,
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Institut_Pasteur_m%C3%A9daille_Roty.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Institut_Pasteur_m%C3%A9daille_Roty.jpg/960px-Institut_Pasteur_m%C3%A9daille_Roty.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Institut_Pasteur_m%C3%A9daille_Roty.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 5127
+    },
+    {
       "article": "File:Institut Pasteur, Paris 28 November 2016.jpg",
       "credit": "Guilhem Vellut from Paris, France",
       "description": "Institut Pasteur @ Paris",
@@ -13976,6 +14228,18 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/%D0%92%D0%BE%D0%B7%D0%B4%D1%83%D1%85._%D0%9A%D0%BE%D0%BB%D0%BE%D0%BD%D0%B8%D0%B8_%D0%B1%D0%B0%D0%BA%D1%82%D0%B5%D1%80%D0%B8%D0%B9.tif/lossy-page1-960px-%D0%92%D0%BE%D0%B7%D0%B4%D1%83%D1%85._%D0%9A%D0%BE%D0%BB%D0%BE%D0%BD%D0%B8%D0%B8_%D0%B1%D0%B0%D0%BA%D1%82%D0%B5%D1%80%D0%B8%D0%B9.tif.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "url": "https://upload.wikimedia.org/wikipedia/commons/f/fd/%D0%92%D0%BE%D0%B7%D0%B4%D1%83%D1%85._%D0%9A%D0%BE%D0%BB%D0%BE%D0%BD%D0%B8%D0%B8_%D0%B1%D0%B0%D0%BA%D1%82%D0%B5%D1%80%D0%B8%D0%B9.tif?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 1767
+    },
+    {
+      "article": "File:Esperimento abiogenesi.jpg",
+      "credit": "Aushulz",
+      "description": "Esperimento condotto da Francesco Redi sull'abiogenesi (origine della vita).",
+      "file": "Esperimento abiogenesi.jpg",
+      "height": 594,
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Esperimento_abiogenesi.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/3/32/Esperimento_abiogenesi.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/32/Esperimento_abiogenesi.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 633
     },
     {
       "article": "File:Swan neck Flask replica in the Museum Meiji Mura.png",
@@ -14024,6 +14288,18 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Glass_Milk_Bottles.tif/lossy-page1-960px-Glass_Milk_Bottles.tif.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Glass_Milk_Bottles.tif?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 2101
+    },
+    {
+      "article": "File:Glass flask used by Louis Pasteur, 1860s. (9660573541).jpg",
+      "credit": "Science Museum London / Science and Society Picture Library",
+      "description": "This flask was used by the French chemist, Louis Pasteur (1822-1895), in his experiments to show that germs are the cause of disease and decay. In order to prove that germs are present in air and will",
+      "file": "Glass flask used by Louis Pasteur, 1860s. (9660573541).jpg",
+      "height": 1250,
+      "license": "CC BY-SA 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Glass_flask_used_by_Louis_Pasteur,_1860s._(9660573541).jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Glass_flask_used_by_Louis_Pasteur%2C_1860s._%289660573541%29.jpg/960px-Glass_flask_used_by_Louis_Pasteur%2C_1860s._%289660573541%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Glass_flask_used_by_Louis_Pasteur%2C_1860s._%289660573541%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 994
     }
   ],
   "penicillin-fleming-and-oxford": [
@@ -14074,6 +14350,30 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Penicillin_Past%2C_Present_and_Future-_the_Development_and_Production_of_Penicillin%2C_England%2C_1943_D16959.jpg/960px-Penicillin_Past%2C_Present_and_Future-_the_Development_and_Production_of_Penicillin%2C_England%2C_1943_D16959.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "url": "https://upload.wikimedia.org/wikipedia/commons/8/86/Penicillin_Past%2C_Present_and_Future-_the_Development_and_Production_of_Penicillin%2C_England%2C_1943_D16959.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 1251
+    },
+    {
+      "article": "File:Old Milk Churns.jpg",
+      "credit": "Paula J Andrews",
+      "description": "Old Milk Churns",
+      "file": "Old Milk Churns.jpg",
+      "height": 851,
+      "license": "CC BY 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Old_Milk_Churns.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Old_Milk_Churns.jpg/960px-Old_Milk_Churns.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/67/Old_Milk_Churns.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1280
+    },
+    {
+      "article": "File:Cantaloupe cut and whole.jpg",
+      "credit": "Atomicbre at English Wikipedia",
+      "description": "A cantaloupe melon whole and cut. Picture by Bill Ebbesen",
+      "file": "Cantaloupe cut and whole.jpg",
+      "height": 2295,
+      "license": "CC BY 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cantaloupe_cut_and_whole.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Cantaloupe_cut_and_whole.jpg/960px-Cantaloupe_cut_and_whole.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/42/Cantaloupe_cut_and_whole.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3386
     },
     {
       "article": "File:A Penicillin Factory, Girls filling bottles (1945) (Art.IWM ART LD 5020).jpg",
@@ -14346,6 +14646,30 @@ window.PAGE_IMAGES = {
       "width": 308
     },
     {
+      "article": "File:Solar Orbiter’s widest high-res view of the Sun ESA508430.jpg",
+      "credit": "European Space Agency",
+      "description": "Five years into its mission, Solar Orbiter stuns again with this detailed view of the Sun. What you see is the Sun’s million-degree hot atmosphere, called the corona, as it looks in ultraviolet light.",
+      "file": "Solar Orbiter’s widest high-res view of the Sun ESA508430.jpg",
+      "height": 12544,
+      "license": "CC BY-SA 3.0 igo",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Solar_Orbiter%E2%80%99s_widest_high-res_view_of_the_Sun_ESA508430.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Solar_Orbiter%E2%80%99s_widest_high-res_view_of_the_Sun_ESA508430.jpg/960px-Solar_Orbiter%E2%80%99s_widest_high-res_view_of_the_Sun_ESA508430.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/73/Solar_Orbiter%E2%80%99s_widest_high-res_view_of_the_Sun_ESA508430.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 12544
+    },
+    {
+      "article": "File:Bundesarchiv B 145 Bild-F025952-0015, Bonn, Gesundheitsamt, Schutzimpfung.jpg",
+      "credit": "Jens Gathmann",
+      "description": "For documentary purposes the German Federal Archive often retained the original image captions, which may be erroneous, biased, obsolete or politically extreme. Polio-Schutzimpfung im Gesundheitsamt B",
+      "file": "Bundesarchiv B 145 Bild-F025952-0015, Bonn, Gesundheitsamt, Schutzimpfung.jpg",
+      "height": 506,
+      "license": "CC BY-SA 3.0 de",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_B_145_Bild-F025952-0015,_Bonn,_Gesundheitsamt,_Schutzimpfung.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/5/59/Bundesarchiv_B_145_Bild-F025952-0015%2C_Bonn%2C_Gesundheitsamt%2C_Schutzimpfung.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/59/Bundesarchiv_B_145_Bild-F025952-0015%2C_Bonn%2C_Gesundheitsamt%2C_Schutzimpfung.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 800
+    },
+    {
       "article": "File:Polio Vaccination Campaign - Pakistan (16435085363).jpg",
       "credit": "CDC Global",
       "description": "Health workers vaccinate a 2-year-old child during a polio vaccination campaign in January 2015 in a rural area of Tehsil Fateh Jang, Punjab in Pakistan. Dr. Perdeep Kumar, FELTP Pakistan graduate, le",
@@ -14516,6 +14840,18 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Portrait_of_Antoine-Laurent_Lavoisier_and_his_wife.jpg/960px-Portrait_of_Antoine-Laurent_Lavoisier_and_his_wife.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Portrait_of_Antoine-Laurent_Lavoisier_and_his_wife.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 2755
+    },
+    {
+      "article": "File:Burning steel wool.jpg",
+      "credit": "AgrisR",
+      "description": "Burning steel wool",
+      "file": "Burning steel wool.jpg",
+      "height": 4128,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Burning_steel_wool.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Burning_steel_wool.jpg/960px-Burning_steel_wool.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Burning_steel_wool.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2322
     },
     {
       "article": "File:Forest and river, air and water.jpg",
@@ -14998,6 +15334,18 @@ window.PAGE_IMAGES = {
       "width": 2992
     },
     {
+      "article": "File:Malaria parasites in blood smear.jpg",
+      "credit": "Centers for Disease Control and Prevention",
+      "description": "Microscopic view of malaria parasites in a blood smear from an infected person.",
+      "file": "Malaria parasites in blood smear.jpg",
+      "height": 152,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Malaria_parasites_in_blood_smear.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Malaria_parasites_in_blood_smear.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Malaria_parasites_in_blood_smear.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 150
+    },
+    {
       "article": "File:Mosquito 2007-2.jpg",
       "credit": "Alvesgaspar",
       "description": "A female mosquito of the Culicidae family (Culiseta longiareolata). Size: about 10mm length Location: Lisbon region, Portugal",
@@ -15032,6 +15380,18 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/4/46/Anopheles_gambiae_mosquito_feeding_1354.p_lores.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
       "url": "https://upload.wikimedia.org/wikipedia/commons/4/46/Anopheles_gambiae_mosquito_feeding_1354.p_lores.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 700
+    },
+    {
+      "article": "File:Proboscis Penetration.jpg",
+      "credit": "Yead Muhammad Ivan",
+      "description": "A macro photograph of a mosquito feeding on me. The image was taken using the reverse lens technique, and the final result is a composite of approximately 15 shots that were focus stacked to achieve e",
+      "file": "Proboscis Penetration.jpg",
+      "height": 4800,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Proboscis_Penetration.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Proboscis_Penetration.jpg/960px-Proboscis_Penetration.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/28/Proboscis_Penetration.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3200
     },
     {
       "article": "File:Children under mosquito net (26483462482).jpg",
@@ -15638,6 +15998,18 @@ window.PAGE_IMAGES = {
       "width": 3386
     },
     {
+      "article": "File:The Anatomy Lecture Theatre (geograph 2615701).jpg",
+      "credit": "M J Richardson",
+      "description": "The Anatomy Lecture Theatre",
+      "file": "The Anatomy Lecture Theatre (geograph 2615701).jpg",
+      "height": 2448,
+      "license": "CC BY-SA 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Anatomy_Lecture_Theatre_(geograph_2615701).jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/The_Anatomy_Lecture_Theatre_%28geograph_2615701%29.jpg/960px-The_Anatomy_Lecture_Theatre_%28geograph_2615701%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/5a/The_Anatomy_Lecture_Theatre_%28geograph_2615701%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3264
+    },
+    {
       "article": "File:Methicillin-Resistant Staphylococcus Aureus (MRSA) Bacteria colorized scanning electron micrograph - 11.jpg",
       "credit": "NIAID",
       "description": "Colorized scanning electron micrograph of Methicillin-resistant Staphylococcus aureus (MRSA) bacteria (purple). Captured at the NIAID Integrated Research Facility (IRF) in Fort Detrick, Maryland. Cred",
@@ -15672,6 +16044,18 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Wilhelm_Alexander_Meyerheim_Mother_and_baby_in_an_interior.jpg/960px-Wilhelm_Alexander_Meyerheim_Mother_and_baby_in_an_interior.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "url": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Wilhelm_Alexander_Meyerheim_Mother_and_baby_in_an_interior.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 2384
+    },
+    {
+      "article": "File:OldCharityHospitalSurgeonsLavatory1906.jpg",
+      "credit": "Photographer uncredited.",
+      "description": "New Orleans, 1906: Surgeons' Lavatory, old Charity Hospital. Up to date sanitary hand washing sinks with knobs beneath the sinks controled by the doctors' legs. Note combination gas & electric lightin",
+      "file": "OldCharityHospitalSurgeonsLavatory1906.jpg",
+      "height": 700,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:OldCharityHospitalSurgeonsLavatory1906.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/1/18/OldCharityHospitalSurgeonsLavatory1906.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/18/OldCharityHospitalSurgeonsLavatory1906.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 543
     }
   ],
   "sequoyah-and-cherokee-writing-system": [
@@ -16238,6 +16622,30 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Statue_of_Edward_Jenner_-_geograph.org.uk_-_1452436.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
       "url": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Statue_of_Edward_Jenner_-_geograph.org.uk_-_1452436.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 480
+    },
+    {
+      "article": "File:The cow pock.jpg",
+      "credit": "James Gillray",
+      "description": "The Cow-Pock—or—the Wonderful Effects of the New Inoculation!—vide. the Publications of ye Anti-Vaccine Society Print (color engraving) published June 12, 1802 by H. Humphrey, St. James's Street. In t",
+      "file": "The cow pock.jpg",
+      "height": 915,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_cow_pock.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/The_cow_pock.jpg/960px-The_cow_pock.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/The_cow_pock.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1279
+    },
+    {
+      "article": "File:Smallpox vaccine.jpg",
+      "credit": "Photo Credit: James Gathany Content Providers(s): CDC",
+      "description": "Components of a smallpox vaccination kit including the diluent, a vial of Dryvax® smallpox vaccine, and a bifurcated needle. Vaccinia (smallpox) vaccine, derived from calf lymph, and currently license",
+      "file": "Smallpox vaccine.jpg",
+      "height": 2008,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Smallpox_vaccine.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Smallpox_vaccine.jpg/960px-Smallpox_vaccine.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/95/Smallpox_vaccine.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3032
     },
     {
       "article": "File:United Nations 1978 Postage Stamp - Global Smallpox Eradication.png",
@@ -18714,6 +19122,30 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/William_Harvey%2C_De_Motu_Cordis-_valves_in_veins_%2811291149393%29.jpg/960px-William_Harvey%2C_De_Motu_Cordis-_valves_in_veins_%2811291149393%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "url": "https://upload.wikimedia.org/wikipedia/commons/4/42/William_Harvey%2C_De_Motu_Cordis-_valves_in_veins_%2811291149393%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 1807
+    },
+    {
+      "article": "File:William Harvey demonstrating his theory of circulation of th Wellcome M0000851.jpg",
+      "credit": "",
+      "description": "William Harvey demonstrating his theory of circulation of the blood before Charles I. Oil painting by Ernest Board. Wellcome Images Keywords: Ernest Board",
+      "file": "William Harvey demonstrating his theory of circulation of th Wellcome M0000851.jpg",
+      "height": 2684,
+      "license": "CC BY 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:William_Harvey_demonstrating_his_theory_of_circulation_of_th_Wellcome_M0000851.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/William_Harvey_demonstrating_his_theory_of_circulation_of_th_Wellcome_M0000851.jpg/960px-William_Harvey_demonstrating_his_theory_of_circulation_of_th_Wellcome_M0000851.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/02/William_Harvey_demonstrating_his_theory_of_circulation_of_th_Wellcome_M0000851.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 4134
+    },
+    {
+      "article": "File:Marcello Malpighi, De pulmonibus observation Wellcome L0031660.jpg",
+      "credit": "",
+      "description": "MALPIGHI, Marcello,(1628-1694). M. Malpighi, De pulmonibus observationes anatomicae. Bononiae : Typis Jo. Baptistae Ferronii, 1661. Engraving: figures I and II, showing lungs and capillaries. Rare Boo",
+      "file": "Marcello Malpighi, De pulmonibus observation Wellcome L0031660.jpg",
+      "height": 3936,
+      "license": "CC BY 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Marcello_Malpighi,_De_pulmonibus_observation_Wellcome_L0031660.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Marcello_Malpighi%2C_De_pulmonibus_observation_Wellcome_L0031660.jpg/960px-Marcello_Malpighi%2C_De_pulmonibus_observation_Wellcome_L0031660.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Marcello_Malpighi%2C_De_pulmonibus_observation_Wellcome_L0031660.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2808
     },
     {
       "article": "File:Sankey diagram human circulatory system esp.png",
