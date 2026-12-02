@@ -148,8 +148,10 @@ h1 { font-weight: normal; line-height: 1.2; }
   background: var(--card); color: var(--ink);
   box-shadow: 0 1px 6px rgba(0, 0, 0, 0.15);
 }
-.sp { padding: 2rem 0 1rem; }
-.sp-picture { display: flex; justify-content: center; position: relative; cursor: zoom-in; }
+.sp { padding: 2.5rem 0 1.5rem; }
+/* A line between pictures, so each picture's words stay with it. */
+.sp + .sp { border-top: 2px solid var(--rule); }
+.sp-picture { display: flex; justify-content: center; position: relative; cursor: pointer; }
 .sp-picture .kid-frame { position: relative; display: block; max-width: 100%; }
 .sp-picture img { display: block; width: 100%; height: 100%; object-fit: contain; border-radius: 10px; background: var(--rule); }
 .sp-kid {
@@ -184,12 +186,6 @@ a:focus-visible, button:focus-visible, summary:focus-visible {
 }
 
 /* ---------- Looking closely at a picture ---------- */
-.zoom-hint {
-  position: absolute; right: 0.5rem; bottom: 0.5rem;
-  width: 1.9rem; height: 1.9rem; border-radius: 50%;
-  display: flex; align-items: center; justify-content: center;
-  background: rgba(0, 0, 0, 0.5); color: #fff; font-size: 1rem; pointer-events: none;
-}
 body.no-scroll { overflow: hidden; }
 .lightbox {
   position: fixed; inset: 0; z-index: 50;
@@ -201,9 +197,9 @@ body.no-scroll { overflow: hidden; }
   display: flex; align-items: center; justify-content: center;
   padding: 3.5rem 0.75rem 0.5rem;
 }
-.lightbox-scroll img { max-width: 100%; max-height: 100%; object-fit: contain; cursor: zoom-in; }
+.lightbox-scroll img { max-width: 100%; max-height: 100%; object-fit: contain; cursor: pointer; }
 .lightbox.zoomed .lightbox-scroll { overflow: auto; display: block; padding: 0; }
-.lightbox.zoomed .lightbox-scroll img { max-width: none; max-height: none; width: 250%; cursor: zoom-out; }
+.lightbox.zoomed .lightbox-scroll img { max-width: none; max-height: none; width: 250%; cursor: pointer; }
 .lightbox-close {
   position: absolute; top: max(0.75rem, env(safe-area-inset-top)); right: 0.75rem; z-index: 2;
   width: 3rem; height: 3rem; border-radius: 50%; border: 0;

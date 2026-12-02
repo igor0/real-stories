@@ -154,8 +154,7 @@
     // Reserve the picture's space before it loads, so the text below doesn't jump.
     var box = 'width:min(100%, calc(22rem * ' + (w / h).toFixed(4) + '));aspect-ratio:' + w + ' / ' + h;
     return '<div class="sp-picture"><span class="kid-frame" style="' + box + '">' +
-      '<img src="' + esc(p.thumbUrl || p.url) + '" data-big="' + esc(bigUrl(p)) + '" alt="' + esc(p.description || '') + '"' + (eager ? '' : ' loading="lazy"') + ' />' +
-      '<span class="zoom-hint" aria-hidden="true">⤢</span></span></div>';
+      '<img src="' + esc(p.thumbUrl || p.url) + '" data-big="' + esc(bigUrl(p)) + '" alt="' + esc(p.description || '') + '"' + (eager ? '' : ' loading="lazy"') + ' /></span></div>';
   }
 
   function renderStory(s) {

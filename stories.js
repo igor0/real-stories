@@ -21,7 +21,8 @@ window.SHELVES = [
     "chapters": [
       "Inventions",
       "Computers",
-      "Space Travel"
+      "Space Travel",
+      "Everyday Things"
     ]
   },
   {
@@ -29,7 +30,7 @@ window.SHELVES = [
     "chapters": [
       "Explorers",
       "Disasters and Rescues",
-      "Lost and Found"
+      "Great Discoveries"
     ]
   },
   {
@@ -40,13 +41,7 @@ window.SHELVES = [
       "Middle Ages",
       "Renaissance and Discovery",
       "Age of Revolutions",
-      "The Modern World"
-    ]
-  },
-  {
-    "name": "Culture",
-    "chapters": [
-      "Everyday Things",
+      "The Modern World",
       "Art, Music, and Words"
     ]
   }
@@ -8461,7 +8456,7 @@ window.STORIES = [
   {
     "id": "rosetta-stone-and-hieroglyphs",
     "title": "The Stone That Unlocked Hieroglyphs",
-    "chapter": "Lost and Found",
+    "chapter": "Great Discoveries",
     "year": 1799,
     "when": "1799–1822",
     "kids": [
@@ -8532,7 +8527,7 @@ window.STORIES = [
   {
     "id": "schliemann-and-troy",
     "title": "Digging for Troy",
-    "chapter": "Lost and Found",
+    "chapter": "Great Discoveries",
     "year": 1871,
     "when": "1871",
     "kids": [
@@ -8602,7 +8597,7 @@ window.STORIES = [
   {
     "id": "antikythera-mechanism-1901",
     "title": "The Ancient Computer from the Sea",
-    "chapter": "Lost and Found",
+    "chapter": "Great Discoveries",
     "year": 1901,
     "when": "1901",
     "kids": [
@@ -8668,7 +8663,7 @@ window.STORIES = [
   {
     "id": "machu-picchu-1911",
     "title": "The City in the Mountains",
-    "chapter": "Lost and Found",
+    "chapter": "Great Discoveries",
     "year": 1911,
     "when": "1911",
     "kids": [
@@ -8734,7 +8729,7 @@ window.STORIES = [
   {
     "id": "tutankhamuns-tomb-1922",
     "title": "Tutankhamun’s Tomb",
-    "chapter": "Lost and Found",
+    "chapter": "Great Discoveries",
     "year": 1922,
     "when": "1922",
     "kids": [
@@ -8800,7 +8795,7 @@ window.STORIES = [
   {
     "id": "sutton-hoo-ship-burial-1939",
     "title": "The Ghost Ship in the Ground",
-    "chapter": "Lost and Found",
+    "chapter": "Great Discoveries",
     "year": 1939,
     "when": "1939",
     "kids": [
@@ -8858,7 +8853,7 @@ window.STORIES = [
   {
     "id": "lascaux-cave-paintings-1940",
     "title": "The Painted Cave",
-    "chapter": "Lost and Found",
+    "chapter": "Great Discoveries",
     "year": 1940,
     "when": "1940",
     "kids": [
@@ -8924,7 +8919,7 @@ window.STORIES = [
   {
     "id": "dead-sea-scrolls-1947",
     "title": "Scrolls in a Cave",
-    "chapter": "Lost and Found",
+    "chapter": "Great Discoveries",
     "year": 1947,
     "when": "1947",
     "kids": [
@@ -8985,7 +8980,7 @@ window.STORIES = [
   {
     "id": "terracotta-army-1974",
     "title": "The Clay Army",
-    "chapter": "Lost and Found",
+    "chapter": "Great Discoveries",
     "year": 1974,
     "when": "1974",
     "kids": [
@@ -9054,7 +9049,7 @@ window.STORIES = [
   {
     "id": "finding-the-titanic-robert-ballard-1985",
     "title": "Finding the Titanic",
-    "chapter": "Lost and Found",
+    "chapter": "Great Discoveries",
     "year": 1985,
     "when": "1985",
     "kids": [
@@ -9124,7 +9119,7 @@ window.STORIES = [
   {
     "id": "otzi-the-iceman-1991",
     "title": "The Iceman",
-    "chapter": "Lost and Found",
+    "chapter": "Great Discoveries",
     "year": 1991,
     "when": "1991",
     "kids": [
@@ -9190,7 +9185,7 @@ window.STORIES = [
   {
     "id": "king-under-the-car-park-richard-iii-2012",
     "title": "The King Under the Parking Lot",
-    "chapter": "Lost and Found",
+    "chapter": "Great Discoveries",
     "year": 2012,
     "when": "2012",
     "kids": [
@@ -9250,7 +9245,7 @@ window.STORIES = [
   {
     "id": "hidden-city-of-angkor-lidar",
     "title": "The Hidden City in the Jungle",
-    "chapter": "Lost and Found",
+    "chapter": "Great Discoveries",
     "year": 2012,
     "when": "2012",
     "kids": [
@@ -9316,7 +9311,7 @@ window.STORIES = [
       "Someone hit one stone against another, and knocked off a sharp piece!",
       "The sharp stone could cut, like a knife.",
       "For years, the oldest tools anyone knew came from a deep gorge in Africa.",
-      "Then in 2011, scientists took a wrong turn, and found stone tools on the ground!",
+      "In 2011, scientists exploring in Kenya spotted sharp stones lying on the ground.",
       "They were more than three million years old, the oldest tools ever found!",
       "Later, people made better and better tools, like this hand axe.",
       "Every tool you use, from a spoon to a computer, started with a sharp stone!"
@@ -9326,7 +9321,7 @@ window.STORIES = [
         "File:Turkana scrubland.jpg"
       ],
       [
-        "File:Flint-knapping Demonstration (27349458154).jpg"
+        "File:Oldowan toolkit.jpg"
       ],
       [
         "File:Oldowan tradition chopper.jpg"
@@ -9363,10 +9358,10 @@ window.STORIES = [
     ],
     "grown": [
       "Long before there were cities, farms or even people quite like us, our ancestors lived in East Africa. They had no metal, no wheels and no fire to cook with.",
-      "But at some point, one of them picked up a stone and hit it hard against another stone, knocking off a sharp flake. People today still practice the skill, called knapping.",
+      "But at some point, one of them picked up a stone and hit it hard against another stone, knocking off a sharp flake. The stone used for hitting is called a hammerstone, and the stone that the flakes come off is called a core. People today still practice the skill, called knapping.",
       "That flake could cut meat from a bone, or slice a tough plant. It was the first knife. With heavier stones, our ancestors could crack bones open to get at the rich marrow inside.",
       "For a long time, the oldest stone tools known came from Olduvai Gorge in Tanzania, where Louis and Mary Leakey searched for decades. In the 1960s they found tools there about 1.8 million years old, along with bones of an early human they called Homo habilis, \"handy man\". People thought toolmaking began with our own group, Homo.",
-      "Then, one morning in July 2011, a team led by the archaeologists Sonia Harmand and Jason Lewis was driving across the dry, rocky land west of Lake Turkana in Kenya. They took a wrong turn along a dry riverbed. Stopping to look around, they climbed a slope, and within about an hour someone spotted stone flakes and cores lying on the ground.",
+      "Then, one morning in July 2011, a team led by the archaeologists Sonia Harmand and Jason Lewis was exploring the dry, rocky land west of Lake Turkana in Kenya. They climbed a slope to look around, and within about an hour, sharp eyes on the team noticed something: stone flakes and cores lying on the ground, with the telltale scars of being struck on purpose. Stones broken by nature look different: a toolmaker leaves a pattern of flake scars all chipped from the same edge.",
       "They called the place Lomekwi 3, and dug carefully into the hillside. Using the layers of volcanic ash around the stones, scientists worked out how old they were: about 3.3 million years, 700,000 years older than any stone tools found before, and older than the first members of Homo. Whoever made them was probably an earlier kind of ancestor, perhaps something like Lucy.",
       "Over hundreds of thousands of years, our ancestors learned to shape stones more carefully, into beautiful teardrop-shaped hand axes, then spear points, scrapers, needles made of bone, and much later, tools of metal.",
       "Every tool you use today, from a spoon to a computer, is a great-great-great-grandchild of a sharp stone flake knocked off in Africa more than three million years ago."
@@ -14068,6 +14063,7 @@ window.STORIES = [
     "when": "1911",
     "kids": [
       "Long ago, Leonardo da Vinci painted the Mona Lisa.",
+      "Look at her eyes, and she smiles. Look at her mouth, and the smile fades!",
       "It hung in a big museum in Paris, called the Louvre.",
       "In 1911, a man dressed as a worker walked out with it under his coat!",
       "When people noticed, there were only four hooks on the wall.",
@@ -14096,6 +14092,9 @@ window.STORIES = [
         "File:Mona Lisa, by Leonardo da Vinci, from C2RMF retouched.jpg"
       ],
       [
+        "File:MonaLisa sfumato.jpeg"
+      ],
+      [
         "File:Louvre (Ank kumar Infosys) 05.jpg"
       ],
       [
@@ -14115,7 +14114,8 @@ window.STORIES = [
       ]
     ],
     "grown": [
-      "The Mona Lisa was painted by Leonardo da Vinci in the early 1500s. It shows a woman, probably Lisa Gherardini, the wife of a silk merchant in Florence, with a mysterious little smile. Leonardo kept the painting with him for years, and it ended up in the collection of the kings of France.",
+      "The Mona Lisa was painted by Leonardo da Vinci in the early 1500s. It shows a woman, probably Lisa Gherardini, the wife of a silk merchant in Florence. Leonardo worked on it for years, kept it with him when he moved to France, and it ended up in the collection of the kings of France.",
+      "People have puzzled over her smile for five hundred years. Is she smiling or not? Leonardo painted with a technique called sfumato, Italian for \"smoky\": he blended colors in thin, see-through layers so there are no sharp lines, especially at the corners of her mouth and eyes. A scientist who studies how we see, Margaret Livingstone, suggested why the smile seems to come and go. When you look at her eyes, the edge of your vision picks up the soft shadows around her mouth, which look like a smile. When you look straight at her mouth, your sharp central vision sees less of those shadows, and the smile seems to fade. Try it!",
       "Later it went to the Louvre museum in Paris. In 1911, it was admired by experts, but it was not yet the most famous painting in the world.",
       "On Monday, August 21, 1911, the Louvre was closed for cleaning. Early that morning, a man named Vincenzo Peruggia, an Italian handyman who had once worked at the Louvre making glass cases for paintings, slipped into the museum, wearing a white workman’s smock like the museum workers. He walked into the room where the Mona Lisa hung, lifted the painting, which is painted on a wooden panel, off its hooks, took it out of its frame and glass in a stairwell, hid it under his smock, and walked out of the museum. Nobody stopped him.",
       "Nobody even noticed it was missing until the next day, when a painter came to sketch it and saw only four iron hooks on the wall. The guards thought it had been taken to be photographed. When they realized it had been stolen, the museum closed for a week. Police searched everywhere. The poet Guillaume Apollinaire was arrested for a few days, and his friend, the young painter Pablo Picasso, was questioned, but neither had anything to do with it.",
