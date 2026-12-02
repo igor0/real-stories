@@ -1,377 +1,421 @@
 {
-  "magellan-voyage-1519__r5": [
+  "how-big-is-the-sky__r6": [
     {
-      "line": "They sailed down South America, looking for a way through to the other side.",
+      "line": "Then the Greeks saw Earth’s round shadow on the Moon. The Earth is a ball!",
       "queries": [
-        "Patagonia coast",
-        "Tierra del Fuego coast",
-        "South America 16th century map"
+        "lunar eclipse partial Earth shadow",
+        "partial lunar eclipse",
+        "lunar eclipse sequence"
       ]
     },
     {
-      "line": "Some captains tried to take over the ships! Magellan stopped them.",
+      "line": "The stars are other suns, so far away their light takes years to reach us!",
       "queries": [
-        "carrack painting 16th century",
-        "Portuguese carrack painting",
-        "ships at anchor 16th century painting"
-      ]
-    },
-    {
-      "line": "One ship was wrecked on the rocks, and another sailed back home.",
-      "queries": [
-        "shipwreck on rocks painting",
-        "ship wrecked coast painting",
-        "wreck sailing ship rocks"
-      ]
-    },
-    {
-      "line": "But the Pacific was enormous! For three months, they saw almost no land.",
-      "queries": [
-        "open ocean horizon",
-        "Pacific Ocean horizon",
-        "empty sea horizon"
-      ]
-    },
-    {
-      "line": "They ran out of food. They even ate leather, soaked in seawater!",
-      "queries": [
-        "ship biscuit hardtack",
-        "hardtack",
-        "old leather strap"
-      ]
-    },
-    {
-      "line": "Magellan was killed in a battle in the Philippines. The others sailed on.",
-      "queries": [
-        "Mactan island",
-        "Lapu-Lapu monument Mactan",
-        "Mactan shrine"
-      ]
-    },
-    {
-      "line": "Their logbook said Wednesday. At home, it was Thursday! Sailing with the Sun, they’d lost a day.",
-      "queries": [
-        "sunrise over the ocean",
-        "sunset over sea",
-        "International Date Line map"
+        "Alpha Centauri",
+        "star cluster Hubble",
+        "Pleiades"
       ]
     }
   ],
-  "lewis-and-clark-and-sacagawea__r5": [
+  "copernicus-tycho-and-kepler__r6": [
     {
-      "line": "In 1803, America bought a giant piece of land. Almost nobody from the East had seen it.",
+      "line": "Planets wander across the sky. Sometimes Mars even turns around and goes backwards!",
       "queries": [
-        "Louisiana Purchase map",
-        "Louisiana Purchase",
-        "Great Plains landscape"
+        "Mars retrograde motion composite",
+        "apparent retrograde motion Mars",
+        "retrograde motion"
       ]
     },
     {
-      "line": "She carried her baby on her back. It showed people they came in peace.",
+      "line": "A king gave Tycho a whole island, where he built giant tools to measure the sky.",
       "queries": [
-        "Sacagawea dollar",
-        "Sacagawea coin",
-        "cradleboard"
+        "Uraniborg",
+        "Tycho Brahe mural quadrant",
+        "Uraniborg engraving"
       ]
     },
     {
-      "line": "Once, a grizzly bear chased the men right into the river!",
+      "line": "At last he found it: planets go around the Sun in stretched circles!",
       "queries": [
-        "grizzly bear",
-        "grizzly bear standing",
-        "grizzly bear river"
-      ]
-    },
-    {
-      "line": "A giant waterfall blocked the river. They carried the boats around it for a month!",
-      "queries": [
-        "Great Falls of the Missouri",
-        "Great Falls Missouri River",
-        "Black Eagle Falls"
-      ]
-    },
-    {
-      "line": "He gave them horses. They crossed snowy mountains, and nearly starved.",
-      "queries": [
-        "Bitterroot Mountains snow",
-        "Lolo Trail",
-        "Bitterroot Range winter"
-      ]
-    },
-    {
-      "line": "Everyone voted on where to spend the winter, even Sacagawea, when women in America couldn’t vote.",
-      "queries": [
-        "Fort Clatsop",
-        "Fort Clatsop replica",
-        "Fort Clatsop interior"
+        "Kepler laws diagram",
+        "elliptical orbit diagram",
+        "Kepler second law"
       ]
     }
   ],
-  "race-to-the-south-pole-amundsen-scott__r5": [
+  "bruno-stars-are-suns-exoplanets__r6": [
     {
-      "line": "The Norwegian leader had learned from Arctic peoples how to live in the cold.",
+      "line": "It was a giant planet, zooming around its star in just four days!",
       "queries": [
-        "Inuit fur clothing",
-        "Inuit dog sled historical",
-        "Arctic fur parka"
+        "51 Pegasi b artist impression",
+        "hot Jupiter illustration",
+        "51 Pegasi b"
       ]
     },
     {
-      "line": "The British team brought motor sledges and ponies.",
+      "line": "Does any of them have life? Nobody knows yet. Maybe you’ll find out!",
       "queries": [
-        "Terra Nova Expedition motor sledge",
-        "Terra Nova Expedition ponies",
-        "Scott motor sledge"
-      ]
-    },
-    {
-      "line": "But the sledges broke, and the ponies suffered in the cold. So the men pulled the sleds themselves.",
-      "queries": [
-        "man-hauling sledge Antarctica",
-        "Terra Nova Expedition sledging",
-        "man hauling sledge"
-      ]
-    },
-    {
-      "line": "The Norwegians got home safely. The British team was caught by storms on the way back, and none survived.",
-      "queries": [
-        "Antarctic blizzard",
-        "Antarctica storm snow",
-        "Antarctic plateau"
+        "Kepler-186f artist",
+        "exoplanet habitable zone illustration",
+        "Earth-like exoplanet illustration"
       ]
     }
   ],
-  "shackleton-endurance-expedition-1914__r5": [
+  "galileo-moons-of-jupiter-1610__r6": [
     {
-      "line": "For months they waited. They played football on the ice, and trained the sled dogs.",
+      "line": "Long ago, someone invented a tube with glass inside that made faraway things look close.",
       "queries": [
-        "Endurance football ice Hurley",
-        "Endurance expedition dogs",
-        "Endurance expedition sled dogs Hurley"
+        "early telescope 17th century",
+        "Lipperhey telescope",
+        "telescope 1600s engraving"
       ]
     },
     {
-      "line": "Then the ice squeezed, and crushed the ship. It sank!",
+      "line": "He saw mountains and craters on the Moon, and stars nobody had ever seen!",
       "queries": [
-        "Endurance crushed ice",
-        "Endurance wreck 1915",
-        "Endurance sinking Hurley"
-      ]
-    },
-    {
-      "line": "Nobody would ever look for them there. So six men set off in a tiny boat to get help.",
-      "queries": [
-        "James Caird boat",
-        "James Caird replica",
-        "launching the James Caird"
-      ]
-    },
-    {
-      "line": "Then they hiked over icy mountains for a day and a half, with screws in their boots for grip!",
-      "queries": [
-        "South Georgia mountains",
-        "South Georgia glacier",
-        "South Georgia Allardyce Range"
-      ]
-    },
-    {
-      "line": "In 2022, explorers found the Endurance, deep under the sea, with its name still on it!",
-      "queries": [
-        "Endurance wreck 2022",
-        "Weddell Sea ice",
-        "Endurance22 expedition"
+        "Galileo Moon drawings",
+        "Sidereus Nuncius Moon",
+        "Galileo moon sketches 1609"
       ]
     }
   ],
-  "apollo-13-1970__r5": [
+  "galileo-on-trial-1633__r6": [
     {
-      "line": "Their ship was losing air, power, and water. Now they just had to get home.",
+      "line": "He was told to stop teaching it. Years later, his friend became pope. Galileo hoped things had changed.",
       "queries": [
-        "Apollo 13 Odyssey",
-        "Apollo command module",
-        "Apollo 13 command module"
+        "Pope Urban VIII Bernini",
+        "Urban VIII portrait",
+        "Maffeo Barberini"
       ]
     },
     {
-      "line": "They couldn’t turn around. They had to swing around the Moon to head back.",
+      "line": "He had to stay in his house for the rest of his life. But he kept working!",
       "queries": [
-        "Apollo 13 Moon AS13",
-        "Moon far side Apollo",
-        "Apollo 13 lunar flyby"
-      ]
-    },
-    {
-      "line": "To save power, they turned almost everything off. It got as cold as a fridge!",
-      "queries": [
-        "lunar module cockpit",
-        "Apollo lunar module interior",
-        "lunar module control panel"
-      ]
-    },
-    {
-      "line": "Their breath was filling the air with a bad gas, and the air filters didn’t fit!",
-      "queries": [
-        "Apollo lithium hydroxide canister",
-        "Apollo 13 CO2 scrubber",
-        "square peg round hole"
-      ]
-    },
-    {
-      "line": "At last they fell back through the air, in a fiery ride. The radio went silent.",
-      "queries": [
-        "Apollo reentry",
-        "Apollo command module reentry",
-        "spacecraft reentry plasma"
+        "Villa Il Gioiello Arcetri",
+        "Galileo Two New Sciences title page",
+        "Discorsi Galileo 1638"
       ]
     }
   ],
-  "napoleon-march-to-moscow-1812__r5": [
+  "halleys-comet-prediction__r6": [
     {
-      "line": "Russia’s emperor wouldn’t do what Napoleon wanted. So Napoleon decided to invade.",
+      "line": "Edmond Halley’s friend Newton found the law of gravity. Halley paid to print his book!",
       "queries": [
-        "Alexander I of Russia portrait",
-        "Tsar Alexander I painting",
-        "Alexander I Dawe"
+        "Principia title page 1687",
+        "Newton Principia",
+        "Philosophiae Naturalis Principia Mathematica"
       ]
     },
     {
-      "line": "As they went, they burned the crops, so the French army couldn’t find food.",
+      "line": "When it came in 1910, some people bought silly “comet pills” to stay safe!",
       "queries": [
-        "burning village 1812 painting",
-        "Russian village burning painting",
-        "Smolensk 1812 fire painting"
-      ]
-    },
-    {
-      "line": "Near Moscow, the armies fought a huge battle. Nobody really won.",
-      "queries": [
-        "Battle of Borodino painting",
-        "Borodino panorama",
-        "Borodino 1812 Lejeune"
-      ]
-    },
-    {
-      "line": "He waited for Russia’s emperor to give up. He never did.",
-      "queries": [
-        "Moscow Kremlin 19th century painting",
-        "Kremlin painting 1800s",
-        "Moscow Kremlin winter painting"
-      ]
-    },
-    {
-      "line": "At an icy river, brave engineers stood in freezing water to build bridges.",
-      "queries": [
-        "Berezina crossing painting",
-        "Berezina 1812",
-        "Berezina bridge"
-      ]
-    },
-    {
-      "line": "Today, orchestras play the 1812 Overture, with real cannons going BOOM!",
-      "queries": [
-        "1812 Overture cannons",
-        "cannon salute",
-        "cannons concert"
+        "Halley comet 1910",
+        "comet 1910 photograph",
+        "Halley’s Comet 1910 postcard"
       ]
     }
   ],
-  "hannibal-war-elephants-alps-218-bc__r5": [
+  "discovery-of-neptune-1846__r6": [
     {
-      "line": "Rome expected him to attack by sea. Instead, he marched from Spain, the long way!",
+      "line": "Within an hour, they saw a “star” that wasn’t on their map. The next night, it had moved!",
       "queries": [
-        "Hannibal route map",
-        "Second Punic War map",
-        "Hannibal route of invasion"
+        "Berlin star chart Neptune 1846",
+        "Bremiker star chart",
+        "Neptune discovery star map"
       ]
     },
     {
-      "line": "But the elephants were scared to cross a wide river.",
+      "line": "Long before, Galileo had drawn Neptune in his notebook, without knowing it was a planet!",
       "queries": [
-        "Hannibal elephants crossing the Rhone",
-        "Rhone river",
-        "Hannibal Rhone crossing"
-      ]
-    },
-    {
-      "line": "So soldiers built rafts covered with dirt, so they looked like solid ground!",
-      "queries": [
-        "Hannibal elephants raft Rhone",
-        "Henri-Paul Motte Hannibal",
-        "elephant raft"
-      ]
-    },
-    {
-      "line": "The story goes that a giant rock blocked the way, so they cracked it with fire!",
-      "queries": [
-        "boulder mountain path",
-        "Alps boulder",
-        "rockfall mountain road"
-      ]
-    },
-    {
-      "line": "After fifteen days, they came down into Italy. Rome was shocked!",
-      "queries": [
-        "Po Valley from the Alps",
-        "Susa valley",
-        "Italian Alps valley"
-      ]
-    },
-    {
-      "line": "Hannibal won battles for years. But Rome never gave up, and won in the end.",
-      "queries": [
-        "Battle of Zama painting",
-        "Battle of Zama",
-        "Scipio Zama tapestry"
+        "Galileo notebook Jupiter 1612",
+        "Galileo manuscript Jupiter moons",
+        "Galileo notes Medicean stars"
       ]
     }
   ],
-  "brooklyn-bridge-emily-warren-roebling__r5": [
+  "hubble-andromeda-var-1923__r6": [
     {
-      "line": "But before building began, he died in an accident. His son, Washington, took over.",
+      "line": "Henrietta Leavitt measured stars on thousands of glass photos of the sky.",
       "queries": [
-        "Brooklyn Bridge construction 1870s",
-        "Brooklyn Bridge tower construction",
-        "Brooklyn Bridge under construction"
+        "Harvard glass plate collection",
+        "astronomical glass plate",
+        "Harvard College Observatory plates"
       ]
     },
     {
-      "line": "Coming up too fast made many workers very sick.",
+      "line": "Today, a space telescope named after Hubble photographs galaxies far, far away.",
       "queries": [
-        "Brooklyn Bridge caisson interior",
-        "caisson workers engraving",
-        "Brooklyn Bridge caisson"
+        "Hubble Space Telescope",
+        "Hubble Space Telescope in orbit",
+        "HST over Earth"
+      ]
+    }
+  ],
+  "pluto-discovery-and-flyby__r6": [
+    {
+      "line": "In 1930, he saw a faint dot jump back and forth. A new planet!",
+      "queries": [
+        "blink comparator",
+        "Lowell Observatory blink comparator",
+        "blink comparator Pluto"
       ]
     },
     {
-      "line": "Washington got so sick, he couldn’t go to the bridge anymore.",
+      "line": "Pluto turned out to be tiny, smaller than our Moon. Now it’s called a dwarf planet.",
       "queries": [
-        "Brooklyn Bridge tower 1870s",
-        "Brooklyn Bridge 1877",
-        "Brooklyn Bridge footbridge 1877"
+        "Pluto Earth Moon size comparison",
+        "dwarf planets size comparison",
+        "Pluto Charon Earth Moon"
+      ]
+    }
+  ],
+  "we-are-made-of-star-stuff__r6": [
+    {
+      "line": "A young astronomer, Cecilia Payne, split starlight into rainbows, to see what stars are made of.",
+      "queries": [
+        "solar spectrum",
+        "Fraunhofer lines",
+        "spectrum of the Sun"
       ]
     },
     {
-      "line": "Washington watched the bridge grow, through a telescope at his window.",
+      "line": "Even gold is made in space, when two dead stars crash together!",
       "queries": [
-        "antique brass telescope",
-        "telescope window",
-        "Brooklyn Bridge 1881"
+        "kilonova artist impression",
+        "neutron star merger illustration",
+        "gold nugget"
+      ]
+    }
+  ],
+  "big-bang-hiss-penzias-wilson__r6": [
+    {
+      "line": "It is the oldest light there is. It has traveled for almost 14 billion years!",
+      "queries": [
+        "Planck CMB map",
+        "Planck satellite",
+        "WMAP spacecraft"
+      ]
+    }
+  ],
+  "where-the-moon-came-from__r6": [
+    {
+      "line": "When it was new, the Moon was much closer, and looked huge in the sky!",
+      "queries": [
+        "moonrise large full moon",
+        "moon rising over horizon",
+        "full moon rising"
       ]
     },
     {
-      "line": "Workers spun the giant cables from thousands of thin steel wires.",
+      "line": "Astronauts left mirrors on the Moon. Scientists bounce lasers off them to measure it!",
       "queries": [
-        "Brooklyn Bridge cable",
-        "Brooklyn Bridge cable wires",
-        "Brooklyn Bridge cable spinning"
+        "Apollo 11 laser ranging retroreflector",
+        "lunar laser ranging",
+        "laser ranging observatory"
+      ]
+    }
+  ],
+  "first-photo-of-a-black-hole-2019__r6": [
+    {
+      "line": "There was too much to send over the internet! They flew a thousand hard drives instead.",
+      "queries": [
+        "hard disk drives",
+        "stack of hard drives",
+        "hard disk drive opened"
       ]
     },
     {
-      "line": "To show it was strong, twenty-one elephants walked across!",
+      "line": "In 2022, they showed the black hole in the middle of our own galaxy!",
       "queries": [
-        "elephants walking in line",
-        "elephant walking",
-        "circus elephants 19th century"
+        "Sagittarius A* EHT",
+        "Sagittarius A black hole image",
+        "EHT Sagittarius A*"
+      ]
+    }
+  ],
+  "vikings-in-america-lanse-aux-meadows__r6": [
+    {
+      "line": "A sailor, blown off course in a storm, saw a strange forest coast to the west.",
+      "queries": [
+        "Labrador coast forest",
+        "Newfoundland coast",
+        "Labrador coast"
+      ]
+    },
+    {
+      "line": "Vikings tried to live there. A baby was born! But after a few years, they went home.",
+      "queries": [
+        "Norse turf house reconstruction",
+        "L’Anse aux Meadows sod house reconstruction",
+        "viking turf house"
+      ]
+    },
+    {
+      "line": "Scientists even found the exact year they cut the wood: 1021, a thousand years ago!",
+      "queries": [
+        "L’Anse aux Meadows artifacts",
+        "Norse bronze cloak pin",
+        "tree rings wood"
+      ]
+    }
+  ],
+  "zheng-he-treasure-fleets-1400s__r6": [
+    {
+      "line": "They brought silk and beautiful porcelain, as gifts from the emperor.",
+      "queries": [
+        "Ming blue and white porcelain Yongle",
+        "Ming porcelain vase",
+        "Yongle porcelain"
+      ]
+    },
+    {
+      "line": "Then the new emperors stopped the voyages. The great fleet was never seen again.",
+      "queries": [
+        "Nanjing Treasure Shipyard",
+        "Zheng He shipyard Nanjing",
+        "Longjiang shipyard"
+      ]
+    }
+  ],
+  "columbus-size-of-the-world-1492__r6": [
+    {
+      "line": "For years, kings said no. At last, the king and queen of Spain said yes!",
+      "queries": [
+        "Columbus before Isabella painting",
+        "Columbus at the court of Ferdinand and Isabella",
+        "Columbus Spanish court painting"
+      ]
+    },
+    {
+      "line": "Day after day, there was only ocean. The sailors got scared and wanted to turn back.",
+      "queries": [
+        "caravel at sea painting",
+        "Santa Maria replica sailing",
+        "sailing ship open ocean"
+      ]
+    }
+  ],
+  "captain-cook-transit-of-venus-and-tupaia__r6": [
+    {
+      "line": "Once in a long while, the planet Venus crosses in front of the Sun, like a tiny black dot.",
+      "queries": [
+        "transit of Venus 2012",
+        "Venus transit Sun",
+        "2004 transit of Venus"
+      ]
+    },
+    {
+      "line": "On the big day, the sky was clear. They timed Venus as it crossed.",
+      "queries": [
+        "Point Venus Tahiti",
+        "transit of Venus 1769 drawing",
+        "Matavai Bay"
+      ]
+    },
+    {
+      "line": "Then the ship sailed on, and mapped the coast of Australia.",
+      "queries": [
+        "HMS Endeavour replica",
+        "Endeavour replica Sydney",
+        "Endeavour River Cooktown"
+      ]
+    }
+  ],
+  "search-for-franklin-expedition-erebus-terror__r6": [
+    {
+      "line": "The ships had iron to break ice, steam engines, and food for three years.",
+      "queries": [
+        "Franklin expedition tin can",
+        "HMS Terror model",
+        "Franklin expedition relics"
+      ]
+    },
+    {
+      "line": "Searchers found a note under a pile of stones. The men had left the ships.",
+      "queries": [
+        "Victory Point note",
+        "Franklin expedition note 1848",
+        "cairn King William Island"
+      ]
+    },
+    {
+      "line": "In 2014, searchers using Inuit clues found the first ship under the sea!",
+      "queries": [
+        "HMS Erebus wreck",
+        "Erebus wreck Parks Canada",
+        "HMS Erebus wreck sonar"
+      ]
+    }
+  ],
+  "nellie-bly-72-day-race-1889__r6": [
+    {
+      "line": "In France, she stopped to meet the man who wrote the book, Jules Verne!",
+      "queries": [
+        "Jules Verne house Amiens",
+        "Maison de Jules Verne",
+        "Amiens"
+      ]
+    },
+    {
+      "line": "In America, a special train rushed her home. Crowds cheered at every station!",
+      "queries": [
+        "steam locomotive 1890",
+        "American steam locomotive 19th century",
+        "Santa Fe locomotive 1890s"
+      ]
+    }
+  ],
+  "everest-1953-hillary-and-tenzing__r6": [
+    {
+      "line": "Two climbers tried first, but their oxygen tanks broke. They had to turn back.",
+      "queries": [
+        "Everest South Col",
+        "South Summit Everest",
+        "Everest southeast ridge"
+      ]
+    },
+    {
+      "line": "Later, Hillary helped build schools and hospitals for the Sherpa people.",
+      "queries": [
+        "Khumjung",
+        "Khumjung school",
+        "Sherpa village Khumbu"
+      ]
+    }
+  ],
+  "deepest-place-in-the-ocean-trieste-1960__r6": [
+    {
+      "line": "Deep down, there was a loud CRACK! A window had broken. They kept going!",
+      "queries": [
+        "bathyscaphe Trieste gondola",
+        "Trieste bathyscaphe window",
+        "Trieste sphere"
+      ]
+    },
+    {
+      "line": "Nobody went back for fifty years. Now new submarines go there.",
+      "queries": [
+        "Deepsea Challenger",
+        "DSV Limiting Factor",
+        "Deepsea Challenger submersible"
+      ]
+    }
+  ],
+  "polynesian-navigators-and-hokulea__r6": [
+    {
+      "line": "He taught new navigators, who taught others. The old way was alive again!",
+      "queries": [
+        "Hawaiian star compass",
+        "star compass navigation",
+        "Polynesian navigation star compass"
+      ]
+    },
+    {
+      "line": "Hōkūleʻa has now sailed all the way around the world, guided by the stars!",
+      "queries": [
+        "Hokule‘a Worldwide Voyage",
+        "Hōkūleʻa New York",
+        "Hokulea sailing"
       ]
     }
   ]
