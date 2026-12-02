@@ -3094,6 +3094,18 @@ window.PAGE_IMAGES = {
       "width": 2649
     },
     {
+      "article": "File:Model of the Planck Satellite.jpg",
+      "credit": "Photograph by Mike Peel (www.mikepeel.net).",
+      "description": "Model of the Planck Satellite. Photographed at the Royal Astronomical Society's National Annual Meeting 2009.",
+      "file": "Model of the Planck Satellite.jpg",
+      "height": 2569,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Model_of_the_Planck_Satellite.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Model_of_the_Planck_Satellite.jpg/960px-Model_of_the_Planck_Satellite.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/11/Model_of_the_Planck_Satellite.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2569
+    },
+    {
       "article": "File:TV noise.jpg",
       "credit": "Mysid",
       "description": "An analog TV showing noise, on a channel with no transmission.",
@@ -3388,6 +3400,18 @@ window.PAGE_IMAGES = {
       "width": 1218
     },
     {
+      "article": "File:Artist’s Illustration of Ultra-Hot Jupiter (noirlab2609a).tiff",
+      "credit": "International Gemini Observatory/NOIRLab/NSF/AURA/J. Pollard",
+      "description": "This illustration shows an ultra-hot Jupiter orbiting a blue-white A-type star.",
+      "file": "Artist’s Illustration of Ultra-Hot Jupiter (noirlab2609a).tiff",
+      "height": 2250,
+      "license": "CC BY 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Artist%E2%80%99s_Illustration_of_Ultra-Hot_Jupiter_(noirlab2609a).tiff",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Artist%E2%80%99s_Illustration_of_Ultra-Hot_Jupiter_%28noirlab2609a%29.tiff/lossy-page1-960px-Artist%E2%80%99s_Illustration_of_Ultra-Hot_Jupiter_%28noirlab2609a%29.tiff.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Artist%E2%80%99s_Illustration_of_Ultra-Hot_Jupiter_%28noirlab2609a%29.tiff?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 4000
+    },
+    {
       "article": "File:Comparing the TRAPPIST-1 planets (eso1706o).tiff",
       "credit": "NASA/R. Hurt/T. Pyle",
       "description": "A size comparison of the planets of the TRAPPIST-1 system, lined up in order of increasing distance from their host star. The planetary surfaces are portrayed with an artist’s impression of their pote",
@@ -3398,6 +3422,18 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Comparing_the_TRAPPIST-1_planets_%28eso1706o%29.tiff/lossy-page1-960px-Comparing_the_TRAPPIST-1_planets_%28eso1706o%29.tiff.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Comparing_the_TRAPPIST-1_planets_%28eso1706o%29.tiff?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 6000
+    },
+    {
+      "article": "File:First Potentially Habitable Earth-Sized Planet Confirmed By Gemini And Keck Observatories (gemini1403a).jpg",
+      "credit": "NASA Ames/SETI Institute/JPL-CalTech.",
+      "description": "The artistic concept of Kepler-186f is the result of scientists and artists collaborating to help imagine the appearance of these distant worlds.",
+      "file": "First Potentially Habitable Earth-Sized Planet Confirmed By Gemini And Keck Observatories (gemini1403a).jpg",
+      "height": 2025,
+      "license": "CC BY 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:First_Potentially_Habitable_Earth-Sized_Planet_Confirmed_By_Gemini_And_Keck_Observatories_(gemini1403a).jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/First_Potentially_Habitable_Earth-Sized_Planet_Confirmed_By_Gemini_And_Keck_Observatories_%28gemini1403a%29.jpg/960px-First_Potentially_Habitable_Earth-Sized_Planet_Confirmed_By_Gemini_And_Keck_Observatories_%28gemini1403a%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/98/First_Potentially_Habitable_Earth-Sized_Planet_Confirmed_By_Gemini_And_Keck_Observatories_%28gemini1403a%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3600
     }
   ],
   "building-great-pyramid-merer-logbook": [
@@ -3624,6 +3660,18 @@ window.PAGE_IMAGES = {
   ],
   "captain-cook-transit-of-venus-and-tupaia": [
     {
+      "article": "File:2012 Transit of Venus from SF.jpg",
+      "credit": "Brocken Inaglory",
+      "description": "Photograph of the transit of venus taken with a home-made solar filter from baader solar film. The camera was placed on a very steady tripod that is operated by using a remote control. A few consecuti",
+      "file": "2012 Transit of Venus from SF.jpg",
+      "height": 2577,
+      "license": "CC BY 2.5",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2012_Transit_of_Venus_from_SF.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/2012_Transit_of_Venus_from_SF.jpg/960px-2012_Transit_of_Venus_from_SF.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/2012_Transit_of_Venus_from_SF.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2577
+    },
+    {
       "article": "File:HMS Endeavour off the coast of New Holland, by Samuel Atkins c.1794.jpg",
       "credit": "Samuel Atkins (c.1760-1810)",
       "description": "Painting by Samuel Atkins (1787-1808) of Endeavour off the coast of New Holland during Cook's voyage of discovery 1768-1771. Inscription on reverse of painting indicates it relates to the grounding of",
@@ -3634,6 +3682,18 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/HMS_Endeavour_off_the_coast_of_New_Holland%2C_by_Samuel_Atkins_c.1794.jpg/960px-HMS_Endeavour_off_the_coast_of_New_Holland%2C_by_Samuel_Atkins_c.1794.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "url": "https://upload.wikimedia.org/wikipedia/commons/3/32/HMS_Endeavour_off_the_coast_of_New_Holland%2C_by_Samuel_Atkins_c.1794.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 1424
+    },
+    {
+      "article": "File:Point Venus lighthouse, Tahiti, 2017.jpg",
+      "credit": "Pi3.124",
+      "description": "Point Venus lighthouse, Tahiti, 2017",
+      "file": "Point Venus lighthouse, Tahiti, 2017.jpg",
+      "height": 5312,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Point_Venus_lighthouse,_Tahiti,_2017.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Point_Venus_lighthouse%2C_Tahiti%2C_2017.jpg/960px-Point_Venus_lighthouse%2C_Tahiti%2C_2017.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/36/Point_Venus_lighthouse%2C_Tahiti%2C_2017.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2988
     },
     {
       "article": "File:Tahitian sailing canoes, painting by Henry Byam Martin.jpg",
@@ -3682,6 +3742,18 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Wellington_pirogues_du_Mus%C3%A9e_Te_Papa_Tongarewa_%282%29.jpg/960px-Wellington_pirogues_du_Mus%C3%A9e_Te_Papa_Tongarewa_%282%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "url": "https://upload.wikimedia.org/wikipedia/commons/3/38/Wellington_pirogues_du_Mus%C3%A9e_Te_Papa_Tongarewa_%282%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 2934
+    },
+    {
+      "article": "File:HMS Endeavour replica at Darling Harbour, Sydney.jpg",
+      "credit": "Mark Greenhill",
+      "description": "HMS Endeavour replica at Darling Harbour, Sydney - JPEG file",
+      "file": "HMS Endeavour replica at Darling Harbour, Sydney.jpg",
+      "height": 759,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:HMS_Endeavour_replica_at_Darling_Harbour,_Sydney.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/HMS_Endeavour_replica_at_Darling_Harbour%2C_Sydney.jpg/960px-HMS_Endeavour_replica_at_Darling_Harbour%2C_Sydney.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b6/HMS_Endeavour_replica_at_Darling_Harbour%2C_Sydney.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1000
     },
     {
       "article": "File:Waka Hourua arriving Māhia, Tuia 250 commemoration 15 Dec 2019.jpg",
@@ -4042,6 +4114,18 @@ window.PAGE_IMAGES = {
       "width": 1990
     },
     {
+      "article": "File:Emanuel Gottlieb Leutze - Columbus Before the Queen.JPG",
+      "credit": "Emanuel Leutze",
+      "description": "",
+      "file": "Emanuel Gottlieb Leutze - Columbus Before the Queen.JPG",
+      "height": 1147,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Emanuel_Gottlieb_Leutze_-_Columbus_Before_the_Queen.JPG",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Emanuel_Gottlieb_Leutze_-_Columbus_Before_the_Queen.JPG/960px-Emanuel_Gottlieb_Leutze_-_Columbus_Before_the_Queen.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/99/Emanuel_Gottlieb_Leutze_-_Columbus_Before_the_Queen.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1536
+    },
+    {
       "article": "File:Santa Maria, Nina, and Pinta (replicas), Toledo, Ohio, 1913 - DPLA - d55abee1c8d88be84218982b3c66902a.jpg",
       "credit": "",
       "description": "Replicas of Columbus' fleet, the Santa Maria, Nina, and Pinta docked on the Maumee River in 1913. People are gathered on the dock for their chance to tour the ships. Terms associated with the photogra",
@@ -4052,6 +4136,18 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Santa_Maria%2C_Nina%2C_and_Pinta_%28replicas%29%2C_Toledo%2C_Ohio%2C_1913_-_DPLA_-_d55abee1c8d88be84218982b3c66902a.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
       "url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Santa_Maria%2C_Nina%2C_and_Pinta_%28replicas%29%2C_Toledo%2C_Ohio%2C_1913_-_DPLA_-_d55abee1c8d88be84218982b3c66902a.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 292
+    },
+    {
+      "article": "File:Santa Maria replica ship.jpg",
+      "credit": "Xrzt",
+      "description": "2005 image of replica Santa Maria sailing ship entering Clearwater Harbor Florida",
+      "file": "Santa Maria replica ship.jpg",
+      "height": 1920,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Santa_Maria_replica_ship.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Santa_Maria_replica_ship.jpg/960px-Santa_Maria_replica_ship.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Santa_Maria_replica_ship.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2560
     },
     {
       "article": "File:Landing of Columbus (2).jpg",
@@ -4154,6 +4250,18 @@ window.PAGE_IMAGES = {
   ],
   "copernicus-tycho-and-kepler": [
     {
+      "article": "File:Apparent retrograde motion of Mars in 2003-frame-78.png",
+      "credit": "File:Apparent retrograde motion of Mars in 2003.gif: Eugene Alvin Villar…",
+      "description": "This image was created as part of the Philip Greenspun illustration project.",
+      "file": "Apparent retrograde motion of Mars in 2003-frame-78.png",
+      "height": 400,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Apparent_retrograde_motion_of_Mars_in_2003-frame-78.png",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/6/60/Apparent_retrograde_motion_of_Mars_in_2003-frame-78.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/60/Apparent_retrograde_motion_of_Mars_in_2003-frame-78.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 400
+    },
+    {
       "article": "File:1660 illustration of Claudius Ptolemy's geocentric model of the Universe.jpg",
       "credit": "Andreas Cellarius",
       "description": "1660 illustration of Claudius Ptolemy's geocentric model of the Universe",
@@ -4202,6 +4310,18 @@ window.PAGE_IMAGES = {
       "width": 1081
     },
     {
+      "article": "File:Uraniborgskiss 90.jpg",
+      "credit": "Willem Blaeu / Tycho Brahe",
+      "description": "A hand-colored copper-plate engraving of Tycho Brahe's Uraniborg palace-observatory from Joan Blaeu's Atlas Maior, 1662-5 Volume 1, based on a woodcut published in Brahe's own 1598 book Astronomiæ ins",
+      "file": "Uraniborgskiss 90.jpg",
+      "height": 6613,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Uraniborgskiss_90.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Uraniborgskiss_90.jpg/960px-Uraniborgskiss_90.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/85/Uraniborgskiss_90.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 9065
+    },
+    {
       "article": "File:OSIRIS Mars true color.jpg",
       "credit": "ESA & MPS for OSIRIS Team MPS/UPD/LAM/IAA/RSSD/INTA/UPM/DASP/IDA, CC BY-SA…",
       "description": "True color image of Mars taken by the OSIRIS instrument on the ESA Rosetta spacecraft during its February 2007 flyby of the planet. The image was generated using the OSIRIS orange (red), green, and bl",
@@ -4212,6 +4332,18 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/OSIRIS_Mars_true_color.jpg/960px-OSIRIS_Mars_true_color.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "url": "https://upload.wikimedia.org/wikipedia/commons/0/02/OSIRIS_Mars_true_color.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 2205
+    },
+    {
+      "article": "File:Kepler 2nd Law Ellipse.png",
+      "credit": "Stw at English Wikipedia",
+      "description": "Kepler's second law of planetary motion. Drawn by Stw using Kig and en:GIMP",
+      "file": "Kepler 2nd Law Ellipse.png",
+      "height": 768,
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kepler_2nd_Law_Ellipse.png",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Kepler_2nd_Law_Ellipse.png/960px-Kepler_2nd_Law_Ellipse.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Kepler_2nd_Law_Ellipse.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1366
     },
     {
       "article": "File:Italy - birthday cake with candles 5.jpg",
@@ -4646,6 +4778,18 @@ window.PAGE_IMAGES = {
       "width": 1280
     },
     {
+      "article": "File:Bathyscaphe Trieste sphere.jpg",
+      "credit": "",
+      "description": "",
+      "file": "Bathyscaphe Trieste sphere.jpg",
+      "height": 740,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bathyscaphe_Trieste_sphere.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Bathyscaphe_Trieste_sphere.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Bathyscaphe_Trieste_sphere.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 595
+    },
+    {
       "article": "File:Challenger Deep Dive 071222 by V Vescovo in DSV Limiting Factor - Southern Wall of Western Pool.jpg",
       "credit": "Vlvescovo",
       "description": "This is an image of the southern subduction slope and wall as photographed by a Samsung phone on July 12, 2022 in the Western Pool of Challenger Deep. The estimated depth of this photo was 10,800 mete",
@@ -4656,6 +4800,18 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Challenger_Deep_Dive_071222_by_V_Vescovo_in_DSV_Limiting_Factor_-_Southern_Wall_of_Western_Pool.jpg/960px-Challenger_Deep_Dive_071222_by_V_Vescovo_in_DSV_Limiting_Factor_-_Southern_Wall_of_Western_Pool.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Challenger_Deep_Dive_071222_by_V_Vescovo_in_DSV_Limiting_Factor_-_Southern_Wall_of_Western_Pool.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 3024
+    },
+    {
+      "article": "File:Deepsea Challenger - Cité de la Mer-7935.jpg",
+      "credit": "Raimond Spekking",
+      "description": "Deepsea Challenger - Cité de la Mer",
+      "file": "Deepsea Challenger - Cité de la Mer-7935.jpg",
+      "height": 3834,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Deepsea_Challenger_-_Cit%C3%A9_de_la_Mer-7935.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Deepsea_Challenger_-_Cit%C3%A9_de_la_Mer-7935.jpg/960px-Deepsea_Challenger_-_Cit%C3%A9_de_la_Mer-7935.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Deepsea_Challenger_-_Cit%C3%A9_de_la_Mer-7935.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2876
     },
     {
       "article": "File:Snailfish and cusk eels.jpg",
@@ -5040,6 +5196,18 @@ window.PAGE_IMAGES = {
       "width": 1052
     },
     {
+      "article": "File:Discovery of Neptune1846.png",
+      "credit": "Zonk43",
+      "description": "Position of the planet Neptune on the day of its \"official\" discovery, September 23rd, 1846. The planet Neptune is marked on the star map with a cross together with is its astronomical symbol. The ecl",
+      "file": "Discovery of Neptune1846.png",
+      "height": 7542,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Discovery_of_Neptune1846.png",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Discovery_of_Neptune1846.png/960px-Discovery_of_Neptune1846.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/80/Discovery_of_Neptune1846.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 10080
+    },
+    {
       "article": "File:Neptune Full.jpg",
       "credit": "NASA",
       "description": "This enhanced-color picture of Neptune was produced from the last whole planet images taken through the green and orange filters on the Voyager 2 narrow angle camera. The images were taken at a range ",
@@ -5050,6 +5218,18 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Neptune_Full.jpg/960px-Neptune_Full.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "url": "https://upload.wikimedia.org/wikipedia/commons/5/56/Neptune_Full.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 2200
+    },
+    {
+      "article": "File:Galileo Galilei (1564 - 1642) - Manuscipt observations of Jupiter, its four moons and stars.jpg",
+      "credit": "Galileo Galilei",
+      "description": "Galileo Galilei (1564 - 1642): Manuscipt observations of Jupiter, its four moons and stars.",
+      "file": "Galileo Galilei (1564 - 1642) - Manuscipt observations of Jupiter, its four moons and stars.jpg",
+      "height": 218,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Galileo_Galilei_(1564_-_1642)_-_Manuscipt_observations_of_Jupiter,_its_four_moons_and_stars.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/b/be/Galileo_Galilei_%281564_-_1642%29_-_Manuscipt_observations_of_Jupiter%2C_its_four_moons_and_stars.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/be/Galileo_Galilei_%281564_-_1642%29_-_Manuscipt_observations_of_Jupiter%2C_its_four_moons_and_stars.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 320
     }
   ],
   "discovery-of-x-rays-rontgen-1895": [
@@ -5682,6 +5862,18 @@ window.PAGE_IMAGES = {
       "width": 1474
     },
     {
+      "article": "File:Everest, South Col, Himalayas.jpg",
+      "credit": "Vyacheslav Argenberg",
+      "description": "Mount Everest, the highest mountain in the world. He who climbs the highest mountains laughs at all tragedies, real or imaginary. Mount Everest, Nepal, Himalayas.",
+      "file": "Everest, South Col, Himalayas.jpg",
+      "height": 2688,
+      "license": "CC BY 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Everest,_South_Col,_Himalayas.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Everest%2C_South_Col%2C_Himalayas.jpg/960px-Everest%2C_South_Col%2C_Himalayas.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/13/Everest%2C_South_Col%2C_Himalayas.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 4032
+    },
+    {
       "article": "File:Hillary Step near Everest top.jpg",
       "credit": "Debasish biswas kolkata",
       "description": "Hillary Step",
@@ -5703,6 +5895,18 @@ window.PAGE_IMAGES = {
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sunset_view_of_Everest.jpg",
       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Sunset_view_of_Everest.jpg/960px-Sunset_view_of_Everest.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "url": "https://upload.wikimedia.org/wikipedia/commons/7/72/Sunset_view_of_Everest.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 6000
+    },
+    {
+      "article": "File:Khumjung town.jpg",
+      "credit": "Meetkakadiya8",
+      "description": "Khumjung village, Nepal",
+      "file": "Khumjung town.jpg",
+      "height": 4000,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Khumjung_town.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Khumjung_town.jpg/960px-Khumjung_town.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Khumjung_town.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 6000
     }
   ],
@@ -6274,6 +6478,18 @@ window.PAGE_IMAGES = {
       "width": 2816
     },
     {
+      "article": "File:Seagate ST33232A hard disk inner view.jpg",
+      "credit": "Eric Gaba (Sting - fr:Sting) This image was created with CombineZP by 11 (…",
+      "description": "Inner view of a Seagate 3.5 inch hard disk drive Medalist ST33232A model manufactured in Malaysia in 1998. Parallel ATA interface, ultra DMA mode 2, I/O data-transfer rate 33.3 MB/s max, 3,227 MB, 3 p",
+      "file": "Seagate ST33232A hard disk inner view.jpg",
+      "height": 1500,
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Seagate_ST33232A_hard_disk_inner_view.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Seagate_ST33232A_hard_disk_inner_view.jpg/960px-Seagate_ST33232A_hard_disk_inner_view.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/38/Seagate_ST33232A_hard_disk_inner_view.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3016
+    },
+    {
       "article": "File:Virginia Tech - data center.jpg",
       "credit": "Christopher Bowns",
       "description": "Virginia Tech - data center",
@@ -6296,6 +6512,18 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Black_hole_-_Messier_87.jpg/960px-Black_hole_-_Messier_87.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "url": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Black_hole_-_Messier_87.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 7416
+    },
+    {
+      "article": "File:EHT Sagittarius A black hole.tif",
+      "credit": "EHT Collaboration",
+      "description": "This is the first image of Sgr A*, the supermassive black hole at the centre of our galaxy. It’s the first direct visual evidence of the presence of this black hole. It was captured by the Event Horiz",
+      "file": "EHT Sagittarius A black hole.tif",
+      "height": 4076,
+      "license": "CC BY 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:EHT_Sagittarius_A_black_hole.tif",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/EHT_Sagittarius_A_black_hole.tif/lossy-page1-960px-EHT_Sagittarius_A_black_hole.tif.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/45/EHT_Sagittarius_A_black_hole.tif?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 4076
     }
   ],
   "first-spacewalk-alexei-leonov-1965": [
@@ -7052,6 +7280,18 @@ window.PAGE_IMAGES = {
   ],
   "galileo-moons-of-jupiter-1610": [
     {
+      "article": "File:Emblemata 1624.jpg",
+      "credit": "Adriaen van de Venne",
+      "description": "Early depiction of a ‘Dutch telescope’ from the “Emblemata of zinne-werck” (Middelburg, 1624) of the poet and statesman Johan de Brune (1588-1658). The print was engraved by Adriaen van de Venne, who,",
+      "file": "Emblemata 1624.jpg",
+      "height": 1120,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Emblemata_1624.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Emblemata_1624.jpg/960px-Emblemata_1624.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/51/Emblemata_1624.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1645
+    },
+    {
       "article": "File:Galileo telescope replica.jpg",
       "credit": "Michael Dunn",
       "description": "A replica of the earliest surviving telescope attributed to Galileo Galilei, on display at the Griffith Observatory.",
@@ -7062,6 +7302,18 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Galileo_telescope_replica.jpg/960px-Galileo_telescope_replica.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Galileo_telescope_replica.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 1600
+    },
+    {
+      "article": "File:Galileos Original Moon Drawings (3053656871).jpg",
+      "credit": "Galileo Galilei",
+      "description": "This is a copy of one of Galileo's orginal drawings of the moon.",
+      "file": "Galileos Original Moon Drawings (3053656871).jpg",
+      "height": 1162,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Galileos_Original_Moon_Drawings_(3053656871).jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Galileos_Original_Moon_Drawings_%283053656871%29.jpg/960px-Galileos_Original_Moon_Drawings_%283053656871%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Galileos_Original_Moon_Drawings_%283053656871%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1236
     },
     {
       "article": "File:Jupiter OPAL 2024.png",
@@ -7150,6 +7402,18 @@ window.PAGE_IMAGES = {
       "width": 3255
     },
     {
+      "article": "File:Portrait of Pope Urban VIII, by Gian Lorenzo Bernini.jpg",
+      "credit": "Gian Lorenzo Bernini",
+      "description": "",
+      "file": "Portrait of Pope Urban VIII, by Gian Lorenzo Bernini.jpg",
+      "height": 2019,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Portrait_of_Pope_Urban_VIII,_by_Gian_Lorenzo_Bernini.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Portrait_of_Pope_Urban_VIII%2C_by_Gian_Lorenzo_Bernini.jpg/960px-Portrait_of_Pope_Urban_VIII%2C_by_Gian_Lorenzo_Bernini.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Portrait_of_Pope_Urban_VIII%2C_by_Gian_Lorenzo_Bernini.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1155
+    },
+    {
       "article": "File:Galileos Dialogue Title Page.png",
       "credit": "Giovanni Battista Landini",
       "description": "Frontispiece (by Stefan Della Bella) and title page of Galileo Galilei's Dialogue Concerning the Two Chief World Systems, published by Giovanni Battista Landini in 1632 in Florence.",
@@ -7184,6 +7448,18 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/North_America_from_low_orbiting_satellite_Suomi_NPP.jpg/960px-North_America_from_low_orbiting_satellite_Suomi_NPP.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "url": "https://upload.wikimedia.org/wikipedia/commons/2/2c/North_America_from_low_orbiting_satellite_Suomi_NPP.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 8000
+    },
+    {
+      "article": "File:Villa il gioiello, veduta sul monastero di san matteo in arcetri.JPG",
+      "credit": "Sailko",
+      "description": "Villa Il Gioiello (Firenze)",
+      "file": "Villa il gioiello, veduta sul monastero di san matteo in arcetri.JPG",
+      "height": 2304,
+      "license": "CC BY 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Villa_il_gioiello,_veduta_sul_monastero_di_san_matteo_in_arcetri.JPG",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Villa_il_gioiello%2C_veduta_sul_monastero_di_san_matteo_in_arcetri.JPG/960px-Villa_il_gioiello%2C_veduta_sul_monastero_di_san_matteo_in_arcetri.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/55/Villa_il_gioiello%2C_veduta_sul_monastero_di_san_matteo_in_arcetri.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3456
     },
     {
       "article": "File:Statue of Galileo Galilei (Uffizi Gallery).jpg",
@@ -8026,6 +8302,18 @@ window.PAGE_IMAGES = {
       "width": 4021
     },
     {
+      "article": "File:Newton - Principia (1687), title, p. 5, cropped.jpg",
+      "credit": "Isaac Newton",
+      "description": "Isaac Newton's first edition of his Philosophiae Naturalis Principia Mathematica",
+      "file": "Newton - Principia (1687), title, p. 5, cropped.jpg",
+      "height": 2880,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Newton_-_Principia_(1687),_title,_p._5,_cropped.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Newton_-_Principia_%281687%29%2C_title%2C_p._5%2C_cropped.jpg/960px-Newton_-_Principia_%281687%29%2C_title%2C_p._5%2C_cropped.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Newton_-_Principia_%281687%29%2C_title%2C_p._5%2C_cropped.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2160
+    },
+    {
       "article": "File:Edmond Halley 072 old version.jpg",
       "credit": "Richard Phillips",
       "description": "Edmond Halley (1656-1741)",
@@ -8072,6 +8360,18 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Smyth_Daylight_View_over_Table_Bay_Showing_the_Great_Comet_of_1843.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
       "url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Smyth_Daylight_View_over_Table_Bay_Showing_the_Great_Comet_of_1843.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 867
+    },
+    {
+      "article": "File:Halley's Comet - May 29 1910.jpg",
+      "credit": "Professor Edward Emerson Barnard at Yerkes Observatory, in Williams Bay,…",
+      "description": "An image of Halley's Comet, taken on May 29, 1910.",
+      "file": "Halley's Comet - May 29 1910.jpg",
+      "height": 688,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Halley%27s_Comet_-_May_29_1910.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Halley%27s_Comet_-_May_29_1910.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Halley%27s_Comet_-_May_29_1910.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 908
     },
     {
       "article": "File:Lspn comet halley.jpg",
@@ -8468,6 +8768,18 @@ window.PAGE_IMAGES = {
       "width": 2934
     },
     {
+      "article": "File:Lunar eclipse of 2017 August 7 Kuwait.jpg",
+      "credit": "Irvin calicut",
+      "description": "Partial Lunar eclipse of 2017 August 7, as seen from Kuwait Cropped and rotated from File:Lunar eclipse of 2017 August 7.jpg",
+      "file": "Lunar eclipse of 2017 August 7 Kuwait.jpg",
+      "height": 3069,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lunar_eclipse_of_2017_August_7_Kuwait.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Lunar_eclipse_of_2017_August_7_Kuwait.jpg/960px-Lunar_eclipse_of_2017_August_7_Kuwait.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Lunar_eclipse_of_2017_August_7_Kuwait.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3069
+    },
+    {
       "article": "File:Cellarius ptolemaic system.jpg",
       "credit": "Jan van Loon",
       "description": "From Andreas Cellarius Harmonia Macrocosmica, 1660/61. Chart showing signs of the zodiac and the solar system with world at centre. Plate 2: SCENOGRAPHIA SYSTEMATIS MVNDANI PTOLEMAICI - Scenography of",
@@ -8502,6 +8814,18 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/036_Milky_Way_during_Perseids_seen_from_Oeschinensee_with_water_reflections_Photo_by_Giles_Laurent.jpg/960px-036_Milky_Way_during_Perseids_seen_from_Oeschinensee_with_water_reflections_Photo_by_Giles_Laurent.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "url": "https://upload.wikimedia.org/wikipedia/commons/2/2f/036_Milky_Way_during_Perseids_seen_from_Oeschinensee_with_water_reflections_Photo_by_Giles_Laurent.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 7457
+    },
+    {
+      "article": "File:The bright star Alpha Centauri and its surroundings.jpg",
+      "credit": "ESO/DSS 2",
+      "description": "This wide-field view of the sky around the bright star Alpha Centauri was created from photographic images forming part of the Digitized Sky Survey 2. The star appears so big just because of the scatt",
+      "file": "The bright star Alpha Centauri and its surroundings.jpg",
+      "height": 10695,
+      "license": "CC BY 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_bright_star_Alpha_Centauri_and_its_surroundings.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/The_bright_star_Alpha_Centauri_and_its_surroundings.jpg/960px-The_bright_star_Alpha_Centauri_and_its_surroundings.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c6/The_bright_star_Alpha_Centauri_and_its_surroundings.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 10675
     },
     {
       "article": "File:Andromeda Galaxy (with h-alpha).jpg",
@@ -8628,6 +8952,18 @@ window.PAGE_IMAGES = {
       "width": 11477
     },
     {
+      "article": "File:Williamina Fleming's discovery plate of the Horsehead Nebula B02312.tiff",
+      "credit": "William Pickering",
+      "description": "Williamina Fleming's discovery plate of the Horsehead Nebula, Harvard Plate Stacks B02312",
+      "file": "Williamina Fleming's discovery plate of the Horsehead Nebula B02312.tiff",
+      "height": 10982,
+      "license": "CC BY 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Williamina_Fleming%27s_discovery_plate_of_the_Horsehead_Nebula_B02312.tiff",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Williamina_Fleming%27s_discovery_plate_of_the_Horsehead_Nebula_B02312.tiff/lossy-page1-960px-Williamina_Fleming%27s_discovery_plate_of_the_Horsehead_Nebula_B02312.tiff.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Williamina_Fleming%27s_discovery_plate_of_the_Horsehead_Nebula_B02312.tiff?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 8841
+    },
+    {
       "article": "File:Cepheid Variable Star in Galaxy M100 (2005-12-1694).jpg",
       "credit": "Dr. Wendy L. Freedman, Observatories of the Carnegie Institution of…",
       "description": "Cepheid Variable Star in Galaxy M100",
@@ -8674,6 +9010,18 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Antennae_galaxies_xl.jpg/960px-Antennae_galaxies_xl.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Antennae_galaxies_xl.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 3915
+    },
+    {
+      "article": "File:HST over Bahamas.jpg",
+      "credit": "NASA",
+      "description": "STS031-151-010 --- The Hubble Space Telescope (HST), still in the grasp of Discovery's Remote Manipulator System (RMS), is backdropped over Cuba and the Bahama Islands. In this scene, it has yet to ha",
+      "file": "HST over Bahamas.jpg",
+      "height": 4093,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:HST_over_Bahamas.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/HST_over_Bahamas.jpg/960px-HST_over_Bahamas.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/58/HST_over_Bahamas.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3220
     }
   ],
   "hubble-space-telescope-repair-1993": [
@@ -12554,6 +12902,18 @@ window.PAGE_IMAGES = {
       "width": 1155
     },
     {
+      "article": "File:Amiens Maison Jules Verne 1.jpg",
+      "credit": "Markus3 (Marc ROUSSEL)",
+      "description": "Amiens (Somme, France) - La Maison de Jules Verne (repérable à sa tour) fait angle entre la rue Charles Dubois et le Boulevard Jules Verne qui est parallèle au Mail Albert 1er. .",
+      "file": "Amiens Maison Jules Verne 1.jpg",
+      "height": 2230,
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Amiens_Maison_Jules_Verne_1.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Amiens_Maison_Jules_Verne_1.jpg/960px-Amiens_Maison_Jules_Verne_1.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/36/Amiens_Maison_Jules_Verne_1.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1664
+    },
+    {
       "article": "File:Antonio Nicolo Gasparo Jacobsen - Het ss. Oranje Nassau van de Koninklijke West Indische Maildienst - A.1652(03) - Het Scheepvaartmuseum.jpg",
       "credit": "Antonio Jacobsen",
       "description": "",
@@ -12576,6 +12936,18 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Macaque_India_3.jpg/960px-Macaque_India_3.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "url": "https://upload.wikimedia.org/wikipedia/commons/9/96/Macaque_India_3.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 2024
+    },
+    {
+      "article": "File:Triumphs and wonders of the 19th century, the true mirror of a phenomenal era, a volume of original, entertaining and instructive historic and descriptive writings, showing the many and marvellous (14760697956).jpg",
+      "credit": "Internet Archive Book Images",
+      "description": "Identifier: triumphswonderso01boyd (find matches) Title: Triumphs and wonders of the 19th century, the true mirror of a phenomenal era, a volume of original, entertaining and instructive historic and ",
+      "file": "Triumphs and wonders of the 19th century, the true mirror of a phenomenal era, a volume of original, entertaining and instructive historic and descriptive writings, showing the many and marvellous (14760697956).jpg",
+      "height": 992,
+      "license": "No restrictions",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Triumphs_and_wonders_of_the_19th_century,_the_true_mirror_of_a_phenomenal_era,_a_volume_of_original,_entertaining_and_instructive_historic_and_descriptive_writings,_showing_the_many_and_marvellous_(14760697956).jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Triumphs_and_wonders_of_the_19th_century%2C_the_true_mirror_of_a_phenomenal_era%2C_a_volume_of_original%2C_entertaining_and_instructive_historic_and_descriptive_writings%2C_showing_the_many_and_marvellous_%2814760697956%29.jpg/960px-thumbnail.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/20/Triumphs_and_wonders_of_the_19th_century%2C_the_true_mirror_of_a_phenomenal_era%2C_a_volume_of_original%2C_entertaining_and_instructive_historic_and_descriptive_writings%2C_showing_the_many_and_marvellous_%2814760697956%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1794
     },
     {
       "article": "File:Round the World Nellie Bly board game box.jpg",
@@ -13516,6 +13888,18 @@ window.PAGE_IMAGES = {
       "width": 1779
     },
     {
+      "article": "File:Lowell blink comparator.jpg",
+      "credit": "Taken by Pretzelpaws with a Casio Exilim EX-Z750 camera. Cropped 8/16/05…",
+      "description": "A Carl Zeiss Jena blink comparator at Lowell Observatory, used in the discovery of Pluto.",
+      "file": "Lowell blink comparator.jpg",
+      "height": 2226,
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lowell_blink_comparator.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Lowell_blink_comparator.jpg/960px-Lowell_blink_comparator.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Lowell_blink_comparator.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1941
+    },
+    {
       "article": "File:Pluto in True Color - High-Res.jpg",
       "credit": "NASA/Johns Hopkins University Applied Physics Laboratory/Southwest Research…",
       "description": "Pluto's image taken by New Horizons on July 14, 2015, from a range of 22,025 miles (35,445 kilometers). The striking features on Pluto are clearly visible, including the bright expanse of Pluto's icy,",
@@ -13526,6 +13910,18 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Pluto_in_True_Color_-_High-Res.jpg/960px-Pluto_in_True_Color_-_High-Res.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Pluto_in_True_Color_-_High-Res.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 8000
+    },
+    {
+      "article": "File:Pluto, Earth & Moon size comparison.jpg",
+      "credit": "Earth: NASAMoon: Gregory H. ReveraPluto: NASA/JHUAPL/SWRI",
+      "description": "Diameter comparison of Pluto, Moon, and Earth. Scale: Approximately 28.9 km per pixel.",
+      "file": "Pluto, Earth & Moon size comparison.jpg",
+      "height": 2026,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pluto,_Earth_%26_Moon_size_comparison.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Pluto%2C_Earth_%26_Moon_size_comparison.jpg/960px-Pluto%2C_Earth_%26_Moon_size_comparison.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/91/Pluto%2C_Earth_%26_Moon_size_comparison.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3000
     },
     {
       "article": "File:PIA19703-PlutoFlyby-NewHorizons-ArtistConcept-20150709.jpg",
@@ -13686,6 +14082,30 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Tahiti_ISS007_14626.jpg/960px-Tahiti_ISS007_14626.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "url": "https://upload.wikimedia.org/wikipedia/commons/5/56/Tahiti_ISS007_14626.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 2600
+    },
+    {
+      "article": "File:Mau-star-compass.png",
+      "credit": "Newportm",
+      "description": "A photograph of a recreation of the star compass of Mau Piailug depicted with shells on sand, with Satawalese (See Trukic languages) text labels, as described by the Polynesian Voyaging Society. Origi",
+      "file": "Mau-star-compass.png",
+      "height": 668,
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mau-star-compass.png",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/2/20/Mau-star-compass.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/20/Mau-star-compass.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 782
+    },
+    {
+      "article": "File:Hokulea2.jpg",
+      "credit": "Waka moana",
+      "description": "Hawaiian Voyaging Canoe Hokule'a arrives its final destination, Yokohama Bay.",
+      "file": "Hokulea2.jpg",
+      "height": 1953,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hokulea2.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Hokulea2.jpg/960px-Hokulea2.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Hokulea2.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2918
     }
   ],
   "priestley-lavoisier-and-oxygen": [
@@ -14650,6 +15070,18 @@ window.PAGE_IMAGES = {
       "width": 2560
     },
     {
+      "article": "File:Die Franklin-Expedition und ihr Ausgang (microform) - Entdeckung der nordwestlichen Durchfahrt durch Mac Clure (sic), sowie Auffindung der Ueberreste von Franklin's Expedition durch Kapitän Sir (20607433716).jpg",
+      "credit": "Wagner, Hermann, 1840-1929",
+      "description": "Title: Die Franklin-Expedition und ihr Ausgang (microform) : Entdeckung der nordwestlichen Durchfahrt durch Mac Clure (sic), sowie Auffindung der Ueberreste von Franklin's Expedition durch KapitÃ¤n Si",
+      "file": "Die Franklin-Expedition und ihr Ausgang (microform) - Entdeckung der nordwestlichen Durchfahrt durch Mac Clure (sic), sowie Auffindung der Ueberreste von Franklin's Expedition durch Kapitän Sir (20607433716).jpg",
+      "height": 1944,
+      "license": "No restrictions",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Die_Franklin-Expedition_und_ihr_Ausgang_(microform)_-_Entdeckung_der_nordwestlichen_Durchfahrt_durch_Mac_Clure_(sic),_sowie_Auffindung_der_Ueberreste_von_Franklin%27s_Expedition_durch_Kapit%C3%A4n_Sir_(20607433716).jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Die_Franklin-Expedition_und_ihr_Ausgang_%28microform%29_-_Entdeckung_der_nordwestlichen_Durchfahrt_durch_Mac_Clure_%28sic%29%2C_sowie_Auffindung_der_Ueberreste_von_Franklin%27s_Expedition_durch_Kapit%C3%A4n_Sir_%2820607433716%29.jpg/960px-thumbnail.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Die_Franklin-Expedition_und_ihr_Ausgang_%28microform%29_-_Entdeckung_der_nordwestlichen_Durchfahrt_durch_Mac_Clure_%28sic%29%2C_sowie_Auffindung_der_Ueberreste_von_Franklin%27s_Expedition_durch_Kapit%C3%A4n_Sir_%2820607433716%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2952
+    },
+    {
       "article": "File:Ship Trapped in Pack Ice by William C. Bradford, c. 1871, oil on canvas, Saint Louis Art Museum.jpg",
       "credit": "Hiart",
       "description": "Ship Trapped in Pack Ice by William C. Bradford, c. 1871, oil on canvas, Saint Louis Art Museum",
@@ -14674,6 +15106,18 @@ window.PAGE_IMAGES = {
       "width": 2880
     },
     {
+      "article": "File:Cairn where Schwatka's note was found in 1989 at Cape Felix, King William Island.jpg",
+      "credit": "Stephen Trafton",
+      "description": "Remains of the cairn containing Schwatka's note",
+      "file": "Cairn where Schwatka's note was found in 1989 at Cape Felix, King William Island.jpg",
+      "height": 1584,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cairn_where_Schwatka%27s_note_was_found_in_1989_at_Cape_Felix,_King_William_Island.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Cairn_where_Schwatka%27s_note_was_found_in_1989_at_Cape_Felix%2C_King_William_Island.jpg/960px-Cairn_where_Schwatka%27s_note_was_found_in_1989_at_Cape_Felix%2C_King_William_Island.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Cairn_where_Schwatka%27s_note_was_found_in_1989_at_Cape_Felix%2C_King_William_Island.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2382
+    },
+    {
       "article": "File:Inuit Kayak frame (41307062230).jpg",
       "credit": "Thomas Quine",
       "description": "Royal Ontario Museum, Toronto, Canada, 2017",
@@ -14684,6 +15128,18 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Inuit_Kayak_frame_%2841307062230%29.jpg/960px-Inuit_Kayak_frame_%2841307062230%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "url": "https://upload.wikimedia.org/wikipedia/commons/8/82/Inuit_Kayak_frame_%2841307062230%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 5472
+    },
+    {
+      "article": "File:RV David Thompson, Parks Canada Research & Survey Vessel, off King William Island, Canada, 2019.jpg",
+      "credit": "Kerry Raymond",
+      "description": "RV David Thompson, Parks Canada Research & Survey Vessel, off King William Island, 2019. The vessel is supporting the archeological research on the wreck of the HMS Erebus (1826).",
+      "file": "RV David Thompson, Parks Canada Research & Survey Vessel, off King William Island, Canada, 2019.jpg",
+      "height": 651,
+      "license": "CC BY 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:RV_David_Thompson,_Parks_Canada_Research_%26_Survey_Vessel,_off_King_William_Island,_Canada,_2019.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/9/98/RV_David_Thompson%2C_Parks_Canada_Research_%26_Survey_Vessel%2C_off_King_William_Island%2C_Canada%2C_2019.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/98/RV_David_Thompson%2C_Parks_Canada_Research_%26_Survey_Vessel%2C_off_King_William_Island%2C_Canada%2C_2019.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 755
     },
     {
       "article": "File:Ship's bell recovered from the HMS Erebus from Frankin's lost expedition, Nattilik Heritage Centre, Gjoa Haven, September 2019.jpg",
@@ -17448,6 +17904,18 @@ window.PAGE_IMAGES = {
       "width": 4032
     },
     {
+      "article": "File:William Bradford - Labrador Coast - 1965.234 - Cleveland Museum of Art.tiff",
+      "credit": "William Bradford",
+      "description": "",
+      "file": "William Bradford - Labrador Coast - 1965.234 - Cleveland Museum of Art.tiff",
+      "height": 3792,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:William_Bradford_-_Labrador_Coast_-_1965.234_-_Cleveland_Museum_of_Art.tiff",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/William_Bradford_-_Labrador_Coast_-_1965.234_-_Cleveland_Museum_of_Art.tiff/lossy-page1-960px-William_Bradford_-_Labrador_Coast_-_1965.234_-_Cleveland_Museum_of_Art.tiff.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/0f/William_Bradford_-_Labrador_Coast_-_1965.234_-_Cleveland_Museum_of_Art.tiff?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 6378
+    },
+    {
       "article": "File:Christian Krohg - Leiv Eirikson discovering America - Google Art Project.jpg",
       "credit": "Christian Krohg",
       "description": "",
@@ -17472,6 +17940,18 @@ window.PAGE_IMAGES = {
       "width": 1639
     },
     {
+      "article": "File:Viking House outside of Selfoss (29223622317).jpg",
+      "credit": "joiseyshowaa from Freehold, NJ, USA",
+      "description": "From their website: \"Ingólfsskáli Restaurant just is a short drive away from Selfoss. Named for Iceland's first settler, Ingólfur Arnarson, Ingólfskáli is located at the foot of mt. Ingólf (Ingólfsfja",
+      "file": "Viking House outside of Selfoss (29223622317).jpg",
+      "height": 2638,
+      "license": "CC BY-SA 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Viking_House_outside_of_Selfoss_(29223622317).jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Viking_House_outside_of_Selfoss_%2829223622317%29.jpg/960px-Viking_House_outside_of_Selfoss_%2829223622317%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/be/Viking_House_outside_of_Selfoss_%2829223622317%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3588
+    },
+    {
       "article": "File:Flateyjarbok Olaf Tryggvason.jpg",
       "credit": "Gilwellian",
       "description": "Flateyjarbók: Death of King Olaf II in battle of Stiklestad, miniatures of Olaf Tryggvason XIII-XIV Centuries",
@@ -17494,6 +17974,18 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/L%27Anse_aux_Meadows%2C_entrance_to_long_house.jpg/960px-L%27Anse_aux_Meadows%2C_entrance_to_long_house.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/L%27Anse_aux_Meadows%2C_entrance_to_long_house.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 3840
+    },
+    {
+      "article": "File:Tree rings, Cairn Wood, Craigantlet (February 2015) - geograph.org.uk - 4350210.jpg",
+      "credit": "Albert Bridge",
+      "description": "Tree rings, Cairn Wood, Craigantlet (February 2015)",
+      "file": "Tree rings, Cairn Wood, Craigantlet (February 2015) - geograph.org.uk - 4350210.jpg",
+      "height": 366,
+      "license": "CC BY-SA 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tree_rings,_Cairn_Wood,_Craigantlet_(February_2015)_-_geograph.org.uk_-_4350210.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Tree_rings%2C_Cairn_Wood%2C_Craigantlet_%28February_2015%29_-_geograph.org.uk_-_4350210.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Tree_rings%2C_Cairn_Wood%2C_Craigantlet_%28February_2015%29_-_geograph.org.uk_-_4350210.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 640
     }
   ],
   "voyager-missions-grand-tour": [
@@ -17584,6 +18076,18 @@ window.PAGE_IMAGES = {
       "width": 2800
     },
     {
+      "article": "File:Spectrum of the sun.jpg",
+      "credit": "Pixabay, Wikimedia, Teresa Gonzalez",
+      "description": "spectrum of mystery star",
+      "file": "Spectrum of the sun.jpg",
+      "height": 310,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Spectrum_of_the_sun.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/9/91/Spectrum_of_the_sun.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/91/Spectrum_of_the_sun.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 647
+    },
+    {
       "article": "File:Solar Orbiter’s widest high-res view of the Sun ESA508430.jpg",
       "credit": "European Space Agency",
       "description": "Five years into its mission, Solar Orbiter stuns again with this detailed view of the Sun. What you see is the Sun’s million-degree hot atmosphere, called the corona, as it looks in ultraviolet light.",
@@ -17630,6 +18134,18 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Pillars_of_creation_2014_HST_WFC3-UVIS_full-res_denoised.jpg/960px-Pillars_of_creation_2014_HST_WFC3-UVIS_full-res_denoised.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "url": "https://upload.wikimedia.org/wikipedia/commons/6/68/Pillars_of_creation_2014_HST_WFC3-UVIS_full-res_denoised.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 6780
+    },
+    {
+      "article": "File:Illustration of Colliding Neutron Stars (2005-grb050709-more-3).jpg",
+      "credit": "(Illustration: NASA/D.Berry)",
+      "description": "Illustration of Colliding Neutron Stars The most likely explanation for GRB050709 is that it was produced by a collision of two neutron stars, or a neutron star and a black hole. Such a collision woul",
+      "file": "Illustration of Colliding Neutron Stars (2005-grb050709-more-3).jpg",
+      "height": 510,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Illustration_of_Colliding_Neutron_Stars_(2005-grb050709-more-3).jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Illustration_of_Colliding_Neutron_Stars_%282005-grb050709-more-3%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Illustration_of_Colliding_Neutron_Stars_%282005-grb050709-more-3%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 756
     },
     {
       "article": "File:The Blue Marble, AS17-148-22727.jpg",
@@ -17706,6 +18222,18 @@ window.PAGE_IMAGES = {
       "width": 2400
     },
     {
+      "article": "File:042 Full Moon rising behind Chasseral during sunset Photo by Giles Laurent.jpg",
+      "credit": "Giles Laurent",
+      "description": "Full Moon rising behind Chasseral during sunset",
+      "file": "042 Full Moon rising behind Chasseral during sunset Photo by Giles Laurent.jpg",
+      "height": 5760,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:042_Full_Moon_rising_behind_Chasseral_during_sunset_Photo_by_Giles_Laurent.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/042_Full_Moon_rising_behind_Chasseral_during_sunset_Photo_by_Giles_Laurent.jpg/960px-042_Full_Moon_rising_behind_Chasseral_during_sunset_Photo_by_Giles_Laurent.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/042_Full_Moon_rising_behind_Chasseral_during_sunset_Photo_by_Giles_Laurent.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 8640
+    },
+    {
       "article": "File:Full moon partially obscured by atmosphere.jpg",
       "credit": "NASA",
       "description": "Original caption from NASA: \"S103-E-5037 (21 December 1999)--- Astronauts aboard the Space Shuttle Discovery recorded this rarely seen phenomenon of the full Moon partially obscured by the atmosphere ",
@@ -17716,6 +18244,18 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Full_moon_partially_obscured_by_atmosphere.jpg/960px-Full_moon_partially_obscured_by_atmosphere.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "url": "https://upload.wikimedia.org/wikipedia/commons/d/df/Full_moon_partially_obscured_by_atmosphere.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 3064
+    },
+    {
+      "article": "File:Apollo 11 Lunar Laser Ranging Experiment.jpg",
+      "credit": "NASA",
+      "description": "Lunar Laser Ranging Experiment with the stereo camera in the background (NASA image number AS11-40-5952). This Retroreflector was left on the Moon by astronauts on the Apollo 11 mission. Astronomers a",
+      "file": "Apollo 11 Lunar Laser Ranging Experiment.jpg",
+      "height": 2373,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Apollo_11_Lunar_Laser_Ranging_Experiment.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Apollo_11_Lunar_Laser_Ranging_Experiment.jpg/960px-Apollo_11_Lunar_Laser_Ranging_Experiment.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/08/Apollo_11_Lunar_Laser_Ranging_Experiment.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2349
     }
   ],
   "william-harvey-heart-1628": [
@@ -18212,6 +18752,18 @@ window.PAGE_IMAGES = {
       "width": 1126
     },
     {
+      "article": "File:Ming Porcelain, Yongle Reign 19.jpg",
+      "credit": "Gary Lee Todd, Ph.D.",
+      "description": "Special Exhibit of Porcelain from Yongle Reign of Ming Dynasty, Palace Museum, Taipei, Taiwan. Complete indexed photo collection at WorldHistoryPics.com.",
+      "file": "Ming Porcelain, Yongle Reign 19.jpg",
+      "height": 3456,
+      "license": "CC0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ming_Porcelain,_Yongle_Reign_19.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Ming_Porcelain%2C_Yongle_Reign_19.jpg/960px-Ming_Porcelain%2C_Yongle_Reign_19.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Ming_Porcelain%2C_Yongle_Reign_19.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 5184
+    },
+    {
       "article": "File:Tribute Giraffe with Attendant cropped.jpg",
       "credit": "Shen Du (沈度, 1357–1434)Note: In contrast to the other references, the…",
       "description": "On 20 September 1414, Bengali envoys presented a tribute giraffe in the name of King Saif Al-Din Hamzah Shah of Bengal (r. 1410–12) to the Yongle Emperor of Ming China (r. 1402–24). The Yongle Emperor",
@@ -18234,6 +18786,18 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Three_giraffes_01.jpg/960px-Three_giraffes_01.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "url": "https://upload.wikimedia.org/wikipedia/commons/8/89/Three_giraffes_01.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 4256
+    },
+    {
+      "article": "File:Nanjing Treasure Boat - P1070978.JPG",
+      "credit": "User:Vmenkov",
+      "description": "A full-size model of a \"middle-sized treasure boat\" (63.25 m long) of the Zheng He fleet at the Treasure Boat Shipyard site in Nanjing. Build ca. 2005 from concrete, lined with wooden planks.",
+      "file": "Nanjing Treasure Boat - P1070978.JPG",
+      "height": 1920,
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nanjing_Treasure_Boat_-_P1070978.JPG",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Nanjing_Treasure_Boat_-_P1070978.JPG/960px-Nanjing_Treasure_Boat_-_P1070978.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/79/Nanjing_Treasure_Boat_-_P1070978.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2560
     }
   ]
 };
