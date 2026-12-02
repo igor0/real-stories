@@ -8469,16 +8469,10 @@ window.STORIES = [
       "For many hundreds of years, nobody could read them.",
       "Then soldiers found a stone with writing in three kinds of script.",
       "One kind was Greek, which scholars could read!",
+      "The names of kings were inside little ovals. That gave the first clues!",
       "A young man named Champollion worked on the puzzle for years.",
-      "He figured it out! Now we can read hieroglyphs."
-    ],
-    "story": [
-      "The walls of ancient Egyptian temples and tombs are covered in hieroglyphs: little pictures of birds, eyes, snakes, feet and reeds. For more than three thousand years, Egyptians wrote with them. But by about AD 400, the last people who could read them were gone. For fourteen hundred years, nobody in the world could understand a single word.",
-      "In July 1799, French soldiers who had invaded Egypt under Napoleon were rebuilding an old fort near the town of Rashid, which Europeans called Rosetta. In the wall they found a large slab of dark stone covered in writing. An officer named Pierre-François Bouchard realized it might be important.",
-      "The stone had the same message written three times, in three different scripts: hieroglyphs at the top; Demotic, the everyday handwriting of Egypt, in the middle; and ancient Greek at the bottom. Scholars could read Greek. It turned out to be a decree from 196 BC about honoring a young king, Ptolemy V. If the same words were in all three scripts, then the Greek could be used as a key to unlock the others.",
-      "It was still a fiendish puzzle. The British took the stone, which is now in the British Museum in London, and copies were sent to scholars across Europe. An English scientist, Thomas Young, made important progress. He worked out that some hieroglyphs inside oval rings, called cartouches, spelled the names of kings.",
-      "A young Frenchman named Jean-François Champollion had been fascinated by Egypt since he was a boy, and he had learned many languages, including Coptic, a late form of the Egyptian language still used in church services. Comparing royal names like Ptolemy and Cleopatra, he worked out the sounds of many signs. Then he realized the key secret: hieroglyphs were a mix. Some signs stood for sounds, like letters, and others stood for whole ideas.",
-      "On September 14, 1822, Champollion reportedly rushed into his brother’s office, shouted \"Je tiens l’affaire!\", \"I’ve got it!\", and fainted. Soon he could read whole hieroglyphic texts. The voices of ancient Egypt could be heard again. Today, \"a Rosetta Stone\" means any key that unlocks a mystery."
+      "When he figured it out, he shouted “I’ve got it!”, and fainted!",
+      "Now we can read hieroglyphs."
     ],
     "connectsTo": [
       "rosetta-and-philae-comet-landing-2014",
@@ -8512,11 +8506,27 @@ window.STORIES = [
         "File:Greek Script from Rosetta Stone (36536704245).jpg"
       ],
       [
+        "File:Cartouche Ptolemy XII Kom Ombo.jpg"
+      ],
+      [
         "File:Leon Cogniet - Jean-Francois Champollion.jpg"
+      ],
+      [
+        "File:Champollion table.jpg"
       ],
       [
         "File:Edfu cartouche Cleopatra 2.JPG"
       ]
+    ],
+    "grown": [
+      "The walls of ancient Egyptian temples and tombs are covered in hieroglyphs: little pictures of birds, eyes, snakes, feet and reeds. For more than three thousand years, Egyptians wrote with them.",
+      "But by about AD 400, the last people who could read them were gone. For fourteen hundred years, nobody in the world could understand a single word. Some scholars guessed the pictures were secret symbols full of hidden wisdom.",
+      "In July 1799, French soldiers who had invaded Egypt were rebuilding an old fort near the town of Rashid, which Europeans called Rosetta. In the wall they found a large slab of dark stone covered in writing. It had the same message written three times, in three scripts: hieroglyphs at the top; Demotic, the everyday handwriting of Egypt, in the middle; and ancient Greek at the bottom.",
+      "Scholars could read Greek. It was a decree from 196 BC about honoring a young king, Ptolemy V. If the same words were in all three scripts, the Greek could be used as a key to unlock the others. The British took the stone, which is now in the British Museum in London, and copies were sent to scholars across Europe.",
+      "It was still a fiendish puzzle. An English scientist, Thomas Young, worked out that some hieroglyphs inside oval rings, called cartouches, spelled the names of kings, like Ptolemy.",
+      "A young Frenchman named Jean-François Champollion had been fascinated by Egypt since he was a boy, and had learned many languages, including Coptic, a late form of the Egyptian language. Comparing royal names like Ptolemy and Cleopatra, he worked out the sounds of many signs. Then he realized the key secret: some signs stood for sounds, like letters, and others for whole ideas.",
+      "On September 14, 1822, Champollion reportedly rushed into his brother’s office, shouted \"Je tiens l’affaire!\", \"I’ve got it!\", and fainted from excitement. Soon he could read whole hieroglyphic texts.",
+      "The voices of ancient Egypt could be heard again: their prayers, stories, letters and lists. Today, \"a Rosetta Stone\" means any key that unlocks a mystery."
     ]
   },
   {
@@ -8531,15 +8541,9 @@ window.STORIES = [
       "People wondered: was Troy real, or just a story?",
       "A man named Schliemann started digging in a big hill in Turkey.",
       "He found many cities, one on top of another, like layers of a cake!",
+      "He found gold, and called it the treasure of Troy’s king. But it was much older!",
+      "Later diggers worked slowly and carefully. One city had strong walls, and had been burned.",
       "Today, you can walk among the walls of Troy."
-    ],
-    "story": [
-      "Almost three thousand years ago, the Greek poet Homer told the story of the Trojan War in a long poem called the Iliad. It tells of the great walled city of Troy, besieged by Greek heroes for ten years, of brave Hector and swift Achilles. Another story tells how the Greeks finally got into the city by hiding soldiers inside a giant wooden horse. For a long time, many scholars thought Troy was only a legend.",
-      "Heinrich Schliemann was a German businessman who had grown rich trading. He loved Homer and was determined to find Troy. In 1868 he traveled to Turkey. There, Frank Calvert, a British man who lived in the area and owned part of the land, had already become convinced that Troy lay under a big mound called Hisarlik, near the coast. He had even dug a little there himself.",
-      "In 1871, Schliemann began digging at Hisarlik with large teams of workers. He was in a hurry to reach the Troy of Homer, which he believed would be at the bottom. He cut a huge trench right through the mound, destroying a lot of the upper layers as he went, which upset later archaeologists.",
-      "He found that the mound was made of many cities, built one on top of another over thousands of years, like layers of a cake. In 1873 he announced he had found \"Priam’s Treasure,\" a collection of gold jewelry, cups and weapons, named after the king of Troy in the Iliad. His wife Sophia was photographed wearing some of the jewelry. But the treasure turned out to be about a thousand years older than Homer’s Troy, and some people doubted his stories about how he found it.",
-      "Later archaeologists, digging more carefully, counted at least nine main cities in the mound. One of them, which they call Troy VI or VIIa, from around 1200 BC, was a large, strong city with mighty walls, and some show signs of fire and destruction. Many archaeologists think it might be the city behind Homer’s story, though no one can be sure the Trojan War really happened as the poem tells it.",
-      "Schliemann made mistakes and sometimes stretched the truth. But he showed that the world of Homer’s stories had a real place behind it. Today, Troy is a World Heritage Site in Turkey, and visitors can walk among its ancient walls, and see a big wooden horse built for tourists."
     ],
     "connectsTo": [
       "antikythera-mechanism-1901",
@@ -8575,8 +8579,24 @@ window.STORIES = [
         "File:Walls of Troy (2).jpg"
       ],
       [
+        "File:Priam's treasure (r).jpg"
+      ],
+      [
+        "File:Walls of Troy (3).jpg"
+      ],
+      [
         "File:Troy ramp 2665.jpg"
       ]
+    ],
+    "grown": [
+      "Almost three thousand years ago, the Greek poet Homer told the story of the Trojan War in a long poem called the Iliad. It tells of the great walled city of Troy, besieged by Greek heroes for ten years.",
+      "Another story tells how the Greeks finally got into the city: they built a giant wooden horse, hid soldiers inside, and pretended to sail away. The Trojans pulled the horse into the city as a prize. At night, the soldiers climbed out and opened the gates.",
+      "For a long time, many scholars thought Troy was only a legend, like the gods and monsters in the same stories.",
+      "Heinrich Schliemann was a German businessman who had grown rich trading. He loved Homer and was determined to find Troy. A British man who lived in Turkey, Frank Calvert, had become convinced that Troy lay under a big mound called Hisarlik, and showed him. In 1871, Schliemann began digging there with large teams of workers. He was in a hurry, and cut a huge trench right through the mound, destroying a lot as he went.",
+      "He found that the mound was made of many cities, built one on top of another over thousands of years, like layers of a cake. When a city was destroyed, people leveled the ruins and built again on top.",
+      "In 1873 he announced he had found \"Priam’s Treasure\", a collection of gold jewelry, cups and weapons, named after the king of Troy in the Iliad. His wife Sophia was photographed wearing some of it. But the treasure turned out to be about a thousand years older than Homer’s Troy, and some people doubted his stories about how he found it.",
+      "Later archaeologists, digging more carefully, counted at least nine main cities in the mound. One of them, from around 1200 BC, was a large city with mighty walls, and shows signs of fire and destruction. Many archaeologists think it might be the city behind Homer’s story, though no one can be sure the Trojan War really happened as the poem tells it.",
+      "Schliemann made mistakes and sometimes stretched the truth. But he showed that the world of Homer’s stories had a real place behind it. Today Troy is a World Heritage Site, and visitors can walk among its ancient walls, and climb a big wooden horse built for tourists."
     ]
   },
   {
@@ -8587,19 +8607,13 @@ window.STORIES = [
     "when": "1901",
     "kids": [
       "Long ago, divers looking for sponges found an old shipwreck.",
-      "They brought up statues from the bottom of the sea.",
+      "A diver came up shaking: he’d seen people on the sea floor! But they were statues.",
       "They also found a lumpy green rock.",
       "Inside were tiny gear wheels!",
+      "Scientists X-rayed it, and found dozens of gears, and tiny writing inside!",
       "It was a machine for showing the Sun, Moon, and stars.",
+      "Turn the handle, and it showed eclipses, and even when the Olympic Games were!",
       "It’s more than 2,000 years old, the oldest computer ever found!"
-    ],
-    "story": [
-      "In the spring of 1900, Greek sponge divers sailing home from North Africa were caught in a storm and sheltered near the small island of Antikythera, between Crete and mainland Greece. When the weather cleared, one diver, Elias Stadiatis, went down to look for sponges. He came up shaking, saying he had seen a heap of dead bodies on the seabed. They turned out to be bronze and marble statues, lying around the wreck of an ancient Roman-era ship.",
-      "Over the next year, with help from the Greek navy, the divers brought up treasures: bronze and marble statues, glass bowls, pottery and coins. Diving in those days was very dangerous, wearing heavy suits and breathing air pumped from the surface, and one diver died.",
-      "Among the finds was a shapeless lump of corroded bronze and wood, about the size of a shoebox, that nobody paid much attention to. In May 1902, an archaeologist named Valerios Stais noticed that it had cracked open, and inside he saw a gear wheel, with tiny triangular teeth.",
-      "No one had thought the ancient Greeks could make anything like it. Over the next century, scientists studied it with X-rays and, in 2005, with powerful CT scanners that let them see inside the fragments in 3D. They counted at least thirty bronze gears, some with more than two hundred teeth, and found thousands of tiny letters of instructions engraved inside.",
-      "It turned out to be an astronomical calculator, made about 2,100 years ago, perhaps based on ideas from the astronomer Hipparchus or the inventor Archimedes. By turning a handle, you could see on its dials where the Sun and Moon would be in the sky on any date, the phase of the Moon, and when eclipses would happen. It probably also showed the planets. One dial even showed the four-year cycle of the Olympic Games.",
-      "The Antikythera Mechanism is often called the world’s oldest known computer. Nothing as complex has been found from the next thousand years. It is now in the National Archaeological Museum in Athens, and scientists are still working out its secrets."
     ],
     "connectsTo": [
       "discovery-of-x-rays-rontgen-1895",
@@ -8628,11 +8642,27 @@ window.STORIES = [
         "File:Antikythera Fragment A (Front).webp"
       ],
       [
+        "File:41598 2021 84310 Fig4 HTML.jpg"
+      ],
+      [
         "File:Antikythera model front panel Mogi Vicentini 2007.JPG"
+      ],
+      [
+        "File:Reconstruction of the Antikythera mechanism (7751351552).jpg"
       ],
       [
         "File:Archäologisches Nationalmuseum Athen.jpg"
       ]
+    ],
+    "grown": [
+      "In the spring of 1900, Greek sponge divers sailing home were caught in a storm and sheltered near the small island of Antikythera, between Crete and mainland Greece. When the weather cleared, one diver went down to look for sponges.",
+      "He came up shaking, saying he had seen a heap of dead bodies on the seabed. They turned out to be bronze and marble statues, lying around the wreck of an ancient ship. Over the next year, the divers brought up statues, glass bowls, pottery and coins. Diving then was very dangerous, in heavy suits with air pumped from above.",
+      "Among the finds was a shapeless lump of corroded bronze and wood, about the size of a shoebox, that nobody paid much attention to.",
+      "In 1902, an archaeologist noticed that it had cracked open, and inside he saw a gear wheel, with tiny triangular teeth. No one had thought the ancient Greeks could make anything like it.",
+      "Over the next century, scientists studied it with X-rays, and in 2005 with powerful scanners that could see inside the fragments in 3D. They counted about thirty bronze gears, some with more than two hundred teeth, and found thousands of tiny engraved letters: the machine’s instruction manual.",
+      "It turned out to be an astronomical calculator, made about 2,100 years ago. By turning a handle, you could see on its dials where the Sun and Moon would be in the sky on any date, and the phase of the Moon. It probably showed the planets too.",
+      "It could predict when eclipses would happen. One dial even showed the four-year cycle of the Olympic Games and other athletic contests. Scientists and clockmakers have built working copies to understand how it worked.",
+      "The Antikythera Mechanism is often called the world’s oldest known computer. Nothing as complex has been found from the next thousand years. It is now in the National Archaeological Museum in Athens, and scientists are still working out its secrets."
     ]
   },
   {
@@ -8644,18 +8674,12 @@ window.STORIES = [
     "kids": [
       "High in the mountains of Peru, the Incas built a city on a mountaintop.",
       "Their stone walls fit together perfectly.",
+      "In earthquakes, the stones bounce, and settle back into place!",
+      "Stone channels brought spring water to sixteen fountains.",
       "Later, people left, and the jungle grew over it.",
       "Local farmers knew it was there.",
-      "In 1911, a local boy led an explorer up to see it.",
+      "In 1911, a farmer and a local boy led an explorer up to see it.",
       "Now, people from all over the world come to visit!"
-    ],
-    "story": [
-      "High in the Andes mountains of Peru, on a narrow ridge between two peaks, far above the roaring Urubamba River, lies Machu Picchu. It was built by the Incas around 1450, probably as a royal estate for the emperor Pachacuti, a mountain retreat where he and his court could stay. It had palaces, temples, fountains, houses and hundreds of stepped farming terraces clinging to the steep slopes.",
-      "Its stone walls are a marvel. Inca masons shaped big granite blocks so carefully that they fit together without mortar, so tightly that you can’t slip a knife blade between them. When earthquakes shake the ground, the stones bounce and settle back into place. Channels carried spring water through the city to sixteen stone fountains, one after another.",
-      "Machu Picchu was used for less than a hundred years. After the Spanish conquered the Inca Empire in the 1530s, it was abandoned. Remarkably, the Spanish never found it, so it was never looted or destroyed. Over the centuries the jungle grew over much of it.",
-      "Local farmers knew it was there. A few families even lived and farmed on its terraces. But the outside world knew almost nothing about it.",
-      "In July 1911, an American explorer and teacher named Hiram Bingham was searching for the last Inca strongholds. A local farmer, Melchor Arteaga, offered to guide him up the steep mountainside in pouring rain, for a small payment. At the top, a family farming there sent a young boy, Pablito Alvarez, to lead Bingham to the ruins. Bingham was amazed by the beautiful walls appearing out of the jungle.",
-      "Bingham came back with expeditions to clear the site and study it, and photographs of Machu Picchu in National Geographic magazine made it famous around the world. He took thousands of objects back to Yale University in the United States; after a long dispute, they were returned to Peru in 2011 and 2012. Today, Machu Picchu is one of the most famous places on Earth. In 2007 it was voted one of the New Seven Wonders of the World."
     ],
     "connectsTo": [
       "inca-empire-chasquis-and-atahualpa",
@@ -8678,17 +8702,33 @@ window.STORIES = [
         "File:Machu Picchu, Perú, 2015-07-30, DD 43.JPG"
       ],
       [
+        "File:Cusco Piedra de los doce angulos.jpg"
+      ],
+      [
+        "File:079 Fountain Machu Picchu Peru 2337 (14976819640).jpg"
+      ],
+      [
         "File:Peru Machu Picchu Sunrise.jpg"
       ],
       [
         "File:Llama on Machu Picchu.jpg"
       ],
       [
-        "File:Hiram Bingham 1912 at Machu Picchu (cropped).jpg"
+        "File:Machu Picchu.png"
       ],
       [
         "File:Peru Machu Picchu Sunrise 2.jpg"
       ]
+    ],
+    "grown": [
+      "High in the Andes mountains of Peru, on a narrow ridge between two peaks, far above a roaring river, lies Machu Picchu. It was built by the Incas around 1450, probably as a royal estate for the emperor Pachacuti, with palaces, temples, houses and hundreds of stepped farming terraces clinging to the steep slopes.",
+      "Its stone walls are a marvel. Inca masons shaped big granite blocks so carefully that they fit together without any mortar, so tightly that you can’t slip a knife blade between them.",
+      "Peru has many earthquakes. Because the blocks are not glued together, and the walls lean slightly inward, when the ground shakes the stones jiggle and settle back into place. Walls built later by the Spanish have often fallen down, while the Inca walls still stand.",
+      "Inca engineers brought water from a mountain spring in a stone channel, down through the city to sixteen stone fountains, one after another. The first fountain was next to the emperor’s house, so he got the cleanest water.",
+      "Machu Picchu was used for less than a hundred years. After the Spanish conquered the Inca Empire in the 1530s, it was abandoned. Remarkably, the Spanish never found it, so it was never looted or destroyed. Over the centuries the forest grew over much of it.",
+      "Local farmers knew it was there. A few families even lived and farmed on its terraces. But the outside world knew almost nothing about it.",
+      "In July 1911, an American explorer named Hiram Bingham was searching for the last Inca strongholds. A local farmer, Melchor Arteaga, guided him up the steep mountainside in pouring rain. At the top, a family farming there sent a young boy, Pablito Alvarez, to lead Bingham to the ruins. Bingham came back to study it, and his photographs made it famous around the world.",
+      "Bingham took thousands of objects back to Yale University in the United States; after a long dispute, they were returned to Peru in 2011 and 2012. Today, Machu Picchu is one of the most famous places on Earth, and visitors share it with the llamas that graze on its terraces."
     ]
   },
   {
@@ -8700,18 +8740,12 @@ window.STORIES = [
     "kids": [
       "Kings of Egypt were buried with treasures, in secret tombs.",
       "Robbers found most of them. But one tomb was still hidden.",
+      "Howard Carter searched for years. Then he had money for just one more try.",
       "Workers found a stone step, then stairs going down.",
-      "Howard Carter peeked in: \"I see wonderful things!\"",
+      "Carter peeked in with a candle: “I see wonderful things!”",
       "Inside were golden treasures for a young king named Tutankhamun.",
+      "There were 5,000 things, even toys and board games! It took ten years to sort them.",
       "His beautiful golden mask is in a museum today."
-    ],
-    "story": [
-      "The pharaohs of ancient Egypt were buried with treasures to take into the afterlife. Many were buried in tombs cut into the rock of the Valley of the Kings, near the city of Luxor. But almost all of those tombs had been broken into and robbed, often in ancient times.",
-      "A British archaeologist named Howard Carter believed that one king’s tomb was still missing: Tutankhamun, a young pharaoh who ruled about 3,300 years ago and died at about nineteen. For years, paid by a wealthy Englishman, Lord Carnarvon, Carter searched the valley, moving tons of rubble and finding almost nothing. In 1922, Lord Carnarvon told him there was money for just one more season.",
-      "On November 4, 1922, just days into that last season, a water boy, according to one story, or a workman, uncovered a stone step cut into the rock. Workers cleared a staircase of sixteen steps leading down to a sealed doorway. Carter covered it back up and sent a telegram to Lord Carnarvon in England, who hurried to Egypt.",
-      "On November 26, Carter made a small hole in the second sealed door, held up a candle, and peered in. Hot air rushed out, making the flame flicker. As his eyes adjusted, details emerged from the darkness: strange animals, statues and gold, everywhere the glint of gold. Lord Carnarvon asked, \"Can you see anything?\" Carter replied, \"Yes, wonderful things.\"",
-      "The tomb held more than five thousand objects: golden couches shaped like animals, chariots, a golden throne, jewelry, weapons, toys, board games, food, and even a lock of his grandmother’s hair. It took Carter and his team about ten years to record and remove everything carefully. In 1925 they opened the king’s nested coffins. The innermost one was made of solid gold, and on the young king’s head was a gold mask with blue stripes of glass and lapis lazuli.",
-      "Tutankhamun was not one of Egypt’s greatest pharaohs. He is famous because his tomb, small and hidden under rubble from later tombs, was almost untouched. When Lord Carnarvon died a few months after the opening, newspapers made up stories about a \"mummy’s curse,\" but there was no curse: Carter lived for many more years. Today Tutankhamun’s treasures are in the Grand Egyptian Museum near the pyramids of Giza."
     ],
     "connectsTo": [
       "deir-el-medina-workers-strike",
@@ -8734,6 +8768,9 @@ window.STORIES = [
         "File:Tourists outside Tutankhamun's tomb, February 1923.jpg"
       ],
       [
+        "File:Thebes, Luxor, Egypt, Valley of the Kings from above.jpg"
+      ],
+      [
         "File:Tut-ench-Amun - ein agyptisches Konigsgrab Bd. 1 1924 (151709708).jpg"
       ],
       [
@@ -8743,8 +8780,21 @@ window.STORIES = [
         "File:Tutankhamun throne 3.jpg"
       ],
       [
+        "File:Senet game pieces (Tutankhamun).jpg"
+      ],
+      [
         "File:Mask of Tutankhamun in 2025.jpg"
       ]
+    ],
+    "grown": [
+      "The pharaohs of ancient Egypt were buried with treasures to take into the afterlife. Many were buried in tombs cut into the rock of the Valley of the Kings, near the city of Luxor.",
+      "But almost all of those tombs had been broken into and robbed, often in ancient times. A British archaeologist named Howard Carter believed that one king’s tomb was still missing: Tutankhamun, a young pharaoh who ruled about 3,300 years ago and died at about nineteen.",
+      "For years, paid by a wealthy Englishman, Lord Carnarvon, Carter searched the valley, moving tons of rubble and finding almost nothing. In 1922, Lord Carnarvon told him there was money for just one more season.",
+      "On November 4, 1922, just days into that last season, a workman uncovered a stone step cut into the rock. Workers cleared a staircase of sixteen steps leading down to a sealed doorway. Carter covered it back up and sent a telegram to Lord Carnarvon in England, who hurried to Egypt.",
+      "On November 26, Carter made a small hole in the second sealed door, held up a candle, and peered in. Hot air rushed out, making the flame flicker. As his eyes adjusted, details emerged from the darkness: strange animals, statues and gold, everywhere the glint of gold. Lord Carnarvon asked, \"Can you see anything?\" Carter replied, \"Yes, wonderful things.\"",
+      "Tutankhamun was not one of Egypt’s greatest pharaohs. He is famous because his tomb, small and hidden under rubble from later tombs, was almost untouched. In 1925 they opened the king’s nested coffins. The innermost one was made of solid gold.",
+      "The tomb held more than five thousand objects: golden couches shaped like animals, chariots, a golden throne, jewelry, weapons, clothes, toys, board games, food, and even a lock of his grandmother’s hair. It took Carter and his team about ten years to record and remove everything carefully.",
+      "On the young king’s head was a gold mask with blue stripes of glass and the blue stone lapis lazuli. Newspapers made up stories about a \"mummy’s curse\", but there was no curse: Carter lived for many more years. Today Tutankhamun’s treasures are in the Grand Egyptian Museum near the pyramids of Giza."
     ]
   },
   {
@@ -8759,15 +8809,8 @@ window.STORIES = [
       "It was the shape of a giant ship, buried in the sand!",
       "Inside were treasures for a king.",
       "There was even a helmet with a face mask!",
+      "A war was coming, so the treasures were hidden in an underground train tunnel.",
       "Today, you can see the treasures in a museum."
-    ],
-    "story": [
-      "In Suffolk, in the east of England, there is a place called Sutton Hoo, with a group of low, grassy mounds overlooking a river. The land belonged to a widow named Edith Pretty. She wondered what might be inside the mounds, and in 1938 she hired a local self-taught archaeologist, Basil Brown, to dig into them.",
-      "Basil Brown had left school at twelve, but he had taught himself astronomy, geology and archaeology, and he was very skillful. In 1939, he began digging into the biggest mound. He soon found iron rivets, the kind used to hold the planks of a wooden ship together, still in neat rows.",
-      "The wood of the ship had rotted away completely over 1,300 years, but it had left its exact shape as a \"ghost\" in the sand: dark stains where the planks had been, with the iron rivets still in place. Brown carefully uncovered it with a trowel and even a paintbrush. It was a ship about 27 meters long, which had been dragged up from the river and buried in a trench, with a burial chamber in the middle.",
-      "As news spread, expert archaeologists arrived and took over the digging of the chamber. They found an astonishing treasure: a magnificent iron helmet decorated with bronze, with a face mask; gold buckles and shoulder clasps decorated with garnets; a sword; a shield; silver bowls from the eastern Mediterranean; drinking horns; and coins from France. It was the richest burial ever found in Britain.",
-      "There was no body left, because the acidic sandy soil had dissolved it. But most experts think it was the grave of Raedwald, a king of the East Angles, who died around 624. The treasures showed that the so-called Dark Ages in England were not so dark after all: these people were skilled craftsmen who traded across Europe.",
-      "The discovery came just weeks before the Second World War began, and the treasures were hidden for safety in a London Underground tunnel. Edith Pretty generously gave them all to the nation. Today they are in the British Museum, and the helmet, rebuilt from hundreds of rusty fragments, is one of the most famous objects in Britain."
     ],
     "connectsTo": [],
     "sources": [
@@ -8796,8 +8839,20 @@ window.STORIES = [
         "File:Replica of Sutton Hoo helmet - geograph.org.uk - 7020637.jpg"
       ],
       [
+        "File:Aldwych tube station when open.jpg"
+      ],
+      [
         "File:British Museum Great Court, London, UK - Diliff.jpg"
       ]
+    ],
+    "grown": [
+      "In Suffolk, in the east of England, there is a place called Sutton Hoo, with a group of low, grassy mounds overlooking a river. The land belonged to a widow named Edith Pretty. She wondered what might be inside the mounds, and in 1938 she hired a local self-taught archaeologist, Basil Brown, to dig into them.",
+      "Basil Brown had left school at twelve, but he had taught himself astronomy, geology and archaeology, and he was very skillful. In 1939, he began digging into the biggest mound. He soon found iron rivets, the kind used to hold the planks of a wooden ship together, still in neat rows.",
+      "The wood of the ship had rotted away completely over 1,300 years, but it had left its exact shape as a \"ghost\" in the sand: dark stains where the planks had been, with the rivets still in place. Brown carefully uncovered it with a trowel and even a paintbrush. It was a ship about 27 meters long, dragged up from the river and buried, with a burial chamber in the middle.",
+      "Expert archaeologists arrived and dug the chamber. They found an astonishing treasure: gold buckles and shoulder clasps decorated with red garnets, a sword, a shield, silver bowls from the eastern Mediterranean, drinking horns and coins from France. It was the richest burial ever found in Britain. Most experts think it was the grave of Raedwald, a king of the East Angles, who died around 624.",
+      "There was a magnificent iron helmet, decorated with bronze, with a face mask, but it had been crushed into hundreds of rusty pieces. Experts spent years putting it back together like a jigsaw puzzle. The treasures showed that the so-called Dark Ages in England were not so dark after all: these people were skilled craftsmen who traded across Europe.",
+      "The discovery came just weeks before the Second World War began. For safety, the treasures were hidden in a London Underground tunnel until the war was over. Edith Pretty generously gave them all to the nation.",
+      "Today they are in the British Museum, and the helmet is one of the most famous objects in Britain. At Sutton Hoo, you can walk among the mounds, and climb a tower to look down on them."
     ]
   },
   {
@@ -8812,15 +8867,9 @@ window.STORIES = [
       "The walls were covered with paintings of animals!",
       "People painted them more than 17,000 years ago!",
       "They used colors made from rocks, and their fingers.",
+      "The boys told their teacher. Experts came, and couldn’t believe their eyes.",
+      "So many visitors came that their breath made mold grow. The cave had to close.",
       "To keep the paintings safe, people now visit a copy of the cave."
-    ],
-    "story": [
-      "On September 8, 1940, an eighteen-year-old named Marcel Ravidat was walking in the woods on a hill above the town of Montignac, in southwest France, with his dog, Robot. The dog ran over to a hole left where a tree had fallen. Marcel had heard local legends of a secret tunnel that led to treasure. He took a look, then decided to come back better prepared.",
-      "On September 12, he came back with three friends, Jacques Marsal, Georges Agnel and Simon Coencas, aged between thirteen and sixteen. They widened the hole, slid down a steep shaft, and found themselves in the dark, with only a little oil lamp. As they lifted the lamp, they saw them: paintings of animals all over the walls and ceiling. Huge black bulls, red cows, horses, deer, and even a strange spotted creature, seeming to run and leap in the flickering light.",
-      "The boys promised to keep it a secret, and came back the next days to explore further. Then they told their teacher, Léon Laval, who called in experts. One of them, the priest and prehistory expert Henri Breuil, called it \"the Sistine Chapel of prehistory.\"",
-      "The paintings were made about 17,000 years ago, during the last Ice Age, by people who hunted the animals they painted. There are about six hundred paintings and about fifteen hundred engravings. The artists made paints from minerals, like red and yellow ochre and black manganese, ground into powder. They painted with their fingers, with pads of moss or fur, and by blowing paint through hollow bones. They used the bumps of the cave walls to make the animals look rounded and alive, and worked by the light of little stone lamps burning animal fat. Some paintings are high up, so they must have built scaffolding.",
-      "After the war, the cave was opened to visitors, and more than a thousand people a day came. But their breath, the warmth of their bodies, and the lights caused green mold and white crystals to grow on the walls, threatening the paintings. In 1963 the cave was closed to the public forever.",
-      "So that people can still see the art, exact copies have been built nearby, called Lascaux II and Lascaux IV, with every painting carefully reproduced. Jacques Marsal became one of the cave’s guardians and spent much of his life looking after it."
     ],
     "connectsTo": [
       "michelangelo-and-sistine-ceiling",
@@ -8852,8 +8901,24 @@ window.STORIES = [
         "File:Red Ochre 2.jpg"
       ],
       [
+        "File:Montignac.jpg"
+      ],
+      [
+        "File:Montignac - Grotte de Lascaux - PA00082696 - 001.jpg"
+      ],
+      [
         "File:Lascaux II, Salle des taureaux-4970.jpg"
       ]
+    ],
+    "grown": [
+      "On September 8, 1940, an eighteen-year-old named Marcel Ravidat was walking in the woods on a hill above the town of Montignac, in southwest France, with his dog, Robot. The dog ran over to a hole left where a tree had fallen. Marcel had heard legends of a secret tunnel that led to treasure.",
+      "On September 12, he came back with three younger friends. They widened the hole, slid down a steep shaft, and found themselves in the dark, with only a little oil lamp.",
+      "As they lifted the lamp, they saw them: paintings of animals all over the walls and ceiling. Huge black bulls, red cows, horses, deer, and even a strange spotted creature, seeming to run and leap in the flickering light.",
+      "The paintings were made about 17,000 years ago, during the last Ice Age, by people who hunted the animals they painted. There are about six hundred paintings and fifteen hundred engravings. They used the bumps of the cave walls to make the animals look rounded and alive, and worked by the light of little stone lamps burning animal fat. Some paintings are high up, so they must have built scaffolding.",
+      "The artists made paints from minerals, like red and yellow ochre and black manganese, ground into powder. They painted with their fingers, with pads of moss or fur, and by blowing paint through hollow bones.",
+      "The boys promised to keep it a secret, and explored for a few days. Then they told their teacher, who called in experts. One of them, a priest who studied prehistory, called it \"the Sistine Chapel of prehistory\".",
+      "After the war, the cave was opened to visitors, and more than a thousand people a day came. But their breath, the warmth of their bodies, and the lights caused green mold and white crystals to grow on the walls, threatening the paintings. In 1963 the cave was closed to the public forever.",
+      "So that people can still see the art, exact copies have been built nearby, with every painting carefully reproduced. One of the four boys, Jacques Marsal, became one of the cave’s guardians and spent much of his life looking after it."
     ]
   },
   {
@@ -8867,16 +8932,9 @@ window.STORIES = [
       "A young shepherd threw a stone into a cave, and heard something break.",
       "Inside were old clay jars, with scrolls inside them!",
       "The scrolls were about 2,000 years old.",
+      "In other caves, there were thousands of tiny pieces, like a giant jigsaw puzzle!",
       "They had copies of very old books, written very carefully.",
       "Today, they are kept in a museum with a roof shaped like a jar lid."
-    ],
-    "story": [
-      "The Dead Sea, between Israel, the West Bank and Jordan, is the lowest place on land on Earth, and so salty that people float in it. Along its western shore rise dry, rocky cliffs, full of caves.",
-      "In late 1946 or early 1947, a young Bedouin shepherd named Muhammad edh-Dhib was looking for a lost goat near a place called Qumran. He threw a stone into a cave opening in the cliff and heard something break, like pottery. When he and his cousins climbed in later, they found tall clay jars, and inside some of them were rolled-up scrolls wrapped in linen.",
-      "The shepherds didn’t know what they had. They sold the scrolls to an antiques dealer in Bethlehem, and from there they passed to scholars. One of them, a professor named Eleazar Sukenik, realized they were extremely old. In the following years, archaeologists and Bedouin searched the other caves of the area, and found pieces of about nine hundred scrolls in eleven caves, many of them in tens of thousands of tiny fragments.",
-      "The scrolls were written mostly about two thousand years ago, between about 250 BC and AD 68, in Hebrew, Aramaic and Greek, on animal skin and papyrus. Many are copies of books of the Hebrew Bible, a thousand years older than any copies known before. One, the Great Isaiah Scroll, is more than seven meters long and almost complete. Others are rules, hymns, calendars and writings of a Jewish community of that time.",
-      "When scholars compared them with later copies, they found that the texts had been copied with remarkable care over a thousand years, with mostly small differences. The scrolls also taught historians a great deal about Jewish life and beliefs at the time of the Second Temple in Jerusalem.",
-      "The very dry desert air had preserved them. Today, many of the scrolls are kept in a special building in Jerusalem called the Shrine of the Book, whose white roof is shaped like the lid of one of the jars they were found in. Scientists have photographed them in very high detail and put the images online, so anyone in the world can see them."
     ],
     "connectsTo": [
       "gutenberg-movable-type-and-jikji"
@@ -8905,11 +8963,23 @@ window.STORIES = [
         "File:Psalms Scroll.jpg"
       ],
       [
+        "File:Genesis 1 Dead Sea Scroll.jpg"
+      ],
+      [
         "File:Psalms Scroll 11Q5.jpg"
       ],
       [
         "File:Shrine of the Book 20180705.jpg"
       ]
+    ],
+    "grown": [
+      "The Dead Sea, between Israel, the West Bank and Jordan, is the lowest place on land on Earth, and so salty that people float in it. Along its western shore rise dry, rocky cliffs, full of caves.",
+      "In late 1946 or early 1947, a young Bedouin shepherd named Muhammad edh-Dhib was looking for a lost goat near a place called Qumran. He threw a stone into a cave opening and heard something break, like pottery.",
+      "When he and his cousins climbed in later, they found tall clay jars, and inside some of them were rolled-up scrolls wrapped in linen. They didn’t know what they had, and sold the scrolls to an antiques dealer in Bethlehem. From there they passed to scholars, who realized they were extremely old.",
+      "The scrolls were written mostly about two thousand years ago, between about 250 BC and AD 68, in Hebrew, Aramaic and Greek, on animal skin and papyrus. The very dry desert air had preserved them.",
+      "In the following years, archaeologists and Bedouin searched the other caves of the area, and found pieces of about nine hundred scrolls in eleven caves, many in tens of thousands of tiny fragments. Scholars spent decades fitting them together.",
+      "Many are copies of books of the Hebrew Bible, a thousand years older than any copies known before. One, the Great Isaiah Scroll, is more than seven meters long and almost complete. Comparing them with later copies, scholars found that the texts had been copied with remarkable care over a thousand years.",
+      "Today, many of the scrolls are kept in a special building in Jerusalem called the Shrine of the Book, whose white roof is shaped like the lid of one of the jars they were found in. Scientists have photographed them in very high detail and put the images online, so anyone in the world can see them."
     ]
   },
   {
@@ -8924,15 +8994,9 @@ window.STORIES = [
       "It was part of a huge army of clay soldiers, buried long ago.",
       "They were made to guard the First Emperor of China.",
       "Every soldier has a different face!",
-      "There are even clay horses and chariots!"
-    ],
-    "story": [
-      "In March 1974, during a drought, a group of farmers in Lintong, near the city of Xi’an in China, were digging a well to find water for their crops. Instead of water, their shovels struck something hard: pieces of baked clay, called terracotta. One of the farmers, Yang Zhifa, found what he first thought was part of an old pot.",
-      "As they dug further, they uncovered a life-size head and body made of clay. A local museum worker, Zhao Kangmin, realized it might be important, and started gluing the pieces together. Soon, archaeologists arrived and realized the farmers had found the edge of something extraordinary.",
-      "Buried about 1.5 kilometers from the giant tomb mound of Qin Shi Huang, the First Emperor of China, who died in 210 BC, was an underground army. In huge pits, lined up in battle formation, stood thousands of life-size soldiers made of terracotta, with horses and wooden chariots. They had been placed there more than two thousand years ago to guard the emperor in the afterlife.",
-      "So far, archaeologists have found around two thousand warriors, and estimate there are about eight thousand in all, still mostly buried. There are archers kneeling and standing, foot soldiers in armor, cavalrymen beside their horses, and generals. No two faces seem quite the same: craftsmen shaped different hairstyles, beards, armor and expressions. Many of them held real bronze weapons, some still sharp.",
-      "When they were made, the soldiers were painted in bright colors: red, green, blue, purple, with pink faces. But when they are dug up, the paint, exposed to the dry air, can curl and flake off in minutes. That is one reason archaeologists dig very slowly and carefully, waiting for better ways to protect the colors.",
-      "The emperor’s own tomb, under the nearby mound, has never been opened. Ancient records describe it as a model of his empire, with rivers of mercury. Today, the Terracotta Army is one of the most famous archaeological sites in the world, and the farmers who found it became well known; some of them even signed books for visitors at the museum."
+      "There are even clay horses and chariots!",
+      "They were once painted bright colors. But the paint flakes off fast in the air!",
+      "The emperor’s own tomb has never been opened. What’s inside? Nobody knows!"
     ],
     "connectsTo": [
       "first-emperor-of-china"
@@ -8968,7 +9032,23 @@ window.STORIES = [
       ],
       [
         "File:Qin Terracotta Army Horses, Pit 1.jpg"
+      ],
+      [
+        "File:Painted Terracotta Warriors.jpg"
+      ],
+      [
+        "File:Tomb of the First Emperor Qin Shi Huang Di, Xi'an, China - panoramio.jpg"
       ]
+    ],
+    "grown": [
+      "In March 1974, during a drought, a group of farmers in Lintong, near the city of Xi’an in China, were digging a well to find water for their crops.",
+      "Instead of water, their shovels struck pieces of baked clay, called terracotta: a life-size head and body. A local museum worker realized it might be important, and started gluing the pieces together. Soon archaeologists arrived and realized the farmers had found the edge of something extraordinary.",
+      "In huge pits, lined up in battle formation, stood thousands of life-size soldiers made of terracotta. So far, archaeologists have found around two thousand, and estimate there are about eight thousand in all, still mostly buried.",
+      "They were buried more than two thousand years ago, near the giant tomb mound of Qin Shi Huang, the First Emperor of China, who united China and died in 210 BC. They were placed there to guard him in the afterlife.",
+      "There are archers kneeling and standing, foot soldiers in armor, cavalrymen and generals. No two faces seem quite the same: craftsmen shaped different hairstyles, beards, armor and expressions. Many of them held real bronze weapons, some still sharp.",
+      "There are life-size clay horses too, and the remains of wooden chariots, and in a nearby pit, two beautiful bronze chariots with horses, at half size.",
+      "When they were made, the soldiers were painted in bright colors, red, green, blue and purple, with pink faces. But when they are dug up, the paint, exposed to the dry air, can curl and flake off in minutes. That is one reason archaeologists dig very slowly, waiting for better ways to protect the colors.",
+      "The emperor’s own tomb, under the nearby mound, has never been opened. An ancient historian described it as a model of his empire, with rivers of mercury, and scientists have found high levels of mercury in the soil there. Today, the Terracotta Army is one of the most famous archaeological sites in the world."
     ]
   },
   {
@@ -8980,18 +9060,12 @@ window.STORIES = [
     "kids": [
       "The Titanic sank long ago, deep in the ocean.",
       "Nobody knew exactly where it was.",
+      "An explorer learned a trick: look for the trail of bits a sinking ship leaves behind.",
       "Scientists towed a camera sled close to the sea floor.",
       "In 1985, a giant round boiler appeared on the screen. They found it!",
+      "They cheered. Then they were quiet, remembering the people who died.",
       "A little submarine went down to look.",
       "Now the Titanic is slowly turning to rust on the sea floor."
-    ],
-    "story": [
-      "The Titanic sank in the North Atlantic in April 1912, after hitting an iceberg. For more than seventy years, no one knew exactly where it lay. It was nearly four kilometers deep, in total darkness, and the position its crew had radioed that night turned out to be a few miles off. Several expeditions searched and failed.",
-      "Robert Ballard was an American ocean scientist who explored the deep sea. He wanted to find the Titanic. But deep-sea expeditions are very expensive. In the 1980s, the U.S. Navy paid for his new deep-sea camera system, but gave him a secret mission first: to visit and photograph the wrecks of two American nuclear submarines, Thresher and Scorpion, which had sunk in the 1960s. Only if there was time left over could he look for the Titanic.",
-      "Studying the submarine wrecks taught Ballard something important. When a ship sinks, it leaves a long trail of debris, smaller and lighter pieces scattered over a wide area by the currents. A trail is much easier to find than one ship. So instead of looking for the hull, he would look for the trail.",
-      "In 1985, working with a French team led by Jean-Louis Michel, who had first searched with sonar, Ballard towed a sled of video cameras called Argo back and forth just above the sea floor, watching the pictures in shifts, day and night. He had only about twelve days left.",
-      "At about one o’clock in the morning on September 1, 1985, pieces of metal appeared on the screen. Then a huge round boiler, like the ones in the Titanic. They had found it. The crew cheered; then, remembering that more than 1,500 people had died there, they held a moment of silence.",
-      "They found that the Titanic had broken in two as it sank, which some survivors had said, and the two halves lay about 600 meters apart. The next year, Ballard went down himself in a small submarine called Alvin, and a little robot named Jason Jr. peered inside. He asked people not to take things from the wreck, to respect it as a grave. Today, tiny iron-eating bacteria are slowly turning the wreck into long rusty icicles, called rusticles, and one day it will crumble away."
     ],
     "connectsTo": [
       "deepest-place-in-the-ocean-trieste-1960",
@@ -9018,10 +9092,16 @@ window.STORIES = [
         "File:Atlantic ocean waves and wind patterns.jpg"
       ],
       [
+        "File:Sail Scorpion.jpg"
+      ],
+      [
         "File:RV Knorr-port side (2012 Woods Hole).jpg"
       ],
       [
         "File:Olympic's boilers.jpg"
+      ],
+      [
+        "File:Wreath at the Titanic Memorial in Holyrood Church, Southampton.jpg"
       ],
       [
         "File:ALVIN submersible.jpg"
@@ -9029,6 +9109,16 @@ window.STORIES = [
       [
         "File:Detached rusticles hires.jpg"
       ]
+    ],
+    "grown": [
+      "The Titanic sank in the North Atlantic in April 1912, after hitting an iceberg. It lies nearly four kilometers deep, in total darkness.",
+      "For more than seventy years, no one knew exactly where it lay. The position its crew had radioed that night turned out to be a few miles off. Several expeditions searched and failed.",
+      "Robert Ballard was an American ocean scientist. In the 1980s, the U.S. Navy paid for his new deep-sea camera system, but first gave him a secret mission: to photograph the wrecks of two sunken navy submarines. Studying them, he learned something important. When a ship sinks, it leaves a long trail of smaller pieces scattered by the currents. A trail is much easier to find than one ship.",
+      "In 1985, working with a French team led by Jean-Louis Michel, who had first searched with sonar, Ballard towed a sled of video cameras back and forth just above the sea floor, watching the pictures in shifts, day and night. He had only about twelve days left.",
+      "At about one o’clock in the morning on September 1, 1985, pieces of metal appeared on the screen. Then a huge round boiler, like the ones in the Titanic. They had found it.",
+      "The crew cheered. Then, remembering that more than 1,500 people had died there, they held a moment of silence.",
+      "They found that the Titanic had broken in two as it sank, and the halves lay about 600 meters apart. The next year, Ballard went down himself in a small submarine called Alvin, and a little robot peered inside. He asked people not to take things from the wreck, to respect it as a grave.",
+      "Today, tiny iron-eating bacteria are slowly turning the wreck into long rusty icicles, called rusticles, and one day it will crumble away."
     ]
   },
   {
@@ -9043,15 +9133,9 @@ window.STORIES = [
       "He was more than 5,000 years old! People called him Ötzi.",
       "He had a coat of animal skin, and shoes stuffed with grass.",
       "He carried a copper axe, a bow, and arrows.",
+      "Scientists even found his last meal: wild goat meat and bread!",
+      "He was found right on a border. Measurers checked: just inside Italy!",
       "Today, scientists study him in a museum, kept as cold as ice."
-    ],
-    "story": [
-      "On September 19, 1991, two hikers from Germany, Erika and Helmut Simon, were walking high in the Ötztal Alps, on the border between Austria and Italy, more than 3,200 meters up. That summer had been unusually warm, and the glaciers had melted back more than usual. In a rocky gully, they saw a brown shape sticking out of the melting ice: the head and shoulders of a person.",
-      "At first, everyone thought it was a mountaineer who had died in an accident in recent years. Police and rescuers used a jackhammer and ski poles to free the body from the ice, damaging it a little. But when an archaeologist, Konrad Spindler, looked at the axe found next to the body, he realized it was more than 4,000 years old. The man in the ice was about 5,300 years old, older than the pyramids of Egypt.",
-      "He was nicknamed Ötzi, after the valley. He had been preserved, almost like a natural mummy, by the cold and the ice. It was the oldest naturally preserved human body ever found in Europe, with his skin, organs, clothes and equipment.",
-      "His clothes and tools tell us how people lived in the Copper Age. He wore a coat made of strips of goat and sheep skin, leggings, a loincloth, a bearskin hat, and shoes stuffed with grass to keep his feet warm. He carried a copper axe, which was rare and valuable, a flint knife, a quiver of arrows, an unfinished longbow, a backpack frame, two birch-bark containers, one used to carry embers to start a fire, and a pouch with a fire-starting kit. He even carried mushrooms threaded on a leather strip, which may have been a medicine. He had more than sixty tattoos, simple lines and crosses made by rubbing charcoal into small cuts, mostly on his joints; scientists think they may have been a kind of treatment for aches.",
-      "By studying the food in his stomach, scientists learned that his last meal was ibex meat, a wild mountain goat, with grains. Pollen in his gut even told them which season he died in, late spring. Scans showed an arrowhead in his shoulder: he had been shot from behind, and probably died soon after. How and why remains a mystery.",
-      "The border between Austria and Italy runs through the mountains there, and surveyors found that Ötzi was about 90 meters inside Italy. Today he lies in a special cold room at the South Tyrol Museum of Archaeology in Bolzano, Italy, kept at the same temperature as a glacier, where visitors can see him through a small window."
     ],
     "connectsTo": [
       "lucy-and-laetoli-footprints",
@@ -9083,8 +9167,24 @@ window.STORIES = [
         "File:ReconstructedOetziAxe.jpg"
       ],
       [
+        "File:Alpensteinbock Capra ibex-0801.jpg"
+      ],
+      [
+        "File:Fundstelle Ötzi.jpg"
+      ],
+      [
         "File:SouthTyrolArchaeologyMuseum.JPG"
       ]
+    ],
+    "grown": [
+      "On September 19, 1991, two hikers from Germany, Erika and Helmut Simon, were walking high in the Ötztal Alps, on the border between Austria and Italy, more than 3,200 meters up. That summer had been unusually warm, and the glaciers had melted back more than usual.",
+      "In a rocky gully, they saw a brown shape sticking out of the melting ice: the head and shoulders of a person. At first, everyone thought it was a mountaineer who had died in an accident in recent years.",
+      "But when an archaeologist looked at the axe found next to him, he realized it was thousands of years old. The man in the ice was about 5,300 years old, older than the pyramids of Egypt. He was nicknamed Ötzi, after the valley. The cold and the ice had preserved him, with his clothes and equipment, the oldest naturally preserved human body ever found in Europe.",
+      "His clothes show how people lived then. He wore a coat made of strips of goat and sheep skin, leggings, a bearskin hat, and shoes stuffed with grass to keep his feet warm. He had more than sixty small tattoos, mostly on his joints, which may have been a treatment for aches.",
+      "He carried a copper axe, which was rare and valuable, a flint knife, a quiver of arrows, an unfinished longbow, a backpack, birch-bark containers, one used to carry glowing embers to start a fire, and mushrooms that may have been medicine.",
+      "By studying the food in his stomach, scientists learned that his last meal was ibex, a wild mountain goat, with grains. Pollen in his body even told them which season he died in: late spring. Scans showed an arrowhead in his shoulder. How and why it happened is still a mystery.",
+      "The border between Austria and Italy runs along the mountain ridge there. Both countries wanted him, so surveyors measured carefully, and found that Ötzi had been lying about 90 meters inside Italy.",
+      "Today he lies in a special cold room at the South Tyrol Museum of Archaeology in Bolzano, Italy, kept at the same temperature as a glacier, where visitors can see him through a small window. Scientists still study him, and have even read his DNA."
     ]
   },
   {
@@ -9097,17 +9197,10 @@ window.STORIES = [
       "Long ago, a king named Richard was killed in a battle.",
       "He was buried in a church, but later the church was knocked down.",
       "Over time, everyone forgot where he was buried.",
-      "In 2012, people dug in a parking lot to look for him.",
-      "They found his bones! Scientists checked his DNA to be sure.",
+      "In 2012, people dug in a parking lot, right under a painted letter R!",
+      "They found a skeleton with a curved back, just like old stories said.",
+      "Scientists checked his DNA. It matched his family today!",
       "Now he is buried in a grand church, with a proper funeral."
-    ],
-    "story": [
-      "In 1485, King Richard III of England was killed fighting at the Battle of Bosworth Field, the last English king to die in battle. The winner, Henry Tudor, became King Henry VII. Richard’s body was taken to the nearby town of Leicester and buried quickly in the church of a group of friars, called the Greyfriars, without much ceremony.",
-      "About fifty years later, King Henry VIII closed the monasteries. The friary was torn down, and over the centuries houses, gardens and roads were built over the land. People forgot exactly where the church had been. There was even a legend that Richard’s bones had been dug up and thrown into the river.",
-      "In the 2000s, a writer named Philippa Langley, who belonged to a society that studies Richard III, became determined to find him. Using old maps, historian John Ashdown-Hill and others worked out that the friary church had probably stood under what was now a parking lot belonging to the local council. Langley raised money, and convinced archaeologists from the University of Leicester to dig.",
-      "In August 2012, they began cutting trenches through the asphalt of the parking lot. Langley later said that when she walked over one spot, marked with a painted letter \"R\" meaning \"reserved,\" she had a strange feeling. On the very first day, in the first trench, almost under that spot, the archaeologists found human leg bones.",
-      "The skeleton belonged to a man in his early thirties, with a strongly curved spine, a condition called scoliosis, which matched old descriptions of Richard’s uneven shoulders. The skull had several battle wounds. Most amazingly, scientists compared its DNA with two living relatives of Richard’s family, descendants of his sister, including a furniture maker in London named Michael Ibsen. They matched. In February 2013, the University announced that, beyond reasonable doubt, the skeleton was King Richard III.",
-      "In 2015, more than 500 years after he died, Richard III was reburied in Leicester Cathedral, with a royal funeral, watched by crowds and on television. The parking lot became a visitor center telling his story, built around the very spot where he was found."
     ],
     "connectsTo": [
       "shakespeare-globe-and-first-folio-1623"
@@ -9135,11 +9228,23 @@ window.STORIES = [
         "File:Greyfriars Car Park, Cardiff - geograph.org.uk - 5503383.jpg"
       ],
       [
+        "File:Richard III Visitor Centre - geograph.org.uk - 4394193.jpg"
+      ],
+      [
         "File:DNA double helix horizontal.png"
       ],
       [
         "File:Tomb of Richard III (2).jpg"
       ]
+    ],
+    "grown": [
+      "In 1485, King Richard III of England was killed fighting at the Battle of Bosworth Field, the last English king to die in battle. The winner, Henry Tudor, became King Henry VII.",
+      "Richard’s body was taken to the nearby town of Leicester and buried quickly in the church of a group of friars, called the Greyfriars, without much ceremony. About fifty years later, King Henry VIII closed the monasteries, and the friary was torn down.",
+      "Over the centuries, houses, gardens and roads were built over the land, and people forgot exactly where the church had been. There was even a legend that Richard’s bones had been dug up and thrown into the river.",
+      "In the 2000s, a writer named Philippa Langley became determined to find him. Using old maps, historians worked out that the friary church had probably stood under a parking lot. In August 2012, archaeologists began cutting trenches through it. Langley had felt a strange feeling at one spot, marked with a painted letter \"R\", meaning \"reserved\". On the very first day, almost under that spot, they found human leg bones.",
+      "The skeleton belonged to a man in his early thirties, with a strongly curved spine, a condition called scoliosis, which matched old descriptions of Richard’s uneven shoulders. The skull had several battle wounds.",
+      "Most amazingly, scientists compared its DNA with two living relatives from Richard’s family, descendants of his sister, including a furniture maker in London. They matched. In February 2013, the University of Leicester announced that, beyond reasonable doubt, the skeleton was King Richard III.",
+      "In 2015, more than 500 years after he died, Richard III was reburied in Leicester Cathedral, with a royal funeral, watched by crowds and on television. The parking lot became a visitor center telling his story, built around the very spot where he was found."
     ]
   },
   {
@@ -9154,15 +9259,8 @@ window.STORIES = [
       "But the jungle grew over it, and hid it.",
       "Scientists flew over it, shining lasers down through the trees.",
       "The lasers made a map of the ground under the jungle!",
-      "They found streets, ponds, and canals of a lost city!"
-    ],
-    "story": [
-      "Angkor Wat, in Cambodia, is the largest religious building in the world. It was built in the early 1100s by King Suryavarman II of the Khmer Empire, first as a Hindu temple and later used by Buddhists. Its five towers, shaped like lotus buds, rise over a huge moat, and its walls are covered with carvings of gods, dancers, battles and stories.",
-      "Angkor Wat is just one of many temples in the area. For centuries, Angkor was the capital of the Khmer Empire, which ruled much of Southeast Asia. But in the 1400s the capital moved away, and the jungle grew over much of the land. Monks kept using Angkor Wat, and local people always knew about the temples. When French explorers visited in the 1800s, they marveled at the ruins in the forest.",
-      "The stone temples survived, but the houses, palaces and markets where people lived had been built of wood, which rotted away. The canals, roads and ponds were hidden under thick forest. How big had the city really been? It was hard to tell, because the jungle made it almost impossible to map the ground.",
-      "In 2012, a team led by an Australian archaeologist, Damian Evans, tried a new tool: lidar. A helicopter flew back and forth over the forest, firing hundreds of thousands of laser pulses every second toward the ground. Most bounced off the leaves, but some found tiny gaps and reached the ground below. Computers measured how long each pulse took to bounce back, and removed the trees, creating a 3D map of the bare ground underneath.",
-      "The maps revealed a whole hidden city, laid out in a grid of streets and blocks, with house mounds, ponds, canals, embankments and fields, spreading far beyond the temples. Angkor had been one of the largest cities in the world before modern times, home to perhaps hundreds of thousands of people. In 2015, more flights revealed even more hidden cities in the region.",
-      "The maps also showed how Angkor’s people managed water, with a huge system of canals and reservoirs to store rain from the monsoon. Some archaeologists think floods and droughts that damaged this system may have helped the city decline. Lidar is now used to discover lost cities and roads hidden under forests all around the world."
+      "They found streets, ponds, and canals of a lost city!",
+      "Now people use lasers to find lost cities in jungles all over the world."
     ],
     "connectsTo": [
       "machu-picchu-1911"
@@ -9194,7 +9292,19 @@ window.STORIES = [
       ],
       [
         "File:Angkor Wat - 012 Moat (8580652653).jpg"
+      ],
+      [
+        "File:El Tintal Plateau Lidar Map PAET.jpg"
       ]
+    ],
+    "grown": [
+      "Angkor Wat, in Cambodia, is the largest religious building in the world. It was built in the early 1100s by a king of the Khmer Empire, first as a Hindu temple and later used by Buddhists. Its five towers, shaped like lotus buds, rise over a huge moat, and its walls are covered with carvings of gods, dancers, battles and stories.",
+      "Angkor Wat is just one of many temples in the area. For centuries, Angkor was the capital of the Khmer Empire, which ruled much of Southeast Asia.",
+      "In the 1400s the capital moved away, and the jungle grew over much of the land, with huge trees wrapping their roots around some temples. Monks kept using Angkor Wat, and local people always knew about the temples. But the houses, palaces and markets had been built of wood, which rotted away, and the canals and roads were hidden under thick forest.",
+      "How big had the city really been? The jungle made it almost impossible to map the ground. In 2012, a team led by an Australian archaeologist, Damian Evans, tried a new tool called lidar. A helicopter flew back and forth over the forest, firing hundreds of thousands of laser pulses every second toward the ground.",
+      "Most pulses bounced off the leaves, but some found tiny gaps and reached the ground. Computers measured how long each pulse took to bounce back, and removed the trees, creating a 3D map of the bare ground underneath, as if the forest had vanished.",
+      "The maps revealed a whole hidden city, laid out in a grid of streets and blocks, with house mounds, ponds, canals and fields, spreading far beyond the temples. Angkor had been one of the largest cities in the world before modern times. The maps also showed a huge system of canals and reservoirs for storing monsoon rain.",
+      "Lidar is now used to discover lost cities, roads and fields hidden under forests all around the world, from the Maya cities of Central America to the Amazon rainforest, where scientists have found towns that nobody knew existed."
     ]
   },
   {
@@ -9205,9 +9315,11 @@ window.STORIES = [
       "Long, long ago, our ancestors had no knives or tools at all.",
       "Someone hit one stone against another, and knocked off a sharp piece!",
       "The sharp stone could cut, like a knife.",
-      "In 2011, scientists took a wrong turn, and found very old stone tools on the ground!",
-      "They were made more than three million years ago, the oldest tools ever found!",
-      "Later, people made better and better tools, like this hand axe."
+      "For years, the oldest tools anyone knew came from a deep gorge in Africa.",
+      "Then in 2011, scientists took a wrong turn, and found stone tools on the ground!",
+      "They were more than three million years old, the oldest tools ever found!",
+      "Later, people made better and better tools, like this hand axe.",
+      "Every tool you use, from a spoon to a computer, started with a sharp stone!"
     ],
     "kidPictures": [
       [
@@ -9220,22 +9332,20 @@ window.STORIES = [
         "File:Oldowan tradition chopper.jpg"
       ],
       [
-        "File:Turkana County, Naipekarr.jpg"
-      ],
-      [
         "File:Olduvai gorge - Flickr - gailhampshire.jpg"
       ],
       [
+        "File:Turkana County, Naipekarr.jpg"
+      ],
+      [
+        "File:Oldowan Core or Chopper — Early Stone Tool Technology.jpg"
+      ],
+      [
         "File:Acheulean hand axe (FindID 73844).jpg"
+      ],
+      [
+        "File:FORK. KNIFE. SPOON..jpg"
       ]
-    ],
-    "story": [
-      "Long before there were cities, farms or even people quite like us, our ancestors lived in East Africa. They had no metal, no wheels and no fire to cook with. But at some point, one of them picked up a stone and hit it hard against another stone, knocking off a sharp flake. That flake could cut meat from a bone, or slice a tough plant. It was the first knife.",
-      "For a long time, the oldest stone tools known came from Olduvai Gorge in Tanzania, where Louis and Mary Leakey searched for decades. In the 1960s they found tools there about 1.8 million years old, along with the bones of an early human they called Homo habilis, \"handy man.\" People thought that toolmaking began with our own group, Homo, and that it helped make us human.",
-      "Then, one morning in July 2011, a team led by the archaeologists Sonia Harmand and Jason Lewis was driving across the dry, rocky land west of Lake Turkana in Kenya. They took a wrong turn along a dry riverbed. Stopping to look around, they climbed a slope, and within about an hour someone spotted stone flakes and cores lying on the ground, the kind left behind when people make tools.",
-      "They called the place Lomekwi 3, and over the next years they dug carefully into the hillside. The stones were big and heavy, and some had been struck again and again. Using the layers of volcanic ash around them, scientists worked out how old they were: about 3.3 million years. That is 700,000 years older than any stone tools found before, and older than the first members of Homo. Whoever made them was probably an earlier kind of ancestor, perhaps something like Lucy.",
-      "Stone tools changed everything for our ancestors. With sharp flakes, they could cut meat and get at the rich marrow inside bones. Over hundreds of thousands of years, they learned to shape stones more carefully, into beautiful teardrop-shaped hand axes, then spear points, scrapers, needles made of bone, and much later, tools of metal.",
-      "Every tool you use today, from a spoon to a computer, is a great-great-great-grandchild of a sharp stone flake knocked off in Africa more than three million years ago."
     ],
     "title": "The First Tools",
     "chapter": "Prehistory",
@@ -9250,6 +9360,16 @@ window.STORIES = [
         "title": "Oldowan",
         "url": "https://en.wikipedia.org/wiki/Oldowan"
       }
+    ],
+    "grown": [
+      "Long before there were cities, farms or even people quite like us, our ancestors lived in East Africa. They had no metal, no wheels and no fire to cook with.",
+      "But at some point, one of them picked up a stone and hit it hard against another stone, knocking off a sharp flake. People today still practice the skill, called knapping.",
+      "That flake could cut meat from a bone, or slice a tough plant. It was the first knife. With heavier stones, our ancestors could crack bones open to get at the rich marrow inside.",
+      "For a long time, the oldest stone tools known came from Olduvai Gorge in Tanzania, where Louis and Mary Leakey searched for decades. In the 1960s they found tools there about 1.8 million years old, along with bones of an early human they called Homo habilis, \"handy man\". People thought toolmaking began with our own group, Homo.",
+      "Then, one morning in July 2011, a team led by the archaeologists Sonia Harmand and Jason Lewis was driving across the dry, rocky land west of Lake Turkana in Kenya. They took a wrong turn along a dry riverbed. Stopping to look around, they climbed a slope, and within about an hour someone spotted stone flakes and cores lying on the ground.",
+      "They called the place Lomekwi 3, and dug carefully into the hillside. Using the layers of volcanic ash around the stones, scientists worked out how old they were: about 3.3 million years, 700,000 years older than any stone tools found before, and older than the first members of Homo. Whoever made them was probably an earlier kind of ancestor, perhaps something like Lucy.",
+      "Over hundreds of thousands of years, our ancestors learned to shape stones more carefully, into beautiful teardrop-shaped hand axes, then spear points, scrapers, needles made of bone, and much later, tools of metal.",
+      "Every tool you use today, from a spoon to a computer, is a great-great-great-grandchild of a sharp stone flake knocked off in Africa more than three million years ago."
     ]
   },
   {
@@ -9261,18 +9381,12 @@ window.STORIES = [
     "kids": [
       "How long ago did our ancestors start walking on two legs?",
       "In 1974, scientists spotted a small bone in the dusty ground.",
-      "They found much of a skeleton, and named her Lucy.",
+      "They found much of a skeleton. A song called “Lucy” was playing, so they named her Lucy!",
       "Lucy lived more than three million years ago, and walked upright!",
-      "Later, scientists found footprints pressed into old volcano ash.",
+      "In Ethiopia, she is called Dinkinesh. It means: “You are marvelous!”",
+      "Later, scientists were throwing elephant poop for fun. One fell, and saw footprints in the rock!",
+      "They were made in old volcano ash, long, long ago.",
       "They look a lot like your footprints!"
-    ],
-    "story": [
-      "People walk on two legs. Chimpanzees and gorillas, our closest animal relatives, mostly walk on all fours. Scientists wondered: when did our ancient ancestors first start walking upright? Did they first grow big brains, and then stand up? Or the other way around? Two discoveries in East Africa helped answer it.",
-      "On November 24, 1974, scientists Donald Johanson and Tom Gray were searching a dry, crumbly gully near Hadar, in Ethiopia. It was hot, and they were about to head back to their camp when Johanson spotted a small piece of arm bone on the ground. Then they saw more: a bit of skull, a thigh bone, ribs, part of a hip.",
-      "Over the next weeks, the team gathered several hundred pieces, about forty percent of one skeleton. That was very rare: most ancient human-like fossils are just a tooth or a bit of jaw. That night in camp, everyone was celebrating, and a Beatles song, \"Lucy in the Sky with Diamonds\", kept playing. So they called the skeleton Lucy. In Ethiopia she is also called Dinkinesh, which means \"you are marvelous.\"",
-      "Lucy lived about 3.2 million years ago. She was small, about three and a half feet tall, with a small brain like a chimpanzee’s. But the shape of her hip and her knee showed that she walked upright on two legs.",
-      "A few years later, at Laetoli in Tanzania, Mary Leakey’s team made another amazing find. In 1976 some of the scientists were joking around, throwing dried elephant dung at each other. One of them, dodging, fell to the ground and noticed that the rock was full of fossil animal footprints. In 1978 the team found a trail of about seventy footprints made by upright walkers like Lucy. About 3.66 million years ago, they had walked across wet ash from a volcano. More ash covered their tracks, and they turned to stone.",
-      "The footprints look surprisingly like ours, with a heel and a big toe in line with the others. Together, Lucy and the Laetoli footprints showed that our ancestors walked upright long before they had big brains."
     ],
     "connectsTo": [
       "jane-goodall-chimpanzees-gombe",
@@ -9305,11 +9419,27 @@ window.STORIES = [
         "File:\"Lucy\" Australopithecus.jpg"
       ],
       [
+        "File:National museum of Ethiopia New facility.JPG"
+      ],
+      [
+        "File:Elephant feces in the wildlife.jpg"
+      ],
+      [
         "File:NHM - Laetoli Fußspuren.jpg"
       ],
       [
         "File:Footprints to follow at the beach of Gopalpur on the sea.jpg"
       ]
+    ],
+    "grown": [
+      "People walk on two legs. Chimpanzees and gorillas, our closest animal relatives, mostly walk on all fours. Scientists wondered: when did our ancient ancestors first start walking upright? Did they first grow big brains, and then stand up? Or the other way around?",
+      "On November 24, 1974, scientists Donald Johanson and Tom Gray were searching a dry, crumbly gully near Hadar, in Ethiopia. It was hot, and they were about to head back to camp when Johanson spotted a small piece of arm bone on the ground. Then they saw more: a bit of skull, a thigh bone, ribs, part of a hip.",
+      "Over the next weeks, the team gathered several hundred pieces, about forty percent of one skeleton. That was very rare: most ancient fossils of our ancestors are just a tooth or a bit of jaw. That night in camp, everyone was celebrating, and a Beatles song, \"Lucy in the Sky with Diamonds\", kept playing. So they called her Lucy.",
+      "Lucy lived about 3.2 million years ago. She was small, about a meter tall, with a small brain like a chimpanzee’s. But the shape of her hip and knee showed that she walked upright on two legs.",
+      "In Ethiopia she is also called Dinkinesh, which means \"you are marvelous\". Her bones are kept in the National Museum of Ethiopia, in Addis Ababa.",
+      "A few years later, at Laetoli in Tanzania, Mary Leakey’s team made another amazing find, by accident. In 1976 some of the scientists were joking around, throwing dried elephant dung at each other. One of them, dodging, fell to the ground, and noticed that the rock was full of fossil animal footprints.",
+      "In 1978 the team found a trail of about seventy footprints made by upright walkers like Lucy. About 3.66 million years ago, they had walked across wet ash from a volcano, perhaps an adult with a child. More ash covered their tracks, and they turned to stone.",
+      "The footprints look surprisingly like ours, with a heel and a big toe in line with the others. Together, Lucy and the Laetoli footprints showed that our ancestors walked upright long before they had big brains."
     ]
   },
   {
@@ -9322,6 +9452,7 @@ window.STORIES = [
       "The friendliest ones stayed, and slowly became dogs.",
       "Long ago in Germany, people buried a puppy with great care.",
       "The puppy had been very sick, and people had looked after it.",
+      "Today, dogs herd sheep, guide people who can’t see, and find people lost in snow!",
       "Dogs have been people’s friends ever since!"
     ],
     "kidPictures": [
@@ -9341,16 +9472,11 @@ window.STORIES = [
         "File:Sleeping puppy 09212019.jpg"
       ],
       [
+        "File:Border collie penning at Ballogie.jpg"
+      ],
+      [
         "File:Happy Dog (2593900179).jpg"
       ]
-    ],
-    "story": [
-      "Dogs were the very first animals that people tamed, long before cows, sheep or horses, and long before anyone grew crops. Every dog alive today, from a tiny chihuahua to a huge Great Dane, comes from wolves that lived alongside people during the last Ice Age.",
-      "Nobody knows exactly how it happened. Scientists think that some wolves began hanging around the camps of hunter-gatherers, eating scraps and bones. The ones that were calmer and less afraid of people did best, and their pups grew up near humans. Over many generations, these wolves became tamer and friendlier, and people found them useful: they helped with hunting, guarded the camp, and kept people company. Slowly, wolves turned into dogs.",
-      "One of the oldest dogs we know about was found in 1914, near the village of Oberkassel in Germany, close to the city of Bonn. Workers at a stone quarry dug up a grave, about 14,000 years old, holding a man and a woman, some carved objects of bone and antler, and the bones of a dog. At first nobody paid much attention to the dog.",
-      "A century later, scientists studied its bones and teeth closely. It was a puppy, about seven months old. And its teeth showed that it had been very sick, with a dog disease called distemper, which is often deadly. Without help, a puppy that sick would have died within weeks.",
-      "But it hadn’t. It had lived for several more weeks, perhaps longer. The scientists concluded that people must have looked after it: keeping it warm, cleaning it, giving it food and water. The puppy couldn’t have been much use as a hunting helper. They cared for it, it seems, because they loved it. And when it died, it was buried with them.",
-      "Today, hundreds of millions of dogs live with people all over the world. They herd sheep, guide blind people, sniff out things lost under snow, and curl up on sofas. The friendship between people and dogs is the oldest friendship between people and any animal."
     ],
     "title": "The First Dogs",
     "chapter": "Prehistory",
@@ -9365,6 +9491,15 @@ window.STORIES = [
         "title": "Domestication of the dog",
         "url": "https://en.wikipedia.org/wiki/Domestication_of_the_dog"
       }
+    ],
+    "grown": [
+      "Dogs were the very first animals that people tamed, long before cows, sheep or horses, and long before anyone grew crops. Every dog alive today, from a tiny chihuahua to a huge Great Dane, comes from wolves that lived alongside people during the last Ice Age.",
+      "Nobody knows exactly how it happened. Scientists think that some wolves began hanging around the camps of hunter-gatherers, eating scraps and bones.",
+      "The ones that were calmer and less afraid of people did best, and their pups grew up near humans. Over many generations, these wolves became tamer and friendlier, and people found them useful: they helped with hunting, guarded the camp, and kept people company. Slowly, wolves turned into dogs.",
+      "One of the oldest dogs we know about was found in 1914, near the village of Oberkassel in Germany. Workers at a stone quarry dug up a grave, about 14,000 years old, holding a man and a woman, some carved objects, and the bones of a dog.",
+      "A century later, scientists studied the dog’s bones and teeth closely. It was a puppy, about seven months old, and its teeth showed it had been very sick, with a dog disease called distemper. Without help, it would have died within weeks. But it had lived for several more weeks. People must have looked after it, keeping it warm and giving it food and water. They cared for it, it seems, because they loved it.",
+      "Today, hundreds of millions of dogs live with people all over the world. Dogs herd sheep, guide blind people, sniff out people buried in snow after avalanches, and help police and doctors with their amazing noses.",
+      "And of course, they play, and curl up on sofas. The friendship between people and dogs is the oldest friendship between people and any animal."
     ]
   },
   {
@@ -9376,7 +9511,9 @@ window.STORIES = [
       "An archaeologist came to look. He stayed and dug for twenty years!",
       "Under the hill were rings of giant stone pillars.",
       "They were carved with foxes, boars, snakes, and birds!",
+      "Some pillars have carved arms and hands, like giant stone people!",
       "They were built more than 11,000 years ago, even before people learned to farm!",
+      "It was built by hunters, who gathered for big feasts. They ate lots of gazelle!",
       "It is the oldest temple we know of."
     ],
     "kidPictures": [
@@ -9393,19 +9530,17 @@ window.STORIES = [
         "File:Reliefs of animals, Göbekli Tepe Layer III, circa 9000 BCE.jpg"
       ],
       [
+        "File:Gobekli Tepe, enclosure D stela. Şanlıurfa Museum.jpg"
+      ],
+      [
         "File:Vulture Stone, Gobekli Tepe, Sanliurfa, South-east Anatolia, Turkey.jpg"
+      ],
+      [
+        "File:Female goitered gazelle, Shirvan National Park, Azerbaijan.jpg"
       ],
       [
         "File:Göbekli Tepe, Urfa.jpg"
       ]
-    ],
-    "story": [
-      "For a long time, archaeologists thought they knew the order of things. First, people learned to farm. Farming let them settle down in villages, with plenty of food. Only then did they have the time and the numbers of people to build big stone monuments and temples.",
-      "In southeastern Turkey, near the city of Şanlıurfa, there is a hill called Göbekli Tepe, which means \"potbelly hill.\" Farmers plowing there sometimes turned up big flat stones and bits of flint. Researchers surveying the area in the 1960s noticed it, but thought the stones were probably from a medieval graveyard, and moved on.",
-      "In 1994, a German archaeologist named Klaus Schmidt came to look again. When he saw the huge flat stones and the thousands of flint pieces scattered on the hill, he realized it was something much older and much more important. He later said he knew at once that he could either walk away and tell no one, or spend the rest of his life there. He stayed, and dug there for twenty years.",
-      "Under the hill, his team found great rings of massive stone pillars, shaped like the letter T. The biggest are more than five meters tall and weigh several tonnes, as much as an elephant. Many are carved with animals: foxes, wild boars, snakes, scorpions, cranes and vultures. Some pillars have carved arms and hands, as if the pillars were giant people.",
-      "The amazing thing was their age. Göbekli Tepe was built about 11,600 years ago, about seven thousand years before Stonehenge and the pyramids. And it was built by hunter-gatherers, people who did not yet farm. They hunted gazelles and wild animals and gathered wild plants, and they came together in large groups to carve and raise the pillars, perhaps for gatherings, feasts and ceremonies.",
-      "Not far from Göbekli Tepe, in the mountains nearby, is where scientists think wheat was first grown as a crop. Some archaeologists wonder whether gathering so many people together to build places like this may have helped push people toward farming, to feed everyone. Maybe it wasn’t only farming that led to temples. Maybe temples helped lead to farming."
     ],
     "title": "The Oldest Temple",
     "chapter": "Prehistory",
@@ -9416,6 +9551,16 @@ window.STORIES = [
         "title": "Göbekli Tepe",
         "url": "https://en.wikipedia.org/wiki/Göbekli_Tepe"
       }
+    ],
+    "grown": [
+      "For a long time, archaeologists thought they knew the order of things. First, people learned to farm. Farming let them settle down in villages. Only then did they have the time and the numbers of people to build big stone temples. In southeastern Turkey there is a hill called Göbekli Tepe, \"potbelly hill\", where farmers plowing sometimes turned up big flat stones.",
+      "Researchers in the 1960s thought the stones were from a medieval graveyard, and moved on. In 1994, a German archaeologist named Klaus Schmidt came to look again. When he saw the huge stones and thousands of flint pieces scattered on the hill, he realized it was something much older. He later said he knew at once he could either walk away and tell no one, or spend the rest of his life there. He stayed, and dug for twenty years.",
+      "Under the hill, his team found great rings of massive stone pillars, shaped like the letter T. The biggest are more than five meters tall and weigh several tonnes, as much as an elephant.",
+      "Many are carved with animals: foxes, wild boars, snakes, scorpions, cranes and vultures, some so finely that you can see their teeth and feathers.",
+      "Some pillars have carved arms running down their sides, with long fingers meeting over a belt, as if the T-shaped pillars were giant stylized people, perhaps ancestors or spirits.",
+      "The amazing thing was their age. Göbekli Tepe was built about 11,600 years ago, about seven thousand years before Stonehenge and the pyramids. And it was built before anyone in the world farmed.",
+      "It was built by hunter-gatherers. They hunted gazelles and wild animals and gathered wild plants. Archaeologists found huge amounts of animal bones there, and think big groups came together to carve and raise the pillars, with feasts and ceremonies.",
+      "Not far away is where scientists think wheat was first grown as a crop. Some archaeologists wonder whether gathering so many people together to build places like this helped push people toward farming, to feed everyone. Maybe it wasn’t only farming that led to temples. Maybe temples helped lead to farming."
     ]
   },
   {
@@ -9425,10 +9570,12 @@ window.STORIES = [
     "kids": [
       "Long ago, people hunted animals and gathered wild plants to eat.",
       "They picked the seeds of wild grasses, like wheat.",
+      "Wild wheat drops its seeds. People picked the plants that kept them, and planted those!",
       "Then people started planting the seeds themselves. They were the first farmers!",
       "They tamed animals too: goats, sheep, cows, and pigs.",
-      "In other places, people learned to grow rice, corn, and potatoes.",
-      "With farms, people could live in villages, and later, cities!"
+      "In Mexico, corn grew from a wild grass with a cob smaller than your finger!",
+      "With farms, people could live in villages, and later, cities!",
+      "Almost everything you eat comes from plants and animals the first farmers tamed."
     ],
     "kidPictures": [
       [
@@ -9436,6 +9583,9 @@ window.STORIES = [
       ],
       [
         "File:Triticum monococcum MHNT.BOT.2015.2.37.jpg"
+      ],
+      [
+        "File:Wild wheat (Triticum dicoccoides).jpg"
       ],
       [
         "File:Einkorn von Westen.jpg"
@@ -9448,15 +9598,10 @@ window.STORIES = [
       ],
       [
         "File:Orkney Skara Brae.jpg"
+      ],
+      [
+        "File:Produce, Farmers' Market - Twickenham - London, UK - DSC07025.jpg"
       ]
-    ],
-    "story": [
-      "For almost all of human history, people did not farm. They were hunter-gatherers: they hunted wild animals, fished, and gathered wild fruits, nuts, seeds and roots. Most moved from place to place with the seasons, following the food.",
-      "About 11,500 years ago, in a region of the Middle East that archaeologists call the Fertile Crescent, curving from what is now Israel and Jordan up through Syria and Turkey and down into Iraq, something changed. People there had been gathering wild grasses, like wild wheat and barley, for thousands of years, cutting the stalks with stone-bladed sickles and grinding the seeds into flour.",
-      "Wild wheat has a trick: when its seeds are ripe, the seed head shatters and the seeds fall to the ground, so new plants can grow. That makes them hard to gather. But once in a while, a plant has a seed head that doesn’t break apart. When people harvested, those plants were the ones that ended up in their baskets, and when they planted some of the seeds, they were mostly planting those. Over many generations, without meaning to, people changed the plants, until the wheat in their fields kept its seeds and waited to be harvested. The wheat now needed people to plant it, and people needed the wheat.",
-      "Around the same time and place, people tamed animals: wild goats and sheep first, then cattle from huge wild aurochs, and pigs from wild boar. Instead of hunting animals, they could keep them nearby, for meat, milk, wool and leather.",
-      "Farming was hard work, and early farmers were often less healthy than hunter-gatherers. But a field could feed many more people. People settled in villages, and the villages grew. Farming was invented separately in other places too: rice and millet in China, corn in Mexico, which grew from a wild grass called teosinte with a cob smaller than your little finger, potatoes in the Andes, and bananas and taro in New Guinea.",
-      "Farming changed everything. With more food, there were more people, and some of them could become potters, builders, priests or traders instead of farmers. Villages became towns, and towns became the first cities. Nearly everything you eat today comes from plants and animals that ancient farmers first tamed."
     ],
     "title": "The First Farmers",
     "chapter": "Prehistory",
@@ -9471,6 +9616,16 @@ window.STORIES = [
         "title": "Einkorn wheat",
         "url": "https://en.wikipedia.org/wiki/Einkorn_wheat"
       }
+    ],
+    "grown": [
+      "For almost all of human history, people did not farm. They were hunter-gatherers: they hunted wild animals, fished, and gathered wild fruits, nuts, seeds and roots. Most moved from place to place with the seasons, following the food.",
+      "About 11,500 years ago, in a region of the Middle East called the Fertile Crescent, curving from what is now Israel and Jordan up through Syria and Turkey and down into Iraq, people had long been gathering wild grasses, like wild wheat and barley, and grinding the seeds into flour.",
+      "Wild wheat has a trick: when its seeds are ripe, the seed head shatters and the seeds fall to the ground, so new plants can grow. But once in a while, a plant keeps its seeds. When people harvested, those plants ended up in their baskets, and those were the seeds they planted. Over many generations, without meaning to, people changed the plants, until the wheat waited to be harvested.",
+      "People began planting fields on purpose, and settled down beside them. The wheat now needed people to plant it, and people needed the wheat.",
+      "Around the same time and place, people tamed animals: wild goats and sheep first, then cattle from huge wild aurochs, and pigs from wild boar. Instead of hunting animals, they could keep them nearby, for meat, milk, wool and leather.",
+      "Farming was invented separately in other places too: rice and millet in China, potatoes in the Andes, bananas in New Guinea, and corn in Mexico, which farmers slowly changed from a wild grass called teosinte, with a cob smaller than your little finger, into big ears of corn.",
+      "Farming was hard work, and early farmers were often less healthy than hunter-gatherers. But a field could feed many more people. Villages grew, and some people could become potters, builders, priests or traders instead of farmers. Villages became towns, and towns became the first cities.",
+      "Nearly everything you eat today, bread, rice, corn, potatoes, milk, eggs and meat, comes from plants and animals that ancient farmers first tamed, thousands of years ago."
     ]
   },
   {
@@ -9482,6 +9637,7 @@ window.STORIES = [
       "How many sheep? How much grain? It was too much to remember!",
       "First, they used little clay tokens to count.",
       "Then they pressed marks into soft clay with a reed. It was the first writing!",
+      "One tablet counts barley, signed by Kushim: maybe the first person whose name we know!",
       "Later, their writing turned into wedge-shaped marks called cuneiform.",
       "With writing, people could remember things forever. That is where history begins!"
     ],
@@ -9499,19 +9655,14 @@ window.STORIES = [
         "File:Proto cuneiform tablet OIM A12259.jpg"
       ],
       [
+        "File:Kushim Illustration.png"
+      ],
+      [
         "File:Cuneiform script.jpg"
       ],
       [
         "File:GilgameshTablet.jpg"
       ]
-    ],
-    "story": [
-      "About 5,300 years ago, in Mesopotamia, the land between the Tigris and Euphrates rivers in what is now Iraq, there was a city called Uruk. It was one of the first cities in the world, with perhaps tens of thousands of people, great temples, and farms all around growing barley and keeping sheep and goats.",
-      "Running a city like that took a lot of keeping track. How much barley did each farmer bring to the temple? How many sheep were in each flock? How much bread and beer did each worker get as pay? It was far too much to remember.",
-      "For thousands of years, people in the region had kept count with little clay tokens, small cones, balls and disks, each standing for a certain amount of something, like a measure of grain or one sheep. Some archaeologists think that this led to writing: people started pressing marks into soft clay instead of handing over tokens.",
-      "At Uruk, by about 3300 BC, people were drawing little pictures and number marks into flat tablets of wet clay with a pointed reed: a picture of a sheep’s head for sheep, an ear of barley for barley, a bowl for food. Over time, the pictures became simpler, made by pressing the end of a reed into the clay to make little wedge shapes. This writing is called cuneiform, from the Latin for \"wedge-shaped.\" When a tablet dried in the sun, or was baked, it lasted for thousands of years.",
-      "Almost all the earliest tablets are lists and accounts, a bit like receipts and shopping lists. One of them, which records a large amount of barley over three years, is signed \"Kushim.\" Kushim may be the first person in history whose name we know from writing, and they were an accountant counting barley, perhaps for making beer.",
-      "Over the next centuries, scribes used cuneiform to write laws, letters, prayers, school lessons and stories, like the Epic of Gilgamesh, one of the oldest stories in the world. Writing was invented separately in Egypt, China and Central America too. With writing, people could remember things exactly, send messages far away, and leave words for people thousands of years in the future. That is where history begins."
     ],
     "title": "The First Writing",
     "chapter": "Prehistory",
@@ -9526,6 +9677,15 @@ window.STORIES = [
         "title": "Uruk",
         "url": "https://en.wikipedia.org/wiki/Uruk"
       }
+    ],
+    "grown": [
+      "About 5,300 years ago, in Mesopotamia, the land between the Tigris and Euphrates rivers in what is now Iraq, there was a city called Uruk. It was one of the first cities in the world, with perhaps tens of thousands of people, great temples, and farms all around growing barley and keeping sheep and goats.",
+      "Running a city like that took a lot of keeping track. How much barley did each farmer bring to the temple? How many sheep were in each flock? How much bread and beer did each worker get as pay? It was far too much to remember.",
+      "For thousands of years, people in the region had kept count with little clay tokens, small cones, balls and disks, each standing for an amount of something, like a measure of grain or one sheep.",
+      "At Uruk, by about 3300 BC, people began drawing little pictures and number marks into flat tablets of wet clay with a pointed reed: a sheep’s head for sheep, an ear of barley for barley, a bowl for food. When a tablet dried in the sun, or was baked, it lasted for thousands of years.",
+      "Almost all the earliest tablets are lists and accounts, a bit like receipts and shopping lists. One, which records a large amount of barley over three years, is signed \"Kushim\". Kushim may be the first person in history whose name we know from writing, and they were an accountant counting barley, perhaps for making beer.",
+      "Over time, the pictures became simpler, made by pressing the end of a reed into the clay to make little wedge shapes. This writing is called cuneiform, from the Latin for \"wedge-shaped\". Scribes went to school for years to learn hundreds of signs.",
+      "Over the next centuries, scribes used cuneiform to write laws, letters, prayers, school lessons and stories, like the Epic of Gilgamesh, one of the oldest stories in the world. Writing was invented separately in Egypt, China and Central America too. With writing, people could leave words for people thousands of years in the future. That is where history begins."
     ]
   },
   {
@@ -9537,6 +9697,8 @@ window.STORIES = [
       "It was built about 5,000 years ago, by people with no machines and no metal tools.",
       "Some stones came from mountains far away, in Wales.",
       "The biggest stones weigh as much as four elephants! People dragged them on wooden sledges.",
+      "A worker kept a piece of stone for 60 years. Giving it back solved a mystery!",
+      "In 2024, scientists found the middle stone came all the way from Scotland!",
       "On the longest day of the year, the Sun rises right over one stone.",
       "People still gather there to watch the sunrise!"
     ],
@@ -9554,19 +9716,17 @@ window.STORIES = [
         "File:Sarsen Stones at Stonehenge - geograph.org.uk - 1627241.jpg"
       ],
       [
+        "File:Sarsen stones, beside Delling Copse - geograph.org.uk - 408882.jpg"
+      ],
+      [
+        "File:Stonehenge-Altar-Stone P1110732.jpg"
+      ],
+      [
         "File:Sun behind the Heel Stone.jpg"
       ],
       [
         "File:2024 Summer Solstice at Stonehenge (49).jpg"
       ]
-    ],
-    "story": [
-      "On a wide, grassy plain in southern England stands Stonehenge: a great ring of enormous stones, some standing upright with others laid across their tops, like giant doorways. It was built and rebuilt over about a thousand years, starting about five thousand years ago, by farmers who had no metal tools, no wheels for heavy loads, and no writing.",
-      "The biggest stones, called sarsens, are as tall as two grown-ups and weigh about as much as four elephants each. Inside the ring are smaller \"bluestones,\" each still heavier than a car. How did people move them, and from where? For centuries, people told legends: one said the wizard Merlin flew the stones there by magic.",
-      "Scientists have found out where many of the stones came from. The bluestones came from the Preseli Hills in Wales, about 225 kilometers away. Archaeologists have even found the rocky outcrops where they were pried loose. People must have dragged them all that way, perhaps on wooden sledges sliding over log tracks, pulled by teams with ropes.",
-      "The sarsens were a mystery until 2019. In 1958, during repairs, workers drilled through one of the big stones, and one of them, Robert Phillips, kept a long piece of the drilled rock, a core, as a souvenir. Sixty years later, when he was nearly ninety, he decided to give it back. Scientists tested it and compared it with rocks around England. The match was West Woods, about 25 kilometers north of Stonehenge. And in 2024, scientists discovered that the big stone in the middle, the Altar Stone, came all the way from the northeast of Scotland, more than 700 kilometers away.",
-      "Stonehenge is lined up with the Sun. On the longest day of the year, in midsummer, the Sun rises right over a big stone outside the circle, called the Heel Stone, and shines into the middle. On the shortest day, in midwinter, the Sun sets exactly in line on the other side. Nearby, archaeologists found the remains of a huge village where people seem to have gathered for great midwinter feasts, roasting pigs.",
-      "Nobody knows for sure what Stonehenge was for. It may have been a temple, a place to mark the seasons, a place for burials, or a place to celebrate. Today, thousands of people still gather there to watch the sunrise at midsummer."
     ],
     "title": "Building Stonehenge",
     "chapter": "Prehistory",
@@ -9577,6 +9737,16 @@ window.STORIES = [
         "title": "Stonehenge",
         "url": "https://en.wikipedia.org/wiki/Stonehenge"
       }
+    ],
+    "grown": [
+      "On a wide, grassy plain in southern England stands Stonehenge: a great ring of enormous stones, some standing upright with others laid across their tops, like giant doorways.",
+      "It was built and rebuilt over about a thousand years, starting about five thousand years ago, by farmers who had no metal tools, no wheels for heavy loads, and no writing. For centuries, people told legends about it: one said the wizard Merlin flew the stones there by magic.",
+      "Inside the ring are smaller \"bluestones\", each still heavier than a car. Scientists have found that they came from the Preseli Hills in Wales, about 225 kilometers away, and have even found the rocky outcrops where they were pried loose.",
+      "The biggest stones, called sarsens, are as tall as two grown-ups and weigh about as much as four elephants each. People must have dragged them, perhaps on wooden sledges sliding over log tracks, pulled by teams with ropes.",
+      "But where did the sarsens come from? In 1958, during repairs, workers drilled through one of the big stones, and one of them, Robert Phillips, kept a long piece of the drilled rock as a souvenir. Sixty years later, when he was nearly ninety, he gave it back. Scientists tested it and compared it with rocks around England. The match was West Woods, about 25 kilometers north.",
+      "And in 2024, scientists tested tiny crystals in the big stone in the middle, the Altar Stone, and found it came all the way from the northeast of Scotland, more than 700 kilometers away. Nobody knows how it was moved so far, perhaps by boat.",
+      "Stonehenge is lined up with the Sun. On the longest day of the year, in midsummer, the Sun rises right over a big stone outside the circle, called the Heel Stone. On the shortest day, in midwinter, the Sun sets exactly in line on the other side. Nearby, archaeologists found a huge village where people gathered for great midwinter feasts, roasting pigs.",
+      "Nobody knows for sure what Stonehenge was for. It may have been a temple, a calendar for the seasons, a place for burials, or a place to celebrate. Today, thousands of people still gather there to watch the sunrise at midsummer."
     ]
   },
   {
