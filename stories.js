@@ -11156,17 +11156,11 @@ window.STORIES = [
       "Long ago, every book was copied by hand, one letter at a time.",
       "In China and Korea, people made little letters they could use again and again.",
       "In Germany, Johannes Gutenberg made thousands of metal letters.",
-      "He lined them up, inked them, and pressed them onto paper.",
+      "Each page was built from little letters, set backwards, like in a mirror!",
+      "He inked them, and squeezed paper onto them with a big press.",
       "Now the same page could be printed again and again!",
+      "Soon there were printing shops in hundreds of cities!",
       "Books became cheaper, and many more people learned to read."
-    ],
-    "story": [
-      "Six hundred years ago in Europe, every book was written by hand. Scribes, often monks, copied each page letter by letter with a pen. Copying a whole Bible could take a scribe more than a year, so books were rare and very expensive. Most people never owned one.",
-      "People in East Asia had already found a faster way. Around 1040, a Chinese craftsman named Bi Sheng made separate little letters, or characters, out of baked clay. He could arrange them to print a page, then take them apart and use them again. This is called movable type. In Korea, printers later made movable type out of metal. The oldest book printed that way that still survives, called Jikji, was printed in Korea in 1377.",
-      "In the 1440s, in the German city of Mainz, a goldsmith named Johannes Gutenberg worked on the same idea in his own way. European writing uses only a couple of dozen letters, which makes movable type especially useful. Gutenberg invented a small hand mold that could quickly cast thousands of identical metal letters. He mixed a sticky, oily ink that clung to metal, and he adapted a screw press, like the ones used to squeeze grapes for wine, to press paper evenly onto the inked letters.",
-      "Workers lined up the letters backwards in a frame, word by word, to make a page. They inked it, laid on a sheet of paper, and pulled the press. Then they could print the same page again and again, hundreds of times.",
-      "Around 1455, Gutenberg’s workshop finished printing about 180 copies of the Bible, with two columns of beautiful black letters on each page. It had taken years and cost so much money that Gutenberg lost his workshop to the man who had lent it to him. But the idea spread quickly.",
-      "Within fifty years there were printing shops in more than two hundred European cities, and millions of books had been printed. Books became cheaper, more people learned to read, and new ideas, maps and discoveries could spread across a whole continent in months instead of centuries."
     ],
     "connectsTo": [
       "shakespeare-globe-and-first-folio-1623",
@@ -11198,14 +11192,30 @@ window.STORIES = [
         "File:Metal movable type.jpg"
       ],
       [
+        "File:Type case with movable types for letterpress printing in the Gutenberg Museum, Mainz, Germany (48988492232).jpg"
+      ],
+      [
         "File:Prensa de Gutenberg. Réplica..png"
       ],
       [
         "File:Gutenberg Bible, New York Public Library, USA. Pic 01.jpg"
       ],
       [
+        "File:Printer's workshop (18th century woodcut).jpg"
+      ],
+      [
         "File:Strahov knihovna Teolog 2.jpg"
       ]
+    ],
+    "grown": [
+      "Six hundred years ago in Europe, every book was written by hand. Scribes, often monks, copied each page letter by letter with a pen. Copying a whole Bible could take a scribe more than a year, so books were rare and very expensive. Most people never owned one.",
+      "People in East Asia had already found a faster way. Around 1040, a Chinese craftsman named Bi Sheng made separate little characters out of baked clay. He could arrange them to print a page, then take them apart and use them again: movable type. In Korea, printers later made movable type out of metal. The oldest surviving book printed that way, called Jikji, was printed in Korea in 1377.",
+      "In the 1440s, in the German city of Mainz, a goldsmith named Johannes Gutenberg worked on the same idea in his own way. European writing uses only a couple of dozen letters, which makes movable type especially useful. Gutenberg invented a small hand mold that could quickly cast thousands of identical metal letters.",
+      "Workers called typesetters picked the letters from a big tray, one by one, and lined them up backwards in a frame, word by word, so that they would print the right way round. It took a skilled typesetter a whole day to set a few pages.",
+      "Gutenberg mixed a sticky, oily ink that clung to metal, and he adapted a screw press, like the ones used to squeeze grapes for wine, to press paper evenly onto the inked letters.",
+      "They could print the same page again and again, hundreds of times. Around 1455, Gutenberg’s workshop finished printing about 180 copies of the Bible, with two columns of beautiful black letters on each page. It cost so much that Gutenberg lost his workshop to the man who had lent him money. But the idea spread quickly.",
+      "Within fifty years there were printing shops in more than two hundred European cities, and millions of books had been printed.",
+      "Books became cheaper, more people learned to read, and new ideas, maps and discoveries could spread across a whole continent in months instead of centuries. Printing with movable metal type stayed the main way of making books for more than four hundred years."
     ]
   },
   {
@@ -11220,15 +11230,8 @@ window.STORIES = [
       "A young sultan named Mehmed came with enormous cannons.",
       "He had his ships pulled over a hill on greased logs, into this harbor!",
       "After seven weeks, his army got into the city.",
-      "The city became the capital of the Ottoman Empire. Today, it’s called Istanbul."
-    ],
-    "story": [
-      "Constantinople, today called Istanbul, was founded by the Roman emperor Constantine in 330, on the narrow strait where Europe meets Asia. For more than a thousand years it was the capital of the Eastern Roman, or Byzantine, Empire, one of the largest and richest cities in the world, with the magnificent church of Hagia Sophia at its heart.",
-      "It was also one of the best-defended cities on Earth. On the land side stood the Theodosian Walls: a moat, then a wall, then a taller inner wall with nearly a hundred towers. The sea protected the other sides. Its harbor, a long inlet called the Golden Horn, was closed by a giant iron chain floated across its mouth. Many armies had attacked Constantinople, and almost none had broken in.",
-      "By 1453, though, the Byzantine Empire had shrunk to little more than the city itself, surrounded by the lands of the Ottoman Turks. Their young sultan, Mehmed II, was twenty-one, and he was determined to take the city. He gathered a huge army, and he hired a Hungarian engineer named Orban to cast enormous bronze cannons, one so big it took sixty oxen to pull. The cannons pounded the ancient walls day after day, and the defenders worked every night to repair them.",
-      "Mehmed’s ships couldn’t get past the great chain into the Golden Horn. So he did something astonishing. His workers built a road of greased wooden logs over the hill behind the town of Galata, and on April 22, oxen and men hauled about seventy ships out of the water, over the hill, and down into the Golden Horn. The defenders woke up to find enemy ships inside their harbor.",
-      "After a siege of about seven weeks, on May 29, 1453, the Ottoman army broke through the walls. The last Byzantine emperor, Constantine XI, died in the fighting. Mehmed rode into the city and went to Hagia Sophia, which became a mosque.",
-      "Mehmed made Constantinople his capital, and it became the center of the Ottoman Empire for almost five hundred years. Many Greek scholars fled to Italy, bringing ancient books with them, which helped spark the Renaissance. Historians often use 1453 to mark the end of the Middle Ages."
+      "The city became the capital of the Ottoman Empire. Today, it’s called Istanbul.",
+      "Scholars fled to Italy with old books, helping start a new time of art and science."
     ],
     "connectsTo": [
       "secret-of-silk-silkworm-eggs"
@@ -11260,7 +11263,19 @@ window.STORIES = [
       ],
       [
         "File:Hagia Sophia Mars 2013.jpg"
+      ],
+      [
+        "File:Biblioteca Marciana a Venezia facciata sud.jpg"
       ]
+    ],
+    "grown": [
+      "Constantinople, today called Istanbul, was founded by the Roman emperor Constantine in 330, on the narrow strait where Europe meets Asia. For more than a thousand years it was the capital of the Eastern Roman, or Byzantine, Empire, one of the largest and richest cities in the world. On the land side stood mighty walls: a moat, then a wall, then a taller inner wall with nearly a hundred towers.",
+      "The sea protected the other sides. Its harbor, a long inlet called the Golden Horn, was closed by a giant iron chain floated across its mouth on logs. Many armies had attacked Constantinople, and almost none had broken in.",
+      "By 1453, the Byzantine Empire had shrunk to little more than the city itself, surrounded by the lands of the Ottoman Turks. Their sultan, Mehmed II, was twenty-one, and determined to take the city. He hired an engineer named Orban to cast enormous bronze cannons, one so big it took sixty oxen to pull. The cannons pounded the ancient walls day after day, and the defenders repaired them every night.",
+      "Mehmed’s ships couldn’t get past the chain into the Golden Horn. So his workers built a road of greased wooden logs over the hill beside the harbor, and on April 22, oxen and men hauled about seventy ships out of the water, over the hill, and down into the Golden Horn. The defenders woke up to find enemy ships inside their harbor.",
+      "After a siege of about seven weeks, on May 29, 1453, the Ottoman army broke through the walls. The last Byzantine emperor died in the fighting. Mehmed rode into the city and went to the great church of Hagia Sophia, which became a mosque.",
+      "Mehmed made Constantinople his capital, and it became the center of the Ottoman Empire for almost five hundred years, one of the greatest cities in the world. Today it is called Istanbul.",
+      "Many Greek scholars fled to Italy, bringing ancient books of philosophy, science and poetry with them. That helped spark the Renaissance, a time of new art and learning in Europe. Historians often use 1453 to mark the end of the Middle Ages."
     ]
   },
   {
@@ -11272,6 +11287,8 @@ window.STORIES = [
       "He filled notebooks with drawings, and wrote backwards, like in a mirror!",
       "He watched birds for years, to learn how they fly.",
       "He drew flying machines with giant wings, like a bat’s.",
+      "He even drew a spinning screw that might lift into the air, like a helicopter!",
+      "His flapping machines couldn’t work: people’s arms aren’t strong enough. But he kept dreaming!",
       "He also drew a parachute, shaped like a pyramid.",
       "500 years later, a skydiver built his parachute and jumped. It worked!"
     ],
@@ -11289,19 +11306,17 @@ window.STORIES = [
         "File:Leonardo Design for a Flying Machine, c. 1488.jpg"
       ],
       [
+        "File:Aerial screw Da Vinci.jpg"
+      ],
+      [
+        "File:Leonardo flying machine.JPG"
+      ],
+      [
         "File:Conical Parachute, 1470s, British Museum Add. MSS 34,113, fol. 200v.jpg"
       ],
       [
         "File:CH.VD.Bex 2007-09-02 Airshow 396 16x9-R 5120x2880 (cropped).jpg"
       ]
-    ],
-    "story": [
-      "About five hundred years ago, Italy was bursting with new ideas, art and inventions. People later called it the Renaissance, which means \"rebirth.\" One of the most curious people who ever lived was Leonardo da Vinci. He was a painter, who painted the Mona Lisa, but also an engineer, an inventor, a musician and a scientist.",
-      "Leonardo carried a notebook everywhere and filled it with drawings and notes. He wrote backwards, from right to left, so you need a mirror to read it easily; nobody is sure why, but he was left-handed, and it may have stopped the ink smudging. About seven thousand pages of his notebooks survive. They are full of drawings of machines, water, plants, the human body, and his ideas for future paintings.",
-      "More than anything, Leonardo dreamed of flying. He studied birds for years, watching how they flapped, glided and balanced on the wind, and he wrote a little notebook all about the flight of birds. He designed flying machines with huge wings that a person would flap with their arms and legs, a bit like a bat’s wings. He also sketched a screw-shaped machine that would spin up into the air, like a helicopter, and a pyramid-shaped parachute made of linen cloth on a wooden frame.",
-      "None of his flying machines were built in his lifetime, and the flapping ones could never have worked, because human muscles are not strong enough. But his ideas show how carefully he studied nature, and how far ahead he was thinking. For centuries, his notebooks were scattered and many of his ideas were forgotten.",
-      "Then, in the year 2000, a British skydiver named Adrian Nicholas decided to test Leonardo’s parachute. He built it exactly from the drawing, using only materials Leonardo could have had: wooden poles, linen and rope. Experts said it would never work. It weighed nearly 90 kilograms. On June 26, 2000, in South Africa, he jumped with it from a hot-air balloon, 3,000 meters up.",
-      "It worked! It floated down smoothly, and Nicholas said it was a gentler ride than a modern parachute. For safety, near the ground he cut himself free and opened a modern one, because the heavy wooden frame might have landed on him. Leonardo’s design, drawn about five hundred years earlier, had finally flown."
     ],
     "title": "Leonardo’s Flying Machines",
     "chapter": "Renaissance and Discovery",
@@ -11316,6 +11331,16 @@ window.STORIES = [
         "title": "Codex on the Flight of Birds",
         "url": "https://en.wikipedia.org/wiki/Codex_on_the_Flight_of_Birds"
       }
+    ],
+    "grown": [
+      "About five hundred years ago, Italy was bursting with new ideas, art and inventions, a time later called the Renaissance, \"rebirth\". One of the most curious people who ever lived was Leonardo da Vinci. He painted the Mona Lisa, but he was also an engineer, an inventor, a musician and a scientist.",
+      "Leonardo carried a notebook everywhere. He wrote backwards, from right to left, so you need a mirror to read it easily; nobody is sure why, but he was left-handed, and it may have stopped the ink smudging. About seven thousand pages of his notebooks survive, full of drawings of machines, water, plants, the human body, and ideas for paintings.",
+      "More than anything, Leonardo dreamed of flying. He studied birds for years, watching how they flapped, glided and balanced on the wind, and wrote a little notebook all about the flight of birds.",
+      "He designed flying machines with huge wings that a person would flap with their arms and legs, a bit like a bat’s wings.",
+      "He also sketched a machine with a big spiral screw of linen, which he imagined spinning up into the air, a bit like a helicopter. He wrote that if it were turned fast enough, it would screw itself up into the air.",
+      "None of his flying machines were built in his lifetime, and the flapping ones could never have worked: human muscles are not strong enough to flap such big wings. But his ideas show how carefully he studied nature. Today, museums have built models from his drawings.",
+      "He also drew a parachute: a pyramid of linen cloth on a wooden frame, about seven meters wide. \"If a man has a tent made of linen,\" he wrote, \"he will be able to throw himself down from any great height without suffering any injury.\"",
+      "In the year 2000, a British skydiver named Adrian Nicholas built it exactly from the drawing, using only materials Leonardo could have had. Experts said it would never work. He jumped with it from a hot-air balloon, 3,000 meters up, and it floated down smoothly, a gentler ride than a modern parachute. Near the ground he cut himself free and opened a modern one, so the heavy frame wouldn’t land on him."
     ]
   },
   {
@@ -11328,17 +11353,11 @@ window.STORIES = [
       "A legend said: build your city where an eagle sits on a cactus.",
       "The Aztecs built a great city in the middle of a lake.",
       "They grew food on floating gardens, and paddled canoes on canals.",
+      "Its giant market sold corn, feathers, and cocoa beans, which were used like money!",
       "Spanish soldiers came, and were amazed by the city.",
       "After a long war, and a terrible sickness, the city fell.",
-      "Mexico City was built on top. Today, people dig up the old temple."
-    ],
-    "story": [
-      "In the 1300s, according to their legends, the Aztecs, or Mexica, were told by their god to build their city where they found an eagle perched on a cactus, eating a snake. They found it on a swampy island in Lake Texcoco, in the Valley of Mexico. There, around 1325, they founded Tenochtitlan. Today, that eagle on a cactus is on the flag of Mexico.",
-      "Over two hundred years, Tenochtitlan grew into one of the largest cities in the world, with perhaps 200,000 people. Long raised roads called causeways connected it to the shore, and canals ran through it like streets, full of canoes. An aqueduct brought fresh water from the hills. Farmers grew corn, beans and flowers on chinampas, floating gardens built up from mud in the shallow lake. At the center stood the Great Temple, a huge stepped pyramid with two shrines on top. The Aztecs ruled a large empire and collected tribute, goods and people, from many conquered peoples, who often resented them.",
-      "In 1519, Spanish soldiers led by Hernán Cortés landed on the coast. With them was a young Indigenous woman, Malintzin, who spoke several languages and became Cortés’s translator and adviser. Cortés made alliances with peoples who hated Aztec rule, especially the Tlaxcalans, and marched inland with thousands of warriors.",
-      "When the Spanish first saw Tenochtitlan, gleaming on the lake, one of them, Bernal Díaz, wrote that it was like an enchanted city from a storybook, and that some soldiers asked if they were dreaming. The emperor, Moctezuma II, welcomed them as guests. But the Spanish took him prisoner in his own palace.",
-      "Fighting broke out. Moctezuma died, and the Spanish were driven out of the city at night, losing many men. But a terrible new disease, smallpox, which the Spanish had brought from Europe, swept through the city and killed huge numbers of people, who had never met it before. In 1521, Cortés returned with his allies and boats, and after a long siege the city fell.",
-      "The Spanish built Mexico City on top of the ruins. For centuries, the old city lay hidden beneath it. Then in 1978, electricity workers digging in the middle of Mexico City found a giant carved stone, and archaeologists uncovered the remains of the Great Temple, which you can visit today."
+      "Mexico City was built on top. In 1978, workers digging found a giant carved stone!",
+      "Today, the eagle on the cactus is on Mexico’s flag."
     ],
     "connectsTo": [
       "smallpox-jenner-to-1977",
@@ -11369,6 +11388,9 @@ window.STORIES = [
         "File:Chinampas.jpg"
       ],
       [
+        "File:Diego Rivera Mural of Mexican History Great Market at Tlatelolco (9779084913).jpg"
+      ],
+      [
         "File:Spanish armor.jpg"
       ],
       [
@@ -11376,7 +11398,20 @@ window.STORIES = [
       ],
       [
         "File:Coyolxauhqui 4095977415 b89d64f008-2.jpg"
+      ],
+      [
+        "File:Monumental Flag, Zocalo, Mexico 20250907 p1.jpg"
       ]
+    ],
+    "grown": [
+      "In the 1300s, according to their legends, the Aztecs, or Mexica, were told by their god to build their city where they found an eagle perched on a cactus, eating a snake. They found it on a swampy island in Lake Texcoco, in the Valley of Mexico. There, around 1325, they founded Tenochtitlan.",
+      "Over two hundred years, Tenochtitlan grew into one of the largest cities in the world, with perhaps 200,000 people. Long raised roads called causeways connected it to the shore, and an aqueduct brought fresh water from the hills. At the center stood the Great Temple, a huge stepped pyramid with two shrines on top.",
+      "Canals ran through the city like streets, full of canoes. Farmers grew corn, beans and flowers on chinampas, floating gardens built up from mud and reeds in the shallow lake.",
+      "In the great market of Tlatelolco, tens of thousands of people came every day to buy and sell corn, beans, peppers, turkeys, cloth, pottery, bright feathers and gold. Cocoa beans, used to make a frothy chocolate drink, were so valuable that people used them as money. The Aztecs ruled a large empire and collected tribute from many conquered peoples, who often resented them.",
+      "In 1519, Spanish soldiers led by Hernán Cortés landed on the coast, with a young Indigenous woman, Malintzin, as translator. Cortés made alliances with peoples who hated Aztec rule, and marched inland. When the Spanish first saw Tenochtitlan, one of them wrote that it was like an enchanted city from a storybook. The emperor, Moctezuma II, welcomed them as guests, but the Spanish took him prisoner.",
+      "Fighting broke out. Moctezuma died, and the Spanish were driven out of the city. But smallpox, a disease the Spanish had brought from Europe, swept through the city and killed huge numbers of people, who had never met it before. In 1521, Cortés returned with his allies, and after a long siege the city fell.",
+      "The Spanish built Mexico City on top of the ruins, and the lake was later drained. For centuries, the old city lay hidden beneath. In 1978, electricity workers digging in the middle of Mexico City found a giant round carved stone of a moon goddess, and archaeologists uncovered the remains of the Great Temple, which you can visit today.",
+      "The Aztec legend lives on: the eagle on a cactus, eating a snake, is in the middle of Mexico’s flag. And many Mexican words, like chocolate, tomato and avocado, come from the Aztecs’ language, Nahuatl, still spoken by more than a million people."
     ]
   },
   {
@@ -11389,17 +11424,11 @@ window.STORIES = [
       "The Incas ruled a huge empire, high in the mountains of South America.",
       "They built long stone roads, and bridges woven from grass.",
       "Runners raced along the roads to carry messages, like a relay race!",
+      "People said the emperor could eat fresh fish, carried up from the sea by runners!",
       "They kept records with knots tied in colorful strings.",
+      "Along the roads were storehouses full of food and cloth, for hard times.",
       "Their stone walls fit together perfectly, with no glue!",
       "High on a mountain, they built Machu Picchu."
-    ],
-    "story": [
-      "Five hundred years ago, the Inca Empire stretched for about 4,000 kilometers along the Andes mountains of South America, through what is now Peru, Ecuador, Bolivia, Chile and Argentina. Its people called it Tawantinsuyu, \"the four parts together.\" Its capital was Cusco, high in the mountains.",
-      "To hold such a long, mountainous empire together, the Incas built a road network of about 40,000 kilometers, the Qhapaq Ñan. Roads were paved with stone, climbed mountains with stone staircases, and crossed deep river gorges on bridges woven from grass. One of them, the Q’eswachaka bridge, is still rebuilt every year by local villagers, using the old methods.",
-      "The Incas had no horses or wheeled carts, so messages were carried by runners called chasquis. They waited at small stations every few kilometers. When a runner arrived, he called out his message to the next runner, who sprinted off with it. In this way, a message could travel about 240 kilometers in a day, and it was said the emperor in Cusco could eat fresh fish from the ocean, carried up by relay.",
-      "The Incas had no writing as we know it. Instead, they kept records with quipus: bundles of colored strings, with knots tied in different places to record numbers, like taxes, harvests and people. Along the roads were storehouses full of food, cloth and weapons, ready for armies and for hard years.",
-      "Inca stonemasons were amazing builders. They cut huge stones to fit together so perfectly, without any mortar, that you can’t slip a knife blade between them. Their walls have survived earthquakes that knocked down later Spanish buildings. High on a mountain ridge, they built the beautiful city of Machu Picchu.",
-      "In the 1520s, smallpox brought from Europe swept through the empire ahead of the Spanish, killing the emperor and starting a war between his two sons. In 1532, a small group of Spanish soldiers led by Francisco Pizarro met the winner, Atahualpa, at the town of Cajamarca, ambushed his unarmed attendants and captured him. Atahualpa offered to fill a large room once with gold and twice with silver to be set free. His people brought it, but the Spanish killed him anyway, and went on to conquer the empire. Many Inca roads, walls and terraces are still used today, and millions of people in the Andes still speak Quechua, the language of the Incas."
     ],
     "connectsTo": [
       "genghis-khan-and-mongol-empire",
@@ -11432,7 +11461,13 @@ window.STORIES = [
         "File:A chaski, 1615.jpg"
       ],
       [
+        "File:Pacific Coast Peru (147410929).jpeg"
+      ],
+      [
         "File:Inca Quipu.jpg"
+      ],
+      [
+        "File:Ollantaytambo granaries Stevage.jpg"
       ],
       [
         "File:Calle Inca Roca - Cusco - Peru - dry stone wall.jpg"
@@ -11440,6 +11475,16 @@ window.STORIES = [
       [
         "File:Machu Picchu, Perú, 2015-07-30, DD 47.JPG"
       ]
+    ],
+    "grown": [
+      "Five hundred years ago, the Inca Empire stretched for about 4,000 kilometers along the Andes mountains of South America, through what is now Peru, Ecuador, Bolivia, Chile and Argentina. Its capital was Cusco, high in the mountains.",
+      "To hold such a long, mountainous empire together, the Incas built a road network of about 40,000 kilometers. Roads were paved with stone, climbed mountains with stone staircases, and crossed deep river gorges on bridges woven from grass. One of them is still rebuilt every year by local villagers, using the old methods.",
+      "The Incas had no horses or wheeled carts, so messages were carried by runners called chasquis. They waited at small stations every few kilometers. When a runner arrived, he called out his message to the next runner, who sprinted off with it. A message could travel about 240 kilometers in a day.",
+      "It was said that the emperor in Cusco, high in the mountains, could eat fresh fish from the Pacific Ocean, carried up by relay runners in about two days.",
+      "The Incas had no writing as we know it. Instead, they kept records with quipus: bundles of colored strings, with knots tied in different places to record numbers, like taxes, harvests and people. Special officials knew how to read them.",
+      "Along the roads were thousands of storehouses full of food, cloth and weapons, ready for armies and for years of bad harvest. Some were built high on hillsides, where cool winds kept the food fresh.",
+      "Inca stonemasons cut huge stones to fit together so perfectly, without any mortar, that you can’t slip a knife blade between them. Their walls have survived earthquakes that knocked down later Spanish buildings.",
+      "High on a mountain ridge, they built the beautiful city of Machu Picchu. In the 1520s and 1530s, smallpox from Europe and Spanish soldiers led by Francisco Pizarro brought the empire to an end. But many Inca roads, walls and terraces are still used today, and millions of people in the Andes still speak Quechua, the Incas’ language."
     ]
   },
   {
@@ -11450,19 +11495,13 @@ window.STORIES = [
     "when": "1588",
     "kids": [
       "Long ago, the King of Spain sent a giant fleet of ships to attack England.",
+      "The year before, an English captain sneaked into a Spanish harbor and burned their ships!",
       "The Spanish ships sailed in a big curved shape, like a crescent moon.",
       "The English ships were smaller and faster.",
+      "A story says the English captain insisted on finishing his game of bowls first!",
       "At night, the English sent burning ships drifting toward the Spanish fleet!",
       "The wind blew the Spanish ships away, into stormy seas.",
-      "Queen Elizabeth said: \"The wind blew, and they were scattered.\""
-    ],
-    "story": [
-      "In the 1580s, Spain was the most powerful country in Europe, ruled by King Philip II, with an empire stretching across the Americas. England, ruled by Queen Elizabeth I, was much smaller. The two countries had become enemies, divided by religion, by English help for rebels against Spain in the Netherlands, and by English sea captains like Francis Drake, who attacked Spanish treasure ships.",
-      "In 1587, Drake sailed into the Spanish harbor of Cádiz and burned dozens of ships being prepared for an invasion. He called it \"singeing the King of Spain’s beard.\" It delayed the Spanish, but only for a year.",
-      "In May 1588, the Spanish Armada set out: about 130 ships carrying around 30,000 men. Their plan was to sail up the English Channel, join a Spanish army waiting in the Netherlands, and carry it across to invade England. A famous story says Drake was playing a game of bowls in Plymouth when the Armada was sighted, and insisted on finishing his game before going to fight, but no one knows if it’s true.",
-      "The Armada sailed up the Channel in a tight crescent-shaped formation, which was hard to attack. The English ships were smaller and faster, and they kept their distance, firing their cannons, but couldn’t break it. Then the Armada anchored off the port of Calais, in France. At midnight, the English set eight old ships on fire and let the wind and tide carry them, blazing, toward the Spanish fleet. The Spanish captains cut their anchor ropes in a panic and scattered. In the battle that followed, at Gravelines, the English were able to attack the scattered ships.",
-      "The wind then blew the Armada north, away from the Spanish army. To get home, it had to sail all the way around Scotland and Ireland, into fierce autumn storms. Many ships were wrecked on the rocky coasts, and only about half of the Armada made it back to Spain.",
-      "Queen Elizabeth had a medal made that said, in Latin, \"God blew and they were scattered.\" The defeat of the Armada became one of the most famous events in English history, and showed that Spain could be beaten at sea."
+      "Queen Elizabeth said: “The wind blew, and they were scattered.”"
     ],
     "connectsTo": [
       "sinking-and-recovery-of-the-vasa"
@@ -11481,10 +11520,16 @@ window.STORIES = [
         "File:Invincible Armada.jpg"
       ],
       [
+        "File:Cadiz aerea.jpg"
+      ],
+      [
         "File:The track of the Armada around Britain and Ireland RMG D3301.tiff"
       ],
       [
         "File:Spanish Galleon Firing its Cannon.jpg"
+      ],
+      [
+        "File:Bowls&Kitty.JPG"
       ],
       [
         "File:Spanish Armada fireships.jpg"
@@ -11495,6 +11540,16 @@ window.STORIES = [
       [
         "File:Armada Portrait Elizabeth I Queens House.jpg"
       ]
+    ],
+    "grown": [
+      "In the 1580s, Spain was the most powerful country in Europe, ruled by King Philip II, with an empire stretching across the Americas. England, ruled by Queen Elizabeth I, was much smaller. The two countries had become enemies, divided by religion and by English sea captains who attacked Spanish treasure ships. Philip decided to invade England.",
+      "In 1587, the English captain Francis Drake sailed into the Spanish harbor of Cádiz and burned dozens of ships being prepared for the invasion. He called it \"singeing the King of Spain’s beard\". It delayed the Spanish, but only for a year.",
+      "In May 1588, the Spanish Armada set out: about 130 ships carrying around 30,000 men. Their plan was to sail up the English Channel, pick up a Spanish army waiting in the Netherlands, and carry it across to England. The Armada sailed in a tight crescent-shaped formation, which was hard to attack.",
+      "The English ships were smaller and faster. They kept their distance, firing their cannons, but couldn’t break the crescent.",
+      "A famous story says Drake was playing a game of bowls in Plymouth when the Armada was sighted, and insisted on finishing his game before going to fight. No one knows if it’s true, but it shows how calm the English wanted to seem.",
+      "The Armada anchored off the port of Calais, in France. At midnight, the English set eight old ships on fire and let the wind and tide carry them, blazing, toward the Spanish fleet. The Spanish captains cut their anchor ropes in a panic and scattered, and in the battle that followed, the English attacked the scattered ships.",
+      "The wind then blew the Armada north, away from the Spanish army. To get home, it had to sail all the way around Scotland and Ireland, into fierce autumn storms. Many ships were wrecked on the rocky coasts, and only about half of the Armada made it back to Spain.",
+      "Queen Elizabeth had a medal made that said, in Latin, \"God blew and they were scattered.\" The defeat of the Armada became one of the most famous events in English history, and showed that Spain could be beaten at sea."
     ]
   },
   {
@@ -11503,10 +11558,12 @@ window.STORIES = [
     "imageArticles": [],
     "kids": [
       "Long ago in India, an emperor named Shah Jahan loved his wife, Mumtaz, very much.",
-      "When she died, he was very sad. He decided to build her the most beautiful tomb ever.",
+      "When she died, he decided to build her the most beautiful tomb ever.",
       "Thousands of workers built it of white marble. Elephants helped carry the stones!",
       "Its walls are decorated with flowers made of colored stones.",
+      "Its towers lean out a tiny bit, so they’d fall away from the tomb!",
       "It changes color: pink in the morning, white at noon, gold in the evening.",
+      "When he was old, Shah Jahan could only see it from a window far away.",
       "Today, the Taj Mahal is one of the most famous buildings in the world!"
     ],
     "kidPictures": [
@@ -11523,19 +11580,17 @@ window.STORIES = [
         "File:A pietra dura panel from the Taj Mahal (6125141438).jpg"
       ],
       [
+        "File:One of the four minarets of Taj Mahal.jpg"
+      ],
+      [
         "File:Taj Mahal Sunset.jpg"
+      ],
+      [
+        "File:Agra Fort - View of rear side of Khas Mahal and Musamman Burj.jpg"
       ],
       [
         "File:El Taj Mahal-Agra India0028.JPG"
       ]
-    ],
-    "story": [
-      "In the 1600s, much of India was ruled by the Mughal emperors, who were enormously rich and loved beautiful buildings, gardens and art. Emperor Shah Jahan was married to Mumtaz Mahal, and they were said to be inseparable. She traveled everywhere with him, even on military campaigns, and he trusted her advice.",
-      "In 1631, while traveling with the emperor, Mumtaz Mahal fell ill and died. Shah Jahan was overcome with grief. Court historians wrote that he went into mourning for a long time, and that his hair turned gray. He decided to build her a tomb more beautiful than anything the world had ever seen.",
-      "He chose a site in the city of Agra, beside the Yamuna River. Work began in 1632. About twenty thousand workers came from all over India and beyond: stonecutters, masons, carvers, artists who inlaid stones, and calligraphers who wrote verses on the walls. Gleaming white marble was brought from quarries more than 300 kilometers away. According to tradition, more than a thousand elephants helped carry the materials, and workers built a long ramp of earth to haul stones up to the top of the great dome.",
-      "The main tomb took about ten years to finish, and the whole complex, with gardens, gateways, a mosque and a guest house, more than twenty years. The tomb sits on a raised platform with four tall towers, called minarets, at the corners, built to lean very slightly outward so that if an earthquake ever toppled them, they would fall away from the tomb. Its white marble walls are decorated with flowers made of colored precious stones set into the marble. And everything is perfectly balanced, the same on the left as on the right.",
-      "The marble changes color with the light: pinkish at dawn, dazzling white at noon, golden in the evening, and silvery by moonlight. In front stretches a garden divided into four parts by water channels, with a long pool that reflects the whole building.",
-      "Later in his life, Shah Jahan’s son Aurangzeb took the throne and kept his father under guard in Agra Fort, from where he could see the Taj Mahal across the river. When Shah Jahan died, he was buried beside Mumtaz Mahal inside the tomb. Today, millions of people visit the Taj Mahal every year, and it is one of the most famous buildings on Earth."
     ],
     "title": "The Taj Mahal",
     "chapter": "Renaissance and Discovery",
@@ -11550,6 +11605,16 @@ window.STORIES = [
         "title": "Shah Jahan",
         "url": "https://en.wikipedia.org/wiki/Shah_Jahan"
       }
+    ],
+    "grown": [
+      "In the 1600s, much of India was ruled by the Mughal emperors, who were enormously rich and loved beautiful buildings, gardens and art. Emperor Shah Jahan was married to Mumtaz Mahal, and they were said to be inseparable. She traveled everywhere with him, even on military campaigns, and he trusted her advice.",
+      "In 1631, while traveling with the emperor, Mumtaz Mahal fell ill and died. Shah Jahan was overcome with grief; court historians wrote that his hair turned gray. He decided to build her a tomb more beautiful than anything the world had ever seen, in the city of Agra, beside the Yamuna River.",
+      "About twenty thousand workers came from all over India and beyond: stonecutters, masons, carvers and calligraphers. Gleaming white marble was brought from quarries more than 300 kilometers away. According to tradition, more than a thousand elephants helped carry the materials.",
+      "Its white marble walls are decorated with flowers made of colored precious stones, cut and set into the marble so perfectly that you can’t feel the joins, and verses written in beautiful black lettering. Everything is perfectly balanced, the same on the left as on the right.",
+      "The tomb sits on a raised platform with four tall towers, called minarets, at the corners. They were built to lean very slightly outward, so that if an earthquake ever toppled them, they would fall away from the tomb. The main tomb took about ten years to finish, and the whole complex, with gardens, gateways and a mosque, more than twenty.",
+      "The marble changes color with the light: pinkish at dawn, dazzling white at noon, golden in the evening, and silvery by moonlight. In front stretches a garden with a long pool that reflects the whole building.",
+      "Later in his life, Shah Jahan’s son Aurangzeb took the throne and kept his father under guard in Agra Fort, up the river. From his rooms, Shah Jahan could see the Taj Mahal in the distance. When he died, he was buried beside Mumtaz Mahal inside the tomb.",
+      "Today, millions of people visit the Taj Mahal every year, and it is one of the most famous buildings on Earth."
     ]
   },
   {
@@ -11563,16 +11628,10 @@ window.STORIES = [
       "In 1776, they declared: we want to be free and rule ourselves!",
       "France helped them win their independence.",
       "To celebrate their friendship, France built a giant statue.",
-      "It was shipped across the ocean in 214 boxes!",
+      "Inside, an iron skeleton holds it up. The man who built the Eiffel Tower designed it!",
+      "It was taken apart, and shipped across the ocean in 214 boxes!",
+      "More than 120,000 people, even children, sent coins to build its base!",
       "The Statue of Liberty still welcomes people to America."
-    ],
-    "story": [
-      "In the 1700s, thirteen British colonies stretched along the east coast of North America. Many colonists grew angry that the British government in London taxed them, though they had no representatives in Parliament. \"No taxation without representation!\" they said. In 1773, in Boston, protesters dumped chests of British tea into the harbor, an event called the Boston Tea Party.",
-      "Fighting broke out in 1775. On July 4, 1776, leaders of the colonies approved the Declaration of Independence, written mostly by Thomas Jefferson. It said that \"all men are created equal\" and have rights to \"Life, Liberty and the pursuit of Happiness,\" and declared the colonies to be the United States of America. At the time, those words did not apply to enslaved people, to women or to Native Americans; it took many more years of struggle to extend them.",
-      "The war was long and hard. The Americans, led by General George Washington, received crucial help from France: money, weapons, soldiers and a navy. A young French nobleman, the Marquis de Lafayette, became one of Washington’s generals. In 1781, at Yorktown, American and French forces trapped a British army and forced it to surrender. In 1783, Britain recognized American independence.",
-      "A century later, a French scholar named Édouard de Laboulaye had an idea: France should give the United States a gift to celebrate their friendship and the hundredth birthday of American independence. A sculptor, Frédéric Auguste Bartholdi, designed a gigantic statue of a woman representing Liberty, holding up a torch, with a tablet in her other arm inscribed with the date of the Declaration, July 4, 1776. At her feet lies a broken chain.",
-      "The statue was made of thin copper sheets hammered over wooden molds. Inside, an iron skeleton designed by Gustave Eiffel, who later built the Eiffel Tower, holds it up. It was built in Paris, then taken apart into 350 pieces, packed into 214 crates, and shipped to New York. Americans had to raise money for the pedestal; when funds ran out, a newspaper publisher, Joseph Pulitzer, promised to print the name of every person who gave, and more than 120,000 people sent money, many just a few cents.",
-      "The Statue of Liberty was unveiled in 1886. It was shiny copper-colored at first, but over about thirty years it turned green, as copper does in the air. For millions of immigrants arriving by ship, it was the first thing they saw of America. A poem by Emma Lazarus on its base calls it the \"Mother of Exiles,\" welcoming people who long to be free."
     ],
     "connectsTo": [
       "franklin-kite-and-lightning-rod",
@@ -11610,8 +11669,24 @@ window.STORIES = [
         "File:Interior view, looking upward inside the Statue of Liberty, New York, New York LCCN2011631559.tif"
       ],
       [
+        "File:(View of the workshop, with models of the Statue of Liberty - (3110144440).jpg"
+      ],
+      [
+        "File:Statue of Liberty frontal 2.jpg"
+      ],
+      [
         "File:Statue of Liberty, NY.jpg"
       ]
+    ],
+    "grown": [
+      "In the 1700s, thirteen British colonies stretched along the east coast of North America. Many colonists grew angry that the British government in London taxed them, though they had no representatives in Parliament. \"No taxation without representation!\" they said. In 1773, in Boston, protesters dumped chests of British tea into the harbor, an event called the Boston Tea Party.",
+      "Fighting broke out in 1775. On July 4, 1776, leaders of the colonies approved the Declaration of Independence, written mostly by Thomas Jefferson. It said that \"all men are created equal\" with rights to \"Life, Liberty and the pursuit of Happiness\". At the time, those words did not apply to enslaved people, women or Native Americans; it took many more years of struggle to extend them.",
+      "The war was long and hard. The Americans, led by George Washington, got crucial help from France: money, weapons, soldiers and a navy. In 1781, at Yorktown, American and French forces trapped a British army and forced it to surrender. In 1783, Britain recognized American independence.",
+      "A century later, a French scholar suggested that France should give the United States a gift, to celebrate their friendship and the hundredth birthday of American independence. A sculptor, Frédéric Auguste Bartholdi, designed a gigantic statue of a woman representing Liberty, holding up a torch, with a tablet inscribed July 4, 1776. At her feet lies a broken chain. Her head was shown in Paris before the statue was finished.",
+      "The statue was made of thin copper sheets, hammered over wooden molds, only about as thick as two coins. Inside, an iron skeleton designed by Gustave Eiffel, who later built the Eiffel Tower, holds it up and lets it sway a little in the wind.",
+      "It was built in Paris, where it towered over the rooftops. Then it was taken apart into 350 pieces, packed into 214 crates, and shipped to New York.",
+      "Americans had to pay for the giant stone pedestal. When money ran out, a newspaper publisher, Joseph Pulitzer, promised to print the name of every person who gave, however little. More than 120,000 people sent money, many just a few cents, including children who sent their pocket money.",
+      "The Statue of Liberty was unveiled in 1886. It was shiny copper-colored at first, but over about thirty years it turned green, as copper does in the air. For millions of immigrants arriving by ship, it was the first thing they saw of America. A poem on its base calls it the \"Mother of Exiles\", welcoming people who long to be free."
     ]
   },
   {
@@ -11624,17 +11699,10 @@ window.STORIES = [
       "Long ago, the king and queen of France lived in a giant palace.",
       "But many people were poor and hungry, and bread cost too much.",
       "In 1789, the people of Paris captured a prison called the Bastille.",
+      "Then they took it apart, stone by stone!",
       "They said: all people are born free and equal!",
       "France became a country with no king.",
       "Today, July 14 is France’s big holiday, with fireworks!"
-    ],
-    "story": [
-      "In 1789, France was ruled by King Louis XVI and Queen Marie Antoinette, who lived in great luxury at the palace of Versailles. French society was divided into three groups, called estates: the clergy, the nobles, and everyone else. The first two paid almost no taxes. Ordinary people, peasants, workers and merchants, paid most of them.",
-      "The government was nearly bankrupt, partly from paying for wars, including helping the Americans win independence. Bad harvests made bread, the main food for poor families, very expensive. People were hungry and angry. The king called a great meeting, the Estates-General, to fix the money problems. The representatives of ordinary people declared themselves the National Assembly, and swore not to go home until France had a constitution.",
-      "In Paris, people feared the king would use soldiers to shut down the Assembly. On July 14, 1789, a crowd went to the Bastille, an old fortress used as a royal prison, looking for gunpowder. After hours of fighting, they captured it. There were only seven prisoners inside, but the Bastille was a symbol of the king’s power, and its fall became a symbol of freedom. Workers soon tore it down, stone by stone.",
-      "That August, the Assembly abolished the special privileges of the nobles and published the Declaration of the Rights of Man and of the Citizen, which said that \"men are born and remain free and equal in rights.\" The motto of the Revolution was \"Liberty, Equality, Fraternity,\" meaning brotherhood.",
-      "The years that followed were full of turmoil. In 1792 France became a republic, and the king and queen were put to death. A period called the Terror followed, when many people were executed as enemies of the Revolution. France went to war with much of Europe. In 1799, a successful young general named Napoleon Bonaparte took power, and in 1804 he crowned himself Emperor.",
-      "The Revolution was violent and chaotic, but its ideas, that people have rights and that a government gets its power from the people, spread around the world. The metric system came from it too. Today, July 14, Bastille Day, is France’s national holiday, celebrated with parades and fireworks."
     ],
     "connectsTo": [
       "priestley-lavoisier-and-oxygen",
@@ -11666,6 +11734,9 @@ window.STORIES = [
         "File:Prise de la Bastille IMG 2250.jpg"
       ],
       [
+        "File:Carnavalet - Modèle réduit de la Bastille 03.jpg"
+      ],
+      [
         "File:Declaration of the Rights of Man and of the Citizen in 1789 cropped header.jpg"
       ],
       [
@@ -11674,6 +11745,15 @@ window.STORIES = [
       [
         "File:Eiffel Tower fireworks on Bastille Day 2017 (36303814541).jpg"
       ]
+    ],
+    "grown": [
+      "In 1789, France was ruled by King Louis XVI and Queen Marie Antoinette, who lived in great luxury at the palace of Versailles, with its famous Hall of Mirrors. French society was divided into three groups: the clergy, the nobles, and everyone else. The first two paid almost no taxes. Ordinary people paid most of them.",
+      "The government was nearly bankrupt, partly from paying for wars. Bad harvests made bread, the main food for poor families, very expensive; it could cost most of a worker’s pay. People were hungry and angry. The king called a great meeting to fix the money problems, and the representatives of ordinary people declared themselves the National Assembly, and swore not to go home until France had a constitution.",
+      "In Paris, people feared the king would use soldiers to shut down the Assembly. On July 14, 1789, a crowd went to the Bastille, an old fortress used as a royal prison, looking for gunpowder. After hours of fighting, they captured it. There were only seven prisoners inside, but the Bastille was a symbol of the king’s power.",
+      "Workers soon tore the Bastille down, stone by stone. Some of its stones were carved into little models of the fortress and sent around France as souvenirs. Today, there is a big square in Paris where it stood.",
+      "That August, the Assembly abolished the special privileges of the nobles and published the Declaration of the Rights of Man and of the Citizen, which said that \"men are born and remain free and equal in rights\". The motto of the Revolution was \"Liberty, Equality, Fraternity\", meaning brotherhood.",
+      "The years that followed were full of turmoil. In 1792 France became a republic, and the king and queen were put to death. A period called the Terror followed, when many people were executed. In 1799, a young general named Napoleon Bonaparte took power, and in 1804 he crowned himself Emperor.",
+      "The Revolution was violent and chaotic, but its ideas, that people have rights and that a government gets its power from the people, spread around the world. The metric system came from it too. Today, July 14, Bastille Day, is France’s national holiday, celebrated with parades and fireworks."
     ]
   },
   {
@@ -11686,7 +11766,8 @@ window.STORIES = [
       "Big buildings full of machines, called mills, were powered by water wheels.",
       "England kept the machines secret. Nobody was allowed to take drawings away.",
       "A young man named Samuel Slater memorized every part, and sailed to America!",
-      "He built the machines again from memory. Soon factories were everywhere!"
+      "He built the machines again from memory. Soon factories were everywhere!",
+      "His first workers were children. Later, laws said children should go to school instead."
     ],
     "kidPictures": [
       [
@@ -11706,15 +11787,10 @@ window.STORIES = [
       ],
       [
         "File:Slater and Wilkinson Mills - exterior & water power systems.jpg"
+      ],
+      [
+        "File:Pawtucket slater mill.jpg"
       ]
-    ],
-    "story": [
-      "For thousands of years, people made thread by spinning wool or cotton by hand, with a spindle or a spinning wheel, one thread at a time, usually at home. Then cloth was woven on hand looms. It was slow work, and clothes were precious.",
-      "In the 1700s in England, inventors built machines that could spin many threads at once. Richard Arkwright’s \"water frame,\" driven by a big water wheel turning in a river, could spin strong cotton thread, dozens of threads at a time, all day long. He built big buildings full of these machines, called mills, and workers came to tend them. This was the beginning of the Industrial Revolution: making things with machines, in factories.",
-      "Britain wanted to keep these inventions to itself. It was against the law to take drawings or models of the machines out of the country, and skilled mill workers weren’t allowed to leave to work abroad.",
-      "Samuel Slater was an English farm boy who, at fourteen, became an apprentice to Jedediah Strutt, a partner of Arkwright’s. For six or seven years he learned everything about running a mill and building its machines. Then, in 1789, at twenty-one, he slipped away. He told almost no one and is said to have disguised himself as a farm worker, and sailed to America. He carried no drawings, only what he had memorized: how every part of the machines was built and fitted together.",
-      "In America, a merchant named Moses Brown, in Rhode Island, had been trying to build spinning machines that worked, and failing. Slater wrote to him and offered to build them properly. Working from memory, with a local carpenter and blacksmiths, he rebuilt Arkwright’s machines, and in 1790 they began spinning cotton by water power in Pawtucket. In 1793 they built a new mill beside the river, which still stands, called Slater Mill.",
-      "In England, people called him \"Slater the Traitor.\" In America, President Andrew Jackson called him the \"Father of American Manufactures.\" Factories spread quickly, and cloth became cheap. But factory work was hard, and Slater’s first workers were mostly children, aged seven to twelve. Over the next century, people fought for laws to keep young children out of factories and to give them school instead."
     ],
     "title": "The Machines in His Head",
     "chapter": "Age of Revolutions",
@@ -11733,6 +11809,15 @@ window.STORIES = [
         "title": "Slater Mill",
         "url": "https://en.wikipedia.org/wiki/Slater_Mill"
       }
+    ],
+    "grown": [
+      "For thousands of years, people made thread by spinning wool or cotton by hand, with a spindle or a spinning wheel, one thread at a time, usually at home. Then cloth was woven on hand looms. It was slow work, and clothes were precious.",
+      "In the 1700s in England, inventors built machines that could spin many threads at once. Richard Arkwright’s \"water frame\", driven by a water wheel turning in a river, could spin strong cotton thread, dozens of threads at a time, all day long.",
+      "He built big buildings full of these machines, called mills, beside fast rivers, and workers came to tend them. This was the beginning of the Industrial Revolution: making things with machines, in factories.",
+      "Britain wanted to keep these inventions to itself. It was against the law to take drawings or models of the machines out of the country, and skilled mill workers weren’t allowed to leave to work abroad.",
+      "Samuel Slater was an English farm boy who, at fourteen, became an apprentice to a partner of Arkwright’s. For years he learned everything about building and running the machines. In 1789, at twenty-one, he slipped away, said to be disguised as a farm worker, and sailed to America. He carried no drawings, only what he had memorized.",
+      "In Rhode Island, a merchant named Moses Brown had been trying to build spinning machines, and failing. Working from memory, with a local carpenter and blacksmiths, Slater rebuilt Arkwright’s machines, and in 1790 they began spinning cotton by water power. In England, people called him \"Slater the Traitor\". In America, a president called him the \"Father of American Manufactures\". Factories spread quickly, and cloth became cheap.",
+      "But factory work was hard, and Slater’s first workers were mostly children, aged seven to twelve, working long hours. Over the next century, people fought for laws to keep young children out of factories and send them to school instead. Slater’s mill still stands beside the river, as a museum."
     ]
   },
   {
@@ -11745,17 +11830,10 @@ window.STORIES = [
       "Long ago, on an island in the Caribbean, many people were forced to work as slaves.",
       "In 1791, they rose up to win their freedom.",
       "Their great leader was Toussaint Louverture.",
-      "They fought for many years, and won.",
+      "He was captured. He said: the tree of freedom has deep roots. It will grow back!",
+      "They fought on, and won.",
       "In 1804, Haiti became a free country!",
       "Every New Year’s Day, Haitians eat pumpkin soup to celebrate."
-    ],
-    "story": [
-      "In the 1700s, the French colony of Saint-Domingue, on the western part of the Caribbean island of Hispaniola, was one of the richest places in the world. Its plantations grew a huge share of the world’s sugar and coffee. That wealth came from the work of about half a million enslaved Africans, who were forced to work under terrible conditions. Many died within a few years of arriving.",
-      "News of the French Revolution, and its words about liberty and equality, reached the island. In August 1791, enslaved people in the north of the colony met secretly, and launched an enormous uprising. It spread from plantation to plantation. It was the beginning of the only successful revolution by enslaved people in history.",
-      "Its greatest leader was Toussaint Louverture. He had been born enslaved, had learned to read, and had gained his freedom before the revolution. He turned out to be a brilliant general and politician. Over the next years, Spain and Britain both invaded the island, and Toussaint outmaneuvered them all. In 1793 and 1794 France abolished slavery, and Toussaint became governor of the colony.",
-      "But in 1802, Napoleon, who now ruled France, sent a large army to take back control and bring back slavery. Toussaint was tricked into a meeting, arrested, and shipped to a cold prison in the mountains of France, where he died in 1803. As he was taken away, he is said to have warned that they had cut down only the trunk of the tree of liberty, and that it would grow back from its many, deep roots.",
-      "He was right. His former general, Jean-Jacques Dessalines, led the fight on. Yellow fever devastated the French army. In November 1803, the revolutionaries won the decisive Battle of Vertières, and on January 1, 1804, Dessalines declared independence. The new nation took the island’s original Taíno name: Haiti. It was the first country in the world created by people who had freed themselves from slavery, and the second independent country in the Americas, after the United States.",
-      "Haiti paid a heavy price. Other countries refused to recognize it for years, and in 1825 France forced Haiti to pay a huge sum to be recognized, a debt that burdened the country for more than a century. But the Haitian Revolution inspired enslaved people and abolitionists everywhere, and every January 1, Haitians celebrate their independence by eating a pumpkin soup called soup joumou, a dish once forbidden to enslaved people."
     ],
     "connectsTo": [
       "french-revolution-1789-to-napoleon",
@@ -11781,6 +11859,9 @@ window.STORIES = [
         "File:Général Toussaint Louverture.jpg"
       ],
       [
+        "File:Roots of big old tree.jpg"
+      ],
+      [
         "File:Citadelle Laferrière Aerial View.jpg"
       ],
       [
@@ -11789,6 +11870,15 @@ window.STORIES = [
       [
         "File:Soup joumou.jpg"
       ]
+    ],
+    "grown": [
+      "In the 1700s, the French colony of Saint-Domingue, on the western part of the Caribbean island of Hispaniola, was one of the richest places in the world. Its plantations grew a huge share of the world’s sugar and coffee. That wealth came from the work of about half a million enslaved Africans, forced to work under terrible conditions.",
+      "News of the French Revolution, and its words about liberty and equality, reached the island. In August 1791, enslaved people in the north of the colony met secretly, and launched an enormous uprising. It was the beginning of the only successful revolution by enslaved people in history.",
+      "Its greatest leader was Toussaint Louverture. He had been born enslaved, had learned to read, and had gained his freedom before the revolution. He turned out to be a brilliant general and politician. Spain and Britain both invaded the island, and Toussaint outmaneuvered them all. In 1794 France abolished slavery, and Toussaint became governor of the colony.",
+      "But in 1802, Napoleon, who now ruled France, sent a large army to take back control and bring back slavery. Toussaint was tricked into a meeting, arrested, and shipped to a cold prison in France, where he died. As he was taken away, he is said to have warned that they had cut down only the trunk of the tree of liberty, and that it would grow back from its many, deep roots.",
+      "He was right. His former general, Jean-Jacques Dessalines, led the fight on. Yellow fever devastated the French army, and in November 1803 the revolutionaries won the decisive battle.",
+      "On January 1, 1804, Dessalines declared independence. The new nation took the island’s original Taíno name: Haiti, \"land of mountains\". It was the first country in the world created by people who had freed themselves from slavery, and the second independent country in the Americas.",
+      "Haiti paid a heavy price: in 1825 France forced it to pay a huge sum to be recognized, a debt that burdened the country for more than a century. But the revolution inspired enslaved people everywhere. Every January 1, Haitians celebrate by eating a pumpkin soup called soup joumou, a dish once forbidden to enslaved people."
     ]
   },
   {
@@ -11810,14 +11900,6 @@ window.STORIES = [
       "At an icy river, brave engineers stood in freezing water to build bridges.",
       "Only a few of his soldiers made it home. Napoleon’s power began to crumble.",
       "Today, orchestras play the 1812 Overture, with real cannons going BOOM!"
-    ],
-    "story": [
-      "By 1812, Napoleon Bonaparte, the Emperor of France, controlled most of Europe. He had won so many battles that people thought he couldn’t be beaten. But the Russian emperor, Tsar Alexander I, refused to stop trading with Britain, Napoleon’s great enemy. So Napoleon decided to invade Russia.",
-      "In June 1812, he crossed the Neman River with the biggest army Europe had ever seen, the Grande Armée, more than 400,000 men from France and many other countries, with horses, cannons and thousands of wagons. He expected a short war, and to win it with one big battle in a few weeks.",
-      "Instead, the Russian armies retreated, deeper and deeper into their huge country. As they went, they and the local people burned crops and villages, so Napoleon’s army couldn’t find food. It was a scorching summer, and many of Napoleon’s soldiers fell sick or ran out of supplies long before they met the enemy.",
-      "In September, the two armies finally fought a terrible battle at Borodino, near Moscow. Neither side truly won, but the Russian army retreated again, and Napoleon marched into Moscow. He expected the Tsar to ask for peace. Instead, the city was almost empty, and fires broke out and burned much of it. The Tsar never answered Napoleon’s messages.",
-      "Napoleon waited in Moscow for five weeks. Then, in October, with winter coming and no food, he gave the order to march home. It was a disaster. The Russian winter came early and was bitterly cold. Russian soldiers and Cossack horsemen attacked the long columns. Horses died, wagons and cannons were left behind, and soldiers struggled through the snow without warm clothes or food. In late November, crossing the icy Berezina River on bridges built by brave engineers standing in the freezing water, the army lost many more men.",
-      "Of the huge army that marched into Russia, only a small part came back. It was the beginning of the end for Napoleon. Two years later, the countries of Europe joined together and defeated him. The Russian composer Tchaikovsky later wrote the 1812 Overture, a piece of music with real cannon blasts, to celebrate the victory."
     ],
     "connectsTo": [
       "french-revolution-1789-to-napoleon",
@@ -11869,6 +11951,20 @@ window.STORIES = [
       [
         "File:2007-1812-Overture-181 (2266929331).jpg"
       ]
+    ],
+    "grown": [
+      "By 1812, Napoleon Bonaparte, the Emperor of France, controlled most of Europe. He had won so many battles that people thought he couldn’t be beaten. This famous painting shows him crossing the Alps on a rearing horse; in fact he crossed on a mule.",
+      "The Russian emperor, Tsar Alexander I, refused to stop trading with Britain, Napoleon’s great enemy. So Napoleon decided to invade Russia.",
+      "In June 1812, he crossed the Neman River with the biggest army Europe had ever seen, more than 400,000 men from France and many other countries, with horses, cannons and thousands of wagons. He expected a short war, and to win it with one big battle in a few weeks.",
+      "Instead, the Russian armies retreated, deeper and deeper into their huge country, along endless roads through forests and plains.",
+      "As they went, they and the local people burned crops and villages, so Napoleon’s army couldn’t find food. It was a scorching summer, and many soldiers fell sick or ran out of supplies long before they met the enemy.",
+      "In September, the two armies finally fought a terrible battle at Borodino, near Moscow. Neither side truly won, but the Russian army retreated again.",
+      "Napoleon marched into Moscow, expecting the Tsar to ask for peace. Instead, the city was almost empty, and fires broke out and burned much of it.",
+      "Napoleon waited in the Kremlin, the Tsar’s palace in Moscow, for five weeks, sending messages. The Tsar never answered.",
+      "In October, with winter coming and no food, Napoleon gave the order to march home. The Russian winter came early and was bitterly cold. Russian soldiers and Cossack horsemen attacked the long columns. Horses died, wagons and cannons were left behind, and soldiers struggled through the snow without warm clothes or food.",
+      "In late November, the army reached the icy Berezina River. Engineers stood up to their shoulders in freezing water for hours to build two bridges, so the army could cross. Many of them died of the cold.",
+      "Of the huge army that marched into Russia, only a small part came back. It was the beginning of the end for Napoleon. Two years later, the countries of Europe joined together and defeated him.",
+      "The Russian composer Tchaikovsky later wrote the 1812 Overture to remember the victory, with church bells and real cannon blasts in the music. Orchestras still play it, often outdoors with real cannons or fireworks."
     ]
   },
   {
@@ -11881,17 +11977,11 @@ window.STORIES = [
       "Harriet Tubman was born a slave, but she dreamed of being free.",
       "One night, she escaped, following the North Star.",
       "She came back again and again to lead others to freedom.",
-      "Secret helpers hid them along the way, on the \"Underground Railroad.\"",
+      "Secret helpers hid them along the way, on the “Underground Railroad.”",
+      "She left on Saturday nights, so “wanted” posters couldn’t come out until Monday!",
       "She never lost a single person!",
+      "In the war, she helped lead a raid on boats that freed more than 700 people!",
       "Later, slavery ended in America."
-    ],
-    "story": [
-      "Harriet Tubman was born into slavery in Maryland around 1822, with the name Araminta Ross. As a girl, she was hired out to work for other families, and was often treated cruelly. When she was a teenager, an overseer threw a heavy weight at another enslaved person and hit her in the head instead. For the rest of her life she had sudden sleeping spells and visions.",
-      "In 1849, afraid she would be sold away from her family, she escaped. She traveled at night, about 145 kilometers, following the North Star, to Pennsylvania, a state where slavery was not allowed. \"When I found I had crossed that line,\" she later said, \"I looked at my hands to see if I was the same person. There was such a glory over everything.\"",
-      "She could have stayed safe. Instead, she went back, again and again, about thirteen times, to lead family members and others to freedom. She was part of the Underground Railroad, a secret network of people, Black and white, who helped those escaping slavery. It wasn’t a real railroad. \"Stations\" were safe houses, \"conductors\" were guides, and \"passengers\" were the people escaping. Tubman led about seventy people to freedom, and was never caught. She later said, \"I never ran my train off the track, and I never lost a passenger.\"",
-      "She used clever tricks. She traveled in winter, when nights were long, and left on Saturday nights, because notices about runaways couldn’t be printed in newspapers until Monday. She used songs as secret signals. People called her \"Moses,\" after the prophet who led his people out of slavery.",
-      "During the Civil War, which began in 1861, Tubman worked for the Union army as a cook, nurse, scout and spy. In 1863, she helped lead a raid up the Combahee River in South Carolina that freed more than 700 enslaved people. She was the first woman to lead an armed raid in the war.",
-      "In 1863, President Abraham Lincoln’s Emancipation Proclamation declared enslaved people in the rebelling states free, and in 1865, after the North won the war, the Thirteenth Amendment ended slavery throughout the United States. Harriet Tubman spent the rest of her long life in Auburn, New York, caring for elderly people and working for women’s right to vote. She died in 1913."
     ],
     "connectsTo": [
       "haitian-revolution-1791-1804",
@@ -11924,11 +12014,27 @@ window.STORIES = [
         "File:Levi Coffin House, front and southern side.jpg"
       ],
       [
+        "File:Frosty moonlit winter night at RAF forest - Igors Jefimovs - Panoramio.jpg"
+      ],
+      [
         "File:Harriet Tubman Civil War Woodcut.jpg"
+      ],
+      [
+        "File:Combahee4opt.jpg"
       ],
       [
         "File:Emancipation Proclamation, 01-01-1863 (Page 5 of 5) (3695345254).jpg"
       ]
+    ],
+    "grown": [
+      "Harriet Tubman was born into slavery in Maryland around 1822, with the name Araminta Ross. As a girl, she was hired out to work for other families, and was often treated cruelly. When she was a teenager, an overseer threw a heavy weight at someone else and hit her in the head. For the rest of her life she had sudden sleeping spells.",
+      "In 1849, afraid she would be sold away from her family, she escaped. She traveled at night, about 145 kilometers, following the North Star, to Pennsylvania, where slavery was not allowed. \"When I found I had crossed that line,\" she later said, \"I looked at my hands to see if I was the same person. There was such a glory over everything.\"",
+      "She could have stayed safe. Instead, she went back, again and again, about thirteen times, to lead family members and others to freedom. People called her \"Moses\", after the prophet who led his people out of slavery.",
+      "She was part of the Underground Railroad, a secret network of people, Black and white, who helped those escaping slavery. It wasn’t a real railroad. \"Stations\" were safe houses, \"conductors\" were guides, and \"passengers\" were the people escaping.",
+      "She used clever tricks. She traveled in winter, when nights were long. She left on Saturday nights, because notices about runaways couldn’t be printed in newspapers until Monday. She used songs as secret signals.",
+      "Tubman led about seventy people to freedom, and was never caught. She later said, \"I never ran my train off the track, and I never lost a passenger.\"",
+      "During the Civil War, Tubman worked for the Union army as a cook, nurse, scout and spy. In 1863, she helped lead a raid by boat up the Combahee River in South Carolina, which freed more than 700 enslaved people. She was the first woman to lead an armed raid in the war.",
+      "In 1863, President Abraham Lincoln’s Emancipation Proclamation declared enslaved people in the rebelling states free, and in 1865, after the war, the Thirteenth Amendment ended slavery throughout the United States. Harriet Tubman spent the rest of her long life caring for elderly people and working for women’s right to vote."
     ]
   },
   {
@@ -11963,14 +12069,6 @@ window.STORIES = [
         "File:New Zealand House of Representatives debating chamber.jpg"
       ]
     ],
-    "story": [
-      "In the 1800s, in almost every country in the world, women were not allowed to vote. Only men could choose the leaders who made the laws, even the laws about women and children. Many people said that women didn’t need to vote, or that politics was not for them.",
-      "In New Zealand, a group of women decided to change that. Their leader was Kate Sheppard, who had moved there from Britain as a young woman. She wrote articles and pamphlets, gave speeches, and traveled the country, arguing that women were citizens too, and that \"all that separates, whether of race, class, creed, or sex, is inhuman, and must be overcome.\"",
-      "Because women couldn’t vote, they had another way to show what they wanted: a petition, a letter to Parliament signed by as many people as possible. In 1891 and 1892, they sent petitions, and lawmakers voted against giving women the vote. So they tried again, bigger.",
-      "In 1893, women went from door to door, all across the country, from cities to remote farms, collecting signatures. Sheets of paper were glued together end to end, and the petition grew and grew, until it held nearly 24,000 signatures and was about 270 meters long, as long as two and a half football fields. It was rolled up around a broomstick. When it was presented to Parliament, the lawmaker John Hall unrolled it down the middle of the room, and it bumped against the far wall.",
-      "Supporters wore white camellia flowers in their buttonholes, and opponents wore red ones. On September 19, 1893, the law was signed: New Zealand became the first self-governing country in the world where all women could vote in national elections, including Māori women. Just ten weeks later, on November 28, about two out of three women voted in the election.",
-      "Other countries followed, slowly. Australia gave women the vote in 1902, and Britain and the United States in the following decades, after long and sometimes fierce campaigns. Kate Sheppard’s face is on New Zealand’s ten-dollar note, with white camellias, and the great petition is kept in the National Library in Wellington."
-    ],
     "title": "The Longest Letter",
     "chapter": "Age of Revolutions",
     "year": 1893,
@@ -11984,6 +12082,14 @@ window.STORIES = [
         "title": "Kate Sheppard",
         "url": "https://en.wikipedia.org/wiki/Kate_Sheppard"
       }
+    ],
+    "grown": [
+      "In the 1800s, in almost every country in the world, women were not allowed to vote. Only men could choose the leaders who made the laws, even the laws about women and children. Many people said that politics was not for women.",
+      "In New Zealand, a group of women decided to change that. Their leader was Kate Sheppard, who had moved there from Britain as a young woman. She wrote articles, gave speeches, and traveled the country, arguing that women were citizens too, and that \"all that separates, whether of race, class, creed, or sex, is inhuman, and must be overcome.\"",
+      "Because women couldn’t vote, they had another way to show what they wanted: a petition, a letter to Parliament signed by as many people as possible. In 1891 and 1892, they sent petitions, and lawmakers voted against them. So in 1893 they tried again, bigger, going door to door all across the country, from cities to remote farms.",
+      "Sheets of paper were glued together end to end, until the petition held nearly 24,000 signatures and was about 270 meters long. It was rolled up around a broomstick. When it was presented to Parliament, a lawmaker unrolled it down the middle of the room, and it bumped against the far wall.",
+      "Supporters wore white camellia flowers in their buttonholes, and opponents wore red ones. Some supporters gave white camellias to the lawmakers who voted for them.",
+      "On September 19, 1893, the law was signed: New Zealand became the first self-governing country in the world where all women could vote in national elections, including Māori women. Ten weeks later, about two out of three women voted. Other countries followed, slowly: Australia in 1902, and Britain and the United States in the following decades, after long campaigns. Kate Sheppard’s face is on New Zealand’s ten-dollar note, and the great petition is kept in the National Library in Wellington."
     ]
   },
   {
@@ -11998,15 +12104,8 @@ window.STORIES = [
       "His driver took a wrong turn, and stopped in the wrong place.",
       "A young man there attacked him, and the prince died.",
       "Then country after country joined in a war, like falling dominoes.",
-      "It became one of the biggest wars ever: the First World War."
-    ],
-    "story": [
-      "In 1914, Europe was crowded with rival empires: Germany, Austria-Hungary, Russia, France and Britain. They were building bigger and bigger armies and navies, and they had made promises, called alliances, to defend each other. Some people said Europe was like a room full of gunpowder, waiting for a spark.",
-      "Austria-Hungary was a big empire made of many different peoples. Some of them, like many Serbs living in Bosnia, wanted to be free of it. A small secret group of young Bosnian Serbs planned to kill the heir to Austria-Hungary’s throne, Archduke Franz Ferdinand, when he visited the city of Sarajevo, the capital of Bosnia.",
-      "On June 28, 1914, the Archduke and his wife, Sophie, rode through Sarajevo in an open car. One of the plotters threw a bomb, but it bounced off the car and exploded behind it, hurting people in the car behind. The Archduke went on to the town hall, where he angrily complained about the welcome.",
-      "Afterward, he decided to visit the injured people in hospital. But nobody told his driver about the change of plan. The driver turned into the wrong street, was told to stop and back up, and the car stalled, right in front of a café where another of the plotters, a nineteen-year-old named Gavrilo Princip, happened to be standing. He stepped forward and fired his pistol. The Archduke and Sophie were both killed.",
-      "Austria-Hungary blamed Serbia, and in July declared war on it. Then the alliances pulled in country after country, like dominoes falling. Russia came to defend Serbia; Germany came to support Austria-Hungary and declared war on Russia and France; when German armies marched through Belgium, Britain joined in. Within about five weeks, most of Europe was at war.",
-      "Many people thought it would be over by Christmas. Instead, it lasted more than four years and spread around the world. It was called the Great War, and later the First World War. Millions of soldiers and civilians died, and empires collapsed. Historians still debate why it happened; the wrong turn in Sarajevo was the spark, but the gunpowder had been piling up for years."
+      "People thought it would end by Christmas. It lasted more than four years.",
+      "Today, people wear red poppies to remember the soldiers."
     ],
     "connectsTo": [
       "christmas-truce-1914"
@@ -12042,7 +12141,19 @@ window.STORIES = [
       ],
       [
         "File:Camomille sauvage (Matricaria chamomilla), coquelicots (Papaver rhoeas) au bord d'un champ d'orge (Hordeum vulgare).jpg"
+      ],
+      [
+        "File:A vintage Canadian Vetcraft Remembrance Poppy.jpg"
       ]
+    ],
+    "grown": [
+      "In 1914, Europe was crowded with rival empires: Germany, Austria-Hungary, Russia, France and Britain. They were building bigger and bigger armies and navies, and had made promises, called alliances, to defend each other. Some people said Europe was like a room full of gunpowder, waiting for a spark.",
+      "Austria-Hungary was a big empire made of many peoples, and some, like many Serbs living in Bosnia, wanted to be free of it. A small secret group of young Bosnian Serbs planned to kill the heir to Austria-Hungary’s throne, Archduke Franz Ferdinand, when he visited Sarajevo, the capital of Bosnia, on June 28, 1914.",
+      "That morning, as the Archduke and his wife Sophie rode through the city in an open car, one plotter threw a bomb, but it bounced off and exploded behind them. Later, the Archduke decided to visit the people hurt by the bomb in hospital. But nobody told his driver about the change of plan. The driver turned into the wrong street, was told to stop and back up, and the car stalled.",
+      "It stopped right in front of a café where another plotter, a nineteen-year-old named Gavrilo Princip, happened to be standing. He stepped forward and fired his pistol. The Archduke and Sophie were both killed.",
+      "Austria-Hungary blamed Serbia, and in July declared war on it. Then the alliances pulled in country after country, like dominoes falling: Russia came to defend Serbia; Germany came to support Austria-Hungary and declared war on Russia and France; when German armies marched through Belgium, Britain joined in. Within about five weeks, most of Europe was at war.",
+      "Many people thought it would be over by Christmas. Instead, it lasted more than four years and spread around the world. It was called the Great War, and later the First World War. Millions of soldiers and civilians died, and empires collapsed. Historians still debate why it happened: the wrong turn was the spark, but the gunpowder had been piling up for years.",
+      "In the fields of Flanders, where many soldiers fought, red poppies grew on the churned-up ground. Today, in Britain, Canada, Australia and other countries, people wear red poppies in November to remember the soldiers who died in that war and in others."
     ]
   },
   {
@@ -12058,14 +12169,6 @@ window.STORIES = [
       "They swapped chocolate, cake, and buttons.",
       "Some even kicked a ball around together!",
       "For one day, there was peace."
-    ],
-    "story": [
-      "By December 1914, the First World War had been going on for five months. In Belgium and France, the armies had dug long lines of trenches facing each other, sometimes less than a hundred meters apart, from the sea to Switzerland. Between them was \"no man’s land,\" a strip of mud, barbed wire and shell holes. The soldiers lived in cold, wet, muddy trenches, and it was dangerous even to raise your head.",
-      "On Christmas Eve, along parts of the front, something unexpected happened. British soldiers saw small Christmas trees with candles appearing along the tops of the German trenches. They heard German soldiers singing Christmas carols, like \"Stille Nacht,\" \"Silent Night.\" The British sang carols back. Soldiers called out greetings across no man’s land.",
-      "On Christmas morning, in some places, soldiers climbed out of their trenches, at first carefully, without weapons, and walked out to meet each other. They shook hands and wished each other a happy Christmas. They swapped small presents: chocolate, cake, buttons from their uniforms, cigarettes and tobacco, and showed each other photographs of their families. Soldiers from both sides helped bury their fallen comrades, and some held religious services together.",
-      "Several soldiers wrote in letters home that they had played football with the enemy in no man’s land, kicking around a ball, or even a tin can, on the frozen ground. Historians think there were probably a few informal kickabouts, but not real organized matches.",
-      "The truce was not everywhere, and in some places the fighting went on. Where it happened, it lasted a day, and in a few places, several days. Then the officers ordered the soldiers back to the war. Generals on both sides were unhappy about it and made sure it didn’t happen again on such a scale in later years.",
-      "The Christmas Truce is remembered as a moment when ordinary people, on opposite sides of a terrible war, saw each other as human beings. Today there are memorials to it, including one in Belgium with a football on top."
     ],
     "connectsTo": [
       "how-first-world-war-began-1914"
@@ -12098,6 +12201,14 @@ window.STORIES = [
       [
         "File:Christmas Truce 1914 Memorial.jpg"
       ]
+    ],
+    "grown": [
+      "By December 1914, the First World War had been going on for five months. In Belgium and France, the armies had dug long lines of trenches facing each other, sometimes less than a hundred meters apart. Between them was \"no man’s land\", a strip of mud, barbed wire and shell holes. The soldiers lived in cold, wet, muddy trenches, and it was dangerous even to raise your head.",
+      "On Christmas Eve, along parts of the front, something unexpected happened. British soldiers saw small Christmas trees with candles appearing along the tops of the German trenches. They heard German soldiers singing carols, like \"Stille Nacht\", \"Silent Night\". The British sang carols back, and soldiers called out greetings across no man’s land.",
+      "On Christmas morning, in some places, soldiers climbed out of their trenches, carefully, without weapons, and walked out to meet each other. They shook hands and wished each other a happy Christmas.",
+      "They swapped small presents: chocolate, cake, buttons and badges from their uniforms, and tobacco. British soldiers had each been sent a brass gift box from Princess Mary. They showed each other photographs of their families, and found they had a lot in common. Some had worked in each other’s countries before the war. Soldiers from both sides helped bury their fallen comrades, and some held religious services together.",
+      "Several soldiers wrote in letters home that they had played football with the enemy in no man’s land, kicking around a ball, or even a tin can, on the frozen ground. Historians think there were a few friendly kickabouts, but not real matches.",
+      "The truce wasn’t everywhere, and it lasted a day, or in a few places several days. Then the officers ordered the soldiers back to the war, and generals made sure it didn’t happen again. But it is remembered as a moment when people on opposite sides of a terrible war saw each other as human beings. A memorial in Belgium has a football on top."
     ]
   },
   {
@@ -12112,15 +12223,9 @@ window.STORIES = [
       "Mahatma Gandhi walked all the way to the sea, to protest peacefully.",
       "Thousands of people joined him on the way.",
       "At the beach, he picked up a lump of salt. That broke the unfair law!",
+      "All over India, people made their own salt from seawater. Many were sent to jail.",
+      "Years later, in 1947, India became free.",
       "His peaceful protest inspired people all over the world."
-    ],
-    "story": [
-      "In 1930, India was ruled by Britain, as part of the British Empire. Many Indians wanted their country to be free. Their most famous leader was Mohandas Gandhi, called Mahatma, meaning \"great soul.\" Gandhi believed in fighting injustice without violence: by refusing to obey unfair laws, peacefully, and accepting the punishment. He called it satyagraha, \"holding on to truth.\"",
-      "Everyone needs salt, especially in India’s hot climate, where people sweat a lot. But British law said Indians couldn’t make or sell their own salt; they had to buy it, and pay a tax on it, even the poorest people. Salt could be collected for free from the sea, but doing so was against the law.",
-      "Gandhi chose this law to break, because it affected everyone, rich and poor, Hindu and Muslim. On March 12, 1930, he set out from his ashram, a community near the city of Ahmedabad, with 78 followers, to walk to the sea at the village of Dandi, about 390 kilometers away. He was sixty years old. Every day, they walked through villages, and Gandhi spoke to the crowds. Newspapers around the world followed the march, and more and more people joined.",
-      "On April 6, after 24 days, Gandhi reached the beach at Dandi. Early in the morning he waded into the sea, then bent down and scooped up a lump of salty mud from the shore. By doing that, he broke the law. \"With this,\" he said, \"I am shaking the foundations of the British Empire.\"",
-      "All over India, people followed his example, making salt from seawater and selling it. The British arrested tens of thousands of people, including Gandhi himself. In May, peaceful protesters marched on a salt works at Dharasana. Line after line of them were beaten by police, and none fought back. An American reporter, Webb Miller, sent the story around the world, and many people were shocked.",
-      "The Salt March didn’t win independence right away. That came in 1947, after many more years of struggle. But it showed the world the power of peaceful protest. Gandhi’s ideas inspired many others, including Martin Luther King Jr. in America and Nelson Mandela in South Africa."
     ],
     "connectsTo": [
       "montgomery-bus-boycott-1955-1956",
@@ -12151,8 +12256,24 @@ window.STORIES = [
         "File:Dandi Beach.jpg"
       ],
       [
+        "File:Salinas del Carmen 01.jpg"
+      ],
+      [
+        "File:INDIAN FLAG at RED FORT.JPG"
+      ],
+      [
         "File:Charkha (spinning wheel)1.jpg"
       ]
+    ],
+    "grown": [
+      "In 1930, India was ruled by Britain, as part of the British Empire. Many Indians wanted their country to be free. Their most famous leader was Mohandas Gandhi, called Mahatma, \"great soul\". Gandhi believed in fighting injustice without violence: by refusing to obey unfair laws, peacefully, and accepting the punishment.",
+      "Everyone needs salt, especially in India’s hot climate. But British law said Indians couldn’t make or sell their own salt; they had to buy it, and pay a tax on it, even the poorest people. Salt could be collected for free from the sea, but doing so was against the law.",
+      "Gandhi chose this law to break, because it affected everyone, rich and poor, Hindu and Muslim. On March 12, 1930, he set out with 78 followers to walk to the sea at the village of Dandi, about 390 kilometers away. He was sixty years old, and walked with a bamboo staff.",
+      "Every day, they walked through villages, and Gandhi spoke to the crowds. Newspapers around the world followed the march, and more and more people joined, until the line stretched for kilometers.",
+      "On April 6, after 24 days, Gandhi reached the beach at Dandi. Early in the morning he waded into the sea, then bent down and scooped up a lump of salty mud from the shore. By doing that, he broke the law. \"With this,\" he said, \"I am shaking the foundations of the British Empire.\"",
+      "All over India, people followed his example, making salt from seawater in pans and selling it. The British arrested tens of thousands of people, including Gandhi himself. Peaceful protesters were beaten by police, and did not fight back, and reports of it shocked people around the world.",
+      "The Salt March didn’t win independence right away. That came in 1947, after many more years of struggle, when India became a free country.",
+      "The Salt March showed the world the power of peaceful protest. Gandhi spun his own cloth on a spinning wheel every day, to show that Indians could make what they needed. His ideas inspired many others, including Martin Luther King Jr. in America and Nelson Mandela in South Africa."
     ]
   },
   {
@@ -12163,19 +12284,12 @@ window.STORIES = [
     "when": "1940",
     "kids": [
       "In a war, many soldiers were trapped on a beach in France.",
+      "The rescue was planned from secret tunnels inside the white cliffs of England.",
       "Big ships couldn’t get close to the shallow beach.",
       "So hundreds of little boats came to help.",
       "Fishing boats, ferries, and sailboats crossed the sea.",
       "They carried the soldiers home to England, again and again.",
       "Some of the little ships still sail today!"
-    ],
-    "story": [
-      "In May 1940, early in the Second World War, German armies swept through Belgium and France with astonishing speed, using tanks and planes together. They cut off hundreds of thousands of British, French and Belgian soldiers, pushing them back toward the coast of northern France, to the port of Dunkirk and its long sandy beaches.",
-      "The soldiers were trapped with their backs to the sea. Britain’s leaders feared they might rescue only a small part of the army. The Royal Navy began a rescue plan, called Operation Dynamo, organized by Admiral Bertram Ramsay from tunnels deep in the white cliffs of Dover.",
-      "There was a problem: the beaches were long and shallow, so big navy ships couldn’t get close to shore. Soldiers waded out into the water up to their shoulders to reach small boats, or waited in long lines on a narrow wooden and concrete pier, called the Mole, where bigger ships could tie up.",
-      "So the call went out for small boats. Hundreds of them came from England, crossing the Channel: fishing boats, ferries, pleasure cruisers, lifeboats, yachts, even old paddle steamers, many crewed by their own owners, fishermen and volunteers. They became known as the \"little ships.\" They ferried soldiers from the beaches out to the bigger ships, or carried them all the way back to England themselves. Planes flew overhead, and it was very dangerous.",
-      "For nine days, from May 26 to June 4, the boats went back and forth. The navy had hoped to rescue about 45,000 men. Instead, more than 338,000 soldiers were brought safely to England, including many French soldiers. French troops fighting to hold back the Germans around the town made the rescue possible, and many of them were captured.",
-      "The British Prime Minister, Winston Churchill, reminded people that \"wars are not won by evacuations.\" But the rescue gave Britain an army to keep fighting with, and people spoke of the \"Dunkirk spirit,\" of ordinary people pulling together in a crisis. Some of the little ships still sail today, and every few years they cross the Channel together to Dunkirk to remember."
     ],
     "connectsTo": [
       "d-day-weather-forecast-and-inflatable-army-1944",
@@ -12195,6 +12309,9 @@ window.STORIES = [
         "File:Beach and casino, Malo-les Bains, France-LCCN2001698438.jpg"
       ],
       [
+        "File:Dover Castle, secret wartime tunnels - geograph.org.uk - 2137840.jpg"
+      ],
+      [
         "File:East Mole Dunkirk.jpg"
       ],
       [
@@ -12209,6 +12326,15 @@ window.STORIES = [
       [
         "File:SB Pudge 5006.jpg"
       ]
+    ],
+    "grown": [
+      "In May 1940, early in the Second World War, German armies swept through Belgium and France with astonishing speed. They cut off hundreds of thousands of British, French and Belgian soldiers, pushing them back to the coast of northern France, to the port of Dunkirk and its long sandy beaches. The soldiers were trapped with their backs to the sea.",
+      "Britain’s leaders feared they might rescue only a small part of the army. The Royal Navy began a rescue, called Operation Dynamo, organized by Admiral Bertram Ramsay from tunnels deep inside the white cliffs of Dover, across the Channel.",
+      "There was a problem: the beaches were long and shallow, so big navy ships couldn’t get close to shore. Soldiers waded out into the water up to their shoulders, or waited in long lines on a narrow pier, called the Mole, where bigger ships could tie up.",
+      "So the call went out for small boats. Hundreds of them came from England: fishing boats, ferries, pleasure cruisers, lifeboats, yachts, even old paddle steamers, many crewed by their owners and volunteers. They became known as the \"little ships\".",
+      "They crossed the Channel, ferried soldiers from the beaches out to the bigger ships, or carried them all the way back to England themselves. Planes flew overhead, and it was very dangerous.",
+      "For nine days, from May 26 to June 4, the boats went back and forth. The navy had hoped to rescue about 45,000 men. Instead, more than 338,000 soldiers were brought safely to England, including many French soldiers. French troops fighting to hold back the Germans made it possible. People spoke of the \"Dunkirk spirit\", of ordinary people pulling together in a crisis.",
+      "Some of the little ships still sail today, cared for by their owners, and every few years they cross the Channel together to Dunkirk to remember."
     ]
   },
   {
@@ -12221,17 +12347,10 @@ window.STORIES = [
       "In a big war, soldiers sent secret messages by radio.",
       "The enemy was always listening, and trying to break the code.",
       "Navajo soldiers made a code from their own language.",
-      "A submarine was an \"iron fish.\" A tank was a \"turtle\"!",
+      "A submarine was an “iron fish.” A tank was a “turtle”!",
       "Nobody could ever break their code.",
+      "As children, many had been punished at school for speaking Navajo. Now it helped win!",
       "Today, the code talkers are honored as heroes."
-    ],
-    "story": [
-      "During the Second World War, American forces fought Japan across the islands of the Pacific Ocean. Soldiers needed to send orders by radio quickly. But the enemy was listening, and codes could take a long time to put into code and out again, and could sometimes be broken.",
-      "A man named Philip Johnston, who had grown up on the Navajo reservation as the son of a missionary and spoke Navajo, had an idea. The Navajo language, spoken by the Diné people of the American Southwest, was very complicated, had no written alphabet at the time, and was spoken by very few people outside the Navajo Nation. Almost no one in Japan would have heard it.",
-      "In 1942, the U.S. Marine Corps recruited the first twenty-nine young Navajo men. Together they invented a code based on their language. Navajo had no words for many military things, so they used words from nature. A fighter plane was a \"hummingbird\"; a bomber was a \"buzzard\"; a submarine was an \"iron fish\"; a tank was a \"turtle\". For spelling out names, each English letter had several Navajo words: A could be \"wol-la-chee,\" ant, or \"be-la-sana,\" apple. The code talkers had to memorize everything. Nothing was written down on the battlefield.",
-      "It was fast and accurate. The code talkers could send a message in under a minute that took machines much longer. Eventually, about four hundred Navajo served as code talkers. They fought in many of the hardest battles in the Pacific. At the Battle of Iwo Jima in 1945, six code talkers sent more than eight hundred messages without a single error. A Marine officer said that without the Navajos, the Marines would never have taken Iwo Jima.",
-      "The enemy never broke the code. Yet when the code talkers came home, they were sworn to keep it secret, in case it was needed again. For more than twenty years they couldn’t tell even their families what they had done. And when they were children, many of them had been punished at boarding schools for speaking Navajo, the very language that later helped their country.",
-      "The code was finally made public in 1968. In 2001, the original twenty-nine code talkers were awarded the Congressional Gold Medal, one of America’s highest honors. Today, August 14 is National Navajo Code Talkers Day."
     ],
     "connectsTo": [
       "turing-and-enigma-code",
@@ -12263,8 +12382,20 @@ window.STORIES = [
         "File:Navajo Code Talkers Statue.jpg"
       ],
       [
+        "File:Navajo hogan.jpg"
+      ],
+      [
         "File:2000 Navajo Code Talkers Congressional Gold Medal.jpg"
       ]
+    ],
+    "grown": [
+      "During the Second World War, American forces fought Japan across the islands of the Pacific Ocean. Soldiers needed to send orders quickly by radio.",
+      "But the enemy was listening. Codes could take a long time to put into code and out again, and could sometimes be broken.",
+      "A man who had grown up on the Navajo reservation had an idea. The Navajo language, spoken by the Diné people of the American Southwest, was very complicated, had no written alphabet at the time, and was spoken by very few people outside the Navajo Nation. In 1942, the U.S. Marines recruited the first twenty-nine young Navajo men, and together they invented a code based on their language.",
+      "Navajo had no words for many military things, so they used words from nature. A fighter plane was a \"hummingbird\"; a bomber was a \"buzzard\"; a submarine was an \"iron fish\"; a tank was a \"turtle\". For spelling out names, each English letter had several Navajo words: A could be \"ant\" or \"apple\". The code talkers memorized everything; nothing was written down on the battlefield.",
+      "It was fast and accurate, and about four hundred Navajo served as code talkers. At the Battle of Iwo Jima in 1945, six code talkers sent more than eight hundred messages without a single error. The enemy never broke the code.",
+      "When they were children, many of the code talkers had been sent to boarding schools where they were punished for speaking Navajo. The very language they had been told to forget helped their country. After the war, they were sworn to keep the code secret, and for more than twenty years couldn’t tell even their families what they had done.",
+      "The code was finally made public in 1968. In 2001, the original twenty-nine code talkers were awarded the Congressional Gold Medal, one of America’s highest honors. Today, August 14 is National Navajo Code Talkers Day."
     ]
   },
   {
@@ -12279,15 +12410,8 @@ window.STORIES = [
       "Neighbors hid them in their homes, churches, and hospitals.",
       "At night, fishermen took them across the sea to Sweden.",
       "Sweden welcomed them, and they were safe.",
-      "Almost all of them were saved by their neighbors."
-    ],
-    "story": [
-      "In April 1940, during the Second World War, Germany invaded Denmark. Nazi Germany persecuted Jewish people across Europe. But for a while, Denmark was treated differently. Its king and government stayed in place, and the Danish leaders refused to pass laws against Denmark’s Jews, about 7,800 people. They said Danish Jews were Danish citizens like everyone else.",
-      "By 1943, many Danes were resisting the occupation, and the Germans took direct control. They secretly planned to arrest all the Jews in Denmark on the night of October 1–2, 1943, which was the Jewish New Year, when families would be at home together.",
-      "But a German official, a diplomat named Georg Ferdinand Duckwitz, couldn’t accept it. He secretly told Danish politicians about the plan. They passed the warning to the leaders of the Jewish community, and on the morning of September 29, the rabbi of Copenhagen’s synagogue, Marcus Melchior, told the people at the morning service: go home, warn everyone you know, and hide.",
-      "Then, all over Denmark, ordinary people helped. Neighbors, friends, and strangers hid Jewish families in their homes, in churches, in hospitals and in summer cottages. Doctors checked Jewish people into hospitals under false names. Taxi drivers, students and fishermen helped them get to the coast. Many Danes who helped could have been arrested themselves.",
-      "Just across the narrow strait called the Øresund lay Sweden, which wasn’t in the war, and which announced it would welcome them. Over about three weeks, fishermen and other boat owners carried people across at night, hidden under nets, in holds or behind piles of fish, in boats of every size. Some crossings took less than an hour. When the Germans came to make their arrests, they found very few people at home.",
-      "More than 7,000 people escaped to safety in Sweden. When the war ended, most came home, and many found that their neighbors had looked after their homes, pets and belongings while they were away. The rescue of Denmark’s Jews is remembered as one of the bravest examples of a whole people choosing to protect their neighbors."
+      "Almost all of them were saved by their neighbors.",
+      "When they came home, many found their neighbors had looked after their homes and pets."
     ],
     "connectsTo": [
       "evacuation-of-dunkirk-1940"
@@ -12319,7 +12443,19 @@ window.STORIES = [
       ],
       [
         "File:Danish Rescue Boat (USHMM).jpg"
+      ],
+      [
+        "File:Nyboder, Copenhagen.JPG"
       ]
+    ],
+    "grown": [
+      "In April 1940, during the Second World War, Germany invaded Denmark. Nazi Germany persecuted Jewish people across Europe. But for a while, Denmark’s leaders refused to pass laws against Denmark’s Jews, about 7,800 people. They said Danish Jews were Danish citizens like everyone else. In 1943, the Germans took direct control, and secretly planned to arrest all the Jews in Denmark on the night of the Jewish New Year, when families would be at home together.",
+      "But a German official, a diplomat named Georg Ferdinand Duckwitz, couldn’t accept it. He secretly told Danish politicians about the plan. They warned the Jewish community, and the rabbi of Copenhagen’s synagogue told the people at the morning service: go home, warn everyone you know, and hide.",
+      "Then, all over Denmark, ordinary people helped. Neighbors, friends and strangers hid Jewish families in their homes, in churches, in hospitals and in summer cottages. Doctors checked Jewish people into hospitals under false names. Taxi drivers, students and fishermen helped them get to the coast. Many who helped risked being arrested themselves.",
+      "Just across a narrow strait of sea lay Sweden, which wasn’t in the war. Over about three weeks, fishermen and other boat owners carried people across at night, hidden under nets, in holds, or behind piles of fish. Some crossings took less than an hour.",
+      "Sweden announced it would welcome them, and gave them homes and work. When the Germans came to make their arrests, they found very few people at home.",
+      "More than 7,000 people escaped to safety in Sweden, almost all of Denmark’s Jews. Some of the boats are kept in museums today. The rescue is remembered as one of the bravest examples of a whole people choosing to protect their neighbors.",
+      "When the war ended in 1945, most came home. Many found that their neighbors had looked after their homes, pets and belongings while they were away, and even watered their plants."
     ]
   },
   {
@@ -12332,17 +12468,10 @@ window.STORIES = [
       "In a big war, an army planned to cross the sea to France.",
       "They needed to keep it a secret: where would they land?",
       "So they made a fake army, with blow-up rubber tanks!",
+      "The tanks were so light that four soldiers could lift one!",
       "A weather scientist warned: a big storm is coming!",
       "He found a short break in the storm, just right for crossing.",
       "They landed in France, and the fake army fooled the enemy."
-    ],
-    "story": [
-      "In 1944, during the Second World War, the Allies, including Britain, the United States and Canada, planned to cross the English Channel and land a huge army on the beaches of Normandy, in France, to begin freeing Europe from Nazi Germany. It would be the biggest seaborne invasion in history, with thousands of ships and more than 150,000 soldiers on the first day.",
-      "Everything depended on surprise. The Germans knew an invasion was coming, but not where. The shortest crossing was to Calais, and the Allies wanted the Germans to believe they would land there. So they invented an entire fake army, called the First U.S. Army Group, in southeast England, right across from Calais. It had a real, famous general, George Patton, in charge, but it was mostly made of fake radio messages, fake camps, and inflatable rubber tanks, trucks and planes that looked real from the air.",
-      "Artists and designers in a special unit, nicknamed the Ghost Army, helped with tricks like these. Some of the decoy tanks were so light that a few soldiers could pick one up, and a story is told of two strangers who were surprised to see soldiers lifting a tank. Double agents, spies whom the Germans thought were working for them, sent false reports too.",
-      "The landing also needed the right weather: a calm sea for the boats, a bright moon for the paratroopers, and a low tide at dawn. Only a few days in early June would do. The invasion was set for June 5. But a Scottish weather scientist, Group Captain James Stagg, and his team predicted a storm, and the commander, General Dwight Eisenhower, postponed it. The storm came, just as Stagg had said.",
-      "Then Stagg brought surprising news: a short gap in the bad weather was coming on June 6. The German weather forecasters, who had fewer weather reports from the Atlantic, thought the storm would last for days; some German commanders even went away. Eisenhower thought hard, and said, \"OK, let’s go.\"",
-      "On June 6, 1944, D-Day, the Allies landed on five beaches in Normandy. The fighting was very hard, and many soldiers lost their lives. But the landings succeeded, partly because the Germans, still fooled by the fake army, kept many troops waiting near Calais for weeks. Less than a year later, the war in Europe was over."
     ],
     "connectsTo": [
       "turing-and-enigma-code",
@@ -12377,6 +12506,9 @@ window.STORIES = [
         "File:Ghost Army dummy tank, International Spy Museum.jpg"
       ],
       [
+        "File:Inflatable tank, Laxfield High Street - geograph.org.uk - 1089473.jpg"
+      ],
+      [
         "File:Storm clouds above the sea 2.jpg"
       ],
       [
@@ -12385,6 +12517,15 @@ window.STORIES = [
       [
         "File:Plan d'eau (Colleville-sur-Mer).jpg"
       ]
+    ],
+    "grown": [
+      "In 1944, during the Second World War, the Allies, including Britain, the United States and Canada, planned to cross the English Channel and land a huge army on the beaches of Normandy, in France, to begin freeing Europe from Nazi Germany. It would be the biggest invasion from the sea in history.",
+      "Everything depended on surprise. The Germans knew an invasion was coming, but not where. The shortest crossing was to Calais, and the Allies wanted the Germans to believe they would land there.",
+      "So they invented an entire fake army, in southeast England, right across from Calais. It had a real, famous general in charge, but it was mostly made of fake radio messages, fake camps, and inflatable rubber tanks, trucks and planes that looked real from the air. Double agents, spies whom the Germans thought were working for them, sent false reports too.",
+      "Artists and designers in a special unit, nicknamed the Ghost Army, made many of the tricks. The decoy tanks were so light that a few soldiers could pick one up. A story is told of two passers-by who were astonished to see four soldiers carrying a tank.",
+      "The landing also needed the right weather: a calm sea, a bright moon, and a low tide at dawn. Only a few days in early June would do. The invasion was set for June 5. But a Scottish weather scientist, James Stagg, predicted a storm, and the commander, General Dwight Eisenhower, postponed it. The storm came, just as Stagg had said.",
+      "Then Stagg brought surprising news: a short gap in the bad weather was coming on June 6. German forecasters, with fewer weather reports from the Atlantic, thought the storm would last for days, and some German commanders even went away. Eisenhower thought hard, and said, \"OK, let’s go.\"",
+      "On June 6, 1944, D-Day, the Allies landed on five beaches in Normandy. The fighting was very hard, and many soldiers lost their lives. But the landings succeeded, partly because the Germans, still fooled by the fake army, kept many troops waiting near Calais for weeks. Less than a year later, the war in Europe was over."
     ]
   },
   {
@@ -12394,20 +12535,13 @@ window.STORIES = [
     "year": 1948,
     "when": "1948",
     "kids": [
-      "After a big war, the city of Berlin was cut off. No trucks or trains could get in.",
+      "After a big war, the city of Berlin was cut off. No trucks could get in.",
       "How would two million people get food?",
       "Airplanes flew in, day and night, carrying food and coal!",
       "A plane landed about every minute!",
+      "Berliners built a whole new airport in just three months, partly by hand!",
       "One pilot dropped candy to children on tiny parachutes.",
       "After almost a year, the city was open again!"
-    ],
-    "story": [
-      "After the Second World War ended in 1945, defeated Germany was divided into four zones, run by the United States, Britain, France and the Soviet Union. The capital, Berlin, was deep inside the Soviet zone, but it was also divided in four. West Berlin, run by the three Western countries, was like an island, surrounded by Soviet-controlled land.",
-      "The former allies soon fell out. In June 1948, the Soviet Union blocked every road, railway and canal into West Berlin. More than two million people lived there, and the city needed food and coal brought in every day. The Soviets hoped the Western countries would give up West Berlin.",
-      "But there were three air corridors, routes through the sky that had been agreed in writing. So the Western allies decided to do something nobody thought possible: to supply an entire city by air.",
-      "Planes flew in day and night, in every kind of weather, carrying flour, milk powder, dried potatoes, medicine and, most of all, coal for heating and electricity. At the busiest times, a plane landed in West Berlin about every minute. Berliners worked to unload them, and they built a whole new airport, Tegel, in about three months, partly by hand. On one day in April 1949, nearly 1,400 flights brought in about 13,000 tons of supplies.",
-      "An American pilot, Gail Halvorsen, saw children watching the planes from behind the fence at Tempelhof airport. He gave them some chewing gum, and promised to drop sweets the next day, wiggling his plane’s wings so they would know it was him. He tied candy to little parachutes made from handkerchiefs. Other pilots joined in, and people sent sweets and handkerchiefs from all over America. Children called the planes \"Rosinenbomber,\" raisin bombers, and Halvorsen became known as the Candy Bomber.",
-      "In May 1949, after almost a year, the Soviet Union lifted the blockade. The airlift had carried more than two million tons of supplies in about 278,000 flights. Former enemies had become friends, and the people of West Berlin had made it through."
     ],
     "connectsTo": [
       "fall-of-the-berlin-wall-1989",
@@ -12436,11 +12570,23 @@ window.STORIES = [
         "File:C-54 landing at Tempelhof.jpg"
       ],
       [
+        "File:RAF C-47s at Berlin-Tegel 1948.jpg"
+      ],
+      [
         "File:C-54 dropping candy during Berlin Airlift c1949.jpg"
       ],
       [
         "File:Berlin Airlift Memorial - geograph.org.uk - 847867.jpg"
       ]
+    ],
+    "grown": [
+      "After the Second World War ended in 1945, defeated Germany was divided into four zones, run by the United States, Britain, France and the Soviet Union. The capital, Berlin, lay deep inside the Soviet zone, but it was divided in four too. West Berlin, run by the three Western countries, was like an island. In June 1948, the Soviet Union blocked every road, railway and canal into it.",
+      "More than two million people lived in West Berlin, and the city needed food and coal brought in every day. The Soviets hoped the Western countries would give up the city.",
+      "But there were three air corridors, routes through the sky agreed in writing. So the Western allies decided to do something nobody thought possible: to supply an entire city by air. Planes flew in day and night, in every kind of weather, carrying flour, milk powder, dried potatoes, medicine and, most of all, coal.",
+      "At the busiest times, a plane landed in West Berlin about every minute, and Berliners worked to unload them in minutes. On one day in April 1949, nearly 1,400 flights brought in about 13,000 tons of supplies.",
+      "The airports were too small. So Berliners, many of them women, built a whole new airport, Tegel, in about three months, much of it by hand, using rubble from bombed buildings for the runway.",
+      "An American pilot, Gail Halvorsen, saw children watching the planes from behind the airport fence. He promised to drop them sweets, wiggling his plane’s wings so they would know it was him. He tied candy to little parachutes made from handkerchiefs. Other pilots joined in, and people sent sweets from all over America. Children called the planes \"raisin bombers\".",
+      "In May 1949, after almost a year, the Soviet Union lifted the blockade. The airlift had carried more than two million tons of supplies in about 278,000 flights. Former enemies had become friends. A memorial at Tempelhof airport, with three arms reaching to the sky, remembers the three air corridors."
     ]
   },
   {
@@ -12451,19 +12597,13 @@ window.STORIES = [
     "when": "1955",
     "kids": [
       "Long ago, in some places, laws made Black people sit at the back of the bus.",
-      "One day, Rosa Parks was told to give her seat to a white man. She said no.",
+      "Rosa Parks was told to give her bus seat to a white man. She said no.",
+      "That night, a teacher and her students printed notes: don’t ride the bus Monday!",
       "People decided to stop riding the buses until the rules were fair.",
       "They walked to work, and shared rides, for more than a year!",
       "A young minister named Martin Luther King Jr. helped lead them.",
+      "The highest court in the country said: those bus rules are against the law!",
       "They won! Now everyone can sit anywhere on the bus."
-    ],
-    "story": [
-      "In the 1950s, in many Southern states of the United States, laws kept Black and white people apart. This was called segregation. In Montgomery, Alabama, Black passengers had to sit at the back of the city buses. If the white seats filled up, Black passengers could be ordered to give up their seats and stand. Black riders were the majority of passengers, and they were often treated rudely.",
-      "On December 1, 1955, Rosa Parks, a 42-year-old seamstress, was riding the bus home from work. When the white section filled up, the driver ordered her and three other Black passengers to give up their seats. The others moved. Rosa Parks stayed seated. \"People always say that I didn’t give up my seat because I was tired,\" she later wrote, \"but that isn’t true... No, the only tired I was, was tired of giving in.\" She was arrested.",
-      "Rosa Parks was a respected member of the community and had worked for years for the NAACP, a civil rights organization. Leaders in Montgomery decided this was the moment to act. Jo Ann Robinson, a college teacher, and her students stayed up all night printing tens of thousands of leaflets asking Black people not to ride the buses on Monday, December 5, the day of Parks’s trial.",
-      "Almost no Black passengers rode the buses that day. That evening, at a packed church, the community decided to continue the boycott. They chose a 26-year-old minister named Martin Luther King Jr. to lead their new organization. He spoke about the power of peaceful protest.",
-      "The boycott lasted 381 days. People walked to work, sometimes many miles, in rain and cold. They organized car pools, with hundreds of cars, and churches bought station wagons to drive people. One elderly woman, asked if she was tired from walking, reportedly said, \"My feet is tired, but my soul is at rest.\" The boycott leaders faced arrests and threats, and Dr. King’s house was bombed, but they kept to peaceful protest.",
-      "Meanwhile, a lawyer, Fred Gray, took the case of four other women who had been mistreated on the buses to court. In November 1956, the United States Supreme Court ruled that segregation on buses was against the Constitution. On December 21, 1956, Black passengers in Montgomery boarded the buses and sat wherever they liked. The boycott helped start the civil rights movement, which won new laws protecting equal rights in the 1960s."
     ],
     "connectsTo": [
       "harriet-tubman-lincoln-and-end-of-slavery",
@@ -12488,6 +12628,9 @@ window.STORIES = [
         "File:Rosa Parks seat on bus.png"
       ],
       [
+        "File:Mimeograph, 1918.png"
+      ],
+      [
         "File:1955 Montgomery Bus Boycott 37c USA stamp.gif"
       ],
       [
@@ -12497,8 +12640,21 @@ window.STORIES = [
         "File:Dexter Avenue King Memorial Baptist Church.jpg"
       ],
       [
+        "File:US Supreme Court - corrected.jpg"
+      ],
+      [
         "File:Exhibit at Henry Ford Museum about Rosa Parks bus.jpg"
       ]
+    ],
+    "grown": [
+      "In the 1950s, in many Southern states of the United States, laws kept Black and white people apart. This was called segregation. In Montgomery, Alabama, Black passengers had to sit at the back of the city buses. If the white seats filled up, they could be ordered to give up their seats and stand.",
+      "On December 1, 1955, Rosa Parks, a 42-year-old seamstress, was riding the bus home from work. When the white section filled up, the driver ordered her to give up her seat. She stayed seated. \"People always say that I didn’t give up my seat because I was tired,\" she later wrote, \"but that isn’t true... No, the only tired I was, was tired of giving in.\" She was arrested.",
+      "Rosa Parks was a respected member of the community and had worked for years for civil rights. Leaders in Montgomery decided this was the moment to act. Jo Ann Robinson, a college teacher, and her students stayed up all night printing tens of thousands of leaflets asking Black people not to ride the buses on Monday, December 5, the day of Parks’s trial.",
+      "Almost no Black passengers rode the buses that day. That evening, at a packed church, the community decided to continue the boycott until they were treated fairly.",
+      "The boycott lasted 381 days. People walked to work, sometimes many miles, in rain and cold. They organized car pools with hundreds of cars. One elderly woman, asked if she was tired from walking, reportedly said, \"My feet is tired, but my soul is at rest.\"",
+      "They chose a 26-year-old minister named Martin Luther King Jr. to lead them. He spoke about the power of peaceful protest. The boycott leaders faced arrests and threats, and Dr. King’s house was bombed, but they kept to peaceful protest.",
+      "Meanwhile, a lawyer, Fred Gray, took the case of four other women who had been mistreated on the buses to court. In November 1956, the United States Supreme Court ruled that segregation on buses was against the Constitution.",
+      "On December 21, 1956, Black passengers in Montgomery boarded the buses and sat wherever they liked. The boycott helped start the civil rights movement, which won new laws protecting equal rights in the 1960s. The bus Rosa Parks rode is now in a museum, and you can sit in her seat."
     ]
   },
   {
@@ -12512,16 +12668,9 @@ window.STORIES = [
       "In 1962, a spy plane spotted missiles on the island of Cuba.",
       "Navy ships surrounded Cuba. Everyone was scared.",
       "Deep under the sea, a submarine was in trouble.",
-      "One officer, Vasili Arkhipov, said \"No,\" and the submarine came up to the surface.",
-      "The leaders talked, and the danger passed."
-    ],
-    "story": [
-      "After the Second World War, the United States and the Soviet Union became rivals in what was called the Cold War. Both built nuclear weapons, so powerful that a war between them could destroy whole countries. In October 1962, American spy planes took photographs showing that the Soviet Union was secretly building bases for nuclear missiles in Cuba, an island just 150 kilometers from Florida.",
-      "President John F. Kennedy announced that the U.S. Navy would form a ring of ships around Cuba, a \"quarantine,\" to stop more missiles from arriving. For thirteen days, the world held its breath. People everywhere were afraid that a nuclear war might start.",
-      "One of the closest calls happened underwater, out of sight. Four Soviet submarines had been sent toward Cuba. One of them, B-59, carried a torpedo with a nuclear warhead. Deep underwater, the crew couldn’t hear the news from Moscow. Their air conditioning had broken; it was over 45 degrees Celsius inside, the air was stale, and the sailors were exhausted.",
-      "On October 27, American ships found B-59 and began dropping small practice depth charges, loud underwater bangs meant to tell the submarine to come up to the surface. But the Soviet crew didn’t know that. To them, it sounded like an attack. The captain, Valentin Savitsky, thought the war might already have started, and he wanted to fire the nuclear torpedo.",
-      "Usually, firing it needed the agreement of the captain and the political officer. But on board was also Vasili Arkhipov, the commander of the whole group of submarines. He was second in command on B-59, but he had to agree too. The captain and the political officer said yes. Arkhipov said no. He calmed the captain down and persuaded him to bring the submarine to the surface and wait for orders from Moscow.",
-      "The next day, the Soviet leader, Nikita Khrushchev, agreed to remove the missiles from Cuba, and in secret, the United States agreed to remove some of its own missiles from Turkey. The crisis was over. Afterwards, the two countries set up a direct telephone line, the \"hotline,\" so their leaders could talk quickly in an emergency. Arkhipov’s calm \"no\" was kept secret for decades. Today, he is remembered as a man who may have helped save the world."
+      "One officer, Vasili Arkhipov, said “No,” and the submarine came up to the surface.",
+      "The leaders talked, and the danger passed.",
+      "Afterwards, they set up a special line, so leaders could talk fast in an emergency."
     ],
     "connectsTo": [
       "berlin-airlift-1948-1949"
@@ -12561,7 +12710,19 @@ window.STORIES = [
       ],
       [
         "File:Jimmy Carter Library and Museum 99.JPG"
+      ],
+      [
+        "File:Hotlineroom.jpg"
       ]
+    ],
+    "grown": [
+      "After the Second World War, the United States and the Soviet Union became rivals in what was called the Cold War. Both built nuclear weapons, so powerful that a war between them could destroy whole countries.",
+      "In October 1962, American spy planes flying high over Cuba took photographs showing that the Soviet Union was secretly building bases for nuclear missiles there, just 150 kilometers from Florida.",
+      "President John F. Kennedy announced that the U.S. Navy would form a ring of ships around Cuba, to stop more missiles from arriving. For thirteen days, the world held its breath. People everywhere were afraid that a nuclear war might start.",
+      "One of the closest calls happened underwater, out of sight. Four Soviet submarines had been sent toward Cuba. One of them, B-59, carried a torpedo with a nuclear warhead. Deep underwater, the crew couldn’t hear news from home. Their air conditioning had broken; it was over 45 degrees Celsius inside, and the sailors were exhausted. When American ships dropped small practice charges to tell the submarine to come up, the crew thought they were being attacked.",
+      "The captain thought the war might already have started, and wanted to fire the nuclear torpedo. Firing it needed the agreement of the officers on board, including Vasili Arkhipov, the commander of the whole group of submarines. Arkhipov said no. He calmed the captain down and persuaded him to bring the submarine to the surface and wait for orders.",
+      "The next day, the Soviet leader, Nikita Khrushchev, agreed to remove the missiles from Cuba, and in secret the United States agreed to remove some of its own missiles from Turkey. The crisis was over.",
+      "Afterwards, the two countries set up a direct line between their capitals, the \"hotline\", so their leaders could send messages quickly in an emergency. Arkhipov’s calm \"no\" was kept secret for decades. Today, he is remembered as a man who may have helped save the world."
     ]
   },
   {
@@ -12573,18 +12734,12 @@ window.STORIES = [
     "kids": [
       "Long ago, a wall was built right through the city of Berlin.",
       "People on one side couldn’t visit their families on the other side.",
+      "Some escaped in clever ways: tunnels, hidden in cars, even in a homemade balloon!",
       "Many people marched peacefully, carrying candles.",
       "One night in 1989, by mistake, an official said: the gates are open!",
       "Crowds poured through, and climbed on the wall to celebrate!",
+      "People chipped off pieces of the wall, to keep!",
       "Germany became one country again."
-    ],
-    "story": [
-      "After the Second World War, Germany was split in two: West Germany, a democracy allied with the United States, and East Germany, a communist country controlled by the Soviet Union. The city of Berlin was split too. Millions of East Germans escaped to the West, many of them through Berlin.",
-      "So on the night of August 13, 1961, East German soldiers strung barbed wire across the middle of Berlin, and soon built a concrete wall. Families and friends were separated overnight; some people couldn’t even go to work across the street. Over the years the wall became a barrier of two walls with a \"death strip\" between them, with watchtowers, searchlights and guards. Some people still tried to escape, by tunneling under, climbing over, flying in homemade hot-air balloons or hiding in cars, and some lost their lives trying.",
-      "By 1989, things were changing. The Soviet leader, Mikhail Gorbachev, had begun reforms, and in Poland and Hungary people were winning more freedom. In East Germany, hundreds of thousands of people marched peacefully through the streets, carrying candles and chanting, \"We are the people!\" Many fled to the West through Hungary.",
-      "On the evening of November 9, 1989, an East German official named Günter Schabowski held a press conference on television. He read out new rules allowing East Germans to travel abroad. A reporter asked: when do the new rules start? Schabowski hadn’t been told. He shuffled through his papers and said: \"As far as I know... immediately, without delay.\"",
-      "It was a mistake: the rules were supposed to start the next day, with proper permits. But people had heard it on TV. Thousands rushed to the checkpoints in the wall, shouting \"Open the gate!\" The guards had no orders. At the Bornholmer Street crossing, the officer in charge, Harald Jäger, finally decided to open the gate rather than use force. Crowds poured through.",
-      "That night, East and West Berliners hugged, cried, and celebrated. People climbed on top of the wall at the Brandenburg Gate and danced. In the following days, people chipped pieces off the wall with hammers as souvenirs. Less than a year later, on October 3, 1990, East and West Germany became one country again. A few stretches of the wall still stand today, covered in paintings, as a reminder."
     ],
     "connectsTo": [
       "berlin-airlift-1948-1949"
@@ -12606,6 +12761,9 @@ window.STORIES = [
         "File:09 Brandenburg 1 Grenzwachturm Bergfelde.JPG"
       ],
       [
+        "File:Fluchttunnel57.jpg"
+      ],
+      [
         "File:Bundesarchiv Bild 183-1989-1023-022, Leipzig, Montagsdemonstration.jpg"
       ],
       [
@@ -12615,8 +12773,21 @@ window.STORIES = [
         "File:West and East Germans at the Brandenburg Gate in 1989.jpg"
       ],
       [
+        "File:Berlin Wall fragment, Berlin, Germany, 1961.jpg"
+      ],
+      [
         "File:East side gallery, Berlin Wall (Ank Kumar, Infosys Limited ) 07.jpg"
       ]
+    ],
+    "grown": [
+      "After the Second World War, Germany was split in two: West Germany, a democracy allied with the United States, and East Germany, a communist country controlled by the Soviet Union. The city of Berlin was split too. Millions of East Germans escaped to the West. So on the night of August 13, 1961, East German soldiers strung barbed wire across the middle of Berlin, and soon built a concrete wall.",
+      "Families and friends were separated overnight; some people couldn’t even go to work across the street. Over the years the wall became two walls with a \"death strip\" between them, with watchtowers, searchlights and guards.",
+      "Some people still tried to escape: by digging tunnels under it, hiding in specially built cars, swinging over on cables, and, in 1979, two families floated over the border in a homemade hot-air balloon sewn from curtains and sheets. Some lost their lives trying.",
+      "By 1989, things were changing. The Soviet leader, Mikhail Gorbachev, had begun reforms, and in Poland and Hungary people were winning more freedom. In East Germany, hundreds of thousands of people marched peacefully through the streets, carrying candles and chanting, \"We are the people!\"",
+      "On the evening of November 9, 1989, an East German official held a press conference on television. He read out new rules allowing East Germans to travel abroad. A reporter asked: when do they start? He hadn’t been told. He shuffled through his papers and said: \"As far as I know... immediately, without delay.\" It was a mistake: the rules were meant to start the next day.",
+      "But people had heard it on TV. Thousands rushed to the checkpoints, shouting \"Open the gate!\" The guards had no orders. At one crossing, the officer in charge finally decided to open the gate rather than use force. Crowds poured through. East and West Berliners hugged, cried and celebrated, and people climbed on top of the wall at the Brandenburg Gate and danced.",
+      "In the following days, people chipped pieces off the wall with hammers and chisels to keep as souvenirs. They were nicknamed \"wall woodpeckers\". Pieces of the Berlin Wall now stand in museums and parks all over the world.",
+      "Less than a year later, on October 3, 1990, East and West Germany became one country again. A long stretch of the wall still stands in Berlin, covered in paintings by artists from around the world, as a reminder."
     ]
   },
   {
@@ -12631,15 +12802,8 @@ window.STORIES = [
       "Nelson Mandela fought against it, and was put in prison for 27 years.",
       "People all over the world said: free Nelson Mandela!",
       "In 1994, everyone could vote for the first time. The lines were very long!",
-      "Mandela became president, and South Africa became the Rainbow Nation."
-    ],
-    "story": [
-      "For most of the twentieth century, South Africa was run by a white minority government. From 1948, it enforced a system called apartheid, which means \"apartness\" in Afrikaans. Laws divided people into racial groups and kept them separate. Black South Africans, the large majority of the country, could not vote in national elections, were forced to live in certain areas, had to carry passes, and were given worse schools, hospitals and jobs. Even beaches and park benches were marked \"whites only.\"",
-      "Many people fought against apartheid. One of them was Nelson Mandela, a lawyer and leader of the African National Congress, the ANC. In 1964, he was sentenced to life in prison. He spent eighteen of his twenty-seven years in prison on Robben Island, off Cape Town, breaking rocks in a lime quarry, where the glare of the white rock damaged his eyes. He refused offers of freedom that came with conditions.",
-      "Over the years, resistance grew inside South Africa, including protests by schoolchildren in Soweto in 1976. Around the world, people pressured the government: many countries stopped trading with South Africa, and its teams were banned from the Olympics and international sports. Concerts and campaigns called \"Free Nelson Mandela.\"",
-      "In 1990, the new president, F. W. de Klerk, released Mandela from prison and began talks to end apartheid. The negotiations were difficult and sometimes violent, but in 1993 they agreed on a new constitution. Mandela and de Klerk shared the Nobel Peace Prize.",
-      "On April 27, 1994, South Africa held its first election in which everyone could vote, whatever their race. Millions of people voted for the first time in their lives. Lines stretched for kilometers, and people waited for hours in the sun, many of them dressed in their best clothes. Elderly people who had waited their whole lives to vote stood beside young people. The ANC won, and on May 10, 1994, Nelson Mandela became South Africa’s first Black president.",
-      "Mandela worked for reconciliation, bringing people together rather than seeking revenge. In 1995, when South Africa won the Rugby World Cup, he wore the green jersey of the Springboks, a team that had been a symbol of white South Africa, and presented the trophy, a gesture that moved the whole country. April 27 is now Freedom Day in South Africa. South Africans often call their country the \"Rainbow Nation.\""
+      "Mandela became president, and South Africa became the Rainbow Nation.",
+      "When South Africa won a rugby cup, Mandela wore the team’s shirt, to bring everyone together."
     ],
     "connectsTo": [
       "gandhis-salt-march-1930"
@@ -12669,7 +12833,19 @@ window.STORIES = [
       ],
       [
         "File:Flag of South Africa (WFB 2013).gif"
+      ],
+      [
+        "File:Springboks jersey 2019 Rugby World Cup Japan.jpg"
       ]
+    ],
+    "grown": [
+      "For most of the twentieth century, South Africa was run by a white minority government. From 1948, it enforced a system called apartheid, \"apartness\". Laws divided people into racial groups and kept them separate. Even beaches and park benches were marked \"whites only\".",
+      "Black South Africans, the large majority of the country, could not vote in national elections, were forced to live in certain areas, and were given worse schools, hospitals and jobs.",
+      "Many people fought against apartheid. One of them was Nelson Mandela, a lawyer and leader of the African National Congress. In 1964, he was sentenced to life in prison. He spent eighteen of his twenty-seven years in prison on Robben Island, off Cape Town, in a tiny cell, breaking rocks in a quarry. He refused offers of freedom that came with conditions.",
+      "Over the years, resistance grew inside South Africa, including protests by schoolchildren in Soweto in 1976. Around the world, people pressured the government: many countries stopped trading with South Africa, its teams were banned from the Olympics, and concerts and campaigns called \"Free Nelson Mandela!\" In 1990, the new president, F. W. de Klerk, released him and began talks to end apartheid.",
+      "On April 27, 1994, South Africa held its first election in which everyone could vote, whatever their race. Millions of people voted for the first time in their lives. Lines stretched for kilometers, and people waited for hours in the sun, many dressed in their best clothes. Elderly people who had waited their whole lives to vote stood beside young people.",
+      "On May 10, 1994, Nelson Mandela became South Africa’s first Black president. He worked for reconciliation, bringing people together rather than seeking revenge. April 27 is now Freedom Day, and South Africans often call their country the \"Rainbow Nation\".",
+      "In 1995, South Africa hosted and won the Rugby World Cup. The team, the Springboks, had been a symbol of white South Africa. Mandela walked onto the field wearing the team’s green jersey to present the trophy, and the mostly white crowd began chanting his name. It became a symbol of a country coming together."
     ]
   },
   {
@@ -12681,18 +12857,11 @@ window.STORIES = [
     "kids": [
       "Malala lived in a beautiful valley in Pakistan, and loved going to school.",
       "Then some people said that girls weren’t allowed to go to school.",
+      "She wrote a diary under a secret name, telling the world what was happening.",
       "Malala spoke up: every girl should be able to learn!",
       "Some people tried to stop her, and she was badly hurt. But she got better.",
-      "She gave a speech: \"One child, one teacher, one book, one pen can change the world.\"",
+      "She gave a speech: “One child, one teacher, one book, one pen can change the world.”",
       "She won the Nobel Peace Prize, and helps girls everywhere go to school."
-    ],
-    "story": [
-      "Malala Yousafzai was born in 1997 in the Swat Valley, a beautiful region of mountains, rivers and orchards in northern Pakistan. Her father, Ziauddin, ran a school, and Malala loved learning. She was often the top of her class.",
-      "In 2007, a group of armed extremists called the Taliban began taking control of the Swat Valley. They said girls should not go to school, and they destroyed many girls’ schools. In January 2009, they ordered all girls’ schools in the area to close.",
-      "Malala was eleven. She began writing a diary for the BBC’s Urdu website, under a false name, Gul Makai, describing what life was like and how much she wanted to go to school. She also began speaking out in public, on television and in newspapers, saying that every girl has the right to an education. She became well known in Pakistan, and in 2011 she won Pakistan’s first National Youth Peace Prize.",
-      "Her courage made her a target. On October 9, 2012, when she was fifteen, a gunman stopped her school bus on the way home, asked \"Who is Malala?\", and shot her. Two of her friends were also hurt. Malala was badly injured. She was flown to hospital, and then to Birmingham, in England, for more treatment. People all around the world sent cards and prayed for her.",
-      "She recovered. On her sixteenth birthday, in July 2013, she gave a speech at the United Nations in New York. \"One child, one teacher, one book and one pen can change the world,\" she said. She and her father started a charity, the Malala Fund, which works to help girls around the world go to school.",
-      "In 2014, at the age of seventeen, Malala was awarded the Nobel Peace Prize, the youngest person ever to receive it. She shared it with Kailash Satyarthi, an Indian campaigner against child labor. She went on to study at Oxford University. Today, she continues to speak up for the millions of girls around the world who still can’t go to school."
     ],
     "connectsTo": [
       "gandhis-salt-march-1930"
@@ -12712,6 +12881,9 @@ window.STORIES = [
         "File:Empty classroom 2020.jpg"
       ],
       [
+        "File:Anna Green Winslow's diary entry in handwriting.png"
+      ],
+      [
         "File:Notebook with pen, August, 2019.jpg"
       ],
       [
@@ -12723,6 +12895,15 @@ window.STORIES = [
       [
         "File:Nobel Peace Prize of Jimmy Carter.jpg"
       ]
+    ],
+    "grown": [
+      "Malala Yousafzai was born in 1997 in the Swat Valley, a beautiful region of mountains, rivers and orchards in northern Pakistan. Her father ran a school, and Malala loved learning. She was often top of her class.",
+      "In 2007, a group of armed extremists called the Taliban began taking control of the Swat Valley. They said girls should not go to school, and they destroyed many girls’ schools. In January 2009, they ordered all girls’ schools in the area to close.",
+      "Malala was eleven. She began writing a diary for the BBC’s website, under a false name, Gul Makai, describing what life was like and how much she wanted to go to school. People around the world read it.",
+      "She also began speaking out in public, on television and in newspapers, saying that every girl has the right to an education. She became well known in Pakistan, and in 2011 she won a national youth peace prize.",
+      "Her courage made her a target. In October 2012, when she was fifteen, a gunman stopped her school bus and shot her. She was badly injured, and was flown to a hospital in Birmingham, in England. People all around the world sent cards and prayed for her, and she recovered.",
+      "On her sixteenth birthday, in July 2013, she gave a speech at the United Nations in New York. \"One child, one teacher, one book and one pen can change the world,\" she said. She and her father started a charity, the Malala Fund, which helps girls around the world go to school.",
+      "In 2014, at seventeen, Malala was awarded the Nobel Peace Prize, the youngest person ever to receive it. She went on to study at Oxford University. Today she continues to speak up for the millions of girls around the world who still can’t go to school."
     ]
   },
   {
