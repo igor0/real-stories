@@ -2418,6 +2418,30 @@ window.PAGE_IMAGES = {
       "width": 2946
     },
     {
+      "article": "File:Apollo 13 passing Moon.jpg",
+      "credit": "James Lovell, John Swigert, Fred Haise",
+      "description": "The crew of Apollo 13 photographed the Moon from their Lunar Module \"life boat\" as they passed by it. The shut-down Command Module is visible out the overhead rendezvous window.",
+      "file": "Apollo 13 passing Moon.jpg",
+      "height": 2457,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Apollo_13_passing_Moon.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Apollo_13_passing_Moon.jpg/960px-Apollo_13_passing_Moon.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/57/Apollo_13_passing_Moon.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2369
+    },
+    {
+      "article": "File:Back side of the Moon AS16-3021.jpg",
+      "credit": "Apollo 16 astronauts",
+      "description": "The far side of the Moon photographed by Apollo 16, April 1972",
+      "file": "Back side of the Moon AS16-3021.jpg",
+      "height": 2386,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Back_side_of_the_Moon_AS16-3021.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Back_side_of_the_Moon_AS16-3021.jpg/960px-Back_side_of_the_Moon_AS16-3021.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Back_side_of_the_Moon_AS16-3021.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2400
+    },
+    {
       "article": "File:Apollo 13 Lunar Module.jpg",
       "credit": "NASA",
       "description": "The Apollo 13 Lunar Module Aquarius is jettisoned above the Earth after serving as a lifeboat for four days. It eventually reentered Earth's atmosphere over Fiji and burned up.",
@@ -2430,16 +2454,28 @@ window.PAGE_IMAGES = {
       "width": 802
     },
     {
-      "article": "File:1970 Mission Control Apollo 13.jpg",
-      "credit": "NASA",
-      "description": "Overall view of the Mission Operations Control Room in the Mission Control Center at the Manned Spacecraft Center, during the fourth television transmission from the Apollo 13 spacecraft while en rout",
-      "file": "1970 Mission Control Apollo 13.jpg",
-      "height": 2603,
+      "article": "File:Lunar module Eagle in Prague 05.jpg",
+      "credit": "Helena Melezínková",
+      "description": "Control panel inside the module",
+      "file": "Lunar module Eagle in Prague 05.jpg",
+      "height": 1973,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lunar_module_Eagle_in_Prague_05.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Lunar_module_Eagle_in_Prague_05.jpg/960px-Lunar_module_Eagle_in_Prague_05.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Lunar_module_Eagle_in_Prague_05.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3120
+    },
+    {
+      "article": "File:APOLLO 13 LITHIUM HYDROXIDE CANISTER.jpg",
+      "credit": "Vybr8",
+      "description": "\"Because of the explosion that damaged the Service Module, the three Apollo 13 astronauts were forced to use the Lunar Module (LM) as a \"lifeboat.\" However, the LM's supply of carbon dioxide filters w",
+      "file": "APOLLO 13 LITHIUM HYDROXIDE CANISTER.jpg",
+      "height": 3000,
       "license": "Public domain",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:1970_Mission_Control_Apollo_13.jpg",
-      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/1970_Mission_Control_Apollo_13.jpg/960px-1970_Mission_Control_Apollo_13.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/1970_Mission_Control_Apollo_13.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-      "width": 3849
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:APOLLO_13_LITHIUM_HYDROXIDE_CANISTER.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/APOLLO_13_LITHIUM_HYDROXIDE_CANISTER.jpg/960px-APOLLO_13_LITHIUM_HYDROXIDE_CANISTER.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/APOLLO_13_LITHIUM_HYDROXIDE_CANISTER.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 4000
     },
     {
       "article": "File:Apollo 13 LM with Mailbox.jpg",
@@ -2452,6 +2488,18 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Apollo_13_LM_with_Mailbox.jpg/960px-Apollo_13_LM_with_Mailbox.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "url": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Apollo_13_LM_with_Mailbox.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 2734
+    },
+    {
+      "article": "File:Progress MS-02 reentry plasma trail.jpg",
+      "credit": "NASA",
+      "description": "“Progress spacecraft re-entering the Earth’s atmosphere in a blazing trail of plasma, as seen from @Space_Station\" #AstroKate",
+      "file": "Progress MS-02 reentry plasma trail.jpg",
+      "height": 3280,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Progress_MS-02_reentry_plasma_trail.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Progress_MS-02_reentry_plasma_trail.jpg/960px-Progress_MS-02_reentry_plasma_trail.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/35/Progress_MS-02_reentry_plasma_trail.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 4928
     },
     {
       "article": "File:Apollo 13 Recovery Area - GPN-2002-000052.jpg",
@@ -3158,6 +3206,18 @@ window.PAGE_IMAGES = {
       "width": 2596
     },
     {
+      "article": "File:Brooklyn Bridge Under Construction 1878.jpg",
+      "credit": "Unknown authorUnknown author",
+      "description": "The Brooklyn Bridge linked Brooklyn with Manhattan enabling Wall Street workers to have additional options for commuting. Cables being strung in 1878. Source: [1]. Picture published before 1923.",
+      "file": "Brooklyn Bridge Under Construction 1878.jpg",
+      "height": 543,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Brooklyn_Bridge_Under_Construction_1878.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Brooklyn_Bridge_Under_Construction_1878.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Brooklyn_Bridge_Under_Construction_1878.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 876
+    },
+    {
       "article": "File:ExteriorViewOfBrooklynBridgeCaisson HarpersWeekly 1870.jpg",
       "credit": "Harper's weekly",
       "description": "Brooklyn Bridge. Above - Exterior View of Caisson. Below - Cross Section of Caisson",
@@ -3168,6 +3228,30 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fe/ExteriorViewOfBrooklynBridgeCaisson_HarpersWeekly_1870.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
       "url": "https://upload.wikimedia.org/wikipedia/commons/f/fe/ExteriorViewOfBrooklynBridgeCaisson_HarpersWeekly_1870.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 768
+    },
+    {
+      "article": "File:AmCyc Caisson - Caisson of East River Bridge.jpg",
+      "credit": "unknown artist/W. A. Roebling, engineer",
+      "description": "Woodcut/drawing illustrating caisson used by W. A. Roebling in the construction of the Brooklyn Bridge.",
+      "file": "AmCyc Caisson - Caisson of East River Bridge.jpg",
+      "height": 757,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:AmCyc_Caisson_-_Caisson_of_East_River_Bridge.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/AmCyc_Caisson_-_Caisson_of_East_River_Bridge.jpg/960px-AmCyc_Caisson_-_Caisson_of_East_River_Bridge.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/AmCyc_Caisson_-_Caisson_of_East_River_Bridge.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1420
+    },
+    {
+      "article": "File:Brooklyn Bridge tower in construction, from Robert N. Dennis collection of stereoscopic views.jpg",
+      "credit": "Unknown artistUnknown artist",
+      "description": "",
+      "file": "Brooklyn Bridge tower in construction, from Robert N. Dennis collection of stereoscopic views.jpg",
+      "height": 1309,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Brooklyn_Bridge_tower_in_construction,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Brooklyn_Bridge_tower_in_construction%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg/960px-Brooklyn_Bridge_tower_in_construction%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/67/Brooklyn_Bridge_tower_in_construction%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2613
     },
     {
       "article": "File:Brooklyn Museum - Portrait of Emily Warren Roebling - Charles-Émile-Auguste Carolus-Duran.jpg",
@@ -3182,6 +3266,30 @@ window.PAGE_IMAGES = {
       "width": 811
     },
     {
+      "article": "File:Brass Telescope at Adler.jpg",
+      "credit": "Yaoshiiscool",
+      "description": "An antique brass reflecting telescope at the Adler Planetarium Archives",
+      "file": "Brass Telescope at Adler.jpg",
+      "height": 3072,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Brass_Telescope_at_Adler.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Brass_Telescope_at_Adler.jpg/960px-Brass_Telescope_at_Adler.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Brass_Telescope_at_Adler.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 4608
+    },
+    {
+      "article": "File:1883 Frank Leslie's Illustrated Newspaper Brooklyn Bridge New York City.jpg",
+      "credit": "",
+      "description": "CALL NUMBER: Illus. in AP2.L52 Case Y [P&P] REPRODUCTION NUMBER: LC-USZ62-102102 (b&w film copy neg.)",
+      "file": "1883 Frank Leslie's Illustrated Newspaper Brooklyn Bridge New York City.jpg",
+      "height": 3718,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:1883_Frank_Leslie%27s_Illustrated_Newspaper_Brooklyn_Bridge_New_York_City.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/1883_Frank_Leslie%27s_Illustrated_Newspaper_Brooklyn_Bridge_New_York_City.jpg/960px-1883_Frank_Leslie%27s_Illustrated_Newspaper_Brooklyn_Bridge_New_York_City.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/28/1883_Frank_Leslie%27s_Illustrated_Newspaper_Brooklyn_Bridge_New_York_City.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2556
+    },
+    {
       "article": "File:Brooklyn Museum - Bird's-Eye View of the Great New York and Brooklyn Bridge and Grand Display of Fire Works on Opening Night.jpg",
       "credit": "Unknown authorUnknown author",
       "description": "",
@@ -3192,6 +3300,18 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Brooklyn_Museum_-_Bird%27s-Eye_View_of_the_Great_New_York_and_Brooklyn_Bridge_and_Grand_Display_of_Fire_Works_on_Opening_Night.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
       "url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Brooklyn_Museum_-_Bird%27s-Eye_View_of_the_Great_New_York_and_Brooklyn_Bridge_and_Grand_Display_of_Fire_Works_on_Opening_Night.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 768
+    },
+    {
+      "article": "File:Asian elephant walking in Tad Lo river at golden hour, Bolaven Plateau, Laos.jpg",
+      "credit": "Basile Morin",
+      "description": "Three-quarter view of an Asian elephant (Elephas maximus), female, walking in Tad Lo river at golden hour, Bolaven Plateau, Salavan Province, Laos.",
+      "file": "Asian elephant walking in Tad Lo river at golden hour, Bolaven Plateau, Laos.jpg",
+      "height": 3703,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Asian_elephant_walking_in_Tad_Lo_river_at_golden_hour,_Bolaven_Plateau,_Laos.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Asian_elephant_walking_in_Tad_Lo_river_at_golden_hour%2C_Bolaven_Plateau%2C_Laos.jpg/960px-Asian_elephant_walking_in_Tad_Lo_river_at_golden_hour%2C_Bolaven_Plateau%2C_Laos.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Asian_elephant_walking_in_Tad_Lo_river_at_golden_hour%2C_Bolaven_Plateau%2C_Laos.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 5554
     },
     {
       "article": "File:Brooklyn bridge walkway Mar 2005.jpg",
@@ -7992,6 +8112,18 @@ window.PAGE_IMAGES = {
       "width": 1157
     },
     {
+      "article": "File:Map of Rome and Carthage at the start of the Second Punic War-nl.png",
+      "credit": "Grandiose (talk · contribs), Rowanwindwhistler (talk · contribs)",
+      "description": "Map of Rome and Carthage at the start of the Second Punic War-nl.",
+      "file": "Map of Rome and Carthage at the start of the Second Punic War-nl.png",
+      "height": 1382,
+      "license": "CC BY 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Map_of_Rome_and_Carthage_at_the_start_of_the_Second_Punic_War-nl.png",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Map_of_Rome_and_Carthage_at_the_start_of_the_Second_Punic_War-nl.png/960px-Map_of_Rome_and_Carthage_at_the_start_of_the_Second_Punic_War-nl.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Map_of_Rome_and_Carthage_at_the_start_of_the_Second_Punic_War-nl.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1920
+    },
+    {
       "article": "File:Hannibal traversant les Alpes à dos d'éléphant - Nicolas Poussin.jpg",
       "credit": "Attributed to Nicolas Poussin",
       "description": "",
@@ -8002,6 +8134,30 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Hannibal_traversant_les_Alpes_%C3%A0_dos_d%27%C3%A9l%C3%A9phant_-_Nicolas_Poussin.jpg/960px-Hannibal_traversant_les_Alpes_%C3%A0_dos_d%27%C3%A9l%C3%A9phant_-_Nicolas_Poussin.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "url": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Hannibal_traversant_les_Alpes_%C3%A0_dos_d%27%C3%A9l%C3%A9phant_-_Nicolas_Poussin.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 2500
+    },
+    {
+      "article": "File:Saint-benezet in southeastern France.jpg",
+      "credit": "Chiugoran",
+      "description": "Pont Saint-Bénezet in southeastern France",
+      "file": "Saint-benezet in southeastern France.jpg",
+      "height": 2400,
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Saint-benezet_in_southeastern_France.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Saint-benezet_in_southeastern_France.jpg/960px-Saint-benezet_in_southeastern_France.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Saint-benezet_in_southeastern_France.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3602
+    },
+    {
+      "article": "File:Hannibal's army crossing the Rhone.jpg",
+      "credit": "Henre Motte",
+      "description": "History of the world by Morris, Charles, 1833-1922 Publication date 1904 Topics World history Publisher Philadelphia and London, J. B. Lippincott company Collection library_of_congress; americana Digi",
+      "file": "Hannibal's army crossing the Rhone.jpg",
+      "height": 1309,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hannibal%27s_army_crossing_the_Rhone.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Hannibal%27s_army_crossing_the_Rhone.jpg/960px-Hannibal%27s_army_crossing_the_Rhone.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/25/Hannibal%27s_army_crossing_the_Rhone.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2009
     },
     {
       "article": "File:Julian Alps from Vrsic Pass (3).jpg",
@@ -8016,6 +8172,18 @@ window.PAGE_IMAGES = {
       "width": 7037
     },
     {
+      "article": "File:Cairn and perched boulder beside mountain path - geograph.org.uk - 2956949.jpg",
+      "credit": "Trevor Littlewood",
+      "description": "Cairn and perched boulder beside mountain path",
+      "file": "Cairn and perched boulder beside mountain path - geograph.org.uk - 2956949.jpg",
+      "height": 843,
+      "license": "CC BY-SA 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cairn_and_perched_boulder_beside_mountain_path_-_geograph.org.uk_-_2956949.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Cairn_and_perched_boulder_beside_mountain_path_-_geograph.org.uk_-_2956949.jpg/960px-Cairn_and_perched_boulder_beside_mountain_path_-_geograph.org.uk_-_2956949.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Cairn_and_perched_boulder_beside_mountain_path_-_geograph.org.uk_-_2956949.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1500
+    },
+    {
       "article": "File:Col de la Traversette @ Lancebranlette 01.jpg",
       "credit": "Rémih",
       "description": "Le col de la Traversette depuis le sommet de Lancebranlette, Séez, Savoie, France",
@@ -8026,6 +8194,30 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Col_de_la_Traversette_%40_Lancebranlette_01.jpg/960px-Col_de_la_Traversette_%40_Lancebranlette_01.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "url": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Col_de_la_Traversette_%40_Lancebranlette_01.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 5184
+    },
+    {
+      "article": "File:Susa valley from Sacra di San Michele.jpg",
+      "credit": "Isiwal",
+      "description": "The mountain Rocciamelone (3538 m) dominates the Susa Valley (province of Turin) through which the Autostrada del Frejus leads to the tunnel of Frejus. The river Dora Riparia flows thtrough this valle",
+      "file": "Susa valley from Sacra di San Michele.jpg",
+      "height": 3541,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Susa_valley_from_Sacra_di_San_Michele.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Susa_valley_from_Sacra_di_San_Michele.jpg/960px-Susa_valley_from_Sacra_di_San_Michele.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Susa_valley_from_Sacra_di_San_Michele.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 5312
+    },
+    {
+      "article": "File:La Bataille de Zama Jules Romain 1688 1690.jpg",
+      "credit": "PHGCOM",
+      "description": "François Bonnemer (carton) after Jules Roman (model) and Francesco Penni: Tenture de Scipion: La Bataille de Zama (1688-1690), Paris, Musée du Louvre (Objets d'art); créated by the manufacture des Gob",
+      "file": "La Bataille de Zama Jules Romain 1688 1690.jpg",
+      "height": 3644,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:La_Bataille_de_Zama_Jules_Romain_1688_1690.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/La_Bataille_de_Zama_Jules_Romain_1688_1690.jpg/960px-La_Bataille_de_Zama_Jules_Romain_1688_1690.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/2e/La_Bataille_de_Zama_Jules_Romain_1688_1690.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 6144
     },
     {
       "article": "File:African bush elephants (Loxodonta africana) female with six-week-old baby.jpg",
@@ -10038,6 +10230,18 @@ window.PAGE_IMAGES = {
   ],
   "lewis-and-clark-and-sacagawea": [
     {
+      "article": "File:Geography 028 - Map of the Louisiana Purchase - 1803.jpg",
+      "credit": "BioKnowlogy",
+      "description": "www.archives.gov/milestone-documents/louisiana-purchase-t...",
+      "file": "Geography 028 - Map of the Louisiana Purchase - 1803.jpg",
+      "height": 650,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Geography_028_-_Map_of_the_Louisiana_Purchase_-_1803.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Geography_028_-_Map_of_the_Louisiana_Purchase_-_1803.jpg/960px-Geography_028_-_Map_of_the_Louisiana_Purchase_-_1803.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/07/Geography_028_-_Map_of_the_Louisiana_Purchase_-_1803.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 988
+    },
+    {
       "article": "File:Little Missouri in Theodore Roosevelt NP ND1.jpg",
       "credit": "Acroterion",
       "description": "The Little Missouri River and storm clouds just before sunset in the south unit of Theodore Roosevelt National Park, North Dakota, USA",
@@ -10074,6 +10278,42 @@ window.PAGE_IMAGES = {
       "width": 625
     },
     {
+      "article": "File:Cradleboard MET DP-15102-010.jpg",
+      "credit": "",
+      "description": "",
+      "file": "Cradleboard MET DP-15102-010.jpg",
+      "height": 4000,
+      "license": "CC0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cradleboard_MET_DP-15102-010.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Cradleboard_MET_DP-15102-010.jpg/960px-Cradleboard_MET_DP-15102-010.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Cradleboard_MET_DP-15102-010.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2552
+    },
+    {
+      "article": "File:Grizzly Bear (Ursus arctos ssp.).jpg",
+      "credit": "Gregory \"Slobirdr\" Smith",
+      "description": "The grizzly bear (Ursus arctos ssp.) is any North American subspecies of brown bear.",
+      "file": "Grizzly Bear (Ursus arctos ssp.).jpg",
+      "height": 3168,
+      "license": "CC BY-SA 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Grizzly_Bear_(Ursus_arctos_ssp.).jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Grizzly_Bear_%28Ursus_arctos_ssp.%29.jpg/960px-Grizzly_Bear_%28Ursus_arctos_ssp.%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Grizzly_Bear_%28Ursus_arctos_ssp.%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 4752
+    },
+    {
+      "article": "File:Great falls of missouri river.jpg",
+      "credit": "Tim1965",
+      "description": "Black Eagle Falls, part of the Great Falls of the Missouri River cascades — near Great Falls, Montana. With Black Eagle Dam, on the Missouri River in Montana.",
+      "file": "Great falls of missouri river.jpg",
+      "height": 594,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Great_falls_of_missouri_river.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Great_falls_of_missouri_river.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Great_falls_of_missouri_river.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 875
+    },
+    {
       "article": "File:Lemhi Pass.jpg",
       "credit": "United States Forest Service",
       "description": "Lemhi Pass, Beaverhead-Deerlodge National Forest, Montana, United States",
@@ -10086,6 +10326,18 @@ window.PAGE_IMAGES = {
       "width": 948
     },
     {
+      "article": "File:Saint Marys mountains at snow.jpg",
+      "credit": "Jon Sullivan",
+      "description": "Image title: Saint Marys maountins at snow Image from Public domain images website, https://www.public-domain-image.com/full-image/nature-landscapes-public-domain-images-pictures/mountain-public-domai",
+      "file": "Saint Marys mountains at snow.jpg",
+      "height": 750,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Saint_Marys_mountains_at_snow.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Saint_Marys_mountains_at_snow.jpg/960px-Saint_Marys_mountains_at_snow.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Saint_Marys_mountains_at_snow.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1000
+    },
+    {
       "article": "File:Cape Disappointment and Cape Disappointment Light.jpg",
       "credit": "Adbar",
       "description": "Cape Disappointment and Cape Disappointment Light and mouth of the Columbia river in the Cape Disappointment State Park, Washington.",
@@ -10096,6 +10348,18 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Cape_Disappointment_and_Cape_Disappointment_Light.jpg/960px-Cape_Disappointment_and_Cape_Disappointment_Light.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "url": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Cape_Disappointment_and_Cape_Disappointment_Light.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 3872
+    },
+    {
+      "article": "File:Fort Clatsop replica 2007.jpg",
+      "credit": "Glenn Scofield Williams from USA",
+      "description": "Replica of Fort Clatsop. The Corps of Discovery stayed on this site through the winter of 1805-1806, living largely off trading with the local American Indians. The Corps of Discovery was a big coup f",
+      "file": "Fort Clatsop replica 2007.jpg",
+      "height": 1200,
+      "license": "CC BY 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fort_Clatsop_replica_2007.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Fort_Clatsop_replica_2007.jpg/960px-Fort_Clatsop_replica_2007.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/53/Fort_Clatsop_replica_2007.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1600
     },
     {
       "article": "File:Map of Lewis and Clark's Track, Across the Western Portion of North America, published 1814.jpg",
@@ -10568,6 +10832,42 @@ window.PAGE_IMAGES = {
       "width": 1280
     },
     {
+      "article": "File:Map of South America, 1593.jpg",
+      "credit": "Gerard de Jode",
+      "description": "Nice example of De Jode's important early map of South America, based largely upon Petrus Plancius' wall map of the World, published in 1593. De Jode's map of South America is one of the earliest maps",
+      "file": "Map of South America, 1593.jpg",
+      "height": 10031,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Map_of_South_America,_1593.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Map_of_South_America%2C_1593.jpg/960px-Map_of_South_America%2C_1593.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/79/Map_of_South_America%2C_1593.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 12519
+    },
+    {
+      "article": "File:Medieval carrack - detail by Pieter Bruegel the Elder.jpg",
+      "credit": "Pieter Bruegel the Elder",
+      "description": "Carrack - detail of Fall of Icarus by Pieter Bruegel the Elder",
+      "file": "Medieval carrack - detail by Pieter Bruegel the Elder.jpg",
+      "height": 560,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Medieval_carrack_-_detail_by_Pieter_Bruegel_the_Elder.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/3/35/Medieval_carrack_-_detail_by_Pieter_Bruegel_the_Elder.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/35/Medieval_carrack_-_detail_by_Pieter_Bruegel_the_Elder.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 560
+    },
+    {
+      "article": "File:A Ship Wrecked off a Rocky Coast RMG BHC0773.tiff",
+      "credit": "Simon de Vlieger",
+      "description": "A Ship Wrecked off a Rocky Coast A fleet of ships is shown near a rocky coast. One of them, in stern view, is shown on the left with its sails half down, clawing to windward off the land, and the othe",
+      "file": "A Ship Wrecked off a Rocky Coast RMG BHC0773.tiff",
+      "height": 2669,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_Ship_Wrecked_off_a_Rocky_Coast_RMG_BHC0773.tiff",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/A_Ship_Wrecked_off_a_Rocky_Coast_RMG_BHC0773.tiff/lossy-page1-960px-A_Ship_Wrecked_off_a_Rocky_Coast_RMG_BHC0773.tiff.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/36/A_Ship_Wrecked_off_a_Rocky_Coast_RMG_BHC0773.tiff?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3608
+    },
+    {
       "article": "File:StraitOfMagellan.jpg",
       "credit": "Jacques Descloitres, MODIS Rapid Response Team, NASA/GSFC",
       "description": "Until the Panama Canal was finished in 1914, the Strait of Magellan was the only safe way to move between the Atlantic and Pacific Oceans. Protected by the Tierra del Fuego to the south and the bulk o",
@@ -10592,16 +10892,40 @@ window.PAGE_IMAGES = {
       "width": 2804
     },
     {
-      "article": "File:Ludolf Backhuysen - A States Yacht and other ships on the sea in stormy weather, l22033.jpg",
-      "credit": "Ludolf Bakhuizen",
-      "description": "",
-      "file": "Ludolf Backhuysen - A States Yacht and other ships on the sea in stormy weather, l22033.jpg",
-      "height": 1262,
-      "license": "Public domain",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ludolf_Backhuysen_-_A_States_Yacht_and_other_ships_on_the_sea_in_stormy_weather,_l22033.jpg",
-      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Ludolf_Backhuysen_-_A_States_Yacht_and_other_ships_on_the_sea_in_stormy_weather%2C_l22033.jpg/960px-Ludolf_Backhuysen_-_A_States_Yacht_and_other_ships_on_the_sea_in_stormy_weather%2C_l22033.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/2/21/Ludolf_Backhuysen_-_A_States_Yacht_and_other_ships_on_the_sea_in_stormy_weather%2C_l22033.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-      "width": 2000
+      "article": "File:202408 The sea horizon was only two seabirds fishing at the distance in the morning.jpg",
+      "credit": "Junyu-K",
+      "description": "The sea horizon was only two seabirds fishing at the distance of East China Sea in the morning",
+      "file": "202408 The sea horizon was only two seabirds fishing at the distance in the morning.jpg",
+      "height": 3648,
+      "license": "CC BY 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:202408_The_sea_horizon_was_only_two_seabirds_fishing_at_the_distance_in_the_morning.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/202408_The_sea_horizon_was_only_two_seabirds_fishing_at_the_distance_in_the_morning.jpg/960px-202408_The_sea_horizon_was_only_two_seabirds_fishing_at_the_distance_in_the_morning.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/98/202408_The_sea_horizon_was_only_two_seabirds_fishing_at_the_distance_in_the_morning.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 5472
+    },
+    {
+      "article": "File:SU-1 Hardtack 9048.jpg",
+      "credit": "Ashley Pomeroy",
+      "description": "Polish SU-1 hardtack biscuits",
+      "file": "SU-1 Hardtack 9048.jpg",
+      "height": 2314,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:SU-1_Hardtack_9048.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/SU-1_Hardtack_9048.jpg/960px-SU-1_Hardtack_9048.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/aa/SU-1_Hardtack_9048.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3000
+    },
+    {
+      "article": "File:Heritage LAPU LAPU MONUMENT.jpg",
+      "credit": "Claudio monceda",
+      "description": "This photo showcases the bronze statue of chieftain Lapulapu holding a sword and shield at the Liberty Shrine in Mactan, positioned alongside the historic Magellan Obelisk and a modern high-rise build",
+      "file": "Heritage LAPU LAPU MONUMENT.jpg",
+      "height": 6324,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Heritage_LAPU_LAPU_MONUMENT.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Heritage_LAPU_LAPU_MONUMENT.jpg/960px-Heritage_LAPU_LAPU_MONUMENT.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/54/Heritage_LAPU_LAPU_MONUMENT.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 4743
     },
     {
       "article": "File:Detail from a map of Ortelius - Magellan's ship Victoria.png",
@@ -10626,6 +10950,18 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Magellan%27s_voyage_HE.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
       "url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Magellan%27s_voyage_HE.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 800
+    },
+    {
+      "article": "File:Sunrise over the Pacific.jpg",
+      "credit": "KlausVonVilver",
+      "description": "Photo taken at 35,000ft over the Pacific at sunrise",
+      "file": "Sunrise over the Pacific.jpg",
+      "height": 3024,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sunrise_over_the_Pacific.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Sunrise_over_the_Pacific.jpg/960px-Sunrise_over_the_Pacific.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/15/Sunrise_over_the_Pacific.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 4032
     }
   ],
   "magna-carta-1215": [
@@ -11974,6 +12310,18 @@ window.PAGE_IMAGES = {
       "width": 1169
     },
     {
+      "article": "File:Aleksander Ludwik Molinari - Portrait of Tsar Alexander I - MP 2358 MNW - National Museum in Warsaw.jpg",
+      "credit": "Aleksander Ludwik Molinari",
+      "description": "",
+      "file": "Aleksander Ludwik Molinari - Portrait of Tsar Alexander I - MP 2358 MNW - National Museum in Warsaw.jpg",
+      "height": 2500,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aleksander_Ludwik_Molinari_-_Portrait_of_Tsar_Alexander_I_-_MP_2358_MNW_-_National_Museum_in_Warsaw.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Aleksander_Ludwik_Molinari_-_Portrait_of_Tsar_Alexander_I_-_MP_2358_MNW_-_National_Museum_in_Warsaw.jpg/960px-Aleksander_Ludwik_Molinari_-_Portrait_of_Tsar_Alexander_I_-_MP_2358_MNW_-_National_Museum_in_Warsaw.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/80/Aleksander_Ludwik_Molinari_-_Portrait_of_Tsar_Alexander_I_-_MP_2358_MNW_-_National_Museum_in_Warsaw.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2162
+    },
+    {
       "article": "File:Crossing the Neman in Russia 1812 by Clark.jpg",
       "credit": "artists CLARK, John Heaveside, dit Waterloo Clark (c.1770-1863) and DUBOURG,…",
       "description": "The boasted crossing of the Niemen, at the opening of the campaign in 1812, by Napoleon Bonaparte.",
@@ -11998,6 +12346,30 @@ window.PAGE_IMAGES = {
       "width": 4500
     },
     {
+      "article": "File:Louis Émile Benassit--Burning Village--Franco-Prussian War.webp",
+      "credit": "Louis Émile Benassit",
+      "description": "Louis Émile Benassit, Burning Village; Scene of the Franco-Prussian War, by 1902, private collection; oil on panel, 13.75 x 10.5 inches. Auctioned October 20, 2022 at Eldred's as \"Russian School [sic]",
+      "file": "Louis Émile Benassit--Burning Village--Franco-Prussian War.webp",
+      "height": 1396,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Louis_%C3%89mile_Benassit--Burning_Village--Franco-Prussian_War.webp",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Louis_%C3%89mile_Benassit--Burning_Village--Franco-Prussian_War.webp/960px-Louis_%C3%89mile_Benassit--Burning_Village--Franco-Prussian_War.webp?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Louis_%C3%89mile_Benassit--Burning_Village--Franco-Prussian_War.webp?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1059
+    },
+    {
+      "article": "File:Battle of Borodino 1812.png",
+      "credit": "Louis-François, Baron Lejeune",
+      "description": "",
+      "file": "Battle of Borodino 1812.png",
+      "height": 1596,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Battle_of_Borodino_1812.png",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Battle_of_Borodino_1812.png/960px-Battle_of_Borodino_1812.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Battle_of_Borodino_1812.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2000
+    },
+    {
       "article": "File:Napoleon in burning Moscow - Adam Albrecht (1841) 2.jpg",
       "credit": "user:shakko",
       "description": "Альбрехт Адам (Германия). Наполеон в горящей Москве, 1841",
@@ -12008,6 +12380,18 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Napoleon_in_burning_Moscow_-_Adam_Albrecht_%281841%29_2.jpg/960px-Napoleon_in_burning_Moscow_-_Adam_Albrecht_%281841%29_2.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "url": "https://upload.wikimedia.org/wikipedia/commons/d/df/Napoleon_in_burning_Moscow_-_Adam_Albrecht_%281841%29_2.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 3522
+    },
+    {
+      "article": "File:Alekseev Kremlin palace-1800.jpg",
+      "credit": "Fyodor Alekseyev",
+      "description": "",
+      "file": "Alekseev Kremlin palace-1800.jpg",
+      "height": 441,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Alekseev_Kremlin_palace-1800.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Alekseev_Kremlin_palace-1800.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Alekseev_Kremlin_palace-1800.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 662
     },
     {
       "article": "File:Alfred Wierusz-Kowalski 1849-1916 Zima – Odwrót Napoleona spod Moskwy.jpg",
@@ -12022,6 +12406,18 @@ window.PAGE_IMAGES = {
       "width": 969
     },
     {
+      "article": "File:Crossing the Berezina River on 17 (29) November 1812, (by Peter von Hess).jpg",
+      "credit": "Peter von Hess",
+      "description": "",
+      "file": "Crossing the Berezina River on 17 (29) November 1812, (by Peter von Hess).jpg",
+      "height": 848,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Crossing_the_Berezina_River_on_17_(29)_November_1812,_(by_Peter_von_Hess).jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Crossing_the_Berezina_River_on_17_%2829%29_November_1812%2C_%28by_Peter_von_Hess%29.jpg/960px-Crossing_the_Berezina_River_on_17_%2829%29_November_1812%2C_%28by_Peter_von_Hess%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/27/Crossing_the_Berezina_River_on_17_%2829%29_November_1812%2C_%28by_Peter_von_Hess%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1280
+    },
+    {
       "article": "File:Russia. Moscow Region. Winter pine wood, lake Kratovskoe area.JPG",
       "credit": "Aleks G",
       "description": "Russia. Moscow Region. Ramensky area, Winter pine wood, lake Kratovskoe area",
@@ -12032,6 +12428,18 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Russia._Moscow_Region._Winter_pine_wood%2C_lake_Kratovskoe_area.JPG/960px-Russia._Moscow_Region._Winter_pine_wood%2C_lake_Kratovskoe_area.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "url": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Russia._Moscow_Region._Winter_pine_wood%2C_lake_Kratovskoe_area.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 4256
+    },
+    {
+      "article": "File:2007-1812-Overture-181 (2266929331).jpg",
+      "credit": "The United States Army Band",
+      "description": "2007-1812-Overture-181",
+      "file": "2007-1812-Overture-181 (2266929331).jpg",
+      "height": 2048,
+      "license": "CC BY 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2007-1812-Overture-181_(2266929331).jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/2007-1812-Overture-181_%282266929331%29.jpg/960px-2007-1812-Overture-181_%282266929331%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/2007-1812-Overture-181_%282266929331%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3072
     }
   ],
   "navajo-code-talkers-wwii": [
@@ -13454,6 +13862,18 @@ window.PAGE_IMAGES = {
       "width": 4940
     },
     {
+      "article": "File:Tøj til mand fra inuit i Vestgrønland - Man’s clothing from Inuit in West Greenland (15143578630).jpg",
+      "credit": "Nationalmuseet - National Museum of Denmark from Denmark",
+      "description": "Kort pels af sælskind med lige kanter forneden. Kantet med afhåret, rødfarvet sælskind. Hætten ender i firkantet stykke under hagen. Lange bukser af sælskind i europæisk snit med klap. Kantet med afhå",
+      "file": "Tøj til mand fra inuit i Vestgrønland - Man’s clothing from Inuit in West Greenland (15143578630).jpg",
+      "height": 1605,
+      "license": "CC BY-SA 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:T%C3%B8j_til_mand_fra_inuit_i_Vestgr%C3%B8nland_-_Man%E2%80%99s_clothing_from_Inuit_in_West_Greenland_(15143578630).jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/T%C3%B8j_til_mand_fra_inuit_i_Vestgr%C3%B8nland_-_Man%E2%80%99s_clothing_from_Inuit_in_West_Greenland_%2815143578630%29.jpg/960px-T%C3%B8j_til_mand_fra_inuit_i_Vestgr%C3%B8nland_-_Man%E2%80%99s_clothing_from_Inuit_in_West_Greenland_%2815143578630%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/T%C3%B8j_til_mand_fra_inuit_i_Vestgr%C3%B8nland_-_Man%E2%80%99s_clothing_from_Inuit_in_West_Greenland_%2815143578630%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1129
+    },
+    {
       "article": "File:Greenland 467 (35130903436).jpg",
       "credit": "Markus Trienke",
       "description": "Huskies sled dogs in Kulusuk, Greenland.",
@@ -13464,6 +13884,30 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Greenland_467_%2835130903436%29.jpg/960px-Greenland_467_%2835130903436%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "url": "https://upload.wikimedia.org/wikipedia/commons/0/04/Greenland_467_%2835130903436%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 5661
+    },
+    {
+      "article": "File:One of the Motor Sledges.jpg",
+      "credit": "Herbert Ponting",
+      "description": "Photo captioned \"One of the Motor Sledges\" by Herbert Ponting, Antarctica. Published in Scott's Last Expedition, Sir Robert Falcon Scott, 1913.",
+      "file": "One of the Motor Sledges.jpg",
+      "height": 554,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:One_of_the_Motor_Sledges.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/9/92/One_of_the_Motor_Sledges.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/92/One_of_the_Motor_Sledges.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 721
+    },
+    {
+      "article": "File:A general view of sledges, and equipment with crew from Discovery (1901), Terra Nova (1884) and Morning (1871) RMG P49436.tiff",
+      "credit": "Unknown authorUnknown author",
+      "description": "A general view of sledges, and equipment with crew from Discovery (1901), Terra Nova (1884) and Morning (1871) A general view of the work undertaken to release Discovery (1901), a research/exploration",
+      "file": "A general view of sledges, and equipment with crew from Discovery (1901), Terra Nova (1884) and Morning (1871) RMG P49436.tiff",
+      "height": 3726,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_general_view_of_sledges,_and_equipment_with_crew_from_Discovery_(1901),_Terra_Nova_(1884)_and_Morning_(1871)_RMG_P49436.tiff",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/A_general_view_of_sledges%2C_and_equipment_with_crew_from_Discovery_%281901%29%2C_Terra_Nova_%281884%29_and_Morning_%281871%29_RMG_P49436.tiff/lossy-page1-960px-A_general_view_of_sledges%2C_and_equipment_with_crew_from_Discovery_%281901%29%2C_Terra_Nova_%281884%29_and_Morning_%281871%29_RMG_P49436.tiff.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/A_general_view_of_sledges%2C_and_equipment_with_crew_from_Discovery_%281901%29%2C_Terra_Nova_%281884%29_and_Morning_%281871%29_RMG_P49436.tiff?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 4800
     },
     {
       "article": "File:Aan de Zuidpool - p1913-160.jpg",
@@ -13488,6 +13932,18 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Terra_Nova_Expedition_a_week_after_landing.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
       "url": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Terra_Nova_Expedition_a_week_after_landing.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 649
+    },
+    {
+      "article": "File:Plateau-surface.jpg",
+      "credit": "Stephen Bannister",
+      "description": "Small sastrugi on the surface of the Antarctic Plateau, with SnoCat vehicle in the distance",
+      "file": "Plateau-surface.jpg",
+      "height": 2048,
+      "license": "CC BY 2.5",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Plateau-surface.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Plateau-surface.jpg/960px-Plateau-surface.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Plateau-surface.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3072
     },
     {
       "article": "File:Amundsen–Scott South Pole Station 01.jpg",
@@ -14490,6 +14946,30 @@ window.PAGE_IMAGES = {
       "width": 2408
     },
     {
+      "article": "File:Dog teams scouting a way to the land, 1915 - photographed by Frank Hurley (3534651563).jpg",
+      "credit": "State Library of New South Wales collection",
+      "description": "Format: Glass Paget plate phototransparency Notes: Frank Hurley colour Paget plates of Ernest Shackleton's 'Endurance' expedition to Antartica, 1915 Frank Hurley visited the Antarctic six times betwee",
+      "file": "Dog teams scouting a way to the land, 1915 - photographed by Frank Hurley (3534651563).jpg",
+      "height": 470,
+      "license": "No restrictions",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dog_teams_scouting_a_way_to_the_land,_1915_-_photographed_by_Frank_Hurley_(3534651563).jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/1/10/Dog_teams_scouting_a_way_to_the_land%2C_1915_-_photographed_by_Frank_Hurley_%283534651563%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/10/Dog_teams_scouting_a_way_to_the_land%2C_1915_-_photographed_by_Frank_Hurley_%283534651563%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 640
+    },
+    {
+      "article": "File:Endurance sink.jpg",
+      "credit": "Frank Hurley",
+      "description": "\"Within a few Seconds she heeled over until she had a List of Thirty Degrees to Port\". Endurance ship, Antarctica.",
+      "file": "Endurance sink.jpg",
+      "height": 349,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Endurance_sink.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/9/94/Endurance_sink.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/94/Endurance_sink.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 461
+    },
+    {
       "article": "File:South - the story of Shackleton's last expedition, 1914-1917 - Ocean Camp.jpg",
       "credit": "Author Ernest Henry Shackleton Photograph by F. Hurley",
       "description": "Ocean Camp",
@@ -14514,6 +14994,18 @@ window.PAGE_IMAGES = {
       "width": 1820
     },
     {
+      "article": "File:LaunchingTheJamesCaird2.jpg",
+      "credit": "Probably Frank Hurley, the expedition's photographer",
+      "description": "Launch of the James Caird from the shore of Elephant Island.",
+      "file": "LaunchingTheJamesCaird2.jpg",
+      "height": 822,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:LaunchingTheJamesCaird2.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/LaunchingTheJamesCaird2.jpg/960px-LaunchingTheJamesCaird2.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/89/LaunchingTheJamesCaird2.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1332
+    },
+    {
       "article": "File:InSightOfOurGoal-NearingSouthGeorgia.jpg",
       "credit": "Probably George Marston, the expedition's artist",
       "description": "le James Caird près de la Géorgie du sud",
@@ -14526,6 +15018,18 @@ window.PAGE_IMAGES = {
       "width": 500
     },
     {
+      "article": "File:Glacier at south georgia.jpg",
+      "credit": "Taken by Brocken Inaglory Original uploader was Brocken Inaglory",
+      "description": "Glacier on South Georgia.",
+      "file": "Glacier at south georgia.jpg",
+      "height": 650,
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Glacier_at_south_georgia.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Glacier_at_south_georgia.jpg/960px-Glacier_at_south_georgia.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/35/Glacier_at_south_georgia.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1000
+    },
+    {
       "article": "File:Yelcho-1906.png",
       "credit": "Unknown authorUnknown author",
       "description": "Escampavia Yelcho",
@@ -14536,6 +15040,18 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/5/59/Yelcho-1906.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
       "url": "https://upload.wikimedia.org/wikipedia/commons/5/59/Yelcho-1906.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 660
+    },
+    {
+      "article": "File:END 22 EPK WRECK STILL IMAGES-4-Credit Falklands Maritime Heritage Trust and National Geographic Caption - The stern of the Endurance with the name and emblematic polestar.jpg",
+      "credit": "Endurance22",
+      "description": "Photograph taken by Endurance22 expedition organised by Falklands Maritime Heritage Trust",
+      "file": "END 22 EPK WRECK STILL IMAGES-4-Credit Falklands Maritime Heritage Trust and National Geographic Caption - The stern of the Endurance with the name and emblematic polestar.jpg",
+      "height": 2160,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:END_22_EPK_WRECK_STILL_IMAGES-4-Credit_Falklands_Maritime_Heritage_Trust_and_National_Geographic_Caption_-_The_stern_of_the_Endurance_with_the_name_and_emblematic_polestar.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/END_22_EPK_WRECK_STILL_IMAGES-4-Credit_Falklands_Maritime_Heritage_Trust_and_National_Geographic_Caption_-_The_stern_of_the_Endurance_with_the_name_and_emblematic_polestar.jpg/960px-thumbnail.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/86/END_22_EPK_WRECK_STILL_IMAGES-4-Credit_Falklands_Maritime_Heritage_Trust_and_National_Geographic_Caption_-_The_stern_of_the_Endurance_with_the_name_and_emblematic_polestar.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3840
     }
   ],
   "shakespeare-globe-and-first-folio-1623": [
