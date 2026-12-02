@@ -1,0 +1,43 @@
+[
+  {
+    "line": "People wrote in notebooks to talk to him.",
+    "candidates": [
+      {
+        "file": "Ludwig van Beethoven (Stieler, 1820).jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Ludwig_van_Beethoven_%28Stieler%2C_1820%29.jpg/960px-Ludwig_van_Beethoven_%28Stieler%2C_1820%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1598,
+        "height": 1986,
+        "description": "Ludwig van Beethoven (Stieler, 1820) Identifier: workofopencourtp00open (find matches) Title: The work of the Open Court Publishing Co. : an illustrated catalog",
+        "license": "No restrictions",
+        "query": "Beethoven conversation book"
+      },
+      {
+        "file": "Ludwig van Beethoven über Julie Guicciardi spätere Gallenberg.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Ludwig_van_Beethoven_%C3%BCber_Julie_Guicciardi_sp%C3%A4tere_Gallenberg.jpg/960px-Ludwig_van_Beethoven_%C3%BCber_Julie_Guicciardi_sp%C3%A4tere_Gallenberg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 2726,
+        "height": 1409,
+        "description": "Ludwig van Beethoven (1770–1827): Konversationsheft D. 10, fol. 44 f. Der Komponist berichtet seinem Adlatus Anton Schindler (1795–1864) über seine Klavierschül",
+        "license": "Public domain",
+        "query": "Beethoven Konversationsheft"
+      },
+      {
+        "file": "Бетовен-тетратка.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/%D0%91%D0%B5%D1%82%D0%BE%D0%B2%D0%B5%D0%BD-%D1%82%D0%B5%D1%82%D1%80%D0%B0%D1%82%D0%BA%D0%B0.jpg/960px-%D0%91%D0%B5%D1%82%D0%BE%D0%B2%D0%B5%D0%BD-%D1%82%D0%B5%D1%82%D1%80%D0%B0%D1%82%D0%BA%D0%B0.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 3096,
+        "height": 4128,
+        "description": "A notebook used by Beethoven in conversations",
+        "license": "CC BY-SA 4.0",
+        "query": "Beethoven conversation notebook"
+      },
+      {
+        "file": "Bulletin (1897) (14763757062).jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Bulletin_%281897%29_%2814763757062%29.jpg/960px-Bulletin_%281897%29_%2814763757062%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 3024,
+        "height": 1792,
+        "description": "Identifier: bulletin189798191011lela (find matches) Title: Bulletin ... Year: 1869 (1860s) Authors: Leland College (Baker, La.) Leland College (Baker, La.) Subj",
+        "license": "No restrictions",
+        "query": "Beethoven conversation book"
+      }
+    ]
+  }
+]

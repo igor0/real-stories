@@ -1,0 +1,61 @@
+[
+  {
+    "line": "Crowds came to the museum, just to look at the empty space!",
+    "candidates": [
+      {
+        "file": "Salon Carré Ceiling.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Salon_Carr%C3%A9_Ceiling.jpg/960px-Salon_Carr%C3%A9_Ceiling.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 4314,
+        "height": 2600,
+        "description": "Ceiling art at Louvre Palace museum",
+        "license": "CC BY-SA 4.0",
+        "query": "Louvre Salon Carré"
+      },
+      {
+        "file": "Salon carré du Louvre 1875.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Salon_carr%C3%A9_du_Louvre_1875.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 600,
+        "height": 478,
+        "description": "Le Salon carré du Louvre huile sur toile, 1875 par K. Lucjan Przepiorski, (Vilna 1830 ou 1832 - Paris (?) après 1898)- Exposition Proust, l'écriture et les arts",
+        "license": "Public domain",
+        "query": "Salon Carre Louvre painting"
+      },
+      {
+        "file": "Nasser al-Din Shah Louvre MAO776-Edit.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Nasser_al-Din_Shah_Louvre_MAO776-Edit.jpg/960px-Nasser_al-Din_Shah_Louvre_MAO776-Edit.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1761,
+        "height": 2508,
+        "description": "Portrait of Nasser al-Din Shah Qajar (1831–1896), Persian king and",
+        "license": "Public domain",
+        "query": "Louvre gallery 19th century painting"
+      },
+      {
+        "file": "Giuseppe Castiglione - View of the Grand Salon Carré in the Louvre - WGA4552.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Giuseppe_Castiglione_-_View_of_the_Grand_Salon_Carr%C3%A9_in_the_Louvre_-_WGA4552.jpg/960px-Giuseppe_Castiglione_-_View_of_the_Grand_Salon_Carr%C3%A9_in_the_Louvre_-_WGA4552.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1388,
+        "height": 900,
+        "description": "",
+        "license": "Public domain",
+        "query": "Louvre Salon Carré"
+      },
+      {
+        "file": "The triumph of french painting The apotheosis of Poussin, Le Sueur and Le Brune - Louvre.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/The_triumph_of_french_painting_The_apotheosis_of_Poussin%2C_Le_Sueur_and_Le_Brune_-_Louvre.jpg/960px-The_triumph_of_french_painting_The_apotheosis_of_Poussin%2C_Le_Sueur_and_Le_Brune_-_Louvre.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 3022,
+        "height": 5241,
+        "description": "The triumph of french painting:The apotheosis of Poussin, Le Sueur and Le Brune",
+        "license": "CC BY-SA 4.0",
+        "query": "Salon Carre Louvre painting"
+      },
+      {
+        "file": "Art-students and copyists in the Louvre gallery, Paris (Boston Public Library).jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Art-students_and_copyists_in_the_Louvre_gallery%2C_Paris_%28Boston_Public_Library%29.jpg/960px-Art-students_and_copyists_in_the_Louvre_gallery%2C_Paris_%28Boston_Public_Library%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1500,
+        "height": 981,
+        "description": "Published in: Harper's Weekly, Volume XII, 11 January 1868, p. 25.; Drawn[sic!] by Winslow Homer",
+        "license": "Public domain",
+        "query": "Louvre gallery 19th century painting"
+      }
+    ]
+  }
+]

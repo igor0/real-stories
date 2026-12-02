@@ -1,0 +1,61 @@
+[
+  {
+    "line": "One bike had a giant front wheel. It was a long way to fall!",
+    "candidates": [
+      {
+        "file": "Clustered Spires High-wheel bicycle race 2023 MD12.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Clustered_Spires_High-wheel_bicycle_race_2023_MD12.jpg/960px-Clustered_Spires_High-wheel_bicycle_race_2023_MD12.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 4620,
+        "height": 3179,
+        "description": "Bicyclist at the National Clustered Spires Bicycle Race, Frederick, Maryland, USA",
+        "license": "CC BY-SA 4.0",
+        "query": "penny-farthing bicycle"
+      },
+      {
+        "file": "Penny-farthing Animation.gif",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/8/84/Penny-farthing_Animation.gif?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 640,
+        "height": 604,
+        "description": "Penny-farthing Animation inspired by File:Pennyfarthing-1886.jpg",
+        "license": "CC BY-SA 4.0",
+        "query": "penny farthing high wheeler"
+      },
+      {
+        "file": "Lady-Ariel-penny-farthing, 3 views, 1874.jpg",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/7/72/Lady-Ariel-penny-farthing%2C_3_views%2C_1874.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 407,
+        "height": 600,
+        "description": "Miss Ellen Parvin and Mr FJ Warman model two penny-fathing bicycles. The Ariel penny-fathing, made by James Starley, was a very popular make; the Lady Ariel sho",
+        "license": "Public domain",
+        "query": "ordinary bicycle high wheel"
+      },
+      {
+        "file": "Penny Farthing bicycle (1455430).jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Penny_Farthing_bicycle_%281455430%29.jpg/960px-Penny_Farthing_bicycle_%281455430%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1250,
+        "height": 1645,
+        "description": "Penny Farthing bicycle",
+        "license": "CC BY-SA 4.0",
+        "query": "penny-farthing bicycle"
+      },
+      {
+        "file": "Höghjuling - High wheeler - Ystad-2021.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/H%C3%B6ghjuling_-_High_wheeler_-_Ystad-2021.jpg/960px-H%C3%B6ghjuling_-_High_wheeler_-_Ystad-2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1974,
+        "height": 900,
+        "description": "Cykellopp på höghjuling i Ystad 3 juli 2021.",
+        "license": "CC BY 3.0",
+        "query": "penny farthing high wheeler"
+      },
+      {
+        "file": "Penny farthings, Cyclingworld Europe 2024, Meerbusch (P1170888).jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Penny_farthings%2C_Cyclingworld_Europe_2024%2C_Meerbusch_%28P1170888%29.jpg/960px-Penny_farthings%2C_Cyclingworld_Europe_2024%2C_Meerbusch_%28P1170888%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 4495,
+        "height": 3371,
+        "description": "Penny farthings at Cyclingworld Europe 2024 in Meerbusch",
+        "license": "CC BY-SA 4.0",
+        "query": "penny-farthing bicycle"
+      }
+    ]
+  }
+]

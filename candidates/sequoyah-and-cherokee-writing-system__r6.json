@@ -1,0 +1,61 @@
+[
+  {
+    "line": "First he tried a picture for every word. There were far too many!",
+    "candidates": [
+      {
+        "file": "Cherokee Syllabary Chart.png",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Cherokee_Syllabary_Chart.png/960px-Cherokee_Syllabary_Chart.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1325,
+        "height": 856,
+        "description": "A detailed chart of the Cherokee Syllabary including the consonants and vowels.",
+        "license": "CC BY-SA 4.0",
+        "query": "Cherokee syllabary chart"
+      },
+      {
+        "file": "Cherokee Heritage Center - New Hope Church - Bible pages in Cherokee script (2015-05-27 14.09.31 by Wesley Fryer).jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Cherokee_Heritage_Center_-_New_Hope_Church_-_Bible_pages_in_Cherokee_script_%282015-05-27_14.09.31_by_Wesley_Fryer%29.jpg/960px-Cherokee_Heritage_Center_-_New_Hope_Church_-_Bible_pages_in_Cherokee_script_%282015-05-27_14.09.31_by_Wesley_Fryer%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 3264,
+        "height": 2448,
+        "description": "Cherokee Heritage Museum",
+        "license": "CC BY 2.0",
+        "query": "Cherokee syllabary"
+      },
+      {
+        "file": "Cherokee syllabary (2).png",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Cherokee_syllabary_%282%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 694,
+        "height": 365,
+        "description": "Cherokee syllabary",
+        "license": "Public domain",
+        "query": "Cherokee syllabary chart"
+      },
+      {
+        "file": "Cherokee Heritage Center - New Hope Church - Bible cover in Cherokee script (2015-05-27 14.09.44 by Wesley Fryer).jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Cherokee_Heritage_Center_-_New_Hope_Church_-_Bible_cover_in_Cherokee_script_%282015-05-27_14.09.44_by_Wesley_Fryer%29.jpg/960px-Cherokee_Heritage_Center_-_New_Hope_Church_-_Bible_cover_in_Cherokee_script_%282015-05-27_14.09.44_by_Wesley_Fryer%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 2448,
+        "height": 3264,
+        "description": "Cherokee Heritage Museum",
+        "license": "CC BY 2.0",
+        "query": "Cherokee syllabary"
+      },
+      {
+        "file": "Original Cherokee syllabary order.JPG",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Original_Cherokee_syllabary_order.JPG/960px-Original_Cherokee_syllabary_order.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1577,
+        "height": 440,
+        "description": "The original order of the Cherokee syllabary, invented by Sequoyah. Note: The character in red (Ᏽ, mv) is now obsolete and does not exist in the modern language",
+        "license": "CC BY-SA 3.0",
+        "query": "Cherokee syllabary chart"
+      },
+      {
+        "file": "Cherokee stop sign.png",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Cherokee_stop_sign.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "width": 200,
+        "height": 320,
+        "description": "Traffic sign in Cherokee syllabary, Tahlequah, Oklahoma, shot 11 November 2007. It reads “ᎠᎴᏫᏍᏗᎭ / alehwisdiha / STOP” laid out in three lines.",
+        "license": "Public domain",
+        "query": "Cherokee syllabary"
+      }
+    ]
+  }
+]

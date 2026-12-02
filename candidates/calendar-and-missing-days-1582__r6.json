@@ -1,0 +1,61 @@
+[
+  {
+    "line": "Julius Caesar fixed the calendar. One year was 445 days long!",
+    "candidates": [
+      {
+        "file": "Bust of Julius Caesar.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Bust_of_Julius_Caesar.jpg/960px-Bust_of_Julius_Caesar.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 4844,
+        "height": 5729,
+        "description": "Bust of Julius Caesar, in the Greek Cross Hall of the Vatican Museum",
+        "license": "CC0",
+        "query": "Julius Caesar bust"
+      },
+      {
+        "file": "Retrato de Julio César (26724093101).jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Retrato_de_Julio_C%C3%A9sar_%2826724093101%29.jpg/960px-Retrato_de_Julio_C%C3%A9sar_%2826724093101%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 1984,
+        "height": 3500,
+        "description": "The Tusculum portrait, a contemporary Roman sculpture of Julius Caesar located in the Archaeological Museum of Turin, Italy",
+        "license": "Public domain",
+        "query": "Tusculum portrait Caesar"
+      },
+      {
+        "file": "Julius Caesar by Mino de Fiesole.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Julius_Caesar_by_Mino_de_Fiesole.jpg/960px-Julius_Caesar_by_Mino_de_Fiesole.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 3184,
+        "height": 3024,
+        "description": "Julius Caesar (about 1455-60) by Mino da Fiesole on display in the Cleveland Museum of Art.",
+        "license": "CC BY 4.0",
+        "query": "Julius Caesar marble"
+      },
+      {
+        "file": "Julius Caesar MET DP-12755-001.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Julius_Caesar_MET_DP-12755-001.jpg/960px-Julius_Caesar_MET_DP-12755-001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 3041,
+        "height": 4000,
+        "description": "Italian, Florence; Bust; Sculpture",
+        "license": "CC0",
+        "query": "Julius Caesar bust"
+      },
+      {
+        "file": "The \"Tusculum portrait\", a rare bust of Julius Caesar in his lifetime, 45 - 43 BC, Moi, Auguste, Empereur de Rome exhibition, Grand Palais, Paris - 14628246546.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/The_%22Tusculum_portrait%22%2C_a_rare_bust_of_Julius_Caesar_in_his_lifetime%2C_45_-_43_BC%2C_Moi%2C_Auguste%2C_Empereur_de_Rome_exhibition%2C_Grand_Palais%2C_Paris_-_14628246546.jpg/960px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 2981,
+        "height": 4595,
+        "description": "Turin, Museum of Antiquities.",
+        "license": "CC BY-SA 2.0",
+        "query": "Tusculum portrait Caesar"
+      },
+      {
+        "file": "Damaged ancient Roman marble bust (likely of Julius Caesar), British Museum, London, UK julesvernex2.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Damaged_ancient_Roman_marble_bust_%28likely_of_Julius_Caesar%29%2C_British_Museum%2C_London%2C_UK_julesvernex2.jpg/960px-Damaged_ancient_Roman_marble_bust_%28likely_of_Julius_Caesar%29%2C_British_Museum%2C_London%2C_UK_julesvernex2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "width": 3988,
+        "height": 5498,
+        "description": "Damaged ancient Roman marble bust (likely of Julius Caesar), British Museum, London, UK",
+        "license": "CC BY-SA 4.0",
+        "query": "Julius Caesar marble"
+      }
+    ]
+  }
+]
