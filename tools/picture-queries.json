@@ -1,345 +1,403 @@
 {
-  "william-harvey-heart-1628__r6": [
+  "cai-lun-paper__r6": [
     {
-      "line": "Many doctors didn’t believe him. Some people even thought he was crazy!",
+      "line": "Papermaking spread slowly, from China all the way to Baghdad, and then to Europe.",
       "queries": [
-        "William Harvey demonstrating King Charles deer",
-        "Harvey demonstrating circulation painting",
-        "17th century physicians painting"
+        "Jost Amman papermaker",
+        "medieval papermaking woodcut",
+        "Der Papyrer"
       ]
     },
     {
-      "line": "Later, a microscope showed tiny tubes, thinner than a hair, joining it all up.",
+      "line": "Today, paper is made from trees, in giant machines. But it’s the same idea!",
       "queries": [
-        "capillaries microscope",
-        "capillary blood vessel",
-        "Malpighi lung capillaries"
-      ]
-    }
-  ],
-  "james-lind-scurvy-1747__r6": [
-    {
-      "line": "One pair got cider, one got vinegar, one got seawater, and one got oranges and lemons!",
-      "queries": [
-        "cider barrel",
-        "apple cider bottle",
-        "vinegar bottle"
+        "paper machine",
+        "paper mill rolls",
+        "paper rolls factory"
       ]
     },
     {
-      "line": "It took fifty years, but then every navy sailor got lemon juice every day!",
+      "line": "Books, drawings, and birthday cards all started with his idea!",
       "queries": [
-        "18th century warship painting",
-        "HMS Victory",
-        "Royal Navy ship of the line painting"
+        "crayon drawing on paper",
+        "crayons and paper",
+        "colored pencils drawing"
       ]
     }
   ],
-  "smallpox-jenner-to-1977__r6": [
+  "john-harrison-longitude-clocks__r6": [
     {
-      "line": "Some people were scared it would turn them into cows! But the vaccine spread everywhere.",
+      "line": "The government offered a giant prize to anyone who could solve it.",
       "queries": [
-        "Gillray cow-pock cartoon",
-        "The Cow-Pock or the Wonderful Effects of the New Inoculation",
-        "Gillray vaccination"
+        "Royal Observatory Greenwich",
+        "Longitude Act 1714",
+        "Board of Longitude"
       ]
     },
     {
-      "line": "Health workers went village to village, giving the vaccine to everyone near a sick person.",
+      "line": "His first sea clock was big and heavy, full of springs and swinging balances.",
       "queries": [
-        "bifurcated needle smallpox",
-        "smallpox eradication campaign",
-        "smallpox vaccination campaign 1960s"
+        "Harrison H1",
+        "Harrison H1 marine timekeeper",
+        "H1 Harrison Greenwich"
       ]
     }
   ],
-  "laennec-stethoscope-1816__r6": [
+  "steam-engine-watt-and-rainhill-trials__r6": [
     {
-      "line": "He learned the sounds of sick hearts and lungs: crackles, wheezes, and rattles.",
+      "line": "One racer wasn’t a steam engine at all. It was a horse, walking on a moving floor!",
       "queries": [
-        "De l’auscultation médiate Laennec",
-        "Laennec treatise auscultation",
-        "Laennec stethoscope drawing"
-      ]
-    }
-  ],
-  "ether-day-1846__r6": [
-    {
-      "line": "The surgeon told the crowd of doctors: “This is no trick!”",
-      "queries": [
-        "Bulfinch Building Massachusetts General Hospital",
-        "Massachusetts General Hospital Bulfinch",
-        "Ether Dome exterior"
+        "Cycloped locomotive",
+        "Cycloped Rainhill",
+        "horse treadmill"
       ]
     },
     {
-      "line": "The news crossed the ocean, and soon doctors everywhere used it.",
+      "line": "The favorite, called Novelty, was fast, but it kept breaking down.",
       "queries": [
-        "chloroform inhaler 19th century",
-        "anaesthesia inhaler Victorian",
-        "Snow chloroform inhaler"
+        "Novelty locomotive",
+        "Novelty replica Rainhill",
+        "Novelty locomotive museum"
       ]
     }
   ],
-  "semmelweis-handwashing-childbed-fever__r6": [
+  "montgolfier-balloon-flights-1783__r6": [
     {
-      "line": "Then a doctor friend cut his finger while studying a dead body, and got the same fever.",
+      "line": "Sparks burned little holes in the balloon! They put them out with wet sponges.",
       "queries": [
-        "anatomy lecture 19th century painting",
-        "anatomy theatre",
-        "scalpel antique"
+        "first manned balloon flight 1783",
+        "Montgolfier balloon 1783 engraving",
+        "Pilatre de Rozier balloon"
       ]
     },
     {
-      "line": "Many doctors didn’t believe him. But today, doctors and nurses wash their hands all the time.",
+      "line": "Ten days later, another man flew a balloon filled with a very light gas, hydrogen.",
       "queries": [
-        "surgical hand scrub",
-        "surgeon scrubbing hands",
-        "hand washing hospital sink"
+        "Charles hydrogen balloon 1783",
+        "Jacques Charles balloon Tuileries",
+        "hydrogen balloon 1783"
       ]
     }
   ],
-  "london-cholera-1854__r6": [
+  "ice-king-frederic-tudor__r6": [
     {
-      "line": "Workers at the brewery next door didn’t get sick. They drank beer, not pump water!",
+      "line": "He gave away cold drinks, and taught people to make ice cream!",
       "queries": [
-        "Victorian brewery",
-        "19th century brewery",
-        "brewery barrels"
+        "ice cream bowl",
+        "ice cream scoop",
+        "iced drink glass"
       ]
     },
     {
-      "line": "Later, workers found dirty sewage leaking into the well, right next to the pump.",
+      "line": "His ice even sailed to India, four months away. Much of it arrived still frozen!",
       "queries": [
-        "Victorian brick sewer",
-        "London sewer 19th century",
-        "old brick sewer tunnel"
+        "Calcutta 1830s painting",
+        "Calcutta 19th century",
+        "Calcutta Ice House"
       ]
     }
   ],
-  "pasteur-swan-neck-flasks__r6": [
+  "elisha-otis-safety-elevator-1854__r6": [
     {
-      "line": "Long ago, a doctor covered meat with cloth. Flies couldn’t get in, and no maggots grew!",
+      "line": "In 1857, the first safe elevator for people went into a store in New York.",
       "queries": [
-        "Francesco Redi experiment",
-        "Redi experiment jars",
-        "gauze covered jar"
+        "Haughwout Building",
+        "E. V. Haughwout Building",
+        "Haughwout Building Broadway"
+      ]
+    }
+  ],
+  "transatlantic-telegraph-cable-1858-1866__r6": [
+    {
+      "line": "In 1858, it worked! A message took sixteen hours. Then the cable went silent.",
+      "queries": [
+        "Atlantic cable 1858 celebration",
+        "Atlantic cable 1858 fireworks",
+        "Atlantic cable 1858 souvenir"
       ]
     },
     {
-      "line": "Some of his flasks are still clear today, more than 150 years later!",
+      "line": "When it broke, they fished it up from two miles deep, with a hook!",
       "queries": [
-        "Musée Pasteur",
-        "Pasteur Institute museum",
-        "Pasteur laboratory museum"
+        "Great Eastern grappling cable",
+        "grapnel Atlantic cable",
+        "Great Eastern 1866 cable grappling"
       ]
     }
   ],
-  "pasteur-rabies-joseph-meister-1885__r6": [
+  "the-telephone-sound-to-wire-1876__r6": [
     {
-      "line": "Joseph never got rabies! Soon people came from all over the world for the medicine.",
+      "line": "On the very same day Bell got his papers in, another inventor came with the same idea!",
       "queries": [
-        "Institut Pasteur 19th century",
-        "Pasteur Institute 1890",
-        "Institut Pasteur old building"
-      ]
-    }
-  ],
-  "ronald-ross-mosquitoes-malaria__r6": [
-    {
-      "line": "Then a doctor saw tiny germs inside the blood of sick people. But how did they spread?",
-      "queries": [
-        "malaria parasite blood smear",
-        "Plasmodium falciparum blood smear",
-        "Laveran malaria drawings"
+        "Elisha Gray telephone",
+        "Elisha Gray caveat drawing",
+        "Gray telephone transmitter"
       ]
     },
     {
-      "line": "The germs travel to the mosquito’s mouth, ready for its next bite.",
+      "line": "At a big fair, visitors were amazed to hear voices coming out of a wire!",
       "queries": [
-        "mosquito biting proboscis",
-        "mosquito bite skin",
-        "Culex mosquito feeding"
+        "Centennial Exposition 1876",
+        "Centennial Exposition Philadelphia main building",
+        "Centennial Exhibition 1876 Philadelphia"
       ]
     }
   ],
-  "discovery-of-insulin-1921-1922__r6": [
+  "muybridge-horse-in-motion-1878__r6": [
     {
-      "line": "In 1922, a very sick boy was the first to get it. He started to get better!",
+      "line": "But cameras then were slow. Anything moving came out as a blur.",
       "queries": [
-        "insulin vial 1922",
-        "early insulin bottle",
-        "insulin Toronto 1923 bottle"
+        "motion blur horse",
+        "blurred horse photograph",
+        "motion blur galloping horse"
       ]
     }
   ],
-  "nome-serum-run-1925__r6": [
+  "light-bulb-and-war-of-the-currents__r6": [
     {
-      "line": "A train took the medicine part of the way. That still left 674 miles of snow!",
+      "line": "Then they tried bamboo. It glowed for more than a thousand hours!",
       "queries": [
-        "Nenana Alaska railroad",
-        "Alaska Railroad historic",
-        "Nenana depot"
+        "bamboo",
+        "bamboo stalks",
+        "bamboo filament lamp"
       ]
     },
     {
-      "line": "In less than six days, the medicine arrived, and the children were saved!",
+      "line": "Then they built power stations and wires, to bring electricity to homes.",
       "queries": [
-        "diphtheria antitoxin vial",
-        "antitoxin bottle 1920s",
-        "serum vial antique"
+        "Edison Jumbo dynamo",
+        "Pearl Street Station",
+        "Edison dynamo"
       ]
     }
   ],
-  "penicillin-fleming-and-oxford__r6": [
+  "eiffel-tower-1889-survival__r6": [
     {
-      "line": "Years later, a team in Oxford grew the mold in bedpans and milk cans!",
+      "line": "Workers climbed high in the wind, fitting the pieces together like a giant puzzle.",
       "queries": [
-        "milk churn",
-        "Oxford penicillin culture vessel",
-        "old milk churns"
+        "Eiffel Tower construction 1888",
+        "Eiffel Tower under construction",
+        "Tour Eiffel construction 1888"
+      ]
+    }
+  ],
+  "marconi-radio-and-titanic__r6": [
+    {
+      "line": "He built a giant station in England, with tall towers, to send a signal across the ocean.",
+      "queries": [
+        "Poldhu wireless station",
+        "Poldhu Marconi",
+        "Poldhu Cornwall Marconi"
       ]
     },
     {
-      "line": "The best mold for making lots of it came from a moldy melon at a market!",
+      "line": "Soon, ships carried radios, and could call for help. It saved many lives.",
       "queries": [
-        "cantaloupe",
-        "cantaloupe melon cut",
-        "moldy melon"
+        "ship wireless room 1912",
+        "Marconi room ship",
+        "ship radio room"
       ]
     }
   ],
-  "polio-vaccine-salk-1954__r6": [
+  "wright-brothers-first-powered-flights-1903__r6": [
     {
-      "line": "He didn’t sell it for money. “Could you patent the sun?” he asked.",
+      "line": "When they were boys, their father gave them a toy that flew. They never forgot it!",
       "queries": [
-        "sun",
-        "Sun photosphere",
-        "sunrise"
+        "Penaud helicopter toy",
+        "rubber band helicopter toy",
+        "toy helicopter 19th century"
       ]
     },
     {
-      "line": "Later, another polio vaccine came as drops, on a lump of sugar!",
+      "line": "No one made a light enough engine, so their mechanic built one in six weeks.",
       "queries": [
-        "oral polio vaccine vial",
-        "sugar cube polio vaccine",
-        "polio vaccine vial"
+        "Wright Flyer engine",
+        "Wright 1903 engine",
+        "Wright brothers engine replica"
       ]
     }
   ],
-  "archimedes-crown-buoyancy__r6": [
+  "panama-canal-construction__r6": [
     {
-      "line": "Water pushes up on things. That’s how a giant steel ship can float!",
+      "line": "First, a team from France tried. Jungle, mud, and sickness made them give up.",
       "queries": [
-        "container ship at sea",
-        "cargo ship",
-        "large ship sea"
-      ]
-    }
-  ],
-  "galileo-falling-objects-apollo-15__r6": [
-    {
-      "line": "Try it! Drop a book and a paper. Then put the paper on the book, and drop them together!",
-      "queries": [
-        "sheet of paper",
-        "falling paper",
-        "book closed"
-      ]
-    }
-  ],
-  "magdeburg-hemispheres-1650s__r6": [
-    {
-      "line": "A suction cup sticks the same way: the air pushes it against the wall!",
-      "queries": [
-        "suction cup",
-        "suction cup hook",
-        "suction cups"
-      ]
-    }
-  ],
-  "newton-gravity-apple-and-moon__r6": [
-    {
-      "line": "Twenty years later, Newton wrote it all down in a famous book.",
-      "queries": [
-        "Newton Principia first edition",
-        "Principia Mathematica annotated",
-        "Newton Principia Trinity College"
+        "French Panama Canal excavator",
+        "Panama Canal French 1880s",
+        "French canal Panama machinery"
       ]
     },
     {
-      "line": "Today, satellites and the space station fall around the Earth, just like Newton’s cannonball!",
+      "line": "Workers blasted a path through the mountains, with dynamite and steam shovels.",
       "queries": [
-        "International Space Station",
-        "ISS over Earth",
-        "International Space Station orbit"
+        "Culebra Cut 1913",
+        "Culebra Cut construction",
+        "Gaillard Cut construction"
       ]
     }
   ],
-  "newton-prism-rainbow__r6": [
+  "ford-model-t-assembly-line__r6": [
     {
-      "line": "He let just the red light through to a second prism. It stayed red!",
+      "line": "He paid his workers more, so they could buy cars too.",
       "queries": [
-        "Newton experimentum crucis",
-        "Newton crucial experiment drawing",
-        "Newton two prisms"
-      ]
-    }
-  ],
-  "franklin-kite-and-lightning-rod__r6": [
-    {
-      "line": "People rang church bells to scare the lightning away. It didn’t work!",
-      "queries": [
-        "church bell tower",
-        "church bells",
-        "bell ringing ropes"
-      ]
-    }
-  ],
-  "priestley-lavoisier-and-oxygen__r6": [
-    {
-      "line": "When things burn or rust, they join up with oxygen from the air, and get heavier!",
-      "queries": [
-        "steel wool burning",
-        "rusty iron",
-        "rust on iron"
-      ]
-    }
-  ],
-  "galvani-frog-legs-volta-battery__r6": [
-    {
-      "line": "Volta put silver and tin on his tongue. When they touched, it tingled!",
-      "queries": [
-        "silver coins",
-        "silver spoon",
-        "tin metal"
+        "Highland Park Ford Plant 1914 workers",
+        "Ford Highland Park plant",
+        "Ford workers 1910s"
       ]
     },
     {
-      "line": "You can make a little battery from a lemon!",
+      "line": "For a while, they only came in black, because black paint dried fastest!",
       "queries": [
-        "lemon battery",
-        "lemon battery LED",
-        "potato battery"
+        "black Ford Model T",
+        "Ford Model T black",
+        "Model T Ford 1920s"
       ]
     }
   ],
-  "michael-faraday-electromagnetic-induction-1831__r6": [
+  "breaking-the-sound-barrier-1947__r6": [
     {
-      "line": "He spun a copper disc next to a magnet. It made electricity, on and on!",
+      "line": "Engineers built a rocket plane shaped like a bullet, because bullets fly faster than sound.",
       "queries": [
-        "Faraday disk",
-        "Faraday disc generator",
-        "homopolar generator"
+        "Bell X-1 Smithsonian",
+        "Bell X-1 museum",
+        "X-1 Glamorous Glennis"
+      ]
+    },
+    {
+      "line": "The pilot had broken ribs! A friend gave him a broom handle to close the door.",
+      "queries": [
+        "broom handle",
+        "broomstick",
+        "wooden broom"
       ]
     }
   ],
-  "discovery-of-x-rays-rontgen-1895__r6": [
+  "punch-cards-jacquard-and-hollerith__r6": [
     {
-      "line": "At first, people didn’t know lots of X-rays can hurt. Now we use tiny, safe amounts.",
+      "line": "One woven picture needed 24,000 cards!",
       "queries": [
-        "X-ray lead apron",
-        "X-ray room hospital",
-        "X-ray machine"
+        "Jacquard woven silk portrait",
+        "portrait of Jacquard woven",
+        "woven portrait Jacquard 1839"
+      ]
+    },
+    {
+      "line": "Ada Lovelace said a machine with cards could weave numbers, the way a loom weaves flowers.",
+      "queries": [
+        "Babbage Analytical Engine",
+        "Analytical Engine trial model",
+        "Babbage difference engine"
+      ]
+    }
+  ],
+  "turing-and-enigma-code__r6": [
+    {
+      "line": "The trick: guess some of the words. Weather reports always started the same way!",
+      "queries": [
+        "weather map 1940s",
+        "synoptic chart 1940s",
+        "weather report map"
+      ]
+    },
+    {
+      "line": "Thousands of people worked there, mostly women. They kept it secret for thirty years!",
+      "queries": [
+        "Bletchley Park huts",
+        "Bletchley Park Hut 6",
+        "Bletchley Park Block B"
+      ]
+    }
+  ],
+  "vacuum-tubes-to-silicon-chip__r6": [
+    {
+      "line": "To give it a new job, people plugged in hundreds of cables by hand!",
+      "queries": [
+        "ENIAC panel",
+        "ENIAC Penn",
+        "ENIAC programming cables"
+      ]
+    },
+    {
+      "line": "A phone is millions of times more powerful than that room-sized computer!",
+      "queries": [
+        "smartphone",
+        "smartphone on table",
+        "mobile phone screen"
+      ]
+    }
+  ],
+  "packet-switching-lo-message-1969__r6": [
+    {
+      "line": "A student typed, while talking on the phone to the other computer’s room.",
+      "queries": [
+        "Boelter Hall UCLA",
+        "Kleinrock Internet Heritage Site",
+        "UCLA Boelter Hall 3420"
+      ]
+    }
+  ],
+  "a-computer-in-every-home__r6": [
+    {
+      "line": "To buy the parts, one sold his van, and the other sold his calculator!",
+      "queries": [
+        "Volkswagen Type 2 1970s",
+        "VW bus",
+        "HP-65 calculator"
+      ]
+    }
+  ],
+  "gps-and-einsteins-clocks__r6": [
+    {
+      "line": "As it came closer, the beeps sounded higher, like a passing ambulance siren!",
+      "queries": [
+        "ambulance",
+        "ambulance siren lights",
+        "Doppler effect diagram"
+      ]
+    },
+    {
+      "line": "Einstein said clocks up high tick a tiny bit faster. GPS has to fix that every day!",
+      "queries": [
+        "gravitational time dilation",
+        "spacetime curvature illustration",
+        "relativity clocks"
+      ]
+    }
+  ],
+  "undersea-fiber-optic-cables__r6": [
+    {
+      "line": "Sharks have even been seen biting the cables!",
+      "queries": [
+        "blue shark",
+        "shark underwater",
+        "shark swimming"
+      ]
+    }
+  ],
+  "world-wide-web-1989__r6": [
+    {
+      "line": "His boss wrote on his idea: “Vague but exciting.” And let him try!",
+      "queries": [
+        "Information Management: A Proposal",
+        "Berners-Lee proposal 1989",
+        "CERN proposal Berners-Lee"
+      ]
+    }
+  ],
+  "how-ai-learns-pretraining-posttraining__r6": [
+    {
+      "line": "First, a computer reads a giant library, guessing the next word, over and over.",
+      "queries": [
+        "library bookshelves",
+        "big library books",
+        "library interior shelves"
+      ]
+    },
+    {
+      "line": "But they still make mistakes. So people check their work!",
+      "queries": [
+        "magnifying glass on paper",
+        "checklist",
+        "proofreading red pen"
       ]
     }
   ]
