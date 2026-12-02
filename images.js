@@ -2146,16 +2146,16 @@ window.PAGE_IMAGES = {
       "width": 2560
     },
     {
-      "article": "File:Hindu Kush mountains (30357238428).jpg",
-      "credit": "Ninara from Helsinki, Finland",
-      "description": "Aghanistan, Pakistan",
-      "file": "Hindu Kush mountains (30357238428).jpg",
-      "height": 1973,
-      "license": "CC BY 2.0",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hindu_Kush_mountains_(30357238428).jpg",
-      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Hindu_Kush_mountains_%2830357238428%29.jpg/960px-Hindu_Kush_mountains_%2830357238428%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Hindu_Kush_mountains_%2830357238428%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-      "width": 3547
+      "article": "File:Jean-François Godefroy Alexandre et le noeud gordien.JPG",
+      "credit": "Jean François Godefroy",
+      "description": "",
+      "file": "Jean-François Godefroy Alexandre et le noeud gordien.JPG",
+      "height": 1500,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jean-Fran%C3%A7ois_Godefroy_Alexandre_et_le_noeud_gordien.JPG",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Jean-Fran%C3%A7ois_Godefroy_Alexandre_et_le_noeud_gordien.JPG/960px-Jean-Fran%C3%A7ois_Godefroy_Alexandre_et_le_noeud_gordien.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Jean-Fran%C3%A7ois_Godefroy_Alexandre_et_le_noeud_gordien.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1134
     },
     {
       "article": "File:Lighthouse - Thiersch.png",
@@ -2168,6 +2168,18 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Lighthouse_-_Thiersch.png/960px-Lighthouse_-_Thiersch.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "url": "https://upload.wikimedia.org/wikipedia/commons/2/22/Lighthouse_-_Thiersch.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 1500
+    },
+    {
+      "article": "File:Hindu Kush mountains (30357238428).jpg",
+      "credit": "Ninara from Helsinki, Finland",
+      "description": "Aghanistan, Pakistan",
+      "file": "Hindu Kush mountains (30357238428).jpg",
+      "height": 1973,
+      "license": "CC BY 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hindu_Kush_mountains_(30357238428).jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Hindu_Kush_mountains_%2830357238428%29.jpg/960px-Hindu_Kush_mountains_%2830357238428%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Hindu_Kush_mountains_%2830357238428%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3547
     },
     {
       "article": "File:Alexander Sarcophagus, Istanbul Archaeological Museums 2020.jpg",
@@ -2192,6 +2204,18 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/1/14/Map-alexander-empire.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
       "url": "https://upload.wikimedia.org/wikipedia/commons/1/14/Map-alexander-empire.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 929
+    },
+    {
+      "article": "File:Harbor in Alexandria, Egypt.jpg",
+      "credit": "The Eloquent Peasant",
+      "description": "harbor in Alexandria, Egypt",
+      "file": "Harbor in Alexandria, Egypt.jpg",
+      "height": 375,
+      "license": "CC BY 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Harbor_in_Alexandria,_Egypt.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Harbor_in_Alexandria%2C_Egypt.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Harbor_in_Alexandria%2C_Egypt.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 500
     }
   ],
   "american-independence-and-statue-of-liberty": [
@@ -2820,6 +2844,30 @@ window.PAGE_IMAGES = {
       "width": 1280
     },
     {
+      "article": "File:SL Anuradhapura asv2020-01 img11 Ruwanwelisaya Stupa.jpg",
+      "credit": "A.Savin",
+      "description": "Ruwanwelisaya Stupa in Anuradhapura, Sri Lanka",
+      "file": "SL Anuradhapura asv2020-01 img11 Ruwanwelisaya Stupa.jpg",
+      "height": 3179,
+      "license": "FAL",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:SL_Anuradhapura_asv2020-01_img11_Ruwanwelisaya_Stupa.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/SL_Anuradhapura_asv2020-01_img11_Ruwanwelisaya_Stupa.jpg/960px-SL_Anuradhapura_asv2020-01_img11_Ruwanwelisaya_Stupa.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/04/SL_Anuradhapura_asv2020-01_img11_Ruwanwelisaya_Stupa.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 6358
+    },
+    {
+      "article": "File:Ashoka edict khalsi1.png",
+      "credit": "Aśoka, Alexander Cunningham, Eugen Hultzsch",
+      "description": "Ashoka's Rock Edict at Kalsi, Distt.-Dehradun, Uttarakhand.",
+      "file": "Ashoka edict khalsi1.png",
+      "height": 2838,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ashoka_edict_khalsi1.png",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Ashoka_edict_khalsi1.png/960px-Ashoka_edict_khalsi1.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/73/Ashoka_edict_khalsi1.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 4400
+    },
+    {
       "article": "File:Lion Capital of Ashoka.jpg",
       "credit": "Yann (talk)",
       "description": "Lion Capital of Ashoka.jpg",
@@ -2858,6 +2906,18 @@ window.PAGE_IMAGES = {
       "width": 1600
     },
     {
+      "article": "File:Grèce. Vue de Sparte Avec le Taygete LCCN2017658135.jpg",
+      "credit": "Photoglob Co., publisher",
+      "description": "Title: Grèce. Vue de Sparte Avec le Taygete Abstract/medium: 1 print : color photochrom ; sheet 17 x 23 cm.",
+      "file": "Grèce. Vue de Sparte Avec le Taygete LCCN2017658135.jpg",
+      "height": 771,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gr%C3%A8ce._Vue_de_Sparte_Avec_le_Taygete_LCCN2017658135.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Gr%C3%A8ce._Vue_de_Sparte_Avec_le_Taygete_LCCN2017658135.jpg/960px-Gr%C3%A8ce._Vue_de_Sparte_Avec_le_Taygete_LCCN2017658135.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Gr%C3%A8ce._Vue_de_Sparte_Avec_le_Taygete_LCCN2017658135.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1024
+    },
+    {
       "article": "File:Corinthian helmet 15153 NAMAthens.jpg",
       "credit": "Jebulon",
       "description": "Ancient Greek helmet, Corinthian style. Bronze. ca. 600 BCE. NAMAthens.",
@@ -2880,6 +2940,18 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/8/86/Tumulus_%28tomb%29_in_Marathon.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
       "url": "https://upload.wikimedia.org/wikipedia/commons/8/86/Tumulus_%28tomb%29_in_Marathon.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 800
+    },
+    {
+      "article": "File:1029 Acropolis of Athens in Greece at night Photo by Giles Laurent.jpg",
+      "credit": "Giles Laurent",
+      "description": "Acropolis of Athens in Greece at night",
+      "file": "1029 Acropolis of Athens in Greece at night Photo by Giles Laurent.jpg",
+      "height": 5760,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:1029_Acropolis_of_Athens_in_Greece_at_night_Photo_by_Giles_Laurent.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/1029_Acropolis_of_Athens_in_Greece_at_night_Photo_by_Giles_Laurent.jpg/960px-1029_Acropolis_of_Athens_in_Greece_at_night_Photo_by_Giles_Laurent.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/2c/1029_Acropolis_of_Athens_in_Greece_at_night_Photo_by_Giles_Laurent.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 8640
     },
     {
       "article": "File:Statue of Pheidippides along the Marathon Road.jpg",
@@ -3628,6 +3700,30 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Nile_River%2C_Felucca_boats%2C_Aswan%2C_Egypt.jpg/960px-Nile_River%2C_Felucca_boats%2C_Aswan%2C_Egypt.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "url": "https://upload.wikimedia.org/wikipedia/commons/1/10/Nile_River%2C_Felucca_boats%2C_Aswan%2C_Egypt.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 3072
+    },
+    {
+      "article": "File:C+B-Egypt-Fig8-DraggingDhnthotepStatue.PNG",
+      "credit": "No idea - see source",
+      "description": "An illustration from the Encyclopaedia Biblica, a 1903 publication which is now in the public domain. Fig. 8 for article \"Egypt\". Image of Dragging a statue of Dhnt-hotep [sic] The statue, resing on a",
+      "file": "C+B-Egypt-Fig8-DraggingDhnthotepStatue.PNG",
+      "height": 403,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:C%2BB-Egypt-Fig8-DraggingDhnthotepStatue.PNG",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2f/C%2BB-Egypt-Fig8-DraggingDhnthotepStatue.PNG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/2f/C%2BB-Egypt-Fig8-DraggingDhnthotepStatue.PNG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 892
+    },
+    {
+      "article": "File:Top of the Khafre's Pyramid - panoramio.jpg",
+      "credit": "Ocean Star",
+      "description": "Top of the Khafre's Pyramid",
+      "file": "Top of the Khafre's Pyramid - panoramio.jpg",
+      "height": 2472,
+      "license": "CC BY 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Top_of_the_Khafre%27s_Pyramid_-_panoramio.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Top_of_the_Khafre%27s_Pyramid_-_panoramio.jpg/960px-Top_of_the_Khafre%27s_Pyramid_-_panoramio.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Top_of_the_Khafre%27s_Pyramid_-_panoramio.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3296
     },
     {
       "article": "File:All Gizah Pyramids.jpg",
@@ -5164,6 +5260,18 @@ window.PAGE_IMAGES = {
       "width": 4833
     },
     {
+      "article": "File:Leiurus quinquestriatus Giftstachel.jpg",
+      "credit": "Danny S.",
+      "description": "Leiurus quinquestriatus (death stalker)",
+      "file": "Leiurus quinquestriatus Giftstachel.jpg",
+      "height": 866,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Leiurus_quinquestriatus_Giftstachel.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Leiurus_quinquestriatus_Giftstachel.jpg/960px-Leiurus_quinquestriatus_Giftstachel.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Leiurus_quinquestriatus_Giftstachel.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1653
+    },
+    {
       "article": "File:Egyptian harvest.jpg",
       "credit": "Anonymous Egyptian tomb artist(s)",
       "description": "",
@@ -5226,6 +5334,18 @@ window.PAGE_IMAGES = {
       "width": 719
     },
     {
+      "article": "File:Reconstructed Kleroterions in the Ure Museum.JPG",
+      "credit": "Philafrenzy",
+      "description": "Reconstructed Kleroterions in the Ure Museum of Greek Archaeology.",
+      "file": "Reconstructed Kleroterions in the Ure Museum.JPG",
+      "height": 3805,
+      "license": "CC0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Reconstructed_Kleroterions_in_the_Ure_Museum.JPG",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Reconstructed_Kleroterions_in_the_Ure_Museum.JPG/960px-Reconstructed_Kleroterions_in_the_Ure_Museum.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Reconstructed_Kleroterions_in_the_Ure_Museum.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2558
+    },
+    {
       "article": "File:Ostracon of Themistocles - Museum of the Ancient Agora - Joy of Museum.jpg",
       "credit": "Joyofmuseums",
       "description": "Ostracon of Themistocles - Museum of the Ancient Agora - Joy of Museum - for details see www.joyofmuseums.com",
@@ -5248,6 +5368,18 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Ostraka_for_Ostracism%2C_5th_century_BC%2C_Museum_of_the_Ancient_Agora%2C_Athens%2C_Greece_%2813896440260%29.jpg/960px-Ostraka_for_Ostracism%2C_5th_century_BC%2C_Museum_of_the_Ancient_Agora%2C_Athens%2C_Greece_%2813896440260%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "url": "https://upload.wikimedia.org/wikipedia/commons/0/02/Ostraka_for_Ostracism%2C_5th_century_BC%2C_Museum_of_the_Ancient_Agora%2C_Athens%2C_Greece_%2813896440260%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 3640
+    },
+    {
+      "article": "File:AGMA Ostrakon Aristide.jpg",
+      "credit": "Marsyas",
+      "description": "Ostracon bearing the name of Aristides, 483-482 BC. Ancient Agora Museum in Athens.",
+      "file": "AGMA Ostrakon Aristide.jpg",
+      "height": 381,
+      "license": "CC BY-SA 2.5",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:AGMA_Ostrakon_Aristide.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c0/AGMA_Ostrakon_Aristide.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/AGMA_Ostrakon_Aristide.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 800
     },
     {
       "article": "File:Wooden ballot box - Smithsonian.jpg",
@@ -6786,6 +6918,18 @@ window.PAGE_IMAGES = {
       "width": 3168
     },
     {
+      "article": "File:Qin Bronze Chariot (14370300775).jpg",
+      "credit": "Gary Todd from Xinzheng, China",
+      "description": "Qin Shihuang Museum, Lintong, Shaanxi. Complete indexed photo collection at WorldHistoryPics.com.",
+      "file": "Qin Bronze Chariot (14370300775).jpg",
+      "height": 3456,
+      "license": "CC0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Qin_Bronze_Chariot_(14370300775).jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Qin_Bronze_Chariot_%2814370300775%29.jpg/960px-Qin_Bronze_Chariot_%2814370300775%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Qin_Bronze_Chariot_%2814370300775%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 5184
+    },
+    {
       "article": "File:Great Wall of China July 2006.JPG",
       "credit": "Velatrix",
       "description": "The Great Wall of China at Mutianyu, near Beijing, in July 2006.",
@@ -6808,6 +6952,18 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Park_at_the_Mausoleum_of_the_First_Qin_Emperor_%2893324%29.jpg/960px-Park_at_the_Mausoleum_of_the_First_Qin_Emperor_%2893324%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "url": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Park_at_the_Mausoleum_of_the_First_Qin_Emperor_%2893324%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 3264
+    },
+    {
+      "article": "File:Pouring liquid mercury bionerd.jpg",
+      "credit": "Bionerd",
+      "description": "Element mercury (Hg), liquid form.",
+      "file": "Pouring liquid mercury bionerd.jpg",
+      "height": 1311,
+      "license": "CC BY 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pouring_liquid_mercury_bionerd.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Pouring_liquid_mercury_bionerd.jpg/960px-Pouring_liquid_mercury_bionerd.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/99/Pouring_liquid_mercury_bionerd.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1209
     },
     {
       "article": "File:51714-Terracota-Army.jpg",
@@ -7744,6 +7900,18 @@ window.PAGE_IMAGES = {
       "width": 3456
     },
     {
+      "article": "File:Specus 1.1 - Anthony Rich, Illustrated Companion to the Latin Dictionary, and Greek Lexicon, p. 612.jpg",
+      "credit": "AnonymousUnknown author",
+      "description": "Specus",
+      "file": "Specus 1.1 - Anthony Rich, Illustrated Companion to the Latin Dictionary, and Greek Lexicon, p. 612.jpg",
+      "height": 1360,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Specus_1.1_-_Anthony_Rich,_Illustrated_Companion_to_the_Latin_Dictionary,_and_Greek_Lexicon,_p._612.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Specus_1.1_-_Anthony_Rich%2C_Illustrated_Companion_to_the_Latin_Dictionary%2C_and_Greek_Lexicon%2C_p._612.jpg/960px-Specus_1.1_-_Anthony_Rich%2C_Illustrated_Companion_to_the_Latin_Dictionary%2C_and_Greek_Lexicon%2C_p._612.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Specus_1.1_-_Anthony_Rich%2C_Illustrated_Companion_to_the_Latin_Dictionary%2C_and_Greek_Lexicon%2C_p._612.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1804
+    },
+    {
       "article": "File:Pont du Gard 004.jpg",
       "credit": "Marc Ryckaert",
       "description": "Pont du Gard, France",
@@ -7766,6 +7934,18 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Appian_Way%2C_Rome_%286681676803%29.jpg/960px-Appian_Way%2C_Rome_%286681676803%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Appian_Way%2C_Rome_%286681676803%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 3648
+    },
+    {
+      "article": "File:Inscripted lead pipe (Ancient Roman) - Museo Nazionale di Ravenna - Ravenna 2016.jpg",
+      "credit": "José Luiz",
+      "description": "Museo Nazionale di Ravenna",
+      "file": "Inscripted lead pipe (Ancient Roman) - Museo Nazionale di Ravenna - Ravenna 2016.jpg",
+      "height": 3456,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Inscripted_lead_pipe_(Ancient_Roman)_-_Museo_Nazionale_di_Ravenna_-_Ravenna_2016.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Inscripted_lead_pipe_%28Ancient_Roman%29_-_Museo_Nazionale_di_Ravenna_-_Ravenna_2016.jpg/960px-Inscripted_lead_pipe_%28Ancient_Roman%29_-_Museo_Nazionale_di_Ravenna_-_Ravenna_2016.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Inscripted_lead_pipe_%28Ancient_Roman%29_-_Museo_Nazionale_di_Ravenna_-_Ravenna_2016.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 5184
     },
     {
       "article": "File:Lead water pipe, Roman, 20-47 CE Wellcome L0058475.jpg",
@@ -8296,6 +8476,18 @@ window.PAGE_IMAGES = {
       "width": 5759
     },
     {
+      "article": "File:Bahadorkhan paiza frontal.jpg",
+      "credit": "Abdollah Quchani",
+      "description": "Paiza of Abu Sa'id Bahadur Khan (reverse). Middle Mongolian legends:ᠸᠠᠨᠸ ᠪᠦᠷᠭᠢ ᠵᠠᠭᠤᠷᠠ / ᠪᠦᠦ ᠲᠥᠳᠡᠭᠡᠲᠥᠭᠡᠢRomanization:wan-a bürgi ǰaγur-a / büü tödegetügeiTranslation:The Place between Wan and Bürgi / d",
+      "file": "Bahadorkhan paiza frontal.jpg",
+      "height": 2127,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bahadorkhan_paiza_frontal.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Bahadorkhan_paiza_frontal.jpg/960px-Bahadorkhan_paiza_frontal.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Bahadorkhan_paiza_frontal.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1059
+    },
+    {
       "article": "File:Mongol Empire at its extent.png",
       "credit": "Tiashing595",
       "description": "Map of the Mongol Empire",
@@ -8318,6 +8510,18 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Caravan_Silk_Road.jpg/960px-Caravan_Silk_Road.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Caravan_Silk_Road.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 1754
+    },
+    {
+      "article": "File:Genghis Khan Equestrian Statue, photo by Vaiz Ha.jpg",
+      "credit": "Vaiz Ha",
+      "description": "A photograph of Genghis Khan equestrian statue.",
+      "file": "Genghis Khan Equestrian Statue, photo by Vaiz Ha.jpg",
+      "height": 3264,
+      "license": "CC BY 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Genghis_Khan_Equestrian_Statue,_photo_by_Vaiz_Ha.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Genghis_Khan_Equestrian_Statue%2C_photo_by_Vaiz_Ha.jpg/960px-Genghis_Khan_Equestrian_Statue%2C_photo_by_Vaiz_Ha.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/93/Genghis_Khan_Equestrian_Statue%2C_photo_by_Vaiz_Ha.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 4912
     }
   ],
   "gobekli-tepe": [
@@ -8810,6 +9014,18 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Stone_Passage.jpg/960px-Stone_Passage.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Stone_Passage.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 1200
+    },
+    {
+      "article": "File:Conical tower – Great Zimbabwe.jpg",
+      "credit": "Fanny Schertzer",
+      "description": "The making of this document was supported by Wikimedia CH. (Submit your project!) For all the files concerned, please see the category Supported by Wikimedia CH. العربية ∙ বাংলা ∙ čeština ∙ Deutsch ∙ ",
+      "file": "Conical tower – Great Zimbabwe.jpg",
+      "height": 6000,
+      "license": "CC BY 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Conical_tower_%E2%80%93_Great_Zimbabwe.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Conical_tower_%E2%80%93_Great_Zimbabwe.jpg/960px-Conical_tower_%E2%80%93_Great_Zimbabwe.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Conical_tower_%E2%80%93_Great_Zimbabwe.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 4000
     },
     {
       "article": "File:Chinese jar, Southern Song dynasty, porcelain with celadon glaze, HAA.JPG",
@@ -10884,6 +11100,18 @@ window.PAGE_IMAGES = {
       "width": 1508
     },
     {
+      "article": "File:Arrows in Cosmeston Medieval Village (4706).jpg",
+      "credit": "Nilfanion",
+      "description": "Arrows in Cosmeston Medieval Village",
+      "file": "Arrows in Cosmeston Medieval Village (4706).jpg",
+      "height": 2848,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Arrows_in_Cosmeston_Medieval_Village_(4706).jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Arrows_in_Cosmeston_Medieval_Village_%284706%29.jpg/960px-Arrows_in_Cosmeston_Medieval_Village_%284706%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/35/Arrows_in_Cosmeston_Medieval_Village_%284706%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 4288
+    },
+    {
       "article": "File:Ingres coronation charles vii.jpg",
       "credit": "Jean-Auguste-Dominique Ingres",
       "description": "",
@@ -12502,6 +12730,18 @@ window.PAGE_IMAGES = {
       "width": 1528
     },
     {
+      "article": "File:Magna Carta Lincoln Castle 02.jpg",
+      "credit": "FrDr",
+      "description": "Magna Carta Lincoln Castle",
+      "file": "Magna Carta Lincoln Castle 02.jpg",
+      "height": 4640,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Magna_Carta_Lincoln_Castle_02.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Magna_Carta_Lincoln_Castle_02.jpg/960px-Magna_Carta_Lincoln_Castle_02.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/90/Magna_Carta_Lincoln_Castle_02.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 6960
+    },
+    {
       "article": "File:Magna Carta Memorial, Runnymede - geograph.org.uk - 3764169.jpg",
       "credit": "Ian Taylor",
       "description": "Magna Carta Memorial",
@@ -12602,16 +12842,16 @@ window.PAGE_IMAGES = {
       "width": 385
     },
     {
-      "article": "File:Catalan Atlas BNF Sheet 6 Mansa Musa.jpg",
-      "credit": "attributed to Abraham Cresques",
-      "description": "Sheet 6 out of 12. Detail showing Mansa Musa sitting on a throne and holding a gold coin",
-      "file": "Catalan Atlas BNF Sheet 6 Mansa Musa.jpg",
-      "height": 2647,
+      "article": "File:Tombouctou-Arrivée d'une caravane de sel (AOF).jpg",
+      "credit": "François-Edmond Fortier (1862-1928)",
+      "description": "*François-Edmond Fortier, Tombouctou. Arrivée d'une caravane de sel. Le sel en barres de 30 k. environ vient de Taoudennit, à 20 jours au nord de Tombouctou. Afrique Occidentale - Soudan.",
+      "file": "Tombouctou-Arrivée d'une caravane de sel (AOF).jpg",
+      "height": 1032,
       "license": "Public domain",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Catalan_Atlas_BNF_Sheet_6_Mansa_Musa.jpg",
-      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Catalan_Atlas_BNF_Sheet_6_Mansa_Musa.jpg/960px-Catalan_Atlas_BNF_Sheet_6_Mansa_Musa.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Catalan_Atlas_BNF_Sheet_6_Mansa_Musa.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-      "width": 3712
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tombouctou-Arriv%C3%A9e_d%27une_caravane_de_sel_(AOF).jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Tombouctou-Arriv%C3%A9e_d%27une_caravane_de_sel_%28AOF%29.jpg/960px-Tombouctou-Arriv%C3%A9e_d%27une_caravane_de_sel_%28AOF%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Tombouctou-Arriv%C3%A9e_d%27une_caravane_de_sel_%28AOF%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1623
     },
     {
       "article": "File:Caravan in the desert.jpg",
@@ -12660,6 +12900,30 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Timbuktu-manuscripts-astronomy-mathematics.jpg/960px-Timbuktu-manuscripts-astronomy-mathematics.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "url": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Timbuktu-manuscripts-astronomy-mathematics.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 1024
+    },
+    {
+      "article": "File:Ta'rikh al-Fattash Mamma Haidara Library 34122 n02.jpg",
+      "credit": "Marie-Lan Nguyen",
+      "description": "",
+      "file": "Ta'rikh al-Fattash Mamma Haidara Library 34122 n02.jpg",
+      "height": 5948,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ta%27rikh_al-Fattash_Mamma_Haidara_Library_34122_n02.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Ta%27rikh_al-Fattash_Mamma_Haidara_Library_34122_n02.jpg/960px-Ta%27rikh_al-Fattash_Mamma_Haidara_Library_34122_n02.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/89/Ta%27rikh_al-Fattash_Mamma_Haidara_Library_34122_n02.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 4461
+    },
+    {
+      "article": "File:Catalan Atlas BNF Sheet 6 Mansa Musa.jpg",
+      "credit": "attributed to Abraham Cresques",
+      "description": "Sheet 6 out of 12. Detail showing Mansa Musa sitting on a throne and holding a gold coin",
+      "file": "Catalan Atlas BNF Sheet 6 Mansa Musa.jpg",
+      "height": 2647,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Catalan_Atlas_BNF_Sheet_6_Mansa_Musa.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Catalan_Atlas_BNF_Sheet_6_Mansa_Musa.jpg/960px-Catalan_Atlas_BNF_Sheet_6_Mansa_Musa.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Catalan_Atlas_BNF_Sheet_6_Mansa_Musa.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3712
     }
   ],
   "marconi-radio-and-titanic": [
@@ -12896,6 +13160,18 @@ window.PAGE_IMAGES = {
       "width": 2254
     },
     {
+      "article": "File:Diego de Landa's Maya alphabet, from page 36 of 'A larger history of the United States of America to the close of President Jackson's administration ... Illustrated, etc'.jpg",
+      "credit": "The British Library",
+      "description": "Diego de Landa's Maya alphabet. Image taken from: Title: \"A larger history of the United States of America to the close of President Jackson's administration ... Illustrated, etc\" Author: HIGGINSON, T",
+      "file": "Diego de Landa's Maya alphabet, from page 36 of 'A larger history of the United States of America to the close of President Jackson's administration ... Illustrated, etc'.jpg",
+      "height": 1526,
+      "license": "No restrictions",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Diego_de_Landa%27s_Maya_alphabet,_from_page_36_of_%27A_larger_history_of_the_United_States_of_America_to_the_close_of_President_Jackson%27s_administration_..._Illustrated,_etc%27.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Diego_de_Landa%27s_Maya_alphabet%2C_from_page_36_of_%27A_larger_history_of_the_United_States_of_America_to_the_close_of_President_Jackson%27s_administration_..._Illustrated%2C_etc%27.jpg/960px-thumbnail.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/33/Diego_de_Landa%27s_Maya_alphabet%2C_from_page_36_of_%27A_larger_history_of_the_United_States_of_America_to_the_close_of_President_Jackson%27s_administration_..._Illustrated%2C_etc%27.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1455
+    },
+    {
       "article": "File:Copan Stela H.jpg",
       "credit": "Arjuno3",
       "description": "Stela H in Copán, Honduras. Depicts king Uaxaclajuun Ub'aah K'awiil represented in the role of the Maize God.",
@@ -12918,6 +13194,18 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Mexican_and_Central_American_antiquities%2C_calendar_systems%2C_and_history%3B_%281904%29_%2814780957082%29.jpg/960px-Mexican_and_Central_American_antiquities%2C_calendar_systems%2C_and_history%3B_%281904%29_%2814780957082%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "url": "https://upload.wikimedia.org/wikipedia/commons/3/30/Mexican_and_Central_American_antiquities%2C_calendar_systems%2C_and_history%3B_%281904%29_%2814780957082%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 3090
+    },
+    {
+      "article": "File:MA D285 Maya stela 14, Piedras Negras, Guatemala.jpg",
+      "credit": "Unknown authorUnknown author",
+      "description": "Maya stela 14, Piedras Negras, Guatemala",
+      "file": "MA D285 Maya stela 14, Piedras Negras, Guatemala.jpg",
+      "height": 2806,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:MA_D285_Maya_stela_14,_Piedras_Negras,_Guatemala.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/MA_D285_Maya_stela_14%2C_Piedras_Negras%2C_Guatemala.jpg/960px-MA_D285_Maya_stela_14%2C_Piedras_Negras%2C_Guatemala.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/93/MA_D285_Maya_stela_14%2C_Piedras_Negras%2C_Guatemala.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 983
     },
     {
       "article": "File:Yaxchilan Lintel 24.jpg",
@@ -13878,6 +14166,18 @@ window.PAGE_IMAGES = {
       "width": 2000
     },
     {
+      "article": "File:Spider web Luc Viatour.jpg",
+      "credit": "Luc Viatour",
+      "description": "Dew on a spider's web in the morning.",
+      "file": "Spider web Luc Viatour.jpg",
+      "height": 2373,
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Spider_web_Luc_Viatour.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Spider_web_Luc_Viatour.jpg/960px-Spider_web_Luc_Viatour.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/43/Spider_web_Luc_Viatour.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3160
+    },
+    {
       "article": "File:Masjid Nabawi The Prophet's Mosque, Madina.jpg",
       "credit": "Muhammad Mahdi Karim",
       "description": "Masjid an-Nabawi in Madina, Arabia. View of the mosque from south, minaret of bab al-Baqi and Green Dome to the right (foreground) and minaret of bab as-Salam to the left (foreground).",
@@ -14676,6 +14976,18 @@ window.PAGE_IMAGES = {
       "width": 3115
     },
     {
+      "article": "File:Temple of Zeus in Olympia - 2.jpg",
+      "credit": "Annatsach",
+      "description": "Ναός του Δία στην Ολυμπία",
+      "file": "Temple of Zeus in Olympia - 2.jpg",
+      "height": 3000,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Temple_of_Zeus_in_Olympia_-_2.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Temple_of_Zeus_in_Olympia_-_2.jpg/960px-Temple_of_Zeus_in_Olympia_-_2.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/de/Temple_of_Zeus_in_Olympia_-_2.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 4496
+    },
+    {
       "article": "File:Kotinos light background.jpg",
       "credit": "FocalPoint",
       "description": "Olive wreath",
@@ -14686,6 +14998,18 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Kotinos_light_background.jpg/960px-Kotinos_light_background.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "url": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Kotinos_light_background.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 2369
+    },
+    {
+      "article": "File:Krypte monumental entrance at the Stadium in Olympia, Greece (51222344712).jpg",
+      "credit": "dronepicr",
+      "description": "Greece",
+      "file": "Krypte monumental entrance at the Stadium in Olympia, Greece (51222344712).jpg",
+      "height": 4160,
+      "license": "CC BY 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Krypte_monumental_entrance_at_the_Stadium_in_Olympia,_Greece_(51222344712).jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Krypte_monumental_entrance_at_the_Stadium_in_Olympia%2C_Greece_%2851222344712%29.jpg/960px-Krypte_monumental_entrance_at_the_Stadium_in_Olympia%2C_Greece_%2851222344712%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Krypte_monumental_entrance_at_the_Stadium_in_Olympia%2C_Greece_%2851222344712%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 6240
     },
     {
       "article": "File:Athens 1896-The Pan-Athenian stadium from the top of the tiers.jpg",
@@ -16932,6 +17256,18 @@ window.PAGE_IMAGES = {
       "width": 6016
     },
     {
+      "article": "File:Soaking the cocoons and reeling the silk (Sericulture by Liang Kai, 1200s).jpg",
+      "credit": "Attributed to Liang Kai",
+      "description": "Cropped from Sericulture, The Process of Making Silk (蚕织图), a Chinese Song dynasty painting attributed to Liang Kai (梁楷).",
+      "file": "Soaking the cocoons and reeling the silk (Sericulture by Liang Kai, 1200s).jpg",
+      "height": 536,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Soaking_the_cocoons_and_reeling_the_silk_(Sericulture_by_Liang_Kai,_1200s).jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/4/48/Soaking_the_cocoons_and_reeling_the_silk_%28Sericulture_by_Liang_Kai%2C_1200s%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/48/Soaking_the_cocoons_and_reeling_the_silk_%28Sericulture_by_Liang_Kai%2C_1200s%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 896
+    },
+    {
       "article": "File:Taklamakan-d08.jpg",
       "credit": "Colegota",
       "description": "Camels in a little village close to Taklamakan desert near Yarkand, Autonomous Region of Xinjiang, China.",
@@ -16942,6 +17278,18 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Taklamakan-d08.jpg/960px-Taklamakan-d08.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "url": "https://upload.wikimedia.org/wikipedia/commons/8/84/Taklamakan-d08.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 1024
+    },
+    {
+      "article": "File:The Mulberry Tree by Vincent van Gogh.jpg",
+      "credit": "Razimantv at Malayalam Wikipedia",
+      "description": "",
+      "file": "The Mulberry Tree by Vincent van Gogh.jpg",
+      "height": 2076,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Mulberry_Tree_by_Vincent_van_Gogh.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/The_Mulberry_Tree_by_Vincent_van_Gogh.jpg/960px-The_Mulberry_Tree_by_Vincent_van_Gogh.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/70/The_Mulberry_Tree_by_Vincent_van_Gogh.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2512
     },
     {
       "article": "File:Hosios Loukas (nave, north-west bay) - Luke Gournikiotes.jpg",
@@ -17386,6 +17734,18 @@ window.PAGE_IMAGES = {
       "width": 1200
     },
     {
+      "article": "File:Sujata offering Madhupayas rice to the Gautama Buddha (Borobudur) - Bangkok National Museum 02.jpg",
+      "credit": "Chainwit.",
+      "description": "Sujata offering Madhupayas rice to the Gautama Buddha (listed as from Borobudur) - collection of Bangkok National Museum",
+      "file": "Sujata offering Madhupayas rice to the Gautama Buddha (Borobudur) - Bangkok National Museum 02.jpg",
+      "height": 3024,
+      "license": "CC BY 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sujata_offering_Madhupayas_rice_to_the_Gautama_Buddha_(Borobudur)_-_Bangkok_National_Museum_02.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Sujata_offering_Madhupayas_rice_to_the_Gautama_Buddha_%28Borobudur%29_-_Bangkok_National_Museum_02.jpg/960px-Sujata_offering_Madhupayas_rice_to_the_Gautama_Buddha_%28Borobudur%29_-_Bangkok_National_Museum_02.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/75/Sujata_offering_Madhupayas_rice_to_the_Gautama_Buddha_%28Borobudur%29_-_Bangkok_National_Museum_02.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 4032
+    },
+    {
       "article": "File:Bodhi Tree Maha Bodhi Temple Bodh Gaya India - panoramio.jpg",
       "credit": "Hiroki Ogawa",
       "description": "Bodhi Tree Maha Bodhi Temple Bodh Gaya India",
@@ -17494,6 +17854,18 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Rochester_Castle%2C_corner_turret_1.jpg/960px-Rochester_Castle%2C_corner_turret_1.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "url": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Rochester_Castle%2C_corner_turret_1.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 1535
+    },
+    {
+      "article": "File:Kenilworth Castle 2016.jpg",
+      "credit": "DeFacto",
+      "description": "The ruins of Kenilworth Castle. This is a Grade I listed building in England.",
+      "file": "Kenilworth Castle 2016.jpg",
+      "height": 3264,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kenilworth_Castle_2016.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Kenilworth_Castle_2016.jpg/960px-Kenilworth_Castle_2016.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Kenilworth_Castle_2016.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 4896
     }
   ],
   "sinking-and-recovery-of-the-vasa": [
@@ -19144,6 +19516,18 @@ window.PAGE_IMAGES = {
       "width": 3072
     },
     {
+      "article": "File:Corinthian helmet 15153 NAMAthens.jpg",
+      "credit": "Jebulon",
+      "description": "Ancient Greek helmet, Corinthian style. Bronze. ca. 600 BCE. NAMAthens.",
+      "file": "Corinthian helmet 15153 NAMAthens.jpg",
+      "height": 2815,
+      "license": "CC0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Corinthian_helmet_15153_NAMAthens.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Corinthian_helmet_15153_NAMAthens.jpg/960px-Corinthian_helmet_15153_NAMAthens.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Corinthian_helmet_15153_NAMAthens.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2741
+    },
+    {
       "article": "File:Strait of Salamis.jpg",
       "credit": "Jona Lendering",
       "description": "Strait of Salamis",
@@ -19154,6 +19538,18 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Strait_of_Salamis.jpg/960px-Strait_of_Salamis.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Strait_of_Salamis.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 3600
+    },
+    {
+      "article": "File:ISS075-E-73930 - View of Greece - Skaramangas Hellenic Shipyards - Limne Koumoundourou - Aigaleo Oros Koukos - Chaidari - Egaleo - Acropolis of Athens (cropped).jpg",
+      "credit": "Earth Science and Remote Sensing Unit, Lyndon B. Johnson Space Center",
+      "description": "View of Greece taken during ISS Expedition 75. Greater Athens, Skaramangas, coast, Hellenic Shipyards, lake Limne Koumoundourou, mountains (Aigaleo Oros, Koukos, ... ), Chaidari, Egaleo, Petrálona, Ac",
+      "file": "ISS075-E-73930 - View of Greece - Skaramangas Hellenic Shipyards - Limne Koumoundourou - Aigaleo Oros Koukos - Chaidari - Egaleo - Acropolis of Athens (cropped).jpg",
+      "height": 2002,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:ISS075-E-73930_-_View_of_Greece_-_Skaramangas_Hellenic_Shipyards_-_Limne_Koumoundourou_-_Aigaleo_Oros_Koukos_-_Chaidari_-_Egaleo_-_Acropolis_of_Athens_(cropped).jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/ISS075-E-73930_-_View_of_Greece_-_Skaramangas_Hellenic_Shipyards_-_Limne_Koumoundourou_-_Aigaleo_Oros_Koukos_-_Chaidari_-_Egaleo_-_Acropolis_of_Athens_%28cropped%29.jpg/960px-thumbnail.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/16/ISS075-E-73930_-_View_of_Greece_-_Skaramangas_Hellenic_Shipyards_-_Limne_Koumoundourou_-_Aigaleo_Oros_Koukos_-_Chaidari_-_Egaleo_-_Acropolis_of_Athens_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 8078
     },
     {
       "article": "File:Olympias.1.JPG",
