@@ -2942,16 +2942,16 @@ window.PAGE_IMAGES = {
   ],
   "battle-of-marathon-490-bc": [
     {
-      "article": "File:The trireme Olympias on 23 February 2019.jpg",
-      "credit": "George E. Koronaios",
-      "description": "The reconstructed ancient Athenian trireme Olympias. Flisvos Marina, Paleo Faliro, Attica, Greece.",
-      "file": "The trireme Olympias on 23 February 2019.jpg",
-      "height": 3987,
-      "license": "CC BY-SA 4.0",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_trireme_Olympias_on_23_February_2019.jpg",
-      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/The_trireme_Olympias_on_23_February_2019.jpg/960px-The_trireme_Olympias_on_23_February_2019.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/e/ed/The_trireme_Olympias_on_23_February_2019.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-      "width": 5981
+      "article": "File:Archers frieze Darius 1st Palace Suse Louvre AOD 488 a.jpg",
+      "credit": "Unknown authorUnknown author",
+      "description": "Archers frieze from Darius' palace at Susa. Detail of the beginning of the frieze, left",
+      "file": "Archers frieze Darius 1st Palace Suse Louvre AOD 488 a.jpg",
+      "height": 4098,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Archers_frieze_Darius_1st_Palace_Suse_Louvre_AOD_488_a.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Archers_frieze_Darius_1st_Palace_Suse_Louvre_AOD_488_a.jpg/960px-Archers_frieze_Darius_1st_Palace_Suse_Louvre_AOD_488_a.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/62/Archers_frieze_Darius_1st_Palace_Suse_Louvre_AOD_488_a.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2540
     },
     {
       "article": "File:Marathon, Greece (1).jpg",
@@ -2964,18 +2964,6 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Marathon%2C_Greece_%281%29.jpg/960px-Marathon%2C_Greece_%281%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "url": "https://upload.wikimedia.org/wikipedia/commons/8/80/Marathon%2C_Greece_%281%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 1600
-    },
-    {
-      "article": "File:Grèce. Vue de Sparte Avec le Taygete LCCN2017658135.jpg",
-      "credit": "Photoglob Co., publisher",
-      "description": "Title: Grèce. Vue de Sparte Avec le Taygete Abstract/medium: 1 print : color photochrom ; sheet 17 x 23 cm.",
-      "file": "Grèce. Vue de Sparte Avec le Taygete LCCN2017658135.jpg",
-      "height": 771,
-      "license": "Public domain",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gr%C3%A8ce._Vue_de_Sparte_Avec_le_Taygete_LCCN2017658135.jpg",
-      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Gr%C3%A8ce._Vue_de_Sparte_Avec_le_Taygete_LCCN2017658135.jpg/960px-Gr%C3%A8ce._Vue_de_Sparte_Avec_le_Taygete_LCCN2017658135.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Gr%C3%A8ce._Vue_de_Sparte_Avec_le_Taygete_LCCN2017658135.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-      "width": 1024
     },
     {
       "article": "File:Corinthian helmet 15153 NAMAthens.jpg",
@@ -3002,18 +2990,6 @@ window.PAGE_IMAGES = {
       "width": 800
     },
     {
-      "article": "File:1029 Acropolis of Athens in Greece at night Photo by Giles Laurent.jpg",
-      "credit": "Giles Laurent",
-      "description": "Acropolis of Athens in Greece at night",
-      "file": "1029 Acropolis of Athens in Greece at night Photo by Giles Laurent.jpg",
-      "height": 5760,
-      "license": "CC BY-SA 4.0",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:1029_Acropolis_of_Athens_in_Greece_at_night_Photo_by_Giles_Laurent.jpg",
-      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/1029_Acropolis_of_Athens_in_Greece_at_night_Photo_by_Giles_Laurent.jpg/960px-1029_Acropolis_of_Athens_in_Greece_at_night_Photo_by_Giles_Laurent.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/2/2c/1029_Acropolis_of_Athens_in_Greece_at_night_Photo_by_Giles_Laurent.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-      "width": 8640
-    },
-    {
       "article": "File:Statue of Pheidippides along the Marathon Road.jpg",
       "credit": "The original uploader was Hammer of the Gods27 at English Wikipedia.",
       "description": "Statue of Pheidippides along the Marathon Road.",
@@ -3024,6 +3000,18 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Statue_of_Pheidippides_along_the_Marathon_Road.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
       "url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Statue_of_Pheidippides_along_the_Marathon_Road.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 708
+    },
+    {
+      "article": "File:1029 Acropolis of Athens in Greece at night Photo by Giles Laurent.jpg",
+      "credit": "Giles Laurent",
+      "description": "Acropolis of Athens in Greece at night",
+      "file": "1029 Acropolis of Athens in Greece at night Photo by Giles Laurent.jpg",
+      "height": 5760,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:1029_Acropolis_of_Athens_in_Greece_at_night_Photo_by_Giles_Laurent.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/1029_Acropolis_of_Athens_in_Greece_at_night_Photo_by_Giles_Laurent.jpg/960px-1029_Acropolis_of_Athens_in_Greece_at_night_Photo_by_Giles_Laurent.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/2c/1029_Acropolis_of_Athens_in_Greece_at_night_Photo_by_Giles_Laurent.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 8640
     },
     {
       "article": "File:Athens Marathon 1980-01.jpg",
