@@ -1,1061 +1,301 @@
 {
-  "smallpox-jenner-to-1977__r3": [
+  "first-stone-tools-lomekwi": [
     {
-      "line": "People noticed: milkmaids who had had cowpox never caught smallpox!",
+      "line": "Long, long ago, our ancestors had no knives or tools at all.",
       "queries": [
-        "milkmaid painting",
-        "milking cow painting 18th century",
-        "dairy cow"
+        "Lake Turkana landscape",
+        "Turkana Basin",
+        "East African savanna"
+      ]
+    },
+    {
+      "line": "Someone hit one stone against another, and knocked off a sharp piece!",
+      "queries": [
+        "flint knapping",
+        "knapping stone",
+        "stone flake"
+      ]
+    },
+    {
+      "line": "The sharp stone could cut, like a knife.",
+      "queries": [
+        "Oldowan tool",
+        "Oldowan chopper",
+        "Olduvai stone tool"
+      ]
+    },
+    {
+      "line": "In 2011, scientists took a wrong turn, and found very old stone tools on the ground!",
+      "queries": [
+        "Lomekwi",
+        "Kenya desert dry riverbed",
+        "West Turkana"
+      ]
+    },
+    {
+      "line": "They were made more than three million years ago, the oldest tools ever found!",
+      "queries": [
+        "Lomekwi stone tool",
+        "ancient stone tools museum",
+        "Olduvai Gorge"
+      ]
+    },
+    {
+      "line": "Later, people made better and better tools, like this hand axe.",
+      "queries": [
+        "Acheulean hand axe",
+        "hand axe",
+        "handaxe flint"
       ]
     }
   ],
-  "copernicus-tycho-and-kepler__r3": [
+  "first-dogs-oberkassel-puppy": [
     {
-      "line": "Many people didn’t believe him. The ground doesn’t feel like it’s moving!",
+      "line": "Long ago, there were no dogs, only wild wolves.",
       "queries": [
-        "sunrise over field",
-        "sunrise horizon landscape",
-        "sunset meadow"
+        "gray wolf",
+        "wolf",
+        "grey wolf portrait"
       ]
     },
     {
-      "line": "Every birthday, you have traveled all the way around the Sun!",
+      "line": "Some wolves came close to people’s camps, looking for scraps.",
       "queries": [
-        "birthday cake candles",
-        "birthday cake",
-        "Earth orbit around Sun diagram"
-      ]
-    }
-  ],
-  "age-of-earth-clair-patterson-lead__r3": [
-    {
-      "line": "If the Earth’s whole life were one day, people would arrive just before midnight!",
-      "queries": [
-        "clock midnight",
-        "clock face twelve",
-        "geologic time clock"
-      ]
-    }
-  ],
-  "galvani-frog-legs-volta-battery__r3": [
-    {
-      "line": "Today, batteries power toys, flashlights, phones, and even cars.",
-      "queries": [
-        "AA batteries",
-        "batteries assorted",
-        "battery cells"
-      ]
-    }
-  ],
-  "michael-faraday-electromagnetic-induction-1831__r3": [
-    {
-      "line": "For years he tried, and nothing happened.",
-      "queries": [
-        "Faraday laboratory Royal Institution",
-        "Faraday magnetic laboratory",
-        "Royal Institution laboratory"
-      ]
-    }
-  ],
-  "montgolfier-balloon-flights-1783__r3": [
-    {
-      "line": "Warm air is lighter than cold air, so it floats up, and can lift a balloon.",
-      "queries": [
-        "hot air balloon inflation",
-        "hot air balloon inflating",
-        "hot air balloon envelope inside"
+        "wolf in snow",
+        "wolves forest",
+        "Ice Age camp illustration"
       ]
     },
     {
-      "line": "Today, a burner heats the air in a balloon, so it can float for hours.",
+      "line": "The friendliest ones stayed, and slowly became dogs.",
       "queries": [
-        "hot air balloon burner flame",
-        "hot air balloon burner",
-        "balloon burner fire"
+        "wolf puppy",
+        "dog wolf",
+        "sled dog"
+      ]
+    },
+    {
+      "line": "Long ago in Germany, people buried a puppy with great care.",
+      "queries": [
+        "Oberkassel dog",
+        "Bonn-Oberkassel",
+        "LVR-LandesMuseum Bonn"
+      ]
+    },
+    {
+      "line": "The puppy had been very sick, and people had looked after it.",
+      "queries": [
+        "puppy sleeping",
+        "puppy",
+        "sleeping puppy"
+      ]
+    },
+    {
+      "line": "Dogs have been people’s friends ever since!",
+      "queries": [
+        "dog and child",
+        "dogs",
+        "happy dog"
       ]
     }
   ],
-  "light-bulb-and-war-of-the-currents__r3": [
+  "gobekli-tepe": [
     {
-      "line": "Thomas Edison and his helpers set out to make a light that would last.",
+      "line": "On a hill in Turkey, farmers found big carved stones in their fields.",
       "queries": [
-        "Menlo Park laboratory",
-        "Edison Menlo Park lab Greenfield Village",
-        "Menlo Park laboratory interior"
+        "Göbekli Tepe hill",
+        "Şanlıurfa landscape",
+        "Göbekli Tepe aerial"
       ]
     },
     {
-      "line": "They tried thousands of threads: paper, wood, cotton, grass. Again and again, the bulbs burned out.",
+      "line": "An archaeologist came to look. He stayed and dug for twenty years!",
       "queries": [
-        "bamboo strips",
-        "cotton thread spool",
-        "carbon filament lamp"
-      ]
-    }
-  ],
-  "eiffel-tower-1889-survival__r3": [
-    {
-      "line": "Today, the Eiffel Tower is one of the most famous buildings in the world!",
-      "queries": [
-        "Eiffel Tower night",
-        "Eiffel Tower Champ de Mars",
-        "Eiffel Tower Trocadero"
-      ]
-    }
-  ],
-  "marconi-radio-and-titanic__r3": [
-    {
-      "line": "He sent invisible radio waves farther and farther, over hills and across the sea.",
-      "queries": [
-        "Marconi radio mast 1897",
-        "Marconi wireless station",
-        "Marconi transmitter 1890s"
+        "Göbekli Tepe excavation",
+        "Göbekli Tepe dig",
+        "Göbekli Tepe enclosure"
       ]
     },
     {
-      "line": "Scientists said radio waves could never curve around the round Earth.",
+      "line": "Under the hill were rings of giant stone pillars.",
       "queries": [
-        "ocean horizon",
-        "sea horizon curvature",
-        "Atlantic Ocean horizon"
+        "Göbekli Tepe pillars",
+        "Göbekli Tepe enclosure D",
+        "Göbekli Tepe T-shaped pillar"
       ]
     },
     {
-      "line": "Today, radio waves carry music, phone calls, and Wi-Fi all around us.",
+      "line": "They were carved with foxes, boars, snakes, and birds!",
       "queries": [
-        "radio tower",
-        "cell tower antenna",
-        "transmission tower radio"
+        "Göbekli Tepe fox pillar",
+        "Göbekli Tepe relief",
+        "Göbekli Tepe carving animal"
+      ]
+    },
+    {
+      "line": "They were built more than 11,000 years ago, even before people learned to farm!",
+      "queries": [
+        "Göbekli Tepe pillar 43",
+        "Göbekli Tepe vulture stone",
+        "Göbekli Tepe pillar close"
+      ]
+    },
+    {
+      "line": "It is the oldest temple we know of.",
+      "queries": [
+        "Göbekli Tepe",
+        "Göbekli Tepe roof",
+        "Göbekli Tepe 2019"
       ]
     }
   ],
-  "a-computer-in-every-home__r3": [
+  "first-farmers-wheat": [
     {
-      "line": "Two friends, both named Steve, used chips like this to build a little computer by hand.",
+      "line": "Long ago, people hunted animals and gathered wild plants to eat.",
       "queries": [
-        "Apple I",
-        "Apple I computer",
-        "Apple-1"
+        "hunter-gatherer illustration",
+        "Mesolithic hunters",
+        "hunter gatherers painting"
       ]
     },
     {
-      "line": "A shop ordered fifty! They built them at home, partly in the garage.",
+      "line": "They picked the seeds of wild grasses, like wheat.",
       "queries": [
-        "Steve Jobs family home garage",
-        "Jobs family garage Crist Drive",
-        "2066 Crist Drive"
-      ]
-    }
-  ],
-  "panama-canal-construction__r3": [
-    {
-      "line": "Ships going from one ocean to the other had to sail all the way around South America.",
-      "queries": [
-        "South America map",
-        "Cape Horn route map",
-        "Americas map"
+        "wild wheat",
+        "einkorn wheat",
+        "wild emmer"
       ]
     },
     {
-      "line": "But in Panama, only a thin strip of land separates the two oceans.",
+      "line": "Then people started planting the seeds themselves. They were the first farmers!",
       "queries": [
-        "Panama location map",
-        "Isthmus of Panama satellite",
-        "Panama Canal location map"
-      ]
-    }
-  ],
-  "goddard-rocket-cabbage-field-1926__r3": [
-    {
-      "line": "Let go of a blown-up balloon, and it zooms away as the air rushes out.",
-      "queries": [
-        "balloon",
-        "rubber balloon",
-        "balloons"
+        "einkorn field",
+        "wheat field",
+        "Neolithic sickle"
       ]
     },
     {
-      "line": "A rocket works the same way: hot gas rushes out the back, and the rocket shoots forward!",
+      "line": "They tamed animals too: goats, sheep, cows, and pigs.",
       "queries": [
-        "rocket engine test",
-        "rocket engine exhaust",
-        "rocket launch flame"
+        "goats herd",
+        "sheep and goats",
+        "aurochs illustration"
+      ]
+    },
+    {
+      "line": "In other places, people learned to grow rice, corn, and potatoes.",
+      "queries": [
+        "rice paddy",
+        "teosinte maize",
+        "corn cobs"
+      ]
+    },
+    {
+      "line": "With farms, people could live in villages, and later, cities!",
+      "queries": [
+        "Çatalhöyük",
+        "Neolithic village reconstruction",
+        "Skara Brae"
       ]
     }
   ],
-  "captain-cook-transit-of-venus-and-tupaia__r3": [
+  "stonehenge": [
     {
-      "line": "Tupaia joined the ship, and guided it to islands no one else on board knew.",
+      "line": "In England stands Stonehenge, a giant ring of huge stones.",
       "queries": [
-        "Raiatea",
-        "Society Islands",
-        "Huahine"
+        "Stonehenge",
+        "Stonehenge aerial",
+        "Stonehenge sunset"
       ]
     },
     {
-      "line": "In New Zealand, Tupaia could talk with the Māori people. Their languages were alike!",
+      "line": "It was built about 5,000 years ago, by people with no machines and no metal tools.",
       "queries": [
-        "Māori waka",
-        "waka taua",
-        "New Zealand coast Tolaga Bay"
+        "Stonehenge stones close",
+        "Stonehenge trilithon",
+        "Stonehenge 2007"
       ]
     },
     {
-      "line": "His people had been finding islands across the ocean for thousands of years.",
+      "line": "Some stones came from mountains far away, in Wales.",
       "queries": [
-        "Polynesian voyaging canoe",
-        "double hulled canoe sailing",
-        "Polynesian navigation"
-      ]
-    }
-  ],
-  "how-big-is-the-sky": [
-    {
-      "line": "Long ago, people thought the sky was a big dome over a flat Earth.",
-      "queries": [
-        "Flammarion engraving",
-        "flat earth dome illustration",
-        "Babylonian map of the world"
+        "Preseli Hills",
+        "Carn Menyn",
+        "Preseli bluestone outcrop"
       ]
     },
     {
-      "line": "Later, people learned the Earth is a ball, with the Sun, Moon, and stars going around it.",
+      "line": "People dragged them on wooden sledges, pulled with ropes.",
       "queries": [
-        "Ptolemaic system",
-        "geocentric model",
-        "armillary sphere"
+        "moving megalith experiment",
+        "megalith sledge rollers",
+        "stone dragging experiment"
       ]
     },
     {
-      "line": "Then Copernicus said: the Earth goes around the Sun!",
+      "line": "On the longest day of the year, the Sun rises right over one stone.",
       "queries": [
-        "heliocentric model Copernicus",
-        "Copernicus heliocentric diagram",
-        "solar system orrery"
+        "Stonehenge summer solstice sunrise",
+        "Stonehenge sunrise",
+        "Heel Stone Stonehenge"
       ]
     },
     {
-      "line": "With a telescope, people saw that the stars are other suns, very, very far away.",
+      "line": "People still gather there to watch the sunrise!",
       "queries": [
-        "Milky Way night sky",
-        "Milky Way stars",
-        "starfield"
-      ]
-    },
-    {
-      "line": "Then they found that our Milky Way is just one of many galaxies!",
-      "queries": [
-        "Andromeda Galaxy",
-        "spiral galaxy",
-        "galaxies Hubble deep field"
-      ]
-    },
-    {
-      "line": "Every time we look closer, the universe turns out to be even bigger!",
-      "queries": [
-        "Hubble Ultra Deep Field",
-        "Hubble Deep Field",
-        "JWST deep field"
+        "Stonehenge solstice crowd",
+        "Stonehenge summer solstice",
+        "Stonehenge visitors"
       ]
     }
   ],
-  "bruno-stars-are-suns-exoplanets": [
+  "invention-of-writing-sumer": [
     {
-      "line": "Long ago, a man named Giordano Bruno had a big idea.",
+      "line": "Long ago, in one of the first cities in the world, people needed to keep track of things.",
       "queries": [
-        "Giordano Bruno statue Campo de Fiori",
-        "Campo de' Fiori Bruno",
-        "Giordano Bruno monument"
+        "Uruk",
+        "Uruk ruins",
+        "Mesopotamia map"
       ]
     },
     {
-      "line": "He said: every star is a sun, like ours!",
+      "line": "How many sheep? How much grain? It was too much to remember!",
       "queries": [
-        "starry night sky",
-        "stars night sky",
-        "night sky stars Milky Way"
+        "sheep flock",
+        "barley field",
+        "barley"
       ]
     },
     {
-      "line": "Maybe they have planets, and maybe living things too!",
+      "line": "First, they used little clay tokens to count.",
       "queries": [
-        "exoplanet artist impression",
-        "exoplanet illustration",
-        "planet orbiting star artist"
+        "clay tokens Mesopotamia",
+        "accounting tokens Susa",
+        "Mesopotamian clay tokens"
       ]
     },
     {
-      "line": "Planets are too small and dark to see around faraway stars.",
+      "line": "Then they pressed marks into soft clay with a reed. It was the first writing!",
       "queries": [
-        "telescope night observatory",
-        "observatory dome night",
-        "telescope"
+        "proto-cuneiform tablet",
+        "Uruk tablet",
+        "cuneiform tablet"
       ]
     },
     {
-      "line": "In 1995, astronomers saw a star wobble. A planet was pulling it!",
+      "line": "Later, their writing turned into wedge-shaped marks called cuneiform.",
       "queries": [
-        "51 Pegasi b",
-        "Haute-Provence Observatory",
-        "radial velocity exoplanet diagram"
+        "cuneiform",
+        "cuneiform tablet close up",
+        "cuneiform script"
       ]
     },
     {
-      "line": "Now we know of thousands of planets around other stars!",
+      "line": "With writing, people could remember things forever. That is where history begins!",
       "queries": [
-        "Kepler exoplanets illustration",
-        "TRAPPIST-1 planets",
-        "exoplanets artist concept"
-      ]
-    }
-  ],
-  "galileo-on-trial-1633": [
-    {
-      "line": "With his telescope, Galileo saw that the Earth goes around the Sun.",
-      "queries": [
-        "Galileo telescope",
-        "Galileo's telescopes Florence",
-        "Galileo telescope museum"
-      ]
-    },
-    {
-      "line": "But powerful people said the Earth stood still in the middle of everything.",
-      "queries": [
-        "geocentric model",
-        "Ptolemaic universe",
-        "Cellarius geocentric"
-      ]
-    },
-    {
-      "line": "Galileo wrote a book anyway, about the moving Earth.",
-      "queries": [
-        "Galileo Dialogue 1632",
-        "Dialogo sopra i due massimi sistemi",
-        "Galileo Dialogue frontispiece"
-      ]
-    },
-    {
-      "line": "He was put on trial in Rome, and made to say he was wrong.",
-      "queries": [
-        "Galileo before the Holy Office",
-        "Galileo trial painting",
-        "Galileo facing the Roman Inquisition"
-      ]
-    },
-    {
-      "line": "A story says he whispered: \"And yet it moves!\"",
-      "queries": [
-        "Earth from space",
-        "Earth rotating",
-        "Earth globe"
-      ]
-    },
-    {
-      "line": "Today, everyone knows Galileo was right.",
-      "queries": [
-        "Galileo statue Uffizi",
-        "Galileo Galilei statue",
-        "Galileo tomb Santa Croce"
-      ]
-    }
-  ],
-  "hubble-andromeda-var-1923": [
-    {
-      "line": "Through telescopes, people saw fuzzy spirals in the sky.",
-      "queries": [
-        "Andromeda Galaxy",
-        "Andromeda galaxy amateur",
-        "M31"
-      ]
-    },
-    {
-      "line": "Were they little clouds nearby, or something much bigger, far away?",
-      "queries": [
-        "Whirlpool Galaxy",
-        "M51 Whirlpool",
-        "spiral nebula drawing Rosse"
-      ]
-    },
-    {
-      "line": "Henrietta Leavitt found stars that blink like a slow heartbeat, which tell how far away they are.",
-      "queries": [
-        "Cepheid variable star",
-        "Harvard computers glass plates",
-        "Harvard College Observatory plate"
-      ]
-    },
-    {
-      "line": "Edwin Hubble found one of those stars in the Andromeda spiral.",
-      "queries": [
-        "Hooker Telescope Mount Wilson",
-        "Mount Wilson Observatory",
-        "100-inch Hooker telescope"
-      ]
-    },
-    {
-      "line": "He was so excited, he wrote \"VAR!\" on his photo.",
-      "queries": [
-        "Hubble VAR plate",
-        "Hubble Andromeda plate 1923",
-        "Hubble VAR!"
-      ]
-    },
-    {
-      "line": "The spiral was a whole other galaxy, with billions of stars!",
-      "queries": [
-        "Andromeda galaxy Hubble",
-        "galaxies",
-        "Hubble galaxy image"
-      ]
-    }
-  ],
-  "first-photo-of-a-black-hole-2019": [
-    {
-      "line": "A black hole pulls so hard that not even light can escape!",
-      "queries": [
-        "black hole artist impression",
-        "black hole illustration",
-        "black hole simulation"
-      ]
-    },
-    {
-      "line": "That makes black holes almost impossible to see.",
-      "queries": [
-        "galaxy M87",
-        "M87 jet Hubble",
-        "Messier 87"
-      ]
-    },
-    {
-      "line": "Scientists joined telescopes all over the world, to make one giant Earth-sized telescope!",
-      "queries": [
-        "Atacama Large Millimeter Array",
-        "Event Horizon Telescope map",
-        "South Pole Telescope"
-      ]
-    },
-    {
-      "line": "They all looked at the same spot, at the same time.",
-      "queries": [
-        "James Clerk Maxwell Telescope",
-        "Submillimeter Array Mauna Kea",
-        "IRAM 30m telescope"
-      ]
-    },
-    {
-      "line": "They put all the pieces together, for two whole years.",
-      "queries": [
-        "hard drives",
-        "data center",
-        "supercomputer"
-      ]
-    },
-    {
-      "line": "In 2019, the world saw the first photo of a black hole!",
-      "queries": [
-        "Black hole M87",
-        "M87 black hole Event Horizon Telescope",
-        "first image of a black hole"
-      ]
-    }
-  ],
-  "compass-and-earth-magnet": [
-    {
-      "line": "Long ago in China, people found a stone that pulled on iron.",
-      "queries": [
-        "lodestone",
-        "magnetite lodestone",
-        "lodestone iron nails"
-      ]
-    },
-    {
-      "line": "A needle rubbed on it always pointed north and south!",
-      "queries": [
-        "Chinese compass",
-        "south-pointing spoon Han",
-        "luopan compass"
-      ]
-    },
-    {
-      "line": "Sailors used compasses to find their way, even in fog and clouds.",
-      "queries": [
-        "ship compass",
-        "mariner compass",
-        "antique ship compass"
-      ]
-    },
-    {
-      "line": "But why did the needle point north? A doctor named William Gilbert made a little Earth out of magnet stone.",
-      "queries": [
-        "De Magnete",
-        "Gilbert terrella",
-        "De Magnete 1600 title page"
-      ]
-    },
-    {
-      "line": "He found out: the whole Earth is a giant magnet!",
-      "queries": [
-        "Earth magnetic field diagram",
-        "magnetosphere",
-        "bar magnet iron filings"
-      ]
-    },
-    {
-      "line": "Near the poles, the Earth’s magnet helps make the northern lights!",
-      "queries": [
-        "aurora borealis",
-        "northern lights",
-        "aurora"
-      ]
-    }
-  ],
-  "inside-the-earth-inge-lehmann": [
-    {
-      "line": "The Earth is hot inside. Volcanoes show it!",
-      "queries": [
-        "lava flow",
-        "volcano lava",
-        "Kilauea lava"
-      ]
-    },
-    {
-      "line": "Nobody can dig deep enough to see the middle of the Earth.",
-      "queries": [
-        "Kola Superdeep Borehole",
-        "mine shaft deep",
-        "drilling rig"
-      ]
-    },
-    {
-      "line": "But earthquakes send waves through the whole Earth, like ripples in a pond.",
-      "queries": [
-        "ripples water",
-        "water ripples stone",
-        "pond ripples"
-      ]
-    },
-    {
-      "line": "Machines called seismographs record the waves all around the world.",
-      "queries": [
-        "seismograph",
-        "seismogram",
-        "seismometer drum"
-      ]
-    },
-    {
-      "line": "Inge Lehmann studied the waves, and found a hidden solid ball at the center!",
-      "queries": [
-        "Earth inner core diagram",
-        "Earth layers",
-        "Earth cutaway"
-      ]
-    },
-    {
-      "line": "The Earth has layers, like a peach: a skin, the fruit, and a pit in the middle!",
-      "queries": [
-        "Earth structure layers",
-        "peach cut in half",
-        "Earth interior cross section"
-      ]
-    }
-  ],
-  "ice-ages-louis-agassiz": [
-    {
-      "line": "Giant boulders sit alone in fields, far from where they came from.",
-      "queries": [
-        "glacial erratic",
-        "erratic boulder field",
-        "Big Rock erratic"
-      ]
-    },
-    {
-      "line": "How did they get there?",
-      "queries": [
-        "erratic boulder forest",
-        "glacial erratic boulder",
-        "erratic stone meadow"
-      ]
-    },
-    {
-      "line": "In Switzerland, people saw that glaciers carry big rocks and scratch the ground.",
-      "queries": [
-        "glacier Switzerland",
-        "Aletsch Glacier",
-        "glacial striations"
-      ]
-    },
-    {
-      "line": "Louis Agassiz said: long ago, giant sheets of ice covered the land!",
-      "queries": [
-        "ice sheet Greenland",
-        "Greenland ice sheet",
-        "Antarctic ice sheet"
-      ]
-    },
-    {
-      "line": "He lived in a hut on a glacier, to prove that ice slowly moves.",
-      "queries": [
-        "Unteraar Glacier",
-        "Hôtel des Neuchâtelois",
-        "glacier hut"
-      ]
-    },
-    {
-      "line": "In the Ice Age, woolly mammoths walked on the cold land!",
-      "queries": [
-        "woolly mammoth",
-        "woolly mammoth illustration",
-        "mammoth reconstruction"
-      ]
-    }
-  ],
-  "first-weather-forecast-fitzroy": [
-    {
-      "line": "Long ago, nobody knew what the weather would be tomorrow.",
-      "queries": [
-        "storm clouds",
-        "dark storm clouds",
-        "thunderstorm clouds"
-      ]
-    },
-    {
-      "line": "Storms caught ships at sea, and wrecked them.",
-      "queries": [
-        "ship storm painting",
-        "shipwreck storm painting",
-        "stormy sea ship"
-      ]
-    },
-    {
-      "line": "Captain Robert FitzRoy wanted to warn sailors before a storm came.",
-      "queries": [
-        "FitzRoy barometer",
-        "Admiral FitzRoy barometer",
-        "barometer antique"
-      ]
-    },
-    {
-      "line": "Weather stations sent him messages by telegraph every morning.",
-      "queries": [
-        "telegraph key",
-        "Victorian telegraph",
-        "telegraph instrument"
-      ]
-    },
-    {
-      "line": "He drew weather maps, and made the first weather forecast!",
-      "queries": [
-        "weather map",
-        "synoptic chart",
-        "old weather map"
-      ]
-    },
-    {
-      "line": "Today, forecasters use satellites to tell us if it will rain or shine.",
-      "queries": [
-        "weather satellite image",
-        "hurricane satellite",
-        "weather forecast map"
-      ]
-    }
-  ],
-  "robert-hooke-cells-1665": [
-    {
-      "line": "Robert Hooke built a microscope to look at tiny things.",
-      "queries": [
-        "Hooke microscope",
-        "Robert Hooke microscope Micrographia",
-        "antique microscope"
-      ]
-    },
-    {
-      "line": "He drew everything he saw, like a flea, giant-sized!",
-      "queries": [
-        "Hooke flea",
-        "Micrographia flea",
-        "Hooke flea drawing"
-      ]
-    },
-    {
-      "line": "Then he looked at a thin slice of cork.",
-      "queries": [
-        "cork",
-        "cork oak bark",
-        "wine corks"
-      ]
-    },
-    {
-      "line": "It was full of tiny boxes, like little rooms. He called them cells!",
-      "queries": [
-        "Hooke cork cells",
-        "Micrographia cork",
-        "cork cells microscope"
-      ]
-    },
-    {
-      "line": "Later, people found that all living things are made of cells.",
-      "queries": [
-        "plant cells microscope",
-        "onion cells",
-        "cells microscope"
-      ]
-    },
-    {
-      "line": "Your body is made of trillions of tiny cells!",
-      "queries": [
-        "red blood cells",
-        "human cells microscope",
-        "blood cells"
-      ]
-    }
-  ],
-  "mendel-peas-and-dna": [
-    {
-      "line": "Why do children look like their parents, but not exactly?",
-      "queries": [
-        "family hands",
-        "mother and child hands",
-        "family silhouette"
-      ]
-    },
-    {
-      "line": "A monk named Gregor Mendel grew peas in his garden to find out.",
-      "queries": [
-        "Mendel garden Brno",
-        "Mendel monastery Brno",
-        "pea plants garden"
-      ]
-    },
-    {
-      "line": "He crossed tall pea plants with short ones.",
-      "queries": [
-        "pea plant flowers",
-        "pea plants",
-        "Pisum sativum"
-      ]
-    },
-    {
-      "line": "Their children were all tall. But some grandchildren were short again!",
-      "queries": [
-        "pea pods",
-        "green peas pod",
-        "peas"
-      ]
-    },
-    {
-      "line": "He found rules for how living things pass on their features.",
-      "queries": [
-        "Mendel peas diagram",
-        "Mendelian inheritance",
-        "Punnett square"
-      ]
-    },
-    {
-      "line": "Today we know the instructions are in DNA, a twisty ladder in our cells!",
-      "queries": [
-        "DNA double helix",
-        "DNA model",
-        "DNA structure"
-      ]
-    }
-  ],
-  "william-harvey-heart-1628": [
-    {
-      "line": "Put your hand on your chest. Can you feel your heart beating?",
-      "queries": [
-        "heart anatomy illustration",
-        "human heart",
-        "stethoscope"
-      ]
-    },
-    {
-      "line": "Long ago, doctors thought blood was made in the body and then used up.",
-      "queries": [
-        "Galen",
-        "Galen anatomy manuscript",
-        "medieval anatomy drawing"
-      ]
-    },
-    {
-      "line": "A doctor named William Harvey studied hearts, and saw that the heart is a pump.",
-      "queries": [
-        "William Harvey De Motu Cordis",
-        "De Motu Cordis",
-        "William Harvey portrait"
-      ]
-    },
-    {
-      "line": "He worked out that the heart pumps too much blood for it to be used up.",
-      "queries": [
-        "heart pump diagram",
-        "blood circulation diagram",
-        "circulatory system"
-      ]
-    },
-    {
-      "line": "With a band on someone’s arm, he showed blood flows only one way, back to the heart.",
-      "queries": [
-        "Harvey arm veins experiment",
-        "De Motu Cordis veins",
-        "forearm veins"
-      ]
-    },
-    {
-      "line": "The same blood goes around and around your body, all day long!",
-      "queries": [
-        "circulatory system diagram",
-        "arteries and veins",
-        "blood vessels"
-      ]
-    }
-  ],
-  "pasteur-swan-neck-flasks": [
-    {
-      "line": "Leave soup out for a few days, and it gets full of germs.",
-      "queries": [
-        "bowl of soup",
-        "soup bowl",
-        "broth"
-      ]
-    },
-    {
-      "line": "Long ago, people thought germs just popped up out of nothing.",
-      "queries": [
-        "bacteria microscope",
-        "bacteria colonies petri dish",
-        "microbes"
-      ]
-    },
-    {
-      "line": "Louis Pasteur boiled some broth in flasks with long, bendy necks.",
-      "queries": [
-        "swan neck flask",
-        "Pasteur flask",
-        "Pasteur swan-neck flask"
-      ]
-    },
-    {
-      "line": "Germs from the air got stuck in the bend, and the broth stayed clear!",
-      "queries": [
-        "Pasteur flask Institut Pasteur",
-        "Pasteur experiment flasks",
-        "swan neck flask experiment"
-      ]
-    },
-    {
-      "line": "When he broke the neck, germs got in, and the broth went cloudy.",
-      "queries": [
-        "laboratory glassware",
-        "flask broth cloudy",
-        "Pasteur laboratory"
-      ]
-    },
-    {
-      "line": "So germs come from other germs. That’s why we keep food covered and clean!",
-      "queries": [
-        "refrigerator food",
-        "covered food",
-        "milk bottles"
-      ]
-    }
-  ],
-  "world-wide-web-1989": [
-    {
-      "line": "Computers were connected by the internet, but finding things was very hard.",
-      "queries": [
-        "1980s computer terminal",
-        "old computer terminal",
-        "VT100 terminal"
-      ]
-    },
-    {
-      "line": "At a big science lab, scientists from all over the world needed to share their work.",
-      "queries": [
-        "CERN",
-        "CERN Meyrin",
-        "CERN Globe of Science"
-      ]
-    },
-    {
-      "line": "Tim Berners-Lee had an idea: click on a word, and jump to another page!",
-      "queries": [
-        "hyperlink",
-        "web page link",
-        "computer mouse click"
-      ]
-    },
-    {
-      "line": "He made the first website, on a computer with a sign: DO NOT TURN OFF!",
-      "queries": [
-        "first web server NeXT",
-        "NeXT computer CERN",
-        "first web server"
-      ]
-    },
-    {
-      "line": "His lab gave the web to everyone, for free.",
-      "queries": [
-        "world wide web",
-        "www",
-        "internet globe"
-      ]
-    },
-    {
-      "line": "Today, billions of people use the web every day!",
-      "queries": [
-        "web browser",
-        "laptop browsing",
-        "tablet computer"
-      ]
-    }
-  ],
-  "ice-king-frederic-tudor": [
-    {
-      "line": "Long ago, there were no fridges. In hot places, nobody had ever had ice!",
-      "queries": [
-        "tropical beach Caribbean",
-        "Martinique",
-        "palm trees beach"
-      ]
-    },
-    {
-      "line": "A man named Frederic Tudor said: let’s take ice from frozen ponds to hot places!",
-      "queries": [
-        "frozen pond",
-        "frozen lake winter",
-        "Fresh Pond Cambridge"
-      ]
-    },
-    {
-      "line": "People laughed. His first ice melted!",
-      "queries": [
-        "melting ice",
-        "ice melting",
-        "melting ice cubes"
-      ]
-    },
-    {
-      "line": "He learned to pack the ice in sawdust, so it stayed frozen.",
-      "queries": [
-        "sawdust",
-        "ice blocks sawdust icehouse",
-        "icehouse"
-      ]
-    },
-    {
-      "line": "Workers cut giant blocks of ice from frozen ponds every winter.",
-      "queries": [
-        "ice harvesting",
-        "ice cutting pond",
-        "ice harvest 19th century"
-      ]
-    },
-    {
-      "line": "People kept food cold in iceboxes. Later came the fridge!",
-      "queries": [
-        "icebox antique",
-        "antique icebox",
-        "ice box wooden"
-      ]
-    }
-  ],
-  "ford-model-t-assembly-line": [
-    {
-      "line": "Long ago, cars were built slowly, one at a time, so only rich people had them.",
-      "queries": [
-        "early automobile 1905",
-        "antique car 1900s",
-        "horse and buggy"
-      ]
-    },
-    {
-      "line": "Henry Ford made a simple, strong car called the Model T.",
-      "queries": [
-        "Ford Model T",
-        "Model T Ford",
-        "1910 Ford Model T"
-      ]
-    },
-    {
-      "line": "He wanted to build cars much faster, so more people could have one.",
-      "queries": [
-        "Highland Park Ford Plant",
-        "Ford factory 1913",
-        "Ford Highland Park"
-      ]
-    },
-    {
-      "line": "On his assembly line, the cars moved past the workers. Each worker did one job.",
-      "queries": [
-        "Ford assembly line 1913",
-        "Model T assembly line",
-        "assembly line 1913"
-      ]
-    },
-    {
-      "line": "A car was finished every few minutes, and cars got much cheaper!",
-      "queries": [
-        "Model T assembly line",
-        "Ford Model T production",
-        "Model T cars"
-      ]
-    },
-    {
-      "line": "Soon, families everywhere could go for a drive!",
-      "queries": [
-        "Model T family",
-        "Ford Model T touring",
-        "vintage car road trip"
-      ]
-    }
-  ],
-  "leonardo-da-vinci-flying-machines": [
-    {
-      "line": "Leonardo da Vinci was a painter, inventor, and scientist, all at once.",
-      "queries": [
-        "Leonardo da Vinci self-portrait",
-        "Leonardo da Vinci statue",
-        "Leonardo notebook"
-      ]
-    },
-    {
-      "line": "He filled notebooks with drawings, and wrote backwards, like in a mirror!",
-      "queries": [
-        "Leonardo notebook mirror writing",
-        "Codex Leicester",
-        "Leonardo da Vinci manuscript"
-      ]
-    },
-    {
-      "line": "He watched birds for years, to learn how they fly.",
-      "queries": [
-        "Codex on the Flight of Birds",
-        "bird flight",
-        "birds flying"
-      ]
-    },
-    {
-      "line": "He drew flying machines with giant wings, like a bat’s.",
-      "queries": [
-        "Leonardo flying machine",
-        "Leonardo ornithopter",
-        "Leonardo da Vinci flying machine model"
-      ]
-    },
-    {
-      "line": "He also drew a parachute, shaped like a pyramid.",
-      "queries": [
-        "Leonardo parachute",
-        "Leonardo da Vinci parachute drawing",
-        "Leonardo parachute model"
-      ]
-    },
-    {
-      "line": "500 years later, a skydiver built his parachute and jumped. It worked!",
-      "queries": [
-        "parachute sky",
-        "parachute",
-        "skydiver parachute"
+        "Epic of Gilgamesh tablet",
+        "cuneiform tablets museum",
+        "clay tablets library"
       ]
     }
   ]
