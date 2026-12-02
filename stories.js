@@ -60,15 +60,20 @@ window.STORIES = [
     "imageArticles": [],
     "kids": [
       "Long ago, people thought the sky was a big dome over a flat Earth.",
-      "Later, people learned the Earth is a ball, with the Sun, Moon, and stars going around it.",
+      "Then the Greeks saw Earth’s round shadow on the Moon. The Earth is a ball!",
+      "People thought the Sun, Moon, and stars all went around the Earth.",
       "Then Copernicus said: the Earth goes around the Sun!",
-      "With a telescope, people saw that the stars are other suns, very, very far away.",
+      "With a telescope, Galileo saw that the Milky Way is made of countless stars.",
+      "The stars are other suns, so far away their light takes years to reach us!",
       "Then they found that our Milky Way is just one of many galaxies!",
       "Every time we look closer, the universe turns out to be even bigger!"
     ],
     "kidPictures": [
       [
         "File:FlammarionWoodcut.jpg"
+      ],
+      [
+        "File:Lunar eclipse of 2017 August 7 Kuwait.jpg"
       ],
       [
         "File:Cellarius ptolemaic system.jpg"
@@ -80,19 +85,14 @@ window.STORIES = [
         "File:036 Milky Way during Perseids seen from Oeschinensee with water reflections Photo by Giles Laurent.jpg"
       ],
       [
+        "File:The bright star Alpha Centauri and its surroundings.jpg"
+      ],
+      [
         "File:Andromeda Galaxy (with h-alpha).jpg"
       ],
       [
         "File:Hubble ultra deep field.jpg"
       ]
-    ],
-    "story": [
-      "Look up on a clear night and the sky looks like a great dark bowl, sprinkled with lights, turning slowly over our heads. For most of history, that is what people thought it was. Many ancient peoples, in Mesopotamia, Egypt and elsewhere, imagined the sky as a dome, not very far above the flat Earth, with the stars fixed onto it like lamps.",
-      "The ancient Greeks worked out that the Earth is a ball: during an eclipse of the Moon, they saw that its shadow on the Moon is always round. Most of them believed the Earth sat still in the middle of everything, with the Sun, Moon, planets and stars carried around it on giant invisible spheres, like layers of an onion. One Greek astronomer, Aristarchus, suggested more than 2,200 years ago that the Sun was in the middle instead, but hardly anyone agreed.",
-      "In 1543, Nicolaus Copernicus brought back that idea: the Earth is just one of the planets, going around the Sun. Then, in 1610, Galileo pointed one of the first telescopes at the sky. He saw that the hazy band of the Milky Way was made of countless faint stars, far more than anyone had imagined. Some thinkers began to wonder: are the stars other suns, very far away?",
-      "They are. But they are so far away that measuring the distance to even one took two more centuries. In 1838, a German astronomer, Friedrich Bessel, finally did it, for a star called 61 Cygni. Its light takes about eleven years to reach us, even though light could go around the Earth seven times in one second. The stars were not lamps on a dome, but suns scattered across unimaginable space.",
-      "Then, in the 1920s, astronomers discovered that our whole Milky Way, with its hundreds of billions of stars, is just one galaxy. The faint, fuzzy patches some telescopes showed were other galaxies, each with billions of stars of its own, millions of light years away. Today, astronomers think there are hundreds of billions of galaxies, perhaps even more.",
-      "So every time people looked more carefully, the sky turned out to be bigger. The cozy dome above a flat Earth became a universe so vast that nobody has found its edge. And astronomers are still looking."
     ],
     "title": "How Big Is the Sky?",
     "chapter": "Stars and Planets",
@@ -103,6 +103,16 @@ window.STORIES = [
         "title": "History of astronomy",
         "url": "https://en.wikipedia.org/wiki/History_of_astronomy"
       }
+    ],
+    "grown": [
+      "Look up on a clear night and the sky looks like a great dark bowl, sprinkled with lights, turning slowly over our heads. For most of history, that is what people thought it was. Many ancient peoples, in Mesopotamia, Egypt and elsewhere, imagined the sky as a dome, not very far above a flat Earth, with the stars fixed onto it like lamps.",
+      "The ancient Greeks worked out that the Earth is a ball. During an eclipse of the Moon, the Earth’s shadow slides across the Moon, and its edge is always curved, whichever way the Earth is turned. Only a ball casts a round shadow from every side.",
+      "Most Greeks believed the Earth sat still in the middle of everything, with the Sun, Moon, planets and stars carried around it on giant invisible spheres, like layers of an onion. One astronomer, Aristarchus, suggested more than 2,200 years ago that the Sun was in the middle instead, but hardly anyone agreed.",
+      "In 1543, Nicolaus Copernicus brought that idea back: the Earth is just one of the planets, going around the Sun. It took more than a century for most astronomers to accept it.",
+      "In 1610, Galileo pointed one of the first telescopes at the sky. He saw that the hazy band of the Milky Way was made of countless faint stars, far more than anyone had imagined. Some thinkers began to wonder: are the stars other suns, very far away?",
+      "They are. But they are so far away that measuring the distance to even one took two more centuries. In 1838, a German astronomer, Friedrich Bessel, finally did it, for a star called 61 Cygni. Its light takes about eleven years to reach us, even though light could go around the Earth seven times in one second.",
+      "In the 1920s, astronomers discovered that our whole Milky Way, with its hundreds of billions of stars, is just one galaxy. The faint, fuzzy patches some telescopes showed were other galaxies, each with billions of stars of its own, millions of light years away.",
+      "Today, astronomers think there are hundreds of billions of galaxies, perhaps more. So every time people looked more carefully, the sky turned out to be bigger. The cozy dome above a flat Earth became a universe so vast that nobody has found its edge."
     ]
   },
   {
@@ -112,20 +122,15 @@ window.STORIES = [
     "year": 1543,
     "when": "1543–1609",
     "kids": [
+      "Planets wander across the sky. Sometimes Mars even turns around and goes backwards!",
       "Long ago, people thought the Sun and planets went around the Earth.",
       "Copernicus said: no, the Earth goes around the Sun!",
       "Many people didn’t believe him. The ground doesn’t feel like it’s moving!",
       "Tycho Brahe, a man with a metal nose, measured the planets night after night.",
-      "Kepler used Tycho’s numbers, and showed the planets really do go around the Sun.",
+      "A king gave Tycho a whole island, where he built giant tools to measure the sky.",
+      "Kepler used Tycho’s numbers. For years, he tried to fit Mars into a circle. It never fit!",
+      "At last he found it: planets go around the Sun in stretched circles!",
       "Every birthday, you have traveled all the way around the Sun!"
-    ],
-    "story": [
-      "For thousands of years, the sky had a puzzle in it. The stars wheeled smoothly around the Earth every night, but the planets didn’t. Mars, for example, would drift one way across the stars for months, then slow down, go backwards for a while, and then turn forward again.",
-      "Most astronomers believed everything circled the Earth, so to explain those backwards loops they added smaller circles on top of bigger circles, until the whole system was a tangle. In 1543, a Polish astronomer named Nicolaus Copernicus published a book with a bold idea: what if the Sun is in the middle, and the Earth is just one of the planets going around it? Then the backwards loops are simply what you see when the Earth overtakes a slower planet, the way a car you pass on a highway seems to slip backwards.",
-      "It was a simpler idea, but it still didn’t predict the planets very well, and many people didn’t believe it. Someone had to measure the sky more carefully than ever before. That person was Tycho Brahe, a Danish nobleman with a metal nose: he had lost part of his real one in a sword fight as a young man. The king gave him an entire island, and there Tycho built an observatory with giant measuring instruments, years before telescopes were invented. For twenty years, he and his assistants measured the planets night after night, more accurately than anyone in history.",
-      "Near the end of his life, Tycho hired a brilliant young mathematician named Johannes Kepler. When Tycho died in 1601, Kepler got his precious records. He set out to find the path of Mars, and it took him years. Every time he tried a circle, his predictions missed Tycho’s measurements by a tiny amount, less than the width of a thumbnail held at arm’s length. Kepler trusted Tycho’s numbers, so he kept going.",
-      "At last he found the answer: planets travel around the Sun in ellipses, stretched-out circles, moving faster when they are close to the Sun and slower when they are far away. Suddenly everything fitted. Copernicus had moved the Sun to the middle, Tycho had measured the sky, and Kepler had found the shape of the planets’ paths. A few decades later, Isaac Newton would explain why.",
-      "Today we know that the Earth goes once around the Sun every year, at about 30 kilometers every second, though we never feel it. So on every birthday, you have travelled all the way around the Sun once more."
     ],
     "connectsTo": [
       "galileo-moons-of-jupiter-1610",
@@ -146,6 +151,9 @@ window.STORIES = [
     ],
     "kidPictures": [
       [
+        "File:Apparent retrograde motion of Mars in 2003-frame-78.png"
+      ],
+      [
         "File:1660 illustration of Claudius Ptolemy's geocentric model of the Universe.jpg"
       ],
       [
@@ -158,11 +166,28 @@ window.STORIES = [
         "File:Tycho Brahe.JPG"
       ],
       [
+        "File:Uraniborgskiss 90.jpg"
+      ],
+      [
         "File:OSIRIS Mars true color.jpg"
+      ],
+      [
+        "File:Kepler 2nd Law Ellipse.png"
       ],
       [
         "File:Italy - birthday cake with candles 5.jpg"
       ]
+    ],
+    "grown": [
+      "For thousands of years, the sky had a puzzle in it. The stars wheeled smoothly around the Earth every night, but the planets didn’t. Mars, for example, would drift one way across the stars for months, then slow down, go backwards for a while, and then turn forward again. Photographs taken over many weeks show it making a loop.",
+      "Most astronomers believed everything circled the Earth. To explain the backwards loops, they added smaller circles on top of bigger circles, until the whole system was a tangle.",
+      "In 1543, a Polish astronomer named Nicolaus Copernicus published a book with a bold idea: the Sun is in the middle, and the Earth is just one of the planets going around it. Then the backwards loops are simply what you see when the Earth overtakes a slower planet, the way a car you pass on a highway seems to slip backwards.",
+      "It was a simpler idea, but it still didn’t predict the planets very well, and many people didn’t believe it. If the Earth spins and races around the Sun, why don’t we feel it, or fall off? Someone had to measure the sky more carefully than ever before.",
+      "That person was Tycho Brahe, a Danish nobleman with a metal nose: he had lost part of his real one in a sword fight as a young man.",
+      "The king of Denmark gave Tycho an entire island, and there he built an observatory with giant measuring instruments, years before telescopes were invented. For twenty years, he and his assistants measured the planets night after night, more accurately than anyone in history.",
+      "Near the end of his life, Tycho hired a brilliant young mathematician named Johannes Kepler, who got his precious records. Kepler set out to find the path of Mars, and it took him years. Every time he tried a circle, his predictions missed Tycho’s measurements by a tiny amount. Kepler trusted Tycho’s numbers, so he kept going.",
+      "At last he found the answer: planets travel around the Sun in ellipses, stretched-out circles, moving faster when close to the Sun and slower when far away. Suddenly everything fitted. A few decades later, Isaac Newton would explain why.",
+      "Today we know that the Earth goes once around the Sun every year, at about 30 kilometers every second, though we never feel it. So on every birthday, you have traveled all the way around the Sun once more."
     ]
   },
   {
@@ -173,9 +198,11 @@ window.STORIES = [
       "Long ago, a man named Giordano Bruno had a big idea.",
       "He said: every star is a sun, like ours!",
       "Maybe they have planets, and maybe living things too!",
-      "Planets are too small and dark to see around faraway stars.",
+      "But planets are too small and dark to see around faraway stars.",
       "In 1995, astronomers saw a star wobble. A planet was pulling it!",
-      "Now we know of thousands of planets around other stars!"
+      "It was a giant planet, zooming around its star in just four days!",
+      "Now we know of thousands of planets around other stars!",
+      "Does any of them have life? Nobody knows yet. Maybe you’ll find out!"
     ],
     "kidPictures": [
       [
@@ -194,16 +221,14 @@ window.STORIES = [
         "File:Radial Velocity Exoplanet Detection.png"
       ],
       [
+        "File:Artist’s Illustration of Ultra-Hot Jupiter (noirlab2609a).tiff"
+      ],
+      [
         "File:Comparing the TRAPPIST-1 planets (eso1706o).tiff"
+      ],
+      [
+        "File:First Potentially Habitable Earth-Sized Planet Confirmed By Gemini And Keck Observatories (gemini1403a).jpg"
       ]
-    ],
-    "story": [
-      "More than four hundred years ago, in Italy, there lived a monk named Giordano Bruno. He was restless, clever and stubborn, and he loved big ideas. He read Copernicus’s book, which said that the Earth goes around the Sun, and he took the idea much further.",
-      "In 1584, Bruno wrote that the universe has no edge at all, and that every star in the sky is a sun, like ours. And if the stars are suns, he said, perhaps they have planets going around them, and perhaps some of those planets have living things on them too. Almost nobody at the time believed that, and nobody could check it.",
-      "Bruno also disagreed with the Church about many questions of religion, and in those days that was very dangerous. He was arrested by the Inquisition, a church court, and kept in prison for years. He refused to take back his beliefs, and in 1600 he was put to death in Rome. Historians say he was condemned mostly for his religious ideas, not for his ideas about the stars. Today, a statue of him stands in the square in Rome where he died.",
-      "For centuries, Bruno’s question stayed open. Astronomers learned that the stars really are suns. But planets are tiny and dark compared to stars, and so far away that no telescope could see them.",
-      "Scientists came up with a clever trick. A planet going around a star pulls on its star a tiny bit, making the star wobble, back and forth. With a very sensitive instrument, you can measure that wobble in the star’s light. In 1995, two Swiss astronomers, Michel Mayor and Didier Queloz, found a star called 51 Pegasi wobbling every four days. A big planet was zooming around it. It was the first planet ever found around a star like our Sun. They later won the Nobel Prize.",
-      "Since then, astronomers have found more than six thousand planets around other stars, and they think most stars have planets. Some are giant gas balls, some are rocky like Earth, and a few are just the right distance from their star for liquid water. Bruno’s question, whether any of them have life, is still waiting for an answer."
     ],
     "title": "Are the Stars Other Suns?",
     "chapter": "Stars and Planets",
@@ -218,6 +243,16 @@ window.STORIES = [
         "title": "51 Pegasi b",
         "url": "https://en.wikipedia.org/wiki/51_Pegasi_b"
       }
+    ],
+    "grown": [
+      "More than four hundred years ago, in Italy, there lived a monk named Giordano Bruno. He was restless, clever and stubborn, and he loved big ideas. He read Copernicus’s book, which said that the Earth goes around the Sun, and he took the idea much further.",
+      "In 1584, Bruno wrote that the universe has no edge at all, and that every star in the sky is a sun, like ours. Almost nobody at the time believed that, and nobody could check it.",
+      "And if the stars are suns, he said, perhaps they have planets going around them, and perhaps some of those planets have living things on them too. Bruno also disagreed with the Church about religion, which was very dangerous then. He was arrested, refused to take back his beliefs, and in 1600 he was put to death in Rome. Historians say it was mostly for his religious ideas. Today a statue of him stands where he died.",
+      "For centuries, Bruno’s question stayed open. Astronomers learned that the stars really are suns. But planets are tiny and dark next to their bright stars, and so far away that no telescope could see them.",
+      "Scientists came up with a clever trick. A planet going around a star pulls on the star a tiny bit, making it wobble back and forth. With a very sensitive instrument, you can measure that wobble in the star’s light. In 1995, two Swiss astronomers, Michel Mayor and Didier Queloz, found a star called 51 Pegasi wobbling.",
+      "A big planet, about half as heavy as Jupiter, was racing around the star every four days, much closer to it than Mercury is to our Sun. Nobody had expected a giant planet so close. It was the first planet ever found around a star like our Sun, and they later won the Nobel Prize.",
+      "Since then, astronomers have found more than six thousand planets around other stars, and they think most stars have planets. Some are giant balls of gas, some are rocky like Earth, and some may be covered in oceans.",
+      "A few are just the right distance from their star for liquid water, which all life on Earth needs. New telescopes are now studying the air of some of these planets, looking for signs of life. Bruno’s question is still waiting for an answer."
     ]
   },
   {
@@ -227,20 +262,14 @@ window.STORIES = [
     "year": 1610,
     "when": "1610",
     "kids": [
-      "Galileo built a telescope and pointed it at the night sky.",
-      "He looked at Jupiter, a big, bright planet.",
+      "Long ago, someone invented a tube with glass inside that made faraway things look close.",
+      "Galileo built his own telescope, and pointed it at the night sky.",
+      "He saw mountains and craters on the Moon, and stars nobody had ever seen!",
+      "Then he looked at Jupiter, a big, bright planet.",
       "Next to Jupiter he saw three tiny stars in a line.",
       "The next night, the little stars had moved!",
       "They were moons going around Jupiter!",
       "You can see them too, with binoculars!"
-    ],
-    "story": [
-      "In 1609, an Italian professor named Galileo Galilei heard about a Dutch invention: a tube with glass lenses that made faraway things look close. He worked out how it must work and built his own, then better ones, until he had a telescope that made things look twenty times closer. Then he did something new: he pointed it at the night sky.",
-      "He saw mountains and craters on the Moon, and thousands of stars nobody had ever seen. On January 7, 1610, he looked at Jupiter, the brightest planet in the evening sky. Next to it were three tiny points of light, in a neat line. He assumed they were faraway stars.",
-      "The next night, he looked again, and the three little stars were on the other side of Jupiter. That made no sense for stars. Night after night he drew what he saw. Sometimes there were two, sometimes three, and a few nights later he spotted a fourth. They were always in a line, and they always stayed close to Jupiter as it moved across the sky.",
-      "Galileo realised what was happening: these were four moons, circling around Jupiter, just as our Moon circles the Earth. That was a big deal. Most people believed that everything in the heavens went around the Earth. Here were four worlds that clearly went around something else.",
-      "Galileo rushed out a little book about his discoveries in March 1610, and it made him famous. Some scholars refused even to look through his telescope. His support for the idea that the Earth moves around the Sun later got him into serious trouble with the Church, and he spent his last years confined to his house.",
-      "Today the four moons are called the Galilean moons: Io, Europa, Ganymede and Callisto. And here is the best part: you can see them yourself. On a clear night, hold a pair of binoculars very steady and point them at Jupiter. You will see the same little line of lights that Galileo drew more than 400 years ago."
     ],
     "connectsTo": [
       "copernicus-tycho-and-kepler",
@@ -257,7 +286,13 @@ window.STORIES = [
     ],
     "kidPictures": [
       [
+        "File:Emblemata 1624.jpg"
+      ],
+      [
         "File:Galileo telescope replica.jpg"
+      ],
+      [
+        "File:Galileos Original Moon Drawings (3053656871).jpg"
       ],
       [
         "File:Jupiter OPAL 2024.png"
@@ -274,6 +309,16 @@ window.STORIES = [
       [
         "File:2020 Lornetka Baigish 8x30.jpg"
       ]
+    ],
+    "grown": [
+      "In 1609, an Italian professor named Galileo Galilei heard about a Dutch invention: a tube with glass lenses that made faraway things look close. Sailors and soldiers thought it would be useful for spotting ships and armies.",
+      "Galileo worked out how it must work and built his own, then better ones, until he had a telescope that made things look twenty times closer. Then he did something new: he pointed it at the night sky.",
+      "He saw that the Moon was not a smooth, perfect ball, as people thought. It had mountains and craters, and he could see the shadows of the mountains change as sunlight moved across them. He saw thousands of stars too faint for anyone’s eyes, and drew everything carefully.",
+      "On January 7, 1610, he looked at Jupiter, the brightest planet in the evening sky.",
+      "Next to it were three tiny points of light, in a neat line. He assumed they were faraway stars.",
+      "The next night, he looked again, and the three little stars were on the other side of Jupiter. That made no sense for stars. Night after night he drew what he saw. Sometimes there were two, sometimes three, and a few nights later he spotted a fourth. They were always in a line, and always stayed close to Jupiter as it moved across the sky.",
+      "Galileo realized these were four moons, circling Jupiter, just as our Moon circles the Earth. That was a big deal. Most people believed that everything in the heavens went around the Earth. Here were four worlds that clearly went around something else. Today they are called the Galilean moons: Io, Europa, Ganymede and Callisto.",
+      "And here is the best part: you can see them yourself. On a clear night, hold a pair of binoculars very steady and point them at Jupiter. You will see the same little line of lights that Galileo drew more than 400 years ago, and if you look again the next night, they will have moved."
     ]
   },
   {
@@ -283,9 +328,11 @@ window.STORIES = [
     "kids": [
       "With his telescope, Galileo saw that the Earth goes around the Sun.",
       "But powerful people said the Earth stood still in the middle of everything.",
-      "Galileo wrote a book anyway, about the moving Earth.",
+      "He was told to stop teaching it. Years later, his friend became pope. Galileo felt hopeful.",
+      "Galileo wrote a book about the moving Earth.",
       "He was put on trial in Rome, and made to say he was wrong.",
-      "A story says he whispered: \"And yet it moves!\"",
+      "A story says he whispered: “And yet it moves!”",
+      "He had to stay in his house for the rest of his life. But he kept working!",
       "Today, everyone knows Galileo was right."
     ],
     "kidPictures": [
@@ -294,6 +341,9 @@ window.STORIES = [
       ],
       [
         "File:Bartolomeu Velho 1568.jpg"
+      ],
+      [
+        "File:Portrait of Pope Urban VIII, by Gian Lorenzo Bernini.jpg"
       ],
       [
         "File:Galileos Dialogue Title Page.png"
@@ -305,16 +355,11 @@ window.STORIES = [
         "File:North America from low orbiting satellite Suomi NPP.jpg"
       ],
       [
+        "File:Villa il gioiello, veduta sul monastero di san matteo in arcetri.JPG"
+      ],
+      [
         "File:Statue of Galileo Galilei (Uffizi Gallery).jpg"
       ]
-    ],
-    "story": [
-      "With his telescope, Galileo Galilei had seen moons going around Jupiter, and Venus changing shape like our Moon. He became convinced that Copernicus was right: the Earth goes around the Sun. But many people, including powerful leaders of the Catholic Church, believed that the Earth stood still at the center of everything, and that the Bible said so.",
-      "In 1616, the Church declared the idea that the Earth moves to be false, and Galileo was warned not to teach it as true. For years he kept quiet. Then a new pope, Urban VIII, who had been his friend and admired his work, came to power. Galileo hoped things had changed.",
-      "In 1632, he published a book called the Dialogue. In it, three friends argue for several days about whether the Earth moves. Galileo said it was just a discussion of both sides. But the arguments for the moving Earth were clever and convincing, and the man defending the old view was named Simplicio, which sounded like \"simpleton.\" The Pope was furious, believing Galileo had made fun of him.",
-      "Galileo, now nearly seventy and not well, was ordered to Rome to stand trial before the Inquisition, a church court. In June 1633, he was found \"vehemently suspect\" of heresy. To avoid a far worse punishment, he knelt and declared that he gave up the idea that the Earth moves. A famous legend says that as he stood up he muttered \"Eppur si muove\": \"And yet it moves.\" Historians don’t think he really said it, at least not out loud.",
-      "Galileo spent the rest of his life under house arrest at his villa near Florence, and his book was banned. But he kept working. He wrote another book, about how things move and how strong materials are, which was smuggled out and printed in the Netherlands. It helped lay the groundwork for Isaac Newton.",
-      "Over time, the evidence that the Earth moves became overwhelming. In 1992, more than 350 years after the trial, Pope John Paul II said that the Church had been wrong to condemn Galileo. Today, Galileo is often called the father of modern science, because he trusted careful observation, even when it went against what everyone believed."
     ],
     "title": "Galileo on Trial",
     "chapter": "Stars and Planets",
@@ -325,6 +370,16 @@ window.STORIES = [
         "title": "Galileo affair",
         "url": "https://en.wikipedia.org/wiki/Galileo_affair"
       }
+    ],
+    "grown": [
+      "With his telescope, Galileo Galilei had seen moons going around Jupiter, and Venus changing shape like our Moon. He became convinced that Copernicus was right: the Earth goes around the Sun.",
+      "But many people, including powerful leaders of the Catholic Church, believed that the Earth stood still at the center of everything, and that the Bible said so.",
+      "In 1616, the Church declared the idea that the Earth moves to be false, and Galileo was warned not to teach it as true. For years he kept quiet. Then a new pope, Urban VIII, who had been his friend and admired his work, came to power.",
+      "In 1632, Galileo published a book called the Dialogue, in which three friends argue about whether the Earth moves. He said it was just a discussion of both sides. But the arguments for the moving Earth were clever and convincing, and the man defending the old view was named Simplicio, which sounded like \"simpleton\". The Pope was furious, believing Galileo had made fun of him.",
+      "Galileo, nearly seventy and not well, was ordered to Rome to stand trial before a church court. In June 1633, to avoid a far worse punishment, he knelt and declared that he gave up the idea that the Earth moves.",
+      "A famous legend says that as he stood up he muttered \"Eppur si muove\": \"And yet it moves.\" Historians don’t think he really said it, at least not out loud, but it shows what people believed he was thinking.",
+      "Galileo spent the rest of his life under house arrest at his villa near Florence, and his book was banned. But he kept working. He wrote another book, about how things move and how strong materials are, which was smuggled out and printed in the Netherlands. It helped prepare the way for Isaac Newton.",
+      "Over time, the evidence that the Earth moves became overwhelming. In 1992, more than 350 years after the trial, Pope John Paul II said the Church had been wrong to condemn Galileo. Today he is often called the father of modern science, because he trusted careful observation, even when it went against what everyone believed."
     ]
   },
   {
@@ -335,18 +390,13 @@ window.STORIES = [
     "when": "1705–1758",
     "kids": [
       "Long ago, people were scared when a comet appeared in the sky.",
-      "Edmond Halley studied old records of comets.",
+      "Edmond Halley’s friend Newton found the law of gravity. Halley paid to print his book!",
+      "Halley studied old records of comets.",
       "He found that one comet came back about every 76 years!",
       "He said: it will come back in 1758.",
       "Halley didn’t live to see it, but on Christmas night 1758, the comet came back!",
+      "When it came in 1910, some people bought silly “comet pills” to stay safe!",
       "It will come again in 2061. Maybe you will see it!"
-    ],
-    "story": [
-      "For most of history, comets were frightening. They appeared without warning, glowing with long tails, and people took them as signs of disaster. In 1066, a comet blazed in the sky just before the Normans conquered England, and it was even stitched into the famous Bayeux Tapestry.",
-      "In the early 1700s, an English astronomer named Edmond Halley had a new tool for thinking about comets. His friend Isaac Newton had worked out the law of gravity, and Halley had helped him publish it, even paying for the printing himself. If gravity pulled on comets the same way it pulled on planets, then comets should follow paths around the Sun too, and maybe some of them came back.",
-      "Halley collected old records of comets and worked out their paths. Three of them, seen in 1531, 1607 and 1682, followed almost exactly the same path through space. He had seen the 1682 one himself. They were about 76 years apart. Halley decided they weren’t three comets at all. They were the same comet, coming back again and again.",
-      "He made a daring prediction: the comet would return around the end of 1758. Halley knew he would not live to see it; he died in 1742. As 1758 went by, astronomers all over Europe watched the sky. On Christmas night, a German farmer who studied the stars, Johann Palitzsch, spotted a faint smudge right where it should be. Halley was right.",
-      "For the first time, people understood that comets were not random omens but icy visitors on long, regular journeys around the Sun. The comet was named after Halley. It has come back every 75 or 76 years since. When it returned in 1910, some people panicked that its tail would poison the air, and salesmen sold \"comet pills.\" It came again in 1986, and its next visit is in 2061. A child today might well see it."
     ],
     "connectsTo": [
       "newton-gravity-apple-and-moon",
@@ -366,6 +416,9 @@ window.STORIES = [
         "File:Bayeux Tapestry 32-33 comet Halley Harold.jpg"
       ],
       [
+        "File:Newton - Principia (1687), title, p. 5, cropped.jpg"
+      ],
+      [
         "File:Edmond Halley 072 old version.jpg"
       ],
       [
@@ -378,8 +431,21 @@ window.STORIES = [
         "File:Smyth Daylight View over Table Bay Showing the Great Comet of 1843.jpg"
       ],
       [
+        "File:Halley's Comet - May 29 1910.jpg"
+      ],
+      [
         "File:Lspn comet halley.jpg"
       ]
+    ],
+    "grown": [
+      "For most of history, comets were frightening. They appeared without warning, glowing with long tails, and people took them as signs of disaster. In 1066, a comet blazed in the sky just before the Normans conquered England, and it was even stitched into the famous Bayeux Tapestry.",
+      "In the early 1700s, an English astronomer named Edmond Halley had a new tool for thinking about comets. His friend Isaac Newton had worked out the law of gravity, and Halley had helped him publish it, even paying for the printing himself. If gravity pulled on comets the same way it pulled on planets, then comets should follow paths around the Sun too.",
+      "Halley collected old records of comets, from all over Europe, and worked out their paths through space, a huge amount of calculation.",
+      "Three comets, seen in 1531, 1607 and 1682, followed almost exactly the same path. He had seen the 1682 one himself. They were about 76 years apart. Halley decided they weren’t three comets at all, but the same comet, coming back again and again.",
+      "He made a daring prediction: the comet would return around the end of 1758. He knew he would not live to see it.",
+      "Halley died in 1742. As 1758 went by, astronomers all over Europe watched the sky. On Christmas night, a German farmer who studied the stars, Johann Palitzsch, spotted a faint smudge right where it should be. For the first time, people understood that comets were icy visitors on long, regular journeys around the Sun. The comet was named after Halley.",
+      "It has come back every 75 or 76 years since. When it returned in 1910, the Earth passed through its tail. Some people panicked that the tail would poison the air, and salesmen sold \"comet pills\" to protect them. Nothing happened, of course.",
+      "It came again in 1986, when a spacecraft flew right into its head and photographed its dark, potato-shaped core of ice and dust. Its next visit is in 2061. A child today might well see it."
     ]
   },
   {
@@ -389,19 +455,14 @@ window.STORIES = [
     "year": 1846,
     "when": "1846",
     "kids": [
-      "Astronomers watched the planet Uranus move around the Sun.",
+      "In 1781, an astronomer found a new planet with his telescope: Uranus!",
       "But Uranus kept going the wrong way, as if something was pulling it.",
-      "Le Verrier did huge sums to find the hidden planet.",
+      "In France, Le Verrier did giant sums by hand for months, to find the hidden planet.",
       "He wrote a letter: look right here!",
-      "That night, astronomers in Berlin used this telescope to find a new planet!",
-      "It was Neptune, the blue planet, found with math!"
-    ],
-    "story": [
-      "In 1781, the astronomer William Herschel found a new planet, Uranus, the first ever discovered with a telescope. Astronomers used Newton’s law of gravity to work out exactly where Uranus should be, year after year.",
-      "But Uranus wouldn’t behave. Over the following decades it drifted ahead of where it should have been, then started falling behind. The difference was tiny, but it was real. Some people wondered if Newton’s law of gravity was wrong. Others had a different idea: maybe an unknown planet, even farther out, was tugging on Uranus.",
-      "If so, where was it? Finding out meant working backwards: from the small wobbles in Uranus’s path, calculate the position of a planet nobody had ever seen. It was a huge job, with months of calculation by hand. In France, a young mathematician named Urbain Le Verrier took it on. In England, a student named John Couch Adams worked on it too.",
-      "By the summer of 1846, Le Verrier knew where to look. But French astronomers weren’t interested in searching, so he wrote to Johann Galle at the Berlin Observatory, which had new, detailed star maps. The letter arrived on September 23. That very night, Galle and his student Heinrich d’Arrest pointed their telescope at the spot. D’Arrest read out the stars on the map while Galle called out what he saw. Within an hour, Galle found a \"star\" that wasn’t on the map. The next night, it had moved. It was a planet, almost exactly where Le Verrier had said.",
-      "The new planet was named Neptune. A French scientist said Le Verrier had discovered it \"with the point of his pen.\" In England, an astronomer had actually seen it twice while searching with Adams’s figures, but didn’t check his notes in time to notice. And long before, in 1612, Galileo had drawn Neptune in his notebook while watching Jupiter, without realising it was a planet. It took mathematics to know where to look."
+      "That night, astronomers in Berlin pointed this telescope at the spot.",
+      "Within an hour, they saw a “star” that wasn’t on their map. The next night, it moved!",
+      "It was Neptune, the blue planet, found with math!",
+      "Long before, Galileo had drawn Neptune in his notebook, without knowing it was a planet!"
     ],
     "connectsTo": [
       "pluto-discovery-and-flyby",
@@ -433,8 +494,24 @@ window.STORIES = [
         "File:Deutsches Museum München - 15803973590.jpg"
       ],
       [
+        "File:Discovery of Neptune1846.png"
+      ],
+      [
         "File:Neptune Full.jpg"
+      ],
+      [
+        "File:Galileo Galilei (1564 - 1642) - Manuscipt observations of Jupiter, its four moons and stars.jpg"
       ]
+    ],
+    "grown": [
+      "In 1781, the astronomer William Herschel found a new planet, Uranus, the first ever discovered with a telescope. Astronomers used Newton’s law of gravity to work out exactly where Uranus should be, year after year.",
+      "But Uranus wouldn’t behave. It drifted ahead of where it should have been, then started falling behind. The difference was tiny, but real. Some people wondered if Newton’s law of gravity was wrong. Others had a different idea: maybe an unknown planet, even farther out, was tugging on Uranus.",
+      "If so, where was it? Finding out meant working backwards: from the small wobbles in Uranus’s path, calculate the position of a planet nobody had ever seen. It was a huge job, with months of calculation by hand. In France, a young mathematician named Urbain Le Verrier took it on. In England, a student named John Couch Adams worked on it too.",
+      "By the summer of 1846, Le Verrier knew where to look. But French astronomers weren’t interested in searching, so he wrote to Johann Galle at the Berlin Observatory, which had new, detailed star maps.",
+      "The letter arrived on September 23. That very night, Galle and his student Heinrich d’Arrest pointed their telescope at the spot. D’Arrest read out the stars on the map while Galle called out what he saw.",
+      "Within an hour, Galle found a \"star\" that wasn’t on the map. The next night, it had moved. It was a planet, almost exactly where Le Verrier had said.",
+      "The new planet was named Neptune. A French scientist said Le Verrier had discovered it \"with the point of his pen\". In England, an astronomer had actually seen it twice while searching with Adams’s figures, but didn’t check his notes in time to notice.",
+      "And long before, in 1612 and 1613, Galileo had drawn Neptune in his notebook while watching Jupiter’s moons. He even noticed it seemed to move a little, but didn’t realize it was a planet. It took mathematics to know where to look."
     ]
   },
   {
@@ -444,10 +521,12 @@ window.STORIES = [
     "kids": [
       "Through telescopes, people saw fuzzy spirals in the sky.",
       "Were they little clouds nearby, or something much bigger, far away?",
-      "Henrietta Leavitt found stars that blink like a slow heartbeat, which tell how far away they are.",
+      "Henrietta Leavitt measured stars on thousands of glass photos of the sky.",
+      "She found stars that blink like a slow heartbeat, which tell how far away they are.",
       "Edwin Hubble found one of those stars in the Andromeda spiral.",
-      "He was so excited, he wrote \"VAR!\" on his photo.",
-      "The spiral was a whole other galaxy, with billions of stars!"
+      "He was so excited, he wrote “VAR!” on his photo.",
+      "The spiral was a whole other galaxy, with billions of stars!",
+      "Today, a space telescope named after Hubble photographs galaxies far, far away."
     ],
     "kidPictures": [
       [
@@ -455,6 +534,9 @@ window.STORIES = [
       ],
       [
         "File:Messier51 sRGB.jpg"
+      ],
+      [
+        "File:Williamina Fleming's discovery plate of the Horsehead Nebula B02312.tiff"
       ],
       [
         "File:Cepheid Variable Star in Galaxy M100 (2005-12-1694).jpg"
@@ -467,15 +549,10 @@ window.STORIES = [
       ],
       [
         "File:Antennae galaxies xl.jpg"
+      ],
+      [
+        "File:HST over Bahamas.jpg"
       ]
-    ],
-    "story": [
-      "A hundred years ago, astronomers argued about a big question. Through telescopes, they could see faint, fuzzy patches of light in the sky, some shaped like spirals. The brightest, in the constellation Andromeda, can even be seen without a telescope on a dark night. Were these spiral clouds small and nearby, inside our own Milky Way? Or were they whole other \"island universes\", huge collections of stars far beyond it?",
-      "To find out, you needed to know how far away they were, and that is very hard to measure. The key came from Henrietta Swan Leavitt, who worked at Harvard College Observatory measuring stars on thousands of glass photographs. She studied a kind of star called a Cepheid, which grows brighter and dimmer, again and again, like a slow heartbeat. In 1912 she discovered a rule: the slower a Cepheid pulses, the brighter it truly is. So if you find one and time its pulse, you know how bright it really is. Then, from how dim it looks, you can work out how far away it is, the way a dim streetlight looks far away.",
-      "In the 1920s, Edwin Hubble was using the biggest telescope in the world, the 100-inch Hooker telescope on Mount Wilson in California. On the night of October 5–6, 1923, he took a long photograph of the Andromeda spiral on a glass plate. He spotted a few new points of light and marked them \"N,\" for nova, an exploding star. Comparing with older photographs, he realized one of them was not a nova at all. It brightened and dimmed regularly. It was a Cepheid.",
-      "Hubble crossed out the N, and wrote in red ink: \"VAR!\", for variable star, with an exclamation mark. That glass plate still exists.",
-      "He timed its pulse and used Leavitt’s rule. The answer was astonishing. Andromeda was about a million light years away, far, far beyond the edge of our Milky Way. (Today we know it is even farther, about two and a half million light years.) The fuzzy spiral was a whole galaxy, with hundreds of billions of stars of its own.",
-      "Suddenly the universe was enormously bigger than anyone had thought. Our Milky Way was just one galaxy among countless others. Hubble went on to discover that the galaxies are moving away from each other, because the universe is growing. The Hubble Space Telescope is named after him, and it has photographed thousands of galaxies, each one a city of stars."
     ],
     "title": "Other Galaxies",
     "chapter": "Stars and Planets",
@@ -490,6 +567,16 @@ window.STORIES = [
         "title": "Henrietta Swan Leavitt",
         "url": "https://en.wikipedia.org/wiki/Henrietta_Swan_Leavitt"
       }
+    ],
+    "grown": [
+      "A hundred years ago, astronomers argued about a big question. Through telescopes, they could see faint, fuzzy patches of light in the sky, some shaped like spirals. The brightest, in the constellation Andromeda, can even be seen without a telescope on a dark night.",
+      "Were these spiral clouds small and nearby, inside our own Milky Way? Or were they whole other \"island universes\", huge collections of stars far beyond it? To find out, you needed to know how far away they were, and that is very hard to measure.",
+      "The key came from Henrietta Swan Leavitt. She worked at Harvard College Observatory, one of a team of women hired to measure stars on thousands of glass photographs of the sky, a job that needed great patience and care.",
+      "She studied a kind of star called a Cepheid, which grows brighter and dimmer, again and again, like a slow heartbeat. In 1912 she discovered a rule: the slower a Cepheid pulses, the brighter it truly is. So if you time its pulse, you know how bright it really is, and from how dim it looks, you can work out how far away it is, the way a dim streetlight looks far away.",
+      "In the 1920s, Edwin Hubble was using the biggest telescope in the world, on Mount Wilson in California. On the night of October 5, 1923, he took a long photograph of the Andromeda spiral on a glass plate. He marked a few new points of light \"N\", for nova, an exploding star. But comparing with older photographs, he realized one of them brightened and dimmed regularly. It was a Cepheid.",
+      "Hubble crossed out the N, and wrote in red ink: \"VAR!\", for variable star, with an exclamation mark. That glass plate still exists.",
+      "He timed its pulse and used Leavitt’s rule. Andromeda was far, far beyond the edge of our Milky Way: today we know it is about two and a half million light years away. The fuzzy spiral was a whole galaxy, with hundreds of billions of stars. Our Milky Way was just one galaxy among countless others.",
+      "Hubble went on to discover that the galaxies are moving away from each other, because the universe is growing. The Hubble Space Telescope, launched in 1990, is named after him. It has photographed thousands of galaxies, each one a city of stars."
     ]
   },
   {
@@ -501,17 +588,12 @@ window.STORIES = [
     "kids": [
       "Astronomers wondered: is there another planet past Neptune?",
       "A farm boy named Clyde, who built his own telescopes, came to work here.",
-      "He compared photos of stars, looking for a dot that moved.",
-      "In 1930 he found it! A girl named Venetia, age 11, named it Pluto.",
+      "He took photos of the stars, and looked for a tiny dot that moved.",
+      "In 1930, he saw a faint dot jump back and forth. A new planet!",
+      "An eleven-year-old girl named Venetia gave it a name: Pluto!",
+      "Pluto turned out to be tiny, smaller than our Moon. Now it’s called a dwarf planet.",
       "In 2015, a spacecraft flew all the way to Pluto.",
       "Pluto has a giant heart on it!"
-    ],
-    "story": [
-      "After Neptune was found, some astronomers suspected there might be yet another planet, even farther out. An American named Percival Lowell called it \"Planet X\" and built an observatory in Arizona partly to search for it. He died in 1916 without finding it.",
-      "In 1929, the observatory hired a young man named Clyde Tombaugh. He had grown up on a farm in Kansas, where hail had ruined his family’s crops and he couldn’t afford to go to college. He built his own telescopes out of farm machinery parts and old car pieces, and he sent drawings of Jupiter and Mars to the observatory. They were so good that he got the job.",
-      "His task was slow and lonely. He photographed the same small patches of sky a few nights apart, then put each pair of photos in a machine that flicked back and forth between them. Stars stay still; a planet moves. Each pair of plates had hundreds of thousands of tiny dots, and Tombaugh checked them one patch at a time, for months.",
-      "On February 18, 1930, he saw a faint dot jumping back and forth. He had found it. The observatory received more than a thousand suggestions for a name. The winner came from an eleven-year-old girl in England, Venetia Burney, who suggested Pluto, the Roman god of the cold, dark underworld. Her grandfather passed the idea on to an astronomer, and it was chosen.",
-      "Pluto turned out to be much smaller than anyone expected, smaller than our own Moon. Later, astronomers found many other icy worlds out beyond Neptune, and in 2006 they decided Pluto should be called a dwarf planet. But Pluto had one more surprise. In July 2015, the spacecraft New Horizons flew past it after a nine-year journey and sent back the first close-up pictures: icy mountains, glaciers of frozen nitrogen, and a giant pale heart on its surface. Aboard the spacecraft was a small portion of Clyde Tombaugh’s ashes, travelling past the world he discovered."
     ],
     "connectsTo": [
       "discovery-of-neptune-1846"
@@ -536,7 +618,13 @@ window.STORIES = [
         "File:Pluto discovery plates.png"
       ],
       [
+        "File:Lowell blink comparator.jpg"
+      ],
+      [
         "File:Pluto in True Color - High-Res.jpg"
+      ],
+      [
+        "File:Pluto, Earth & Moon size comparison.jpg"
       ],
       [
         "File:PIA19703-PlutoFlyby-NewHorizons-ArtistConcept-20150709.jpg"
@@ -544,6 +632,16 @@ window.STORIES = [
       [
         "File:Pluto-01 Stern 03 Pluto Color TXT.jpg"
       ]
+    ],
+    "grown": [
+      "After Neptune was found, some astronomers suspected there might be yet another planet, even farther out. An American named Percival Lowell called it \"Planet X\" and built an observatory in Arizona partly to search for it. He died in 1916 without finding it.",
+      "In 1929, the observatory hired a young man named Clyde Tombaugh. He had grown up on a farm in Kansas, where hail ruined his family’s crops, and he couldn’t afford to go to college. He built his own telescopes out of farm machinery and old car parts, and sent drawings of Jupiter and Mars to the observatory. They were so good that he got the job.",
+      "His task was slow and lonely. He photographed the same small patches of sky a few nights apart. Stars stay still; a planet moves. But each photo had hundreds of thousands of tiny dots.",
+      "He put each pair of photos in a machine that flicked back and forth between them, and checked them one patch at a time, for months. On February 18, 1930, he saw a faint dot jumping back and forth. He had found it.",
+      "The observatory received more than a thousand suggestions for a name. The winner came from an eleven-year-old girl in England, Venetia Burney, who suggested Pluto, the Roman god of the cold, dark underworld. Her grandfather passed the idea on to an astronomer, and it was chosen.",
+      "Pluto turned out to be much smaller than anyone expected, smaller than our own Moon. Later, astronomers found many other icy worlds out beyond Neptune, some almost as big as Pluto. In 2006 they decided Pluto should be called a dwarf planet.",
+      "In July 2015, the spacecraft New Horizons flew past Pluto after a nine-year journey of nearly five billion kilometers, the fastest spacecraft ever launched at the time.",
+      "It sent back the first close-up pictures: icy mountains, glaciers of frozen nitrogen, a thin blue sky, and a giant pale heart on its surface. Aboard the spacecraft was a small portion of Clyde Tombaugh’s ashes, traveling past the world he discovered."
     ]
   },
   {
@@ -552,15 +650,20 @@ window.STORIES = [
     "imageArticles": [],
     "kids": [
       "Everything is made of tiny building blocks called elements.",
-      "A young astronomer, Cecilia Payne, found that stars are made mostly of hydrogen.",
+      "A young astronomer, Cecilia Payne, split starlight into rainbows, to see what stars are made of.",
+      "She found stars are made mostly of hydrogen. People said she was wrong, but she was right!",
       "Deep inside stars, it’s so hot that little atoms smash together into bigger ones!",
       "When a big star dies, it explodes, and throws them out into space.",
       "From that star dust, new stars and planets are born, like our Earth.",
+      "Even gold is made in space, when two dead stars crash together!",
       "The stuff in your bones and blood was made in stars. You are made of star stuff!"
     ],
     "kidPictures": [
       [
         "File:The Elements Sampled light.jpg"
+      ],
+      [
+        "File:Spectrum of the sun.jpg"
       ],
       [
         "File:Solar Orbiter’s widest high-res view of the Sun ESA508430.jpg"
@@ -575,16 +678,11 @@ window.STORIES = [
         "File:Pillars of creation 2014 HST WFC3-UVIS full-res denoised.jpg"
       ],
       [
+        "File:Illustration of Colliding Neutron Stars (2005-grb050709-more-3).jpg"
+      ],
+      [
         "File:The Blue Marble, AS17-148-22727.jpg"
       ]
-    ],
-    "story": [
-      "Everything around you, and you yourself, is made of tiny building blocks called elements. The air has oxygen and nitrogen. Your bones have calcium. Your blood has iron. A pencil has carbon. Gold rings are made of gold. There are about ninety elements in nature. But where did they all come from?",
-      "The first clue came from a young astronomer named Cecilia Payne. In 1925, at Harvard, she studied the light of stars, split into rainbows called spectra, which show what a star is made of. Most experts believed that stars were made of the same stuff as the Earth, mostly iron and rock. Payne found something completely different: stars are made almost entirely of the two lightest elements, hydrogen and helium. Her answer seemed so impossible that a famous astronomer told her she must be wrong, and she wrote in her thesis that her result was \"almost certainly not real.\" A few years later, everyone agreed she had been right all along.",
-      "So if stars are mostly hydrogen and helium, where did all the other elements come from? Scientists worked out that soon after the universe began, in the Big Bang, there was almost nothing but hydrogen and helium. Everything else had to be made later.",
-      "In the 1940s and 1950s, scientists including Fred Hoyle, and a team of four, Margaret and Geoffrey Burbidge, William Fowler and Hoyle, worked out the answer. Stars are giant furnaces. Deep in their centers, it is so hot and squeezed that the tiny centers of atoms crash together and stick, making new, heavier elements. Hydrogen becomes helium; helium becomes carbon; then come oxygen, neon, silicon, all the way to iron in the biggest stars. In 1957 they published a famous paper explaining how almost every element could be cooked inside stars.",
-      "When a big star runs out of fuel, it collapses and explodes in a supernova, so bright it can outshine a whole galaxy. The explosion scatters all those new elements out into space, where they mix into clouds of gas and dust. From those clouds, new stars and planets form. Our Sun, the Earth and everything on it formed from such a cloud about four and a half billion years ago. Some of the rarest elements, like gold, are made in even more violent crashes, when two collapsed stars collide. In 2017, astronomers saw one of these collisions for the first time, and saw the glow of new gold and other heavy elements being made.",
-      "So the carbon in your body, the oxygen you breathe, the calcium in your bones and the iron in your blood were all made inside stars that exploded long before the Earth existed. As the astronomer Carl Sagan liked to say: \"We are made of star stuff.\""
     ],
     "title": "Everything Is Made in Stars",
     "chapter": "Stars and Planets",
@@ -603,6 +701,16 @@ window.STORIES = [
         "title": "B2FH paper",
         "url": "https://en.wikipedia.org/wiki/B2FH_paper"
       }
+    ],
+    "grown": [
+      "Everything around you, and you yourself, is made of tiny building blocks called elements. The air has oxygen and nitrogen. Your bones have calcium. Your blood has iron. A pencil has carbon. There are about ninety elements in nature. But where did they all come from?",
+      "The first clue came from a young astronomer named Cecilia Payne. In 1925, at Harvard, she studied the light of stars split into rainbows called spectra. Each element leaves its own pattern of dark lines in the rainbow, like a fingerprint, so a spectrum shows what a star is made of.",
+      "Most experts believed stars were made of the same stuff as the Earth, mostly iron and rock. Payne found that stars are made almost entirely of the two lightest elements, hydrogen and helium. Her answer seemed so impossible that a famous astronomer told her she must be wrong, and she had to write that her result was \"almost certainly not real.\" A few years later, everyone agreed she had been right.",
+      "So where did all the other elements come from? Soon after the universe began, there was almost nothing but hydrogen and helium. Scientists worked out that stars are giant furnaces. Deep inside, it is so hot and squeezed that the tiny centers of atoms crash together and stick, making new, heavier elements: helium, then carbon, oxygen, silicon, all the way to iron in the biggest stars.",
+      "When a big star runs out of fuel, it collapses and explodes in a supernova, so bright it can outshine a whole galaxy. The explosion scatters all those new elements out into space. The Crab Nebula is what is left of a star that exploded almost a thousand years ago; people in China saw it shining even in daytime.",
+      "The elements mix into clouds of gas and dust, and from those clouds, new stars and planets form. Our Sun, the Earth and everything on it formed from such a cloud about four and a half billion years ago.",
+      "Some of the rarest elements, like gold, are made in even more violent crashes, when two collapsed, dead stars collide. In 2017, astronomers saw one of these collisions for the first time, and saw the glow of new gold being made.",
+      "So the carbon in your body, the oxygen you breathe, the calcium in your bones and the iron in your blood were all made inside stars that exploded long before the Earth existed. As the astronomer Carl Sagan liked to say: \"We are made of star stuff.\""
     ]
   },
   {
@@ -615,6 +723,7 @@ window.STORIES = [
       "Two scientists heard a strange hiss in their giant antenna.",
       "They found pigeons nesting inside! But after they cleaned it, the hiss was still there.",
       "The hiss was the faint glow left over from the Big Bang!",
+      "It is the oldest light there is. It has traveled for almost 14 billion years!",
       "Some of the fuzz on an old TV comes from the very beginning of the universe!"
     ],
     "kidPictures": [
@@ -634,16 +743,11 @@ window.STORIES = [
         "File:Cosmic Microwave Background (CMB).jpeg"
       ],
       [
+        "File:Model of the Planck Satellite.jpg"
+      ],
+      [
         "File:TV noise.jpg"
       ]
-    ],
-    "story": [
-      "In the 1920s, Edwin Hubble discovered that the galaxies are all flying apart from each other: the universe is growing. If you imagine running the film backwards, everything gets closer and closer, hotter and hotter, until long ago it was all squeezed together. Some scientists said the universe must have begun in a gigantic hot burst, which a doubter mockingly called the \"Big Bang.\" Others thought the universe had always existed. There was no way to tell for sure.",
-      "In 1964, two young radio astronomers, Arno Penzias and Robert Wilson, were working at Bell Labs in New Jersey. They had a strange-looking radio antenna, shaped like a giant horn lying on its side, as big as a house. It had been built to talk to early communication satellites, and they wanted to use it to listen to faint radio waves from space.",
-      "But there was a problem. Wherever they pointed the antenna, they heard a faint, steady hiss. It was there day and night, summer and winter, in every direction in the sky. They checked all their equipment. They pointed it at New York City, but the hiss wasn’t coming from there. It wasn’t coming from the Sun or the Milky Way.",
-      "Then they found that a pair of pigeons had been nesting inside the horn, and had covered it with droppings, which the scientists politely called \"white dielectric material.\" They thought that might be the problem. They cleaned the horn carefully and had the pigeons taken away, though the birds kept trying to come back. But the hiss was still there.",
-      "Meanwhile, just a short drive away at Princeton University, a team of scientists led by Robert Dicke had predicted that if there really had been a Big Bang, its leftover heat should still fill the whole universe, cooled down to a faint glow of radio waves, coming from every direction. They were building an antenna to search for it. When Penzias called Dicke about his mysterious hiss, Dicke listened, hung up, and told his team, \"Boys, we’ve been scooped.\"",
-      "The hiss was the afterglow of the Big Bang, light that has been traveling across space for about 13.8 billion years. It is the oldest light there is. It convinced almost every scientist that the universe really did have a beginning. Penzias and Wilson won the Nobel Prize in 1978. And on an old-fashioned television, tuned between channels, a tiny part of the fuzzy static on the screen came from that same afterglow of the beginning of the universe."
     ],
     "title": "The Hiss from the Beginning",
     "chapter": "Stars and Planets",
@@ -658,6 +762,15 @@ window.STORIES = [
         "title": "Holmdel Horn Antenna",
         "url": "https://en.wikipedia.org/wiki/Holmdel_Horn_Antenna"
       }
+    ],
+    "grown": [
+      "In the 1920s, astronomers discovered that the galaxies are all flying apart from each other: the universe is growing. If you imagine running the film backwards, everything gets closer and closer, hotter and hotter, until long ago it was all squeezed together.",
+      "Some scientists said the universe must have begun in a gigantic hot burst, which a doubter mockingly called the \"Big Bang\". Others thought the universe had always existed. There was no way to tell for sure.",
+      "In 1964, two young radio astronomers, Arno Penzias and Robert Wilson, were working in New Jersey with a strange antenna shaped like a giant horn lying on its side, as big as a house. Wherever they pointed it, they heard a faint, steady hiss: day and night, summer and winter, in every direction in the sky.",
+      "Then they found that a pair of pigeons had been nesting inside the horn, and had covered it with droppings, which the scientists politely called \"white dielectric material.\" They cleaned the horn carefully and had the pigeons taken away, though the birds kept trying to come back. But the hiss was still there.",
+      "Just a short drive away, at Princeton University, a team led by Robert Dicke had predicted that if there had been a Big Bang, its leftover heat should still fill the whole universe, cooled to a faint glow of radio waves from every direction. They were building an antenna to search for it. When Penzias called Dicke about his hiss, Dicke hung up and told his team, \"Boys, we’ve been scooped.\"",
+      "The hiss is the afterglow of the Big Bang, light that has been traveling across space for about 13.8 billion years. It convinced almost every scientist that the universe really did have a beginning. Satellites have since mapped it across the whole sky, and its tiny ripples show the seeds that grew into galaxies.",
+      "Penzias and Wilson won the Nobel Prize in 1978. And on an old-fashioned television tuned between channels, a tiny part of the fuzzy static on the screen comes from that same afterglow of the beginning of the universe."
     ]
   },
   {
@@ -670,7 +783,9 @@ window.STORIES = [
       "The rocks showed the Moon was once covered in melted rock!",
       "Scientists think a small planet crashed into the young Earth!",
       "Bits flew off, and came together to make the Moon.",
-      "The Moon is still slowly moving away from us, a tiny bit every year!"
+      "When it was new, the Moon was much closer, and looked huge in the sky!",
+      "The Moon is still slowly moving away from us, a tiny bit every year!",
+      "Astronauts left mirrors on the Moon. Scientists bounce lasers off them to measure it!"
     ],
     "kidPictures": [
       [
@@ -689,16 +804,14 @@ window.STORIES = [
         "File:Moon formation from ring around early earth 1 r 1 1 1 1.png"
       ],
       [
+        "File:042 Full Moon rising behind Chasseral during sunset Photo by Giles Laurent.jpg"
+      ],
+      [
         "File:Full moon partially obscured by atmosphere.jpg"
+      ],
+      [
+        "File:Apollo 11 Lunar Laser Ranging Experiment.jpg"
       ]
-    ],
-    "story": [
-      "The Moon is our closest neighbor in space, about 384,000 kilometers away. It is big for a moon: about a quarter as wide as the Earth. But where did it come from? For a long time, scientists had three main ideas. Maybe it formed alongside the Earth, from the same cloud of dust. Maybe it was a passing wanderer that the Earth’s gravity captured. Or maybe the young Earth spun so fast that a blob flew off. George Darwin, the son of Charles Darwin, suggested that the Pacific Ocean might be the hole it left.",
-      "Nobody could be sure, because nobody had ever held a piece of the Moon. Then, between 1969 and 1972, the Apollo astronauts brought back 382 kilograms of Moon rocks and soil. Scientists all over the world studied them.",
-      "The Moon rocks were full of surprises. They were very similar to rocks on Earth in some ways, almost like twins. But they had almost no water, and very little iron. And they showed that, long ago, the surface of the Moon had been completely melted, an ocean of glowing hot liquid rock hundreds of kilometers deep. None of the three old ideas could explain all of this.",
-      "In 1975, two scientists, William Hartmann and Donald Davis, proposed a dramatic new idea, and others worked out similar ones at about the same time. About four and a half billion years ago, when the Earth was very young, another young planet, about the size of Mars, crashed into it. Scientists have named this lost planet Theia, after the mother of the Moon goddess in Greek myths.",
-      "The crash was so huge that it melted much of the Earth and blasted a giant cloud of hot, vaporized rock out into space. Theia’s iron core sank into the Earth. The rest of the debris formed a ring around the Earth, which quickly clumped together into the Moon, still glowing hot. That explains why the Moon is made of rock like the Earth’s outer layers, why it has so little iron, and why it was once melted. Computer simulations show the Moon may have formed in just hours to months.",
-      "When it formed, the Moon was much closer to the Earth, and would have looked enormous in the sky. It has been slowly drifting away ever since, and is still moving away about 3.8 centimeters every year, about as fast as your fingernails grow. Astronauts left mirrors on the Moon, and scientists bounce lasers off them to measure it."
     ],
     "title": "Where Did the Moon Come From?",
     "chapter": "Stars and Planets",
@@ -713,6 +826,16 @@ window.STORIES = [
         "title": "Moon rock",
         "url": "https://en.wikipedia.org/wiki/Moon_rock"
       }
+    ],
+    "grown": [
+      "The Moon is our closest neighbor in space, about 384,000 kilometers away, and big for a moon: about a quarter as wide as the Earth. Scientists had three main ideas about where it came from. Maybe it formed alongside the Earth. Maybe it was a wanderer the Earth captured. Or maybe the young Earth spun so fast that a blob flew off.",
+      "Nobody could be sure, because nobody had ever held a piece of the Moon. Then, between 1969 and 1972, the Apollo astronauts brought back 382 kilograms of Moon rocks and soil, and scientists all over the world studied them.",
+      "The Moon rocks were full of surprises. They were very like rocks on Earth, almost twins. But they had almost no water and very little iron. And they showed that long ago, the Moon’s surface had been completely melted, an ocean of glowing liquid rock hundreds of kilometers deep. None of the three old ideas could explain all of this.",
+      "In 1975, two scientists, William Hartmann and Donald Davis, proposed a dramatic new idea. About four and a half billion years ago, when the Earth was very young, another young planet, about the size of Mars, crashed into it. Scientists have named this lost planet Theia.",
+      "The crash melted much of the Earth and blasted a giant cloud of hot rock into space. Theia’s iron core sank into the Earth. The rest formed a ring around the Earth, which quickly clumped together into the Moon, still glowing hot. That explains why the Moon is made of rock like the Earth’s outer layers, why it has so little iron, and why it was once melted.",
+      "When it formed, the Moon was much closer to the Earth, perhaps ten or twenty times closer than today, and would have looked enormous in the sky. The young Earth also spun much faster: a day was only a few hours long.",
+      "The Moon has been slowly drifting away ever since, and is still moving away about 3.8 centimeters every year, about as fast as your fingernails grow. As it moves away, the Earth’s spin slowly gets slower, so days get very slightly longer.",
+      "How do we know? Apollo astronauts left special mirrors on the Moon. Observatories on Earth fire laser beams at them and time how long the light takes to bounce back, about two and a half seconds. They can measure the Moon’s distance to within a few millimeters."
     ]
   },
   {
@@ -724,8 +847,10 @@ window.STORIES = [
       "That makes black holes almost impossible to see.",
       "Scientists joined telescopes all over the world, to make one giant Earth-sized telescope!",
       "They all looked at the same spot, at the same time.",
+      "There was too much to send over the internet! They flew a thousand hard drives instead.",
       "They put all the pieces together, for two whole years.",
-      "In 2019, the world saw the first photo of a black hole!"
+      "In 2019, the world saw the first photo of a black hole!",
+      "In 2022, they showed the black hole in the middle of our own galaxy!"
     ],
     "kidPictures": [
       [
@@ -741,19 +866,17 @@ window.STORIES = [
         "File:Submillimeter Array on Mauna Kea.JPG"
       ],
       [
+        "File:Seagate ST33232A hard disk inner view.jpg"
+      ],
+      [
         "File:Virginia Tech - data center.jpg"
       ],
       [
         "File:Black hole - Messier 87.jpg"
+      ],
+      [
+        "File:EHT Sagittarius A black hole.tif"
       ]
-    ],
-    "story": [
-      "A black hole is a place where so much stuff is squeezed into so small a space that its gravity is overwhelming. Anything that falls in, even light, can never get out again. That makes black holes black, and very hard to see. For a long time, scientists could only find them by watching how they pulled on stars and gas around them.",
-      "In the middle of a giant galaxy called M87, about 55 million light years away, there is a monster black hole, billions of times heavier than our Sun. Gas swirling around it glows hot and bright, and the black hole should cast a dark shadow in that glow. But from Earth it looks incredibly small, like trying to see an orange on the Moon. To see it, you would need a telescope as big as the whole Earth.",
-      "Scientists couldn’t build that, so they did something clever. They linked together radio telescopes all over the world: in Hawaii, Arizona, Mexico, Chile, Spain, and at the South Pole. If they all looked at the same spot at exactly the same time, recording with atomic clocks, a computer could combine their data as if it came from one telescope the size of the Earth. They called it the Event Horizon Telescope.",
-      "In April 2017, for several nights, the telescopes all pointed at M87. They recorded so much data that it couldn’t be sent over the internet. It was stored on about a thousand hard drives and flown to computer centers in the United States and Germany. The drives from the South Pole had to wait months, until the Antarctic winter ended and planes could fly.",
-      "Then a team of more than two hundred scientists, many of them young researchers, spent two years combining the data and checking it. To make sure they weren’t fooling themselves, they split into separate groups that worked without talking to each other, to see if they got the same picture. They did.",
-      "On April 10, 2019, they showed the world the first picture of a black hole: a glowing orange ring around a dark center, exactly as Einstein’s theory predicted. In 2022, the same team showed a picture of the black hole at the center of our own Milky Way."
     ],
     "title": "A Photo of a Black Hole",
     "chapter": "Stars and Planets",
@@ -764,6 +887,16 @@ window.STORIES = [
         "title": "Event Horizon Telescope",
         "url": "https://en.wikipedia.org/wiki/Event_Horizon_Telescope"
       }
+    ],
+    "grown": [
+      "A black hole is a place where so much stuff is squeezed into so small a space that its gravity is overwhelming. Anything that falls in, even light, can never get out again. That makes black holes black, and very hard to see.",
+      "In the middle of a giant galaxy called M87, about 55 million light years away, there is a monster black hole, billions of times heavier than our Sun. Gas swirling around it glows hot and bright, and the black hole should cast a dark shadow in that glow. But from Earth it looks incredibly small, like trying to see an orange on the Moon. You would need a telescope as big as the whole Earth.",
+      "Scientists couldn’t build that, so they did something clever. They linked together radio telescopes all over the world: in Hawaii, Arizona, Mexico, Chile, Spain, and at the South Pole. They called it the Event Horizon Telescope.",
+      "In April 2017, for several nights, the telescopes all pointed at M87 at exactly the same time, recording with super-precise atomic clocks. A computer could then combine their data as if it came from one telescope the size of the Earth.",
+      "They recorded so much data that it couldn’t be sent over the internet. It was stored on about a thousand hard drives and flown to computer centers in the United States and Germany. The drives from the South Pole had to wait months, until the Antarctic winter ended and planes could fly.",
+      "Then more than two hundred scientists spent two years combining and checking the data. To make sure they weren’t fooling themselves, they split into separate groups that worked without talking to each other, to see if they got the same picture. They did.",
+      "On April 10, 2019, they showed the world the first picture of a black hole: a glowing orange ring around a dark center, exactly as Einstein’s theory predicted more than a hundred years before.",
+      "In 2022, the same team showed a picture of Sagittarius A*, the black hole at the center of our own Milky Way, about four million times heavier than the Sun. It was harder to photograph, because gas swirls around it in minutes, not days."
     ]
   },
   {
@@ -5832,11 +5965,14 @@ window.STORIES = [
     "when": "About 1000",
     "kids": [
       "Long ago, Viking sailors crossed the ocean in wooden ships.",
-      "They settled icy Greenland.",
-      "A Viking named Leif Erikson sailed even farther west.",
+      "Erik the Red settled icy Greenland. He named it “green” so people would want to come!",
+      "A sailor, blown off course in a storm, saw a strange forest coast to the west.",
+      "Erik’s son, Leif Erikson, sailed west to see it.",
       "He found a land with forests and meadows. He called it Vinland.",
-      "Old stories said so, but was it true?",
-      "In 1960, explorers found the Vikings’ houses in Canada!"
+      "Vikings tried to live there. A baby was born! But after a few years, they went home.",
+      "Old stories told all this. But was it true?",
+      "In 1960, explorers found the Vikings’ houses in Canada!",
+      "Scientists even found the exact year they cut the wood: 1021, a thousand years ago!"
     ],
     "connectsTo": [
       "columbus-size-of-the-world-1492"
@@ -5862,25 +5998,37 @@ window.STORIES = [
         "File:Greenland southwest coast - 6.jpg"
       ],
       [
+        "File:William Bradford - Labrador Coast - 1965.234 - Cleveland Museum of Art.tiff"
+      ],
+      [
         "File:Christian Krohg - Leiv Eirikson discovering America - Google Art Project.jpg"
       ],
       [
         "File:L'Anse Aux Meadows, Newfoundland (ASTER).jpg"
       ],
       [
+        "File:Viking House outside of Selfoss (29223622317).jpg"
+      ],
+      [
         "File:Flateyjarbok Olaf Tryggvason.jpg"
       ],
       [
         "File:L'Anse aux Meadows, entrance to long house.jpg"
+      ],
+      [
+        "File:Tree rings, Cairn Wood, Craigantlet (February 2015) - geograph.org.uk - 4350210.jpg"
       ]
     ],
     "grown": [
       "More than a thousand years ago, the Norse people of Scandinavia, often called Vikings, were some of the best sailors in the world. Their long wooden ships were light and flexible, and could cross open ocean or row up shallow rivers. They sailed west across the stormy North Atlantic and settled Iceland.",
-      "Around the year 985, a man called Erik the Red led a group of settlers from Iceland to Greenland. He gave it its friendly name, people said, so others would want to come. They built farms along its southern fjords, where the summers were just warm enough to keep cows and sheep.",
-      "Old stories from Iceland, called sagas, written down about two hundred years later, tell what happened next. A sailor blown off course saw a strange, wooded coast further west but never landed. Erik’s son, Leif Erikson, decided to go and see. Around the year 1000, he bought that sailor’s ship and sailed west.",
-      "Leif found three lands. He called the first Helluland, \"flat-stone land\"; the second Markland, \"forest land\"; and the third Vinland, \"wine land\", because, the saga says, they found wild grapes there. Other Norse sailors followed and tried to settle, and a baby boy named Snorri was born there. But they quarreled with the people who already lived there, and after a few years they gave up and went home.",
-      "For centuries, many people thought Vinland was just a legend. The sagas were exciting stories, written down long after the events, and nobody had ever found a trace of the Norse in America. Was any of it true?",
-      "In 1960, a Norwegian explorer, Helge Ingstad, and his wife, the archaeologist Anne Stine Ingstad, searched the coasts for a place that matched the sagas. At the northern tip of Newfoundland, in Canada, a local man led them to some grassy bumps by the shore. Underneath were the remains of eight Norse buildings with turf walls, iron boat nails, a bronze cloak pin and a stone for spinning wool. Some of the wood there had been cut with metal tools in exactly the year 1021. L’Anse aux Meadows is the only Norse settlement ever found in the Americas: proof they arrived almost five hundred years before Columbus."
+      "Around the year 985, a man called Erik the Red led settlers from Iceland to Greenland. He gave it its friendly name, the stories say, so that others would want to come. They built farms along its southern fjords, where summers were just warm enough to keep cows and sheep.",
+      "Old stories from Iceland, called sagas, written down about two hundred years later, tell what happened next. A sailor named Bjarni, blown off course on his way to Greenland, saw a strange, wooded coast further west. He didn’t land.",
+      "Erik’s son, Leif Erikson, decided to go and see. Around the year 1000, he bought Bjarni’s ship and sailed west with a crew of about thirty-five.",
+      "Leif found three lands. He called the first Helluland, \"flat-stone land\"; the second Markland, \"forest land\"; and the third Vinland, \"wine land\", because, the saga says, they found wild grapes there. They built houses and spent the winter.",
+      "Other Norse sailors followed and tried to settle in Vinland, bringing cattle. A baby boy named Snorri was born there, the first European child born in America. But they quarreled and fought with the people who already lived there, and after a few years they gave up and sailed home.",
+      "For centuries, many people thought Vinland was just a legend. The sagas were exciting stories, written long after the events, and nobody had ever found a trace of the Norse in America.",
+      "In 1960, a Norwegian explorer, Helge Ingstad, and his wife, the archaeologist Anne Stine Ingstad, searched the coasts for a place that matched the sagas. At the northern tip of Newfoundland, in Canada, a local man led them to some grassy bumps by the shore. Underneath were the remains of eight Norse buildings with walls of turf, like houses in Iceland.",
+      "They found iron boat nails, a bronze cloak pin and a stone for spinning wool. In 2021, scientists found that some of the wood had been cut with metal tools, which the local people didn’t have, in exactly the year 1021. L’Anse aux Meadows is the only Norse settlement ever found in the Americas: proof they arrived almost five hundred years before Columbus."
     ]
   },
   {
@@ -5992,8 +6140,10 @@ window.STORIES = [
       "It was led by an admiral named Zheng He.",
       "His biggest ships were huge, much bigger than other ships of the time.",
       "They sailed all the way to India, Arabia, and Africa.",
+      "They brought silk and beautiful porcelain, as gifts from the emperor.",
       "They brought back amazing animals, like a giraffe!",
-      "People had never seen anything like it!"
+      "People in China had never seen a giraffe. Some thought it was a magical creature!",
+      "Then the new emperors stopped the voyages. The great fleet was never seen again."
     ],
     "connectsTo": [
       "columbus-size-of-the-world-1492",
@@ -6026,18 +6176,26 @@ window.STORIES = [
         "File:Voyages of Zheng He.png"
       ],
       [
+        "File:Ming Porcelain, Yongle Reign 19.jpg"
+      ],
+      [
         "File:Tribute Giraffe with Attendant cropped.jpg"
       ],
       [
         "File:Three giraffes 01.jpg"
+      ],
+      [
+        "File:Nanjing Treasure Boat - P1070978.JPG"
       ]
     ],
     "grown": [
       "Six hundred years ago, China, ruled by the Ming emperors, was one of the richest and most powerful countries on Earth. In 1405, the emperor Yongle sent out a fleet like no other the world had ever seen: more than 300 ships and nearly 28,000 sailors, soldiers, doctors, translators and craftsmen.",
       "It was commanded by an admiral named Zheng He. He was born into a Muslim family in the far southwest of China. As a boy he was captured by the emperor’s army and became a servant of a prince. When that prince became emperor, Zheng He became one of his most trusted officials.",
       "The biggest ships, called treasure ships, had nine masts and were said to be more than a hundred meters long, several times bigger than any European ship of the time, though historians still argue about how large they really were. There were ships just for horses, ships for drinking water and ships for soldiers.",
-      "Between 1405 and 1433, Zheng He led seven great voyages, to Southeast Asia, India and Sri Lanka, Arabia, and the east coast of Africa. The purpose was not to conquer land, but to show the power and wealth of China. He brought silk, porcelain and gifts, and invited rulers to send presents and messengers to the emperor.",
-      "They came back with spices, jewels, medicines and amazing animals: ostriches, zebras, lions and, in 1414, a giraffe. Some people thought the giraffe was a qilin, a magical animal from Chinese legends that appeared only in the time of a wise ruler, and the emperor was delighted.",
+      "Between 1405 and 1433, Zheng He led seven great voyages: to Southeast Asia, India and Sri Lanka, Arabia, and the east coast of Africa, as far as Mombasa.",
+      "The purpose was not to conquer land, but to show the power and wealth of China. The ships carried silk, fine blue-and-white porcelain and other gifts, and Zheng He invited rulers everywhere to send presents and messengers to the emperor.",
+      "They came back with spices, jewels, medicines and amazing animals: ostriches, zebras, lions and, in 1414, a giraffe from East Africa.",
+      "The people in the capital had never seen a giraffe. Some thought it was a qilin, a magical animal from Chinese legends that appeared only in the time of a wise and good ruler, and the emperor was delighted. Court artists painted it.",
       "After Yongle died, the new rulers decided the voyages cost too much, and China turned its attention inward. Zheng He died around 1433, probably at sea, and many records of the voyages were later lost. Less than a century afterwards, small Portuguese ships arrived in the same waters, and European ships came to rule the oceans instead."
     ]
   },
@@ -6052,7 +6210,9 @@ window.STORIES = [
       "But nobody knew how big it was.",
       "A sailor named Columbus thought the Earth was small.",
       "He thought Asia was just across the ocean.",
+      "For years, kings said no. At last, the king and queen of Spain said yes!",
       "In 1492, he sailed west with three small ships.",
+      "Day after day, there was only ocean. The sailors got scared and wanted to turn back.",
       "After five weeks at sea, his sailors saw land!",
       "It wasn’t Asia. It was America!"
     ],
@@ -6070,7 +6230,13 @@ window.STORIES = [
         "File:Atlantic Ocean, Toscanelli, 1474.jpg"
       ],
       [
+        "File:Emanuel Gottlieb Leutze - Columbus Before the Queen.JPG"
+      ],
+      [
         "File:Santa Maria, Nina, and Pinta (replicas), Toledo, Ohio, 1913 - DPLA - d55abee1c8d88be84218982b3c66902a.jpg"
+      ],
+      [
+        "File:Santa Maria replica ship.jpg"
       ],
       [
         "File:Landing of Columbus (2).jpg"
@@ -6097,11 +6263,13 @@ window.STORIES = [
     "grown": [
       "More than five hundred years ago, educated people in Europe already knew the Earth was round. Sailors watched ships disappear hull-first over the curve of the sea, and globes like this one, made in 1492, showed a round world.",
       "The real question was how big it was. Nearly two thousand years earlier, a Greek scholar named Eratosthenes had measured the Earth with shadows, and got close to the right answer. But other writers gave smaller numbers, and nobody was sure.",
-      "A sailor named Christopher Columbus had a big idea. Ships from Europe reached the riches of Asia, its spices and silks, by long, dangerous routes to the east. If the Earth is round, he wondered, why not sail west instead, and come around to Asia from the other side? He did his own sums and picked the smallest numbers he could find.",
-      "By his math, Japan was only about three thousand miles west of Spain. The experts advising the king and queen of Spain shook their heads. The Earth was much bigger than that, they said, and the ships would run out of food and water long before reaching Asia. The experts were right about the size of the Earth. But none of them knew that two whole continents sat in the way.",
-      "In 1492, the king and queen finally agreed to pay for the trip. Columbus sailed west with three small ships, the Santa María, the Niña and the Pinta, and about ninety men.",
-      "Day after day they saw only ocean, and the sailors grew afraid and angry. After five weeks at sea, a sailor shouted \"Land!\" Columbus was sure he had reached the edge of Asia, and called the people he met \"Indians\".",
-      "He hadn’t reached Asia. He had reached islands near two huge continents that nobody in Europe knew about. A few years later, mapmakers named them America. Columbus had made a big mistake, and found something far bigger than what he was looking for, and his voyages changed the lives of the people already living there forever."
+      "A sailor named Christopher Columbus had a big idea. Ships from Europe reached the riches of Asia, its spices and silks, by long, dangerous routes to the east. If the Earth is round, why not sail west instead, and come around to Asia from the other side? He did his own sums, and picked the smallest numbers he could find.",
+      "By his math, Japan was only about three thousand miles west of Spain. The experts shook their heads. The Earth was much bigger than that, they said, and the ships would run out of food and water long before reaching Asia. The experts were right about the size of the Earth. But none of them knew that two whole continents sat in the way.",
+      "Columbus asked the king of Portugal to pay for the voyage, and was turned down. He asked the king and queen of Spain, Ferdinand and Isabella, and waited for years. At last, in 1492, they agreed.",
+      "In August 1492, Columbus sailed west with three small ships, the Santa María, the Niña and the Pinta, and about ninety men.",
+      "Day after day they saw only ocean. The sailors had never been so far from land, and grew afraid and angry. Columbus kept two logbooks, one secret and one showing shorter distances, so the crew wouldn’t know how far they had come. By early October, they were close to mutiny.",
+      "On October 12, after five weeks at sea, a sailor on the Pinta shouted \"Land!\" They had reached an island in the Bahamas. Columbus was sure he had reached the edge of Asia, and called the people he met there \"Indians\".",
+      "He hadn’t reached Asia. He had reached islands near two huge continents that nobody in Europe knew about. A few years later, mapmakers named them America. Columbus had made a big mistake, and found something far bigger than what he was looking for. His voyages changed the lives of the people already living there forever."
     ]
   },
   {
@@ -6200,12 +6368,15 @@ window.STORIES = [
     "year": 1769,
     "when": "1769",
     "kids": [
-      "Captain Cook sailed to the island of Tahiti, to watch the planet Venus cross the Sun.",
+      "Once in a long while, the planet Venus crosses the Sun, like a tiny black dot.",
+      "Captain Cook sailed to the island of Tahiti, to watch it.",
+      "On the big day, the sky was clear. They timed Venus as it crossed.",
       "There he met Tupaia, a wise navigator who found islands by the stars and the waves.",
       "Tupaia joined the ship, and guided it to islands no one else on board knew.",
       "He drew a map of dozens of islands, from memory!",
       "In New Zealand, Tupaia could talk with the Māori people. Their languages were alike!",
-      "His people had been finding islands across the ocean for thousands of years."
+      "Then the ship sailed on, and mapped the coast of Australia.",
+      "Tupaia’s people had found islands across the ocean for thousands of years. They still do!"
     ],
     "connectsTo": [
       "james-lind-scurvy-1747",
@@ -6231,7 +6402,13 @@ window.STORIES = [
     ],
     "kidPictures": [
       [
+        "File:2012 Transit of Venus from SF.jpg"
+      ],
+      [
         "File:HMS Endeavour off the coast of New Holland, by Samuel Atkins c.1794.jpg"
+      ],
+      [
+        "File:Point Venus lighthouse, Tahiti, 2017.jpg"
       ],
       [
         "File:Tahitian sailing canoes, painting by Henry Byam Martin.jpg"
@@ -6246,16 +6423,22 @@ window.STORIES = [
         "File:Wellington pirogues du Musée Te Papa Tongarewa (2).jpg"
       ],
       [
+        "File:HMS Endeavour replica at Darling Harbour, Sydney.jpg"
+      ],
+      [
         "File:Waka Hourua arriving Māhia, Tuia 250 commemoration 15 Dec 2019.jpg"
       ]
     ],
     "grown": [
-      "In the 1700s, astronomers wanted to measure the distance from the Earth to the Sun. Once in a while, the planet Venus passes exactly in front of the Sun, a tiny black dot crossing its face. If people far apart timed it exactly, geometry would give the answer. So in 1768, Britain sent a ship, the Endeavour, commanded by a skilled sailor and mapmaker named James Cook, to the island of Tahiti, in the middle of the Pacific Ocean, to watch.",
-      "On Tahiti, Cook met Tupaia, a high priest and expert navigator from the nearby island of Raiatea. Polynesian navigators like him crossed huge distances of open ocean without instruments, guided by the stars, the ocean swells and the birds.",
-      "On June 3, 1769, the sky was clear, and the astronomers timed Venus crossing the Sun. Then Tupaia agreed to sail on with Cook, and guided the Endeavour to nearby islands that no one else on board knew.",
+      "In the 1700s, astronomers wanted to measure the distance from the Earth to the Sun. Once or twice a century, the planet Venus passes exactly between the Earth and the Sun, and looks like a small black dot crossing its face. If people far apart on the Earth timed exactly when the dot started and finished crossing, geometry would give the answer.",
+      "The next transit would be on June 3, 1769, and countries sent astronomers all over the world to watch. Britain sent a ship, the Endeavour, commanded by a skilled sailor and mapmaker named James Cook, to the island of Tahiti, in the middle of the Pacific Ocean.",
+      "On the day, the sky over Tahiti was clear. But as Venus touched the edge of the Sun, the dot seemed to stretch and blur, like a drop of ink, so the times were hard to measure exactly. Still, combining measurements from around the world, astronomers worked out a distance of about 150 million kilometers, close to the true answer. The spot is still called Point Venus.",
+      "On Tahiti, Cook met Tupaia, a high priest and expert navigator from the nearby island of Raiatea. Polynesian navigators like him crossed huge distances of open ocean without instruments, guided by the stars, the swells and the birds.",
+      "Tupaia agreed to sail with Cook, and guided the Endeavour to nearby islands that no one else on board knew, talking with the people there.",
       "On the ship, Tupaia drew a remarkable map showing about seventy islands spread across thousands of kilometers of the Pacific, from his own knowledge and the knowledge of his people. Europeans had no map like it.",
-      "Cook also had secret orders: to search for a great southern continent that many Europeans imagined. He sailed to New Zealand, where Tupaia could talk with the Māori people. Their languages were related, because their ancestors had sailed there from the same islands centuries before. Then Cook mapped the east coast of Australia.",
-      "Sadly, Tupaia fell ill and died on the voyage home, in 1770. His people had been finding islands across the Pacific for thousands of years, and today Polynesian sailors still cross the ocean in voyaging canoes, the old way. On Tahiti, the spot where the astronomers set up their telescopes is still called Point Venus."
+      "Cook also had secret orders: to search for a great southern continent that many Europeans imagined. He sailed to New Zealand, where Tupaia could talk with the Māori people. Their languages were related, because the Māori’s ancestors had sailed there from islands near Tahiti centuries before. The Māori were amazed by him.",
+      "There was no great southern continent. Cook mapped the coasts of New Zealand, and then the east coast of Australia, where the ship nearly sank on the Great Barrier Reef. Sadly, Tupaia fell ill and died on the voyage home, in 1770.",
+      "Tupaia’s people had been finding islands across the Pacific for thousands of years, in great double canoes. Today, Polynesian sailors have brought the old skills back to life, and still cross the ocean in voyaging canoes, guided by the stars."
     ]
   },
   {
@@ -6356,10 +6539,13 @@ window.STORIES = [
     "kids": [
       "In 1845, two ships sailed into the icy Arctic.",
       "They were looking for a way through the ice to the Pacific Ocean.",
-      "The ships got stuck in the ice, and never came home.",
+      "The ships had iron to break ice, steam engines, and food for three years.",
+      "But the ships got stuck in the ice, and never came home.",
       "For many years, people searched for them.",
+      "Searchers found a note under a pile of stones. The men had left the ships.",
       "Inuit people remembered stories about the ships.",
-      "Using their clues, divers finally found the ships under the sea!"
+      "In 2014, searchers using Inuit clues found the first ship under the sea!",
+      "Then a hunter remembered a mast in the ice, and they found the second ship too!"
     ],
     "connectsTo": [
       "lewis-and-clark-and-sacagawea",
@@ -6382,25 +6568,37 @@ window.STORIES = [
         "File:Northwest passage.jpg"
       ],
       [
+        "File:Die Franklin-Expedition und ihr Ausgang (microform) - Entdeckung der nordwestlichen Durchfahrt durch Mac Clure (sic), sowie Auffindung der Ueberreste von Franklin's Expedition durch Kapitän Sir (20607433716).jpg"
+      ],
+      [
         "File:Ship Trapped in Pack Ice by William C. Bradford, c. 1871, oil on canvas, Saint Louis Art Museum.jpg"
       ],
       [
         "File:François Musin - The Search for Sir John Franklin in the Arctic.jpeg"
       ],
       [
+        "File:Cairn where Schwatka's note was found in 1989 at Cape Felix, King William Island.jpg"
+      ],
+      [
         "File:Inuit Kayak frame (41307062230).jpg"
+      ],
+      [
+        "File:RV David Thompson, Parks Canada Research & Survey Vessel, off King William Island, Canada, 2019.jpg"
       ],
       [
         "File:Ship's bell recovered from the HMS Erebus from Frankin's lost expedition, Nattilik Heritage Centre, Gjoa Haven, September 2019.jpg"
       ]
     ],
     "grown": [
-      "For hundreds of years, sailors searched for the Northwest Passage, a sea route across the top of North America, through the frozen Arctic. In May 1845, the British Navy sent its best-equipped expedition yet, led by Sir John Franklin: two strong ships, HMS Erebus and HMS Terror, with iron plates on their bows, steam engines from railway locomotives, food in tins for three years, and 129 men.",
-      "The passage, if they found it, would let ships sail from the Atlantic to the Pacific without going all the way around South America. In July 1845, whalers saw the two ships waiting for the ice to clear in Baffin Bay. Then they sailed into the maze of icy channels.",
-      "They were never seen by Europeans again. In 1859, searchers found a note in a pile of stones. It said the ships had been trapped in the ice for nearly two years, that Franklin had died, and that the survivors had left the ships to walk south for help. None of them survived.",
+      "For hundreds of years, sailors searched for the Northwest Passage, a sea route across the top of North America, through the frozen Arctic. In May 1845, the British Navy sent its best-equipped expedition yet, led by Sir John Franklin, with two strong ships, HMS Erebus and HMS Terror, and 129 men.",
+      "The passage would let ships sail from the Atlantic to the Pacific without going all the way around South America. But it was a maze of channels and islands, choked with ice that hardly ever melted.",
+      "The ships had iron plates on their bows to push through ice, steam engines taken from railway locomotives, and heating pipes. They carried food in tins for three years, a new invention then. In July 1845, whalers saw the two ships waiting for the ice to clear in Baffin Bay. Then they sailed into the icy channels.",
+      "They were never seen by Europeans again. The ships became trapped in thick sea ice near King William Island, and stayed stuck, summer after summer.",
       "When years passed with no news, Franklin’s wife, Lady Jane Franklin, pushed the Navy to search, and paid for searches herself. Dozens of ships went looking, and while searching, they mapped much of the Arctic.",
-      "Inuit people remembered what they had seen, and kept the memories in stories passed down through generations: ships in the ice, men walking south, a ship that sank near an island. An Inuit historian, Louie Kamookak, spent his life gathering these stories.",
-      "Using those clues, Canadian searchers with sonar found the wreck of Erebus on the seabed in 2014. Two years later, an Inuk man remembered seeing a ship’s mast sticking out of the ice years before, in a place called Terror Bay. There they found HMS Terror, upright and remarkably whole, with its windows still in place. Divers are still exploring both ships, and have brought up treasures like this bell."
+      "In 1859, searchers found a note in a pile of stones. It said the ships had been trapped for nearly two years, that Franklin had died in 1847, and that the survivors had left the ships to walk south for help. None of them survived. Inuit people had seen them, starving, dragging boats across the ice.",
+      "But where were the ships? For more than 150 years, nobody knew. Inuit people kept the memories in stories passed down through generations: ships in the ice, and a ship that sank near an island. An Inuit historian, Louie Kamookak, spent his life gathering these stories.",
+      "Using those clues, Canadian searchers with sonar found the wreck of Erebus on the seabed in 2014, in shallow water, with its ship’s bell nearby.",
+      "Two years later, an Inuk hunter named Sammy Kogvik remembered seeing a ship’s mast sticking out of the ice years before, in a place called Terror Bay. The searchers went there and found HMS Terror, upright and remarkably whole, with its windows still in place. Divers are still exploring both ships today."
     ]
   },
   {
@@ -6413,8 +6611,10 @@ window.STORIES = [
       "A famous book told about a trip around the world in 80 days.",
       "A reporter named Nellie Bly said: I can do it faster!",
       "She set off in 1889 with just one small bag.",
+      "In France, she stopped to meet the man who wrote the book, Jules Verne!",
       "Another reporter raced her, going the other way around the world!",
       "Nellie went by ship and train, and even bought a monkey!",
+      "In America, a special train rushed her home. Crowds cheered at every station!",
       "She won, in just 72 days!"
     ],
     "connectsTo": [
@@ -6440,22 +6640,30 @@ window.STORIES = [
         "File:Gladstone Bag.jpg"
       ],
       [
+        "File:Amiens Maison Jules Verne 1.jpg"
+      ],
+      [
         "File:Antonio Nicolo Gasparo Jacobsen - Het ss. Oranje Nassau van de Koninklijke West Indische Maildienst - A.1652(03) - Het Scheepvaartmuseum.jpg"
       ],
       [
         "File:Macaque India 3.jpg"
       ],
       [
+        "File:Triumphs and wonders of the 19th century, the true mirror of a phenomenal era, a volume of original, entertaining and instructive historic and descriptive writings, showing the many and marvellous (14760697956).jpg"
+      ],
+      [
         "File:Round the World Nellie Bly board game box.jpg"
       ]
     ],
     "grown": [
-      "In 1873, the French writer Jules Verne published a famous adventure novel, Around the World in Eighty Days, about an English gentleman who bets he can travel around the whole world in just eighty days, by steamship and train. It was an amazing idea at the time.",
-      "Sixteen years later, a young American newspaper reporter named Nellie Bly decided to beat it, for real. She was already famous for daring reporting. Her editor said a woman couldn’t go alone. She replied that if they sent a man instead, she would start the same day for another newspaper, and beat him.",
-      "On November 14, 1889, she set off from New Jersey by steamship, carrying just one small bag, wearing one dress and a sturdy coat. In France, she made a detour to visit Jules Verne himself, who wished her good luck.",
+      "In 1873, the French writer Jules Verne published a famous adventure novel, Around the World in Eighty Days, about an English gentleman who bets he can travel around the whole world in just eighty days, by steamship and train. At the time it seemed amazingly fast.",
+      "Sixteen years later, a young American newspaper reporter named Nellie Bly decided to beat it, for real. She was already famous for daring reporting. Her editor said a woman couldn’t go alone, and would bring too much luggage. She replied that if they sent a man instead, she would start the same day for another newspaper, and beat him.",
+      "On November 14, 1889, she set off from New Jersey by steamship, carrying just one small bag, wearing one dress and a sturdy coat. She crossed the Atlantic to England.",
+      "In France, she made a detour to the town of Amiens to visit Jules Verne himself. He showed her the map where he had traced his hero’s route, and wished her good luck. \"If you do it in seventy-nine days,\" he said, \"I shall applaud with both hands.\"",
       "What she didn’t know at first was that another magazine had sent a different reporter, Elizabeth Bisland, around the world in the opposite direction, starting the very same day, to race her.",
-      "She traveled by train and ship across Italy, through the Suez Canal, to Sri Lanka, to Singapore, where she bought a pet monkey, and on to Hong Kong and Japan. Along the way she faced storms and delays, and worried she would lose.",
-      "She crossed the Pacific to San Francisco, and her newspaper hired a special train to rush her across America, with crowds cheering at every station. She arrived home on January 25, 1890, after 72 days, 6 hours and 11 minutes, a world record. Bisland arrived four and a half days later. There was even a board game about her trip."
+      "She traveled across Italy, through the Suez Canal, to Sri Lanka, to Singapore, where she bought a pet monkey, and on to Hong Kong and Japan. Along the way she faced storms and delays, and worried that she would lose.",
+      "She crossed the Pacific to San Francisco, and her newspaper hired a special train to rush her across America. Crowds gathered at every station to cheer her, with bands and fireworks.",
+      "She arrived home on January 25, 1890, after 72 days, 6 hours and 11 minutes, a world record. Bisland arrived four and a half days later. Nellie Bly became one of the most famous women in the world, and there was even a board game about her trip."
     ]
   },
   {
@@ -6551,8 +6759,10 @@ window.STORIES = [
       "At the top, the air is thin and freezing cold.",
       "In 1953, a big team set out to climb it.",
       "They crossed giant cracks in the ice on ladders.",
-      "Two climbers, Edmund Hillary and Tenzing Norgay, kept going.",
-      "They were the first to reach the top of the world!"
+      "Two climbers tried first, but their oxygen tanks broke. They had to turn back.",
+      "Then Edmund Hillary and Tenzing Norgay tried.",
+      "They were the first to reach the top of the world!",
+      "Later, Hillary helped build schools and hospitals for the Sherpa people."
     ],
     "connectsTo": [
       "deepest-place-in-the-ocean-trieste-1960",
@@ -6581,19 +6791,27 @@ window.STORIES = [
         "File:Crossing a crevasse on a ladder bridge on Island Peak's glacier in the Himalayas.jpg"
       ],
       [
+        "File:Everest, South Col, Himalayas.jpg"
+      ],
+      [
         "File:Hillary Step near Everest top.jpg"
       ],
       [
         "File:Sunset view of Everest.jpg"
+      ],
+      [
+        "File:Khumjung town.jpg"
       ]
     ],
     "grown": [
       "Mount Everest, in the Himalaya mountains between Nepal and Tibet, is the highest mountain on Earth, 8,849 meters tall. Starting in the 1920s, team after team tried to climb it, and failed.",
       "Near the top, the air has only a third as much oxygen as at sea level, the wind can blow at hurricane speed, and the cold can freeze skin in minutes. Climbers call it the \"death zone\".",
-      "In 1953, a large British expedition set out from Nepal, with hundreds of porters carrying supplies and a team of Sherpa climbers, people from the Everest region who were expert mountaineers. Among them was Tenzing Norgay, who had already been on six Everest expeditions.",
-      "They worked their way up through the Khumbu Icefall, a maze of giant blocks of ice that shift and crack, crossing deep crevasses on aluminum ladders, and set up camps higher and higher. The first pair to try for the top got within about a hundred meters, but their oxygen equipment failed and they had to turn back.",
-      "Then it was the turn of Edmund Hillary, a beekeeper from New Zealand, and Tenzing. They spent the night in a tiny tent at about 8,500 meters. In the morning, Hillary’s boots were frozen solid. They climbed a narrow, snowy ridge with steep drops on both sides, and up a rock step, now called the Hillary Step.",
-      "At about 11:30 in the morning on May 29, 1953, they stood on the top of the world. They shook hands, then hugged. Tenzing left some sweets in the snow as an offering, and Hillary took photographs. They stayed only fifteen minutes. Hillary spent much of the rest of his life building schools and hospitals for the Sherpa people."
+      "In 1953, a large British expedition set out from Nepal, with hundreds of porters carrying supplies and a team of Sherpa climbers, people from the Everest region who are expert mountaineers. Among them was Tenzing Norgay, who had already been on six Everest expeditions.",
+      "They worked their way up through the Khumbu Icefall, a maze of giant blocks of ice that shift and crack, crossing deep crevasses on aluminum ladders, and set up camps higher and higher.",
+      "The first pair to try for the top, Tom Bourdillon and Charles Evans, got within about a hundred meters, but their oxygen equipment kept failing, they were exhausted, and they had to turn back.",
+      "Then it was the turn of Edmund Hillary, a beekeeper from New Zealand, and Tenzing. They spent the night in a tiny tent at about 8,500 meters. In the morning, Hillary’s boots were frozen solid, and he had to thaw them over a stove. They climbed a narrow, snowy ridge with steep drops on both sides, and up a rock step, now called the Hillary Step.",
+      "At about 11:30 in the morning on May 29, 1953, they stood on the top of the world. They shook hands, then hugged. Tenzing left some sweets in the snow as an offering, and Hillary took photographs. They stayed only fifteen minutes before heading down.",
+      "Hillary spent much of the rest of his life helping the Sherpa people, building schools, hospitals and bridges in the villages below Everest. Tenzing became a hero in India and Nepal, and trained young mountaineers."
     ]
   },
   {
@@ -6607,8 +6825,10 @@ window.STORIES = [
       "The water there presses down super hard.",
       "In 1960, two men climbed into a strong steel ball called Trieste.",
       "They sank down, down, down, into the dark.",
+      "Deep down, there was a loud CRACK! A window had broken. They kept going!",
       "They reached the very bottom!",
-      "Even down there, scientists have found tiny creatures."
+      "Nobody went back for fifty years. Now new submarines go there.",
+      "Even down there, scientists have found living creatures."
     ],
     "connectsTo": [
       "everest-1953-hillary-and-tenzing",
@@ -6641,7 +6861,13 @@ window.STORIES = [
         "File:USN 1044871 Bathyscaphe Trieste.jpg"
       ],
       [
+        "File:Bathyscaphe Trieste sphere.jpg"
+      ],
+      [
         "File:Challenger Deep Dive 071222 by V Vescovo in DSV Limiting Factor - Southern Wall of Western Pool.jpg"
+      ],
+      [
+        "File:Deepsea Challenger - Cité de la Mer-7935.jpg"
       ],
       [
         "File:Snailfish and cusk eels.jpg"
@@ -6651,9 +6877,11 @@ window.STORIES = [
       "The deepest place in all the oceans is called Challenger Deep, at the bottom of the Mariana Trench in the Pacific Ocean. It is almost eleven kilometers down. If you put Mount Everest there, its top would still be more than two kilometers underwater.",
       "The water pressure at the bottom is more than a thousand times greater than at the surface, like having the weight of an elephant pressing on every postage stamp of your skin. Sunlight never reaches it; it is completely dark and near freezing.",
       "To go there, a Swiss scientist, Auguste Piccard, and his son Jacques designed a diving machine called the Trieste. It worked like an underwater balloon: a big float full of gasoline, which is lighter than water and doesn’t squash, with a small, thick steel ball hanging underneath, just big enough for two people. To sink, it carried tons of iron pellets; to come back up, it dropped them.",
-      "On January 23, 1960, Jacques Piccard and a U.S. Navy officer, Don Walsh, squeezed into the steel ball and began sinking. The light faded from blue to black. At about nine thousand meters there was a loud crack, and the whole craft shook. They checked everything and kept going. Later they found an outer window had cracked.",
-      "After almost five hours, they settled gently onto the soft bottom, about 10,900 meters down, raising a cloud of fine mud. They stayed only twenty minutes, then dropped their weights and rose back up. Nobody went back for more than fifty years; since 2012, a few more explorers have visited.",
-      "Explorers have found living things even at the very bottom, in the dark and the cold: tiny shrimp-like creatures, worms, and, a little higher up, pale fish called snailfish that are built to live under that huge pressure."
+      "On January 23, 1960, Jacques Piccard and a U.S. Navy officer, Don Walsh, squeezed into the steel ball and began sinking. The light faded from blue to black. It was cold and damp inside, and they went down for almost five hours.",
+      "At about nine thousand meters there was a loud crack, and the whole craft shook. They checked everything and decided to keep going. Later they found that one of the outer windows, not the one holding back the sea from their cabin, had cracked.",
+      "At last they settled gently onto the soft bottom, about 10,900 meters down, raising a cloud of fine mud so thick they could hardly see. They stayed only twenty minutes, then dropped their iron weights and rose back to the surface.",
+      "Nobody went back for more than fifty years. In 2012, the filmmaker James Cameron dived there alone in his own submarine, and since 2019 a new submarine has taken many more people to the bottom.",
+      "Explorers have found living things even at the very bottom, in the dark and the cold: tiny shrimp-like creatures and worms, and, a little higher up, pale fish called snailfish, built to live under that huge pressure."
     ]
   },
   {
@@ -6665,10 +6893,12 @@ window.STORIES = [
     "kids": [
       "The Pacific Ocean has thousands of tiny islands, very far apart.",
       "Long ago, people sailed canoes to find them all.",
-      "In 1976, people built a big canoe called Hōkūleʻa.",
+      "In 1976, people built a big canoe called Hōkūleʻa, to sail the old way.",
       "A master navigator guided it, with no map or compass.",
       "He read the stars, the waves, and the birds.",
-      "After 34 days, they reached Tahiti!"
+      "After 34 days, they reached Tahiti! Thousands of people came to cheer.",
+      "He taught new navigators, who taught others. The old way was alive again!",
+      "Hōkūleʻa has now sailed all the way around the world, guided by the stars!"
     ],
     "connectsTo": [
       "captain-cook-transit-of-venus-and-tupaia"
@@ -6704,15 +6934,23 @@ window.STORIES = [
       ],
       [
         "File:Tahiti ISS007 14626.jpg"
+      ],
+      [
+        "File:Mau-star-compass.png"
+      ],
+      [
+        "File:Hokulea2.jpg"
       ]
     ],
     "grown": [
       "The Pacific Ocean covers almost a third of the Earth. Scattered across it are thousands of small islands, often hundreds or thousands of kilometers apart.",
-      "Yet by about eight hundred years ago, people had found and settled almost all of them, from Hawaii to New Zealand and Rapa Nui, Easter Island. They sailed in large double-hulled canoes, carrying families, plants and animals. In the 1950s, some scholars argued they must have drifted there by accident. Many Pacific islanders were insulted, and a group in Hawaii decided to prove it could be done on purpose.",
-      "They built a voyaging canoe in the old style, named Hōkūleʻa, \"Star of Gladness\": about nineteen meters long, with two hulls joined by a deck and sails shaped like crab claws.",
+      "Yet by about eight hundred years ago, people had found and settled almost all of them, from Hawaii to New Zealand and Rapa Nui, Easter Island. They sailed in large double-hulled canoes, carrying families, plants and animals. In the 1950s, some scholars argued they must have drifted there by accident. Many Pacific islanders were insulted.",
+      "A group in Hawaii decided to prove it could be done on purpose. They built a voyaging canoe in the old style, named Hōkūleʻa, \"Star of Gladness\": about nineteen meters long, with two hulls joined by a deck and sails shaped like crab claws.",
       "By then, no one in Hawaii still knew the old art of navigating without instruments. So they asked Mau Piailug, a master navigator from the small island of Satawal in Micronesia, one of the last people who did. On May 1, 1976, Hōkūleʻa left Hawaii for Tahiti, about four thousand kilometers away, with no compass, map or instrument.",
-      "At night Mau steered by the stars, which rise and set at particular points on the horizon. By day he used the Sun, the ocean swells, which he could feel through the hull, the color of the water and the clouds, and seabirds, which fly out to sea to fish in the morning and back to land at night.",
-      "After 34 days, Hōkūleʻa arrived in Tahiti, and about seventeen thousand people came to the beach to welcome it, singing and dancing. Mau then taught a young Hawaiian, Nainoa Thompson, who taught many others. From 2014 to 2017, Hōkūleʻa sailed all the way around the world, guided by the stars."
+      "At night Mau steered by the stars, which rise and set at particular points on the horizon. By day he used the Sun, the ocean swells, which he could feel through the hull, the color of the water and clouds, and seabirds, which fly out to sea to fish in the morning and back to land at night.",
+      "After 34 days, Hōkūleʻa arrived in Tahiti. About seventeen thousand people, around half the island’s population, came to the beach to welcome it, singing and dancing.",
+      "Mau then taught a young Hawaiian, Nainoa Thompson, who became a master navigator himself and taught many others, using a \"star compass\": the horizon divided into houses where stars rise and set. Across the Pacific, people have built new voyaging canoes.",
+      "From 2014 to 2017, Hōkūleʻa sailed all the way around the world, about 75,000 kilometers, guided by the stars, the waves and the birds."
     ]
   },
   {
