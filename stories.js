@@ -227,6 +227,61 @@ window.STORIES = [
     ]
   },
   {
+    "id": "laennec-stethoscope-1816",
+    "connectsTo": [],
+    "imageArticles": [],
+    "kids": [
+      "Long ago, doctors listened to people’s hearts with an ear on their chest.",
+      "Doctor Laennec remembered children playing with a long piece of wood.",
+      "One scratched one end. The other could hear it at the far end!",
+      "He rolled up some paper into a tube, and listened to a heart through it.",
+      "He could hear much better! He made a wooden one, called a stethoscope.",
+      "Today, doctors still listen to your heart with a stethoscope."
+    ],
+    "kidPictures": [
+      [
+        "File:Egbert van Heemskerck II (1634-1635-1704) - Interior with a Doctor, an Assistant, an Old Woman and a Girl - 44706i - Wellcome Collection.jpg"
+      ],
+      [
+        "File:Two children playing with a dog.jpg"
+      ],
+      [
+        "File:Pine log cross-sections, Teutendorf, 2016-09-17.jpg"
+      ],
+      [
+        "File:Laennec - Théobald Chartran.jpg"
+      ],
+      [
+        "File:Stethoscope, Laennac type. Wellcome M0003245.jpg"
+      ],
+      [
+        "File:2023 Stetoskop.jpg"
+      ]
+    ],
+    "story": [
+      "Two hundred years ago, doctors had very few ways to find out what was wrong inside a person’s chest. They could ask questions, look, feel the pulse, and tap the chest to hear whether it sounded hollow or full. Sometimes they pressed an ear right against the patient’s chest to listen to the heart and lungs.",
+      "René Laennec was a young doctor at a hospital in Paris. He was also a skilled flute player and woodworker. One day in 1816, a young woman came to him with chest pains. Tapping her chest didn’t tell him much, and he felt it would be awkward and impolite to put his ear on a young woman’s chest.",
+      "Then he remembered something he had seen while walking through the courtyard of the Louvre palace: children playing with a long piece of wood. One child scratched one end of the wood with a pin, and another child, with an ear pressed to the other end, could hear the scratch clearly. Sound travels well through solid things.",
+      "Laennec took a few sheets of paper, rolled them up tightly into a tube, and put one end on the patient’s chest and the other to his ear. He was amazed: he could hear her heartbeat much more clearly than he ever had with his ear alone.",
+      "He spent the next three years making better tubes out of wood, and listening carefully to the chests of hundreds of patients. He learned to recognize the different sounds of healthy and sick hearts and lungs, the crackles, wheezes and rattles, and he checked his findings against what was found in patients who died. He named his invention the stethoscope, from Greek words meaning \"chest\" and \"to look\": a way to look inside the chest with your ears. In 1819 he published a book about it, and doctors everywhere began to use it.",
+      "Laennec’s stethoscope was a single wooden tube. Later inventors added rubber tubes and two earpieces, making the stethoscope doctors wear around their necks today. When a doctor listens to your chest and says \"breathe in,\" they are doing what Laennec did with his rolled-up paper."
+    ],
+    "title": "Listening to the Heart",
+    "chapter": "Medicine",
+    "year": 1816,
+    "when": "1816",
+    "sources": [
+      {
+        "title": "René Laennec",
+        "url": "https://en.wikipedia.org/wiki/René_Laennec"
+      },
+      {
+        "title": "Stethoscope",
+        "url": "https://en.wikipedia.org/wiki/Stethoscope"
+      }
+    ]
+  },
+  {
     "id": "ether-day-1846",
     "title": "The Day Surgery Stopped Hurting",
     "chapter": "Medicine",
@@ -576,6 +631,61 @@ window.STORIES = [
     "imageArticles": [
       "Pasteur Institute",
       "Rabies vaccine"
+    ]
+  },
+  {
+    "id": "ronald-ross-mosquitoes-malaria",
+    "connectsTo": [],
+    "imageArticles": [],
+    "kids": [
+      "Long ago, a sickness called malaria gave people terrible fevers.",
+      "People thought it came from bad, smelly air. \"Mal aria\" means \"bad air.\"",
+      "Doctor Ronald Ross thought mosquitoes might spread it.",
+      "For two years, he looked inside mosquitoes with a microscope, and found nothing.",
+      "Then, inside one kind of mosquito, he found the malaria germs!",
+      "Now people sleep under nets to keep mosquitoes away."
+    ],
+    "kidPictures": [
+      [
+        "File:Болотные Кипарисы.jpg"
+      ],
+      [
+        "File:(1)Asgard Swamp 107 morning mist B&W.jpg"
+      ],
+      [
+        "File:Mosquito 2007-2.jpg"
+      ],
+      [
+        "File:Man with microscope in lab.jpg"
+      ],
+      [
+        "File:Anopheles gambiae mosquito feeding 1354.p lores.jpg"
+      ],
+      [
+        "File:Children under mosquito net (26483462482).jpg"
+      ]
+    ],
+    "story": [
+      "Malaria is a sickness that causes terrible fevers and chills. For thousands of years it was one of the deadliest diseases in the world, especially in hot, swampy places. People thought it came from bad, smelly air rising from swamps. Its name even comes from the Italian \"mala aria,\" which means \"bad air.\"",
+      "In 1880, a French army doctor in Algeria, Alphonse Laveran, looked at the blood of sick soldiers under a microscope and saw tiny living parasites inside their blood cells. That was the cause. But how did the parasites get from one person to another? A Scottish doctor named Patrick Manson had a guess: mosquitoes.",
+      "Ronald Ross was a British army doctor working in India. He had wanted to be a writer and poet, but his father made him study medicine. Manson told him about the mosquito idea, and Ross set out to prove it. It was slow, frustrating work. In the heat, he caught mosquitoes, let them bite patients with malaria, and then cut the tiny mosquitoes open, one by one, to search their insides under his microscope for the parasites. Sweat dripped onto his microscope, and mosquitoes bit him while he worked. For two years he found nothing. He had been studying the wrong kind of mosquito.",
+      "Then he tried a different kind, which he called \"dapple-winged,\" which we now call Anopheles. On August 20, 1897, in the city of Secunderabad, he looked into the stomach wall of one of these mosquitoes, several days after it had bitten a patient, and found round cells containing the same dark specks as the malaria parasites. He had found the malaria parasite growing inside a mosquito. That night he wrote a poem about it.",
+      "The next year, studying malaria in birds, Ross traced the parasite’s whole journey: from an infected bird into a mosquito, growing in its stomach, then moving to the mosquito’s mouth, ready to be passed to the next bird with a bite. In 1902 he won the Nobel Prize. He called August 20 \"Mosquito Day,\" and it is still celebrated as World Mosquito Day.",
+      "Knowing that mosquitoes spread malaria meant people could fight back: draining the puddles where mosquitoes breed, putting screens on windows, and sleeping under mosquito nets. Malaria has been wiped out in many countries, and new vaccines are helping children in Africa, where it is still common."
+    ],
+    "title": "The Mosquito Mystery",
+    "chapter": "Medicine",
+    "year": 1897,
+    "when": "1897",
+    "sources": [
+      {
+        "title": "Ronald Ross",
+        "url": "https://en.wikipedia.org/wiki/Ronald_Ross"
+      },
+      {
+        "title": "Malaria",
+        "url": "https://en.wikipedia.org/wiki/Malaria"
+      }
     ]
   },
   {
@@ -1292,6 +1402,175 @@ window.STORIES = [
       [
         "File:Pluto-01 Stern 03 Pluto Color TXT.jpg"
       ]
+    ]
+  },
+  {
+    "id": "we-are-made-of-star-stuff",
+    "connectsTo": [],
+    "imageArticles": [],
+    "kids": [
+      "Everything is made of tiny building blocks called elements.",
+      "A young astronomer, Cecilia Payne, found that stars are made mostly of hydrogen.",
+      "Deep inside stars, it’s so hot that little atoms smash together into bigger ones!",
+      "When a big star dies, it explodes, and throws them out into space.",
+      "From that star dust, new stars and planets are born, like our Earth.",
+      "The stuff in your bones and blood was made in stars. You are made of star stuff!"
+    ],
+    "kidPictures": [
+      [
+        "File:The Elements Sampled light.jpg"
+      ],
+      [
+        "File:Solar Orbiter’s widest high-res view of the Sun ESA508430.jpg"
+      ],
+      [
+        "File:Magnificent CME Erupts on the Sun - August 31.jpg"
+      ],
+      [
+        "File:Crab Nebula.jpg"
+      ],
+      [
+        "File:Pillars of creation 2014 HST WFC3-UVIS full-res denoised.jpg"
+      ],
+      [
+        "File:The Blue Marble, AS17-148-22727.jpg"
+      ]
+    ],
+    "story": [
+      "Everything around you, and you yourself, is made of tiny building blocks called elements. The air has oxygen and nitrogen. Your bones have calcium. Your blood has iron. A pencil has carbon. Gold rings are made of gold. There are about ninety elements in nature. But where did they all come from?",
+      "The first clue came from a young astronomer named Cecilia Payne. In 1925, at Harvard, she studied the light of stars, split into rainbows called spectra, which show what a star is made of. Most experts believed that stars were made of the same stuff as the Earth, mostly iron and rock. Payne found something completely different: stars are made almost entirely of the two lightest elements, hydrogen and helium. Her answer seemed so impossible that a famous astronomer told her she must be wrong, and she wrote in her thesis that her result was \"almost certainly not real.\" A few years later, everyone agreed she had been right all along.",
+      "So if stars are mostly hydrogen and helium, where did all the other elements come from? Scientists worked out that soon after the universe began, in the Big Bang, there was almost nothing but hydrogen and helium. Everything else had to be made later.",
+      "In the 1940s and 1950s, scientists including Fred Hoyle, and a team of four, Margaret and Geoffrey Burbidge, William Fowler and Hoyle, worked out the answer. Stars are giant furnaces. Deep in their centers, it is so hot and squeezed that the tiny centers of atoms crash together and stick, making new, heavier elements. Hydrogen becomes helium; helium becomes carbon; then come oxygen, neon, silicon, all the way to iron in the biggest stars. In 1957 they published a famous paper explaining how almost every element could be cooked inside stars.",
+      "When a big star runs out of fuel, it collapses and explodes in a supernova, so bright it can outshine a whole galaxy. The explosion scatters all those new elements out into space, where they mix into clouds of gas and dust. From those clouds, new stars and planets form. Our Sun, the Earth and everything on it formed from such a cloud about four and a half billion years ago. Some of the rarest elements, like gold, are made in even more violent crashes, when two collapsed stars collide. In 2017, astronomers saw one of these collisions for the first time, and saw the glow of new gold and other heavy elements being made.",
+      "So the carbon in your body, the oxygen you breathe, the calcium in your bones and the iron in your blood were all made inside stars that exploded long before the Earth existed. As the astronomer Carl Sagan liked to say: \"We are made of star stuff.\""
+    ],
+    "title": "Everything Is Made in Stars",
+    "chapter": "Stars and Planets",
+    "year": 1957,
+    "when": "1925–1957, and 2017",
+    "sources": [
+      {
+        "title": "Stellar nucleosynthesis",
+        "url": "https://en.wikipedia.org/wiki/Stellar_nucleosynthesis"
+      },
+      {
+        "title": "Cecilia Payne-Gaposchkin",
+        "url": "https://en.wikipedia.org/wiki/Cecilia_Payne-Gaposchkin"
+      },
+      {
+        "title": "B2FH paper",
+        "url": "https://en.wikipedia.org/wiki/B2FH_paper"
+      }
+    ]
+  },
+  {
+    "id": "big-bang-hiss-penzias-wilson",
+    "connectsTo": [],
+    "imageArticles": [],
+    "kids": [
+      "Scientists found that the universe is growing bigger and bigger.",
+      "Maybe long ago, it all began as a tiny, hot burst: the Big Bang!",
+      "Two scientists heard a strange hiss in their giant antenna.",
+      "They found pigeons nesting inside! But after they cleaned it, the hiss was still there.",
+      "The hiss was the faint glow left over from the Big Bang!",
+      "Some of the fuzz on an old TV comes from the very beginning of the universe!"
+    ],
+    "kidPictures": [
+      [
+        "File:Hubble Ultra Deep Field part.jpg"
+      ],
+      [
+        "File:Cosmic timeline (opo0318c).jpg"
+      ],
+      [
+        "File:Horn Antenna-in Holmdel, New Jersey - restoration1.jpg"
+      ],
+      [
+        "File:Feral Pigeon Columba livia, Bangalore, Karnataka, India.jpg"
+      ],
+      [
+        "File:Cosmic Microwave Background (CMB).jpeg"
+      ],
+      [
+        "File:TV noise.jpg"
+      ]
+    ],
+    "story": [
+      "In the 1920s, Edwin Hubble discovered that the galaxies are all flying apart from each other: the universe is growing. If you imagine running the film backwards, everything gets closer and closer, hotter and hotter, until long ago it was all squeezed together. Some scientists said the universe must have begun in a gigantic hot burst, which a doubter mockingly called the \"Big Bang.\" Others thought the universe had always existed. There was no way to tell for sure.",
+      "In 1964, two young radio astronomers, Arno Penzias and Robert Wilson, were working at Bell Labs in New Jersey. They had a strange-looking radio antenna, shaped like a giant horn lying on its side, as big as a house. It had been built to talk to early communication satellites, and they wanted to use it to listen to faint radio waves from space.",
+      "But there was a problem. Wherever they pointed the antenna, they heard a faint, steady hiss. It was there day and night, summer and winter, in every direction in the sky. They checked all their equipment. They pointed it at New York City, but the hiss wasn’t coming from there. It wasn’t coming from the Sun or the Milky Way.",
+      "Then they found that a pair of pigeons had been nesting inside the horn, and had covered it with droppings, which the scientists politely called \"white dielectric material.\" They thought that might be the problem. They cleaned the horn carefully and had the pigeons taken away, though the birds kept trying to come back. But the hiss was still there.",
+      "Meanwhile, just a short drive away at Princeton University, a team of scientists led by Robert Dicke had predicted that if there really had been a Big Bang, its leftover heat should still fill the whole universe, cooled down to a faint glow of radio waves, coming from every direction. They were building an antenna to search for it. When Penzias called Dicke about his mysterious hiss, Dicke listened, hung up, and told his team, \"Boys, we’ve been scooped.\"",
+      "The hiss was the afterglow of the Big Bang, light that has been traveling across space for about 13.8 billion years. It is the oldest light there is. It convinced almost every scientist that the universe really did have a beginning. Penzias and Wilson won the Nobel Prize in 1978. And on an old-fashioned television, tuned between channels, a tiny part of the fuzzy static on the screen came from that same afterglow of the beginning of the universe."
+    ],
+    "title": "The Hiss from the Beginning",
+    "chapter": "Stars and Planets",
+    "year": 1964,
+    "when": "1964–1965",
+    "sources": [
+      {
+        "title": "Cosmic microwave background",
+        "url": "https://en.wikipedia.org/wiki/Cosmic_microwave_background"
+      },
+      {
+        "title": "Holmdel Horn Antenna",
+        "url": "https://en.wikipedia.org/wiki/Holmdel_Horn_Antenna"
+      }
+    ]
+  },
+  {
+    "id": "where-the-moon-came-from",
+    "connectsTo": [],
+    "imageArticles": [],
+    "kids": [
+      "The Moon is our closest neighbor in space. But where did it come from?",
+      "Astronauts brought back rocks from the Moon.",
+      "The rocks showed the Moon was once covered in melted rock!",
+      "Scientists think a small planet crashed into the young Earth!",
+      "Bits flew off, and came together to make the Moon.",
+      "The Moon is still slowly moving away from us, a tiny bit every year!"
+    ],
+    "kidPictures": [
+      [
+        "File:Full Moon Luc Viatour.jpg"
+      ],
+      [
+        "File:Lunar sample 10017 Armstrong Museum.jpg"
+      ],
+      [
+        "File:Lava Lake Nyiragongo 2.jpg"
+      ],
+      [
+        "File:Artist's concept of collision at HD 172555.jpg"
+      ],
+      [
+        "File:Moon formation from ring around early earth 1 r 1 1 1 1.png"
+      ],
+      [
+        "File:Full moon partially obscured by atmosphere.jpg"
+      ]
+    ],
+    "story": [
+      "The Moon is our closest neighbor in space, about 384,000 kilometers away. It is big for a moon: about a quarter as wide as the Earth. But where did it come from? For a long time, scientists had three main ideas. Maybe it formed alongside the Earth, from the same cloud of dust. Maybe it was a passing wanderer that the Earth’s gravity captured. Or maybe the young Earth spun so fast that a blob flew off. George Darwin, the son of Charles Darwin, suggested that the Pacific Ocean might be the hole it left.",
+      "Nobody could be sure, because nobody had ever held a piece of the Moon. Then, between 1969 and 1972, the Apollo astronauts brought back 382 kilograms of Moon rocks and soil. Scientists all over the world studied them.",
+      "The Moon rocks were full of surprises. They were very similar to rocks on Earth in some ways, almost like twins. But they had almost no water, and very little iron. And they showed that, long ago, the surface of the Moon had been completely melted, an ocean of glowing hot liquid rock hundreds of kilometers deep. None of the three old ideas could explain all of this.",
+      "In 1975, two scientists, William Hartmann and Donald Davis, proposed a dramatic new idea, and others worked out similar ones at about the same time. About four and a half billion years ago, when the Earth was very young, another young planet, about the size of Mars, crashed into it. Scientists have named this lost planet Theia, after the mother of the Moon goddess in Greek myths.",
+      "The crash was so huge that it melted much of the Earth and blasted a giant cloud of hot, vaporized rock out into space. Theia’s iron core sank into the Earth. The rest of the debris formed a ring around the Earth, which quickly clumped together into the Moon, still glowing hot. That explains why the Moon is made of rock like the Earth’s outer layers, why it has so little iron, and why it was once melted. Computer simulations show the Moon may have formed in just hours to months.",
+      "When it formed, the Moon was much closer to the Earth, and would have looked enormous in the sky. It has been slowly drifting away ever since, and is still moving away about 3.8 centimeters every year, about as fast as your fingernails grow. Astronauts left mirrors on the Moon, and scientists bounce lasers off them to measure it."
+    ],
+    "title": "Where Did the Moon Come From?",
+    "chapter": "Stars and Planets",
+    "year": 1975,
+    "when": "1969–1975",
+    "sources": [
+      {
+        "title": "Giant-impact hypothesis",
+        "url": "https://en.wikipedia.org/wiki/Giant-impact_hypothesis"
+      },
+      {
+        "title": "Moon rock",
+        "url": "https://en.wikipedia.org/wiki/Moon_rock"
+      }
     ]
   },
   {
@@ -2032,6 +2311,61 @@ window.STORIES = [
       [
         "File:NASA-Apollo8-Dec24-Earthrise.jpg"
       ]
+    ]
+  },
+  {
+    "id": "newton-prism-rainbow",
+    "connectsTo": [],
+    "imageArticles": [],
+    "kids": [
+      "People used to think sunlight was plain white light.",
+      "Isaac Newton made a tiny hole in his window, to let in a beam of sunlight.",
+      "He held up a glass prism, and a rainbow appeared on the wall!",
+      "He found that all the colors are hidden inside white light!",
+      "Red, orange, yellow, green, blue, indigo, violet!",
+      "Raindrops do the same thing. That’s how rainbows are made!"
+    ],
+    "kidPictures": [
+      [
+        "File:Sunlight in an old workshop.jpg"
+      ],
+      [
+        "File:Camera obscura.png"
+      ],
+      [
+        "File:Prism flat rainbow (cropped).jpg"
+      ],
+      [
+        "File:Light dispersion conceptual waves.gif"
+      ],
+      [
+        "File:Visible Light Spectrum and RGB Color Wheel.png"
+      ],
+      [
+        "File:WhereRainbowRises.jpg"
+      ]
+    ],
+    "story": [
+      "For thousands of years, people wondered about rainbows. And when glass was cut into a triangle-shaped block, called a prism, sunlight shining through it made rainbow colors too. Most thinkers believed that sunlight was pure and white, and that the glass somehow added the colors, or stained the light, like a colored window.",
+      "Isaac Newton was a young student at Cambridge, in England. In 1665, a plague closed the university, and he went home to his family’s farm, the same time he wondered about the falling apple. He had bought a glass prism at a country fair, and he began to experiment with it.",
+      "He darkened his room and made a small round hole in the window shutter, so a single narrow beam of sunlight came in. He put the prism in the beam. On the far wall appeared a band of colors: red, orange, yellow, green, blue and violet. Newton noticed something odd. The hole was round, but the patch of color was long, about five times longer than it was wide. The glass was bending each color by a different amount, spreading them out.",
+      "Then came his cleverest experiment. He let the rainbow fall on a board with a small hole in it, so that only one color, say red, got through. Then he put a second prism in that red beam. If prisms added colors, the second prism should have made more colors. But the red stayed red. The colors weren’t made by the glass. They were already in the sunlight. White light is a mixture of all the colors together.",
+      "To prove it, he turned it around: with a lens and another prism, he brought all the colors back together, and they made white light again. Newton named seven colors in the rainbow, adding \"indigo,\" between blue and violet, partly because he liked the number seven, like the seven notes of a musical scale.",
+      "This also explains rainbows in the sky. When the Sun shines from behind you onto falling rain, each raindrop acts like a tiny prism, bending the sunlight and splitting it into its colors. Newton’s discovery led to better telescopes, and to spectroscopes, which split the light of stars into rainbows. That is how astronomers later found out what stars are made of."
+    ],
+    "title": "The Rainbow Hidden in Light",
+    "chapter": "Physics and Chemistry",
+    "year": 1666,
+    "when": "1666",
+    "sources": [
+      {
+        "title": "Opticks",
+        "url": "https://en.wikipedia.org/wiki/Opticks"
+      },
+      {
+        "title": "Isaac Newton's prism experiments",
+        "url": "https://en.wikipedia.org/wiki/Isaac_Newton's_prism_experiments"
+      }
     ]
   },
   {
@@ -2796,6 +3130,61 @@ window.STORIES = [
     ]
   },
   {
+    "id": "bee-dance-von-frisch",
+    "connectsTo": [],
+    "imageArticles": [],
+    "kids": [
+      "When one bee finds flowers, soon many bees come. How do they know where to go?",
+      "A scientist named Karl von Frisch marked bees with little dots of paint.",
+      "He watched them inside a hive with glass walls.",
+      "When a bee came back, it did a little dance!",
+      "The dance was a map: it showed which way to fly, and how far.",
+      "The other bees followed the directions, and found the flowers!"
+    ],
+    "kidPictures": [
+      [
+        "File:Honeybee landing on milkthistle02.jpg"
+      ],
+      [
+        "File:Apis mellifera scutellata 1355021.jpg"
+      ],
+      [
+        "File:Display Hive, Cumberland House - 55465763241.jpg"
+      ],
+      [
+        "File:Waggle dance photo.png"
+      ],
+      [
+        "File:National Pollinator Festival (20180622-FS-WashingtonDC-KTC-024).jpg"
+      ],
+      [
+        "File:Bee on Lavender Blossom 2.jpg"
+      ]
+    ],
+    "story": [
+      "When one honeybee finds a good patch of flowers, soon many more bees from its hive arrive at the same flowers. How do they know where to go? Bees can’t talk, and they can’t draw maps. For a long time, nobody knew.",
+      "Karl von Frisch was an Austrian scientist who loved bees and spent his life studying them. He had already shown, with clever experiments, that bees can see colors, which many scientists had doubted. He set out small dishes of sugar water as feeding stations, and marked the bees that visited them with tiny dots of paint, so he could tell them apart.",
+      "He built special hives with glass walls, so he could watch what happened inside. When a marked bee came back from the sugar water, he saw it do something remarkable on the honeycomb: a little dance. Other bees crowded around, following and touching it. Then they flew off and found the food.",
+      "Over many years, he worked out the code. If the food was close, the bee did a \"round dance,\" circling one way and then the other, which meant: food is nearby, search around. If it was far away, the bee did a \"waggle dance\": it walked in a straight line, waggling its body from side to side, then looped back and did it again, tracing a figure eight.",
+      "The waggle dance was a map. The longer the bee waggled, the farther away the food was. And the direction of the straight run showed the direction to fly. Inside the dark hive, the bees danced on the up-and-down comb, and \"straight up\" meant \"fly toward the Sun.\" If the bee waggled a little to the right of straight up, the food was that much to the right of the Sun. Bees even adjust the angle as the Sun moves across the sky during the day.",
+      "Many scientists found it hard to believe that tiny insects could share such detailed information, but others repeated von Frisch’s experiments and found he was right. In 1973 he won the Nobel Prize. Today, scientists know that bees also use their dances when the whole colony is looking for a new home, and that some kinds of bees in other parts of the world have their own versions of the dance."
+    ],
+    "title": "The Dance of the Bees",
+    "chapter": "Living Things",
+    "year": 1945,
+    "when": "1919–1946",
+    "sources": [
+      {
+        "title": "Karl von Frisch",
+        "url": "https://en.wikipedia.org/wiki/Karl_von_Frisch"
+      },
+      {
+        "title": "Waggle dance",
+        "url": "https://en.wikipedia.org/wiki/Waggle_dance"
+      }
+    ]
+  },
+  {
     "id": "jane-goodall-chimpanzees-gombe",
     "title": "Chimpanzees That Use Tools",
     "chapter": "Living Things",
@@ -2910,6 +3299,61 @@ window.STORIES = [
     ]
   },
   {
+    "id": "deep-sea-vents-1977",
+    "connectsTo": [],
+    "imageArticles": [],
+    "kids": [
+      "Deep, deep down in the ocean, it is completely dark.",
+      "Scientists thought hardly anything could live there.",
+      "In 1977, a little submarine dove down to look at warm water coming out of the sea floor.",
+      "They found giant clams, crabs, and huge red tube worms!",
+      "Tiny germs make food from chemicals in the hot water, instead of sunlight.",
+      "Maybe there is life in dark oceans on other worlds too!"
+    ],
+    "kidPictures": [
+      [
+        "File:Deep sea corals, Wagner Seamount.jpg"
+      ],
+      [
+        "File:The fauna of the deep sea (1894) (14576801340).jpg"
+      ],
+      [
+        "File:ALVIN submersible.jpg"
+      ],
+      [
+        "File:Gollner Riftia pachyptila.png"
+      ],
+      [
+        "File:Loki's Castle Vent Chimney 2008-07-15.jpg"
+      ],
+      [
+        "File:PIA19048 realistic color Europa mosaic edited.jpg"
+      ]
+    ],
+    "story": [
+      "Almost all life on Earth depends on sunlight. Plants use it to make food, and animals eat plants, or eat animals that eat plants. Deep in the ocean, below about a thousand meters, there is no sunlight at all. It is pitch dark and cold. Scientists thought the deep sea floor was mostly empty, like a desert, with only a few creatures living on scraps that drifted down from above.",
+      "In 1977, a team of geologists went to look at the sea floor near the Galápagos Islands in the Pacific Ocean. They weren’t looking for life at all. They were studying the giant cracks in the ocean floor where the Earth’s plates are pulling apart, and they wanted to find places where hot water was thought to be leaking out of the rock.",
+      "They towed a camera sled over the sea floor and found a spot where the water was slightly warmer, and the photos showed something odd: lots of white clams. So on February 17, 1977, three scientists squeezed into the little submarine Alvin and dove down about 2,500 meters, more than two kilometers.",
+      "When they reached the bottom and turned on their lights, they were amazed. Around cracks where warm, shimmering water seeped out of the rocks, there was a crowded oasis of life: clams as big as dinner plates, mussels, crabs, fish, and strange animals nobody had ever seen. Later expeditions found giant tube worms, as tall as a person, living in white tubes with bright red plumes at the top. There were no biologists on the expedition, and they had nothing to preserve the animals they collected, so they used Russian vodka from the ship’s supplies.",
+      "How could anything live there, with no sunlight? The answer turned out to be tiny bacteria. The hot water pouring out of the vents is full of chemicals from deep inside the Earth, including one that smells like rotten eggs. The bacteria use those chemicals to make food, instead of sunlight. The tube worms have no mouth or stomach: billions of bacteria live inside them and feed them. Two years later, scientists found \"black smokers,\" chimneys pouring out black water hotter than 350 degrees Celsius.",
+      "The discovery showed that life can exist in places once thought impossible. Some scientists now think that life on Earth may even have started at vents like these. And it makes them wonder whether there might be life in dark oceans hidden under the ice of moons like Jupiter’s Europa and Saturn’s Enceladus."
+    ],
+    "title": "Life Without Sunlight",
+    "chapter": "Living Things",
+    "year": 1977,
+    "when": "1977",
+    "sources": [
+      {
+        "title": "Hydrothermal vent",
+        "url": "https://en.wikipedia.org/wiki/Hydrothermal_vent"
+      },
+      {
+        "title": "Riftia pachyptila",
+        "url": "https://en.wikipedia.org/wiki/Riftia_pachyptila"
+      }
+    ]
+  },
+  {
     "id": "wolves-return-to-yellowstone-1995",
     "title": "Wolves Come Home to Yellowstone",
     "chapter": "Living Things",
@@ -2963,6 +3407,65 @@ window.STORIES = [
       [
         "File:Beaver, Yellowstone River (32977426504).jpg"
       ]
+    ]
+  },
+  {
+    "id": "dinosaurs-had-feathers",
+    "connectsTo": [],
+    "imageArticles": [],
+    "kids": [
+      "People used to think all dinosaurs looked like giant scaly lizards.",
+      "Then workers found a fossil with teeth, claws, and feathers!",
+      "Was it a dinosaur, or a bird? It was a bit of both!",
+      "In China, a farmer found a dinosaur covered in fluffy feathers!",
+      "Since then, people have found many feathered dinosaurs.",
+      "Birds are dinosaurs too! A chicken is a living dinosaur!"
+    ],
+    "kidPictures": [
+      [
+        "File:Iguanodon Crystal Palace Park 2026.jpg"
+      ],
+      [
+        "File:Berlin Archaeopteryx.jpg"
+      ],
+      [
+        "File:Archaeopteryx model, Bristol Museum, England.jpg"
+      ],
+      [
+        "File:Sinosauropteryx prima.JPG"
+      ],
+      [
+        "File:Feathered theropod dinosaur model - Canadian Museum of Nature (2010).jpg"
+      ],
+      [
+        "File:Rooster04 adjusted.jpg"
+      ]
+    ],
+    "story": [
+      "For a long time, people pictured dinosaurs as giant scaly lizards, dragging their tails on the ground. But a series of amazing fossils changed that picture completely.",
+      "In 1861, quarry workers near Solnhofen, in Germany, were splitting slabs of very fine limestone, used for printing pictures. In one slab they found a fossil about the size of a crow, 150 million years old. It had a long bony tail, teeth in its jaws and claws on its wings, like a small dinosaur. But all around it, pressed into the stone, were the clear outlines of feathers. It was named Archaeopteryx, \"ancient wing.\" It was found just two years after Charles Darwin published his book about how living things change, and it looked like an animal halfway between dinosaurs and birds.",
+      "The English scientist Thomas Henry Huxley noticed how similar Archaeopteryx and small meat-eating dinosaurs were, and suggested that birds came from dinosaurs. But for about a hundred years most experts thought that was unlikely. Then, in 1964, John Ostrom found a dinosaur in Montana called Deinonychus: fast, agile, with a light skeleton and long arms, very bird-like. The idea came back.",
+      "The proof came from China. In 1996, a farmer named Li Yumin, who collected fossils in Liaoning province, split open a slab of rock and found a small dinosaur, about a meter long, with a long tail. Along its back and tail were the traces of a fuzzy coat, like fluff or downy hair. It was named Sinosauropteryx. It was clearly a dinosaur, not a bird, and it had simple feathers.",
+      "Since then, scientists have found dozens of feathered dinosaurs in China and elsewhere: little Microraptor, which had long feathers on its arms and legs, like four wings; and Yutyrannus, a relative of Tyrannosaurus rex as long as a bus, covered in shaggy feathers. Scientists have even found tiny color-making structures in fossil feathers, and worked out that Sinosauropteryx had a ginger-and-white striped tail, like a raccoon’s.",
+      "Today, scientists agree: birds are a kind of dinosaur, the only dinosaurs that survived when the giant asteroid hit. So when you see a pigeon, a chicken or an eagle, you are looking at a living dinosaur."
+    ],
+    "title": "Dinosaurs with Feathers",
+    "chapter": "Living Things",
+    "year": 1996,
+    "when": "1861 and 1996",
+    "sources": [
+      {
+        "title": "Archaeopteryx",
+        "url": "https://en.wikipedia.org/wiki/Archaeopteryx"
+      },
+      {
+        "title": "Sinosauropteryx",
+        "url": "https://en.wikipedia.org/wiki/Sinosauropteryx"
+      },
+      {
+        "title": "Feathered dinosaur",
+        "url": "https://en.wikipedia.org/wiki/Feathered_dinosaur"
+      }
     ]
   },
   {
@@ -3077,65 +3580,58 @@ window.STORIES = [
     ]
   },
   {
-    "id": "gutenberg-movable-type-and-jikji",
-    "title": "The Printing Press",
-    "chapter": "Inventions",
-    "year": 1450,
-    "when": "About 1450",
+    "id": "cai-lun-paper",
+    "connectsTo": [],
+    "imageArticles": [],
     "kids": [
-      "Long ago, every book was copied by hand, one letter at a time.",
-      "In China and Korea, people made little letters they could use again and again.",
-      "In Germany, Johannes Gutenberg made thousands of metal letters.",
-      "He lined them up, inked them, and pressed them onto paper.",
-      "Now the same page could be printed again and again!",
-      "Books became cheaper, and many more people learned to read."
-    ],
-    "story": [
-      "Six hundred years ago in Europe, every book was written by hand. Scribes, often monks, copied each page letter by letter with a pen. Copying a whole Bible could take a scribe more than a year, so books were rare and very expensive. Most people never owned one.",
-      "People in East Asia had already found a faster way. Around 1040, a Chinese craftsman named Bi Sheng made separate little letters, or characters, out of baked clay. He could arrange them to print a page, then take them apart and use them again. This is called movable type. In Korea, printers later made movable type out of metal. The oldest book printed that way that still survives, called Jikji, was printed in Korea in 1377.",
-      "In the 1440s, in the German city of Mainz, a goldsmith named Johannes Gutenberg worked on the same idea in his own way. European writing uses only a couple of dozen letters, which makes movable type especially useful. Gutenberg invented a small hand mold that could quickly cast thousands of identical metal letters. He mixed a sticky, oily ink that clung to metal, and he adapted a screw press, like the ones used to squeeze grapes for wine, to press paper evenly onto the inked letters.",
-      "Workers lined up the letters backwards in a frame, word by word, to make a page. They inked it, laid on a sheet of paper, and pulled the press. Then they could print the same page again and again, hundreds of times.",
-      "Around 1455, Gutenberg’s workshop finished printing about 180 copies of the Bible, with two columns of beautiful black letters on each page. It had taken years and cost so much money that Gutenberg lost his workshop to the man who had lent it to him. But the idea spread quickly.",
-      "Within fifty years there were printing shops in more than two hundred European cities, and millions of books had been printed. Books became cheaper, more people learned to read, and new ideas, maps and discoveries could spread across a whole continent in months instead of centuries."
-    ],
-    "connectsTo": [
-      "shakespeare-globe-and-first-folio-1623",
-      "the-alphabet-phoenician-to-roman",
-      "money-coins-and-paper-currency",
-      "dead-sea-scrolls-1947"
-    ],
-    "sources": [
-      {
-        "label": "Wikipedia — Printing press",
-        "url": "https://en.wikipedia.org/wiki/Printing_press"
-      },
-      {
-        "label": "Wikipedia — Jikji",
-        "url": "https://en.wikipedia.org/wiki/Jikji"
-      }
-    ],
-    "imageArticles": [
-      "Gutenberg Bible"
+      "Long ago in China, people wrote on heavy strips of bamboo.",
+      "Silk was easier to write on, but very expensive.",
+      "Cai Lun mashed up tree bark, old rags, and fishing nets in water.",
+      "He scooped the mush onto a screen, and let it dry. It was paper!",
+      "Paper was light and cheap, and spread all over the world.",
+      "Books, drawings, and birthday cards all started with his idea!"
     ],
     "kidPictures": [
       [
-        "File:The Scribe at Work.jpg"
+        "File:Bamboo book - unfolded - UCR.jpg"
       ],
       [
-        "File:Jikji movable type (replica), 1377 - Korean Culture Museum, Incheon Airport, Seoul, South Korea - DSC00787.JPG"
+        "File:Silk Painting Featuring Figure, Dragon and Phoenix.jpg"
       ],
       [
-        "File:Metal movable type.jpg"
+        "File:Florida Pulp and Paper Company mill, Cantonment, Florida.jpg"
       ],
       [
-        "File:Prensa de Gutenberg. Réplica..png"
+        "File:Papermaking by hand.jpg"
       ],
       [
-        "File:Gutenberg Bible, New York Public Library, USA. Pic 01.jpg"
+        "File:Old book bindings.jpg"
       ],
       [
-        "File:Strahov knihovna Teolog 2.jpg"
+        "File:Child engaged in drawing activity with colorful crayons at a wooden table.jpg"
       ]
+    ],
+    "story": [
+      "Before paper, writing was hard work. In ancient China, people wrote on strips of bamboo, tied together with string into bundles, which were heavy and bulky. A story says that one Chinese official needed a cart to carry his reading. Silk was light and smooth, but very expensive. In other parts of the world, people wrote on clay tablets, papyrus made from river reeds, or parchment made from animal skin.",
+      "Cai Lun was an official at the court of the Han emperor in China, in charge of the workshops that made tools and weapons for the palace. According to the history books, in the year 105 he presented the emperor with a new kind of writing material that was light and cheap.",
+      "Here is how it was made. Workers took plant fibers, from tree bark, hemp, old rags and even worn-out fishing nets, and soaked them, boiled them and pounded them into a mushy pulp. They mixed the pulp with lots of water in a big vat. Then they dipped in a frame with a fine screen, lifted out a thin layer of fibers, let the water drain, and pressed and dried the sheet in the sun. The tangled fibers stuck together into a thin, flat sheet: paper.",
+      "Archaeologists have found bits of paper in China older than Cai Lun, so he may have improved an idea that already existed, rather than inventing it from nothing. But he made paper practical, and the emperor praised him for it. In China, he is remembered as the inventor of paper, and he was later worshipped as the god of papermakers.",
+      "Paper spread slowly around the world. It reached Korea and Japan. In the 700s, papermaking spread to Samarkand in Central Asia and then to Baghdad, where paper mills made it cheap enough for great libraries full of books. From there it traveled to North Africa and Spain, and reached the rest of Europe by the 1100s and 1200s. Later, Gutenberg’s printing press needed lots of cheap paper to print books.",
+      "Today, most paper is made from wood pulp, but the method is the same: fibers, water, a screen, and drying. Books, newspapers, money, drawings, birthday cards, cardboard boxes and tissues all began with that pulpy idea nearly two thousand years ago."
+    ],
+    "title": "The Invention of Paper",
+    "chapter": "Inventions",
+    "year": 105,
+    "when": "AD 105",
+    "sources": [
+      {
+        "title": "Cai Lun",
+        "url": "https://en.wikipedia.org/wiki/Cai_Lun"
+      },
+      {
+        "title": "History of paper",
+        "url": "https://en.wikipedia.org/wiki/History_of_paper"
+      }
     ]
   },
   {
@@ -4001,6 +4497,61 @@ window.STORIES = [
       {
         "title": "Assembly line",
         "url": "https://en.wikipedia.org/wiki/Assembly_line"
+      }
+    ]
+  },
+  {
+    "id": "breaking-the-sound-barrier-1947",
+    "connectsTo": [],
+    "imageArticles": [],
+    "kids": [
+      "Sound moves fast, but not as fast as light. You see lightning before you hear thunder!",
+      "Planes that flew almost as fast as sound shook terribly.",
+      "People said nothing could fly faster than sound.",
+      "Engineers built a rocket plane shaped like a bullet.",
+      "A pilot with broken ribs flew it, and went faster than sound! BOOM!",
+      "Later, the Concorde carried passengers faster than sound!"
+    ],
+    "kidPictures": [
+      [
+        "File:Lightning Pritzerbe 01 (MK).jpg"
+      ],
+      [
+        "File:Schlieren photograph of T-38 shock waves.jpg"
+      ],
+      [
+        "File:FA-18 Hornet breaking sound barrier (7 July 1999).jpg"
+      ],
+      [
+        "File:X-1-2 mated to B-29 (E49-007).jpg"
+      ],
+      [
+        "File:Bell X-1 46-062 (in flight).jpg"
+      ],
+      [
+        "File:British Airways Concorde G-BOAC 03.jpg"
+      ]
+    ],
+    "story": [
+      "Sound travels through the air in waves, fast, but not instantly. In a thunderstorm, you see the lightning before you hear the thunder, because light is much faster than sound. Sound goes about 1,200 kilometers an hour at sea level. Scientists call that speed Mach 1.",
+      "During the Second World War, fighter planes got faster and faster. When pilots dived steeply and came close to the speed of sound, strange and frightening things happened. The air in front of the plane bunched up into shock waves. The planes shook violently, the controls stopped working properly, and some planes broke apart. Many people began to talk about a \"sound barrier,\" an invisible wall in the sky. Some thought no plane could ever get through it.",
+      "In the United States, engineers built a special rocket plane to try, called the Bell X-1. It was shaped like a bullet, because bullets were known to fly faster than sound without tumbling. It was too thirsty for fuel to take off from the ground, so it was carried up under the belly of a big bomber and dropped, like a bomb, before lighting its rocket engines.",
+      "The pilot chosen was Chuck Yeager, a young test pilot who had been a fighter pilot in the war. Two nights before the big flight, he went horseback riding with his wife, Glennis, fell off, and broke two ribs. He was in so much pain that he couldn’t close the plane’s door with his right arm. Afraid of being replaced, he told only one friend, the engineer Jack Ridley, who cut off a piece of broom handle so Yeager could use it as a lever to close the hatch with his left hand.",
+      "On October 14, 1947, high over the Mojave Desert in California, the bomber dropped the X-1, which Yeager had named Glamorous Glennis after his wife. He fired the rockets and climbed. As the needle passed Mach 1, the shaking suddenly stopped, and the flight became smooth. On the ground, people heard a loud boom, like thunder. Yeager had flown faster than sound, about 1,100 kilometers an hour at that height. The sound barrier wasn’t a wall after all.",
+      "That boom, called a sonic boom, happens whenever something flies faster than sound, as it pushes the air aside in a shock wave. Today, many military jets fly faster than sound. From 1976 to 2003, a passenger plane called Concorde flew people across the Atlantic at twice the speed of sound, in about three and a half hours. And the X-1 is in the Smithsonian museum in Washington."
+    ],
+    "title": "Faster Than Sound",
+    "chapter": "Inventions",
+    "year": 1947,
+    "when": "1947",
+    "sources": [
+      {
+        "title": "Bell X-1",
+        "url": "https://en.wikipedia.org/wiki/Bell_X-1"
+      },
+      {
+        "title": "Sound barrier",
+        "url": "https://en.wikipedia.org/wiki/Sound_barrier"
       }
     ]
   },
@@ -8562,6 +9113,65 @@ window.STORIES = [
     ]
   },
   {
+    "id": "frontinus-water-of-rome",
+    "connectsTo": [],
+    "imageArticles": [],
+    "kids": [
+      "Long ago, Rome was the biggest city in the world. It needed lots of water!",
+      "Romans built aqueducts: long channels that carried water downhill from the mountains.",
+      "To cross valleys, they built tall stone bridges. This one is 2,000 years old!",
+      "They built straight stone roads across the whole empire too.",
+      "A man named Frontinus found that water thieves were stealing water with secret pipes!",
+      "He stopped them. And one old aqueduct still fills this fountain today!"
+    ],
+    "kidPictures": [
+      [
+        "File:Maquette de Rome (musée de la civilisation romaine, Rome) (5911810278).jpg"
+      ],
+      [
+        "File:Aqueduct of Segovia 08.jpg"
+      ],
+      [
+        "File:Pont du Gard 004.jpg"
+      ],
+      [
+        "File:Appian Way, Rome (6681676803).jpg"
+      ],
+      [
+        "File:Lead water pipe, Roman, 20-47 CE Wellcome L0058475.jpg"
+      ],
+      [
+        "File:Fontaine Trevi - Rome.jpg"
+      ]
+    ],
+    "story": [
+      "Two thousand years ago, Rome was the biggest city in the world, with about a million people. They needed enormous amounts of water: for drinking, for cooking, for hundreds of public fountains, for the great public baths, and for flushing the city’s sewers. The river Tiber was too dirty. So the Romans brought clean water from springs and lakes in the hills, sometimes more than 80 kilometers away, along channels called aqueducts.",
+      "An aqueduct had no pumps. The water simply flowed downhill all the way, so the Roman engineers had to make the channel slope down very gently and evenly, sometimes dropping only a few centimeters every hundred meters, across hills and valleys. Most of the channel ran underground, but where it had to cross a valley, they built tall bridges of stone arches to carry it. One of them, the Pont du Gard in France, is still standing after two thousand years.",
+      "The Romans were great road builders too. They built about 80,000 kilometers of paved roads, with layers of stone and gravel underneath and a curved top so rain would run off. Stone milestones marked every Roman mile. Armies, messengers and traders could travel quickly across the empire, which is why people still say \"all roads lead to Rome.\"",
+      "In AD 97, a senator and former general named Sextus Julius Frontinus was put in charge of Rome’s water supply. He took the job very seriously. He studied all nine aqueducts, measured how much water came in, and measured how much was delivered. The numbers didn’t match. A lot of water was disappearing.",
+      "Frontinus investigated, and found that the water was being stolen. Some people had secretly drilled into the aqueduct pipes and attached pipes of their own, to bring water to their houses, gardens and businesses without paying. Some of the water workers took bribes to help them, and some secret pipes ran under the streets, hidden from view. Frontinus wrote that he found illegal pipes all over the city.",
+      "He cracked down on the thieves, repaired leaks, and made sure the water went to the public fountains and baths, so everyone could have it. He wrote a book all about Rome’s water, which still survives, and he was very proud of the aqueducts, comparing them to the useless pyramids of Egypt. Today, one Roman aqueduct, the Aqua Virgo, built in 19 BC, still brings water to Rome’s famous Trevi Fountain, where visitors throw coins."
+    ],
+    "title": "The Water Thieves of Rome",
+    "chapter": "Ancient World",
+    "year": 97,
+    "when": "AD 97",
+    "sources": [
+      {
+        "title": "Frontinus",
+        "url": "https://en.wikipedia.org/wiki/Frontinus"
+      },
+      {
+        "title": "Roman aqueduct",
+        "url": "https://en.wikipedia.org/wiki/Roman_aqueduct"
+      },
+      {
+        "title": "Roman roads",
+        "url": "https://en.wikipedia.org/wiki/Roman_roads"
+      }
+    ]
+  },
+  {
     "id": "secret-of-silk-silkworm-eggs",
     "title": "The Secret of Silk",
     "chapter": "Middle Ages",
@@ -8673,6 +9283,65 @@ window.STORIES = [
       [
         "File:Masjid Nabawi The Prophet's Mosque, Madina.jpg"
       ]
+    ]
+  },
+  {
+    "id": "maya-code-knorozov",
+    "connectsTo": [],
+    "imageArticles": [],
+    "kids": [
+      "In the rainforests of Mexico, the Maya built cities with tall pyramids.",
+      "They wrote with beautiful picture signs, called glyphs.",
+      "Long ago, most of their books were burned. Only four are left.",
+      "For hundreds of years, nobody could read Maya writing.",
+      "Then a young scientist far away figured out that many signs stand for sounds!",
+      "Now we can read the names of Maya kings, carved in stone."
+    ],
+    "kidPictures": [
+      [
+        "File:Tikal Temple II.jpg"
+      ],
+      [
+        "File:Escritura maya.jpg"
+      ],
+      [
+        "File:Dresden codex, page 2.jpg"
+      ],
+      [
+        "File:Copan Stela H.jpg"
+      ],
+      [
+        "File:Mexican and Central American antiquities, calendar systems, and history; (1904) (14780957082).jpg"
+      ],
+      [
+        "File:Yaxchilan Lintel 24.jpg"
+      ]
+    ],
+    "story": [
+      "In the rainforests of Mexico and Central America, the Maya built great cities with tall stepped pyramids, palaces, and ball courts where they played a game with a heavy rubber ball. They were brilliant astronomers, and they had a calendar so precise it tracked the planet Venus. They also had something rare in the ancient world: a full writing system. They carved it on stone monuments, painted it on pots, and wrote books on folded bark paper.",
+      "After Spanish soldiers and priests arrived in the 1500s, they saw the Maya books as dangerous to their religion. In 1562, at the town of Maní, a Spanish bishop named Diego de Landa had a great pile of Maya books burned. Only four Maya books survive today. But Landa also did something useful. He asked a Maya man to write down the Maya \"alphabet,\" and he copied the signs into his own book.",
+      "For centuries, nobody could read Maya writing. When scholars found Landa’s \"alphabet\" in the 1800s, they tried to use it, but it didn’t work, and most experts decided that Landa had made a mistake, and that Maya writing was just pictures for ideas, not sounds.",
+      "In 1952, a young Soviet scholar named Yuri Knorozov, working in Leningrad, far from any Maya city, published a surprising idea. A popular story says that as a soldier in Berlin at the end of the Second World War, he rescued a book about Maya writing from a burning library, though he later said that wasn’t quite how it happened. Knorozov realized what had gone wrong with Landa’s alphabet. Landa had asked for letters, like \"b,\" and the Maya scribe had written the sign for how the Spanish say the letter: \"be.\" The signs weren’t letters. They were syllables, like \"ba,\" \"ka\" and \"lu.\"",
+      "With that key, and with Maya signs that stood for whole words, the writing began to open up. Some Western scholars refused to believe him for years. But in 1958 and 1960, a Russian-born American artist named Tatiana Proskouriakoff showed that the carvings on stone monuments recorded the lives of real kings and queens: when they were born, crowned and went to war. Later, a group of young researchers, meeting at the ruins of Palenque in 1973, worked out the names of whole dynasties.",
+      "Today, most Maya writing can be read. We know the names of Maya kings, like K’inich Janaab Pakal of Palenque, and the stories they told about themselves. And the Maya never disappeared: millions of Maya people still live in Mexico and Guatemala and speak Maya languages. When Knorozov finally visited Mexico in 1990, he was welcomed as a hero, and a statue of him now stands in the city of Mérida."
+    ],
+    "title": "Cracking the Maya Code",
+    "chapter": "Middle Ages",
+    "year": 700,
+    "when": "About AD 250–900, and 1952",
+    "sources": [
+      {
+        "title": "Maya script",
+        "url": "https://en.wikipedia.org/wiki/Maya_script"
+      },
+      {
+        "title": "Yuri Knorozov",
+        "url": "https://en.wikipedia.org/wiki/Yuri_Knorozov"
+      },
+      {
+        "title": "Maya codices",
+        "url": "https://en.wikipedia.org/wiki/Maya_codices"
+      }
     ]
   },
   {
@@ -8791,6 +9460,116 @@ window.STORIES = [
     ]
   },
   {
+    "id": "siege-of-rochester-castle-1215",
+    "connectsTo": [],
+    "imageArticles": [],
+    "kids": [
+      "Long ago, kings gave land to lords, and the lords promised to fight for the king.",
+      "Knights fought on horseback, in armor. Boys trained for years to become knights.",
+      "Lords lived in castles, with thick walls, towers, and a moat, to keep enemies out.",
+      "Once, a king’s army attacked a castle with a giant stone tower.",
+      "His soldiers dug a tunnel under it, and burned the fat of forty pigs inside!",
+      "A whole corner of the tower fell down! You can still see where it was rebuilt."
+    ],
+    "kidPictures": [
+      [
+        "File:Cleric, Knight, and Workman representing the Three Classes.jpg"
+      ],
+      [
+        "File:Jousting knight - geograph.org.uk - 2469590.jpg"
+      ],
+      [
+        "File:Bodiam-castle-10My8-1197.jpg"
+      ],
+      [
+        "File:Rochester Castle, Kent - geograph.org.uk - 1582414.jpg"
+      ],
+      [
+        "File:Pig farm Vampula 1.jpg"
+      ],
+      [
+        "File:Rochester Castle, corner turret 1.jpg"
+      ]
+    ],
+    "story": [
+      "A thousand years ago in Europe, there were no police and no national armies. A king ruled the country, but he couldn’t be everywhere. So he gave land to powerful lords. In return, each lord promised to fight for the king and to bring soldiers when the king called. The lords, in turn, gave land to knights, who promised to fight for the lord. The farmers who worked the land gave the lord part of their crops, and in return the lord was supposed to protect them.",
+      "Knights were the soldiers who fought on horseback, in armor. A boy who would become a knight started training at about seven, as a page in a lord’s castle, learning to ride and to behave at court. At about fourteen he became a squire, looking after a knight’s horse and armor, and following him into battle. If he did well, at about twenty-one he was made a knight himself. Armor, weapons and a warhorse were so expensive that only rich families could afford them.",
+      "The lord’s castle was the center of everything: his home, his treasury, his barracks and his fortress. If enemies came, the people could shelter inside. Castles were built to be very hard to get into: thick stone walls, towers to shoot from, narrow arrow slits, a moat full of water, a drawbridge that could be pulled up, and a heavy iron gate called a portcullis. In the middle stood the strongest part of all, the great tower or keep, the last place to hold out.",
+      "In 1215, King John of England had promised to obey Magna Carta, then broken his promise. Rebel lords and knights took over Rochester Castle in Kent, which had one of the tallest stone keeps in England, more than thirty meters high. In October, King John arrived with his army and besieged it. His catapults hurled stones at the walls day and night, and his soldiers broke through the outer wall. But the great keep still stood.",
+      "So John’s miners began digging a tunnel under one corner of the keep, holding up the earth and the stones above them with wooden posts. Then the king wrote an order that still survives: send \"forty of the fattest pigs, the kind least good for eating\" to bring fire under the tower. The pigs’ fat was packed into the tunnel and set alight. It burned so hot that the wooden posts burned away, the tunnel collapsed, and a whole corner of the mighty keep crashed down.",
+      "Even then, the defenders held on behind a wall inside the keep, until they ran out of food and had to surrender at the end of November, after seven weeks. Later, the fallen corner was rebuilt as a round tower, because round towers are harder to undermine, and you can still see it today. Over the next centuries, cannons made castle walls much easier to knock down, and castles slowly became grand houses and ruins. But many still stand, and you can climb their towers and imagine the knights inside."
+    ],
+    "title": "Castles, Knights, and Forty Fat Pigs",
+    "chapter": "Middle Ages",
+    "year": 1215,
+    "when": "1215",
+    "sources": [
+      {
+        "title": "Siege of Rochester Castle",
+        "url": "https://en.wikipedia.org/wiki/Siege_of_Rochester_Castle"
+      },
+      {
+        "title": "Knight",
+        "url": "https://en.wikipedia.org/wiki/Knight"
+      }
+    ]
+  },
+  {
+    "id": "great-zimbabwe",
+    "connectsTo": [],
+    "imageArticles": [],
+    "kids": [
+      "In southern Africa, there is a city built of stone, with huge curving walls.",
+      "The walls were built without any glue, just stones fitted together.",
+      "Its people traded gold for beads and dishes from faraway China!",
+      "Later, some visitors said Africans couldn’t have built it. They were wrong!",
+      "Scientists proved it was built by the people who lived there.",
+      "Today, the country is named after it, and its stone bird is on the flag!"
+    ],
+    "kidPictures": [
+      [
+        "File:Great-zim-aerial-looking-West.JPG"
+      ],
+      [
+        "File:Stone Passage.jpg"
+      ],
+      [
+        "File:Chinese jar, Southern Song dynasty, porcelain with celadon glaze, HAA.JPG"
+      ],
+      [
+        "File:The Great Zimbabwe Hill Complex.jpg"
+      ],
+      [
+        "File:Narrow Passage II (32671690287).jpg"
+      ],
+      [
+        "File:Soapstone birds on pedestals.jpg"
+      ]
+    ],
+    "story": [
+      "In southern Africa, on a hilltop and in the valley below, stand the ruins of a great stone city. Its biggest building, the Great Enclosure, has a curving outer wall about 250 meters long and up to eleven meters high, as tall as a three-story house, built of hundreds of thousands of neatly cut granite blocks, fitted together without any mortar. Inside stands a mysterious solid stone tower shaped like a cone.",
+      "The city is called Great Zimbabwe. In the Shona language, \"zimbabwe\" means something like \"houses of stone.\" It was built between about 1100 and 1450, and at its height perhaps ten thousand or more people lived there. It was the capital of a kingdom that grew rich from cattle, and from trading gold and ivory. Traders carried them to the coast of the Indian Ocean, and in return brought back glass beads, cloth, and even Chinese porcelain and Persian pottery, which archaeologists have found in the ruins.",
+      "In 1871, a German explorer named Karl Mauch reached the ruins. Like many Europeans of his time, he wrongly believed that Africans could not have built something so grand. He claimed it must have been built by foreigners, perhaps for the Queen of Sheba from the Bible. Other Europeans repeated the story, and treasure hunters dug through the ruins, destroying a lot of evidence.",
+      "Archaeologists who studied the site carefully, like David Randall-MacIver in 1905, found that everything pointed the same way: the pottery, the tools and the style of building were all African. In 1929, a British archaeologist named Gertrude Caton-Thompson dug there with a team and showed it clearly: Great Zimbabwe was built in the Middle Ages by the ancestors of the Shona people who still live there.",
+      "Even then, the white government that ruled the country, then called Rhodesia, didn’t like this answer, and for years it pressured guidebooks and museums to stay vague about who built it. But the truth was out. When the country became independent in 1980, it took its new name from the ancient city: Zimbabwe.",
+      "Among the treasures found at Great Zimbabwe were eight carved soapstone birds, perched on tall pillars, perhaps eagles. Most were taken away by Europeans to South Africa and Germany. They have since been returned, the last piece in 2003. Today, the Zimbabwe Bird is on the country’s flag and money, and Great Zimbabwe is a World Heritage Site, where visitors walk between its great curving walls."
+    ],
+    "title": "The City of Stone Houses",
+    "chapter": "Middle Ages",
+    "year": 1300,
+    "when": "About 1100–1450, and 1929",
+    "sources": [
+      {
+        "title": "Great Zimbabwe",
+        "url": "https://en.wikipedia.org/wiki/Great_Zimbabwe"
+      },
+      {
+        "title": "Zimbabwe Bird",
+        "url": "https://en.wikipedia.org/wiki/Zimbabwe_Bird"
+      }
+    ]
+  },
+  {
     "id": "mansa-musa-pilgrimage-to-mecca-1324",
     "title": "The Golden King of Mali",
     "chapter": "Middle Ages",
@@ -8901,6 +9680,68 @@ window.STORIES = [
       ],
       [
         "File:Paris 75001 Place des Pyramides Jeanne d'Arc equestre by Frémiet W2.jpg"
+      ]
+    ]
+  },
+  {
+    "id": "gutenberg-movable-type-and-jikji",
+    "title": "The Printing Press",
+    "chapter": "Renaissance and Discovery",
+    "year": 1450,
+    "when": "About 1450",
+    "kids": [
+      "Long ago, every book was copied by hand, one letter at a time.",
+      "In China and Korea, people made little letters they could use again and again.",
+      "In Germany, Johannes Gutenberg made thousands of metal letters.",
+      "He lined them up, inked them, and pressed them onto paper.",
+      "Now the same page could be printed again and again!",
+      "Books became cheaper, and many more people learned to read."
+    ],
+    "story": [
+      "Six hundred years ago in Europe, every book was written by hand. Scribes, often monks, copied each page letter by letter with a pen. Copying a whole Bible could take a scribe more than a year, so books were rare and very expensive. Most people never owned one.",
+      "People in East Asia had already found a faster way. Around 1040, a Chinese craftsman named Bi Sheng made separate little letters, or characters, out of baked clay. He could arrange them to print a page, then take them apart and use them again. This is called movable type. In Korea, printers later made movable type out of metal. The oldest book printed that way that still survives, called Jikji, was printed in Korea in 1377.",
+      "In the 1440s, in the German city of Mainz, a goldsmith named Johannes Gutenberg worked on the same idea in his own way. European writing uses only a couple of dozen letters, which makes movable type especially useful. Gutenberg invented a small hand mold that could quickly cast thousands of identical metal letters. He mixed a sticky, oily ink that clung to metal, and he adapted a screw press, like the ones used to squeeze grapes for wine, to press paper evenly onto the inked letters.",
+      "Workers lined up the letters backwards in a frame, word by word, to make a page. They inked it, laid on a sheet of paper, and pulled the press. Then they could print the same page again and again, hundreds of times.",
+      "Around 1455, Gutenberg’s workshop finished printing about 180 copies of the Bible, with two columns of beautiful black letters on each page. It had taken years and cost so much money that Gutenberg lost his workshop to the man who had lent it to him. But the idea spread quickly.",
+      "Within fifty years there were printing shops in more than two hundred European cities, and millions of books had been printed. Books became cheaper, more people learned to read, and new ideas, maps and discoveries could spread across a whole continent in months instead of centuries."
+    ],
+    "connectsTo": [
+      "shakespeare-globe-and-first-folio-1623",
+      "the-alphabet-phoenician-to-roman",
+      "money-coins-and-paper-currency",
+      "dead-sea-scrolls-1947"
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia — Printing press",
+        "url": "https://en.wikipedia.org/wiki/Printing_press"
+      },
+      {
+        "label": "Wikipedia — Jikji",
+        "url": "https://en.wikipedia.org/wiki/Jikji"
+      }
+    ],
+    "imageArticles": [
+      "Gutenberg Bible"
+    ],
+    "kidPictures": [
+      [
+        "File:The Scribe at Work.jpg"
+      ],
+      [
+        "File:Jikji movable type (replica), 1377 - Korean Culture Museum, Incheon Airport, Seoul, South Korea - DSC00787.JPG"
+      ],
+      [
+        "File:Metal movable type.jpg"
+      ],
+      [
+        "File:Prensa de Gutenberg. Réplica..png"
+      ],
+      [
+        "File:Gutenberg Bible, New York Public Library, USA. Pic 01.jpg"
+      ],
+      [
+        "File:Strahov knihovna Teolog 2.jpg"
       ]
     ]
   },
@@ -9194,6 +10035,61 @@ window.STORIES = [
     ]
   },
   {
+    "id": "taj-mahal",
+    "connectsTo": [],
+    "imageArticles": [],
+    "kids": [
+      "Long ago in India, an emperor named Shah Jahan loved his wife, Mumtaz, very much.",
+      "When she died, he was very sad. He decided to build her the most beautiful tomb ever.",
+      "Thousands of workers built it of white marble. Elephants helped carry the stones!",
+      "Its walls are decorated with flowers made of colored stones.",
+      "It changes color: pink in the morning, white at noon, gold in the evening.",
+      "Today, the Taj Mahal is one of the most famous buildings in the world!"
+    ],
+    "kidPictures": [
+      [
+        "File:Emperor Shah Jahan, 1628.jpg"
+      ],
+      [
+        "File:Taj Mahal at dawn.jpg"
+      ],
+      [
+        "File:Indian elephant in Kaziranga National Park March 2025 by Tisha Mukherjee 04.jpg"
+      ],
+      [
+        "File:A pietra dura panel from the Taj Mahal (6125141438).jpg"
+      ],
+      [
+        "File:Taj Mahal Sunset.jpg"
+      ],
+      [
+        "File:El Taj Mahal-Agra India0028.JPG"
+      ]
+    ],
+    "story": [
+      "In the 1600s, much of India was ruled by the Mughal emperors, who were enormously rich and loved beautiful buildings, gardens and art. Emperor Shah Jahan was married to Mumtaz Mahal, and they were said to be inseparable. She traveled everywhere with him, even on military campaigns, and he trusted her advice.",
+      "In 1631, while traveling with the emperor, Mumtaz Mahal fell ill and died. Shah Jahan was overcome with grief. Court historians wrote that he went into mourning for a long time, and that his hair turned gray. He decided to build her a tomb more beautiful than anything the world had ever seen.",
+      "He chose a site in the city of Agra, beside the Yamuna River. Work began in 1632. About twenty thousand workers came from all over India and beyond: stonecutters, masons, carvers, artists who inlaid stones, and calligraphers who wrote verses on the walls. Gleaming white marble was brought from quarries more than 300 kilometers away. According to tradition, more than a thousand elephants helped carry the materials, and workers built a long ramp of earth to haul stones up to the top of the great dome.",
+      "The main tomb took about ten years to finish, and the whole complex, with gardens, gateways, a mosque and a guest house, more than twenty years. The tomb sits on a raised platform with four tall towers, called minarets, at the corners, built to lean very slightly outward so that if an earthquake ever toppled them, they would fall away from the tomb. Its white marble walls are decorated with flowers made of colored precious stones set into the marble. And everything is perfectly balanced, the same on the left as on the right.",
+      "The marble changes color with the light: pinkish at dawn, dazzling white at noon, golden in the evening, and silvery by moonlight. In front stretches a garden divided into four parts by water channels, with a long pool that reflects the whole building.",
+      "Later in his life, Shah Jahan’s son Aurangzeb took the throne and kept his father under guard in Agra Fort, from where he could see the Taj Mahal across the river. When Shah Jahan died, he was buried beside Mumtaz Mahal inside the tomb. Today, millions of people visit the Taj Mahal every year, and it is one of the most famous buildings on Earth."
+    ],
+    "title": "The Taj Mahal",
+    "chapter": "Renaissance and Discovery",
+    "year": 1632,
+    "when": "1632–1653",
+    "sources": [
+      {
+        "title": "Taj Mahal",
+        "url": "https://en.wikipedia.org/wiki/Taj_Mahal"
+      },
+      {
+        "title": "Shah Jahan",
+        "url": "https://en.wikipedia.org/wiki/Shah_Jahan"
+      }
+    ]
+  },
+  {
     "id": "american-independence-and-statue-of-liberty",
     "title": "The Statue of Liberty’s Story",
     "chapter": "Age of Revolutions",
@@ -9315,6 +10211,65 @@ window.STORIES = [
       [
         "File:Eiffel Tower fireworks on Bastille Day 2017 (36303814541).jpg"
       ]
+    ]
+  },
+  {
+    "id": "samuel-slater-mill",
+    "connectsTo": [],
+    "imageArticles": [],
+    "kids": [
+      "Long ago, people spun thread by hand, one thread at a time.",
+      "In England, inventors built machines that spun many threads at once.",
+      "Big buildings full of machines, called mills, were powered by water wheels.",
+      "England kept the machines secret. Nobody was allowed to take drawings away.",
+      "A young man named Samuel Slater memorized every part, and sailed to America!",
+      "He built the machines again from memory. Soon factories were everywhere!"
+    ],
+    "kidPictures": [
+      [
+        "File:Interior with Italian woman at the spinning wheel (1840s), by Egron Lundgren.jpg"
+      ],
+      [
+        "File:18C (late) Arkwright Water Frame (replica).jpg"
+      ],
+      [
+        "File:Cromford 1771 mill.jpg"
+      ],
+      [
+        "File:Belper mill.jpg"
+      ],
+      [
+        "File:Vilhelm Arnesen - Et møde. København og Majestic - 1926.png"
+      ],
+      [
+        "File:Slater and Wilkinson Mills - exterior & water power systems.jpg"
+      ]
+    ],
+    "story": [
+      "For thousands of years, people made thread by spinning wool or cotton by hand, with a spindle or a spinning wheel, one thread at a time, usually at home. Then cloth was woven on hand looms. It was slow work, and clothes were precious.",
+      "In the 1700s in England, inventors built machines that could spin many threads at once. Richard Arkwright’s \"water frame,\" driven by a big water wheel turning in a river, could spin strong cotton thread, dozens of threads at a time, all day long. He built big buildings full of these machines, called mills, and workers came to tend them. This was the beginning of the Industrial Revolution: making things with machines, in factories.",
+      "Britain wanted to keep these inventions to itself. It was against the law to take drawings or models of the machines out of the country, and skilled mill workers weren’t allowed to leave to work abroad.",
+      "Samuel Slater was an English farm boy who, at fourteen, became an apprentice to Jedediah Strutt, a partner of Arkwright’s. For six or seven years he learned everything about running a mill and building its machines. Then, in 1789, at twenty-one, he slipped away. He told almost no one and is said to have disguised himself as a farm worker, and sailed to America. He carried no drawings, only what he had memorized: how every part of the machines was built and fitted together.",
+      "In America, a merchant named Moses Brown, in Rhode Island, had been trying to build spinning machines that worked, and failing. Slater wrote to him and offered to build them properly. Working from memory, with a local carpenter and blacksmiths, he rebuilt Arkwright’s machines, and in 1790 they began spinning cotton by water power in Pawtucket. In 1793 they built a new mill beside the river, which still stands, called Slater Mill.",
+      "In England, people called him \"Slater the Traitor.\" In America, President Andrew Jackson called him the \"Father of American Manufactures.\" Factories spread quickly, and cloth became cheap. But factory work was hard, and Slater’s first workers were mostly children, aged seven to twelve. Over the next century, people fought for laws to keep young children out of factories and to give them school instead."
+    ],
+    "title": "The Machines in His Head",
+    "chapter": "Age of Revolutions",
+    "year": 1790,
+    "when": "1789–1793",
+    "sources": [
+      {
+        "title": "Samuel Slater",
+        "url": "https://en.wikipedia.org/wiki/Samuel_Slater"
+      },
+      {
+        "title": "Industrial Revolution",
+        "url": "https://en.wikipedia.org/wiki/Industrial_Revolution"
+      },
+      {
+        "title": "Slater Mill",
+        "url": "https://en.wikipedia.org/wiki/Slater_Mill"
+      }
     ]
   },
   {
@@ -9487,6 +10442,61 @@ window.STORIES = [
       [
         "File:Emancipation Proclamation, 01-01-1863 (Page 5 of 5) (3695345254).jpg"
       ]
+    ]
+  },
+  {
+    "id": "new-zealand-women-vote-1893",
+    "connectsTo": [],
+    "imageArticles": [],
+    "kids": [
+      "Long ago, in almost every country, women weren’t allowed to vote.",
+      "In New Zealand, Kate Sheppard said: that’s not fair!",
+      "Women went door to door, asking people to sign a letter to Parliament.",
+      "They glued the pages together. It was as long as two and a half football fields!",
+      "Supporters wore white flowers called camellias.",
+      "In 1893, New Zealand women became the first to vote in their whole country!"
+    ],
+    "kidPictures": [
+      [
+        "File:Wooden ballot box - Smithsonian.jpg"
+      ],
+      [
+        "File:Kate Sheppard Memorial. FZ200 (14409824662).jpg"
+      ],
+      [
+        "File:Countryside Kaikoura, New Zealand.JPG"
+      ],
+      [
+        "File:The 1893 Women's Suffrage Petition (16734429368) (cropped).jpg"
+      ],
+      [
+        "File:Camellia × williamsii 'Jury's Yellow'. 31-03-2020 (d.j.b.) 02.jpg"
+      ],
+      [
+        "File:New Zealand House of Representatives debating chamber.jpg"
+      ]
+    ],
+    "story": [
+      "In the 1800s, in almost every country in the world, women were not allowed to vote. Only men could choose the leaders who made the laws, even the laws about women and children. Many people said that women didn’t need to vote, or that politics was not for them.",
+      "In New Zealand, a group of women decided to change that. Their leader was Kate Sheppard, who had moved there from Britain as a young woman. She wrote articles and pamphlets, gave speeches, and traveled the country, arguing that women were citizens too, and that \"all that separates, whether of race, class, creed, or sex, is inhuman, and must be overcome.\"",
+      "Because women couldn’t vote, they had another way to show what they wanted: a petition, a letter to Parliament signed by as many people as possible. In 1891 and 1892, they sent petitions, and lawmakers voted against giving women the vote. So they tried again, bigger.",
+      "In 1893, women went from door to door, all across the country, from cities to remote farms, collecting signatures. Sheets of paper were glued together end to end, and the petition grew and grew, until it held nearly 24,000 signatures and was about 270 meters long, as long as two and a half football fields. It was rolled up around a broomstick. When it was presented to Parliament, the lawmaker John Hall unrolled it down the middle of the room, and it bumped against the far wall.",
+      "Supporters wore white camellia flowers in their buttonholes, and opponents wore red ones. On September 19, 1893, the law was signed: New Zealand became the first self-governing country in the world where all women could vote in national elections, including Māori women. Just ten weeks later, on November 28, about two out of three women voted in the election.",
+      "Other countries followed, slowly. Australia gave women the vote in 1902, and Britain and the United States in the following decades, after long and sometimes fierce campaigns. Kate Sheppard’s face is on New Zealand’s ten-dollar note, with white camellias, and the great petition is kept in the National Library in Wellington."
+    ],
+    "title": "The Longest Letter",
+    "chapter": "Age of Revolutions",
+    "year": 1893,
+    "when": "1893",
+    "sources": [
+      {
+        "title": "Women's suffrage in New Zealand",
+        "url": "https://en.wikipedia.org/wiki/Women's_suffrage_in_New_Zealand"
+      },
+      {
+        "title": "Kate Sheppard",
+        "url": "https://en.wikipedia.org/wiki/Kate_Sheppard"
+      }
     ]
   },
   {
@@ -10880,6 +11890,61 @@ window.STORIES = [
       [
         "File:Stride rite sneakers 10101.jpeg"
       ]
+    ]
+  },
+  {
+    "id": "lego-billund",
+    "connectsTo": [],
+    "imageArticles": [],
+    "kids": [
+      "A carpenter in Denmark couldn’t sell houses or furniture in hard times.",
+      "So he made wooden toys, like ducks and trucks. He called them LEGO: \"play well.\"",
+      "One day, a fire burned his workshop down. But he built it again!",
+      "Then the company made little plastic bricks. But towers kept falling apart!",
+      "So they added tubes inside the bricks, so they click together tightly!",
+      "Now children everywhere build with LEGO!"
+    ],
+    "kidPictures": [
+      [
+        "File:Carpenter and wheelwright from Borre (Unsplash).jpg"
+      ],
+      [
+        "File:Black Felt Horse Pull Toy.jpg"
+      ],
+      [
+        "File:Woodworking workshop (Unsplash).jpg"
+      ],
+      [
+        "File:Lego evolution.jpg"
+      ],
+      [
+        "File:Lego bricks.jpg"
+      ],
+      [
+        "File:Playing with Lego bricks.jpg"
+      ]
+    ],
+    "story": [
+      "In the little village of Billund, in Denmark, there lived a carpenter named Ole Kirk Christiansen. He built houses and furniture. But in the early 1930s, hard times called the Great Depression came, and almost nobody could afford a new house or new furniture. His wife had died, and he had four sons to look after.",
+      "To keep his workshop going, Ole Kirk started making smaller things from leftover wood: ironing boards, stepladders, and then wooden toys: pull-along ducks, trucks, yo-yos. In 1934 he named his company LEGO, from the Danish words \"leg godt,\" which mean \"play well.\" He was very fussy about quality. A family story says that when his son Godtfred saved money by using only two coats of varnish on some toy ducks instead of three, Ole Kirk made him go back to the train station, fetch the ducks, and varnish them properly.",
+      "In 1942, disaster struck: a fire burned down the whole workshop and all the toys in it. Ole Kirk almost gave up, but he rebuilt.",
+      "After the war, plastic was a new and exciting material. In 1947, LEGO bought an expensive machine to mold plastic, and in 1949 it began making small plastic bricks with round studs on top, called \"Automatic Binding Bricks.\" But they didn’t sell well. Many shops thought plastic toys would never replace good wooden ones. And the bricks didn’t hold together very firmly. Towers fell apart easily.",
+      "Godtfred, now working with his father, had a big idea: LEGO shouldn’t just be a toy, but a whole \"system\" of play, where all the pieces fit together, so children could build anything. In 1958, the company found the answer to the wobbly bricks: tubes inside the bottom of each brick, which squeeze around the studs of the brick below, so bricks click together firmly but can still be pulled apart. That same year, Ole Kirk died. In 1960, another fire destroyed the warehouse of wooden toys, and the company decided to make only plastic bricks from then on.",
+      "A brick made today still fits a brick made in 1958. LEGO has made hundreds of billions of bricks, and children all over the world build houses, spaceships, castles and robots with them. In Billund there is now a LEGO theme park and a giant \"LEGO House\" built to look like a pile of bricks."
+    ],
+    "title": "The Story of LEGO",
+    "chapter": "Everyday Things",
+    "year": 1949,
+    "when": "1932–1958",
+    "sources": [
+      {
+        "title": "Lego",
+        "url": "https://en.wikipedia.org/wiki/Lego"
+      },
+      {
+        "title": "Ole Kirk Christiansen",
+        "url": "https://en.wikipedia.org/wiki/Ole_Kirk_Christiansen"
+      }
     ]
   },
   {

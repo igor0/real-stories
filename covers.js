@@ -241,6 +241,26 @@ window.COVERS = {
     'gobekli-tepe': 4,
     'first-farmers-wheat': 2,
     'stonehenge': 1,
-    'invention-of-writing-sumer': 4
+    'invention-of-writing-sumer': 4,
+    // Middle Ages
+    'siege-of-rochester-castle-1215': 3,
+    'frontinus-water-of-rome': 3,
+    'maya-code-knorozov': 1,
+    'great-zimbabwe': 1,
+    'we-are-made-of-star-stuff': 4,
+    'big-bang-hiss-penzias-wilson': 3,
+    'where-the-moon-came-from': 4,
+    'newton-prism-rainbow': 3,
+    'breaking-the-sound-barrier-1947': 4,
+    'dinosaurs-had-feathers': 5,
+    'bee-dance-von-frisch': 4,
+    'deep-sea-vents-1977': 4,
+    'laennec-stethoscope-1816': 5,
+    'ronald-ross-mosquitoes-malaria': 3,
+    'cai-lun-paper': 1,
+    'lego-billund': 5,
+    'samuel-slater-mill': 3,
+    'new-zealand-women-vote-1893': 4,
+    'taj-mahal': 6
   }
 };
