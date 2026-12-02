@@ -2810,6 +2810,80 @@ window.PAGE_IMAGES = {
       "width": 1647
     }
   ],
+  "bee-dance-von-frisch": [
+    {
+      "article": "File:Honeybee landing on milkthistle02.jpg",
+      "credit": "Fir0002",
+      "description": "Honeybee (Apis mellifera) landing on a milk thistle flower (Silybum marianum).",
+      "file": "Honeybee landing on milkthistle02.jpg",
+      "height": 1067,
+      "license": "GFDL 1.2",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Honeybee_landing_on_milkthistle02.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Honeybee_landing_on_milkthistle02.jpg/960px-Honeybee_landing_on_milkthistle02.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Honeybee_landing_on_milkthistle02.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1600
+    },
+    {
+      "article": "File:Apis mellifera scutellata 1355021.jpg",
+      "credit": "Scott Bauer, USDA Agricultural Research Service",
+      "description": "Apis mellifera scutellata Common Name: Africanized honey bee Photographer: Scott Bauer, USDA Agricultural Research Service, United States Descriptor: Feature(s) Description: Closeup of Africanized hon",
+      "file": "Apis mellifera scutellata 1355021.jpg",
+      "height": 3072,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Apis_mellifera_scutellata_1355021.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Apis_mellifera_scutellata_1355021.jpg/960px-Apis_mellifera_scutellata_1355021.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Apis_mellifera_scutellata_1355021.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2047
+    },
+    {
+      "article": "File:Display Hive, Cumberland House - 55465763241.jpg",
+      "credit": "Tim Sheerman-Chase",
+      "description": "Display Hive, Cumberland House",
+      "file": "Display Hive, Cumberland House - 55465763241.jpg",
+      "height": 4000,
+      "license": "CC BY 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Display_Hive,_Cumberland_House_-_55465763241.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Display_Hive%2C_Cumberland_House_-_55465763241.jpg/960px-Display_Hive%2C_Cumberland_House_-_55465763241.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Display_Hive%2C_Cumberland_House_-_55465763241.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 4000
+    },
+    {
+      "article": "File:Waggle dance photo.png",
+      "credit": "(Figure design: J. Tautz and M. Kleinhenz, Beegroup Würzburg.)",
+      "description": "Figure-Eight-Shaped Waggle Dance of the Honeybee (Apis mellifera). A waggle run oriented 45° to the right of ‘up’ on the vertical comb (A) indicates a food source 45° to the right of the direction of ",
+      "file": "Waggle dance photo.png",
+      "height": 632,
+      "license": "CC BY 2.5",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Waggle_dance_photo.png",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Waggle_dance_photo.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Waggle_dance_photo.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 645
+    },
+    {
+      "article": "File:National Pollinator Festival (20180622-FS-WashingtonDC-KTC-024).jpg",
+      "credit": "Forest Service Photography",
+      "description": "A diagram explaining the Waggle Dance of the honey bee displays the National Pollinator Festival in Washington DC on June 22, 2018. (Forest Service photo by Kelly Chang)",
+      "file": "National Pollinator Festival (20180622-FS-WashingtonDC-KTC-024).jpg",
+      "height": 3456,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:National_Pollinator_Festival_(20180622-FS-WashingtonDC-KTC-024).jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/National_Pollinator_Festival_%2820180622-FS-WashingtonDC-KTC-024%29.jpg/960px-National_Pollinator_Festival_%2820180622-FS-WashingtonDC-KTC-024%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f3/National_Pollinator_Festival_%2820180622-FS-WashingtonDC-KTC-024%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 5184
+    },
+    {
+      "article": "File:Bee on Lavender Blossom 2.jpg",
+      "credit": "Martin Falbisoner",
+      "description": "European Honey Bee (Apis mellifera) sitting on a lavender blossom.",
+      "file": "Bee on Lavender Blossom 2.jpg",
+      "height": 2664,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bee_on_Lavender_Blossom_2.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Bee_on_Lavender_Blossom_2.jpg/960px-Bee_on_Lavender_Blossom_2.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Bee_on_Lavender_Blossom_2.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2108
+    }
+  ],
   "beethovens-ninth-symphony-1824": [
     {
       "article": "File:Joseph Karl Stieler's Beethoven mit dem Manuskript der Missa solemnis.jpg",
@@ -2956,6 +3030,154 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Berlin_Airlift_Memorial_-_geograph.org.uk_-_847867.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
       "url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Berlin_Airlift_Memorial_-_geograph.org.uk_-_847867.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 480
+    }
+  ],
+  "big-bang-hiss-penzias-wilson": [
+    {
+      "article": "File:Hubble Ultra Deep Field part.jpg",
+      "credit": "NASA, ESA, S. Beckwith (STScI) and the HUDF Team",
+      "description": "Part of the Hubble Ultra Deep Field",
+      "file": "Hubble Ultra Deep Field part.jpg",
+      "height": 1000,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hubble_Ultra_Deep_Field_part.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Hubble_Ultra_Deep_Field_part.jpg/960px-Hubble_Ultra_Deep_Field_part.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Hubble_Ultra_Deep_Field_part.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1000
+    },
+    {
+      "article": "File:Cosmic timeline (opo0318c).jpg",
+      "credit": "NASA/ESA and Ann Feild (STScI)",
+      "description": "Observatories continue to reach farther back in time to study the evolution of stars and galaxies. This illustration shows that the Chandra X-ray Observatory and the Hubble Space Telescope's Advanced ",
+      "file": "Cosmic timeline (opo0318c).jpg",
+      "height": 1897,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cosmic_timeline_(opo0318c).jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Cosmic_timeline_%28opo0318c%29.jpg/960px-Cosmic_timeline_%28opo0318c%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/21/Cosmic_timeline_%28opo0318c%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2400
+    },
+    {
+      "article": "File:Horn Antenna-in Holmdel, New Jersey - restoration1.jpg",
+      "credit": "NASA, restored by Bammesk",
+      "description": "The 15 meter Holmdel horn antenna at Bell Telephone Laboratories in Holmdel, New Jersey was built in 1959 for pioneering work in communication satellites for the NASA ECHO I. The antenna was 50 feet i",
+      "file": "Horn Antenna-in Holmdel, New Jersey - restoration1.jpg",
+      "height": 2197,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Horn_Antenna-in_Holmdel,_New_Jersey_-_restoration1.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Horn_Antenna-in_Holmdel%2C_New_Jersey_-_restoration1.jpg/960px-Horn_Antenna-in_Holmdel%2C_New_Jersey_-_restoration1.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Horn_Antenna-in_Holmdel%2C_New_Jersey_-_restoration1.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2793
+    },
+    {
+      "article": "File:Feral Pigeon Columba livia, Bangalore, Karnataka, India.jpg",
+      "credit": "Muhammad Mahdi Karim Facebook The making of this document was supported by…",
+      "description": "Feral Pigeon (feral Rock Dove) Columba livia in Bangalore, Karnataka, India",
+      "file": "Feral Pigeon Columba livia, Bangalore, Karnataka, India.jpg",
+      "height": 1921,
+      "license": "GFDL 1.2",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Feral_Pigeon_Columba_livia,_Bangalore,_Karnataka,_India.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Feral_Pigeon_Columba_livia%2C_Bangalore%2C_Karnataka%2C_India.jpg/960px-Feral_Pigeon_Columba_livia%2C_Bangalore%2C_Karnataka%2C_India.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Feral_Pigeon_Columba_livia%2C_Bangalore%2C_Karnataka%2C_India.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2881
+    },
+    {
+      "article": "File:Cosmic Microwave Background (CMB).jpeg",
+      "credit": "ESA and the Planck Collaboration",
+      "description": "This map of the Cosmic Microwave Background radiation, imprinted on the sky when the universe was 370,000 years old, shows tiny temperature fluctuations that correspond to regions of slightly differen",
+      "file": "Cosmic Microwave Background (CMB).jpeg",
+      "height": 1325,
+      "license": "CC BY 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cosmic_Microwave_Background_(CMB).jpeg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Cosmic_Microwave_Background_%28CMB%29.jpeg/960px-Cosmic_Microwave_Background_%28CMB%29.jpeg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/04/Cosmic_Microwave_Background_%28CMB%29.jpeg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2649
+    },
+    {
+      "article": "File:TV noise.jpg",
+      "credit": "Mysid",
+      "description": "An analog TV showing noise, on a channel with no transmission.",
+      "file": "TV noise.jpg",
+      "height": 960,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:TV_noise.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/TV_noise.jpg/960px-TV_noise.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/TV_noise.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1280
+    }
+  ],
+  "breaking-the-sound-barrier-1947": [
+    {
+      "article": "File:Lightning Pritzerbe 01 (MK).jpg",
+      "credit": "Mathias Krumbholz",
+      "description": "Thunderstorm near Pritzerbe (Germany)",
+      "file": "Lightning Pritzerbe 01 (MK).jpg",
+      "height": 1572,
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lightning_Pritzerbe_01_(MK).jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Lightning_Pritzerbe_01_%28MK%29.jpg/960px-Lightning_Pritzerbe_01_%28MK%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/82/Lightning_Pritzerbe_01_%28MK%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2796
+    },
+    {
+      "article": "File:Schlieren photograph of T-38 shock waves.jpg",
+      "credit": "Leonard Weinstein / NASA",
+      "description": "Schlieren photography (from the German word for \"streaks\") allows the visualization of density changes, and therefore shock waves, in fluid flow. Schlieren techniques have been used for decades in lab",
+      "file": "Schlieren photograph of T-38 shock waves.jpg",
+      "height": 2403,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schlieren_photograph_of_T-38_shock_waves.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Schlieren_photograph_of_T-38_shock_waves.jpg/960px-Schlieren_photograph_of_T-38_shock_waves.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Schlieren_photograph_of_T-38_shock_waves.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2997
+    },
+    {
+      "article": "File:FA-18 Hornet breaking sound barrier (7 July 1999).jpg",
+      "credit": "Ensign John Gay, U.S. Navy",
+      "description": "Off the coast of Pusan, South Korea: An F/A-18C Hornet assigned to Strike Fighter Squadron One Five One (VFA-151) breaks the sound barrier in the skies over the Pacific Ocean. VFA-151 is deployed aboa",
+      "file": "FA-18 Hornet breaking sound barrier (7 July 1999).jpg",
+      "height": 1500,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:FA-18_Hornet_breaking_sound_barrier_(7_July_1999).jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/FA-18_Hornet_breaking_sound_barrier_%287_July_1999%29.jpg/960px-FA-18_Hornet_breaking_sound_barrier_%287_July_1999%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/FA-18_Hornet_breaking_sound_barrier_%287_July_1999%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2100
+    },
+    {
+      "article": "File:X-1-2 mated to B-29 (E49-007).jpg",
+      "credit": "NASA",
+      "description": "A roll-out of the Boeing B-29 Superfortress bomber with the Bell Aircraft Corporation X-1-2 mated and ready for flight. NACA Flight 33 was flown on September 23, 1949, as a pilot familiarization fligh",
+      "file": "X-1-2 mated to B-29 (E49-007).jpg",
+      "height": 816,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:X-1-2_mated_to_B-29_(E49-007).jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/X-1-2_mated_to_B-29_%28E49-007%29.jpg/960px-X-1-2_mated_to_B-29_%28E49-007%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/cb/X-1-2_mated_to_B-29_%28E49-007%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1041
+    },
+    {
+      "article": "File:Bell X-1 46-062 (in flight).jpg",
+      "credit": "NASA",
+      "description": "The #46-062 Bell X-1 rocket-powered experimental aircraft (known for becoming the first piloted aircraft to fly faster than Mach 1, or the speed of sound, on October 14, 1947) photographed during a te",
+      "file": "Bell X-1 46-062 (in flight).jpg",
+      "height": 2227,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bell_X-1_46-062_(in_flight).jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Bell_X-1_46-062_%28in_flight%29.jpg/960px-Bell_X-1_46-062_%28in_flight%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/50/Bell_X-1_46-062_%28in_flight%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2969
+    },
+    {
+      "article": "File:British Airways Concorde G-BOAC 03.jpg",
+      "credit": "Eduard Marmet",
+      "description": "British Airways Concorde G-BOAC",
+      "file": "British Airways Concorde G-BOAC 03.jpg",
+      "height": 679,
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:British_Airways_Concorde_G-BOAC_03.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/British_Airways_Concorde_G-BOAC_03.jpg/960px-British_Airways_Concorde_G-BOAC_03.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/eb/British_Airways_Concorde_G-BOAC_03.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1024
     }
   ],
   "brooklyn-bridge-emily-warren-roebling": [
@@ -3178,6 +3400,80 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/All_Gizah_Pyramids.jpg/960px-All_Gizah_Pyramids.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/All_Gizah_Pyramids.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 4372
+    }
+  ],
+  "cai-lun-paper": [
+    {
+      "article": "File:Bamboo book - unfolded - UCR.jpg",
+      "credit": "vlasta2, bluefootedbooby on flickr.com",
+      "description": "A Chinese bamboo book, open and unfolded to display the contents. This copy of The Art of War (on the cover, \"孫子兵法\") by Sun Tzu is part of a collection at the University of California, Riverside. The ",
+      "file": "Bamboo book - unfolded - UCR.jpg",
+      "height": 1920,
+      "license": "CC BY 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bamboo_book_-_unfolded_-_UCR.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Bamboo_book_-_unfolded_-_UCR.jpg/960px-Bamboo_book_-_unfolded_-_UCR.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/de/Bamboo_book_-_unfolded_-_UCR.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2524
+    },
+    {
+      "article": "File:Silk Painting Featuring Figure, Dragon and Phoenix.jpg",
+      "credit": "Unknown authorUnknown author",
+      "description": "Silk Painting Featuring Figure, Dragon and Phoenix from the late Warring States Period excavated from a Chu Tomb on the Chenjia Hill",
+      "file": "Silk Painting Featuring Figure, Dragon and Phoenix.jpg",
+      "height": 2002,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Silk_Painting_Featuring_Figure,_Dragon_and_Phoenix.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Silk_Painting_Featuring_Figure%2C_Dragon_and_Phoenix.jpg/960px-Silk_Painting_Featuring_Figure%2C_Dragon_and_Phoenix.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Silk_Painting_Featuring_Figure%2C_Dragon_and_Phoenix.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1500
+    },
+    {
+      "article": "File:Florida Pulp and Paper Company mill, Cantonment, Florida.jpg",
+      "credit": "Florida Memory",
+      "description": "Local call number: c002311 Title: [A worker overseeing a papermaking machine at a paper mill near Pensacola] Date: 1947. Physical descrip: 1 photoprint : b&w ; 4 x 5 in. Series Title: (Commerce Collec",
+      "file": "Florida Pulp and Paper Company mill, Cantonment, Florida.jpg",
+      "height": 465,
+      "license": "No restrictions",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Florida_Pulp_and_Paper_Company_mill,_Cantonment,_Florida.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Florida_Pulp_and_Paper_Company_mill%2C_Cantonment%2C_Florida.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Florida_Pulp_and_Paper_Company_mill%2C_Cantonment%2C_Florida.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 600
+    },
+    {
+      "article": "File:Papermaking by hand.jpg",
+      "credit": "",
+      "description": "Papermaking by hand. Woodcut.",
+      "file": "Papermaking by hand.jpg",
+      "height": 589,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Papermaking_by_hand.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/9/96/Papermaking_by_hand.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/96/Papermaking_by_hand.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 453
+    },
+    {
+      "article": "File:Old book bindings.jpg",
+      "credit": "Tom Murphy VII",
+      "description": "Old book bindings at the Merton College library.",
+      "file": "Old book bindings.jpg",
+      "height": 2048,
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Old_book_bindings.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Old_book_bindings.jpg/960px-Old_book_bindings.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/87/Old_book_bindings.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3072
+    },
+    {
+      "article": "File:Child engaged in drawing activity with colorful crayons at a wooden table.jpg",
+      "credit": "Shixart1985",
+      "description": "Child engaged in drawing activity with colorful crayons at a wooden table",
+      "file": "Child engaged in drawing activity with colorful crayons at a wooden table.jpg",
+      "height": 4024,
+      "license": "CC BY 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Child_engaged_in_drawing_activity_with_colorful_crayons_at_a_wooden_table.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Child_engaged_in_drawing_activity_with_colorful_crayons_at_a_wooden_table.jpg/960px-Child_engaged_in_drawing_activity_with_colorful_crayons_at_a_wooden_table.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/15/Child_engaged_in_drawing_activity_with_colorful_crayons_at_a_wooden_table.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 6048
     }
   ],
   "calendar-and-missing-days-1582": [
@@ -4154,6 +4450,80 @@ window.PAGE_IMAGES = {
       "width": 5184
     }
   ],
+  "deep-sea-vents-1977": [
+    {
+      "article": "File:Deep sea corals, Wagner Seamount.jpg",
+      "credit": "NOAA Office of Ocean Exploration and Research, Deep-Sea Symphony: Exploring…",
+      "description": "Dive 8 revealed another high density deep sea coral community at Wagner Seamount.",
+      "file": "Deep sea corals, Wagner Seamount.jpg",
+      "height": 1080,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Deep_sea_corals,_Wagner_Seamount.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Deep_sea_corals%2C_Wagner_Seamount.jpg/960px-Deep_sea_corals%2C_Wagner_Seamount.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/57/Deep_sea_corals%2C_Wagner_Seamount.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1920
+    },
+    {
+      "article": "File:The fauna of the deep sea (1894) (14576801340).jpg",
+      "credit": "Hickson, Sydney John, 1859-1940",
+      "description": "Collosendeis arcuatus Identifier: faunaofdeepsea01hick (find matches) Title: The fauna of the deep sea Year: 1894 (1890s) Authors: Hickson, Sydney John, 1859-1940 Subjects: Marine animals Publisher: N",
+      "file": "The fauna of the deep sea (1894) (14576801340).jpg",
+      "height": 2104,
+      "license": "No restrictions",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_fauna_of_the_deep_sea_(1894)_(14576801340).jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/The_fauna_of_the_deep_sea_%281894%29_%2814576801340%29.jpg/960px-The_fauna_of_the_deep_sea_%281894%29_%2814576801340%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f9/The_fauna_of_the_deep_sea_%281894%29_%2814576801340%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3136
+    },
+    {
+      "article": "File:ALVIN submersible.jpg",
+      "credit": "The original uploader was Jholman at English Wikipedia. Later versions were…",
+      "description": "Alvin submersible Photo credit: NOAA Capture date: August en:1978 Source: NOAA Photo Gallery > NURP Album > Image ID nur07549 Description: ALVIN in 1978, a year after first exploring hydrothermal vent",
+      "file": "ALVIN submersible.jpg",
+      "height": 1197,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:ALVIN_submersible.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f6/ALVIN_submersible.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/ALVIN_submersible.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 930
+    },
+    {
+      "article": "File:Gollner Riftia pachyptila.png",
+      "credit": "Sabine Gollner et al.",
+      "description": "tubeworm habitat with the vestimentiferan Riftia pachyptila",
+      "file": "Gollner Riftia pachyptila.png",
+      "height": 543,
+      "license": "CC BY 2.5",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gollner_Riftia_pachyptila.png",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/d/db/Gollner_Riftia_pachyptila.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/db/Gollner_Riftia_pachyptila.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 664
+    },
+    {
+      "article": "File:Loki's Castle Vent Chimney 2008-07-15.jpg",
+      "credit": "Centre for Geobiology/University of Bergen, Norway.",
+      "description": "Top of a vent chimney at Loki's Castle. The top three feet of a chimney nearly 40 feet tall are visible as the arm of a remotely operated vehicle reaches in to sample fluids. The vent is part of the n",
+      "file": "Loki's Castle Vent Chimney 2008-07-15.jpg",
+      "height": 331,
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Loki%27s_Castle_Vent_Chimney_2008-07-15.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/d/db/Loki%27s_Castle_Vent_Chimney_2008-07-15.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/db/Loki%27s_Castle_Vent_Chimney_2008-07-15.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 400
+    },
+    {
+      "article": "File:PIA19048 realistic color Europa mosaic edited.jpg",
+      "credit": "NASA / Jet Propulsion Lab-Caltech / SETI Institute",
+      "description": "Uploader's notes: the original NASA TIFF image has been modified by increasing linear pixel dimensions by a factor of 1.6 (to bring out fine detail), sharpening and conversion to JPEG format. Original",
+      "file": "PIA19048 realistic color Europa mosaic edited.jpg",
+      "height": 2720,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:PIA19048_realistic_color_Europa_mosaic_edited.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/PIA19048_realistic_color_Europa_mosaic_edited.jpg/960px-PIA19048_realistic_color_Europa_mosaic_edited.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/PIA19048_realistic_color_Europa_mosaic_edited.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3680
+    }
+  ],
   "deepest-place-in-the-ocean-trieste-1960": [
     {
       "article": "File:Cross section of mariana trench.jpg",
@@ -4374,6 +4744,80 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Wooden_ballot_box_-_Smithsonian.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
       "url": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Wooden_ballot_box_-_Smithsonian.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 600
+    }
+  ],
+  "dinosaurs-had-feathers": [
+    {
+      "article": "File:Iguanodon Crystal Palace Park 2026.jpg",
+      "credit": "A Cynical Idealist",
+      "description": "Two anachronistic sculptures of the ornithopod Iguanodon at Crystal Palace Park in London after being restored in 2026",
+      "file": "Iguanodon Crystal Palace Park 2026.jpg",
+      "height": 3024,
+      "license": "CC BY 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Iguanodon_Crystal_Palace_Park_2026.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Iguanodon_Crystal_Palace_Park_2026.jpg/960px-Iguanodon_Crystal_Palace_Park_2026.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/51/Iguanodon_Crystal_Palace_Park_2026.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 4032
+    },
+    {
+      "article": "File:Berlin Archaeopteryx.jpg",
+      "credit": "Emily Willoughby (emily.a.willoughby@gmail.com)",
+      "description": "Archaeopteryx lithographica fossil displayed at the Museum für Naturkunde in Berlin. (Original specimen; not a cast)",
+      "file": "Berlin Archaeopteryx.jpg",
+      "height": 4691,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Berlin_Archaeopteryx.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Berlin_Archaeopteryx.jpg/960px-Berlin_Archaeopteryx.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Berlin_Archaeopteryx.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3926
+    },
+    {
+      "article": "File:Archaeopteryx model, Bristol Museum, England.jpg",
+      "credit": "Myself (Adrian Pingstone).",
+      "description": "Archaeopteryx model in the Bristol Museum, England. Labelled (in 2006 when I took the picture) “Cast of Archaeopteryx lithographica from the original specimen in the British Museum (Natural History)”.",
+      "file": "Archaeopteryx model, Bristol Museum, England.jpg",
+      "height": 1426,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Archaeopteryx_model,_Bristol_Museum,_England.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Archaeopteryx_model%2C_Bristol_Museum%2C_England.jpg/960px-Archaeopteryx_model%2C_Bristol_Museum%2C_England.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Archaeopteryx_model%2C_Bristol_Museum%2C_England.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1227
+    },
+    {
+      "article": "File:Sinosauropteryx prima.JPG",
+      "credit": "Laikayiu",
+      "description": "Sinosauropteryx prima fossil displayed in Hong Kong Science Museum",
+      "file": "Sinosauropteryx prima.JPG",
+      "height": 974,
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sinosauropteryx_prima.JPG",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Sinosauropteryx_prima.JPG/960px-Sinosauropteryx_prima.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Sinosauropteryx_prima.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1024
+    },
+    {
+      "article": "File:Feathered theropod dinosaur model - Canadian Museum of Nature (2010).jpg",
+      "credit": "Salwa Farwaneh Dameh",
+      "description": "A life-sized reconstruction of a feathered theropod dinosaur (dromaeosaurid / maniraptoran) displayed within a prehistoric environment diorama in the Talisman Energy Fossil Gallery at the Canadian Mus",
+      "file": "Feathered theropod dinosaur model - Canadian Museum of Nature (2010).jpg",
+      "height": 1536,
+      "license": "CC0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Feathered_theropod_dinosaur_model_-_Canadian_Museum_of_Nature_(2010).jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Feathered_theropod_dinosaur_model_-_Canadian_Museum_of_Nature_%282010%29.jpg/960px-Feathered_theropod_dinosaur_model_-_Canadian_Museum_of_Nature_%282010%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/87/Feathered_theropod_dinosaur_model_-_Canadian_Museum_of_Nature_%282010%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2048
+    },
+    {
+      "article": "File:Rooster04 adjusted.jpg",
+      "credit": "User:Fir0002",
+      "description": "Rooster in grass.",
+      "file": "Rooster04 adjusted.jpg",
+      "height": 989,
+      "license": "GFDL 1.2",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rooster04_adjusted.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Rooster04_adjusted.jpg/960px-Rooster04_adjusted.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Rooster04_adjusted.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1600
     }
   ],
   "discovery-of-insulin-1921-1922": [
@@ -6386,6 +6830,80 @@ window.PAGE_IMAGES = {
       "width": 1600
     }
   ],
+  "frontinus-water-of-rome": [
+    {
+      "article": "File:Maquette de Rome (musée de la civilisation romaine, Rome) (5911810278).jpg",
+      "credit": "Jean-Pierre Dalbéra from Paris, France",
+      "description": "La colina del Capitoli, gràcies a la seva posició estratègica, va ser la fortalesa natural de Roma, amb la vall del Tíber a una banda i la del Fòrum a l'altra. Sobre el cim septentrional, fortificat, ",
+      "file": "Maquette de Rome (musée de la civilisation romaine, Rome) (5911810278).jpg",
+      "height": 1093,
+      "license": "CC BY 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Maquette_de_Rome_(mus%C3%A9e_de_la_civilisation_romaine,_Rome)_(5911810278).jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Maquette_de_Rome_%28mus%C3%A9e_de_la_civilisation_romaine%2C_Rome%29_%285911810278%29.jpg/960px-Maquette_de_Rome_%28mus%C3%A9e_de_la_civilisation_romaine%2C_Rome%29_%285911810278%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Maquette_de_Rome_%28mus%C3%A9e_de_la_civilisation_romaine%2C_Rome%29_%285911810278%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1481
+    },
+    {
+      "article": "File:Aqueduct of Segovia 08.jpg",
+      "credit": "Bernard Gagnon",
+      "description": "Aqueduct of Segovia, located in the city of Segovia, Spain.",
+      "file": "Aqueduct of Segovia 08.jpg",
+      "height": 2592,
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aqueduct_of_Segovia_08.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Aqueduct_of_Segovia_08.jpg/960px-Aqueduct_of_Segovia_08.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Aqueduct_of_Segovia_08.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3456
+    },
+    {
+      "article": "File:Pont du Gard 004.jpg",
+      "credit": "Marc Ryckaert",
+      "description": "Pont du Gard, France",
+      "file": "Pont du Gard 004.jpg",
+      "height": 1926,
+      "license": "CC BY 2.5",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pont_du_Gard_004.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Pont_du_Gard_004.jpg/960px-Pont_du_Gard_004.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Pont_du_Gard_004.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2578
+    },
+    {
+      "article": "File:Appian Way, Rome (6681676803).jpg",
+      "credit": "Larry from Charlottetown, PEI, Canada",
+      "description": "August, 2011 This 2,000 year old road still has the original stones in many places",
+      "file": "Appian Way, Rome (6681676803).jpg",
+      "height": 2736,
+      "license": "CC BY 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Appian_Way,_Rome_(6681676803).jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Appian_Way%2C_Rome_%286681676803%29.jpg/960px-Appian_Way%2C_Rome_%286681676803%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Appian_Way%2C_Rome_%286681676803%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3648
+    },
+    {
+      "article": "File:Lead water pipe, Roman, 20-47 CE Wellcome L0058475.jpg",
+      "credit": "",
+      "description": "The Roman civilisation is renowned for developing advanced systems that influenced the community&#146;s health. These included the establishment of street cleaning, waste disposal and fresh water supp",
+      "file": "Lead water pipe, Roman, 20-47 CE Wellcome L0058475.jpg",
+      "height": 2832,
+      "license": "CC BY 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lead_water_pipe,_Roman,_20-47_CE_Wellcome_L0058475.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Lead_water_pipe%2C_Roman%2C_20-47_CE_Wellcome_L0058475.jpg/960px-Lead_water_pipe%2C_Roman%2C_20-47_CE_Wellcome_L0058475.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/63/Lead_water_pipe%2C_Roman%2C_20-47_CE_Wellcome_L0058475.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 4256
+    },
+    {
+      "article": "File:Fontaine Trevi - Rome.jpg",
+      "credit": "Wilfredor",
+      "description": "The Trevi Fountain (in Italian Fontana di Trevi), Rome, Italy. This 18th-century fountain is located in the Trevi district in Rome, Italy. It was designed by Italian architect Nicola Salvi and complet",
+      "file": "Fontaine Trevi - Rome.jpg",
+      "height": 6790,
+      "license": "CC0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fontaine_Trevi_-_Rome.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Fontaine_Trevi_-_Rome.jpg/960px-Fontaine_Trevi_-_Rome.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/66/Fontaine_Trevi_-_Rome.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 11184
+    }
+  ],
   "galileo-falling-objects-apollo-15": [
     {
       "article": "File:Aristotle Altemps Inv8575.jpg",
@@ -7198,6 +7716,80 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Thames_Panorama%2C_London_-_June_2009.jpg/960px-Thames_Panorama%2C_London_-_June_2009.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Thames_Panorama%2C_London_-_June_2009.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 10110
+    }
+  ],
+  "great-zimbabwe": [
+    {
+      "article": "File:Great-zim-aerial-looking-West.JPG",
+      "credit": "Janice Bell",
+      "description": "Aerial view of Great Zimbabwe's Great Enclosure (circumference 250 m, maximum height 11 m)[1] and adjacent ruins looking southeast from the Hill Fort.",
+      "file": "Great-zim-aerial-looking-West.JPG",
+      "height": 3104,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Great-zim-aerial-looking-West.JPG",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Great-zim-aerial-looking-West.JPG/960px-Great-zim-aerial-looking-West.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Great-zim-aerial-looking-West.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 4672
+    },
+    {
+      "article": "File:Stone Passage.jpg",
+      "credit": "andryn2006",
+      "description": "The space between the inner and outer walls is very contained. Its also very cool in the hot midday sun.",
+      "file": "Stone Passage.jpg",
+      "height": 1600,
+      "license": "CC BY-SA 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Stone_Passage.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Stone_Passage.jpg/960px-Stone_Passage.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Stone_Passage.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1200
+    },
+    {
+      "article": "File:Chinese jar, Southern Song dynasty, porcelain with celadon glaze, HAA.JPG",
+      "credit": "Hiart",
+      "description": "Chinese jar, Southern Song dynasty, porcelain with celadon glaze, Honolulu Museum of Art accession 1878.1",
+      "file": "Chinese jar, Southern Song dynasty, porcelain with celadon glaze, HAA.JPG",
+      "height": 1515,
+      "license": "CC0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chinese_jar,_Southern_Song_dynasty,_porcelain_with_celadon_glaze,_HAA.JPG",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Chinese_jar%2C_Southern_Song_dynasty%2C_porcelain_with_celadon_glaze%2C_HAA.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Chinese_jar%2C_Southern_Song_dynasty%2C_porcelain_with_celadon_glaze%2C_HAA.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 795
+    },
+    {
+      "article": "File:The Great Zimbabwe Hill Complex.jpg",
+      "credit": "Andrew Moore",
+      "description": "The Great Zimbabwe Hill Complex",
+      "file": "The Great Zimbabwe Hill Complex.jpg",
+      "height": 3033,
+      "license": "CC BY-SA 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Great_Zimbabwe_Hill_Complex.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/The_Great_Zimbabwe_Hill_Complex.jpg/960px-The_Great_Zimbabwe_Hill_Complex.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/df/The_Great_Zimbabwe_Hill_Complex.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 4978
+    },
+    {
+      "article": "File:Narrow Passage II (32671690287).jpg",
+      "credit": "Andrew Moore from Johannesburg, South Africa",
+      "description": "Great Zimbabwe",
+      "file": "Narrow Passage II (32671690287).jpg",
+      "height": 2072,
+      "license": "CC BY-SA 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Narrow_Passage_II_(32671690287).jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Narrow_Passage_II_%2832671690287%29.jpg/960px-Narrow_Passage_II_%2832671690287%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Narrow_Passage_II_%2832671690287%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3439
+    },
+    {
+      "article": "File:Soapstone birds on pedestals.jpg",
+      "credit": "James Theodore Bent",
+      "description": "Zimbabwe Birds",
+      "file": "Soapstone birds on pedestals.jpg",
+      "height": 538,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Soapstone_birds_on_pedestals.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Soapstone_birds_on_pedestals.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Soapstone_birds_on_pedestals.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 958
     }
   ],
   "gutenberg-movable-type-and-jikji": [
@@ -8976,6 +9568,80 @@ window.PAGE_IMAGES = {
       "width": 320
     }
   ],
+  "laennec-stethoscope-1816": [
+    {
+      "article": "File:Egbert van Heemskerck II (1634-1635-1704) - Interior with a Doctor, an Assistant, an Old Woman and a Girl - 44706i - Wellcome Collection.jpg",
+      "credit": "Egbert van Heemskerck",
+      "description": "",
+      "file": "Egbert van Heemskerck II (1634-1635-1704) - Interior with a Doctor, an Assistant, an Old Woman and a Girl - 44706i - Wellcome Collection.jpg",
+      "height": 930,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Egbert_van_Heemskerck_II_(1634-1635-1704)_-_Interior_with_a_Doctor,_an_Assistant,_an_Old_Woman_and_a_Girl_-_44706i_-_Wellcome_Collection.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Egbert_van_Heemskerck_II_%281634-1635-1704%29_-_Interior_with_a_Doctor%2C_an_Assistant%2C_an_Old_Woman_and_a_Girl_-_44706i_-_Wellcome_Collection.jpg/960px-Egbert_van_Heemskerck_II_%281634-1635-1704%29_-_Interior_with_a_Doctor%2C_an_Assistant%2C_an_Old_Woman_and_a_Girl_-_44706i_-_Wellcome_Collection.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Egbert_van_Heemskerck_II_%281634-1635-1704%29_-_Interior_with_a_Doctor%2C_an_Assistant%2C_an_Old_Woman_and_a_Girl_-_44706i_-_Wellcome_Collection.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1200
+    },
+    {
+      "article": "File:Two children playing with a dog.jpg",
+      "credit": "Félicité Beaudin",
+      "description": "Two children playing with a dog, painting by Félicité Beaudin",
+      "file": "Two children playing with a dog.jpg",
+      "height": 1600,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Two_children_playing_with_a_dog.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Two_children_playing_with_a_dog.jpg/960px-Two_children_playing_with_a_dog.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/61/Two_children_playing_with_a_dog.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1323
+    },
+    {
+      "article": "File:Pine log cross-sections, Teutendorf, 2016-09-17.jpg",
+      "credit": "Radomianin",
+      "description": "Cross-sections of freshly felled Scots Pine logs (Pinus sylvestris) from a thinning on a forest log pile near Teutendorf (Sanitz). The image clearly shows the wide sapwood with fresh resin droplets ne",
+      "file": "Pine log cross-sections, Teutendorf, 2016-09-17.jpg",
+      "height": 4000,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pine_log_cross-sections,_Teutendorf,_2016-09-17.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Pine_log_cross-sections%2C_Teutendorf%2C_2016-09-17.jpg/960px-Pine_log_cross-sections%2C_Teutendorf%2C_2016-09-17.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/36/Pine_log_cross-sections%2C_Teutendorf%2C_2016-09-17.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 6000
+    },
+    {
+      "article": "File:Laennec - Théobald Chartran.jpg",
+      "credit": "Théobald Chartran",
+      "description": "\"Laënnec à l'hôpital Necker ausculte un phtisique devant ses élèves (1816)\" (\"Laennec examines a consumptive patient with a stethoscope in front of his students at the Necker Hospital\"). Painting by T",
+      "file": "Laennec - Théobald Chartran.jpg",
+      "height": 842,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Laennec_-_Th%C3%A9obald_Chartran.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Laennec_-_Th%C3%A9obald_Chartran.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Laennec_-_Th%C3%A9obald_Chartran.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 937
+    },
+    {
+      "article": "File:Stethoscope, Laennac type. Wellcome M0003245.jpg",
+      "credit": "",
+      "description": "Two positions, round wooden tube. Wellcome Images Keywords: Diagnosis",
+      "file": "Stethoscope, Laennac type. Wellcome M0003245.jpg",
+      "height": 2748,
+      "license": "CC BY 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Stethoscope,_Laennac_type._Wellcome_M0003245.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Stethoscope%2C_Laennac_type._Wellcome_M0003245.jpg/960px-Stethoscope%2C_Laennac_type._Wellcome_M0003245.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Stethoscope%2C_Laennac_type._Wellcome_M0003245.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 4055
+    },
+    {
+      "article": "File:2023 Stetoskop.jpg",
+      "credit": "Jacek Halicki",
+      "description": "Stethoscope",
+      "file": "2023 Stetoskop.jpg",
+      "height": 3416,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2023_Stetoskop.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/2023_Stetoskop.jpg/960px-2023_Stetoskop.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/9e/2023_Stetoskop.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 5000
+    }
+  ],
   "lascaux-cave-paintings-1940": [
     {
       "article": "File:Sous-bois Dordogne.jpg",
@@ -9122,6 +9788,80 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Diatoms_through_the_microscope.jpg/960px-Diatoms_through_the_microscope.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "url": "https://upload.wikimedia.org/wikipedia/commons/3/31/Diatoms_through_the_microscope.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 1796
+    }
+  ],
+  "lego-billund": [
+    {
+      "article": "File:Carpenter and wheelwright from Borre (Unsplash).jpg",
+      "credit": "manu schwendener manuschwendener",
+      "description": "Carpenter and wheelwright from Borre, Kongens Lyngby, Denmark",
+      "file": "Carpenter and wheelwright from Borre (Unsplash).jpg",
+      "height": 3148,
+      "license": "CC0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Carpenter_and_wheelwright_from_Borre_(Unsplash).jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Carpenter_and_wheelwright_from_Borre_%28Unsplash%29.jpg/960px-Carpenter_and_wheelwright_from_Borre_%28Unsplash%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Carpenter_and_wheelwright_from_Borre_%28Unsplash%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 4231
+    },
+    {
+      "article": "File:Black Felt Horse Pull Toy.jpg",
+      "credit": "Unknown authorUnknown author",
+      "description": "Black felt horse pull toy on wooden cart. Used by the Bohl family children in Illinois.Title: Black Felt Horse Pull Toy",
+      "file": "Black Felt Horse Pull Toy.jpg",
+      "height": 4643,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Black_Felt_Horse_Pull_Toy.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Black_Felt_Horse_Pull_Toy.jpg/960px-Black_Felt_Horse_Pull_Toy.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/89/Black_Felt_Horse_Pull_Toy.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 4096
+    },
+    {
+      "article": "File:Woodworking workshop (Unsplash).jpg",
+      "credit": "s w wengenroad",
+      "description": "s w 2015-10-07",
+      "file": "Woodworking workshop (Unsplash).jpg",
+      "height": 2482,
+      "license": "CC0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Woodworking_workshop_(Unsplash).jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Woodworking_workshop_%28Unsplash%29.jpg/960px-Woodworking_workshop_%28Unsplash%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Woodworking_workshop_%28Unsplash%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3872
+    },
+    {
+      "article": "File:Lego evolution.jpg",
+      "credit": "ruizo",
+      "description": "image de synthèse briques lego de 1949,une brique moderne Lego droite. Ralisation sous SolidWorks.",
+      "file": "Lego evolution.jpg",
+      "height": 1500,
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lego_evolution.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Lego_evolution.jpg/960px-Lego_evolution.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Lego_evolution.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2000
+    },
+    {
+      "article": "File:Lego bricks.jpg",
+      "credit": "Benjamin D. Esham (bdesham)",
+      "description": "An assortment of Lego bricks from the LEGO store in the Downtown Disney Marketplace in Walt Disney World, Florida.",
+      "file": "Lego bricks.jpg",
+      "height": 2112,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lego_bricks.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Lego_bricks.jpg/960px-Lego_bricks.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/19/Lego_bricks.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2816
+    },
+    {
+      "article": "File:Playing with Lego bricks.jpg",
+      "credit": "Nenad Stojkovic",
+      "description": "Playing with Lego bricks",
+      "file": "Playing with Lego bricks.jpg",
+      "height": 4024,
+      "license": "CC BY 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Playing_with_Lego_bricks.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Playing_with_Lego_bricks.jpg/960px-Playing_with_Lego_bricks.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Playing_with_Lego_bricks.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 6048
     }
   ],
   "leonardo-da-vinci-flying-machines": [
@@ -10308,6 +11048,80 @@ window.PAGE_IMAGES = {
       "width": 5633
     }
   ],
+  "maya-code-knorozov": [
+    {
+      "article": "File:Tikal Temple II.jpg",
+      "credit": "Mike Vondran derivative work: MrPanyGoff",
+      "description": "The Temple of the Masks mostly known as Tikal Temple II at the Maya archaeological site of Tikal in the Petén Department of northern Guatemala.",
+      "file": "Tikal Temple II.jpg",
+      "height": 2000,
+      "license": "CC BY 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tikal_Temple_II.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Tikal_Temple_II.jpg/960px-Tikal_Temple_II.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Tikal_Temple_II.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2407
+    },
+    {
+      "article": "File:Escritura maya.jpg",
+      "credit": "Juan Carlos Fonseca Mata",
+      "description": "Glifos mayas de Yaxchilan, Museo Nacional De Antropología, CDMX.",
+      "file": "Escritura maya.jpg",
+      "height": 3929,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Escritura_maya.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Escritura_maya.jpg/960px-Escritura_maya.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Escritura_maya.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3000
+    },
+    {
+      "article": "File:Dresden codex, page 2.jpg",
+      "credit": "circa 1200date QS:P,+1200-00-00T00:00:00Z/9,P1480,Q5727902",
+      "description": "Dresden codex, page 49.",
+      "file": "Dresden codex, page 2.jpg",
+      "height": 4886,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dresden_codex,_page_2.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Dresden_codex%2C_page_2.jpg/960px-Dresden_codex%2C_page_2.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Dresden_codex%2C_page_2.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2254
+    },
+    {
+      "article": "File:Copan Stela H.jpg",
+      "credit": "Arjuno3",
+      "description": "Stela H in Copán, Honduras. Depicts king Uaxaclajuun Ub'aah K'awiil represented in the role of the Maize God.",
+      "file": "Copan Stela H.jpg",
+      "height": 633,
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Copan_Stela_H.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/9/94/Copan_Stela_H.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/94/Copan_Stela_H.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 422
+    },
+    {
+      "article": "File:Mexican and Central American antiquities, calendar systems, and history; (1904) (14780957082).jpg",
+      "credit": "Internet Archive Book Images",
+      "description": "Identifier: mexicancentralamer00bowd (find matches) Title: Mexican and Central American antiquities, calendar systems, and history; Year: 1904 (1900s) Authors: Bowditch, Charles P. (Charles Pickering)",
+      "file": "Mexican and Central American antiquities, calendar systems, and history; (1904) (14780957082).jpg",
+      "height": 2508,
+      "license": "No restrictions",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mexican_and_Central_American_antiquities,_calendar_systems,_and_history;_(1904)_(14780957082).jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Mexican_and_Central_American_antiquities%2C_calendar_systems%2C_and_history%3B_%281904%29_%2814780957082%29.jpg/960px-Mexican_and_Central_American_antiquities%2C_calendar_systems%2C_and_history%3B_%281904%29_%2814780957082%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/30/Mexican_and_Central_American_antiquities%2C_calendar_systems%2C_and_history%3B_%281904%29_%2814780957082%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3090
+    },
+    {
+      "article": "File:Yaxchilan Lintel 24.jpg",
+      "credit": "",
+      "description": "Maya site of Yaxchilan (Mexico). Classic period. Lintel 24 of Structure 23 depicting abloodletting ritual: Lady Xook, wife of king Shield jaguar II drawing blood. From the British Museum.",
+      "file": "Yaxchilan Lintel 24.jpg",
+      "height": 3141,
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Yaxchilan_Lintel_24.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Yaxchilan_Lintel_24.jpg/960px-Yaxchilan_Lintel_24.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/00/Yaxchilan_Lintel_24.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2313
+    }
+  ],
   "mendel-peas-and-dna": [
     {
       "article": "File:Hands with Fingers Outstretched.png",
@@ -11344,6 +12158,80 @@ window.PAGE_IMAGES = {
       "width": 1854
     }
   ],
+  "new-zealand-women-vote-1893": [
+    {
+      "article": "File:Wooden ballot box - Smithsonian.jpg",
+      "credit": "National Museum of American History",
+      "description": "A wooden ballot box used in the northeastern United States circa 1870.",
+      "file": "Wooden ballot box - Smithsonian.jpg",
+      "height": 493,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wooden_ballot_box_-_Smithsonian.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Wooden_ballot_box_-_Smithsonian.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Wooden_ballot_box_-_Smithsonian.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 600
+    },
+    {
+      "article": "File:Kate Sheppard Memorial. FZ200 (14409824662).jpg",
+      "credit": "Bernard Spragg. NZ from Christchurch, New Zealand",
+      "description": "About the Memorial The Memorial, the work of sculptor Margriet Windhausen, comprises a 3.3m by 2.1m bronze bas-relief supported by a 5m pebbled wall. The Memorial stands in a landscaped area beside th",
+      "file": "Kate Sheppard Memorial. FZ200 (14409824662).jpg",
+      "height": 1531,
+      "license": "CC0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kate_Sheppard_Memorial._FZ200_(14409824662).jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Kate_Sheppard_Memorial._FZ200_%2814409824662%29.jpg/960px-Kate_Sheppard_Memorial._FZ200_%2814409824662%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Kate_Sheppard_Memorial._FZ200_%2814409824662%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2400
+    },
+    {
+      "article": "File:Countryside Kaikoura, New Zealand.JPG",
+      "credit": "User: (WT-shared) Shoestring at wts wikivoyage",
+      "description": "Countryside near Kaikoura, seen from the panoramic train.",
+      "file": "Countryside Kaikoura, New Zealand.JPG",
+      "height": 480,
+      "license": "CC BY-SA 1.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Countryside_Kaikoura,_New_Zealand.JPG",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/d/da/Countryside_Kaikoura%2C_New_Zealand.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/da/Countryside_Kaikoura%2C_New_Zealand.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 640
+    },
+    {
+      "article": "File:The 1893 Women's Suffrage Petition (16734429368) (cropped).jpg",
+      "credit": "Archives New Zealand from New Zealand",
+      "description": "The above photo was used by the Ministry of Women's Affairs funded project which celebrated the centenary of the 1893 Women’s Suffrage Petition in 1993. When Governor Glasgow signed the Electoral Bill",
+      "file": "The 1893 Women's Suffrage Petition (16734429368) (cropped).jpg",
+      "height": 1787,
+      "license": "CC BY-SA 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_1893_Women%27s_Suffrage_Petition_(16734429368)_(cropped).jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/The_1893_Women%27s_Suffrage_Petition_%2816734429368%29_%28cropped%29.jpg/960px-The_1893_Women%27s_Suffrage_Petition_%2816734429368%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/64/The_1893_Women%27s_Suffrage_Petition_%2816734429368%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3153
+    },
+    {
+      "article": "File:Camellia × williamsii 'Jury's Yellow'. 31-03-2020 (d.j.b.) 02.jpg",
+      "credit": "Dominicus Johannes Bergsma",
+      "description": "Delicate beauty of the Camellia × williamsii 'Jury's Yellow' flower. Location. Garden sanctuary JonkerValley.",
+      "file": "Camellia × williamsii 'Jury's Yellow'. 31-03-2020 (d.j.b.) 02.jpg",
+      "height": 3252,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Camellia_%C3%97_williamsii_%27Jury%27s_Yellow%27._31-03-2020_(d.j.b.)_02.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Camellia_%C3%97_williamsii_%27Jury%27s_Yellow%27._31-03-2020_%28d.j.b.%29_02.jpg/960px-Camellia_%C3%97_williamsii_%27Jury%27s_Yellow%27._31-03-2020_%28d.j.b.%29_02.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/52/Camellia_%C3%97_williamsii_%27Jury%27s_Yellow%27._31-03-2020_%28d.j.b.%29_02.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3252
+    },
+    {
+      "article": "File:New Zealand House of Representatives debating chamber.jpg",
+      "credit": "Office of the Clerk of the House of Representatives of New Zealand",
+      "description": "New Zealand House of Representatives debating chamber",
+      "file": "New Zealand House of Representatives debating chamber.jpg",
+      "height": 1000,
+      "license": "CC BY 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:New_Zealand_House_of_Representatives_debating_chamber.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/New_Zealand_House_of_Representatives_debating_chamber.jpg/960px-New_Zealand_House_of_Representatives_debating_chamber.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/95/New_Zealand_House_of_Representatives_debating_chamber.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1500
+    }
+  ],
   "newton-gravity-apple-and-moon": [
     {
       "article": "File:Woolsthorpe Manor - west facade.jpg",
@@ -11416,6 +12304,80 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/NASA-Apollo8-Dec24-Earthrise.jpg/960px-NASA-Apollo8-Dec24-Earthrise.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/NASA-Apollo8-Dec24-Earthrise.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 2400
+    }
+  ],
+  "newton-prism-rainbow": [
+    {
+      "article": "File:Sunlight in an old workshop.jpg",
+      "credit": "W.carter",
+      "description": "Sunlight falling in through the windows at an old mechanical workshop in Gåseberg, Lysekil Municipality, Sweden. The photo is tone mapped from three photos.",
+      "file": "Sunlight in an old workshop.jpg",
+      "height": 2818,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sunlight_in_an_old_workshop.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Sunlight_in_an_old_workshop.jpg/960px-Sunlight_in_an_old_workshop.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/43/Sunlight_in_an_old_workshop.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 4655
+    },
+    {
+      "article": "File:Camera obscura.png",
+      "credit": "Denis Diderot / Jean Le Rond d'Alembert",
+      "description": "Camera obscura in Encyclopédie, ou Dictionnaire Raisonné des Sciences, des Arts et des Métiers, 1763.",
+      "file": "Camera obscura.png",
+      "height": 5600,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Camera_obscura.png",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Camera_obscura.png/960px-Camera_obscura.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/78/Camera_obscura.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3530
+    },
+    {
+      "article": "File:Prism flat rainbow (cropped).jpg",
+      "credit": "User:Kelvinsong",
+      "description": "Cropped black spaces on the right",
+      "file": "Prism flat rainbow (cropped).jpg",
+      "height": 3056,
+      "license": "CC0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Prism_flat_rainbow_(cropped).jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Prism_flat_rainbow_%28cropped%29.jpg/960px-Prism_flat_rainbow_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Prism_flat_rainbow_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3056
+    },
+    {
+      "article": "File:Light dispersion conceptual waves.gif",
+      "credit": "Lucas Vieira",
+      "description": "Schematic animation of a continuous beam of light being dispersed by a prism. The white beam represents many wavelengths of visible light, of which 7 are shown, as they travel through a vacuum with eq",
+      "file": "Light dispersion conceptual waves.gif",
+      "height": 480,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Light_dispersion_conceptual_waves.gif",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Light_dispersion_conceptual_waves.gif?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Light_dispersion_conceptual_waves.gif?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 640
+    },
+    {
+      "article": "File:Visible Light Spectrum and RGB Color Wheel.png",
+      "credit": "Revulo.Studio",
+      "description": "This diagram shows both the light spectrum and an RGB color wheel with an indicator for the non-spectral colors (a color that cannot be produced by a single wavelength of light in the visible spectrum",
+      "file": "Visible Light Spectrum and RGB Color Wheel.png",
+      "height": 12500,
+      "license": "CC0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Visible_Light_Spectrum_and_RGB_Color_Wheel.png",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Visible_Light_Spectrum_and_RGB_Color_Wheel.png/960px-Visible_Light_Spectrum_and_RGB_Color_Wheel.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Visible_Light_Spectrum_and_RGB_Color_Wheel.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 18750
+    },
+    {
+      "article": "File:WhereRainbowRises.jpg",
+      "credit": "Wing-Chi Poon",
+      "description": "This photo shows the place where the rainbow rises (the end of a rainbow), many mythologies were associated with such places.",
+      "file": "WhereRainbowRises.jpg",
+      "height": 2048,
+      "license": "CC BY-SA 2.5",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:WhereRainbowRises.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/WhereRainbowRises.jpg/960px-WhereRainbowRises.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/27/WhereRainbowRises.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1360
     }
   ],
   "nome-serum-run-1925": [
@@ -12812,6 +13774,80 @@ window.PAGE_IMAGES = {
       "width": 3000
     }
   ],
+  "ronald-ross-mosquitoes-malaria": [
+    {
+      "article": "File:Болотные Кипарисы.jpg",
+      "credit": "HoroshilovAleksandr",
+      "description": "Swamp cypress (Taxodium distichum) near Sukko, Krasnodar Krai, Russia",
+      "file": "Болотные Кипарисы.jpg",
+      "height": 3004,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%91%D0%BE%D0%BB%D0%BE%D1%82%D0%BD%D1%8B%D0%B5_%D0%9A%D0%B8%D0%BF%D0%B0%D1%80%D0%B8%D1%81%D1%8B.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/%D0%91%D0%BE%D0%BB%D0%BE%D1%82%D0%BD%D1%8B%D0%B5_%D0%9A%D0%B8%D0%BF%D0%B0%D1%80%D0%B8%D1%81%D1%8B.jpg/960px-%D0%91%D0%BE%D0%BB%D0%BE%D1%82%D0%BD%D1%8B%D0%B5_%D0%9A%D0%B8%D0%BF%D0%B0%D1%80%D0%B8%D1%81%D1%8B.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/ca/%D0%91%D0%BE%D0%BB%D0%BE%D1%82%D0%BD%D1%8B%D0%B5_%D0%9A%D0%B8%D0%BF%D0%B0%D1%80%D0%B8%D1%81%D1%8B.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 4500
+    },
+    {
+      "article": "File:(1)Asgard Swamp 107 morning mist B&W.jpg",
+      "credit": "Sardaka (talk) 07:05, 28 January 2015 (UTC)",
+      "description": "Morning mist, Asgard Swamp, Blue Mts, NSW, Australia",
+      "file": "(1)Asgard Swamp 107 morning mist B&W.jpg",
+      "height": 2000,
+      "license": "CC BY 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:(1)Asgard_Swamp_107_morning_mist_B%26W.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/%281%29Asgard_Swamp_107_morning_mist_B%26W.jpg/960px-%281%29Asgard_Swamp_107_morning_mist_B%26W.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/37/%281%29Asgard_Swamp_107_morning_mist_B%26W.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2992
+    },
+    {
+      "article": "File:Mosquito 2007-2.jpg",
+      "credit": "Alvesgaspar",
+      "description": "A female mosquito of the Culicidae family (Culiseta longiareolata). Size: about 10mm length Location: Lisbon region, Portugal",
+      "file": "Mosquito 2007-2.jpg",
+      "height": 1661,
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mosquito_2007-2.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Mosquito_2007-2.jpg/960px-Mosquito_2007-2.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Mosquito_2007-2.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1856
+    },
+    {
+      "article": "File:Man with microscope in lab.jpg",
+      "credit": "Unknown authorUnknown author",
+      "description": "Man with microscope in laboratory, possibly in Hungary, first half of the 20th century",
+      "file": "Man with microscope in lab.jpg",
+      "height": 8808,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Man_with_microscope_in_lab.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Man_with_microscope_in_lab.jpg/960px-Man_with_microscope_in_lab.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Man_with_microscope_in_lab.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 5896
+    },
+    {
+      "article": "File:Anopheles gambiae mosquito feeding 1354.p lores.jpg",
+      "credit": "Content Providers(s): CDC/James Gathany Provider Email: jdg1@cdc.gov Photo…",
+      "description": "ID#:1354 Anopheles gambiae mosquito feeding Anopheles gambiae mosquito. A malaria vector. Parasite.",
+      "file": "Anopheles gambiae mosquito feeding 1354.p lores.jpg",
+      "height": 465,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Anopheles_gambiae_mosquito_feeding_1354.p_lores.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/4/46/Anopheles_gambiae_mosquito_feeding_1354.p_lores.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/46/Anopheles_gambiae_mosquito_feeding_1354.p_lores.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 700
+    },
+    {
+      "article": "File:Children under mosquito net (26483462482).jpg",
+      "credit": "President's Malaria Initiative",
+      "description": "Public-private partnerships, like the one between Jhpiego and ExxonMobil in Kribi District, Cameroon, help put a smile back on these children's faces as they relax under a treated bed net, safe from m",
+      "file": "Children under mosquito net (26483462482).jpg",
+      "height": 2432,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Children_under_mosquito_net_(26483462482).jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Children_under_mosquito_net_%2826483462482%29.jpg/960px-Children_under_mosquito_net_%2826483462482%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/87/Children_under_mosquito_net_%2826483462482%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3648
+    }
+  ],
   "rosetta-and-philae-comet-landing-2014": [
     {
       "article": "File:Comet Hale-Bopp 1995O1.jpg",
@@ -12958,6 +13994,80 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Edfu_cartouche_Cleopatra_2.JPG/960px-Edfu_cartouche_Cleopatra_2.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "url": "https://upload.wikimedia.org/wikipedia/commons/3/30/Edfu_cartouche_Cleopatra_2.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 2473
+    }
+  ],
+  "samuel-slater-mill": [
+    {
+      "article": "File:Interior with Italian woman at the spinning wheel (1840s), by Egron Lundgren.jpg",
+      "credit": "Egron Lundgren",
+      "description": "Interior with Italian woman at the spinning wheel (1840s), by Egron Lundgren",
+      "file": "Interior with Italian woman at the spinning wheel (1840s), by Egron Lundgren.jpg",
+      "height": 2317,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Interior_with_Italian_woman_at_the_spinning_wheel_(1840s),_by_Egron_Lundgren.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Interior_with_Italian_woman_at_the_spinning_wheel_%281840s%29%2C_by_Egron_Lundgren.jpg/960px-Interior_with_Italian_woman_at_the_spinning_wheel_%281840s%29%2C_by_Egron_Lundgren.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Interior_with_Italian_woman_at_the_spinning_wheel_%281840s%29%2C_by_Egron_Lundgren.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3000
+    },
+    {
+      "article": "File:18C (late) Arkwright Water Frame (replica).jpg",
+      "credit": "Morio",
+      "description": "Arkwright's Water Frame (replica)",
+      "file": "18C (late) Arkwright Water Frame (replica).jpg",
+      "height": 1197,
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:18C_(late)_Arkwright_Water_Frame_(replica).jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/18C_%28late%29_Arkwright_Water_Frame_%28replica%29.jpg/960px-18C_%28late%29_Arkwright_Water_Frame_%28replica%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/13/18C_%28late%29_Arkwright_Water_Frame_%28replica%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1280
+    },
+    {
+      "article": "File:Cromford 1771 mill.jpg",
+      "credit": "chevin",
+      "description": "The first mill as it is today. In 1785 the mill was extended to its present length with a culvert beneath for the Bonsall Brook. The sough was separated from the brook and brought from the village alo",
+      "file": "Cromford 1771 mill.jpg",
+      "height": 517,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cromford_1771_mill.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Cromford_1771_mill.jpg/960px-Cromford_1771_mill.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/46/Cromford_1771_mill.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1000
+    },
+    {
+      "article": "File:Belper mill.jpg",
+      "credit": "chevin",
+      "description": "Belper: Jedediah Strutt's North Mill with the East Mill behind",
+      "file": "Belper mill.jpg",
+      "height": 379,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Belper_mill.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/8/81/Belper_mill.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/81/Belper_mill.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 700
+    },
+    {
+      "article": "File:Vilhelm Arnesen - Et møde. København og Majestic - 1926.png",
+      "credit": "Vilhelm Arnesen",
+      "description": "",
+      "file": "Vilhelm Arnesen - Et møde. København og Majestic - 1926.png",
+      "height": 751,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vilhelm_Arnesen_-_Et_m%C3%B8de._K%C3%B8benhavn_og_Majestic_-_1926.png",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Vilhelm_Arnesen_-_Et_m%C3%B8de._K%C3%B8benhavn_og_Majestic_-_1926.png/960px-Vilhelm_Arnesen_-_Et_m%C3%B8de._K%C3%B8benhavn_og_Majestic_-_1926.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/69/Vilhelm_Arnesen_-_Et_m%C3%B8de._K%C3%B8benhavn_og_Majestic_-_1926.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1093
+    },
+    {
+      "article": "File:Slater and Wilkinson Mills - exterior & water power systems.jpg",
+      "credit": "Bestbudbrian",
+      "description": "Each mill utilized part of the drop of the canal (and, therefore river) for power.",
+      "file": "Slater and Wilkinson Mills - exterior & water power systems.jpg",
+      "height": 2462,
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Slater_and_Wilkinson_Mills_-_exterior_%26_water_power_systems.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Slater_and_Wilkinson_Mills_-_exterior_%26_water_power_systems.jpg/960px-Slater_and_Wilkinson_Mills_-_exterior_%26_water_power_systems.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Slater_and_Wilkinson_Mills_-_exterior_%26_water_power_systems.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3460
     }
   ],
   "san-francisco-earthquake-1906": [
@@ -13626,6 +14736,80 @@ window.PAGE_IMAGES = {
       "width": 5190
     }
   ],
+  "siege-of-rochester-castle-1215": [
+    {
+      "article": "File:Cleric, Knight, and Workman representing the Three Classes.jpg",
+      "credit": "Unknown authorUnknown author.",
+      "description": "An inhabited initial from a 13th-century French text representing the tripartite social order of the Middle Ages: the ōrātōrēs (those who pray – clerics), bellātōrēs (those who fight – knights, that i",
+      "file": "Cleric, Knight, and Workman representing the Three Classes.jpg",
+      "height": 1262,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cleric,_Knight,_and_Workman_representing_the_Three_Classes.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Cleric%2C_Knight%2C_and_Workman_representing_the_Three_Classes.jpg/960px-Cleric%2C_Knight%2C_and_Workman_representing_the_Three_Classes.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/31/Cleric%2C_Knight%2C_and_Workman_representing_the_Three_Classes.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1278
+    },
+    {
+      "article": "File:Jousting knight - geograph.org.uk - 2469590.jpg",
+      "credit": "Kenneth Allen",
+      "description": "Jousting knight",
+      "file": "Jousting knight - geograph.org.uk - 2469590.jpg",
+      "height": 480,
+      "license": "CC BY-SA 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jousting_knight_-_geograph.org.uk_-_2469590.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Jousting_knight_-_geograph.org.uk_-_2469590.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Jousting_knight_-_geograph.org.uk_-_2469590.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 640
+    },
+    {
+      "article": "File:Bodiam-castle-10My8-1197.jpg",
+      "credit": "Antony McCallum",
+      "description": "Bodiam Castle East Sussex England UK",
+      "file": "Bodiam-castle-10My8-1197.jpg",
+      "height": 899,
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bodiam-castle-10My8-1197.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Bodiam-castle-10My8-1197.jpg/960px-Bodiam-castle-10My8-1197.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/50/Bodiam-castle-10My8-1197.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1348
+    },
+    {
+      "article": "File:Rochester Castle, Kent - geograph.org.uk - 1582414.jpg",
+      "credit": "Geoff Cooper",
+      "description": "Rochester Castle, Kent, near to Rochester, Medway, Great Britain. Looking North by North-West from the corner of Boley Hill and St Margaret's St",
+      "file": "Rochester Castle, Kent - geograph.org.uk - 1582414.jpg",
+      "height": 427,
+      "license": "CC BY-SA 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rochester_Castle,_Kent_-_geograph.org.uk_-_1582414.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Rochester_Castle%2C_Kent_-_geograph.org.uk_-_1582414.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Rochester_Castle%2C_Kent_-_geograph.org.uk_-_1582414.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 640
+    },
+    {
+      "article": "File:Pig farm Vampula 1.jpg",
+      "credit": "kallerna",
+      "description": "Pig farm in Vampula, Finland.",
+      "file": "Pig farm Vampula 1.jpg",
+      "height": 3100,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pig_farm_Vampula_1.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Pig_farm_Vampula_1.jpg/960px-Pig_farm_Vampula_1.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Pig_farm_Vampula_1.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 5005
+    },
+    {
+      "article": "File:Rochester Castle, corner turret 1.jpg",
+      "credit": "Poliphilo",
+      "description": "Rochester Castle, corner turret",
+      "file": "Rochester Castle, corner turret 1.jpg",
+      "height": 2047,
+      "license": "CC0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rochester_Castle,_corner_turret_1.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Rochester_Castle%2C_corner_turret_1.jpg/960px-Rochester_Castle%2C_corner_turret_1.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Rochester_Castle%2C_corner_turret_1.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1535
+    }
+  ],
   "sinking-and-recovery-of-the-vasa": [
     {
       "article": "File:Vasa (ship, 1627), 64 Gun Warship, Stockholm, Sweden - Murat Özsoy 24.jpg",
@@ -14290,6 +15474,80 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Sunset-over-the-wheat-field-featured.jpg/960px-Sunset-over-the-wheat-field-featured.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "url": "https://upload.wikimedia.org/wikipedia/commons/0/04/Sunset-over-the-wheat-field-featured.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 6000
+    }
+  ],
+  "taj-mahal": [
+    {
+      "article": "File:Emperor Shah Jahan, 1628.jpg",
+      "credit": "Manohar",
+      "description": "The emperor sits in haloed profile upon a gold-footed throne under a high white canopy, flanked by his three young princes who stand on the left. All are resplendent with opulently bejewelled turbans,",
+      "file": "Emperor Shah Jahan, 1628.jpg",
+      "height": 2000,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Emperor_Shah_Jahan,_1628.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Emperor_Shah_Jahan%2C_1628.jpg/960px-Emperor_Shah_Jahan%2C_1628.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Emperor_Shah_Jahan%2C_1628.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1371
+    },
+    {
+      "article": "File:Taj Mahal at dawn.jpg",
+      "credit": "Pavel Suprun (Superka)",
+      "description": "Taj Mahal at dawn",
+      "file": "Taj Mahal at dawn.jpg",
+      "height": 667,
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Taj_Mahal_at_dawn.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Taj_Mahal_at_dawn.jpg/960px-Taj_Mahal_at_dawn.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Taj_Mahal_at_dawn.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1998
+    },
+    {
+      "article": "File:Indian elephant in Kaziranga National Park March 2025 by Tisha Mukherjee 04.jpg",
+      "credit": "Tisha Mukherjee",
+      "description": "Indian elephant (Elephas maximus indicus, Elephantidae, Proboscidea) in Kaziranga National Park, Assam, India.",
+      "file": "Indian elephant in Kaziranga National Park March 2025 by Tisha Mukherjee 04.jpg",
+      "height": 3295,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Indian_elephant_in_Kaziranga_National_Park_March_2025_by_Tisha_Mukherjee_04.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Indian_elephant_in_Kaziranga_National_Park_March_2025_by_Tisha_Mukherjee_04.jpg/960px-Indian_elephant_in_Kaziranga_National_Park_March_2025_by_Tisha_Mukherjee_04.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Indian_elephant_in_Kaziranga_National_Park_March_2025_by_Tisha_Mukherjee_04.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 4942
+    },
+    {
+      "article": "File:A pietra dura panel from the Taj Mahal (6125141438).jpg",
+      "credit": "thesandiegomuseumofartcollection",
+      "description": "Creation Date: 1834 Display Dimensions: 7 5/32 in. x 2 1/8 in. (18.2 cm x 5.4 cm) Credit Line: Edwin Binney 3rd Collection Accession Number: 1990.1383 Collection: The San Diego Museum of Art",
+      "file": "A pietra dura panel from the Taj Mahal (6125141438).jpg",
+      "height": 1062,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_pietra_dura_panel_from_the_Taj_Mahal_(6125141438).jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d9/A_pietra_dura_panel_from_the_Taj_Mahal_%286125141438%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d9/A_pietra_dura_panel_from_the_Taj_Mahal_%286125141438%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 400
+    },
+    {
+      "article": "File:Taj Mahal Sunset.jpg",
+      "credit": "Muhammad Mahdi Karim, Stitching assisted by Benh",
+      "description": "Western side of vihaan jamenis like and subs Taj Mahal at the golden hour, Agra, India.",
+      "file": "Taj Mahal Sunset.jpg",
+      "height": 5777,
+      "license": "GFDL 1.2",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Taj_Mahal_Sunset.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Taj_Mahal_Sunset.jpg/960px-Taj_Mahal_Sunset.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/65/Taj_Mahal_Sunset.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 12391
+    },
+    {
+      "article": "File:El Taj Mahal-Agra India0028.JPG",
+      "credit": "Diego Delso",
+      "description": "Taj Mahal, Agra, India",
+      "file": "El Taj Mahal-Agra India0028.JPG",
+      "height": 2555,
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:El_Taj_Mahal-Agra_India0028.JPG",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/El_Taj_Mahal-Agra_India0028.JPG/960px-El_Taj_Mahal-Agra_India0028.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/58/El_Taj_Mahal-Agra_India0028.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3819
     }
   ],
   "tenochtitlan-and-cortes-1519-1521": [
@@ -15918,6 +17176,154 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/The_Sounds_of_Earth_Record_Cover_-_GPN-2000-001978.jpg/960px-The_Sounds_of_Earth_Record_Cover_-_GPN-2000-001978.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "url": "https://upload.wikimedia.org/wikipedia/commons/5/56/The_Sounds_of_Earth_Record_Cover_-_GPN-2000-001978.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 2215
+    }
+  ],
+  "we-are-made-of-star-stuff": [
+    {
+      "article": "File:The Elements Sampled light.jpg",
+      "credit": "Pablo Carlos Budassi",
+      "description": "This table of elements shows examples of everyday objects that contain each element. The boxes also display the year of discovery and some icons marking known properties. Besides the standard elements",
+      "file": "The Elements Sampled light.jpg",
+      "height": 1900,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Elements_Sampled_light.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/The_Elements_Sampled_light.jpg/960px-The_Elements_Sampled_light.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/The_Elements_Sampled_light.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2800
+    },
+    {
+      "article": "File:Solar Orbiter’s widest high-res view of the Sun ESA508430.jpg",
+      "credit": "European Space Agency",
+      "description": "Five years into its mission, Solar Orbiter stuns again with this detailed view of the Sun. What you see is the Sun’s million-degree hot atmosphere, called the corona, as it looks in ultraviolet light.",
+      "file": "Solar Orbiter’s widest high-res view of the Sun ESA508430.jpg",
+      "height": 12544,
+      "license": "CC BY-SA 3.0 igo",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Solar_Orbiter%E2%80%99s_widest_high-res_view_of_the_Sun_ESA508430.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Solar_Orbiter%E2%80%99s_widest_high-res_view_of_the_Sun_ESA508430.jpg/960px-Solar_Orbiter%E2%80%99s_widest_high-res_view_of_the_Sun_ESA508430.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/73/Solar_Orbiter%E2%80%99s_widest_high-res_view_of_the_Sun_ESA508430.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 12544
+    },
+    {
+      "article": "File:Magnificent CME Erupts on the Sun - August 31.jpg",
+      "credit": "NASA Goddard Space Flight Center",
+      "description": "On August 31, 2012 a long filament of solar material that had been hovering in the sun's atmosphere, the corona, erupted out into space at 4:36 p.m. EDT. The coronal mass ejection, or CME, traveled at",
+      "file": "Magnificent CME Erupts on the Sun - August 31.jpg",
+      "height": 1080,
+      "license": "CC BY 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Magnificent_CME_Erupts_on_the_Sun_-_August_31.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Magnificent_CME_Erupts_on_the_Sun_-_August_31.jpg/960px-Magnificent_CME_Erupts_on_the_Sun_-_August_31.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Magnificent_CME_Erupts_on_the_Sun_-_August_31.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1920
+    },
+    {
+      "article": "File:Crab Nebula.jpg",
+      "credit": "NASA, ESA, J. Hester and A. Loll (Arizona State University)",
+      "description": "This is a mosaic image, one of the largest ever taken by NASA's Hubble Space Telescope, of the Crab Nebula, a six-light-year-wide expanding remnant of a star's supernova explosion. Japanese and Chines",
+      "file": "Crab Nebula.jpg",
+      "height": 3864,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Crab_Nebula.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Crab_Nebula.jpg/960px-Crab_Nebula.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/00/Crab_Nebula.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3864
+    },
+    {
+      "article": "File:Pillars of creation 2014 HST WFC3-UVIS full-res denoised.jpg",
+      "credit": "NASA, ESA, and the Hubble Heritage Team (STScI/AURA)",
+      "description": "NASA's Hubble Space Telescope has revisited the famous Pillars of Creation, originally photographed in 1995, revealing a sharper and wider view of the structures in this visible-light image. Astronome",
+      "file": "Pillars of creation 2014 HST WFC3-UVIS full-res denoised.jpg",
+      "height": 7071,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pillars_of_creation_2014_HST_WFC3-UVIS_full-res_denoised.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Pillars_of_creation_2014_HST_WFC3-UVIS_full-res_denoised.jpg/960px-Pillars_of_creation_2014_HST_WFC3-UVIS_full-res_denoised.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/68/Pillars_of_creation_2014_HST_WFC3-UVIS_full-res_denoised.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 6780
+    },
+    {
+      "article": "File:The Blue Marble, AS17-148-22727.jpg",
+      "credit": "Harrison Schmitt / Apollo 17",
+      "description": "The Blue Marble, by Apollo 17, AS17-148-22727.",
+      "file": "The Blue Marble, AS17-148-22727.jpg",
+      "height": 6750,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Blue_Marble,_AS17-148-22727.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/The_Blue_Marble%2C_AS17-148-22727.jpg/960px-The_Blue_Marble%2C_AS17-148-22727.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/70/The_Blue_Marble%2C_AS17-148-22727.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 6750
+    }
+  ],
+  "where-the-moon-came-from": [
+    {
+      "article": "File:Full Moon Luc Viatour.jpg",
+      "credit": "Luc Viatour",
+      "description": "Nearly Full Moon view from earth in Belgium (Hamois).",
+      "file": "Full Moon Luc Viatour.jpg",
+      "height": 1424,
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Full_Moon_Luc_Viatour.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Full_Moon_Luc_Viatour.jpg/960px-Full_Moon_Luc_Viatour.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Full_Moon_Luc_Viatour.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1411
+    },
+    {
+      "article": "File:Lunar sample 10017 Armstrong Museum.jpg",
+      "credit": "Jstuby",
+      "description": "Lunar sample 10017,37 from Mare Tranquillitatis at the Apollo 11 landing site, on display at the Armstrong Museum, Wapekoneta, Ohio. The display says it is 40% pyroxene, 40% plagioclase, 15% Ilmenite,",
+      "file": "Lunar sample 10017 Armstrong Museum.jpg",
+      "height": 1452,
+      "license": "CC0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lunar_sample_10017_Armstrong_Museum.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Lunar_sample_10017_Armstrong_Museum.jpg/960px-Lunar_sample_10017_Armstrong_Museum.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/14/Lunar_sample_10017_Armstrong_Museum.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1270
+    },
+    {
+      "article": "File:Lava Lake Nyiragongo 2.jpg",
+      "credit": "Cai Tjeenk Willink (Caitjeenk)",
+      "description": "Lava Lake of the Nyiragongo Volcano in Virunga National Park in Eastern DRC",
+      "file": "Lava Lake Nyiragongo 2.jpg",
+      "height": 2820,
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lava_Lake_Nyiragongo_2.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Lava_Lake_Nyiragongo_2.jpg/960px-Lava_Lake_Nyiragongo_2.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/76/Lava_Lake_Nyiragongo_2.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 4324
+    },
+    {
+      "article": "File:Artist's concept of collision at HD 172555.jpg",
+      "credit": "NASA/JPL-Caltech",
+      "description": "This artist's concept shows a celestial body about the size of our moon slamming at great speed into a body the size of Mercury. NASA's Spitzer Space Telescope found evidence that a high-speed collisi",
+      "file": "Artist's concept of collision at HD 172555.jpg",
+      "height": 2400,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Artist%27s_concept_of_collision_at_HD_172555.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Artist%27s_concept_of_collision_at_HD_172555.jpg/960px-Artist%27s_concept_of_collision_at_HD_172555.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Artist%27s_concept_of_collision_at_HD_172555.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3000
+    },
+    {
+      "article": "File:Moon formation from ring around early earth 1 r 1 1 1 1.png",
+      "credit": "Merikanto",
+      "description": "Moon was formed from dust and pebbles ring around Earth. Ring was formed when giant planet impacted to Earth, causing \"Big Splash\".",
+      "file": "Moon formation from ring around early earth 1 r 1 1 1 1.png",
+      "height": 1800,
+      "license": "CC0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Moon_formation_from_ring_around_early_earth_1_r_1_1_1_1.png",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Moon_formation_from_ring_around_early_earth_1_r_1_1_1_1.png/960px-Moon_formation_from_ring_around_early_earth_1_r_1_1_1_1.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/31/Moon_formation_from_ring_around_early_earth_1_r_1_1_1_1.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2400
+    },
+    {
+      "article": "File:Full moon partially obscured by atmosphere.jpg",
+      "credit": "NASA",
+      "description": "Original caption from NASA: \"S103-E-5037 (21 December 1999)--- Astronauts aboard the Space Shuttle Discovery recorded this rarely seen phenomenon of the full Moon partially obscured by the atmosphere ",
+      "file": "Full moon partially obscured by atmosphere.jpg",
+      "height": 2043,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Full_moon_partially_obscured_by_atmosphere.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Full_moon_partially_obscured_by_atmosphere.jpg/960px-Full_moon_partially_obscured_by_atmosphere.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/df/Full_moon_partially_obscured_by_atmosphere.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3064
     }
   ],
   "william-harvey-heart-1628": [
