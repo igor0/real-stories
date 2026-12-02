@@ -3973,7 +3973,9 @@ window.STORIES = [
       "Silk was easier to write on, but very expensive.",
       "Cai Lun mashed up tree bark, old rags, and fishing nets in water.",
       "He scooped the mush onto a screen, and let it dry. It was paper!",
-      "Paper was light and cheap, and spread all over the world.",
+      "Papermaking spread slowly, from China all the way to Baghdad, and then to Europe.",
+      "Paper was light and cheap. Soon there were books everywhere.",
+      "Today, paper is made from trees, in giant machines. But it’s the same idea!",
       "Books, drawings, and birthday cards all started with his idea!"
     ],
     "kidPictures": [
@@ -3990,19 +3992,17 @@ window.STORIES = [
         "File:Papermaking by hand.jpg"
       ],
       [
+        "File:Stände Amman Der Papyrer.png"
+      ],
+      [
         "File:Old book bindings.jpg"
       ],
       [
-        "File:Child engaged in drawing activity with colorful crayons at a wooden table.jpg"
+        "File:Fourdrinier paper machine, Frogmore Mills - geograph.org.uk - 1544694.jpg"
+      ],
+      [
+        "File:Colored wood pencils 01.jpg"
       ]
-    ],
-    "story": [
-      "Before paper, writing was hard work. In ancient China, people wrote on strips of bamboo, tied together with string into bundles, which were heavy and bulky. A story says that one Chinese official needed a cart to carry his reading. Silk was light and smooth, but very expensive. In other parts of the world, people wrote on clay tablets, papyrus made from river reeds, or parchment made from animal skin.",
-      "Cai Lun was an official at the court of the Han emperor in China, in charge of the workshops that made tools and weapons for the palace. According to the history books, in the year 105 he presented the emperor with a new kind of writing material that was light and cheap.",
-      "Here is how it was made. Workers took plant fibers, from tree bark, hemp, old rags and even worn-out fishing nets, and soaked them, boiled them and pounded them into a mushy pulp. They mixed the pulp with lots of water in a big vat. Then they dipped in a frame with a fine screen, lifted out a thin layer of fibers, let the water drain, and pressed and dried the sheet in the sun. The tangled fibers stuck together into a thin, flat sheet: paper.",
-      "Archaeologists have found bits of paper in China older than Cai Lun, so he may have improved an idea that already existed, rather than inventing it from nothing. But he made paper practical, and the emperor praised him for it. In China, he is remembered as the inventor of paper, and he was later worshipped as the god of papermakers.",
-      "Paper spread slowly around the world. It reached Korea and Japan. In the 700s, papermaking spread to Samarkand in Central Asia and then to Baghdad, where paper mills made it cheap enough for great libraries full of books. From there it traveled to North Africa and Spain, and reached the rest of Europe by the 1100s and 1200s. Later, Gutenberg’s printing press needed lots of cheap paper to print books.",
-      "Today, most paper is made from wood pulp, but the method is the same: fibers, water, a screen, and drying. Books, newspapers, money, drawings, birthday cards, cardboard boxes and tissues all began with that pulpy idea nearly two thousand years ago."
     ],
     "title": "The Invention of Paper",
     "chapter": "Inventions",
@@ -4017,6 +4017,16 @@ window.STORIES = [
         "title": "History of paper",
         "url": "https://en.wikipedia.org/wiki/History_of_paper"
       }
+    ],
+    "grown": [
+      "Before paper, writing was hard work. In ancient China, people wrote on strips of bamboo, tied together with string into bundles, which were heavy and bulky. A story says that one emperor read so many reports that they had to be carried in by the cartload.",
+      "Silk was light and smooth, but very expensive. In other parts of the world, people wrote on clay tablets, papyrus made from river reeds, or parchment made from animal skin.",
+      "Cai Lun was an official at the court of the Han emperor, in charge of the palace workshops. According to the history books, in the year 105 he presented the emperor with a new writing material, light and cheap. Workers took plant fibers, from tree bark, hemp, old rags and worn-out fishing nets, and soaked, boiled and pounded them into a mushy pulp.",
+      "They mixed the pulp with lots of water in a big vat. Then they dipped in a frame with a fine screen, lifted out a thin layer of fibers, let the water drain, and pressed and dried the sheet. The tangled fibers stuck together into a thin, flat sheet: paper. Bits of older paper have been found in China, so Cai Lun may have improved an idea that already existed. But he made paper practical, and in China he is remembered as its inventor.",
+      "Paper spread slowly around the world, to Korea and Japan. In the 700s, papermaking reached Samarkand in Central Asia and then Baghdad, where paper mills made it cheap enough for great libraries full of books. From there it traveled to North Africa and Spain, and reached the rest of Europe by the 1100s and 1200s.",
+      "Later, the printing press needed lots of cheap paper to print books. Paper made it possible for ordinary people to own books, write letters and keep records.",
+      "Today, most paper is made from wood pulp, in machines as long as a football field that turn out rolls of paper many kilometers long. But the method is the same: fibers, water, a screen, and drying.",
+      "Books, newspapers, drawings, birthday cards, cardboard boxes and tissues all began with that pulpy idea nearly two thousand years ago. When you recycle paper, it is soaked, mashed into pulp, and made into new paper, just like in Cai Lun’s workshop."
     ]
   },
   {
@@ -4029,17 +4039,11 @@ window.STORIES = [
       "Long ago, sailors at sea often didn’t know exactly where they were.",
       "Ships got lost, or crashed onto rocks.",
       "A clock showing the time back home could help them find where they were.",
+      "The government offered a giant prize to anyone who could solve it.",
       "But clocks went wrong on rocking ships. John Harrison spent forty years building better ones.",
+      "His first sea clock was big and heavy, full of springs and swinging balances.",
       "His best one looked like a giant pocket watch.",
       "On a long voyage, it was off by just a few seconds!"
-    ],
-    "story": [
-      "Three hundred years ago, sailors on the open ocean could work out how far north or south they were by measuring how high the Sun rose at noon. But they had no good way to tell how far east or west they were. That distance is called longitude. Ships got lost, ran out of food and water, or crashed onto rocks they thought were far away. In 1707 several British warships wrecked on rocks off the coast of England because they didn’t know where they were.",
-      "There was a clever answer, if only you had a very good clock. The Earth turns all the way around once a day. So if it is noon where your ship is, but a clock that keeps your home port’s time says three o’clock, you know you are a quarter of the way around the world from home. But the clocks of the time used swinging pendulums, which went wrong on a rocking ship, and heat, cold and damp sea air made them run fast or slow.",
-      "In 1714 the British government offered a huge prize, enough to make someone rich for life, to anyone who could solve the problem. Many people thought the answer would come from astronomers watching the Moon and stars. But a carpenter named John Harrison, who had taught himself to make clocks out of wood, decided to build a clock that could keep perfect time at sea.",
-      "He spent more than forty years on it. His first sea clock, finished in 1735, was big and heavy, full of brass springs and balances that worked even when the ship rolled. He built a second, and a third. Then he had a new idea: a smaller, faster-ticking watch. His fourth timekeeper, called H4, looked like a big pocket watch, about the size of a saucer.",
-      "In 1761 his son William took H4 on a voyage from England to Jamaica. After more than two months at sea, it was off by only about five seconds. It worked! But the officials in charge of the prize kept asking for more tests and more proof. It wasn’t until John Harrison was eighty, with help from King George III himself, that he finally received most of the money.",
-      "Soon, copies of his watch, called marine chronometers, were going on ships all over the world. Captain James Cook took one on his voyage to the Pacific and called it his trusty friend. For almost two hundred years, until radio and satellites, sailors found their way across the oceans with clocks like Harrison’s."
     ],
     "connectsTo": [
       "captain-cook-transit-of-venus-and-tupaia",
@@ -4069,7 +4073,13 @@ window.STORIES = [
         "File:Frodsham chronometer mechanism.jpg"
       ],
       [
+        "File:View of the Royal Observatory Greenwich from One Tree Hill in Greenwich Park, London, 20260719 0940 4508.jpg"
+      ],
+      [
         "File:John Harrison Uhrmacher.jpg"
+      ],
+      [
+        "File:H1 low 250.jpg"
       ],
       [
         "File:Harrison H4 chronometer.jpg"
@@ -4077,6 +4087,16 @@ window.STORIES = [
       [
         "File:Francis Holman - The Galley Frigate Jamaica off Dover.jpg"
       ]
+    ],
+    "grown": [
+      "Three hundred years ago, sailors on the open ocean could work out how far north or south they were by measuring how high the Sun rose at noon. But they had no good way to tell how far east or west they were. That distance is called longitude.",
+      "Ships got lost, ran out of food and water, or crashed onto rocks they thought were far away. In 1707, several British warships wrecked on rocks off the coast of England because they didn’t know where they were, and about 1,400 sailors died.",
+      "There was a clever answer, if only you had a very good clock. The Earth turns all the way around once a day. So if it is noon where your ship is, but a clock that keeps your home port’s time says three o’clock, you know you are a quarter of the way around the world from home. But you need a clock that never goes wrong.",
+      "In 1714 the British government offered a huge prize, enough to make someone rich for life, to anyone who could solve the problem. Many people thought the answer would come from astronomers at the Royal Observatory, watching the Moon and stars.",
+      "The clocks of the time used swinging pendulums, which went wrong on a rocking ship, and heat, cold and damp sea air made them run fast or slow. A carpenter named John Harrison, who had taught himself to make clocks out of wood, decided to build a clock that could keep perfect time at sea. He spent more than forty years on it.",
+      "His first sea clock, finished in 1735, was big and heavy, full of brass springs and balances that worked even when the ship rolled. It did well on a test voyage. He built a second, and a third, improving each one, for nearly twenty years.",
+      "Then he had a new idea: a smaller, faster-ticking watch. His fourth timekeeper, called H4, looked like a big pocket watch, about the size of a saucer.",
+      "In 1761 his son William took H4 on a voyage from England to Jamaica. After more than two months at sea, it was off by only about five seconds. But the prize officials kept asking for more tests. Only when Harrison was eighty, with help from King George III, did he receive most of the money. Soon copies of his watch were on ships everywhere, and Captain Cook called his \"our trusty friend\"."
     ]
   },
   {
@@ -4090,16 +4110,10 @@ window.STORIES = [
       "Boiling water makes steam, which pushes hard. Steam engines used it to pump the water out.",
       "Then people put steam engines on wheels. Trains!",
       "In 1829, steam trains had a race to win a prize.",
+      "One racer wasn’t a steam engine at all. It was a horse, walking on a moving floor!",
+      "The favorite, called Novelty, was fast, but it kept breaking down.",
       "A train called Rocket won!",
       "Soon, trains carried people everywhere."
-    ],
-    "story": [
-      "Three hundred years ago, mines in Britain had a big problem: water. The deeper the miners dug for coal and tin, the more water flooded in. In 1712 an ironmonger named Thomas Newcomen built a huge engine that used steam from boiling water to work a pump. It worked, but it wasted enormous amounts of coal, because it had to heat up and cool down its big metal cylinder with every stroke.",
-      "In 1765 a young Scottish instrument maker named James Watt was repairing a small model of a Newcomen engine. He realized how much heat it was wasting. The answer came to him, he said later, while he was out walking on a Sunday: cool the steam in a separate container, and keep the main cylinder hot all the time. Watt’s engines used far less coal, and soon they were powering mills, factories and pumps all over Britain.",
-      "Engineers began to wonder: could a steam engine move itself, on wheels, along a track? The first steam locomotives were slow, heavy and often broke. When a railway was being built between the cities of Liverpool and Manchester, its owners couldn’t decide whether to use locomotives or to pull the trains with ropes from engines standing beside the track.",
-      "So in October 1829 they held a contest, the Rainhill Trials, with a prize of five hundred pounds. Thousands of people came to watch. Each locomotive had to run up and down a stretch of track again and again, about thirty-five miles in all, the distance from Liverpool to Manchester, pulling a heavy load. One entry, called Cycloped, wasn’t really a steam engine at all: it was powered by a horse walking on a moving belt!",
-      "The favorite was a light, fast engine called Novelty, but it kept breaking down. The winner was Rocket, built by George Stephenson and his son Robert. Rocket had a clever boiler full of copper tubes that heated water quickly, and it was the only engine to finish the whole trial. It pulled its load at about twelve miles an hour and, running by itself, reached nearly thirty, faster than any person had traveled on land.",
-      "The Liverpool and Manchester Railway opened the next year, in 1830, with steam trains. It was the first railway to carry passengers between two cities on a timetable. Within twenty years, railways crisscrossed Britain, and soon the whole world."
     ],
     "connectsTo": [],
     "sources": [
@@ -4129,11 +4143,27 @@ window.STORIES = [
         "File:Rainhill Trials in the Illustrated London News.jpg"
       ],
       [
+        "File:Cycloped horse-powered locomotive.jpg"
+      ],
+      [
+        "File:Novelty locomotive.jpg"
+      ],
+      [
         "File:Rocket (locomotive) close up of the boiler lagging.jpg"
       ],
       [
         "File:Opening Liverpool and Manchester Railway.jpg"
       ]
+    ],
+    "grown": [
+      "Three hundred years ago, mines in Britain had a big problem: water. The deeper the miners dug for coal and tin, the more water flooded in, and horses turning pumps couldn’t keep up.",
+      "In 1712 Thomas Newcomen built a huge engine that used steam from boiling water to work a pump, but it wasted enormous amounts of coal. In 1765 a young Scottish instrument maker named James Watt worked out how to make it far more efficient, by cooling the steam in a separate container. Watt’s engines soon powered mills, factories and pumps all over Britain.",
+      "Engineers began to wonder: could a steam engine move itself, on wheels, along a track? The first steam locomotives were slow, heavy and often broke. When a railway was being built between Liverpool and Manchester, its owners couldn’t decide whether to use locomotives, or to pull trains with ropes from engines beside the track.",
+      "So in October 1829 they held a contest, the Rainhill Trials, with a prize of five hundred pounds. Thousands of people came to watch. Each locomotive had to run up and down a stretch of track again and again, about thirty-five miles in all, the distance from Liverpool to Manchester, pulling a heavy load.",
+      "One entry, called Cycloped, wasn’t really a steam engine at all: it was powered by a horse walking on a moving belt inside the machine. It didn’t last long; the horse fell through the floor.",
+      "The crowd’s favorite was a light, fast engine called Novelty, which sped along at nearly thirty miles an hour. But it kept breaking down, and couldn’t finish.",
+      "The winner was Rocket, built by George Stephenson and his son Robert. Rocket had a clever boiler full of copper tubes that heated water quickly, and it was the only engine to finish the whole trial. Pulling its load, it went about twelve miles an hour, and running by itself it reached nearly thirty, faster than any person had traveled on land.",
+      "The Liverpool and Manchester Railway opened the next year, in 1830, with steam trains. It was the first railway to carry passengers between two cities on a timetable. Within twenty years, railways crisscrossed Britain, and soon the whole world. Rocket is still in a museum."
     ]
   },
   {
@@ -4148,15 +4178,9 @@ window.STORIES = [
       "They built a giant balloon of cloth and paper, and lit a fire underneath.",
       "First, a sheep, a duck, and a rooster went up! They all came down safely.",
       "Then two men flew over Paris. They were the first people to fly!",
+      "Sparks burned little holes in the balloon! They put them out with wet sponges.",
+      "Ten days later, another man flew a balloon filled with a very light gas, hydrogen.",
       "Today, a burner heats the air in a balloon, so it can float for hours."
-    ],
-    "story": [
-      "For thousands of years, people dreamed of flying. In France in 1782, two brothers named Joseph and Étienne Montgolfier, whose family made paper, noticed that smoke and hot air rise. Joseph made a little bag of thin silk, held it over a fire, and watched it float up to the ceiling.",
-      "They built bigger and bigger balloons from cloth lined with paper. In June 1783, in their hometown, they sent a balloon as tall as a house up into the sky in front of a crowd. It rose more than a mile high and came down more than a mile away. The brothers thought smoke itself had a special lifting power. In fact it’s the heat: warm air is lighter than the cooler air around it, so it rises and carries the balloon with it.",
-      "But was it safe to go up? No one knew whether you could breathe so high in the sky. So in September 1783, at the royal palace of Versailles, they tried it with animals. In front of King Louis XVI and Queen Marie Antoinette, a beautiful blue and gold balloon carried a basket with a sheep, a duck and a rooster. They flew for about eight minutes and landed safely in a forest. The sheep was given a home in the royal zoo.",
-      "On November 21, 1783, two men climbed aboard: a young science teacher named Pilâtre de Rozier and a soldier, the Marquis d’Arlandes. They stood on a round gallery at the bottom of the balloon and fed straw into a fire in the middle to keep the air hot. They drifted over the rooftops of Paris for about twenty-five minutes. When sparks burned little holes in the balloon, they put them out with wet sponges.",
-      "They landed safely more than five miles away. They were the first people ever to fly. Just ten days later, another Frenchman, Jacques Charles, flew a balloon filled with hydrogen, a gas lighter than air.",
-      "The American inventor Benjamin Franklin was in Paris and watched. Someone asked him what use a balloon could possibly be. He is said to have answered: \"What is the use of a newborn baby?\" Today, hot-air balloons still float up the same way the Montgolfiers’ did."
     ],
     "connectsTo": [
       "magdeburg-hemispheres-1650s",
@@ -4189,8 +4213,24 @@ window.STORIES = [
         "File:Early flight 02562u (5).jpg"
       ],
       [
+        "File:Montgolfier 1783 LA2-Blitz-0246.jpg"
+      ],
+      [
+        "File:First gas balloon Charles (1783).jpg"
+      ],
+      [
         "File:Flames from burner in hot air balloon.JPG"
       ]
+    ],
+    "grown": [
+      "For thousands of years, people dreamed of flying. In France in 1782, two brothers named Joseph and Étienne Montgolfier, whose family made paper, noticed that smoke and hot air rise. Joseph made a little bag of thin silk, held it over a fire, and watched it float up to the ceiling.",
+      "The brothers thought smoke itself had a special lifting power. In fact it’s the heat: warm air spreads out and is lighter than the cooler air around it, so it rises and carries the balloon with it, the way a beach ball pops up in water.",
+      "They built bigger and bigger balloons of cloth lined with paper. In June 1783, in their hometown, they sent up a balloon as tall as a house in front of a crowd. It rose more than a mile high and came down more than a mile away.",
+      "But could you breathe so high in the sky? So in September 1783, at the royal palace of Versailles, in front of King Louis XVI and Queen Marie Antoinette, a beautiful blue and gold balloon carried a basket with a sheep, a duck and a rooster. They flew for about eight minutes and landed safely in a forest. The sheep was given a home in the royal zoo.",
+      "On November 21, 1783, two men climbed aboard: a young science teacher named Pilâtre de Rozier and a soldier, the Marquis d’Arlandes. They stood on a round gallery at the bottom of the balloon and fed straw into a fire in the middle to keep the air hot. They drifted over the rooftops of Paris for about twenty-five minutes.",
+      "It wasn’t a calm ride. Sparks from the fire burned little holes in the cloth, and they had to put them out with wet sponges. They landed safely more than five miles away, the first people ever to fly.",
+      "Just ten days later, a scientist named Jacques Charles flew a different kind of balloon, filled with hydrogen, a gas much lighter than air, and went much higher. The American inventor Benjamin Franklin was in Paris and watched. Someone asked him what use a balloon could possibly be. He is said to have answered: \"What is the use of a newborn baby?\"",
+      "Today’s hot-air balloons still float up the same way the Montgolfiers’ did. Instead of a straw fire, a gas burner roars above the passengers’ heads, heating the air inside. The pilot turns it on to go up, and lets the air cool to come down."
     ]
   },
   {
@@ -4202,7 +4242,9 @@ window.STORIES = [
       "A man named Frederic Tudor said: let’s take ice from frozen ponds to hot places!",
       "People laughed. His first ice melted!",
       "He learned to pack the ice in sawdust, so it stayed frozen.",
+      "He gave away cold drinks, and taught people to make ice cream!",
       "Workers cut giant blocks of ice from frozen ponds every winter.",
+      "His ice even sailed to India, four months away. Much of it arrived still frozen!",
       "Ice was kept cold all year in big icehouses. Later came the fridge!"
     ],
     "kidPictures": [
@@ -4219,19 +4261,17 @@ window.STORIES = [
         "File:Saw dust (Zaagsel).jpg"
       ],
       [
+        "File:Bowl ~ Ice cream.jpg"
+      ],
+      [
         "File:Cutting Ice on the river.jpg"
+      ],
+      [
+        "File:The Ice House Calcutta by Frederick Fiebig 1851.jpg"
       ],
       [
         "File:Peoples Ice and Cold Storage, Co., Omaha, Nebraska (Architect and engineer, 1909).jpg"
       ]
-    ],
-    "story": [
-      "Two hundred years ago, there were no refrigerators. In hot places, like the islands of the Caribbean, nobody had ever had a cold drink in summer, or tasted ice cream on a hot day. In New England, in the northeastern United States, the ponds froze solid every winter. A young man from Boston named Frederic Tudor had a bold idea: cut ice from the frozen ponds and sell it in hot countries.",
-      "People laughed at him. Ice melts! In 1806 he sent a ship loaded with ice to the island of Martinique in the Caribbean. Newspapers in Boston joked about it. The ice arrived, but nobody there knew what to do with it, and he had nowhere to store it, so it melted. He lost a lot of money. Over the next years, more shipments failed, and he ran up such big debts that he was put in prison for debt more than once.",
-      "But Tudor didn’t give up, and he learned. He found that packing ice tightly in sawdust, a waste product from sawmills, kept it from melting for a long time. He built special icehouses with thick, double walls in the hot ports. And he taught people how to use ice: he gave away cold drinks in bars, so that people would get used to them and want more, and he showed people how to make ice cream.",
-      "Cutting the ice became a big business. Every winter, workers with horses marked out the frozen ponds in a grid, cut huge blocks with saws, and floated them to icehouses on the shore, where they were stacked and packed in sawdust. One of those ponds was Walden Pond, where the writer Henry David Thoreau watched the ice cutters at work.",
-      "By the 1830s, Tudor’s ice was crossing the whole world. In 1833, a ship carried about 180 tons of ice from Boston all the way to Calcutta, in India, a voyage of four months across the hot equator, twice. About 100 tons arrived still frozen. People in Calcutta were amazed. Tudor became rich, and people called him the Ice King.",
-      "In homes, people started keeping food in an \"icebox,\" a wooden cupboard with a block of ice in it, delivered by the iceman. Later, inventors found ways to make things cold with machines instead of ice, which led to the electric refrigerator. Today, a fridge keeps cold all by itself, but we still call it an icebox sometimes."
     ],
     "title": "The Man Who Sold Ice",
     "chapter": "Inventions",
@@ -4246,6 +4286,16 @@ window.STORIES = [
         "title": "Ice trade",
         "url": "https://en.wikipedia.org/wiki/Ice_trade"
       }
+    ],
+    "grown": [
+      "Two hundred years ago, there were no refrigerators. In hot places, like the islands of the Caribbean, nobody had ever had a cold drink in summer, or tasted ice cream on a hot day.",
+      "In New England, in the northeastern United States, the ponds froze solid every winter. A young man from Boston named Frederic Tudor had a bold idea: cut ice from the frozen ponds and sell it in hot countries.",
+      "People laughed at him. Ice melts! In 1806 he sent a ship loaded with ice to the island of Martinique, and newspapers in Boston joked about it. The ice arrived, but nobody there knew what to do with it, and he had nowhere to store it, so it melted. More shipments failed, and he ran up such big debts that he was put in prison for debt more than once.",
+      "But Tudor didn’t give up, and he learned. He found that packing ice tightly in sawdust, a waste product from sawmills, kept it from melting for a long time. He built icehouses with thick, double walls in the hot ports.",
+      "And he taught people how to use ice. He gave away cold drinks in bars, so that people would get used to them and want more, and he showed people how to make ice cream.",
+      "Cutting the ice became a big business. Every winter, workers with horses marked out the frozen ponds in a grid, cut huge blocks with saws, and floated them to icehouses on the shore, where they were stacked and packed in sawdust. One of those ponds was Walden Pond, where the writer Henry David Thoreau watched the ice cutters at work.",
+      "By the 1830s, Tudor’s ice was crossing the world. In 1833, a ship carried about 180 tons of ice from Boston all the way to Calcutta, in India, a voyage of four months, crossing the hot equator twice. About 100 tons arrived still frozen. People in Calcutta were amazed. Tudor became rich, and people called him the Ice King.",
+      "In homes, people kept food in an \"icebox\", a wooden cupboard with a block of ice in it, delivered by the iceman. Later, inventors found ways to make things cold with machines, which led to the electric refrigerator. Today a fridge keeps cold all by itself, but some people still call it an icebox."
     ]
   },
   {
@@ -4259,16 +4309,9 @@ window.STORIES = [
       "Elevators hung on ropes. What if the rope broke?",
       "Elisha Otis invented a brake that would catch it.",
       "In front of a crowd, he had the rope cut.",
-      "The elevator stopped. \"All safe!\" he said.",
+      "The elevator stopped. “All safe!” he said.",
+      "In 1857, the first safe elevator for people went into a store in New York.",
       "Safe elevators made skyscrapers possible!"
-    ],
-    "story": [
-      "Before the 1850s, most buildings were only four or five stories tall. People had to climb stairs, and nobody wanted to live or work at the top of ten flights. There were hoists, platforms pulled up by ropes, for lifting goods. But if the rope broke, the platform crashed to the bottom. People were afraid to ride them.",
-      "Elisha Otis was a mechanic working in a bed factory in New York State. In 1852 he had to move heavy equipment up to an upper floor, and he worried about the rope breaking. So he invented a safety brake. He fixed toothed iron strips, like the teeth of a comb, up both sides of the shaft. On top of the platform he put a strong steel spring attached to the rope. As long as the rope was pulling, the spring stayed bent. If the rope broke, the spring snapped straight, pushing hooks out into the teeth on each side, and the platform stopped.",
-      "At first, hardly anyone wanted to buy one. So in 1854, at a great exhibition in New York’s Crystal Palace, Otis put on a show. He rode an open platform high up above the crowd. Then he ordered the only rope holding it to be cut.",
-      "The crowd gasped. The platform dropped a few inches and stopped. Otis took off his hat and called out: \"All safe, gentlemen, all safe!\"",
-      "In 1857 the first passenger elevator with his safety brake was put into a store in New York. Now people could ride up safely, and builders could make buildings taller and taller.",
-      "Together with strong steel frames, safe elevators made skyscrapers possible. Today the tallest buildings in the world have more than a hundred floors, and elevators still have safety brakes that work much like the one Elisha Otis showed the crowd."
     ],
     "connectsTo": [
       "eiffel-tower-1889-survival",
@@ -4302,8 +4345,20 @@ window.STORIES = [
         "File:Elisha OTIS 1854.jpg"
       ],
       [
+        "File:Haughwout Building 1859.jpg"
+      ],
+      [
         "File:New York City (New York, USA), Empire State Building -- 2012 -- 6440.jpg"
       ]
+    ],
+    "grown": [
+      "Before the 1850s, most buildings were only four or five stories tall. People had to climb stairs, and nobody wanted to live or work at the top of ten flights.",
+      "There were hoists, platforms pulled up by ropes, for lifting goods. But if the rope broke, the platform crashed to the bottom. People were afraid to ride them.",
+      "Elisha Otis was a mechanic in a bed factory in New York State. In 1852 he had to move heavy equipment upstairs, and he worried about the rope breaking, so he invented a safety brake. He fixed toothed iron strips, like the teeth of a comb, up both sides of the shaft, and put a strong spring on top of the platform, attached to the rope. If the rope broke, the spring snapped straight, pushing hooks out into the teeth, and the platform stopped.",
+      "At first, hardly anyone wanted to buy one. So in 1854, at a great exhibition in New York’s Crystal Palace, Otis put on a show. He rode an open platform high above the crowd. Then he ordered the only rope holding it to be cut.",
+      "The crowd gasped. The platform dropped a few inches and stopped. Otis took off his hat and called out: \"All safe, gentlemen, all safe!\"",
+      "In 1857 the first passenger elevator with his safety brake was put into a five-story store on Broadway, in New York. Now people could ride up safely, and builders could make buildings taller and taller.",
+      "Together with strong steel frames, safe elevators made skyscrapers possible. Today the tallest buildings in the world have more than a hundred floors, with elevators that zoom up at many meters every second, and they still have safety brakes that work much like the one Elisha Otis showed the crowd."
     ]
   },
   {
@@ -4316,17 +4371,11 @@ window.STORIES = [
       "Long ago, news crossed the ocean by ship, and it took many days.",
       "People wanted to lay a cable under the ocean, all the way across.",
       "The cable broke again and again.",
+      "In 1858, it worked! A message took sixteen hours. Then the cable went silent.",
       "The biggest ship in the world carried a new cable.",
+      "When it broke, they fished it up from two miles deep, with a hook!",
       "In 1866, it worked! Messages crossed the ocean in minutes.",
       "Today, cables under the sea carry the internet."
-    ],
-    "story": [
-      "In the 1850s, the electric telegraph could send messages along wires across a country in minutes, tapped out in a code of dots and dashes. But between Europe and America lay the Atlantic Ocean. News still crossed it by ship, which took ten days or more.",
-      "An American businessman named Cyrus Field decided to lay a telegraph cable across the bottom of the ocean, more than two thousand miles long. Nothing so long had ever been built. In 1857 ships set out from Ireland, unrolling the cable into the sea. After a few hundred miles, it snapped and sank.",
-      "They tried again in 1858. The cable broke again, and again. Finally, in August 1858, the two ends were joined. The first message from Queen Victoria to the American president, just ninety-eight words, took about sixteen hours to get through. Cities celebrated with fireworks and parades. But the signals grew weaker and weaker, and after three weeks the cable went silent. One of the engineers had used too much electricity, trying to push the signal through, and damaged it.",
-      "Many people said it was impossible. Field didn’t give up. After the American Civil War, he tried again with the biggest ship in the world, the Great Eastern, which was so huge it could carry the entire cable by itself. In 1865 the cable broke in the middle of the ocean, and the end sank more than two miles deep.",
-      "In July 1866, the Great Eastern laid a new, stronger cable, and this time it worked. Then the crew sailed back to where the 1865 cable had been lost. They lowered a grappling hook on a rope miles long, dragged it across the sea floor again and again, and after many tries, caught the lost cable and lifted it to the surface. They joined it to a new piece, and now there were two working cables.",
-      "From then on, news could cross the ocean in minutes instead of weeks. Today, cables under the sea, made of glass fibers carrying light, still carry almost all of the world’s internet."
     ],
     "connectsTo": [
       "undersea-fiber-optic-cables",
@@ -4353,7 +4402,13 @@ window.STORIES = [
         "File:HMS Agamemnon during cable laying operations on 21 June 1858, by Henry Clifford JCW.jpg"
       ],
       [
+        "File:The celebration in San Francisco ; In commemoration of the successful laying of the Atlantic telegraph cable, Monday, September 27th, 1858 - - Sterett & Butler, printers, engravers and LCCN2011661687.jpg"
+      ],
+      [
         "File:The steamship Great Eastern laying the first successful Atlantic cable RMG BHC3380.tiff"
+      ],
+      [
+        "File:Grappling for the Lost Cable MET ep92.10.45.bw.R.jpg"
       ],
       [
         "File:Heart's Content Cable Station.JPG"
@@ -4361,6 +4416,16 @@ window.STORIES = [
       [
         "File:African undersea cables.png"
       ]
+    ],
+    "grown": [
+      "In the 1850s, the electric telegraph could send messages along wires across a country in minutes, tapped out in a code of dots and dashes. But between Europe and America lay the Atlantic Ocean. News still crossed it by ship, which took ten days or more.",
+      "An American businessman named Cyrus Field decided to lay a telegraph cable across the bottom of the ocean, more than two thousand miles long, from Ireland to Newfoundland. Nothing so long had ever been built.",
+      "In 1857 ships set out from Ireland, unrolling the cable into the sea. After a few hundred miles, it snapped and sank. They tried again in 1858, with two ships starting from the middle of the ocean and sailing in opposite directions. The cable broke again, and again.",
+      "Finally, in August 1858, the two ends were joined. The first message, from Queen Victoria to the American president, just ninety-eight words, took about sixteen hours to get through. Cities celebrated with fireworks and parades. But the signals grew weaker, and after three weeks the cable went silent, damaged by too much electricity pushed through it.",
+      "Many people said it was impossible. Field didn’t give up. After the American Civil War, he tried again with the biggest ship in the world, the Great Eastern, which was so huge it could carry the entire cable by itself. In 1865 the cable broke in the middle of the ocean, and the end sank more than two miles deep.",
+      "The crew lowered a grappling hook on a rope miles long, and dragged it across the sea floor, again and again, for days. They caught the cable three times, and three times it broke before they could lift it. They had to go home.",
+      "In July 1866, the Great Eastern laid a new, stronger cable, and this time it worked. Then it sailed back, grappled again for the 1865 cable, and this time lifted it to the surface, joined it to a new piece, and finished it. Now there were two working cables. From then on, news could cross the ocean in minutes instead of weeks.",
+      "Today, cables under the sea, made of glass fibers carrying flashes of light, cross every ocean. They carry almost all of the world’s internet, including, probably, this story."
     ]
   },
   {
@@ -4382,15 +4447,6 @@ window.STORIES = [
       "When it opened, Emily was the first to ride across, holding a rooster!",
       "To show it was strong, twenty-one elephants walked across!",
       "Today, people still walk across it every day."
-    ],
-    "story": [
-      "In the 1860s, the only way to travel between New York City and Brooklyn was by ferry boat across the East River. In winter, the river could fill with ice, and the ferries got stuck. An engineer named John Roebling designed a bridge to cross it: a suspension bridge, with the road hanging from giant cables strung between two tall stone towers. Its middle span would be longer than any bridge in the world.",
-      "Before building could even start, in 1869, John Roebling was badly hurt in an accident at the docks and died a few weeks later. His son, Washington Roebling, also an engineer, took over.",
-      "To build the towers, workers had to dig down to solid rock under the river. They worked inside caissons, giant wooden boxes with no bottoms, sunk into the riverbed and filled with pressed air to keep the water out. Many workers became sick with a mysterious illness when they came up too quickly. We now call it \"the bends.\" In 1872 Washington Roebling became so ill from it that he could hardly walk, and he couldn’t go to the bridge.",
-      "His wife, Emily Warren Roebling, stepped in. She studied engineering, mathematics and how cables are made. Every day she carried her husband’s instructions to the engineers at the bridge, and brought back their questions. She met with officials and answered their worries. For eleven years, Washington watched the bridge grow through a telescope from his window, and Emily became the link that held the project together.",
-      "When the towers were finished, workers began spinning the four main cables. Wheels ran back and forth between the towers, high above the river, carrying one steel wire at a time. Each cable is made of more than five thousand wires, bundled together and wrapped tight. It was the first big bridge to use steel wire, and Washington insisted on testing it carefully, which turned out to be wise when a supplier was caught sneaking in bad wire.",
-      "The bridge opened on May 24, 1883. Its towers were the tallest structures in New York. The first person to ride across it was Emily Roebling, holding a rooster as a symbol of victory.",
-      "Some people still worried that the bridge wasn’t strong enough. So the next year, the showman P. T. Barnum led twenty-one elephants across it. The bridge didn’t budge. The Brooklyn Bridge still stands today, and people still walk across it every day."
     ],
     "connectsTo": [
       "panama-canal-construction",
@@ -4446,6 +4502,20 @@ window.STORIES = [
       [
         "File:Brooklyn bridge walkway Mar 2005.jpg"
       ]
+    ],
+    "grown": [
+      "In the 1860s, the only way to travel between New York City and Brooklyn was by ferry boat across the East River. In winter, the river could fill with ice, and the ferries got stuck.",
+      "An engineer named John Roebling designed a bridge to cross it: a suspension bridge, with the road hanging from giant cables strung between two tall stone towers. Its middle span would be longer than any bridge in the world.",
+      "Before building could even start, in 1869, John Roebling’s foot was crushed in an accident at the docks, and he died a few weeks later. His son, Washington Roebling, also an engineer, took over.",
+      "To build the towers, workers had to dig down to solid rock under the river. They worked inside caissons, giant wooden boxes with no bottoms, sunk into the riverbed and filled with pressed air to keep the water out. It was hot, damp and noisy inside.",
+      "Many workers became sick with a mysterious illness when they came up too quickly from the pressed air, with terrible pains in their joints. We now call it \"the bends\". Divers today avoid it by coming up slowly.",
+      "Washington Roebling went down into the caissons often. In 1872 he became so ill from the bends that he could hardly walk, and he couldn’t go to the bridge anymore.",
+      "His wife, Emily Warren Roebling, stepped in. She studied engineering, mathematics and how cables are made. Every day she carried her husband’s instructions to the engineers at the bridge, and brought back their questions. She met with officials and answered their worries, and became the link that held the project together.",
+      "For eleven years, Washington watched the bridge grow through a telescope from his window in Brooklyn.",
+      "When the towers were finished, workers began spinning the four main cables. Wheels ran back and forth between the towers, high above the river, carrying one steel wire at a time. Each cable is made of more than five thousand wires, bundled together and wrapped tight. Washington insisted on testing the wire carefully, which was wise: a supplier was caught sneaking in bad wire.",
+      "The bridge opened on May 24, 1883, with fireworks. Its towers were the tallest structures in New York. The first person to ride across it was Emily Roebling, holding a rooster as a symbol of victory.",
+      "Some people still worried that the bridge wasn’t strong enough. So the next year, the showman P. T. Barnum led twenty-one elephants from his circus across it. The bridge didn’t budge.",
+      "The Brooklyn Bridge still stands today, more than 140 years later, and thousands of people walk and cycle across it every day. A plaque on the bridge honors Emily Warren Roebling."
     ]
   },
   {
@@ -4459,16 +4529,10 @@ window.STORIES = [
       "Alexander Graham Bell wanted to send voices instead.",
       "Your voice makes the air shake, very fast.",
       "He turned the shakes into electricity, and sent it down a wire.",
-      "\"Mr. Watson, come here!\" It worked!",
+      "On the very same day Bell got his papers in, another inventor came with the same idea!",
+      "“Mr. Watson, come here!” It worked!",
+      "At a big fair, visitors were amazed to hear voices coming out of a wire!",
       "Soon, telephones connected people everywhere."
-    ],
-    "story": [
-      "In the 1870s, the telegraph could send messages along a wire as clicks of code. But it couldn’t carry a voice. Many inventors were racing to change that.",
-      "One of them was Alexander Graham Bell, a teacher of deaf children in Boston. His mother and his wife were both deaf, and he spent his life studying how sound and speech work. He knew that when you speak, your voice makes the air shake back and forth, very fast. His idea was to turn those shakes into an electric current that changed in exactly the same way, send it along a wire, and turn it back into sound at the other end.",
-      "Bell worked with a young electrician named Thomas Watson. They tried for months and heard only faint twangs and hums. On February 14, 1876, Bell’s lawyer filed his invention at the patent office. On that very same day, another inventor, Elisha Gray, filed papers for a similar idea. People still argue about who should get the credit.",
-      "On March 10, 1876, in Bell’s workshop, he spoke into his new instrument: \"Mr. Watson, come here, I want to see you.\" In the next room, Watson heard the words through the wire and came running.",
-      "That summer, Bell showed his telephone at a great fair in Philadelphia, and visitors were amazed to hear voices come out of a wire. Within a few years, the first telephone exchanges were connecting people in cities, with operators plugging wires together by hand to put calls through.",
-      "Bell himself thought the telephone might be used to listen to concerts from far away. Instead, it changed how people talk to each other. Today billions of people carry a telephone in their pocket."
     ],
     "connectsTo": [
       "transatlantic-telegraph-cable-1858-1866"
@@ -4497,11 +4561,27 @@ window.STORIES = [
         "File:Bell liquid telephone transmitter 1876.png"
       ],
       [
+        "File:Gray-telephone-notebook.gif"
+      ],
+      [
         "File:Alexander-graham-bell-telephone-notebook.jpg"
+      ],
+      [
+        "File:Main Exhibition Building and Memorial Hall, Centennial Exposition, Philadelphia (LOC).jpg"
       ],
       [
         "File:Telephone operators at Weiss Collection.jpg"
       ]
+    ],
+    "grown": [
+      "In the 1870s, the telegraph could send messages along a wire as clicks of code. But it couldn’t carry a voice. Many inventors were racing to change that.",
+      "One of them was Alexander Graham Bell, a teacher of deaf children in Boston. His mother and his wife were both deaf, and he spent his life studying how sound and speech work.",
+      "He knew that when you speak, your voice makes the air shake back and forth, very fast. You can feel it if you put your hand on your throat and hum.",
+      "His idea was to turn those shakes into an electric current that changed in exactly the same way, send it along a wire, and turn it back into sound at the other end. Bell worked with a young electrician named Thomas Watson. For months, they heard only faint twangs and hums.",
+      "On February 14, 1876, Bell’s lawyer filed his invention at the patent office. On that very same day, another inventor, Elisha Gray, filed papers for a similar idea. Bell’s got there a few hours earlier, and he was given the patent. People still argue about who should get the credit.",
+      "On March 10, 1876, in Bell’s workshop, he spoke into his new instrument: \"Mr. Watson, come here, I want to see you.\" In the next room, Watson heard the words through the wire and came running.",
+      "That summer, Bell showed his telephone at a great fair in Philadelphia, celebrating a hundred years of the United States. Visitors, including the emperor of Brazil, were amazed to hear voices come out of a wire.",
+      "Within a few years, the first telephone exchanges were connecting people in cities, with operators plugging wires together by hand to put calls through. Bell thought the telephone might be used to listen to concerts from far away. Instead, it changed how people talk to each other. Today billions of people carry a telephone in their pocket."
     ]
   },
   {
@@ -4513,18 +4593,11 @@ window.STORIES = [
     "kids": [
       "A galloping horse moves its legs very, very fast.",
       "People wondered: does a running horse ever fly, with all four feet in the air?",
+      "But cameras then were slow. Anything moving came out as a blur.",
       "A photographer lined up twelve cameras beside a track.",
       "The horse ran past and snapped each camera, one after another.",
       "Yes! For a moment, all four feet were off the ground.",
       "His pictures helped lead to movies!"
-    ],
-    "story": [
-      "When a horse gallops, its legs move too fast for our eyes to follow. For centuries, painters showed galloping horses with their front legs stretched forward and their back legs stretched back, like a rocking horse. But nobody really knew what the legs did. People argued: when a horse gallops, are all four hooves ever off the ground at once?",
-      "Leland Stanford, a rich railway owner in California who raced horses, wanted to know. A story says he made a big bet on it, but there’s no proof of that. In 1872 he hired a photographer named Eadweard Muybridge to find out.",
-      "It was very hard. Cameras of that time needed a long time to take a picture, and anything moving came out as a blur. Muybridge worked for years on faster shutters and quicker photographic plates.",
-      "In June 1878, at Stanford’s farm in Palo Alto, he was ready. He lined up twelve cameras in a row beside the racetrack, facing a white wall. Threads were stretched across the track. As the horse, a mare named Sallie Gardner, galloped past, she broke the threads one after another, and each one snapped a camera’s shutter.",
-      "The pictures showed the answer: yes! For a moment, all four hooves were off the ground. But not stretched out, like in the paintings. They were tucked up under the horse’s belly. The painters had been wrong for hundreds of years.",
-      "Muybridge then built a machine that spun his pictures around on a glass disc and shone them onto a wall, so the horse seemed to run. He went on to photograph people running and jumping, birds flying, and many animals moving. His work helped lead to the invention of movies."
     ],
     "connectsTo": [
       "edisons-phonograph-1877"
@@ -4546,6 +4619,9 @@ window.STORIES = [
         "File:Le Derby de 1821 à Epsom - Théodore Géricault - Musée du Louvre Peintures MI 708 - photo 2.jpg"
       ],
       [
+        "File:04 rodeo motion blur experimental digital photography by Rick Doble.jpg"
+      ],
+      [
         "File:Muybridge – General view of experiment track, background and cameras (1881).png"
       ],
       [
@@ -4557,6 +4633,15 @@ window.STORIES = [
       [
         "File:The zoopraxiscope-Horse galloping-Animated.gif"
       ]
+    ],
+    "grown": [
+      "When a horse gallops, its legs move too fast for our eyes to follow.",
+      "For centuries, painters showed galloping horses with their front legs stretched forward and their back legs stretched back, like a rocking horse. But nobody really knew what the legs did. People argued: are all four hooves ever off the ground at once? Leland Stanford, a rich railway owner in California who raced horses, wanted to know. In 1872 he hired a photographer named Eadweard Muybridge to find out.",
+      "It was very hard. Cameras of that time needed a long time to take a picture, often a whole second or more, and anything moving came out as a blur. Muybridge worked for years on faster shutters and quicker photographic plates.",
+      "In June 1878, at Stanford’s farm in Palo Alto, he was ready. He lined up twelve cameras in a row beside the racetrack, facing a white wall marked with lines.",
+      "Threads were stretched across the track. As the horse, a mare named Sallie Gardner, galloped past, she broke the threads one after another, and each one snapped a camera’s shutter, taking a picture in a tiny fraction of a second.",
+      "The pictures showed the answer: yes! For a moment, all four hooves were off the ground. But not stretched out, like in the paintings. They were tucked up under the horse’s belly. The painters had been wrong for hundreds of years.",
+      "Muybridge then built a machine that spun his pictures around on a glass disc and shone them onto a wall, so the horse seemed to run. He went on to photograph people running and jumping, birds flying, and many animals moving. His work helped lead to the invention of movies, which are just many pictures shown very fast, one after another."
     ]
   },
   {
@@ -4571,15 +4656,9 @@ window.STORIES = [
       "Thomas Edison and his helpers set out to make a light that would last.",
       "They tried thousands of threads: paper, wood, cotton, grass. Again and again, the bulbs burned out.",
       "At last, a baked cotton thread glowed for more than thirteen hours!",
+      "Then they tried bamboo. It glowed for more than a thousand hours!",
+      "Then they built power stations and wires, to bring electricity to homes.",
       "Today, electric lights glow all over the world!"
-    ],
-    "story": [
-      "A hundred and fifty years ago, when it got dark, people lit candles, oil lamps or gas lamps. They were dim, smoky, and could start fires. Scientists knew that electricity could make a thin wire glow, but the glowing wire quickly burned up.",
-      "Several inventors were working on the problem, including Joseph Swan in England and Thomas Edison in America. Edison had a big laboratory in Menlo Park, New Jersey, with a team of helpers. First they pumped the air out of the glass bulbs, because without air a glowing thread can’t catch fire. But the threads, called filaments, still burned out, sometimes in seconds, sometimes in minutes.",
-      "So they tested one material after another: platinum and other metals, paper, wood, cork, fishing line, coconut fiber, cotton thread. They baked many of them into thin threads of carbon and tried each one in a bulb. Thousands of tests failed. Edison is often quoted as saying that he hadn’t failed, he had just found thousands of ways that didn’t work, though nobody is sure he really said it.",
-      "In October 1879, a cotton thread baked into carbon glowed for more than thirteen hours. Then the team tried thin strips of bamboo, and one glowed for well over a thousand hours. They had a light bulb that lasted.",
-      "But a light bulb is no use without electricity to run it. So Edison’s team built a whole system: generators, wires under the streets, switches, fuses and meters. In 1882 his power station on Pearl Street in New York began lighting buildings in the neighborhood. Soon cities everywhere were wiring up their streets and homes, and night was never quite so dark again.",
-      "Today, most light bulbs don’t use a glowing thread at all. They use LEDs, which make light from tiny electronic chips and use far less electricity. But people still draw a light bulb when they mean \"I’ve got an idea!\""
     ],
     "connectsTo": [
       "michael-faraday-electromagnetic-induction-1831",
@@ -4615,8 +4694,24 @@ window.STORIES = [
         "File:Incandescent Lamp Filament.jpg"
       ],
       [
+        "File:Light Bulb Bamboo.jpg"
+      ],
+      [
+        "File:Edisons Jumbo dynamo in Pearl Street NYC.jpg"
+      ],
+      [
         "File:City Lights of the United States 2012.jpg"
       ]
+    ],
+    "grown": [
+      "A hundred and fifty years ago, when it got dark, people lit candles, oil lamps or gas lamps. They were dim, smoky, and could start fires.",
+      "Scientists knew that electricity could make a thin wire glow, but the glowing wire quickly burned up. Several inventors were working on the problem, including Joseph Swan in England and Thomas Edison in America.",
+      "Edison had a big laboratory in Menlo Park, New Jersey, with a team of helpers. First they pumped the air out of the glass bulbs, because without air a glowing thread can’t catch fire. But the threads, called filaments, still burned out, sometimes in seconds, sometimes in minutes.",
+      "So they tested one material after another: platinum and other metals, paper, wood, cork, fishing line, coconut fiber, cotton thread. They baked many of them into thin threads of carbon and tried each one. Thousands of tests failed. Edison is often quoted as saying that he hadn’t failed, he had just found thousands of ways that didn’t work, though nobody is sure he said it.",
+      "In October 1879, a cotton thread baked into carbon glowed for more than thirteen hours.",
+      "Then the team tried thin strips of bamboo, baked into carbon, and one glowed for well over a thousand hours. Edison sent people around the world to find the best bamboo. They had a light bulb that lasted.",
+      "But a light bulb is no use without electricity to run it. So Edison’s team built a whole system: big generators, which they nicknamed \"Jumbo\" after a famous elephant, wires under the streets, switches, fuses and meters. In 1882 his power station on Pearl Street in New York began lighting buildings nearby. Soon cities everywhere were wiring up their streets and homes.",
+      "Today, most light bulbs don’t use a glowing thread at all. They use LEDs, which make light from tiny electronic chips and use far less electricity. From space, you can see cities glowing at night. And people still draw a light bulb when they mean \"I’ve got an idea!\""
     ]
   },
   {
@@ -4629,17 +4724,10 @@ window.STORIES = [
       "For a great fair in Paris, engineers built a giant iron tower, the tallest in the world!",
       "Some people thought it was ugly!",
       "It was built from thousands of iron pieces and millions of rivets.",
+      "Workers climbed high in the wind, fitting the pieces together like a giant puzzle.",
       "It was supposed to come down after twenty years.",
       "But it was useful for sending radio messages, so it stayed.",
       "Today, the Eiffel Tower is one of the most famous buildings in the world!"
-    ],
-    "story": [
-      "In 1889, Paris held a great World’s Fair to celebrate the hundredth anniversary of the French Revolution. For its entrance, an engineering company run by Gustave Eiffel built an iron tower 300 meters tall, about a thousand feet. It would be the tallest structure in the world.",
-      "Not everyone liked the idea. While it was being built, a group of famous artists and writers signed a letter calling it a useless and monstrous tower that would spoil the beauty of Paris.",
-      "Building it was a giant puzzle. The tower was made from about eighteen thousand iron pieces, each one designed and drawn exactly at Eiffel’s workshops, and joined together with two and a half million rivets, hot metal pins hammered tight. Workers climbed high in the wind to fit them together. It took just over two years, and it was finished in time for the fair.",
-      "Visitors loved it. Nearly two million people went up during the fair. But the tower was only supposed to stand for twenty years. After that, it could be taken down.",
-      "Gustave Eiffel wanted to save it. He knew it would last only if it was useful, so he turned it into a laboratory in the sky. Scientists did experiments on air and wind there, and weather instruments sat at the top. Most importantly, the tower was perfect for a new invention: radio. An antenna on top could send and receive messages over long distances.",
-      "In 1909, when the twenty years were up, the tower’s radio was too important to lose, and it was allowed to stay. During the First World War it picked up enemy radio messages. Today the Eiffel Tower is the symbol of Paris, and one of the most visited places in the world."
     ],
     "connectsTo": [
       "elisha-otis-safety-elevator-1854",
@@ -4666,6 +4754,9 @@ window.STORIES = [
         "File:Rivets on the Eiffel Tower (2741687755).jpg"
       ],
       [
+        "File:Tour Eiffel, Juillet 1888.jpg"
+      ],
+      [
         "File:Antenne tour Eiffel 1914.jpg"
       ],
       [
@@ -4674,6 +4765,15 @@ window.STORIES = [
       [
         "File:Eiffel Tower, full-view looking toward the Trocadero, Exposition Universal, 1900, Paris, France.jpg"
       ]
+    ],
+    "grown": [
+      "In 1889, Paris held a great World’s Fair to celebrate the hundredth anniversary of the French Revolution. For its entrance, an engineering company run by Gustave Eiffel built an iron tower 300 meters tall, about a thousand feet. It would be the tallest structure in the world.",
+      "Not everyone liked the idea. While it was being built, a group of famous artists and writers signed a letter calling it a useless and monstrous tower that would spoil the beauty of Paris.",
+      "The tower was made from about eighteen thousand iron pieces, each one designed and drawn exactly at Eiffel’s workshops, and joined together with two and a half million rivets: hot metal pins, hammered tight so that they shrank and squeezed the pieces together as they cooled.",
+      "The pieces were made so exactly that they fitted together on site like a giant construction kit. Workers climbed high in the wind to fit them, with safety rails and screens, and only one worker died, remarkable for the time. It took just over two years, and it was finished in time for the fair. Nearly two million people went up it during the fair.",
+      "But the tower was only supposed to stand for twenty years. After that, it could be taken down.",
+      "Gustave Eiffel wanted to save it. He knew it would last only if it was useful, so he turned it into a laboratory in the sky, with experiments on wind and weather. Most importantly, the tower was perfect for a new invention: radio. An antenna on top could send and receive messages over long distances. In 1909, when the twenty years were up, it was allowed to stay, and during the First World War it picked up enemy radio messages.",
+      "Today the Eiffel Tower is the symbol of Paris, and one of the most visited places in the world. It is repainted by hand every seven years, using about sixty tons of paint, and it still carries radio and television antennas at the top."
     ]
   },
   {
@@ -4687,16 +4787,10 @@ window.STORIES = [
       "A young man named Guglielmo Marconi made a bell ring across a room, with no wire!",
       "He sent invisible radio waves farther and farther, over hills and across the sea.",
       "Scientists said radio waves could never curve around the round Earth.",
+      "He built a giant station in England, with tall towers, to send a signal across the ocean.",
       "He flew a kite with a long wire, and heard three clicks, sent from across the ocean!",
+      "Soon, ships carried radios, and could call for help. It saved many lives.",
       "Today, radio waves carry music, phone calls, and Wi-Fi all around us."
-    ],
-    "story": [
-      "In the 1890s, messages could be sent quickly only along wires: telegraph wires on poles across the land, and cables under the sea. Where there were no wires, like a ship far out at sea, there was no way to send news at all.",
-      "A German scientist named Heinrich Hertz had shown that electric sparks send out invisible waves through the air, which we now call radio waves. He thought they were a curious bit of science with no real use. A young Italian named Guglielmo Marconi had a different idea. If you switched the spark on and off, you could send the dots and dashes of Morse code through the air, with no wires at all.",
-      "Working in the attic of his family’s house, he made a bell ring across the room with no wire connecting it. Then he sent signals farther and farther: across his father’s estate and over a hill, then, in 1897, across water in England, and in 1899 across the English Channel to France.",
-      "But many scientists said there was a limit. Radio waves travel in straight lines, they argued, so they couldn’t follow the curve of the round Earth. A signal could never cross a whole ocean. Marconi decided to prove them wrong.",
-      "He built a huge station at Poldhu, in Cornwall, England. Then he sailed to St. John’s, in Newfoundland, Canada. On December 12, 1901, on a windy hill, his helpers flew a kite carrying a long wire high into the air as an antenna. Marconi held an earpiece to his ear and listened. Through the crackle, he said, he heard three faint clicks: dot, dot, dot, the letter S, sent from England, more than three thousand kilometers away. Some scientists doubted he really heard it, but within a few years messages were regularly crossing the ocean through the air. The waves bounced off a layer high in the sky, which nobody knew about yet.",
-      "Soon ships carried radios, and could call for help in an emergency, which saved many lives at sea. Today, radio waves are all around us. They carry music to radios, pictures to televisions, calls to phones, and Wi-Fi to computers, all invisibly, through the air."
     ],
     "connectsTo": [
       "transatlantic-telegraph-cable-1858-1866",
@@ -4731,11 +4825,27 @@ window.STORIES = [
         "File:ISS065-E-114723 - View of Mediterranean Sea - Italy and the long peninsula finger - Gargano - Adriatic Sea - Strait of Otranto - Apulia - Ionian Sea - Gulf of Taranto - curvature of the horizon - black space (cropped).jpg"
       ],
       [
+        "File:Poldhu radio station.jpg"
+      ],
+      [
         "File:Marconi at newfoundland.jpg"
+      ],
+      [
+        "File:Telefunken ship radio room 1919.jpg"
       ],
       [
         "File:AM radio transmission towers for WWRC and WSBN ESPN sports radio (3 June 2025).jpg"
       ]
+    ],
+    "grown": [
+      "In the 1890s, messages could be sent quickly only along wires: telegraph wires on poles across the land, and cables under the sea. Where there were no wires, like a ship far out at sea, there was no way to send news at all.",
+      "A German scientist named Heinrich Hertz had shown that electric sparks send out invisible waves through the air, which we now call radio waves. He thought they were a curious bit of science with no real use. A young Italian named Guglielmo Marconi had a different idea. Working in the attic of his family’s house, he made a bell ring across the room, with no wire connecting it.",
+      "By switching the spark on and off, he could send the dots and dashes of Morse code through the air. He sent signals farther and farther: across his father’s estate and over a hill, then, in 1897, across water in England, and in 1899 across the English Channel to France.",
+      "But many scientists said there was a limit. Radio waves travel in straight lines, they argued, so they couldn’t follow the curve of the round Earth. A signal could never cross a whole ocean.",
+      "Marconi decided to prove them wrong. He built a huge station at Poldhu, in Cornwall, England, with a ring of tall masts. A storm blew the masts down, and he had to make do with a simpler antenna.",
+      "Then he sailed to Newfoundland, in Canada. On December 12, 1901, on a windy hill, his helpers flew a kite carrying a long wire high into the air as an antenna. Through the crackle, Marconi said, he heard three faint clicks: dot, dot, dot, the letter S, sent from England, more than three thousand kilometers away. The waves had bounced off a layer high in the sky, which nobody knew about yet.",
+      "Soon ships carried radios, and could call for help in an emergency. In 1912, when the Titanic hit an iceberg, its radio operators called for help, and a ship called the Carpathia rushed through the night and rescued more than seven hundred people from the lifeboats.",
+      "Today, radio waves are all around us. They carry music to radios, pictures to televisions, calls to phones, and Wi-Fi to computers, all invisibly, through the air."
     ]
   },
   {
@@ -4749,16 +4859,9 @@ window.STORIES = [
       "They watched birds to learn how to balance in the air.",
       "They tested gliders on windy sand dunes.",
       "They built a little wind tunnel to test wing shapes.",
+      "No one made a light enough engine, so their mechanic built one in six weeks.",
       "In 1903, their airplane flew, with an engine, for twelve seconds!",
       "Soon, airplanes flew all over the world."
-    ],
-    "story": [
-      "Wilbur and Orville Wright ran a bicycle shop in Dayton, Ohio. They had loved flying things since their father gave them a toy helicopter made of cork, bamboo and paper, powered by a rubber band. In the 1890s, they read about a German glider pilot, Otto Lilienthal, who had made thousands of glides before he crashed. They decided to try to build a flying machine themselves.",
-      "Many inventors were trying to make engines powerful enough to fly. The Wrights thought the real problem was control: how do you keep a flying machine balanced and steer it, like a bird? Watching birds, they saw that birds twist the tips of their wings. So they built wings that could be twisted, with wires, to tip the machine left or right. They called it wing warping.",
-      "From 1900 to 1902, they tested gliders on the sand dunes at Kitty Hawk, in North Carolina, where strong, steady winds blew off the sea. Their gliders didn’t lift as well as the books said they should. So back in their shop, they built their own wind tunnel, a wooden box with a fan, and tested about two hundred little wing shapes made of metal. With their own measurements, they built a glider that flew beautifully.",
-      "Now they needed an engine. No company could make one light enough, so their mechanic, Charlie Taylor, built one in six weeks. The brothers designed their own propellers too.",
-      "On December 17, 1903, on a cold, windy morning at Kill Devil Hills near Kitty Hawk, Orville lay on the lower wing of their Flyer. The engine roared, the machine ran along a wooden rail, and it rose into the air. It flew for twelve seconds and landed 120 feet away. It was the first time a person had flown in a machine that took off under its own power and was controlled by its pilot. They took turns flying three more times that day. On the last flight, Wilbur stayed up for fifty-nine seconds and flew 852 feet.",
-      "Only five local men were there to see it, and one of them took the famous photograph. Newspapers barely noticed at first. But within a few years the Wrights were flying circles in front of amazed crowds in France and America. Sixty-six years after that first twelve-second flight, people walked on the Moon."
     ],
     "connectsTo": [
       "montgolfier-balloon-flights-1783",
@@ -4792,11 +4895,23 @@ window.STORIES = [
         "File:Wright Brothers Wind Tunnel Replica.jpg"
       ],
       [
+        "File:Wright 1903 engine-02.jpg"
+      ],
+      [
         "File:First flight3.jpg"
       ],
       [
         "File:Sky from United airliner (Orlando - NYC) May 2023.JPG"
       ]
+    ],
+    "grown": [
+      "Wilbur and Orville Wright ran a bicycle shop in Dayton, Ohio, where they built and repaired bicycles. They were careful, clever mechanics. They had loved flying things since their father gave them a toy helicopter made of cork, bamboo and paper, powered by a rubber band. They played with it until it broke, then built their own. In the 1890s, they read about a German glider pilot, Otto Lilienthal, who had made thousands of glides. They decided to build a flying machine themselves.",
+      "Many inventors were trying to make powerful engines. The Wrights thought the real problem was control: how do you keep a flying machine balanced and steer it? Watching birds, they saw that birds twist the tips of their wings. So they built wings that could be twisted, with wires, to tip the machine left or right.",
+      "From 1900 to 1902, they tested gliders on the sand dunes at Kitty Hawk, in North Carolina, where strong, steady winds blew off the sea and the sand was soft for landing. But their gliders didn’t lift as well as the books said they should.",
+      "So back in their shop, they built their own wind tunnel, a wooden box with a fan, and tested about two hundred little wing shapes made of metal. With their own measurements, they built a glider in 1902 that flew beautifully, and that they could steer.",
+      "Now they needed an engine. No company could make one light enough, so their mechanic, Charlie Taylor, built one in six weeks, mostly of aluminum. The brothers designed their own propellers too.",
+      "On December 17, 1903, on a cold, windy morning, Orville lay on the lower wing of their Flyer. The engine roared, the machine ran along a wooden rail, and it rose into the air. It flew for twelve seconds and landed 120 feet away, the first time a person had flown in a machine that took off under its own power and was steered by its pilot. On the last flight that day, Wilbur stayed up for fifty-nine seconds.",
+      "Only five local men were there to see it, and one of them took the famous photograph. Newspapers barely noticed at first. But within a few years the Wrights were flying circles in front of amazed crowds in France and America. Sixty-six years after that first twelve-second flight, people walked on the Moon."
     ]
   },
   {
@@ -4808,18 +4923,12 @@ window.STORIES = [
     "kids": [
       "Ships going from one ocean to the other had to sail all the way around South America.",
       "But in Panama, only a thin strip of land separates the two oceans.",
-      "People dug a waterway across it. But mosquitoes made the workers sick.",
+      "First, a team from France tried. Jungle, mud, and sickness made them give up.",
+      "Then people tried again. But mosquitoes made the workers sick.",
       "A doctor got rid of the mosquitoes, and the digging went on.",
+      "Workers blasted a path through the mountains, with dynamite and steam shovels.",
       "Giant water steps, called locks, lift ships up and down.",
       "In 1914, the first ship sailed from one ocean to the other!"
-    ],
-    "story": [
-      "A ship sailing from New York to San Francisco used to have to go all the way around the bottom of South America, a trip of about 13,000 miles through stormy seas. But at Panama, in Central America, only about fifty miles of land separate the Atlantic and Pacific Oceans. People dreamed of cutting a canal across it.",
-      "In 1881 a French company tried. It was led by Ferdinand de Lesseps, who had built the Suez Canal in Egypt through flat desert. Panama was different: thick jungle, a mountain ridge, a river that flooded in the rainy season, and mud that kept sliding back into the ditches. Worst of all were diseases called yellow fever and malaria. Many thousands of workers died. After eight years, the French company ran out of money and gave up.",
-      "In 1904 the United States took over. First they had to stop the diseases. A doctor named William Gorgas knew that both were spread by mosquitoes. His teams drained swamps, sprayed oil on puddles where mosquitoes laid eggs, put screens on windows and gave people clean water. By 1906, yellow fever was gone from the canal zone.",
-      "The engineers changed the plan, too. Instead of digging all the way down to sea level, they dammed the river to make a huge lake in the middle, Gatun Lake, then the largest man-made lake in the world. Ships would be lifted up to the lake and lowered back down to the sea by giant water staircases called locks. Each lock is a huge concrete chamber with gates. A ship goes in, the gates close, and water flows in to float it up, like a toy boat rising in a bathtub.",
-      "Through the mountains, workers dug the Culebra Cut with steam shovels and dynamite, while trains carried away the rock. Tens of thousands of workers came from all over the world, many of them from the islands of the Caribbean. The work was hard and dangerous, and thousands more lost their lives.",
-      "On August 15, 1914, the ship SS Ancon sailed through the canal, from one ocean to the other, in about nine hours. Today, more than ten thousand ships a year go through the Panama Canal, saving weeks at sea."
     ],
     "connectsTo": [
       "magellan-voyage-1519",
@@ -4842,10 +4951,16 @@ window.STORIES = [
         "File:Panama relief location map.jpg"
       ],
       [
+        "File:Old machinery from French Canal (3608379286).jpg"
+      ],
+      [
         "File:Aedes aegypti.jpg"
       ],
       [
         "File:227a-Steam Shovel Loading Flat cars.jpg"
+      ],
+      [
+        "File:Labourers at work on the panama canal at Culebra Cut 1904.jpg"
       ],
       [
         "File:Panama Canal Gatun Locks opening.jpg"
@@ -4853,6 +4968,16 @@ window.STORIES = [
       [
         "File:Opening of the Panama Canal SS Ancon approaching Gamboa Looking north Aug 15, 1914 - DPLA - 0c0baedc6b427a89406d5779c16b4205.jpg"
       ]
+    ],
+    "grown": [
+      "A ship sailing from New York to San Francisco used to have to go all the way around the bottom of South America, a trip of about 13,000 miles through stormy seas.",
+      "But at Panama, in Central America, only about fifty miles of land separate the Atlantic and Pacific Oceans. People dreamed of cutting a canal across it.",
+      "In 1881 a French company tried, led by Ferdinand de Lesseps, who had built the Suez Canal through flat desert in Egypt. Panama was different: thick jungle, a mountain ridge, a river that flooded in the rainy season, and mud that kept sliding back into the ditches. Worst of all were diseases called yellow fever and malaria. Many thousands of workers died, and after eight years the company gave up. Its rusting machines lay in the jungle for years.",
+      "In 1904 the United States took over. But yellow fever and malaria were still everywhere. Workers fell sick and many were afraid to stay.",
+      "A doctor named William Gorgas knew that both diseases were spread by mosquitoes. His teams drained swamps, sprayed oil on puddles where mosquitoes laid eggs, put screens on windows and gave people clean water. By 1906, yellow fever was gone from the canal zone, and the digging went on.",
+      "Through the mountains, workers dug the Culebra Cut with steam shovels and dynamite, while trains carried away the rock. Landslides kept filling it back in. Tens of thousands of workers came from all over the world, many from the islands of the Caribbean. The work was hard and dangerous, and thousands more lost their lives.",
+      "Instead of digging all the way down to sea level, the engineers dammed a river to make a huge lake in the middle, then the largest man-made lake in the world. Ships are lifted up to the lake and lowered back to the sea by giant water staircases called locks. A ship goes into a huge concrete chamber, the gates close, and water flows in to float it up, like a toy boat rising in a bathtub.",
+      "On August 15, 1914, the ship SS Ancon sailed through the canal, from one ocean to the other, in about nine hours. Today, more than ten thousand ships a year go through the Panama Canal, saving weeks at sea."
     ]
   },
   {
@@ -4865,6 +4990,8 @@ window.STORIES = [
       "He wanted to build cars much faster, so more people could have one.",
       "On his assembly line, the cars moved past the workers. Each worker did one job.",
       "A car was finished every few minutes, and cars got much cheaper!",
+      "He paid his workers more, so they could buy cars too.",
+      "For a while, they only came in black, because black paint dried fastest!",
       "Soon, families everywhere could go for a drive!"
     ],
     "kidPictures": [
@@ -4884,16 +5011,14 @@ window.STORIES = [
         "File:1924-1925 Ford Model T T4 Tourer (12703173263).jpg"
       ],
       [
+        "File:Ford Motor Company change of worker shift.jpg"
+      ],
+      [
+        "File:Ford \"Model T\" - 1922.jpg"
+      ],
+      [
         "File:Family and Ford Model T (4586513789).jpg"
       ]
-    ],
-    "story": [
-      "In the early 1900s, cars were exciting new machines, but they were expensive toys for rich people. Each one was built slowly by a team of skilled workers, who gathered around it in one spot and built it piece by piece. Most families still traveled by horse, by train, or on foot.",
-      "Henry Ford, a car maker in Detroit, Michigan, wanted to build a car that ordinary families could afford. In 1908 he introduced the Model T. It was simple, tough enough for muddy country roads, and easy to repair. People nicknamed it the \"Tin Lizzie.\" It sold well, but it still took about twelve hours to build each car, and Ford couldn’t make enough of them.",
-      "Ford and his engineers looked for ways to build faster. They got an idea from an unusual place: meat-packing plants in Chicago, where animal carcasses hung from a moving overhead line, and each worker did one job as it passed by. What if they did that with cars, only putting them together instead of taking them apart?",
-      "In 1913, at the Highland Park factory, they tried it. Instead of workers moving around the car, the car moved past the workers. A rope pulled the car’s frame slowly along the factory floor. Each worker stood in one place and did one small job, like attaching wheels or bolting on the engine, over and over, as each car came by. Parts were made to be exactly the same, so they always fitted. This was the moving assembly line.",
-      "The results were astonishing. The time to build a Model T’s chassis dropped from about twelve and a half hours to about an hour and a half. Factories turned out a new car every few minutes. As it got cheaper to build, the price kept falling, from $850 in 1908 to under $300 in the 1920s. In 1914, Ford also doubled many workers’ pay, to five dollars a day, so that more workers stayed, and could even buy the cars they built. The work was boring and tiring, though, doing the same small job all day.",
-      "Ford made more than fifteen million Model T’s. For a while, about half the cars in the world were Model T’s. For a time, they came only in black, because black paint dried fastest. Families could now drive to the countryside, the seaside, or to visit relatives. Today, almost everything, from cars to phones to toys, is made on assembly lines."
     ],
     "title": "A Car for Everyone",
     "chapter": "Inventions",
@@ -4908,6 +5033,16 @@ window.STORIES = [
         "title": "Assembly line",
         "url": "https://en.wikipedia.org/wiki/Assembly_line"
       }
+    ],
+    "grown": [
+      "In the early 1900s, cars were exciting new machines, but they were expensive toys for rich people. Each one was built slowly by a team of skilled workers, gathered around it in one spot. Most families still traveled by horse, by train, or on foot.",
+      "Henry Ford, a car maker in Detroit, Michigan, wanted to build a car that ordinary families could afford. In 1908 he introduced the Model T. It was simple, tough enough for muddy country roads, and easy to repair. People nicknamed it the \"Tin Lizzie\".",
+      "It sold well, but it took about twelve hours to build each one, and Ford couldn’t make enough. He and his engineers looked for ways to build faster, and got an idea from meat-packing plants in Chicago, where each worker did one job as things moved past on an overhead line.",
+      "In 1913, at the Highland Park factory, they tried it with cars. Instead of workers moving around the car, the car moved past the workers. A rope pulled each car’s frame slowly along the floor. Each worker stood in one place and did one small job, like attaching wheels, over and over. Parts were made to be exactly the same, so they always fitted. This was the moving assembly line.",
+      "The time to build a Model T’s frame and engine dropped from about twelve and a half hours to about an hour and a half. As it got cheaper to build, the price kept falling, from $850 in 1908 to under $300 in the 1920s.",
+      "The work was boring and tiring, doing the same small job all day, and many workers quit. So in 1914, Ford doubled many workers’ pay to five dollars a day. Workers lined up for jobs, and now they could buy the cars they built.",
+      "Ford made more than fifteen million Model T’s. For a while, about half the cars in the world were Model T’s. From 1914 to 1925 they came only in black, because black paint dried fastest. \"Any color you like,\" Ford is supposed to have said, \"so long as it is black.\"",
+      "Families could now drive to the countryside, the seaside, or to visit relatives, and towns built new roads and gas stations. Today, almost everything, from cars to phones to toys, is made on assembly lines."
     ]
   },
   {
@@ -4918,8 +5053,10 @@ window.STORIES = [
       "Sound moves fast, but not as fast as light. You see lightning before you hear thunder!",
       "Planes that flew almost as fast as sound shook terribly.",
       "People said nothing could fly faster than sound.",
-      "Engineers built a rocket plane shaped like a bullet.",
-      "A pilot with broken ribs flew it, and went faster than sound! BOOM!",
+      "Engineers built a rocket plane shaped like a bullet, because bullets fly faster than sound.",
+      "It used fuel so fast that a big plane carried it up high, and dropped it!",
+      "The pilot had broken ribs! A friend gave him a broom handle to close the door.",
+      "He went faster than sound! On the ground, people heard a BOOM!",
       "Later, the Concorde carried passengers faster than sound!"
     ],
     "kidPictures": [
@@ -4933,7 +5070,13 @@ window.STORIES = [
         "File:FA-18 Hornet breaking sound barrier (7 July 1999).jpg"
       ],
       [
+        "File:Bell X-1 \"Glamorous Glennis\" (10437170016).jpg"
+      ],
+      [
         "File:X-1-2 mated to B-29 (E49-007).jpg"
+      ],
+      [
+        "File:A wooden broom in Sebele.jpg"
       ],
       [
         "File:Bell X-1 46-062 (in flight).jpg"
@@ -4941,14 +5084,6 @@ window.STORIES = [
       [
         "File:British Airways Concorde G-BOAC 03.jpg"
       ]
-    ],
-    "story": [
-      "Sound travels through the air in waves, fast, but not instantly. In a thunderstorm, you see the lightning before you hear the thunder, because light is much faster than sound. Sound goes about 1,200 kilometers an hour at sea level. Scientists call that speed Mach 1.",
-      "During the Second World War, fighter planes got faster and faster. When pilots dived steeply and came close to the speed of sound, strange and frightening things happened. The air in front of the plane bunched up into shock waves. The planes shook violently, the controls stopped working properly, and some planes broke apart. Many people began to talk about a \"sound barrier,\" an invisible wall in the sky. Some thought no plane could ever get through it.",
-      "In the United States, engineers built a special rocket plane to try, called the Bell X-1. It was shaped like a bullet, because bullets were known to fly faster than sound without tumbling. It was too thirsty for fuel to take off from the ground, so it was carried up under the belly of a big bomber and dropped, like a bomb, before lighting its rocket engines.",
-      "The pilot chosen was Chuck Yeager, a young test pilot who had been a fighter pilot in the war. Two nights before the big flight, he went horseback riding with his wife, Glennis, fell off, and broke two ribs. He was in so much pain that he couldn’t close the plane’s door with his right arm. Afraid of being replaced, he told only one friend, the engineer Jack Ridley, who cut off a piece of broom handle so Yeager could use it as a lever to close the hatch with his left hand.",
-      "On October 14, 1947, high over the Mojave Desert in California, the bomber dropped the X-1, which Yeager had named Glamorous Glennis after his wife. He fired the rockets and climbed. As the needle passed Mach 1, the shaking suddenly stopped, and the flight became smooth. On the ground, people heard a loud boom, like thunder. Yeager had flown faster than sound, about 1,100 kilometers an hour at that height. The sound barrier wasn’t a wall after all.",
-      "That boom, called a sonic boom, happens whenever something flies faster than sound, as it pushes the air aside in a shock wave. Today, many military jets fly faster than sound. From 1976 to 2003, a passenger plane called Concorde flew people across the Atlantic at twice the speed of sound, in about three and a half hours. And the X-1 is in the Smithsonian museum in Washington."
     ],
     "title": "Faster Than Sound",
     "chapter": "Inventions",
@@ -4963,6 +5098,16 @@ window.STORIES = [
         "title": "Sound barrier",
         "url": "https://en.wikipedia.org/wiki/Sound_barrier"
       }
+    ],
+    "grown": [
+      "Sound travels through the air in waves, fast, but not instantly. In a thunderstorm, you see the lightning before you hear the thunder, because light is much faster than sound. Sound goes about 1,200 kilometers an hour near the ground. Scientists call that speed Mach 1.",
+      "During the Second World War, fighter planes got faster and faster. When pilots dived steeply and came close to the speed of sound, strange and frightening things happened. The air in front of the plane bunched up into shock waves, the planes shook violently, the controls stopped working properly, and some planes broke apart.",
+      "People began to talk about a \"sound barrier\", an invisible wall in the sky. Some thought no plane could ever get through it.",
+      "In the United States, engineers built a special rocket plane to try, called the Bell X-1. It was shaped like a bullet, because bullets were known to fly faster than sound without tumbling.",
+      "Its rockets used fuel so fast that it couldn’t take off from the ground and still have enough to fly fast. So it was carried up under the belly of a big bomber and dropped, like a bomb, before lighting its rocket engines.",
+      "The pilot chosen was Chuck Yeager, a young test pilot. Two nights before the big flight, he went horseback riding, fell off, and broke two ribs. He couldn’t close the plane’s door with his right arm. Afraid of being replaced, he told only one friend, the engineer Jack Ridley, who cut off a piece of broom handle so Yeager could use it as a lever to close the hatch with his left hand.",
+      "On October 14, 1947, high over the desert in California, the bomber dropped the X-1. Yeager fired the rockets and climbed. As the needle passed Mach 1, the shaking suddenly stopped, and the flight became smooth. On the ground, people heard a loud boom, like thunder. The sound barrier wasn’t a wall after all. That boom, called a sonic boom, happens whenever something flies faster than sound.",
+      "Today, many military jets fly faster than sound. From 1976 to 2003, a passenger plane called Concorde flew people across the Atlantic at twice the speed of sound, in about three and a half hours, and people on board could watch the speed on a screen. The X-1 hangs in the Smithsonian museum in Washington."
     ]
   },
   {
@@ -4975,17 +5120,11 @@ window.STORIES = [
       "Long ago, weaving a pattern into cloth was slow work.",
       "Joseph Jacquard made cards with holes, to tell a loom what to weave.",
       "Holes in different places made different patterns!",
-      "Later, people counted everyone in America using cards with holes.",
+      "One woven picture needed 24,000 cards!",
+      "Ada Lovelace said a machine with cards could weave numbers, the way a loom weaves flowers.",
+      "Counting everyone in America by hand took eight years! So people tried cards with holes.",
       "A machine read the holes and counted, very fast.",
       "Early computers used cards with holes too!"
-    ],
-    "story": [
-      "Two hundred years ago, weaving cloth with a fancy pattern, like flowers or birds, was slow, careful work. For every row of the pattern, a helper had to lift exactly the right threads on the loom by hand, thousands of times, without making a mistake.",
-      "In 1804, a French weaver named Joseph Marie Jacquard invented a better way. He made a chain of stiff cards with holes punched in them and fixed it to the top of the loom. For each row, the next card came into place. Where there was a hole, a rod could pass through and lift a thread; where there was no hole, the thread stayed down. The pattern was stored in the holes. Change the cards, and the same loom wove a completely different picture. One famous woven portrait of Jacquard himself took about 24,000 cards.",
-      "Not everyone was happy. Some weavers feared the machines would take their jobs, and a few attacked the new looms. But within years, thousands of them were working in France.",
-      "The idea of storing instructions as holes inspired the English mathematician Charles Babbage, who designed a giant mechanical calculating machine that would be programmed with punched cards. It was never finished. But his friend Ada Lovelace, who wrote about it, said the machine would weave patterns of numbers the way the Jacquard loom weaves flowers and leaves.",
-      "Eighty years later, the United States had a different problem. Every ten years the government counts everyone in the country, called the census. Counting the 1880 census by hand took about eight years. With the country growing fast, the next count might not be finished before it was time to start the one after that.",
-      "A young engineer named Herman Hollerith had an idea, inspired, people say, by train conductors punching holes in tickets. Each person’s answers were punched as holes in a card. His machine pressed metal pins against the card; wherever a pin went through a hole and touched a cup of mercury underneath, it completed an electric circuit and moved a counting dial forward. The 1890 census was counted in about a year. Hollerith’s company later grew into IBM, and punched cards were used to feed programs into computers until the 1970s."
     ],
     "connectsTo": [],
     "sources": [
@@ -5012,6 +5151,12 @@ window.STORIES = [
         "File:Panel of lace-patterned silk MET DP266807.jpg"
       ],
       [
+        "File:Jacquard Joseph Marie woven silk.jpg"
+      ],
+      [
+        "File:Babbages Analytical Engine, 1834-1871. (9660574685).jpg"
+      ],
+      [
         "File:Hollerith punched card.jpg"
       ],
       [
@@ -5020,6 +5165,16 @@ window.STORIES = [
       [
         "File:IBM card storage.NARA.jpg"
       ]
+    ],
+    "grown": [
+      "Two hundred years ago, weaving cloth with a fancy pattern, like flowers or birds, was slow, careful work. For every row of the pattern, a helper had to lift exactly the right threads on the loom by hand, thousands of times, without making a mistake.",
+      "In 1804, a French weaver named Joseph Marie Jacquard invented a better way. He made a chain of stiff cards with holes punched in them and fixed it to the top of the loom. For each row, the next card came into place.",
+      "Where there was a hole, a rod could pass through and lift a thread; where there was no hole, the thread stayed down. The pattern was stored in the holes. Change the cards, and the same loom wove a completely different picture. Some weavers feared the machines would take their jobs, but within years, thousands of them were working in France.",
+      "The looms could weave pictures so detailed they looked like paintings. One famous woven portrait of Jacquard himself, made in silk, took about 24,000 cards.",
+      "The idea of storing instructions as holes inspired the English mathematician Charles Babbage, who designed a giant mechanical calculating machine, the Analytical Engine, that would be programmed with punched cards. It was never finished. But his friend Ada Lovelace, who wrote about it, said it would weave patterns of numbers the way the Jacquard loom weaves flowers and leaves. She is often called the first computer programmer.",
+      "Eighty years later, the United States had a different problem. Every ten years the government counts everyone in the country, called the census. Counting the 1880 census by hand took about eight years. A young engineer named Herman Hollerith had an idea: punch each person’s answers as holes in a card.",
+      "His machine pressed metal pins against each card. Wherever a pin went through a hole, it touched a cup of mercury underneath, completing an electric circuit and moving a counting dial forward. The 1890 census was counted in about a year.",
+      "Hollerith’s company later grew into IBM. Punched cards were used to feed programs and data into computers until the 1970s, and boxes of them filled whole warehouses."
     ]
   },
   {
@@ -5034,15 +5189,9 @@ window.STORIES = [
       "Polish mathematicians figured out how it worked.",
       "In Britain, codebreakers worked in a secret country house.",
       "Alan Turing helped build a big machine to find the secret settings.",
+      "The trick: guess some of the words. Weather reports always started the same way!",
+      "Thousands of people worked there, mostly women. They kept it secret for thirty years!",
       "Turing’s ideas helped lead to computers."
-    ],
-    "story": [
-      "In the Second World War, the German army and navy sent their orders by radio, using a machine called Enigma to scramble them into secret code. Enigma looked like a typewriter in a wooden box. Every time a key was pressed, wheels inside turned, so the same letter came out differently each time. The settings changed every day. There were so many possible settings that the Germans believed no one could ever break it.",
-      "The first people to crack it were three young Polish mathematicians: Marian Rejewski, Jerzy Różycki and Henryk Zygalski. Using clever mathematics, they worked out how the machine was wired and built machines of their own to help find the daily settings. In July 1939, just weeks before the war began, they shared everything with the British and French.",
-      "In Britain, the codebreakers worked in secret at a country house called Bletchley Park. One of them was a brilliant, shy mathematician named Alan Turing. The Germans had made Enigma harder by then, so Turing, with another mathematician, Gordon Welchman, designed a big electric machine called the Bombe. It whirred through thousands of possible settings, looking for ones that could fit.",
-      "The trick was to guess a few words that a message probably contained. German weather reports, for example, often began the same way every morning. The Bombe tested which settings could turn the scrambled letters into those words. Once it found the day’s settings, the codebreakers could read that day’s messages.",
-      "By the end of the war, about ten thousand people worked at Bletchley Park, and most of them were women, running the machines, sorting messages and translating. Everyone had to keep it secret, even from their families, for about thirty years. Reading the enemy’s messages helped the Allies protect ships crossing the Atlantic, and historians think it helped shorten the war.",
-      "Alan Turing had already imagined, before the war, a machine that could carry out any calculation if given the right instructions. Today we call that idea a computer, and Turing is often called the father of computer science."
     ],
     "connectsTo": [
       "vacuum-tubes-to-silicon-chip",
@@ -5080,8 +5229,24 @@ window.STORIES = [
         "File:The Bombe in Bletchley Park in 2022.jpg"
       ],
       [
+        "File:June 23, 1944 weather map.png"
+      ],
+      [
+        "File:Hut 8, Bletchley Park - geograph.org.uk - 956566.jpg"
+      ],
+      [
         "File:Statue of Alan Turing, Bletchley Park, Milton Keynes, Buckinghamshire - geograph.org.uk - 4407971.jpg"
       ]
+    ],
+    "grown": [
+      "In the Second World War, the German army and navy sent their orders by radio. Anyone could listen to radio, so the messages had to be scrambled into secret code.",
+      "They used a machine called Enigma, which looked like a typewriter in a wooden box. Every time a key was pressed, wheels inside turned, so the same letter came out differently each time. The settings changed every day. There were so many possible settings that the Germans believed no one could ever break it.",
+      "The first people to crack it were three young Polish mathematicians: Marian Rejewski, Jerzy Różycki and Henryk Zygalski. Using clever mathematics, they worked out how the machine was wired, and built copies of it. In July 1939, just weeks before the war began, they shared everything with the British and French.",
+      "In Britain, the codebreakers worked in secret at a country house called Bletchley Park. One of them was a brilliant, shy mathematician named Alan Turing.",
+      "The Germans had made Enigma harder by then, so Turing, with another mathematician, Gordon Welchman, designed a big electric machine called the Bombe. It whirred through thousands of possible settings, looking for ones that could fit.",
+      "The trick was to guess a few words that a message probably contained. German weather reports, for example, often began the same way every morning. The Bombe tested which settings could turn the scrambled letters into those words. Once it found the day’s settings, the codebreakers could read that day’s messages.",
+      "By the end of the war, about ten thousand people worked at Bletchley Park, in the house and in rows of wooden huts, and most of them were women, running the machines, sorting messages and translating. Everyone had to keep it secret, even from their families, for about thirty years. Reading the enemy’s messages helped protect ships crossing the Atlantic, and historians think it helped shorten the war.",
+      "Before the war, Alan Turing had imagined a machine that could carry out any calculation, if given the right instructions. Today we call that idea a computer, and Turing is often called the father of computer science."
     ]
   },
   {
@@ -5093,18 +5258,12 @@ window.STORIES = [
     "kids": [
       "The first computers were so big they filled a whole room!",
       "They used thousands of glowing glass tubes.",
+      "To give it a new job, people plugged in hundreds of cables by hand!",
       "Once, a moth got stuck inside a computer. It was a real bug!",
       "Then scientists invented the tiny transistor.",
       "Later, they put many transistors together on one little chip.",
-      "Today, a tiny chip has billions of switches!"
-    ],
-    "story": [
-      "One of the first electronic computers, called ENIAC, was switched on in the United States in 1945. It was enormous: it filled a big room, weighed about thirty tons, and used about eighteen thousand vacuum tubes, glass tubes that worked like electric switches and glowed like small light bulbs. It got so hot that the room needed special cooling, and tubes burned out so often that people had to keep replacing them.",
-      "ENIAC could do five thousand additions a second, far faster than any person. It didn’t have a keyboard or a screen. To give it a new job, people had to plug hundreds of cables and set thousands of switches by hand. The first programmers were six young women, mathematicians who worked out how to do it without any instructions, because nobody had ever programmed such a machine before.",
-      "In 1947, a team at another early computer found a moth stuck in one of its switches, which had stopped it working. They taped the moth into their logbook with a note: \"First actual case of bug being found.\" Engineers already called problems \"bugs\", but the story made the word famous.",
-      "That same year, at Bell Labs in New Jersey, three scientists, John Bardeen, Walter Brattain and William Shockley, invented the transistor. It did the same job as a vacuum tube, switching electricity on and off, but it was made from a solid crystal, was much smaller, used far less power and didn’t burn out.",
-      "In 1958, an engineer named Jack Kilby had another idea: instead of wiring separate parts together, why not make all of them, transistors and wires, on one single piece of material? A few months later Robert Noyce found a way to do it on a flat chip of silicon, a material made from sand. This was the integrated circuit, or microchip.",
-      "Since then, engineers have made transistors smaller and smaller. A chip the size of your fingernail can now hold billions of them, each far too small to see. The phone in a grown-up’s pocket is millions of times more powerful than ENIAC, which filled a room."
+      "Today, a tiny chip has billions of switches!",
+      "A phone is millions of times more powerful than that room-sized computer!"
     ],
     "connectsTo": [
       "turing-and-enigma-code",
@@ -5135,6 +5294,9 @@ window.STORIES = [
         "File:Glowing vacuum tubes of Reussenzehn tube audio amplifier c. from 1990s (cropped).jpg"
       ],
       [
+        "File:Eniac-panel.jpg"
+      ],
+      [
         "File:First Computer Bug, 1947.jpg"
       ],
       [
@@ -5145,7 +5307,20 @@ window.STORIES = [
       ],
       [
         "File:Hot off the press — the latest D-Wave wafer of quantum processors and TIME cover story.jpg"
+      ],
+      [
+        "File:White work table with notes, smartphone and laptop (Unsplash).jpg"
       ]
+    ],
+    "grown": [
+      "One of the first electronic computers, called ENIAC, was switched on in the United States in 1945. It was enormous: it filled a big room and weighed about thirty tons. It could do five thousand additions a second, far faster than any person.",
+      "It used about eighteen thousand vacuum tubes, glass tubes that worked like electric switches and glowed like small light bulbs. It got so hot that the room needed special cooling, and tubes burned out so often that people had to keep replacing them.",
+      "ENIAC didn’t have a keyboard or a screen. To give it a new job, people had to plug hundreds of cables and set thousands of switches by hand. The first programmers were six young women, mathematicians who worked out how to do it without any instructions, because nobody had ever programmed such a machine before.",
+      "In 1947, a team at another early computer found a moth stuck in one of its switches, which had stopped it working. They taped the moth into their logbook with a note: \"First actual case of bug being found.\" Engineers already called problems \"bugs\", but the story made the word famous.",
+      "That same year, at Bell Labs in New Jersey, three scientists, John Bardeen, Walter Brattain and William Shockley, invented the transistor. It did the same job as a vacuum tube, switching electricity on and off, but it was made from a solid crystal, was much smaller, used far less power and didn’t burn out.",
+      "In 1958, an engineer named Jack Kilby had another idea: instead of wiring separate parts together, why not make all of them, transistors and wires, on one single piece of material? A few months later Robert Noyce found a way to do it on a flat chip of silicon, a material made from sand. This was the integrated circuit, or microchip.",
+      "Since then, engineers have made transistors smaller and smaller. Chips are made many at a time on round, shiny slices of silicon called wafers. A chip the size of your fingernail can now hold billions of transistors, each far too small to see, even with an ordinary microscope.",
+      "The phone in a grown-up’s pocket is millions of times more powerful than ENIAC, which filled a room, and it runs on a battery."
     ]
   },
   {
@@ -5159,16 +5334,9 @@ window.STORIES = [
       "Engineers had an idea: cut messages into little pieces, called packets.",
       "Each piece can travel along a different path.",
       "In 1969, one computer tried to send the word LOGIN to another.",
-      "It sent \"L\" and \"O\", and then the computer crashed!",
+      "A student typed, while talking on the phone to the other computer’s room.",
+      "It sent “L” and “O”, and then the computer crashed!",
       "That was the start of the internet!"
-    ],
-    "story": [
-      "In the 1960s, if two computers wanted to share information, they usually needed one telephone line connecting them all the way from end to end. If one wire along the path was broken, the whole connection failed.",
-      "Engineers Paul Baran in the United States and Donald Davies in Britain came up with a cleverer design called packet switching. Instead of sending a message in one long stream, the sending computer chops it into small pieces, called packets. It wraps each piece in a digital envelope with an address and a number, and sends them into a network of computers that pass them along, like a relay of mail carriers.",
-      "Each packet can travel by whichever path is free. If one road is blocked, it takes another. When all the packets arrive, the receiving computer puts them back in order, using the numbers.",
-      "In 1969, the United States government paid for a network to try this out, called ARPANET. Its first two computers were at the University of California, Los Angeles, and at the Stanford Research Institute, about 350 miles away.",
-      "On the night of October 29, 1969, a UCLA student programmer named Charley Kline sat down to send the first message: the word LOGIN. He talked to a programmer at Stanford on an ordinary telephone at the same time. He typed L. \"Did you get the L?\" \"We got the L.\" He typed O. \"We got the O.\" He typed G, and the Stanford computer crashed.",
-      "So the very first message sent on the network that grew into the internet was just \"LO\", as in \"lo and behold.\" About an hour later they fixed it and sent the whole word. Within a few years, the network linked computers across the country, and later across the world. Today the internet still sends everything, videos, messages and games, as little packets, just as Baran and Davies imagined."
     ],
     "connectsTo": [
       "a-computer-in-every-home",
@@ -5206,11 +5374,23 @@ window.STORIES = [
         "File:BBN IMP connected computers to Arpanet (7995221220).jpg"
       ],
       [
+        "File:Boelter Hall, UCLA.jpg"
+      ],
+      [
         "File:First-arpanet-imp-log.jpg"
       ],
       [
         "File:Internet map 1024 - transparent, inverted.png"
       ]
+    ],
+    "grown": [
+      "In the 1960s, if two computers wanted to share information, they usually needed one telephone line connecting them all the way from end to end. If one wire along the path was broken, the whole connection failed.",
+      "Engineers Paul Baran in the United States and Donald Davies in Britain came up with a cleverer design called packet switching. The sending computer chops a message into small pieces, called packets. It wraps each piece in a digital envelope with an address and a number, and sends them into a network of computers that pass them along, like a relay of mail carriers.",
+      "Each packet can travel by whichever path is free. If one road is blocked, it takes another. When all the packets arrive, the receiving computer puts them back in order, using the numbers.",
+      "In 1969, the United States government paid for a network to try this out, called ARPANET. Its first two computers were at the University of California, Los Angeles, and at the Stanford Research Institute, about 350 miles away, each connected through a refrigerator-sized box that passed the packets along.",
+      "On the night of October 29, 1969, a UCLA student programmer named Charley Kline sat down to send the first message: the word LOGIN. He talked to a programmer at Stanford on an ordinary telephone at the same time, to check that it was working. The room is now a little museum.",
+      "He typed L. \"Did you get the L?\" \"We got the L.\" He typed O. \"We got the O.\" He typed G, and the Stanford computer crashed. So the very first message sent on the network that grew into the internet was just \"LO\", as in \"lo and behold\". About an hour later they fixed it and sent the whole word.",
+      "Within a few years, the network linked computers across the country, and later across the world. Today the internet still sends everything, videos, messages and games, as little packets, just as Baran and Davies imagined."
     ]
   },
   {
@@ -5223,17 +5403,10 @@ window.STORIES = [
       "Long ago, computers were so big they filled whole rooms.",
       "Then the main part of a computer was squeezed onto one tiny chip.",
       "Two friends, both named Steve, used chips like this to build a little computer by hand.",
+      "To buy the parts, one sold his van, and the other sold his calculator!",
       "A shop ordered fifty! They built them at home, partly in the garage.",
       "Next came a computer with a keyboard, a screen, and colors. Families could buy it!",
       "Today, almost every home has a computer."
-    ],
-    "story": [
-      "For about thirty years after computers were invented, they were giant, expensive machines that filled whole rooms. Only governments, big companies and universities had them, and experts ran them. Most people never touched one.",
-      "In the early 1970s, engineers squeezed the main thinking part of a computer, the processor, onto one small chip. Suddenly, a computer could be small enough to sit on a desk, and cheap enough for one person to own. Hobbyists in California started a club, the Homebrew Computer Club, to swap ideas about building their own.",
-      "Two friends in the club were both named Steve: Steve Wozniak, a brilliant engineer, and Steve Jobs, who was good at selling ideas. In 1976 Wozniak designed a small computer and built it by hand. Jobs persuaded a local computer shop to order fifty of them. To pay for the parts, Jobs sold his van and Wozniak sold his calculator. They and a few friends assembled the computers at the Jobs family’s house, partly in the garage, and called their company Apple.",
-      "Their first computer was just a board of chips; you had to add your own keyboard, screen and wooden case. So Wozniak designed a better one, the Apple II, which came in 1977, ready to use, with a keyboard and color pictures on a TV screen. People could play games, write, draw and learn to program at home.",
-      "Other companies made home computers too, like the Commodore 64 and IBM’s PC, and by the 1980s millions of families had one. The magazine Time, which usually names a \"Person of the Year\", named the computer \"Machine of the Year\" for 1982.",
-      "Today, almost every home has computers in it, and the phone in a grown-up’s pocket is a computer far more powerful than the room-sized machines of the past."
     ],
     "connectsTo": [
       "vacuum-tubes-to-silicon-chip",
@@ -5259,6 +5432,9 @@ window.STORIES = [
         "File:Apple-1, 1976, Computer History Museum.jpg"
       ],
       [
+        "File:1973 Volkswagen Type 2 (T2) facelift 1.7.jpg"
+      ],
+      [
         "File:Jobsmovie Los Altos.JPG"
       ],
       [
@@ -5267,6 +5443,15 @@ window.STORIES = [
       [
         "File:IBM Thinkpad R51.jpg"
       ]
+    ],
+    "grown": [
+      "For about thirty years after computers were invented, they were giant, expensive machines that filled whole rooms. Only governments, big companies and universities had them, and experts ran them. Most people never touched one.",
+      "In the early 1970s, engineers squeezed the main thinking part of a computer, the processor, onto one small chip. Suddenly, a computer could be small enough to sit on a desk, and cheap enough for one person to own. Hobbyists in California started a club, the Homebrew Computer Club, to swap ideas about building their own.",
+      "Two friends in the club were both named Steve: Steve Wozniak, a brilliant engineer, and Steve Jobs, who was good at selling ideas. In 1976 Wozniak designed a small computer and built it by hand.",
+      "Jobs persuaded a local computer shop to order fifty of them. But they needed money for the parts. Jobs sold his Volkswagen van, and Wozniak sold his expensive calculator.",
+      "They and a few friends assembled the computers at the Jobs family’s house, partly in the garage, and called their company Apple. That first computer was just a board of chips; buyers had to add their own keyboard, screen and case, often made of wood.",
+      "So Wozniak designed a better one, the Apple II, which came out in 1977 ready to use, with a keyboard and color pictures on a TV screen. People could play games, write, draw and learn to program at home. Other companies made home computers too, and by the 1980s millions of families had one. Time magazine named the computer \"Machine of the Year\" for 1982.",
+      "Today, almost every home has computers in it: laptops, tablets, game consoles, even in the television and the car. And the phone in a grown-up’s pocket is a computer far more powerful than the room-sized machines of the past."
     ]
   },
   {
@@ -5277,19 +5462,13 @@ window.STORIES = [
     "when": "1978",
     "kids": [
       "In 1957, the first satellite beeped as it flew around the Earth.",
-      "Scientists listened to the beeps to work out where it was.",
+      "Scientists listened to the beeps.",
+      "As it came closer, the beeps sounded higher, like a passing ambulance siren!",
       "Then they turned the idea around: satellites could tell you where YOU are!",
       "Today, about thirty GPS satellites circle the Earth.",
       "Each one has a super-accurate clock.",
+      "Einstein said clocks up high tick a tiny bit faster. GPS has to fix that every day!",
       "A phone listens to several satellites, and knows where it is!"
-    ],
-    "story": [
-      "In October 1957, the Soviet Union launched Sputnik, the first satellite. It sent out a steady beep-beep-beep by radio. At a lab in Maryland, two young scientists, William Guier and George Weiffenbach, listened to it. As Sputnik raced toward them, the beeps sounded slightly higher, and as it moved away, slightly lower, just like the siren of a passing ambulance. By measuring that change, they could work out exactly where the satellite was.",
-      "Then their boss asked a clever question: if you know where the satellite is, could you turn it around, and use the beeps to work out where you are? That idea led to the first satellite navigation system, used by the United States Navy to help ships and submarines find their position.",
-      "In 1978 the first satellite of a new system, the Global Positioning System, or GPS, was launched. Today about thirty GPS satellites circle the Earth, about 20,000 kilometers up. Each one carries extremely accurate atomic clocks, and constantly broadcasts the exact time and its own position.",
-      "A GPS receiver, like the one in a phone, listens to several satellites at once. Because the signals travel at the speed of light, they take a tiny moment to arrive, and each one arrives at a slightly different time. From those tiny differences, the receiver works out how far away each satellite is, and so exactly where you are, usually to within a few meters.",
-      "Timing is everything. Light travels about thirty centimeters, about a foot, in a billionth of a second, so the clocks must be incredibly precise. And here Albert Einstein comes in. His theories of relativity say that clocks moving fast tick a little slower, and clocks where gravity is weaker tick a little faster. Up in orbit, the satellites’ clocks gain about 38 millionths of a second every day compared with clocks on the ground. That sounds tiny, but if engineers didn’t correct for it, GPS positions would drift by about ten kilometers every day.",
-      "GPS was built for the military, but since the 1980s it has been free for everyone to use. Today it helps planes, ships, farmers, delivery drivers, and families finding their way, and it is proof that Einstein was right."
     ],
     "connectsTo": [
       "john-harrison-longitude-clocks",
@@ -5316,6 +5495,9 @@ window.STORIES = [
         "File:Erdfunkstelle Raisting 2.jpg"
       ],
       [
+        "File:Bedford J1 Ambulance 1966.jpg"
+      ],
+      [
         "File:Navstar-2F.jpg"
       ],
       [
@@ -5325,8 +5507,21 @@ window.STORIES = [
         "File:Ytterbium Optical Lattice Clock purple and green light.png"
       ],
       [
+        "File:Spacetime curvature.png"
+      ],
+      [
         "File:Olkhon Island, GPS navigation, Smartphone, Lake Baikal, Russia.jpg"
       ]
+    ],
+    "grown": [
+      "In October 1957, the Soviet Union launched Sputnik, the first satellite, a shiny metal ball with long antennas. It sent out a steady beep-beep-beep by radio, which anyone with a radio could hear.",
+      "At a lab in Maryland, two young scientists, William Guier and George Weiffenbach, listened to it carefully and recorded the beeps.",
+      "As Sputnik raced toward them, the beeps sounded slightly higher, and as it moved away, slightly lower, just like the siren of a passing ambulance. By measuring that change, they could work out exactly where the satellite was.",
+      "Then their boss asked a clever question: if you know where the satellite is, could you turn it around, and use the beeps to work out where you are? That idea led to the first satellite navigation system, used by the United States Navy to help ships and submarines find their position.",
+      "In 1978 the first satellite of a new system, the Global Positioning System, or GPS, was launched. Today about thirty GPS satellites circle the Earth, about 20,000 kilometers up, arranged so that several are always above you, wherever you are.",
+      "Each one carries extremely accurate atomic clocks, and constantly broadcasts the exact time and its own position. Timing is everything: light travels about thirty centimeters, about a foot, in a billionth of a second, so the clocks must be incredibly precise.",
+      "And here Albert Einstein comes in. His theories say that clocks moving fast tick a little slower, and clocks where gravity is weaker tick a little faster. Up in orbit, the satellites’ clocks gain about 38 millionths of a second every day. If engineers didn’t correct for it, GPS positions would drift by about ten kilometers every day.",
+      "A GPS receiver, like the one in a phone, listens to several satellites at once. Each signal takes a tiny moment to arrive, and each arrives at a slightly different time. From those tiny differences, the receiver works out where you are, usually to within a few meters. GPS helps planes, ships, farmers and families find their way, and it is proof that Einstein was right."
     ]
   },
   {
@@ -5341,15 +5536,8 @@ window.STORIES = [
       "Inside are glass threads, thin as a hair, that carry flashes of light.",
       "Special ships lay the cables across the ocean.",
       "If a cable breaks, a ship pulls it up and fixes it.",
+      "Sharks have even been seen biting the cables!",
       "Messages cross the ocean in less than a blink!"
-    ],
-    "story": [
-      "When you video-call someone across the ocean, or watch a show stored on a computer on another continent, the signal almost always travels along the bottom of the sea. Satellites carry only a small part of the world’s internet. The rest runs through cables lying on the ocean floor.",
-      "Inside each cable are fibers of extremely clear glass, each about as thin as a hair. Messages travel along them as flashes of laser light, millions of times a second. The light bounces along inside the fiber, trapped like a ball in a long tube, even around gentle bends.",
-      "The first telephone cable using optical fibers to cross the Atlantic, called TAT-8, began working in 1988. It could carry about forty thousand phone calls at once. Today’s cables carry many thousands of times more.",
-      "Laying a cable is a huge job. Special ships carry thousands of kilometers of cable coiled in giant tanks, and slowly unroll it as they cross the ocean, following a route mapped in advance to avoid underwater cliffs and volcanoes. Near the coast, the cable is buried in the seabed and wrapped in steel armor to protect it from fishing nets and ships’ anchors. In the deep ocean, it can be as thin as a garden hose. Every so often along the line, a repeater boosts the light so it can keep going.",
-      "Sometimes cables break, from earthquakes, landslides under the sea, or anchors. Then a repair ship goes out, hooks the cable from the sea floor, pulls it up to fix it, and lowers it again, just like the crew of the Great Eastern did in 1866. Sharks have even been seen biting cables, perhaps because they sense their tiny electric fields.",
-      "Today there are more than five hundred undersea cables, stretching well over a million kilometers, enough to wrap around the Earth more than thirty times. Together, they carry almost all the internet traffic between continents."
     ],
     "connectsTo": [
       "transatlantic-telegraph-cable-1858-1866",
@@ -5381,8 +5569,20 @@ window.STORIES = [
         "File:20140311 Cable-Layer SUBARU at Port of Keelung.jpg"
       ],
       [
+        "File:Tiburón azul (Prionace glauca), canal Fayal-Pico, islas Azores, Portugal, 2020-07-27, DD 14.jpg"
+      ],
+      [
         "File:Network equipment and cables organized in a server rack at a modern office environment during the afternoon.jpg"
       ]
+    ],
+    "grown": [
+      "When you video-call someone across the ocean, or watch a show stored on a computer on another continent, the signal almost always travels along the bottom of the sea. Satellites carry only a small part of the world’s internet. Today there are more than five hundred undersea cables, enough to wrap around the Earth more than thirty times.",
+      "Near the coast, the cable is buried in the seabed and wrapped in steel armor to protect it from fishing nets and ships’ anchors. In the deep ocean, where nothing disturbs it, it can be as thin as a garden hose.",
+      "Inside each cable are fibers of extremely clear glass, each about as thin as a hair. Messages travel along them as flashes of laser light, millions of times a second. The light bounces along inside the fiber, trapped like a ball in a long tube, even around gentle bends.",
+      "Laying a cable is a huge job. Special ships carry thousands of kilometers of cable coiled in giant tanks, and slowly unroll it as they cross the ocean, following a route mapped in advance to avoid underwater cliffs and volcanoes.",
+      "Sometimes cables break, from earthquakes, landslides under the sea, or anchors. Then a repair ship goes out, hooks the cable from the sea floor, pulls it up to fix it, and lowers it again, just like the crew of the Great Eastern did in 1866.",
+      "Sharks have been filmed biting cables, perhaps because they can sense tiny electric fields, which they use to find prey. Cable companies wrapped some cables in extra-tough material, just in case. But anchors and fishing nets cause far more damage than sharks.",
+      "The first fiber-optic cable across the Atlantic, in 1988, could carry about forty thousand phone calls at once. Today’s cables carry many thousands of times more, and a message can cross the ocean in a few hundredths of a second, faster than you can blink."
     ]
   },
   {
@@ -5393,6 +5593,7 @@ window.STORIES = [
       "Computers were connected by the internet, but finding things was very hard.",
       "At a big science lab, scientists from all over the world needed to share their work.",
       "Tim Berners-Lee had an idea: click on a word, and jump to another page!",
+      "His boss wrote on his idea: “Vague but exciting.” And let him try!",
       "He made the first website, on a computer with a sign: DO NOT TURN OFF!",
       "His lab gave the web to everyone, for free.",
       "Today, billions of people use the web every day!"
@@ -5408,6 +5609,9 @@ window.STORIES = [
         "File:Araneus trifolium and its web with fog droplets at Twin Peaks in San Francisco.jpg"
       ],
       [
+        "File:CERN Computer Center 01.jpg"
+      ],
+      [
         "File:First Web Server.jpg"
       ],
       [
@@ -5416,14 +5620,6 @@ window.STORIES = [
       [
         "File:Tablet computer.jpg"
       ]
-    ],
-    "story": [
-      "By the 1980s, the internet already connected many computers at universities and labs around the world. But it was hard to use. Information was scattered across different computers, in different formats, and to find anything you had to know exactly where it was and type special commands.",
-      "Tim Berners-Lee was a British computer scientist working at CERN, a huge physics laboratory near Geneva, on the border of Switzerland and France. Thousands of scientists from all over the world came and went at CERN, each with their own computers and documents. Berners-Lee saw how hard it was for them to share and find information.",
-      "In March 1989, he wrote a proposal for a system to link documents together, so that you could click on a word in one document and jump straight to another, even if it was stored on a computer on the other side of the world. These were called links, and the system of linked pages was a \"web.\" His boss, Mike Sendall, wrote three words on the cover of the proposal: \"Vague but exciting.\" And he let Berners-Lee work on it.",
-      "By the end of 1990, Berners-Lee had written everything needed: a way to write pages with links, called HTML; a way for computers to ask for pages and send them, called HTTP; an address for every page, called a URL; the first web browser, for reading pages; and the first web server, a computer that stores pages and sends them out. The first web server ran on a black computer in his office, with a label stuck on it: \"This machine is a server. DO NOT POWER IT DOWN!!\"",
-      "In August 1991, he made the web available to everyone on the internet. At first there were just a handful of websites. Then, in April 1993, CERN made an important decision: it gave the web to the world for free, without charging anyone to use the idea. Anyone could build a website or a browser. Soon there were millions of websites.",
-      "Today, billions of people use the web every day, to learn, shop, watch videos, play games and keep in touch. When you click a link, you are using Tim Berners-Lee’s idea. He was later knighted, becoming Sir Tim, and he still works to keep the web open and free for everyone."
     ],
     "title": "The World Wide Web",
     "chapter": "Computers",
@@ -5438,6 +5634,15 @@ window.STORIES = [
         "title": "Tim Berners-Lee",
         "url": "https://en.wikipedia.org/wiki/Tim_Berners-Lee"
       }
+    ],
+    "grown": [
+      "By the 1980s, the internet already connected many computers at universities and labs around the world. But it was hard to use. Information was scattered across different computers, in different formats, and to find anything you had to know exactly where it was and type special commands.",
+      "Tim Berners-Lee was a British computer scientist working at CERN, a huge physics laboratory near Geneva, on the border of Switzerland and France. Thousands of scientists from all over the world came and went, each with their own computers and documents. He saw how hard it was for them to share and find information.",
+      "In March 1989, he wrote a proposal for a system to link documents together, so that you could click on a word in one document and jump straight to another, even if it was stored on a computer on the other side of the world. These were called links, and the whole system of linked pages was a \"web\", like a spider’s.",
+      "His boss, Mike Sendall, wrote three words on the cover of the proposal: \"Vague but exciting.\" And he let Berners-Lee work on it.",
+      "By the end of 1990, Berners-Lee had written everything needed: a way to write pages with links, called HTML; a way for computers to ask for pages and send them, called HTTP; an address for every page, a URL; the first web browser; and the first web server, a black computer in his office with a label stuck on it: \"This machine is a server. DO NOT POWER IT DOWN!!\"",
+      "In August 1991, he made the web available to everyone on the internet. At first there were just a handful of websites. Then, in April 1993, CERN made an important decision: it gave the web to the world for free, without charging anyone to use the idea. Anyone could build a website or a browser. Soon there were millions of websites.",
+      "Today, billions of people use the web every day, to learn, shop, watch videos, play games and keep in touch. When you click a link, you are using Tim Berners-Lee’s idea. You can still visit the very first website, at CERN."
     ]
   },
   {
@@ -5450,17 +5655,11 @@ window.STORIES = [
       "Computers used to follow rules that people wrote, step by step.",
       "But some things are too hard to write rules for, like spotting a dog in a photo.",
       "So scientists let computers learn from lots and lots of examples.",
-      "A computer learned the game of Go by playing millions of games.",
+      "First, a computer reads a giant library, guessing the next word, over and over.",
+      "Then it practices! One computer learned Go by playing millions of games against itself.",
       "In 2016, it beat one of the best players in the world.",
-      "Today, computers can learn to talk, draw, and help people."
-    ],
-    "story": [
-      "For decades, programmers tried to make computers smart by writing step-by-step instructions for every situation: if you see this, do that. That worked well for calculators, but it fell apart when they tried to get a computer to hold a conversation or recognize a dog in a photo. There are simply too many rules to write by hand.",
-      "Modern artificial intelligence, or AI, works differently. Instead of being given rules, it learns from examples, in two big stages.",
-      "The first stage is called pretraining. Engineers build a giant network of numbers, loosely inspired by the connections in a brain, and feed it billions of sentences from books, encyclopedias and the internet. Over and over, the computer hides the next word in a sentence and tries to guess it. At first it guesses nonsense, and each mistake nudges its numbers slightly. After trillions of guesses, it has picked up grammar, facts and patterns of reasoning.",
-      "Reading a whole library gives an AI broad knowledge, but knowing facts isn’t the same as being good at solving problems. So the second stage is post-training. Engineers set the AI tasks to practice, almost like a gym, and give it a reward when it does well, so it gets better and better. People also check its answers and teach it to be helpful and careful.",
-      "A famous example of learning by practice came from the ancient board game Go, which has more possible positions than there are atoms in the universe. A company called DeepMind built a program named AlphaGo. It studied games played by people, then played millions of games against itself, learning from every win and loss. In March 2016, in Seoul, it played Lee Sedol, one of the best Go players in the world. In the second game, AlphaGo made a move, move 37, so unusual that experts watching thought it was a mistake. It turned out to be brilliant. AlphaGo won the match four games to one, though Lee Sedol won one game with a brilliant surprise move of his own.",
-      "Today’s AI systems, including ones that can talk with people, use a similar recipe: first read a library to learn the language, then practice to learn how to solve problems. They are powerful tools, and they still make mistakes, so people check their work."
+      "Today, computers can learn to talk, draw, and help people.",
+      "But they still make mistakes. So people check their work!"
     ],
     "connectsTo": [
       "turing-and-enigma-code",
@@ -5494,6 +5693,9 @@ window.STORIES = [
         "File:Artificial Neural Network with Chip.png"
       ],
       [
+        "File:Bookshelves in Hove Library 2025-08-20.jpg"
+      ],
+      [
         "File:Go (13×13) -- 2021 -- 6737.jpg"
       ],
       [
@@ -5501,7 +5703,20 @@ window.STORIES = [
       ],
       [
         "File:Toy Robot, large.jpg"
+      ],
+      [
+        "File:Magnifying glass with focus on paper.png"
       ]
+    ],
+    "grown": [
+      "For decades, programmers tried to make computers smart by writing step-by-step instructions for every situation: if you see this, do that. That worked well for calculators.",
+      "But it fell apart when they tried to get a computer to hold a conversation or recognize a dog in a photo. Dogs come in every shape, color and pose. There are simply too many rules to write by hand.",
+      "Modern artificial intelligence, or AI, works differently. Instead of being given rules, it learns from examples. Engineers build a giant network of numbers, loosely inspired by the connections in a brain, and adjust the numbers, a tiny bit at a time, every time it gets something wrong.",
+      "The first stage is called pretraining. The computer is fed billions of sentences from books, encyclopedias and the internet. Over and over, it hides the next word in a sentence and tries to guess it. At first it guesses nonsense. After trillions of guesses, it has picked up grammar, facts and patterns of reasoning.",
+      "Reading gives broad knowledge, but knowing facts isn’t the same as being good at solving problems. So the second stage is practice, called post-training: the AI is set tasks and rewarded when it does well. A famous example came from the ancient board game Go. A program named AlphaGo studied games played by people, then played millions of games against itself, learning from every win and loss.",
+      "In March 2016, in Seoul, AlphaGo played Lee Sedol, one of the best Go players in the world. In one game it made a move so unusual that experts thought it was a mistake. It turned out to be brilliant. AlphaGo won four games to one, though Lee Sedol won one game with a brilliant surprise move of his own.",
+      "Today’s AI systems, including ones that can talk with people, use a similar recipe: first read a library to learn the language, then practice to learn how to solve problems, while people teach them to be helpful and careful.",
+      "They are powerful tools, but they still make mistakes, sometimes saying wrong things very confidently. So it is important to check their work, just as you would check anyone’s."
     ]
   },
   {
