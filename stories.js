@@ -5731,16 +5731,9 @@ window.STORIES = [
       "A rocket works the same way: hot gas rushes out the back, and the rocket shoots forward!",
       "People laughed. They said rockets could never work.",
       "So in 1926 he built a small rocket to show them. It flew, and landed in a cabbage field!",
+      "He built bigger and bigger rockets in the desert, with fins to steer them.",
+      "In 1969, rockets took people to the Moon. The newspaper finally said: sorry, he was right!",
       "Today, rockets fly to space all the time!"
-    ],
-    "story": [
-      "When Robert Goddard was seventeen, in 1899, he climbed a cherry tree in his backyard in Massachusetts and daydreamed about a machine that could fly to Mars. He said later that when he climbed down, he was a different boy. He spent the rest of his life working on rockets.",
-      "How does a rocket work? Blow up a balloon and let it go: the air rushes out of the back, and the balloon zooms forward. A rocket does the same thing. It burns fuel and blasts hot gas out of the back as hard as it can, and that pushes the rocket forward. It doesn’t need air to push against, so it works even in empty space.",
-      "Rockets had existed for hundreds of years as fireworks and weapons, burning solid powder. Once lit, they couldn’t be controlled. Goddard worked out that a rocket burning liquid fuel, gasoline mixed with very cold liquid oxygen, could be much more powerful and could be throttled and steered. He also showed that a rocket could work in empty space, because it pushes itself forward by throwing gas out the back, with no air needed.",
-      "In 1920, he wrote a paper saying that a rocket could one day reach the Moon. A New York newspaper mocked him in an editorial, saying that he seemed to lack the knowledge taught in high school, because a rocket would have nothing to push against in space. Goddard, who was shy, mostly stopped talking about his ideas in public and kept working.",
-      "On a snowy day, March 16, 1926, on his aunt’s farm in Auburn, Massachusetts, he set up a strange-looking rocket inside a metal frame. It was taller than a person, with the engine at the top and the fuel tanks below. An assistant lit it with a blowtorch on a long pole. For a moment nothing happened. Then it whooshed up, flew for two and a half seconds, rose about 41 feet, and crashed into a cabbage field 184 feet away.",
-      "It doesn’t sound like much, but it was the first flight of a liquid-fueled rocket, the kind that would later carry people to the Moon. Goddard went on to build bigger rockets in the deserts of New Mexico, with fins, steering vanes and gyroscopes. Over his life he received more than two hundred patents.",
-      "Goddard died in 1945. On July 17, 1969, the day after Apollo 11 lifted off for the Moon, the same newspaper printed a correction to its 1920 editorial, saying it regretted the error."
     ],
     "connectsTo": [
       "wright-brothers-first-powered-flights-1903",
@@ -5773,8 +5766,24 @@ window.STORIES = [
         "File:First Flight of a Liquid Propellant Rocket (GSFC 20171208 Archive e002224).jpg"
       ],
       [
+        "File:Dr. Goddard Series L-C rocket 1939 springs attached to swivel rocket mount.jpg"
+      ],
+      [
         "File:Apollo 11 Launch - GPN-2000-000628.jpg"
+      ],
+      [
+        "File:2016 Falcon 9 at Vandenberg Air Force Base.jpg"
       ]
+    ],
+    "grown": [
+      "When Robert Goddard was seventeen, in 1899, he climbed a cherry tree in his backyard in Massachusetts and daydreamed about a machine that could fly to Mars. He said later that when he climbed down, he was a different boy. He spent the rest of his life working on rockets.",
+      "How does a rocket work? Blow up a balloon and let it go: the air rushes out of the back, and the balloon zooms forward.",
+      "A rocket does the same thing. It burns fuel and blasts hot gas out of the back as hard as it can, and that pushes the rocket forward. It doesn’t need air to push against, so it works even in empty space. Goddard worked out that a rocket burning liquid fuel, gasoline mixed with very cold liquid oxygen, could be much more powerful than old powder rockets, and could be controlled.",
+      "In 1920, he wrote a paper saying that a rocket could one day reach the Moon. A New York newspaper mocked him, saying he seemed to lack the knowledge taught in high school, because a rocket would have nothing to push against in space. Goddard, who was shy, mostly stopped talking about his ideas in public, and kept working.",
+      "On a snowy day, March 16, 1926, on his aunt’s farm in Auburn, Massachusetts, he set up a strange-looking rocket inside a metal frame. An assistant lit it with a blowtorch on a long pole. For a moment nothing happened. Then it whooshed up, flew for two and a half seconds, rose about 41 feet, and crashed into a cabbage field. It was the first flight of a liquid-fueled rocket.",
+      "Goddard went on to build bigger rockets in the deserts of New Mexico, with fins, steering vanes and gyroscopes to keep them flying straight. Some flew more than a mile high. Over his life he received more than two hundred patents.",
+      "Goddard died in 1945. On July 17, 1969, the day after Apollo 11 lifted off for the Moon on a giant liquid-fueled rocket, the same newspaper printed a correction to its 1920 editorial, saying it regretted the error.",
+      "Today, rockets launch from all over the world, carrying satellites, astronauts and space probes, many times every week. They all work just as Goddard said: by throwing hot gas out of the back."
     ]
   },
   {
@@ -5787,17 +5796,10 @@ window.STORIES = [
       "In 1957, a rocket blasted off with a shiny ball on top.",
       "The ball was called Sputnik. It had four long antennas.",
       "It flew around and around the Earth!",
-      "It went \"beep, beep, beep\" on the radio.",
+      "It went “beep, beep, beep” on the radio.",
       "People looked up at night to see it go by.",
+      "After three months, it fell back down, and burned up like a shooting star.",
       "Today, thousands of satellites circle the Earth."
-    ],
-    "story": [
-      "For thousands of years, people looked up at the Moon going around the Earth. Isaac Newton had imagined that if you threw something fast enough, it would fall around the Earth forever, just like the Moon. In the 1950s, rockets finally became powerful enough to try.",
-      "On October 4, 1957, the Soviet Union launched a rocket from the steppes of Kazakhstan. On top was a shiny metal ball, about the size of a beach ball, with four long antennas sticking out like whiskers. It was called Sputnik, which means \"fellow traveler\" in Russian.",
-      "Sputnik reached orbit and began circling the Earth, about once every hour and a half, more than 200 kilometers up. Inside, a small radio sent out a simple signal: beep, beep, beep. Radio amateurs all over the world tuned in and heard it. People went out at dawn and dusk to watch for a tiny moving star. Most of what they saw was actually the big empty rocket stage, which was flying around the Earth too, but Sputnik was up there, just ahead of it.",
-      "Sputnik’s batteries ran out after three weeks, and it went silent. A few months later it fell back into the air, and burned up like a shooting star.",
-      "In the United States, people were amazed and worried. The Soviet Union and the United States were rivals, and they started a race into space. The United States started a new space agency, NASA, in 1958, and schools put new effort into teaching science and mathematics.",
-      "Today, thousands of satellites circle the Earth. They help us forecast the weather, watch over forests and oceans, find our way with GPS, and send phone calls and television around the world. It all started with one little beeping ball."
     ],
     "connectsTo": [
       "gps-and-einsteins-clocks",
@@ -5830,8 +5832,20 @@ window.STORIES = [
         "File:Satellite tracks over Germany 2018 (ann19035b).jpg"
       ],
       [
+        "File:2014 Meteor.jpg"
+      ],
+      [
         "File:STS-134 International Space Station after undocking.jpg"
       ]
+    ],
+    "grown": [
+      "For thousands of years, people looked up at the Moon going around the Earth. Isaac Newton had imagined that if you threw something fast enough, it would fall around the Earth forever, just like the Moon. In the 1950s, rockets finally became powerful enough to try. On October 4, 1957, the Soviet Union launched a rocket from the steppes of Kazakhstan.",
+      "On top was a shiny metal ball, about the size of a beach ball, with four long antennas sticking out like whiskers. It was called Sputnik, which means \"fellow traveler\" in Russian.",
+      "Sputnik reached orbit and began circling the Earth, about once every hour and a half, more than 200 kilometers up, falling around the Earth just as Newton had imagined.",
+      "Inside, a small radio sent out a simple signal: beep, beep, beep. Radio amateurs all over the world tuned in and heard it.",
+      "People went out at dawn and dusk to watch for a tiny moving star. Most of what they saw was actually the big empty rocket stage, which was flying around the Earth too, but Sputnik was up there, just ahead of it. In the United States, people were amazed and worried, and a race into space began. NASA was started the next year.",
+      "Sputnik’s batteries ran out after three weeks, and it went silent. A few months later, the thin air high up slowed it down, and it fell back and burned up, like a shooting star.",
+      "Today, thousands of satellites circle the Earth. They help us forecast the weather, watch over forests and oceans, find our way with GPS, and send phone calls and television around the world. It all started with one little beeping ball."
     ]
   },
   {
@@ -5845,16 +5859,9 @@ window.STORIES = [
       "The first were tiny fruit flies!",
       "A dog named Laika was the first animal to go around the Earth.",
       "Two dogs, Belka and Strelka, flew around the Earth and came home safely.",
+      "Later, Strelka had puppies. One was a present for the American president’s daughter!",
       "A chimpanzee named Ham flew into space too, and pulled levers on command.",
       "Animals showed that it was safe for people to go to space."
-    ],
-    "story": [
-      "Before anyone went to space, nobody knew what it would do to a living body. Could you survive the huge push of a rocket launch? Could you breathe, eat and swallow while floating weightless? So the first space travelers were animals.",
-      "In 1947, American scientists sent fruit flies up on a rocket, along with some seeds, to see how they handled the radiation high above the atmosphere. The flies came back down by parachute, alive. They were the first animals in space.",
-      "In November 1957, a month after Sputnik, the Soviet Union launched a dog named Laika on Sputnik 2. She had been a stray on the streets of Moscow; scientists chose street dogs because they were used to cold and hunger. Laika became the first animal to orbit the Earth. But Sputnik 2 had been built in a rush, and there was no way to bring it back. Laika died after a few hours, when the cabin got too hot. Many people, including some of the scientists who had trained her, felt very sad about it.",
-      "In August 1960, two more dogs, Belka and Strelka, flew around the Earth seventeen times, with mice, rats and plants, and came home safely by parachute. They became famous. Later, Strelka had puppies, and one of them, named Pushinka, was given as a present to the daughter of the American president.",
-      "The Americans trained chimpanzees. In January 1961 a chimp named Ham flew up into space and back down on a short flight, pulling levers when lights flashed, to show that a pilot could still do tasks in space. In November 1961 another chimp, Enos, orbited the Earth twice and splashed down safely in the ocean.",
-      "These flights showed that living things could survive launch, floating and coming home. Just a few months after Belka and Strelka, the first person flew into space. Today there is a statue of Laika in Moscow, standing on top of a rocket."
     ],
     "connectsTo": [
       "sputnik-1957",
@@ -5887,11 +5894,23 @@ window.STORIES = [
         "File:Belka and Strelka 2020 stamp of Transnistria.jpg"
       ],
       [
+        "File:Pushinka, USSR \"Immigration\" Photo.jpg"
+      ],
+      [
         "File:Chimpanzee Ham in Biopack Couch - cropped.jpg"
       ],
       [
         "File:Vostok 6 capsule on display, 2016.jpg"
       ]
+    ],
+    "grown": [
+      "Before anyone went to space, nobody knew what it would do to a living body. Could you survive the huge push of a rocket launch? Could you breathe, eat and swallow while floating weightless? So the first space travelers were animals.",
+      "In 1947, American scientists sent fruit flies up on a rocket, along with some seeds, to see how they handled the radiation high above the air. The flies came back down by parachute, alive. They were the first animals in space.",
+      "In November 1957, a month after Sputnik, the Soviet Union launched a dog named Laika. She had been a stray on the streets of Moscow; scientists chose street dogs because they were used to cold and hunger. Laika became the first animal to orbit the Earth. But her spacecraft had been built in a rush, with no way to bring it back, and Laika died after a few hours, when the cabin got too hot. Many people, including the scientists who trained her, felt very sad. Today there is a statue of her in Moscow.",
+      "In August 1960, two more dogs, Belka and Strelka, flew around the Earth seventeen times, with mice, rats and plants, and came home safely by parachute. They became famous.",
+      "Later, Strelka had puppies. The Soviet leader gave one of them, named Pushinka, \"Fluffy\", as a present to Caroline Kennedy, the daughter of the American president, even though the two countries were rivals. Pushinka had puppies too, in the White House.",
+      "The Americans trained chimpanzees. In January 1961 a chimp named Ham flew up into space and back down, pulling levers when lights flashed, to show that a pilot could still do tasks in space. Later that year another chimp, Enos, orbited the Earth twice and splashed down safely in the ocean.",
+      "These flights showed that living things could survive launch, floating and coming home. Just a few months after Belka and Strelka, the first person flew into space, in a capsule like this one."
     ]
   },
   {
@@ -5903,18 +5922,12 @@ window.STORIES = [
     "kids": [
       "A pilot named Yuri Gagarin trained very hard to go to space.",
       "In 1961, he climbed into a little round spaceship on top of a rocket.",
-      "\"Let’s go!\" he called, as the rocket lifted off.",
+      "“Let’s go!” he called, as the rocket lifted off.",
       "He was the first person ever to go to space!",
-      "He flew all the way around the Earth.",
-      "He landed by parachute in a field."
-    ],
-    "story": [
-      "Yuri Gagarin grew up in a small village in the Soviet Union. When he was a boy, during the Second World War, he saw fighter planes land near his home and decided he wanted to fly. He became a jet pilot, and in 1960 he was chosen, with nineteen other pilots, to train as one of the first cosmonauts, the Russian word for space travelers.",
-      "The training was hard: spinning in machines, sitting in silent rooms for days, parachute jumps. Gagarin was short, which helped, because the capsule was small, and he was cheerful and calm. He was chosen to go first.",
-      "On the morning of April 12, 1961, he climbed into Vostok 1, a ball-shaped capsule on top of a giant rocket. As it lifted off, he called out, \"Poyekhali!\", which means \"Let’s go!\" Minutes later he was in orbit, the first person in space, floating weightless and looking down at the Earth. He described the blue haze around its edge and the clouds casting shadows on the ground.",
-      "He went once around the whole Earth in about 108 minutes. Most of the flight was controlled automatically from the ground, but he had a sealed envelope with a secret code that would let him take over if he needed to.",
-      "Coming back was the most dangerous part. The capsule spun as it fell, and its outside glowed with heat. Then, as planned, Gagarin was thrown out of the capsule by an ejection seat a few miles up and came down by his own parachute in a field. A farmer’s wife and her granddaughter saw a man in an orange suit and a white helmet walking toward them. He told them not to be afraid: \"I’m one of you, a Soviet. I’ve come from space!\"",
-      "Gagarin became one of the most famous people in the world. Every year on April 12, people around the world celebrate \"Yuri’s Night\" to remember the first human journey into space."
+      "He flew all the way around the Earth, in less than two hours.",
+      "Coming back, the outside of his spaceship got so hot it glowed!",
+      "High above the ground, he jumped out, and came down by parachute in a field.",
+      "A farmer saw him. “Don’t be afraid,” he said. “I’ve come from space!”"
     ],
     "connectsTo": [
       "first-animals-in-orbit-laika-and-enos",
@@ -5946,8 +5959,24 @@ window.STORIES = [
         "File:Vostok 1 orbit english.png"
       ],
       [
+        "File:Vostok1 descent module (cropped).jpg"
+      ],
+      [
         "File:Капсула в мемориале на месте приземления первого в мире космонавта Гагарина Ю. А.JPG"
+      ],
+      [
+        "File:Atkarsky District, Saratov Oblast, Russia - panoramio.jpg"
       ]
+    ],
+    "grown": [
+      "Yuri Gagarin grew up in a small village in the Soviet Union. As a boy, during the Second World War, he saw fighter planes land near his home and decided he wanted to fly. He became a jet pilot, and in 1960 he was chosen to train as one of the first cosmonauts, the Russian word for space travelers. The training was hard: spinning in machines, sitting in silent rooms for days, parachute jumps.",
+      "Gagarin was short, which helped, because the capsule was small, and he was cheerful and calm. He was chosen to go first. On the morning of April 12, 1961, he climbed into Vostok 1, a ball-shaped capsule on top of a giant rocket.",
+      "As it lifted off, he called out, \"Poyekhali!\", which means \"Let’s go!\"",
+      "Minutes later he was in orbit, the first person in space, floating weightless and looking down at the Earth. He described the blue haze around its edge and the clouds casting shadows on the ground.",
+      "He went once around the whole Earth in about 108 minutes. Most of the flight was controlled automatically from the ground, but he had a sealed envelope with a secret code that would let him take over if he needed to.",
+      "Coming back was the most dangerous part. The capsule plunged into the air so fast that its outside glowed with heat, and it spun as it fell. Gagarin was pressed hard into his seat.",
+      "As planned, a few miles up, an ejection seat threw him out of the capsule, and he came down under his own parachute, while the capsule landed nearby under a bigger one.",
+      "A farmer’s wife and her granddaughter saw a man in an orange suit and a white helmet walking toward them across a field. He told them not to be afraid: \"I’m one of you, a Soviet. I’ve come from space!\" Every year on April 12, people around the world celebrate \"Yuri’s Night\" to remember the first human journey into space."
     ]
   },
   {
@@ -5962,15 +5991,9 @@ window.STORIES = [
       "He was the first person ever to take a spacewalk.",
       "But his spacesuit puffed up like a balloon, and he couldn’t get back in!",
       "He let some air out of his suit, and squeezed back inside.",
+      "Then they landed in the wrong place: a snowy forest! They waited two cold nights for help.",
+      "He had taken colored pencils, and made the first drawing in space!",
       "Today, astronauts take spacewalks to fix the space station."
-    ],
-    "story": [
-      "Alexei Leonov was a Soviet pilot who also loved to paint. In 1965 he was chosen for a daring new task: to be the first person ever to step outside a spaceship, into open space.",
-      "On March 18, 1965, Leonov and his crewmate Pavel Belyayev flew into orbit in a spacecraft called Voskhod 2. It had a special inflatable tunnel on its side, called an airlock. Leonov climbed into it, the air was let out, and the outer hatch opened.",
-      "He pushed off and floated out, tied to the ship by a cord about five meters long. Below him the Earth was turning; he could see the Black Sea and the Mediterranean. It was completely silent, except for his own breathing and heartbeat. He floated, spinning slowly, for about twelve minutes, the first human being outside a spacecraft.",
-      "Then came the scary part. In the vacuum of space, his spacesuit had puffed up like a balloon. It was so stiff that his hands slid out of his gloves and his feet out of his boots, and he couldn’t fit back into the narrow airlock. Without telling the ground, he let some of the air out of his suit, which was dangerous, so it became soft enough to bend. He squeezed in head first, then had to curl around inside the tight tunnel to close the hatch. By the time he got back, he was soaked in sweat.",
-      "Their troubles weren’t over. The automatic landing system failed, so they had to steer back to Earth by hand, and they landed far off course, deep in a snowy forest in the Ural Mountains. They spent two freezing nights in the woods before rescuers on skis reached them.",
-      "Leonov took colored pencils into space with him and made the first drawing in space, of a sunrise over the Earth. Today, astronauts make spacewalks regularly, to build and repair the International Space Station, in suits designed with the lessons learned on that first walk."
     ],
     "connectsTo": [
       "magdeburg-hemispheres-1650s",
@@ -6002,8 +6025,24 @@ window.STORIES = [
         "File:Voskhod-2 airlock and spacesuit.jpg"
       ],
       [
+        "File:Winter-boreal-forest-Trondheim.jpg"
+      ],
+      [
+        "File:Colored pencils chevre.jpg"
+      ],
+      [
         "File:Sellers translating along truss during EVA-3 on STS-121.jpg"
       ]
+    ],
+    "grown": [
+      "Alexei Leonov was a Soviet pilot who also loved to paint. In 1965 he was chosen for a daring new task: to be the first person ever to step outside a spaceship, into open space.",
+      "On March 18, 1965, Leonov and his crewmate Pavel Belyayev flew into orbit in a spacecraft called Voskhod 2. It had a special inflatable tunnel on its side, called an airlock. Leonov climbed into it, the air was let out, and the outer hatch opened. He pushed off and floated out, tied to the ship by a cord about five meters long.",
+      "Below him the Earth was turning; he could see the Black Sea and the Mediterranean. It was completely silent, except for his own breathing and heartbeat. He floated, spinning slowly, for about twelve minutes, the first human being outside a spacecraft.",
+      "Then came the scary part. In the vacuum of space, his spacesuit had puffed up like a balloon. It was so stiff that his hands slid out of his gloves and his feet out of his boots, and he couldn’t fit back into the narrow airlock.",
+      "Without telling the ground, he let some of the air out of his suit, which was dangerous, until it was soft enough to bend. He squeezed in head first, then had to curl around inside the tight tunnel to close the hatch. By the time he got back, he was soaked in sweat.",
+      "Their troubles weren’t over. The automatic landing system failed, so they had to steer back to Earth by hand, and they landed far off course, deep in a snowy forest in the Ural Mountains. They spent two freezing nights in the woods, with wolves nearby, before rescuers on skis reached them.",
+      "Leonov had taken colored pencils into space, and made the first drawing in space, of a sunrise over the Earth. Later in life he became a well-known painter of space scenes.",
+      "Today, astronauts make spacewalks regularly, to build and repair the International Space Station, in suits designed with the lessons learned on that first walk."
     ]
   },
   {
@@ -6018,15 +6057,8 @@ window.STORIES = [
       "They flew around and around the Moon.",
       "Then they saw the Earth rising over the Moon!",
       "One of them took a picture. It’s one of the most famous pictures ever.",
+      "On Christmas Eve, millions of people watched them on TV, from the Moon!",
       "It showed how small and beautiful our Earth is."
-    ],
-    "story": [
-      "By 1968, astronauts had flown around the Earth many times, but no one had ever left it behind. In December 1968, three American astronauts, Frank Borman, Jim Lovell and Bill Anders, set out to be the first people to fly all the way to the Moon.",
-      "On December 21, the giant Saturn V rocket lifted them off. For three days they coasted through space. They were the first people to see the whole Earth as a round ball, small enough to cover with a thumb held at arm’s length.",
-      "On December 24, they fired their engine to slow down and went into orbit around the Moon. When they went behind it, they lost radio contact with Earth, and everyone in Mission Control waited anxiously until their signal came back. They were the first people to see the far side of the Moon with their own eyes. They circled the Moon ten times, photographing its gray, crater-covered surface to help plan the landings to come.",
-      "On their fourth orbit, as they came around the Moon, Bill Anders suddenly saw something over the gray horizon: the Earth, blue and white, rising over the Moon. \"Oh my God! Look at that picture over there!\" He grabbed a camera loaded with color film and took a photograph.",
-      "That photo, called Earthrise, became one of the most famous pictures ever taken. It showed the Earth as small, beautiful and alone in the blackness of space. On Christmas Eve, the crew sent a television broadcast from Moon orbit that was watched by millions of people around the world.",
-      "They splashed down safely in the Pacific Ocean on December 27. Anders later said: \"We came all this way to explore the Moon, and the most important thing is that we discovered the Earth.\" Many people say Earthrise helped people around the world see the need to take care of our planet."
     ],
     "connectsTo": [
       "apollo-11-first-moon-landing-1969"
@@ -6061,8 +6093,20 @@ window.STORIES = [
         "File:Earthrise - Apollo 8 (39292646471).png"
       ],
       [
+        "File:Bush TV62 television set, UK, 1956.jpg"
+      ],
+      [
         "File:The Earth seen from Apollo 17.jpg"
       ]
+    ],
+    "grown": [
+      "By 1968, astronauts had flown around the Earth many times, but no one had ever left it behind. In December 1968, three American astronauts, Frank Borman, Jim Lovell and Bill Anders, set out to be the first people to fly all the way to the Moon. On December 21, the giant Saturn V rocket lifted them off.",
+      "For three days they coasted through space. They were the first people to see the whole Earth as a round ball, small enough to cover with a thumb held at arm’s length.",
+      "On December 24, they fired their engine to slow down and went into orbit around the Moon. When they went behind it, they lost radio contact with Earth, and everyone in Mission Control waited anxiously until their signal came back. They were the first people to see the far side of the Moon with their own eyes. They circled it ten times, photographing its gray, cratered surface.",
+      "On their fourth orbit, Bill Anders suddenly saw something over the gray horizon: the Earth, blue and white, rising over the Moon. \"Oh my God! Look at that picture over there!\"",
+      "He grabbed a camera loaded with color film and took a photograph. That photo, called Earthrise, became one of the most famous pictures ever taken.",
+      "On Christmas Eve, the crew sent a television broadcast from Moon orbit, showing the Moon’s surface and reading from the Bible. It was watched by hundreds of millions of people around the world, at the end of a very troubled year.",
+      "They splashed down safely in the Pacific Ocean on December 27. Anders later said: \"We came all this way to explore the Moon, and the most important thing is that we discovered the Earth.\" Many people say Earthrise helped people see the need to take care of our planet."
     ]
   },
   {
@@ -6074,18 +6118,12 @@ window.STORIES = [
     "kids": [
       "In 1969, a giant rocket blasted off for the Moon.",
       "Two astronauts flew down to the Moon in a little lander called Eagle.",
+      "On the way down, the computer kept beeping alarms! Engineers said: keep going!",
       "There were big rocks, so they had to find a flat place to land.",
-      "\"The Eagle has landed!\"",
+      "With fuel running out: “The Eagle has landed!”",
       "Then they took the first steps on the Moon!",
-      "Their footprints are still there today."
-    ],
-    "story": [
-      "In 1961, the American president, John F. Kennedy, set a goal: to land a person on the Moon and bring them safely back before the end of the decade. Hundreds of thousands of people worked on it for eight years.",
-      "On July 16, 1969, the giant Saturn V rocket, as tall as a 36-story building, lifted off with three astronauts: Neil Armstrong, Buzz Aldrin and Michael Collins. Four days later, they were orbiting the Moon. Collins stayed in the command ship, Columbia, while Armstrong and Aldrin climbed into the small lunar lander, named Eagle, and headed down.",
-      "The landing nearly went wrong. Alarms kept going off on Eagle’s computer, because it was overloaded. Engineers in Houston quickly worked out it was safe to keep going. Then Armstrong saw that the computer was taking them toward a crater full of boulders as big as cars. He took over the controls and flew Eagle low over the surface, looking for a flat place, while the fuel ran lower and lower. With less than a minute of fuel left, he set it down gently. \"Houston, Tranquility Base here. The Eagle has landed.\"",
-      "A few hours later, Armstrong climbed down the ladder and stepped onto the Moon. \"That’s one small step for man, one giant leap for mankind,\" he said. About 600 million people watched on television. Aldrin followed him. They found that they could bounce in the Moon’s low gravity, where everything weighs one-sixth as much as on Earth.",
-      "They spent about two and a half hours outside. They planted a flag, set up experiments, and collected rocks and soil to bring home. They left behind a plaque that says: \"We came in peace for all mankind.\"",
-      "Then they flew back up, joined Collins, and returned to Earth, splashing down in the Pacific Ocean on July 24. Twelve people walked on the Moon between 1969 and 1972. Because there is no wind or rain on the Moon, their footprints are probably still there."
+      "They left a sign: “We came in peace for all mankind.”",
+      "Their footprints are still there. A spacecraft has even photographed their tracks!"
     ],
     "connectsTo": [
       "galileo-falling-objects-apollo-15",
@@ -6109,6 +6147,9 @@ window.STORIES = [
         "File:Eagle In Lunar Orbit - GPN-2000-001210.jpg"
       ],
       [
+        "File:Apollo DSKY CHM.agr.jpg"
+      ],
+      [
         "File:Apollo 17 Harrison H. Schmitt and Tracy's Rock - AS17-140-21493+AS17-140-21497 2025.jpg"
       ],
       [
@@ -6118,8 +6159,21 @@ window.STORIES = [
         "File:Apollo 11 bootprint 2.jpg"
       ],
       [
-        "File:Aldrin Apollo 11.jpg"
+        "File:Apollo 11 plaque closeup on Moon.jpg"
+      ],
+      [
+        "File:Apollo 11 Landing site 2xenlarge.png"
       ]
+    ],
+    "grown": [
+      "In 1961, the American president, John F. Kennedy, set a goal: to land a person on the Moon and bring them safely back before the end of the decade. Hundreds of thousands of people worked on it for eight years. On July 16, 1969, the giant Saturn V rocket, as tall as a 36-story building, lifted off with three astronauts: Neil Armstrong, Buzz Aldrin and Michael Collins.",
+      "Four days later, they were orbiting the Moon. Collins stayed in the command ship, Columbia, while Armstrong and Aldrin climbed into the small lunar lander, named Eagle, and headed down.",
+      "The landing nearly went wrong. Alarms kept going off on Eagle’s small computer, because it was overloaded with work. In Houston, a young engineer quickly worked out that it was still safe to keep going, and Mission Control told the astronauts to continue.",
+      "Then Armstrong saw that the computer was taking them toward a crater full of boulders as big as cars. He took over the controls and flew Eagle low over the surface, looking for a flat place, while the fuel ran lower and lower.",
+      "With less than a minute of fuel left, he set it down gently. \"Houston, Tranquility Base here. The Eagle has landed.\"",
+      "A few hours later, Armstrong climbed down the ladder and stepped onto the Moon. \"That’s one small step for man, one giant leap for mankind,\" he said. About 600 million people watched on television. Aldrin followed him. They could bounce in the Moon’s low gravity, where everything weighs one-sixth as much as on Earth.",
+      "They spent about two and a half hours outside. They planted a flag, set up experiments, and collected rocks and soil to bring home. On Eagle’s leg, they left a plaque that says: \"Here men from the planet Earth first set foot upon the Moon, July 1969 A.D. We came in peace for all mankind.\"",
+      "Then they flew back up, joined Collins, and splashed down in the Pacific Ocean on July 24. Twelve people walked on the Moon between 1969 and 1972. Because there is no wind or rain on the Moon, their footprints are probably still there, and a spacecraft orbiting the Moon has photographed the landing sites, with the astronauts’ paths still visible."
     ]
   },
   {
@@ -6139,14 +6193,6 @@ window.STORIES = [
       "Engineers on Earth invented a fix from a bag, cardboard, and tape. The astronauts built it!",
       "At last they fell back through the air, in a fiery ride. The radio went silent.",
       "Then: parachutes! They splashed down safely in the ocean. Everyone came home!"
-    ],
-    "story": [
-      "In April 1970, three astronauts, Jim Lovell, Jack Swigert and Fred Haise, were flying toward the Moon on Apollo 13. It was supposed to be the third Moon landing. On the third day, more than two hundred thousand miles from home, there was a loud bang, the spacecraft shook, and warning lights lit up. Swigert radioed: \"Houston, we’ve had a problem.\" An oxygen tank had blown apart.",
-      "The main spaceship, Odyssey, was losing its oxygen, its electricity and its water. They couldn’t land on the Moon anymore. Their new mission was simply to get home alive. They couldn’t just turn around; they had to swing around the Moon and use its gravity to sling them back toward Earth.",
-      "They climbed into the small lunar lander, Aquarius, which was built to keep two astronauts alive for two days on the Moon, not three men for four days in space. To save power, they shut almost everything off. It became very cold, close to freezing, and water dripped down the walls.",
-      "Then a quiet, dangerous problem began. Every breath the astronauts breathed out added carbon dioxide to the air. Too much of it would poison them. The lander had canisters of a chemical that soaks up carbon dioxide, but it didn’t have enough. The main ship had plenty of spare canisters, but they were square, and the lander’s holes were round. A square peg in a round hole.",
-      "Down in Mission Control in Houston, engineers gathered every item the astronauts had on board and spread them on a table. They worked out a way to make an adapter using a plastic bag, the cardboard cover of a flight manual, a hose from a spacesuit, and lots of gray tape. They read the instructions up to the crew, step by step, and the astronauts built it. It worked, and the air became safe again.",
-      "There were more problems to solve, like how to restart the cold, powered-down main ship for the trip through the atmosphere, using very little electricity. On April 17, millions of people held their breath as the capsule fell silent behind its fiery reentry. Then the parachutes opened, and Apollo 13 splashed down safely in the Pacific Ocean. It’s been called a \"successful failure\": they never reached the Moon, but everyone came home."
     ],
     "connectsTo": [
       "magdeburg-hemispheres-1650s",
@@ -6198,6 +6244,18 @@ window.STORIES = [
       [
         "File:Apollo 13 Recovery Area - GPN-2002-000052.jpg"
       ]
+    ],
+    "grown": [
+      "In April 1970, three astronauts, Jim Lovell, Jack Swigert and Fred Haise, were flying toward the Moon on Apollo 13. It was supposed to be the third Moon landing.",
+      "On the third day, more than two hundred thousand miles from home, there was a loud bang, the spacecraft shook, and warning lights lit up. Swigert radioed: \"Houston, we’ve had a problem.\" An oxygen tank had blown apart, and part of the side of the ship was torn away.",
+      "The main spaceship, Odyssey, was losing its oxygen, its electricity and its water. They couldn’t land on the Moon anymore. Their new mission was simply to get home alive.",
+      "They couldn’t just turn around; they were going too fast. They had to swing around the Moon and use its gravity to sling them back toward Earth, passing behind the Moon, out of radio contact.",
+      "They climbed into the small lunar lander, Aquarius, which became their lifeboat. It was built to keep two astronauts alive for two days on the Moon, not three men for four days in space.",
+      "To save power, they shut almost everything off, even the heaters. It became very cold, close to freezing, and water dripped down the walls. They could hardly sleep.",
+      "Then a quiet, dangerous problem began. Every breath the astronauts breathed out added carbon dioxide to the air. Too much would poison them. The lander’s canisters that soak it up were filling. The main ship had spare canisters, but they were square, and the lander’s holes were round: a square peg in a round hole.",
+      "In Mission Control in Houston, engineers gathered every item the astronauts had on board and spread them on a table. They worked out a way to make an adapter using a plastic bag, the cardboard cover of a flight manual, a hose from a spacesuit, and lots of gray tape. They read the instructions up to the crew, step by step, and the astronauts built it. It worked.",
+      "There were more problems to solve, like how to restart the cold, powered-down main ship for the trip through the air, using very little electricity. On April 17, millions of people held their breath as the capsule went silent behind its fiery reentry, for longer than expected.",
+      "Then the parachutes opened, and Apollo 13 splashed down safely in the Pacific Ocean. It’s been called a \"successful failure\": they never reached the Moon, but everyone came home, thanks to teamwork and clever thinking."
     ]
   },
   {
@@ -6212,15 +6270,9 @@ window.STORIES = [
       "They saw Jupiter’s giant storm, and volcanoes on its moon!",
       "They flew past Saturn and its rings.",
       "Voyager 2 visited blue Uranus and Neptune too.",
-      "They carry a golden record with sounds and music from Earth."
-    ],
-    "story": [
-      "In the 1960s, a young scientist named Gary Flandro noticed something special. In the late 1970s, the four giant outer planets, Jupiter, Saturn, Uranus and Neptune, would line up on the same side of the Sun, which happens only about once every 176 years. A spacecraft could fly past Jupiter and use its gravity like a slingshot to throw it on to Saturn, and from Saturn to Uranus, and from Uranus to Neptune. This was called the Grand Tour.",
-      "NASA built two spacecraft, Voyager 1 and Voyager 2, each about the size of a small car, with a big dish antenna to talk to Earth. They were launched in 1977. Because the outer planets are so far from the Sun, they ran on electricity from a special nuclear battery instead of solar panels.",
-      "In 1979 the Voyagers flew past Jupiter. They saw its Great Red Spot, a storm bigger than the Earth, up close. They discovered that Jupiter’s moon Io has active volcanoes, the first ever found anywhere except Earth, shooting material high into space. Then they flew on to Saturn, with its icy rings, and sent back amazing pictures.",
-      "Voyager 1 then headed out of the solar system. Voyager 2 kept going on the Grand Tour. In 1986 it flew past Uranus, and in 1989 past Neptune, a deep blue world with the fastest winds in the solar system. It is still the only spacecraft ever to visit those two planets.",
-      "Each Voyager carries a golden record, like an old music album, in case anyone out there ever finds it. It holds greetings in 55 languages, music from around the world, and sounds of Earth, like rain, birds, a baby crying and a kiss. In 1990, from about six billion kilometers away, Voyager 1 turned its camera back and took a picture of the Earth: a tiny pale blue dot, smaller than a pixel, in a ray of sunlight.",
-      "Voyager 1 is now the farthest human-made object, more than 25 billion kilometers away. A radio message from Earth takes nearly a day to reach it. Both Voyagers have left the Sun’s neighborhood and are traveling between the stars, still sending faint signals home almost fifty years after they launched."
+      "They carry a golden record with sounds and music from Earth.",
+      "From far away, Voyager took a picture of Earth: a tiny pale blue dot!",
+      "The Voyagers are still flying between the stars, almost fifty years later!"
     ],
     "connectsTo": [
       "discovery-of-neptune-1846"
@@ -6252,7 +6304,23 @@ window.STORIES = [
       ],
       [
         "File:The Sounds of Earth Record Cover - GPN-2000-001978.jpg"
+      ],
+      [
+        "File:Pale Blue Dot.png"
+      ],
+      [
+        "File:Goldstone DSN antenna.jpg"
       ]
+    ],
+    "grown": [
+      "In the 1960s, a young scientist named Gary Flandro noticed something special. In the late 1970s, the four giant outer planets, Jupiter, Saturn, Uranus and Neptune, would line up on the same side of the Sun, which happens only about once every 176 years. A spacecraft could fly past Jupiter and use its gravity like a slingshot to throw it on to Saturn, and from there to Uranus and Neptune. This was called the Grand Tour.",
+      "NASA built two spacecraft, Voyager 1 and Voyager 2, each about the size of a small car, with a big dish antenna to talk to Earth. They were launched in 1977. Because the outer planets are so far from the Sun, they ran on electricity from a special nuclear battery instead of solar panels.",
+      "In 1979 the Voyagers flew past Jupiter. They saw its Great Red Spot, a storm bigger than the Earth, up close. They discovered that Jupiter’s moon Io has active volcanoes, the first ever found anywhere except Earth, shooting material high into space.",
+      "Then they flew on to Saturn, and sent back amazing pictures of its icy rings, which turned out to be made of thousands of thin ringlets.",
+      "Voyager 1 then headed out of the solar system. Voyager 2 kept going on the Grand Tour. In 1986 it flew past Uranus, and in 1989 past Neptune, a deep blue world with the fastest winds in the solar system. It is still the only spacecraft ever to visit those two planets.",
+      "Each Voyager carries a golden record, like an old music album, in case anyone out there ever finds it. It holds greetings in 55 languages, music from around the world, and sounds of Earth, like rain, birds, a baby crying and a kiss, with instructions on the cover for how to play it.",
+      "In 1990, from about six billion kilometers away, Voyager 1 turned its camera back and took a picture of the Earth: a tiny pale blue dot, smaller than a pixel, in a ray of sunlight. The astronomer Carl Sagan said that everyone who ever lived, lived on that little dot.",
+      "Voyager 1 is now the farthest human-made object, more than 25 billion kilometers away. A radio message from Earth takes nearly a day to reach it, sent by giant dish antennas. Both Voyagers have left the Sun’s neighborhood and are traveling between the stars, still sending faint signals home."
     ]
   },
   {
@@ -6265,17 +6333,10 @@ window.STORIES = [
       "Stars look blurry through the air, so people put a telescope in space.",
       "But Hubble’s first pictures were blurry!",
       "Its big mirror was the wrong shape, by a tiny bit.",
-      "Astronauts flew up to give it \"glasses.\"",
+      "Astronauts flew up to give it “glasses.”",
       "They fixed it on long spacewalks.",
-      "Now Hubble takes amazing pictures of space!"
-    ],
-    "story": [
-      "When we look at the stars from the ground, we look through the air, which is always moving and shimmering. That’s why stars twinkle, and why even the biggest telescopes on Earth see them a little blurry. Astronomers dreamed of putting a telescope above the air, in space.",
-      "In April 1990, the space shuttle Discovery carried the Hubble Space Telescope into orbit. It was the size of a school bus, with a mirror 2.4 meters across, named after the astronomer Edwin Hubble, who discovered that there are other galaxies beyond our own. Everyone was excited. But when the first pictures came back, they were blurry.",
-      "The problem was the mirror. It had been ground to the wrong shape, too flat at the edges by about one-fiftieth of the thickness of a human hair. A tiny mistake in the measuring tool had caused it. Comedians made jokes about the billion-dollar telescope that couldn’t see.",
-      "Hubble had been designed so astronauts could visit and repair it. Engineers couldn’t fix the mirror, but they could give Hubble glasses: a set of small mirrors bent in exactly the opposite way, to cancel out the error.",
-      "In December 1993, seven astronauts flew up on the space shuttle Endeavour. They caught Hubble with the shuttle’s robot arm and held it in the cargo bay. Over five long spacewalks, working in bulky suits and gloves, they installed the corrective optics, a new camera and new solar panels. When the new pictures came back, they were sharp and beautiful. Scientists said it had been fixed beyond their wildest hopes.",
-      "Since then, Hubble has taken more than a million observations. It has photographed stars being born, planets around other stars and galaxies so far away that their light has been traveling for more than thirteen billion years. In 1995 it stared for ten days at a tiny, dark patch of sky, about as big as a tennis ball seen from a hundred meters away, and found it full of thousands of galaxies."
+      "Now Hubble takes amazing pictures of space!",
+      "It looked at a tiny dark patch of sky for ten days, and found thousands of galaxies!"
     ],
     "connectsTo": [
       "james-webb-space-telescope-unfolding"
@@ -6311,7 +6372,19 @@ window.STORIES = [
       ],
       [
         "File:Pillars of creation 2014 HST WFC3-UVIS full-res denoised.jpg"
+      ],
+      [
+        "File:The Hubble Deep Field (opo9601a1).jpg"
       ]
+    ],
+    "grown": [
+      "When we look at the stars from the ground, we look through the air, which is always moving and shimmering. That’s why stars twinkle, and why even big telescopes on Earth see them a little blurry. In April 1990, the space shuttle Discovery carried the Hubble Space Telescope into orbit, above the air. It was the size of a school bus, with a mirror 2.4 meters across.",
+      "Everyone was excited. But when the first pictures came back, they were blurry.",
+      "The problem was the mirror. It had been ground to the wrong shape, too flat at the edges by about one-fiftieth of the thickness of a human hair. A tiny mistake in a measuring tool had caused it. Comedians made jokes about the billion-dollar telescope that couldn’t see.",
+      "Hubble had been designed so astronauts could visit and repair it. Engineers couldn’t fix the mirror, but they could give Hubble glasses: a set of small mirrors bent in exactly the opposite way, to cancel out the error.",
+      "In December 1993, seven astronauts flew up on the space shuttle Endeavour. They caught Hubble with the shuttle’s robot arm and held it in the cargo bay. Over five long spacewalks, working in bulky suits and gloves, they installed the corrective optics, a new camera and new solar panels.",
+      "When the new pictures came back, they were sharp and beautiful. Scientists said it had been fixed beyond their wildest hopes. Astronauts visited four more times to repair and upgrade it. Hubble has photographed stars being born, planets around other stars and galaxies colliding.",
+      "In 1995, Hubble stared for ten days at a tiny, dark, empty-looking patch of sky, about as big as a tennis ball seen from a hundred meters away. It found it full of about three thousand galaxies, some so far away that their light has been traveling for more than twelve billion years."
     ]
   },
   {
@@ -6323,18 +6396,12 @@ window.STORIES = [
     "kids": [
       "Mars is a cold, red, dusty planet.",
       "People sent robots with wheels, called rovers, to explore it.",
+      "They landed inside giant airbags, bouncing across the ground like beach balls!",
       "One rover, Opportunity, was meant to last 90 days. It kept going for 14 years!",
       "It found rocks that showed Mars once had water.",
+      "A bigger rover was lowered down on ropes by a flying rocket crane!",
       "A newer rover brought a tiny helicopter called Ingenuity.",
       "Ingenuity was the first helicopter to fly on another planet!"
-    ],
-    "story": [
-      "Mars is a cold, dusty desert planet, red because its soil is full of rust. Scientists wanted to know: did Mars ever have water, and could anything ever have lived there? To find out, NASA sent robots on wheels, called rovers.",
-      "In January 2004, two rovers named Spirit and Opportunity landed on opposite sides of Mars. Each was about the size of a golf cart and ran on solar panels. They landed inside giant airbags, bouncing across the ground like beach balls before rolling to a stop. They were designed to work for about ninety days.",
-      "Opportunity kept going for more than fourteen years. It found rocks and tiny round pebbles that could only have formed in water, proof that Mars once had lakes or wet ground. It drove more than 45 kilometers, longer than a marathon. Dust storms covered its solar panels, but sometimes the wind blew them clean again. In 2018, a huge dust storm covered the whole planet and blocked the sunlight. Opportunity fell silent, and never woke up again.",
-      "In 2012, a much bigger rover, Curiosity, as big as a car, was lowered to the ground on cables by a hovering \"sky crane\" with rockets. In February 2021, another rover, Perseverance, landed the same way. It is collecting rock samples in little tubes, which might one day be brought back to Earth.",
-      "Perseverance carried a passenger: a tiny helicopter called Ingenuity, weighing less than two kilograms. Flying on Mars is very hard because the air is so thin, about one percent as thick as on Earth, so the blades have to spin incredibly fast. On April 19, 2021, Ingenuity rose about three meters, hovered for 39 seconds and landed. It was the first powered flight on another planet.",
-      "Under its solar panel, Ingenuity carried a tiny piece of fabric from the wing of the Wright brothers’ first airplane, which flew in 1903. Ingenuity was supposed to fly five times. It flew 72 times before a damaged blade grounded it in 2024."
     ],
     "connectsTo": [
       "wright-brothers-first-powered-flights-1903"
@@ -6360,10 +6427,16 @@ window.STORIES = [
         "File:NASA Mars Rover.jpg"
       ],
       [
+        "File:Airbags des rovers Spirit et Opportunity.jpg"
+      ],
+      [
         "File:PIA22928-MarsOpportunityRover-BackTrackView-20100804.jpg"
       ],
       [
         "File:Blueberries eagle.gif"
+      ],
+      [
+        "File:Sky Crane - Curiosity.jpg"
       ],
       [
         "File:Mars 2020 selfie containing both perseverance rover and ingenuity.gif"
@@ -6371,6 +6444,16 @@ window.STORIES = [
       [
         "File:Ingenuity's First Black-and-White Image From the Air.jpg"
       ]
+    ],
+    "grown": [
+      "Mars is a cold, dusty desert planet, red because its soil is full of rust. Scientists wanted to know: did Mars ever have water, and could anything ever have lived there?",
+      "To find out, NASA sent robots on wheels, called rovers. They are driven from Earth, but a message takes several minutes to get there, so rovers have to be careful and partly drive themselves.",
+      "In January 2004, two rovers named Spirit and Opportunity landed on opposite sides of Mars. Each was about the size of a golf cart and ran on solar panels. They landed wrapped in giant airbags, bouncing across the ground like beach balls before rolling to a stop.",
+      "They were designed to work for about ninety days. Opportunity kept going for more than fourteen years. Dust covered its solar panels, but sometimes the wind blew them clean again. It drove more than 45 kilometers, longer than a marathon. In 2018, a huge dust storm covered the whole planet and blocked the sunlight. Opportunity fell silent, and never woke up again.",
+      "It found rocks and tiny round pebbles, nicknamed \"blueberries\", that could only have formed in water: proof that Mars once had lakes or wet ground.",
+      "In 2012, a much bigger rover, Curiosity, as big as a car, landed. It was too heavy for airbags, so a hovering \"sky crane\" with rockets lowered it to the ground on cables, then flew away. Curiosity takes selfies with a camera on its arm.",
+      "In February 2021, another rover, Perseverance, landed the same way. It is collecting rock samples in little tubes, which might one day be brought back to Earth. And it carried a passenger: a tiny helicopter called Ingenuity, weighing less than two kilograms.",
+      "Flying on Mars is very hard because the air is so thin, about one percent as thick as on Earth, so the blades have to spin incredibly fast. On April 19, 2021, Ingenuity rose about three meters, hovered and landed: the first powered flight on another planet. It carried a tiny piece of fabric from the Wright brothers’ first airplane. It was supposed to fly five times. It flew 72 times."
     ]
   },
   {
@@ -6385,15 +6468,9 @@ window.STORIES = [
       "The comet was shaped like a giant rubber duck!",
       "Rosetta dropped a little lander called Philae onto the comet.",
       "Philae bounced, and landed in the shadow of a cliff.",
-      "It sent back pictures from the surface of a comet!"
-    ],
-    "story": [
-      "Comets are big lumps of ice and dust left over from when the planets formed, more than four and a half billion years ago. When a comet comes close to the Sun, its ice turns to gas and blows out into a glowing tail. Scientists wanted to study one up close, to learn what the early solar system was made of, and maybe where Earth’s water came from.",
-      "In 2004, the European Space Agency launched a spacecraft called Rosetta, named after the Rosetta Stone, which helped people read ancient Egyptian writing. Riding on its side was a small lander, about the size of a washing machine, called Philae. Their target was a comet called 67P. To catch it, Rosetta had to swing past Earth three times and Mars once, and travel for ten years. For part of the trip, it was so far from the Sun that it was put to sleep for more than two and a half years to save power.",
-      "In August 2014, Rosetta finally reached the comet and went into orbit around it. The comet turned out to be shaped like a giant rubber duck, about four kilometers long, with cliffs, boulders and pits.",
-      "On November 12, 2014, Rosetta released Philae, which drifted down for seven hours. The comet’s gravity is so weak that Philae weighed about as much as a sheet of paper there, so it had harpoons to anchor itself. But the harpoons didn’t fire. Philae touched down, bounced up almost a kilometer high, floated for two hours, bounced again, and finally came to rest on its side, in the shadow of a cliff.",
-      "In the shade, its solar panels couldn’t get enough sunlight. The team had about 60 hours of battery power, and they raced to run as many experiments as possible. Philae drilled, sniffed and measured, and sent back the first pictures from the surface of a comet. Then its battery ran out, and it went to sleep. In 2015 it woke briefly as the comet moved closer to the Sun, and in 2016 Rosetta finally spotted it in a photograph, wedged in a dark crack.",
-      "Rosetta studied the comet for two years. It found that the comet’s water is a bit different from Earth’s oceans, and discovered ingredients of life, like simple building blocks of proteins. In September 2016, Rosetta ended its mission by gently landing on the comet too."
+      "It sent back pictures from the surface of a comet!",
+      "Then its battery ran out. Two years later, Rosetta spotted it, stuck in a dark crack.",
+      "At the end, Rosetta gently landed on the comet too, next to its little friend."
     ],
     "connectsTo": [
       "halleys-comet-prediction",
@@ -6430,7 +6507,23 @@ window.STORIES = [
       ],
       [
         "File:Philae s first touchdown seen by Rosetta s NavCam.gif"
+      ],
+      [
+        "File:Philae found (36151637845).jpg"
+      ],
+      [
+        "File:Comet 67P True color.jpg"
       ]
+    ],
+    "grown": [
+      "Comets are big lumps of ice and dust left over from when the planets formed, more than four and a half billion years ago. When a comet comes close to the Sun, its ice turns to gas and blows out into a glowing tail. Scientists wanted to study one up close, to learn what the early solar system was made of.",
+      "In 2004, the European Space Agency launched a spacecraft called Rosetta, with a small lander, about the size of a washing machine, called Philae, riding on its side. To catch the comet, Rosetta had to swing past Earth three times and Mars once, and travel for ten years. For part of the trip it was so far from the Sun that it was put to sleep for more than two and a half years to save power.",
+      "In August 2014, Rosetta finally reached the comet, called 67P, and went into orbit around it. The comet turned out to be shaped like a giant rubber duck, about four kilometers long, with cliffs, boulders and pits.",
+      "On November 12, 2014, Rosetta released Philae, which drifted down for seven hours. The comet’s gravity is so weak that Philae weighed about as much as a sheet of paper there, so it had harpoons to anchor itself.",
+      "But the harpoons didn’t fire. Philae touched down, bounced up almost a kilometer high, floated for two hours, bounced again, and finally came to rest on its side, in the shadow of a cliff.",
+      "In the shade, its solar panels couldn’t get enough sunlight. The team had about 60 hours of battery power, and they raced to run as many experiments as possible. Philae drilled, sniffed and measured, and sent back the first pictures from the surface of a comet.",
+      "Then its battery ran out, and it went to sleep. It woke briefly the next year, as the comet came closer to the Sun. In September 2016, Rosetta finally spotted it in a photograph, wedged in a dark crack.",
+      "Rosetta studied the comet for two years, and found ingredients of life, like simple building blocks of proteins. In September 2016, it ended its mission by gently landing on the comet too, sending pictures all the way down."
     ]
   },
   {
@@ -6445,15 +6538,8 @@ window.STORIES = [
       "Landing a rocket is like balancing a giant broomstick!",
       "The first tries ended in crashes.",
       "In 2015, a rocket came down and landed standing up!",
+      "Some even land on a ship, far out in the ocean!",
       "Now rockets land and fly again and again."
-    ],
-    "story": [
-      "For more than fifty years, rockets were used only once. After the big lower part, called the booster, burned its fuel and pushed the spaceship up, it dropped away and fell into the ocean, or burned up. Imagine building a new airplane for every flight and throwing it away afterwards. That’s one reason going to space was so expensive.",
-      "Engineers had long dreamed of rockets that could land and fly again. The space shuttle’s side boosters were fished out of the sea and reused, but cleaning and rebuilding them cost almost as much as building new ones.",
-      "In the 2000s, a few new companies set out to do it differently: bring the booster back down and land it upright, standing on its legs, ready to fly again. It is a bit like balancing a broomstick on your hand, but the broomstick is as tall as a 14-story building, falling at hundreds of miles an hour.",
-      "To land, the booster flips around in space, relights its engines to slow down, steers through the air with little metal fins shaped like waffles, unfolds four legs, and fires its engine one last time to touch down gently. The first tries ended in fiery crashes, tipping over or running out of fuel.",
-      "In November 2015, a small rocket called New Shepard flew to the edge of space and landed back upright. A month later, on December 21, 2015, the booster of a much bigger rocket, a Falcon 9 that had just sent satellites into orbit, came back down and landed standing up in Florida. In 2016, one even landed on a ship floating in the ocean.",
-      "Today, landing and reusing boosters is routine. Some boosters have flown more than twenty times. Like reusing an airplane instead of throwing it away, it has made launching satellites much cheaper."
     ],
     "connectsTo": [
       "goddard-rocket-cabbage-field-1926"
@@ -6489,8 +6575,20 @@ window.STORIES = [
         "File:CRS-6 first stage booster landing attempt.jpg"
       ],
       [
+        "File:CRS-8 (26239020092).jpg"
+      ],
+      [
         "File:Falcon Heavy Side Boosters landing on LZ1 and LZ2 - 2018 (25254688767).jpg"
       ]
+    ],
+    "grown": [
+      "For more than fifty years, rockets were used only once. After the big lower part, called the booster, burned its fuel and pushed the spaceship up, it dropped away and fell into the ocean, or burned up. Imagine building a new airplane for every flight and throwing it away afterwards. That’s one reason going to space was so expensive.",
+      "Engineers had long dreamed of rockets that could land and fly again. In the 2000s, a few new companies set out to bring the booster back down and land it upright, standing on its legs, ready to fly again.",
+      "It is a bit like balancing a broomstick on your hand, but the broomstick is as tall as a 14-story building, falling at hundreds of miles an hour. To land, the booster flips around, relights its engines to slow down, steers through the air with little metal fins shaped like waffles, unfolds four legs, and fires its engine one last time to touch down gently.",
+      "The first tries ended in fiery crashes, tipping over or running out of fuel. The engineers learned something from every one.",
+      "In November 2015, a small rocket called New Shepard flew to the edge of space and landed back upright. A month later, on December 21, 2015, the booster of a much bigger rocket, a Falcon 9 that had just sent satellites into orbit, came back down and landed standing up in Florida.",
+      "When a rocket goes very far and fast, it doesn’t have enough fuel to fly back to the launch site. So it lands on a flat ship waiting far out in the ocean, which sails it home. The first ocean landing worked in 2016.",
+      "Today, landing and reusing boosters is routine. Some boosters have flown more than twenty times, and sometimes two land side by side at the same moment. Like reusing an airplane instead of throwing it away, it has made launching satellites much cheaper."
     ]
   },
   {
@@ -6503,17 +6601,11 @@ window.STORIES = [
       "Scientists wanted a giant telescope to see the very first stars.",
       "Its gold mirror was too big to fit in a rocket!",
       "So it was folded up, like paper.",
+      "It launched on Christmas Day, far beyond the Moon. Nobody could go there to fix it!",
       "In space, it unfolded itself, one piece at a time.",
       "Everything worked!",
-      "Now it takes amazing pictures of faraway space."
-    ],
-    "story": [
-      "The bigger a telescope’s mirror, the more faint light it can catch, and the farther it can see. After Hubble, astronomers wanted a telescope that could see the very first stars and galaxies, which formed soon after the universe began. Their light is so old and stretched that it has turned into infrared light, which is invisible to our eyes and is a kind of heat.",
-      "So engineers designed the James Webb Space Telescope, with a gold-coated mirror 6.5 meters across, almost three times as wide as Hubble’s. To see faint heat from far away, the telescope itself has to be extremely cold, about minus 230 degrees Celsius. So it needed a giant sunshield, as big as a tennis court, made of five layers of thin, shiny material, to keep off the heat of the Sun and Earth.",
-      "But no rocket is wide enough to carry a mirror and a sunshield that big. So the engineers designed the telescope to fold up, like origami, and unfold itself in space. The mirror was made of eighteen hexagon-shaped pieces that could fold in on two sides.",
-      "Webb was launched on Christmas Day 2021, on an Ariane 5 rocket from French Guiana in South America. It was going to a spot about 1.5 million kilometers from Earth, four times farther than the Moon, much too far for astronauts to visit and fix it. Everything had to work perfectly the first time. Engineers counted 344 steps that, if any one failed, could ruin the mission.",
-      "Over the next two weeks, the telescope unfolded itself, piece by piece. The sunshield unrolled and stretched tight, one layer at a time. The mirror swung open. Then, over months, tiny motors adjusted the eighteen mirror pieces until they worked together like one perfect mirror. Everything worked.",
-      "In July 2022, Webb’s first pictures were released, showing glittering clouds where stars are born and thousands of galaxies in a tiny patch of sky. Since then it has seen galaxies that formed only a few hundred million years after the universe began, and studied the air of planets around other stars."
+      "Now it takes amazing pictures of faraway space.",
+      "It sees galaxies so far away, their light set off soon after the universe began!"
     ],
     "connectsTo": [
       "hubble-space-telescope-repair-1993"
@@ -6538,6 +6630,9 @@ window.STORIES = [
         "File:JWST's Golden Mirror Revealed (26629435941).jpg"
       ],
       [
+        "File:Ariane 5 with James Webb Space Telescope Prelaunch (ariane 5 rollout with jwst a).tiff"
+      ],
+      [
         "File:James Webb telescope sunshield.jpg"
       ],
       [
@@ -6545,7 +6640,20 @@ window.STORIES = [
       ],
       [
         "File:NASA’s Webb Reveals Cosmic Cliffs, Glittering Landscape of Star Birth - Flickr - James Webb Space Telescope (1).png"
+      ],
+      [
+        "File:Webb's First Deep Field.jpg"
       ]
+    ],
+    "grown": [
+      "The bigger a telescope’s mirror, the more faint light it can catch, and the farther it can see. After Hubble, astronomers wanted a telescope that could see the very first stars and galaxies, which formed soon after the universe began. Their light is so old and stretched that it has turned into infrared light, invisible to our eyes, a kind of heat.",
+      "So engineers designed the James Webb Space Telescope, with a gold-coated mirror 6.5 meters across, almost three times as wide as Hubble’s. Gold reflects infrared light very well. But no rocket is wide enough to carry a mirror that big.",
+      "So the engineers designed the telescope to fold up, like origami. The mirror was made of eighteen hexagon-shaped pieces, and its two sides folded back. The telescope also needed a giant sunshield, as big as a tennis court, to keep it extremely cold, about minus 230 degrees Celsius, so its own heat wouldn’t blind it. That folded up too.",
+      "Webb was launched on Christmas Day 2021, on a rocket from French Guiana in South America. It was going to a spot about 1.5 million kilometers from Earth, much too far for astronauts to visit and fix it. Everything had to work perfectly the first time. Engineers counted 344 steps that, if any one failed, could ruin the mission.",
+      "Over the next two weeks, the telescope unfolded itself, piece by piece. The sunshield unrolled, and its five thin layers stretched tight, one at a time. The mirror swung open.",
+      "Then, over months, tiny motors adjusted the eighteen mirror pieces, by less than the width of a hair, until they worked together like one perfect mirror. Everything worked, and the engineers who had worked on it for more than twenty years cheered.",
+      "In July 2022, Webb’s first pictures were released, showing glittering clouds where stars are born and thousands of galaxies in a tiny patch of sky.",
+      "Since then, Webb has seen galaxies that formed only a few hundred million years after the universe began, much earlier than anyone expected, and has studied the air of planets around other stars, looking for water and other clues."
     ]
   },
   {
@@ -7554,17 +7662,11 @@ window.STORIES = [
       "Long ago, Pompeii was a busy Roman town near a big mountain.",
       "People didn’t know the mountain was a volcano.",
       "One day, it exploded, with a giant cloud of ash!",
-      "A boy named Pliny watched from across the bay, and later wrote about it.",
+      "A boy named Pliny watched from across the bay. The cloud looked like a giant tree!",
+      "His uncle, an admiral, sailed across the bay with warships, to rescue people.",
       "The ash buried the town for almost 1,700 years.",
-      "Today, people dig it out and see how Romans lived!"
-    ],
-    "story": [
-      "Two thousand years ago, Pompeii was a busy Roman town near the Bay of Naples, in southern Italy. It had bakeries, shops, bathhouses, a theater and an arena. Rich families had houses with painted walls and gardens, and one house had a mosaic of a dog by the door with the words \"Cave canem\": \"Beware of the dog\". Above the town rose a green mountain covered in vineyards: Mount Vesuvius. Nobody living there knew it was a volcano.",
-      "There were warnings. In AD 62, a strong earthquake damaged Pompeii, and seventeen years later, workers were still repairing buildings. Small tremors shook the ground in the days before the eruption, but people were used to them.",
-      "In AD 79, probably in the autumn, Vesuvius exploded. A huge column of ash, pumice and gas shot up more than thirty kilometers into the sky. Across the bay, in the town of Misenum, a seventeen-year-old named Pliny the Younger was staying with his uncle, Pliny the Elder, an admiral and scientist. Years later, Pliny wrote that the cloud was shaped like an umbrella pine tree, a tall trunk spreading into branches at the top.",
-      "His uncle sailed across the bay with warships to rescue people trapped on the shore. He didn’t come back. Meanwhile, ash and pumice stones rained down on Pompeii for hours, piling up on roofs until they collapsed. Many people fled. The next morning, clouds of scorching hot gas and ash swept down the mountain and buried Pompeii and the nearby town of Herculaneum completely. In Misenum, Pliny and his mother escaped as darkness fell over everything, \"not like a moonless night, but like a sealed room with the lamps put out.\"",
-      "Pompeii lay hidden under about six meters of ash for nearly 1,700 years. When people began digging it out in the 1700s, they found a whole Roman town frozen in time: loaves of bread still in an oven, paintings on the walls, and graffiti scratched by ordinary people, about their friends, their favorite gladiators and the elections.",
-      "Pliny’s letters are the first eyewitness description of an eruption, and scientists still call this kind of tall, explosive eruption \"Plinian\". Vesuvius is still an active volcano, and today scientists watch it closely, with plans to move people away if it wakes up again."
+      "Diggers found bread still in an oven, and drawings people had scratched on the walls!",
+      "Today, people dig it out and see how Romans lived. Beware of the dog!"
     ],
     "connectsTo": [
       "mount-st-helens-eruption-1980",
@@ -7597,11 +7699,27 @@ window.STORIES = [
         "File:Capo Miseno.jpg"
       ],
       [
+        "File:Trireme.jpg"
+      ],
+      [
         "File:Composition ruins Pompeii.jpg"
+      ],
+      [
+        "File:Oven in the Bakery of Popidius Priscus (VI 2,22) excavated in the 1820s Pompeii Prowalk.jpg"
       ],
       [
         "File:Cave Canem Poeta Trágico 03.jpg"
       ]
+    ],
+    "grown": [
+      "Two thousand years ago, Pompeii was a busy Roman town near the Bay of Naples, in southern Italy. It had bakeries, shops, bathhouses, a theater and an arena. Rich families had houses with painted walls and gardens. Above the town rose a green mountain covered in vineyards: Mount Vesuvius.",
+      "Nobody living there knew it was a volcano. There were warnings: in AD 62, a strong earthquake damaged Pompeii, and seventeen years later workers were still repairing buildings. Small tremors shook the ground in the days before the eruption, but people were used to them.",
+      "In AD 79, probably in the autumn, Vesuvius exploded. A huge column of ash, pumice and gas shot up more than thirty kilometers into the sky. Ash and pumice stones rained down on Pompeii for hours, piling up on roofs until they collapsed. Many people fled.",
+      "Across the bay, in the town of Misenum, a seventeen-year-old named Pliny the Younger was staying with his uncle. Years later, Pliny wrote that the cloud was shaped like an umbrella pine tree: a tall trunk spreading into branches at the top.",
+      "His uncle, Pliny the Elder, was an admiral and a scientist. He sailed across the bay with warships to rescue people trapped on the shore, and didn’t come back. The next morning, clouds of scorching hot gas and ash swept down the mountain and buried Pompeii and the nearby town of Herculaneum completely. In Misenum, Pliny and his mother escaped as darkness fell over everything.",
+      "Pompeii lay hidden under about six meters of ash, and was forgotten. Grass and farms grew over it.",
+      "When people began digging it out in the 1700s, they found a whole Roman town frozen in time: loaves of bread still in a bakery oven, paintings on the walls, and graffiti scratched by ordinary people, about their friends, their favorite gladiators and elections.",
+      "By the door of one house there is a mosaic of a dog with the words \"Cave canem\": \"Beware of the dog\". Pliny’s letters are the first eyewitness description of an eruption. Vesuvius is still an active volcano, and scientists watch it closely, with plans to move people away if it wakes up again."
     ]
   },
   {
@@ -7614,17 +7732,11 @@ window.STORIES = [
       "A king of Sweden ordered the grandest warship ever.",
       "It was covered in carved and painted statues.",
       "But it was too tall and too heavy on top.",
+      "Sailors ran across the deck to test it. It rocked so much, they had to stop!",
       "On its very first trip, a gust of wind tipped it over, and it sank!",
-      "333 years later, divers found it and lifted it up.",
+      "Three hundred years later, a man searching the harbor pulled up a bit of old black wood.",
+      "Divers dug tunnels under the ship, and lifted it up.",
       "Now you can visit it in a museum!"
-    ],
-    "story": [
-      "In the 1620s, King Gustavus Adolphus of Sweden was at war, and he wanted the mightiest warship in the Baltic Sea. He ordered a new ship, the Vasa, with two decks of heavy bronze cannons, sixty-four in all, and covered in hundreds of carved and painted wooden statues: lions, warriors, mermaids and Roman emperors, to show off Sweden’s power.",
-      "The king kept asking for changes, and the shipbuilders had no plans on paper to check their work, only rules of thumb. The ship ended up too tall and too heavy at the top, with not enough heavy stones, called ballast, in the bottom to keep it steady. Before it sailed, a captain tested its stability by having thirty sailors run back and forth across the deck. The ship rocked so much that he stopped the test after three runs. But nobody dared to tell the king.",
-      "On August 10, 1628, crowds gathered on the shores of Stockholm to watch the Vasa set sail on its first voyage. Flags flew and cannons fired a salute. The ship sailed out into the harbor. Then a gust of wind caught its sails, and it leaned over. It came back up, but a second gust tipped it further, and water poured in through the open gunports. In front of everyone, the Vasa sank. It had sailed only about 1,300 meters.",
-      "About thirty people died. Most of the crew survived by clinging to wreckage or swimming. Over the next decades, divers using a bell full of air managed to raise most of the valuable cannons. Then the ship was forgotten.",
-      "In 1956, a Swedish ship historian named Anders Franzén searched the harbor with a homemade tool that took samples from the bottom, and pulled up a plug of old black oak. The Vasa had been found. Divers spent years digging tunnels under the hull to pass cables through, and on April 24, 1961, after 333 years, the Vasa rose to the surface again.",
-      "The water of the Baltic Sea is cold and not very salty, so the shipworms that eat wooden wrecks in other seas couldn’t live there. The Vasa came up almost complete. Today it stands in its own museum in Stockholm, the best-preserved ship of its time in the world, and one of the most visited museums in Scandinavia."
     ],
     "connectsTo": [
       "archimedes-crown-buoyancy",
@@ -7650,7 +7762,13 @@ window.STORIES = [
         "File:Vasa model showing colour scheme of decorated stern.jpg"
       ],
       [
+        "File:Vasa lower gun deck.jpg"
+      ],
+      [
         "File:Harbour of Stockholm - Bonaventura Peeters (1636).jpg"
+      ],
+      [
+        "File:Vasalyften.jpeg"
       ],
       [
         "File:Vasa 14 maj 1961.jpg"
@@ -7658,6 +7776,16 @@ window.STORIES = [
       [
         "File:Vasa museum In Stockholm.jpg"
       ]
+    ],
+    "grown": [
+      "In the 1620s, King Gustavus Adolphus of Sweden was at war, and he wanted the mightiest warship in the Baltic Sea. He ordered a new ship, the Vasa, with two decks of heavy bronze cannons, sixty-four in all.",
+      "It was covered in hundreds of carved and painted wooden statues: lions, warriors, mermaids and Roman emperors, to show off Sweden’s power.",
+      "The king kept asking for changes, and the shipbuilders had no plans on paper to check their work, only rules of thumb. The ship ended up too tall and too heavy at the top, with not enough heavy stones, called ballast, in the bottom to keep it steady.",
+      "Before it sailed, a captain tested its stability by having thirty sailors run back and forth across the deck. The ship rocked so much that he stopped the test after three runs. But nobody dared to tell the king, who was away at war.",
+      "On August 10, 1628, crowds gathered on the shores of Stockholm to watch the Vasa set sail. Flags flew and cannons fired a salute. Then a gust of wind caught its sails, and it leaned over. A second gust tipped it further, and water poured in through the open gunports. In front of everyone, the Vasa sank, after sailing only about 1,300 meters. About thirty people died; most of the crew swam to safety.",
+      "Over the next decades, divers raised most of the valuable cannons. Then the ship was forgotten. In 1956, a Swedish ship historian named Anders Franzén searched the harbor with a homemade tool that took samples from the bottom, and pulled up a plug of old black oak. The Vasa had been found.",
+      "Divers spent years digging tunnels under the hull, in the cold, dark mud, to pass cables through. On April 24, 1961, after 333 years, the Vasa rose to the surface again. The water of the Baltic is cold and not very salty, so the shipworms that eat wooden wrecks in other seas couldn’t live there. It came up almost complete.",
+      "Today it stands in its own museum in Stockholm, the best-preserved ship of its time in the world, and one of the most visited museums in Scandinavia. Many of its statues still have traces of their bright paint."
     ]
   },
   {
@@ -7671,16 +7799,10 @@ window.STORIES = [
       "One night, a fire started in a bakery on Pudding Lane.",
       "The wind blew the flames from house to house.",
       "A man named Samuel Pepys buried his cheese in the garden to save it!",
+      "Sailors blew up houses with gunpowder, to make gaps the fire couldn’t jump.",
       "After four days, the fire was finally stopped.",
-      "London was rebuilt with brick and stone, and a new St Paul’s."
-    ],
-    "story": [
-      "In 1666, London was a crowded city of narrow streets and wooden houses, built so close together that the upper floors almost touched across the lanes. That summer had been hot and dry, and the wood was dry as tinder.",
-      "Early on Sunday morning, September 2, a fire started in the bakery of Thomas Farriner, the king’s baker, on Pudding Lane. The family escaped through an upstairs window. The Lord Mayor was woken up and came to look, but he thought it was a small fire, said it could easily be put out, and went back to bed.",
-      "A strong wind from the east blew the flames from house to house. Near the river, warehouses full of oil, tar, coal and brandy caught fire. People fled with whatever they could carry, piling their things onto carts and boats on the Thames. In those days, firefighting meant leather buckets of water and hooks to pull down burning houses, and it wasn’t enough.",
-      "A young navy official named Samuel Pepys wrote about the fire in his diary. He saw pigeons that didn’t want to leave their homes, flying around the windows until their wings burned. He hurried to tell King Charles II, and advised him to pull down houses to stop the fire. As the flames came closer to his own house, Pepys dug a hole in his garden and buried his important papers, his wine and his Parmesan cheese.",
-      "For four days the fire burned. The king and his brother James joined in, passing buckets and directing the work. Finally, sailors blew up rows of houses with gunpowder to make gaps that the fire couldn’t jump, and the wind dropped. By then, about 13,000 houses, 87 churches and the great old St Paul’s Cathedral had burned. Very few deaths were recorded, though historians think there may have been more.",
-      "London was rebuilt with wider streets and houses of brick and stone instead of wood. The architect Christopher Wren designed a magnificent new St Paul’s Cathedral with a great dome. Near Pudding Lane, a tall column called the Monument was built to remember the fire. It is 202 feet tall, and it stands exactly 202 feet from where the bakery was."
+      "London was rebuilt with brick and stone, and a new St Paul’s.",
+      "A tall column marks the spot. It is as tall as it is far from the bakery!"
     ],
     "connectsTo": [
       "san-francisco-earthquake-1906",
@@ -7709,11 +7831,27 @@ window.STORIES = [
         "File:Parmigiano Reggiano meules MIN Rungis.jpg"
       ],
       [
+        "File:The Great Fire of London, with Ludgate and Old St. Paul's.JPG"
+      ],
+      [
         "File:Great Fire of London Map.png"
       ],
       [
         "File:St Paul's Cathedral Dome from One New Change - Square Crop.jpg"
+      ],
+      [
+        "File:The Monument, London 3.jpg"
       ]
+    ],
+    "grown": [
+      "In 1666, London was a crowded city of narrow streets and wooden houses, built so close together that the upper floors almost touched across the lanes. That summer had been hot and dry, and the wood was dry as tinder.",
+      "Early on Sunday morning, September 2, a fire started in the bakery of Thomas Farriner, the king’s baker, on Pudding Lane. The family escaped through an upstairs window. The Lord Mayor was woken up and came to look, but he thought it was a small fire and went back to bed.",
+      "A strong wind blew the flames from house to house. Near the river, warehouses full of oil, tar, coal and brandy caught fire. People fled with whatever they could carry, piling their things onto carts and boats on the Thames. Firefighting meant leather buckets of water and hooks to pull down burning houses, and it wasn’t enough.",
+      "A young navy official named Samuel Pepys wrote about the fire in his diary. He saw pigeons that didn’t want to leave their homes, flying around the windows until their wings singed. As the flames came closer to his own house, he dug a hole in his garden and buried his important papers, his wine and his Parmesan cheese.",
+      "Pepys advised King Charles II to pull down houses to stop the fire. The king and his brother joined in, passing buckets and directing the work. Finally, sailors blew up rows of houses with gunpowder, making gaps that the fire couldn’t jump.",
+      "After four days the wind dropped, and the fire was stopped. By then, about 13,000 houses, 87 churches and the great old St Paul’s Cathedral had burned. Very few deaths were recorded, though historians think there may have been more.",
+      "London was rebuilt with wider streets and houses of brick and stone instead of wood. The architect Christopher Wren designed a magnificent new St Paul’s Cathedral with a great dome, which still stands.",
+      "Near Pudding Lane, a tall stone column called the Monument was built to remember the fire. It is 202 feet tall, and it stands exactly 202 feet from where the bakery was. You can climb its 311 steps to the top."
     ]
   },
   {
@@ -7728,15 +7866,8 @@ window.STORIES = [
       "It was the loudest sound ever heard, thousands of miles away!",
       "Ash rose high into the sky and spread around the Earth.",
       "For months, sunsets all over the world glowed bright red!",
+      "In America, the sky glowed so red that people called the fire engines!",
       "Today, a new volcano, the Child of Krakatoa, grows there."
-    ],
-    "story": [
-      "Krakatoa was a volcanic island in the narrow strait between the islands of Java and Sumatra, in what is now Indonesia. Ships sailing between the Indian Ocean and the South China Sea passed by it all the time. It had been quiet for two hundred years.",
-      "In May 1883, it began to rumble and puff clouds of ash and steam. Some people even took a boat trip to look at it. The eruptions grew stronger through the summer.",
-      "On August 26 and 27, Krakatoa exploded in a series of tremendous blasts. The biggest, at about ten o’clock in the morning on August 27, was probably the loudest sound in recorded history. It was heard nearly 5,000 kilometers away, on the island of Rodrigues in the Indian Ocean, where people thought it was the sound of distant cannons. Most of the island of Krakatoa was blown apart and collapsed into the sea.",
-      "The explosions and collapse caused enormous waves, called tsunamis, that swept over the coasts of Java and Sumatra, destroying many towns and villages. Tens of thousands of people lost their lives.",
-      "The air wave from the explosion went around the whole Earth about seven times, and instruments measuring air pressure recorded it in cities all over the world. Ash and tiny droplets rose high into the sky and spread around the globe. For months, sunsets everywhere glowed brilliant red, orange and purple. In towns in New York State and Connecticut, the sky was so red one evening that people called out the fire engines, thinking there was a huge fire. The glowing skies may even have inspired painters.",
-      "It was the first great disaster that the whole world learned about within hours, thanks to telegraph cables. In 1927, a new volcano began to rise from the sea where Krakatoa had been. It is called Anak Krakatau, \"Child of Krakatoa\", and it is still active today, watched closely by scientists."
     ],
     "connectsTo": [
       "eruption-of-vesuvius-ad-79-pliny",
@@ -7769,8 +7900,20 @@ window.STORIES = [
         "File:Vivid evening sky over Warton - geograph.org.uk - 4645938.jpg"
       ],
       [
+        "File:Horse-drawn fire engine, 2018 Dombóvár.jpg"
+      ],
+      [
         "File:AnukKrakatau-volcanological-survey-of-Indonesia-1979.jpg"
       ]
+    ],
+    "grown": [
+      "Krakatoa was a volcanic island in the narrow strait between the islands of Java and Sumatra, in what is now Indonesia. Ships sailed past it all the time. It had been quiet for two hundred years. In May 1883, it began to rumble and puff clouds of ash and steam. Some people even took a boat trip to look at it.",
+      "On August 26 and 27, Krakatoa exploded in a series of tremendous blasts. Most of the island was blown apart and collapsed into the sea. The explosions caused enormous waves, called tsunamis, that swept over the coasts of Java and Sumatra, destroying many towns and villages, and tens of thousands of people lost their lives.",
+      "The biggest blast, at about ten in the morning on August 27, was probably the loudest sound in recorded history. It was heard nearly 5,000 kilometers away, on the island of Rodrigues in the Indian Ocean, where people thought it was distant cannons. The air wave went around the whole Earth about seven times, recorded by instruments in cities all over the world.",
+      "Ash and tiny droplets rose high into the sky and spread around the globe, carried by the winds.",
+      "For months, sunsets everywhere glowed brilliant red, orange and purple. The glowing skies may even have inspired painters.",
+      "In towns in New York State and Connecticut, the sky was so red one evening that people called out the fire engines, thinking there was a huge fire. It was the first great disaster that the whole world learned about within hours, thanks to telegraph cables.",
+      "In 1927, a new volcano began to rise from the sea where Krakatoa had been. It is called Anak Krakatau, \"Child of Krakatoa\", and it is still growing and erupting today, watched closely by scientists."
     ]
   },
   {
@@ -7784,16 +7927,9 @@ window.STORIES = [
       "The ground moved along a giant crack, called a fault.",
       "Then fires started, and there was no water to put them out.",
       "Many people camped in tents in the parks.",
+      "Lost friends left messages at a fountain. People still meet there every year!",
       "They rebuilt the city, better than before.",
       "Today, buildings are made to sway without falling down."
-    ],
-    "story": [
-      "California sits on the edge of two of the giant slabs of rock that make up the Earth’s surface. The line where they meet, the San Andreas Fault, runs for more than a thousand kilometers. The slabs slide past each other, but not smoothly: they get stuck for years, building up strain, then suddenly slip.",
-      "At 5:12 in the morning on April 18, 1906, they slipped. The ground along the fault jumped sideways by up to six meters. In San Francisco, a city of 400,000 people, the shaking lasted about a minute. Buildings swayed and cracked, chimneys toppled, and streets buckled. People ran out into the streets in their nightclothes.",
-      "The worst was still to come. Broken gas pipes and overturned stoves started fires all over the city. And the earthquake had broken the city’s water pipes, so firefighters had almost no water to fight them. The fire chief had been badly hurt in the earthquake. For three days, fires spread across the city. Soldiers and firefighters blew up buildings with dynamite to make firebreaks, but at first, they used the wrong explosives and started even more fires.",
-      "When the fires finally burned out, more than 28,000 buildings and most of the city center were destroyed. Thousands of people died, and more than half the city’s people lost their homes. They camped in tents in parks, like Golden Gate Park, and cooked on stoves in the street, because indoor cooking was banned until chimneys could be checked. Friends who had lost each other left messages at a fountain on Market Street, Lotta’s Fountain, which survived, and people still gather there every April 18.",
-      "The famous opera singer Enrico Caruso was in town and was so frightened that he swore he would never come back, and he never did.",
-      "San Francisco rebuilt quickly, and in 1915 it held a great World’s Fair to show it was back. Scientists studying the 1906 earthquake worked out how faults build up strain and release it, which is still how we understand earthquakes today. Modern buildings in California are designed to sway without falling down."
     ],
     "connectsTo": [
       "plate-tectonics-wegener-tharp",
@@ -7822,11 +7958,23 @@ window.STORIES = [
         "File:Camp in Golden Gate Park Under Military Control After the 1906 San Francisco Earthquake.jpg"
       ],
       [
+        "File:Lotta's Fountain San Francisco.jpg"
+      ],
+      [
         "File:Palace of Fine Arts (16794p).jpg"
       ],
       [
         "File:SF Transamerica full CA.jpg"
       ]
+    ],
+    "grown": [
+      "At 5:12 in the morning on April 18, 1906, a huge earthquake shook San Francisco, a city of 400,000 people. The shaking lasted about a minute. Buildings swayed and cracked, chimneys toppled, and streets buckled. People ran out into the streets in their nightclothes.",
+      "California sits on the edge of two of the giant plates that make up the Earth’s surface. The line where they meet, the San Andreas Fault, runs for more than a thousand kilometers. The plates slide past each other, but not smoothly: they get stuck for years, building up strain, then suddenly slip. That morning, the ground along the fault jumped sideways by up to six meters.",
+      "The worst was still to come. Broken gas pipes and overturned stoves started fires all over the city, and the earthquake had broken the water pipes, so firefighters had almost no water. For three days, fires spread. When they finally burned out, more than 28,000 buildings and most of the city center were destroyed, and thousands of people died.",
+      "More than half the city’s people lost their homes. They camped in tents in parks, like Golden Gate Park, and cooked on stoves in the street, because indoor cooking was banned until chimneys could be checked.",
+      "Friends and families who had lost each other left messages at a fountain on Market Street, Lotta’s Fountain, which survived. Every year on April 18, at 5:12 in the morning, people still gather there to remember.",
+      "San Francisco rebuilt quickly, and in 1915 it held a great World’s Fair to show it was back. Scientists studying the 1906 earthquake worked out how faults build up strain and release it, which is still how we understand earthquakes today.",
+      "Modern buildings in California are designed to sway without falling down, with steel frames and special foundations. Schools hold earthquake drills, and children learn to \"drop, cover and hold on\" under a table."
     ]
   },
   {
@@ -7841,15 +7989,9 @@ window.STORIES = [
       "On its very first trip, it hit an iceberg in the dark.",
       "There were not enough lifeboats for everyone.",
       "Its radio called for help, and another ship raced to rescue people.",
-      "Since then, every ship must carry enough lifeboats for everyone."
-    ],
-    "story": [
-      "In a shipyard in Belfast, in Ireland, workers built three giant sister ships for the White Star Line, one after another: Olympic, Titanic and Britannic. They were the biggest moving objects people had ever made, longer than three football fields, with grand staircases, restaurants and even a swimming pool. Their hulls were divided into compartments with watertight walls, so many people believed they were practically unsinkable.",
-      "Olympic went to sea first, in 1911. It crossed the Atlantic hundreds of times over twenty-four years, earning the nickname \"Old Reliable\".",
-      "Titanic was next. On April 10, 1912, it left Southampton, England, on its first voyage, to New York, with more than 2,200 passengers and crew. Late at night on April 14, in the icy North Atlantic, the lookouts spotted an iceberg straight ahead. The ship turned, but not fast enough. The iceberg scraped along its side, opening up too many of the compartments, and seawater poured in.",
-      "The ship carried only twenty lifeboats, enough for about half the people on board. The rules at the time hadn’t kept up with how big ships had become. The radio operators sent out calls for help, and the ship Carpathia raced through the night toward them. Titanic sank about two hours and forty minutes after hitting the iceberg. When Carpathia arrived, it rescued about 700 people from the lifeboats. More than 1,500 people did not survive.",
-      "The disaster changed the rules of the sea. New laws said that every ship must carry enough lifeboats for everyone, hold lifeboat drills, and keep someone listening to the radio day and night. Countries set up the International Ice Patrol, which still watches for icebergs in the North Atlantic today.",
-      "Britannic was finished during the First World War and became a hospital ship. In 1916 it hit a sea mine and sank in under an hour, but this time there were plenty of lifeboats and help came quickly, and almost everyone was saved. One stewardess, Violet Jessop, was on board Olympic when it collided with another ship in 1911, survived the sinking of Titanic in 1912, and survived Britannic too."
+      "Since then, every ship must carry enough lifeboats for everyone.",
+      "Now planes and ships watch for icebergs, and warn other ships.",
+      "One woman was on all three sister ships when they had accidents, and survived every time!"
     ],
     "connectsTo": [
       "marconi-radio-and-titanic",
@@ -7887,7 +8029,23 @@ window.STORIES = [
       ],
       [
         "File:RMS Olympic arriving Jarrow for scrapping.jpg"
+      ],
+      [
+        "File:Ice Patrol DVIDS1113963.jpg"
+      ],
+      [
+        "File:HMHS Britannic.jpg"
       ]
+    ],
+    "grown": [
+      "In a shipyard in Belfast, in Ireland, workers built three giant sister ships, one after another: Olympic, Titanic and Britannic. They were the biggest moving objects people had ever made, longer than three football fields, with grand staircases, restaurants and even a swimming pool.",
+      "Their hulls were divided into compartments with watertight walls, so many people believed they were practically unsinkable. Titanic left Southampton, England, on April 10, 1912, on its first voyage, to New York, with more than 2,200 passengers and crew.",
+      "Late at night on April 14, in the icy North Atlantic, the lookouts spotted an iceberg straight ahead. The ship turned, but not fast enough. The iceberg scraped along its side, opening up too many of the compartments, and seawater poured in.",
+      "The ship carried only twenty lifeboats, enough for about half the people on board. The rules at the time hadn’t kept up with how big ships had become.",
+      "The radio operators sent out calls for help, and the ship Carpathia raced through the night toward them, dodging icebergs. Titanic sank about two hours and forty minutes after hitting the iceberg. When Carpathia arrived, it rescued about 700 people from the lifeboats. More than 1,500 people did not survive.",
+      "The disaster changed the rules of the sea. New laws said that every ship must carry enough lifeboats for everyone, hold lifeboat drills, and keep someone listening to the radio day and night. Titanic’s older sister, Olympic, got extra lifeboats, and sailed safely for twenty-four years, earning the nickname \"Old Reliable\".",
+      "Countries also set up the International Ice Patrol, which still watches for icebergs in the North Atlantic today, from airplanes, ships and satellites, and warns ships where they are.",
+      "Britannic became a hospital ship in the First World War. In 1916 it hit a sea mine and sank in under an hour, but this time there were plenty of lifeboats and almost everyone was saved. One stewardess, Violet Jessop, was on Olympic when it collided with another ship in 1911, survived Titanic in 1912, and survived Britannic too. People called her \"Miss Unsinkable\"."
     ]
   },
   {
@@ -7908,14 +8066,6 @@ window.STORIES = [
       "Then they hiked over icy mountains for 36 hours, with screws in their boots!",
       "It took four tries to reach their friends. “Are you all well?” “All safe, all well!”",
       "In 2022, explorers found the Endurance, deep under the sea, with its name still on it!"
-    ],
-    "story": [
-      "In August 1914, the explorer Ernest Shackleton sailed for Antarctica on a strong wooden ship called Endurance, with a crew of twenty-seven men. His plan was to be the first to cross the whole frozen continent on foot. In Buenos Aires, a young stowaway, Perce Blackborow, hid on board; when he was discovered, Shackleton told him that if anyone had to be eaten, he would be first, then made him a steward.",
-      "In January 1915, in the Weddell Sea, the sea froze around Endurance and trapped it, long before they could reach land. The ship drifted with the ice through the long, dark Antarctic winter, while the men played football on the ice, trained the sled dogs and put on concerts. Then the ice began to squeeze. In October 1915, it crushed the ship’s timbers, and the men moved onto the ice. A month later, Endurance sank.",
-      "The 28 men camped on the floating ice for five months, with three small lifeboats they had saved, living in tents and eating seals and penguins. When the ice finally broke up in April 1916, they rowed through freezing seas for a week to a rocky, empty place called Elephant Island. It was the first time they had stood on solid ground in 497 days.",
-      "Nobody would ever look for them there. So Shackleton and five others set off in one of the lifeboats, the James Caird, less than seven meters long, across about 1,300 kilometers of the stormiest ocean on Earth, toward the island of South Georgia, where there were whaling stations. Their navigator, Frank Worsley, could see the Sun only four times on the whole journey to work out their position with his sextant. Waves soaked them constantly, and ice formed on the boat. After sixteen days, they landed on South Georgia.",
-      "But they had landed on the wrong side, and their boat was too battered to sail around. So Shackleton, Worsley and Tom Crean walked across the island’s unmapped, icy mountains, for 36 hours without stopping, with screws from the boat stuck through their boots for grip. At last they heard the whistle of the whaling station and stumbled in, filthy and bearded. The station manager didn’t recognize them.",
-      "It took four tries to break through the ice to Elephant Island. On August 30, 1916, a Chilean ship, the Yelcho, finally got through. Shackleton called out, \"Are you all well?\" and the reply came back: \"All safe, all well!\" Every one of the 22 men left there had survived. In 2022, explorers found the wreck of Endurance, three kilometers deep in the Weddell Sea, still remarkably whole, with its name still clear on the stern."
     ],
     "connectsTo": [
       "race-to-the-south-pole-amundsen-scott",
@@ -7968,6 +8118,19 @@ window.STORIES = [
       [
         "File:END 22 EPK WRECK STILL IMAGES-4-Credit Falklands Maritime Heritage Trust and National Geographic Caption - The stern of the Endurance with the name and emblematic polestar.jpg"
       ]
+    ],
+    "grown": [
+      "In August 1914, the explorer Ernest Shackleton sailed for Antarctica on a strong wooden ship called Endurance, with a crew of twenty-seven men. His plan was to be the first to cross the whole frozen continent on foot. In Buenos Aires, a young stowaway hid on board; when he was found, Shackleton told him that if anyone had to be eaten, he would be first, and then made him a steward.",
+      "In January 1915, in the Weddell Sea, the sea froze around Endurance and trapped it, long before they could reach land. There was nothing to do but wait for the ice to let go.",
+      "The ship drifted with the ice through the long, dark Antarctic winter. To stay cheerful, the men played football on the ice, trained the sled dogs, held races and put on concerts.",
+      "Then the ice began to squeeze. In October 1915, it crushed the ship’s timbers, and the men moved onto the ice with everything they could carry. A month later, Endurance sank.",
+      "The 28 men camped on the floating ice for five months, with three small lifeboats they had saved, living in tents and eating seals and penguins.",
+      "When the ice finally broke up in April 1916, they rowed through freezing seas for a week to a rocky, empty place called Elephant Island. It was the first time they had stood on solid ground in 497 days.",
+      "Nobody would ever look for them there. So Shackleton and five others set off in one of the lifeboats, the James Caird, less than seven meters long, across about 1,300 kilometers of the stormiest ocean on Earth, toward the island of South Georgia, where there were whaling stations.",
+      "Their navigator, Frank Worsley, could see the Sun only four times on the whole journey to work out their position. Waves soaked them constantly, and ice formed on the boat, which they had to chip off. After sixteen days, they landed on South Georgia.",
+      "But they had landed on the wrong side, and their boat was too battered to sail around. So Shackleton, Worsley and Tom Crean walked across the island’s unmapped, icy mountains, for 36 hours without stopping, with screws from the boat stuck through their boots for grip. At last they heard the whistle of the whaling station, and stumbled in, filthy and bearded.",
+      "It took four tries to break through the ice to Elephant Island. On August 30, 1916, a Chilean ship, the Yelcho, finally got through. Shackleton called out, \"Are you all well?\" and the reply came back: \"All safe, all well!\" Every one of the 22 men left there had survived.",
+      "In 2022, explorers using underwater robots found the wreck of Endurance, three kilometers deep in the Weddell Sea, still remarkably whole, with its name still clear on the stern. It is protected, and left where it lies."
     ]
   },
   {
@@ -7979,18 +8142,12 @@ window.STORIES = [
     "kids": [
       "Mount St. Helens was a snowy mountain with a lake at its foot.",
       "In 1980, it started to rumble and bulge.",
+      "Scientists saw its side swelling up. They warned everyone to leave.",
       "Then its side slid away, and it exploded!",
       "The blast knocked down whole forests.",
+      "Ash fell on towns far away. In some places, it was dark at noon!",
       "But soon, flowers grew back in the ash.",
       "Today, plants and animals are coming back to the mountain."
-    ],
-    "story": [
-      "Mount St. Helens was a beautiful snow-capped mountain in Washington State, with a clear lake, Spirit Lake, at its foot, surrounded by thick forests. It hadn’t erupted for more than a hundred years. In March 1980, it began to wake up: small earthquakes shook it, and steam blasted out of new holes at the top.",
-      "Scientists rushed to study it. They noticed something alarming: the north side of the mountain was bulging outward, growing about a meter and a half every day, as melted rock, called magma, pushed up inside. They warned that the bulge could collapse. The government closed the area around the volcano, and people living nearby were told to leave.",
-      "At 8:32 on Sunday morning, May 18, 1980, a small earthquake shook the mountain. The whole bulging north side slid away in the largest landslide ever recorded. With the side of the mountain gone, the gas and magma trapped inside exploded sideways, like a shaken bottle of soda when the cap comes off.",
-      "The blast flattened the forests for miles around, laying huge trees down like matchsticks. A cloud of ash rose more than twenty kilometers into the sky, and the wind carried it across eleven states; in some towns, it was dark at noon. Melted snow and ash made rivers of mud that rushed down the valleys. The mountain lost about 400 meters of height and now has a huge horseshoe-shaped crater. Fifty-seven people died, but scientists believe the closures saved thousands of lives.",
-      "Many thought the land would be dead for a very long time. But life came back faster than expected. Pocket gophers and some frogs and fish had survived under the ground and under ice. Seeds blew in. Bright pink fireweed and purple lupine flowers grew in the gray ash, and their roots made the soil richer. Elk and deer returned, and floating logs still cover part of Spirit Lake.",
-      "Today, the area is a National Volcanic Monument, a giant outdoor laboratory where scientists study how nature recovers. The mountain is still active, and it’s one of the most closely watched volcanoes in the world."
     ],
     "connectsTo": [
       "plate-tectonics-wegener-tharp",
@@ -8013,10 +8170,16 @@ window.STORIES = [
         "File:Steam Plume, Mount St Helens (4939).jpg"
       ],
       [
+        "File:Mount St Helens North Face Collapse (Photo 4).png"
+      ],
+      [
         "File:MSH80 st helens eruption plume 07-22-80.jpg"
       ],
       [
         "File:800604-2-17 Blowdown, Mount St Helens, May 1980 - Hughes (21851831898).jpg"
+      ],
+      [
+        "File:060 Ash from Mt St Helens eruption blankets Yakima, WA 5-18-1980 (36209261665).jpg"
       ],
       [
         "File:061 Fireweed and MSH resize (21851945358).jpg"
@@ -8024,6 +8187,16 @@ window.STORIES = [
       [
         "File:Mt St Helens 8985.jpg"
       ]
+    ],
+    "grown": [
+      "Mount St. Helens was a beautiful snow-capped mountain in Washington State, with a clear lake, Spirit Lake, at its foot, surrounded by thick forests. It hadn’t erupted for more than a hundred years.",
+      "In March 1980, it began to wake up: small earthquakes shook it, and steam blasted out of new holes at the top.",
+      "Scientists rushed to study it. They noticed something alarming: the north side of the mountain was bulging outward, growing about a meter and a half every day, as melted rock, called magma, pushed up inside. They warned that the bulge could collapse. The area around the volcano was closed, and people living nearby were told to leave.",
+      "At 8:32 on Sunday morning, May 18, 1980, a small earthquake shook the mountain. The whole bulging north side slid away in the largest landslide ever recorded. With the side gone, the gas and magma trapped inside exploded sideways, like a shaken bottle of soda when the cap comes off.",
+      "The blast flattened the forests for miles around, laying huge trees down like matchsticks. Melted snow and ash made rivers of mud that rushed down the valleys. The mountain lost about 400 meters of height, and now has a huge horseshoe-shaped crater. Fifty-seven people died, but scientists believe the warnings saved thousands of lives.",
+      "A cloud of ash rose more than twenty kilometers into the sky, and the wind carried it across eleven states. In some towns, streetlights came on at midday, and people shoveled ash like snow.",
+      "Many thought the land would be dead for a very long time. But life came back faster than expected. Pocket gophers and some frogs and fish had survived under the ground and under ice. Seeds blew in. Bright pink fireweed and purple lupine flowers grew in the gray ash, and their roots made the soil richer.",
+      "Elk and deer returned, and young trees are growing tall. Today the area is a National Volcanic Monument, a giant outdoor laboratory where scientists study how nature recovers. The mountain is still active, and it’s one of the most closely watched volcanoes in the world."
     ]
   },
   {
@@ -8033,20 +8206,13 @@ window.STORIES = [
     "year": 2004,
     "when": "2004",
     "kids": [
+      "Far away, an earthquake under the sea pushed up the water. Giant waves raced across the ocean.",
       "A girl named Tilly was on holiday at the beach.",
       "Suddenly, the sea pulled far back, and the water bubbled.",
       "Tilly had just learned about tsunamis in school.",
       "She knew: a giant wave was coming!",
       "Her family warned everyone, and they got off the beach just in time.",
       "Now, kids everywhere learn the signs of a tsunami."
-    ],
-    "story": [
-      "On the morning of December 26, 2004, a huge earthquake shook the floor of the Indian Ocean, off the coast of the island of Sumatra in Indonesia. It was one of the strongest earthquakes ever recorded. The sea floor jumped up by several meters along a line more than a thousand kilometers long, pushing up the water above it and sending giant waves, called tsunamis, racing across the ocean as fast as a jet plane.",
-      "Far away, on Maikhao Beach in Thailand, a ten-year-old English girl named Tilly Smith was on holiday with her family. It was a sunny morning, and the beach was full of people.",
-      "Tilly noticed something strange. The sea was pulling back, far out from the beach, and the water was frothing and bubbling, like the foam on a milkshake. Boats out on the water were bobbing oddly. People walked out onto the wet sand to look.",
-      "Just two weeks before, in her geography class at school, her teacher had shown a video about tsunamis. He had explained that before a tsunami arrives, the sea often draws back suddenly from the shore, and that you have only minutes to get to high ground. Tilly recognized the signs. She told her mother, \"Mummy, we must get off the beach now. I think there’s going to be a tsunami.\" At first her mother didn’t understand, but Tilly kept insisting, becoming more and more upset. Her father listened, and told the hotel staff and a guard, who cleared the beach.",
-      "Minutes later, a wall of water swept over the beach and into the hotel grounds. Thanks to Tilly, about a hundred people on that beach got away in time, and no one there was killed. Elsewhere around the Indian Ocean, a great many people lost their lives, because there was no warning system and few people knew the signs.",
-      "After the disaster, countries around the Indian Ocean built a tsunami warning system, with sensors in the ocean and sirens on the coasts. Today, schools in many countries teach children what Tilly learned: if the sea suddenly pulls back, run to high ground."
     ],
     "connectsTo": [
       "plate-tectonics-wegener-tharp",
@@ -8065,6 +8231,9 @@ window.STORIES = [
     "imageArticles": [],
     "kidPictures": [
       [
+        "File:2004 Indonesia Tsunami Complete.gif"
+      ],
+      [
         "File:Banana beach Phuket 2017 - 06.jpg"
       ],
       [
@@ -8082,6 +8251,15 @@ window.STORIES = [
       [
         "File:Semporna Sabah Tsunami-Early-Warning-System-03.jpg"
       ]
+    ],
+    "grown": [
+      "On the morning of December 26, 2004, a huge earthquake shook the floor of the Indian Ocean, off the coast of the island of Sumatra in Indonesia. It was one of the strongest earthquakes ever recorded. The sea floor jumped up along a line more than a thousand kilometers long, pushing up the water above it and sending giant waves, called tsunamis, racing across the ocean as fast as a jet plane.",
+      "Far away, on Maikhao Beach in Thailand, a ten-year-old English girl named Tilly Smith was on holiday with her family. It was a sunny morning, and the beach was full of people.",
+      "Tilly noticed something strange. The sea was pulling back, far out from the beach, and the water was frothing and bubbling, like the foam on a milkshake. Boats out on the water were bobbing oddly. People walked out onto the wet sand to look.",
+      "Just two weeks before, in her geography class at school, her teacher had shown a video about tsunamis. He had explained that before a tsunami arrives, the sea often draws back suddenly from the shore, and that you have only minutes to get to high ground.",
+      "Tilly recognized the signs. She told her mother, \"Mummy, we must get off the beach now. I think there’s going to be a tsunami.\" At first her mother didn’t understand, but Tilly kept insisting, becoming more and more upset.",
+      "Her father listened, and told the hotel staff and a guard, who cleared the beach. Minutes later, a wall of water swept over the beach and into the hotel grounds. Thanks to Tilly, about a hundred people on that beach got away in time, and no one there was killed. Elsewhere around the Indian Ocean, a great many people lost their lives, because there was no warning system and few people knew the signs.",
+      "After the disaster, countries around the Indian Ocean built a tsunami warning system, with sensors in the ocean and sirens on the coasts. Today, schools in many countries teach children what Tilly learned: if the sea suddenly pulls back, run to high ground."
     ]
   },
   {
@@ -8093,18 +8271,12 @@ window.STORIES = [
     "kids": [
       "A plane took off from New York with 155 people on board.",
       "It flew into a flock of geese, and both engines stopped!",
-      "The pilots couldn’t reach an airport. So they landed on a river!",
+      "The captain also flew gliders, planes with no engines at all!",
+      "He couldn’t reach an airport. So he landed on a river!",
       "The plane floated, and everyone climbed out onto the wings.",
       "Boats came quickly to pick them up.",
-      "Everyone was safe!"
-    ],
-    "story": [
-      "On the afternoon of January 15, 2009, US Airways Flight 1549 took off from LaGuardia Airport in New York, heading for Charlotte, North Carolina, with 155 people on board. The captain was Chesley Sullenberger, called Sully, a pilot with more than forty years of experience who also flew gliders. His first officer was Jeff Skiles.",
-      "Less than two minutes after takeoff, about 850 meters up, the plane flew straight into a flock of big Canada geese. Several hit the engines with loud bangs, and both engines lost power. The plane was over one of the most crowded cities in the world, with no engines.",
-      "Sully took the controls, while Skiles worked through the emergency checklist to try to restart the engines. Sully radioed air traffic control. They offered him runways at LaGuardia and at another nearby airport, but he quickly worked out that the plane was too low and slow to reach either one. \"We’re gonna be in the Hudson,\" he said: the wide river running along the side of Manhattan.",
-      "He glided the plane down over the George Washington Bridge and touched down on the cold river, keeping the wings level and the nose up, so the plane skimmed along the water and stayed in one piece. It was about three and a half minutes after the birds hit.",
-      "The flight attendants got everyone out through the doors and onto the wings and inflatable slides, standing in icy water as the plane slowly sank. Within minutes, ferry boats and rescue boats arrived and pulled everyone aboard. Before he left, Sully walked through the cabin twice to make sure no one was left inside. All 155 people survived.",
-      "People called it the \"Miracle on the Hudson\". The pilots said it wasn’t a miracle but training, teamwork, and everyone doing their job, from the cabin crew to the ferry captains. The plane is now in a museum in Charlotte, the city it was flying to."
+      "Before leaving, the captain checked the cabin twice, to make sure no one was left.",
+      "Everyone was safe! Today, the plane is in a museum."
     ],
     "connectsTo": [
       "chilean-mine-rescue-2010"
@@ -8126,6 +8298,9 @@ window.STORIES = [
         "File:A flock of Canada Geese in Mechelen.jpg"
       ],
       [
+        "File:Glider (sailplane) with front-end electric sustainer (FES).jpg"
+      ],
+      [
         "File:George Washington Bridge from Ross Point NJ1.jpg"
       ],
       [
@@ -8135,8 +8310,21 @@ window.STORIES = [
         "File:US Air Flight 1549 rescue efforts.jpg"
       ],
       [
+        "File:Orlando Airport 12.jpg"
+      ],
+      [
         "File:N106US aviation museum.jpg"
       ]
+    ],
+    "grown": [
+      "On the afternoon of January 15, 2009, US Airways Flight 1549 took off from LaGuardia Airport in New York, heading for Charlotte, North Carolina, with 155 people on board.",
+      "Less than two minutes after takeoff, about 850 meters up, the plane flew straight into a flock of big Canada geese. Several hit the engines with loud bangs, and both engines lost power. The plane was over one of the most crowded cities in the world, with no engines.",
+      "The captain was Chesley Sullenberger, called Sully, a pilot with more than forty years of experience who also flew gliders, planes that fly without any engine at all. A plane with no engines doesn’t fall like a stone; it glides, slowly coming down. His first officer, Jeff Skiles, worked through the emergency checklist to try to restart the engines.",
+      "Air traffic control offered runways at two airports, but Sully quickly worked out that the plane was too low and slow to reach either one. \"We’re gonna be in the Hudson,\" he said: the wide river running along the side of Manhattan. He glided over the George Washington Bridge and touched down on the cold river, keeping the wings level and the nose up, so the plane skimmed along the water and stayed in one piece.",
+      "It was about three and a half minutes after the birds hit. The flight attendants got everyone out through the doors onto the wings and the inflatable slides, standing in icy water as the plane slowly sank.",
+      "Within minutes, ferry boats and rescue boats arrived and pulled everyone aboard.",
+      "Before he left, Sully walked through the cabin twice, checking every row, to make sure no one was left inside.",
+      "All 155 people survived. People called it the \"Miracle on the Hudson\". The pilots said it wasn’t a miracle but training, teamwork, and everyone doing their job, from the cabin crew to the ferry captains. The plane is now in a museum in Charlotte, the city it was flying to."
     ]
   },
   {
@@ -8148,18 +8336,12 @@ window.STORIES = [
     "kids": [
       "Deep under a desert in Chile, miners were digging for copper and gold.",
       "The mine collapsed, and 33 miners were trapped deep underground.",
+      "They had food for just a few days. Every two days, each got one spoonful of tuna!",
       "Rescuers drilled little holes, looking for them.",
-      "After 17 days, a note came up: \"We are well, the 33!\"",
+      "Their families waited at the top, in a camp they called Camp Hope.",
+      "After 17 days, a note came up: “We are well, the 33!”",
       "Engineers built a capsule to pull the miners up, one by one.",
       "After 69 days, all 33 miners came out safely!"
-    ],
-    "story": [
-      "The San José mine is in the Atacama Desert in Chile, one of the driest places on Earth. Miners there dug for copper and gold deep inside the mountain, along a tunnel that spiraled down for kilometers.",
-      "On August 5, 2010, a huge part of the mountain collapsed inside the mine, blocking the tunnel. Thirty-three miners were trapped about 700 meters underground, deeper than two Eiffel Towers stacked on top of each other. They gathered in a small emergency shelter. It had food for only two or three days.",
-      "Above ground, nobody knew if they were alive. Rescue teams began drilling narrow holes, each about as wide as a grapefruit, trying to hit the shelter. Families camped by the mine and called their camp \"Camp Hope\". Down below, the miners shared out their food: every two days, each man got a spoonful of tuna, a sip of milk and a bite of biscuit. They organized themselves, took turns keeping watch, and prayed together.",
-      "On the seventeenth day, August 22, a drill broke through into a tunnel near the shelter. The miners banged on it and tied notes to it. When the drill was pulled up, rescuers found a note written in red: \"Estamos bien en el refugio los 33\", \"We are well in the shelter, the 33.\" The whole country celebrated.",
-      "Through that narrow hole, rescuers sent down food, water, medicine, letters from their families and a camera, in long tubes the miners called \"palomas\", or doves. But getting the men out would take a much bigger hole. Three different teams drilled at the same time. Engineers from Chile’s navy, with advice from NASA, built a narrow steel capsule, painted red, white and blue, called the Fénix, just wide enough for one man.",
-      "On October 9, a drill broke through. On October 12 and 13, the Fénix went down and came up again and again, carrying the miners one at a time, each ride taking about fifteen minutes. More than a billion people watched on television. After 69 days underground, all thirty-three miners came out alive. The last one out was their shift leader, Luis Urzúa, who had helped keep them organized."
     ],
     "connectsTo": [
       "miracle-on-the-hudson-2009",
@@ -8182,7 +8364,13 @@ window.STORIES = [
         "File:Mine tunnel wall.jpg"
       ],
       [
+        "File:Tuna can (2).jpg"
+      ],
+      [
         "File:Geotechnical Drilling Rig at Desert - By Eng. Fadi Fayyadh Al Toubeh - panoramio.jpg"
+      ],
+      [
+        "File:Flag of Chile (1818) Variante.png"
       ],
       [
         "File:Paisaje cerca de la mina de Collahuasi, Chile, 2016-02-10, DD 16-21 PAN.JPG"
@@ -8193,6 +8381,16 @@ window.STORIES = [
       [
         "File:Chile Mine Rescue (5075430391).jpg"
       ]
+    ],
+    "grown": [
+      "The San José mine is in the Atacama Desert in Chile, one of the driest places on Earth. Miners there dug for copper and gold deep inside the mountain, along a tunnel that spiraled down for kilometers.",
+      "On August 5, 2010, a huge part of the mountain collapsed inside the mine, blocking the tunnel. Thirty-three miners were trapped about 700 meters underground, deeper than two Eiffel Towers stacked on top of each other. They gathered in a small emergency shelter.",
+      "The shelter had food for only two or three days. The miners shared it out very carefully: every two days, each man got a spoonful of tuna, a sip of milk and a bite of biscuit. They organized themselves, took turns keeping watch, and prayed together.",
+      "Above ground, nobody knew if they were alive. Rescue teams began drilling narrow holes, each about as wide as a grapefruit, trying to hit the shelter far below. It was like trying to hit a coin with a long needle.",
+      "The miners’ families camped by the mine, in tents, waiting for news. They called their camp \"Camp Hope\", and put up a Chilean flag for each miner.",
+      "On the seventeenth day, a drill broke through into a tunnel near the shelter. The miners banged on it and tied notes to it. When the drill was pulled up, rescuers found a note written in red: \"We are well in the shelter, the 33.\" The whole country celebrated. Through that narrow hole, rescuers sent down food, water, medicine, letters and a camera.",
+      "Getting the men out needed a much bigger hole. Three teams drilled at the same time. Engineers from Chile’s navy, with advice from NASA, built a narrow steel capsule, painted red, white and blue, called the Fénix, just wide enough for one man.",
+      "On October 12 and 13, the Fénix went down and came up again and again, carrying the miners one at a time, each ride taking about fifteen minutes. More than a billion people watched on television. After 69 days underground, all thirty-three miners came out alive. The last one out was their shift leader, who had helped keep them organized."
     ]
   },
   {
@@ -8204,18 +8402,12 @@ window.STORIES = [
     "kids": [
       "Twelve boys from a soccer team and their coach went into a big cave.",
       "Heavy rain flooded the cave, and they were trapped inside.",
+      "Deep inside, their coach taught them to sit quietly and stay calm, to save energy.",
       "Divers from all over the world came to help find them.",
       "After nine days, divers found them all, alive!",
+      "Workers pumped water out of the cave. Farmers let their fields flood, to help.",
       "The divers carried them out through the flooded tunnels, one by one.",
       "Everyone came home safe!"
-    ],
-    "story": [
-      "On June 23, 2018, twelve boys from a soccer team called the Wild Boars, aged eleven to sixteen, and their 25-year-old coach went to explore the Tham Luang cave in northern Thailand after practice. While they were inside, heavy monsoon rain began to pour, and water rushed into the cave, flooding the tunnels behind them. They retreated deeper and deeper into the mountain, until they found a dry, muddy ledge, about four kilometers from the entrance.",
-      "When the boys didn’t come home, their families raised the alarm. Thai Navy divers began searching, and soon volunteers and experts came from all over the world: cave divers from Britain, Australia, Europe and elsewhere, engineers, doctors and soldiers. The cave passages were narrow, full of muddy water, with no visibility at all, and fast currents.",
-      "Inside, the coach, who had once trained as a Buddhist monk, taught the boys to meditate to stay calm and save energy. They drank water dripping from the cave walls and dug at the rock, hoping to find a way out.",
-      "After nine days, on July 2, two British cave divers, Rick Stanton and John Volanthen, came up out of the water near the ledge, and saw thirteen thin, muddy faces in the light of their headlamps. \"How many of you?\" Volanthen asked. \"Thirteen.\" \"Brilliant.\" All of them were alive.",
-      "But getting them out seemed almost impossible. The boys couldn’t swim, let alone dive through kilometers of flooded, pitch-black tunnels. More rain was coming, and the oxygen in the cave was getting low. A former Thai Navy SEAL, Saman Kunan, died while placing air tanks along the route, showing how dangerous it was. Meanwhile, workers pumped millions of liters of water out of the cave, and farmers let their fields be flooded so the water could go somewhere.",
-      "The divers made a daring plan. An Australian doctor and cave diver, Richard Harris, gave each boy medicine to make him sleep calmly. Then the divers, each guiding one boy in a full-face mask, swam and carried them through the flooded passages, passing them from team to team along a rope. Over three days, July 8 to 10, all twelve boys and their coach were brought out alive. Thousands of people from many countries had worked together to save them."
     ],
     "connectsTo": [
       "chilean-mine-rescue-2010"
@@ -8237,10 +8429,16 @@ window.STORIES = [
         "File:Monsoon rain in Yangon, Myanmar, 20160812 082637.jpg"
       ],
       [
+        "File:DARK CAVES,BELUM,AP - panoramio.jpg"
+      ],
+      [
         "File:Cave Diver.png"
       ],
       [
         "File:Divers in Suhadolca 2021.jpg"
+      ],
+      [
+        "File:Water pumps and hoses are laid out in anticipation of flooding in Calgary, Alberta, Canada in June 2022.jpg"
       ],
       [
         "File:Full face diving mask - ocean reef.JPG"
@@ -8248,6 +8446,16 @@ window.STORIES = [
       [
         "File:Tham Luang - monument2.jpg"
       ]
+    ],
+    "grown": [
+      "On June 23, 2018, twelve boys from a soccer team called the Wild Boars, aged eleven to sixteen, and their 25-year-old coach went to explore the Tham Luang cave in northern Thailand after practice.",
+      "While they were inside, heavy monsoon rain began to pour, and water rushed into the cave, flooding the tunnels behind them. They retreated deeper and deeper into the mountain, until they found a dry, muddy ledge, about four kilometers from the entrance.",
+      "Inside, the coach, who had once trained as a Buddhist monk, taught the boys to meditate, to stay calm and save energy. They drank water dripping from the cave walls and dug at the rock, hoping to find a way out.",
+      "When the boys didn’t come home, their families raised the alarm. Thai Navy divers began searching, and soon volunteers and experts came from all over the world: cave divers from Britain, Australia and elsewhere, engineers, doctors and soldiers. The passages were narrow, full of muddy water with no visibility at all, and fast currents.",
+      "After nine days, two British cave divers came up out of the water near the ledge and saw thirteen thin, muddy faces in the light of their headlamps. \"How many of you?\" one asked. \"Thirteen.\" \"Brilliant.\" All of them were alive.",
+      "But getting them out seemed almost impossible. The boys couldn’t dive, and more rain was coming. Workers pumped millions of liters of water out of the cave, and farmers let their rice fields be flooded so the water had somewhere to go. A former Thai Navy diver, Saman Kunan, died while placing air tanks along the route, showing how dangerous it was.",
+      "The divers made a daring plan. An Australian doctor who was also a cave diver gave each boy medicine to make him sleep calmly. Then the divers, each guiding one boy in a full-face mask, swam and carried them through the flooded passages, passing them from team to team along a rope.",
+      "Over three days, July 8 to 10, all twelve boys and their coach were brought out alive. Thousands of people from many countries had worked together to save them. A statue of Saman Kunan stands near the cave today."
     ]
   },
   {
