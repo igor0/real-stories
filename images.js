@@ -7454,16 +7454,16 @@ window.PAGE_IMAGES = {
       "width": 3536
     },
     {
-      "article": "File:Flint-knapping Demonstration (27349458154).jpg",
-      "credit": "Tonto National Monument",
-      "description": "(NPS photo)",
-      "file": "Flint-knapping Demonstration (27349458154).jpg",
-      "height": 3456,
-      "license": "CC BY 2.0",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flint-knapping_Demonstration_(27349458154).jpg",
-      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Flint-knapping_Demonstration_%2827349458154%29.jpg/960px-Flint-knapping_Demonstration_%2827349458154%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/9/94/Flint-knapping_Demonstration_%2827349458154%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-      "width": 5184
+      "article": "File:Oldowan toolkit.jpg",
+      "credit": "Suyash Dwivedi",
+      "description": "The Oldowan toolkit, the oldest known stone tools dating back at least 2.6 million years, primarily consists of simple hammerstones, stone cores, and sharp flakes used for cutting and chopping.",
+      "file": "Oldowan toolkit.jpg",
+      "height": 1744,
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Oldowan_toolkit.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Oldowan_toolkit.jpg/960px-Oldowan_toolkit.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Oldowan_toolkit.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2616
     },
     {
       "article": "File:Oldowan tradition chopper.jpg",
@@ -20040,6 +20040,18 @@ window.PAGE_IMAGES = {
       "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Mona_Lisa%2C_by_Leonardo_da_Vinci%2C_from_C2RMF_retouched.jpg/960px-Mona_Lisa%2C_by_Leonardo_da_Vinci%2C_from_C2RMF_retouched.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Mona_Lisa%2C_by_Leonardo_da_Vinci%2C_from_C2RMF_retouched.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
       "width": 7479
+    },
+    {
+      "article": "File:MonaLisa sfumato.jpeg",
+      "credit": "",
+      "description": "",
+      "file": "MonaLisa sfumato.jpeg",
+      "height": 1964,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:MonaLisa_sfumato.jpeg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/MonaLisa_sfumato.jpeg/960px-MonaLisa_sfumato.jpeg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/MonaLisa_sfumato.jpeg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1688
     },
     {
       "article": "File:Louvre (Ank kumar Infosys) 05.jpg",
