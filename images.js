@@ -2746,6 +2746,18 @@ window.PAGE_IMAGES = {
       "width": 3205
     },
     {
+      "article": "File:Bronze Balance Scale (27683996893).jpg",
+      "credit": "Gary Todd from Xinzheng, China",
+      "description": "Bronze Balance Scale. Galleries of Ancient Greece and Italy, Louvre Museum, Paris, France. Br 3256.",
+      "file": "Bronze Balance Scale (27683996893).jpg",
+      "height": 3456,
+      "license": "CC0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bronze_Balance_Scale_(27683996893).jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Bronze_Balance_Scale_%2827683996893%29.jpg/960px-Bronze_Balance_Scale_%2827683996893%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/47/Bronze_Balance_Scale_%2827683996893%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 5184
+    },
+    {
       "article": "File:Domenico-Fetti Archimedes 1620.jpg",
       "credit": "Domenico Fetti",
       "description": "",
@@ -2758,16 +2770,28 @@ window.PAGE_IMAGES = {
       "width": 1364
     },
     {
-      "article": "File:Eurêka - Archimède.jpg",
-      "credit": "Giammaria Mazzucchelli / Pietro Scalvini / Carlo Orsolini",
-      "description": "Archimedes's excitement at having had the idea for the experiment of Figure 33. A testament to his love of experimental science. Frontispiece of Gian-Maria Mazzuchelli, Notizie istoriche e critiche in",
-      "file": "Eurêka - Archimède.jpg",
-      "height": 508,
-      "license": "Public domain",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eur%C3%AAka_-_Archim%C3%A8de.jpg",
-      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Eur%C3%AAka_-_Archim%C3%A8de.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Eur%C3%AAka_-_Archim%C3%A8de.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-      "width": 850
+      "article": "File:Silver and gold ingots.JPG",
+      "credit": "Mauro Cateb",
+      "description": "Silver: 15 grams; gold: 9 grams. Mauro Cateb, Brazilian jeweler and silversmith.",
+      "file": "Silver and gold ingots.JPG",
+      "height": 2356,
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Silver_and_gold_ingots.JPG",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Silver_and_gold_ingots.JPG/960px-Silver_and_gold_ingots.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Silver_and_gold_ingots.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3882
+    },
+    {
+      "article": "File:Golden chaplet of Macedonian tombs replica.jpg",
+      "credit": "Χαράλαμπος Γκούβας (Harrygouvas)",
+      "description": "Golden chaplet of Macedonian tombs replica",
+      "file": "Golden chaplet of Macedonian tombs replica.jpg",
+      "height": 3301,
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Golden_chaplet_of_Macedonian_tombs_replica.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Golden_chaplet_of_Macedonian_tombs_replica.jpg/960px-Golden_chaplet_of_Macedonian_tombs_replica.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Golden_chaplet_of_Macedonian_tombs_replica.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3624
     },
     {
       "article": "File:Fotothek df tg 0001216 Mechanik ^ Kraft ^ Auftrieb ^ Gewicht.jpg",
@@ -2782,16 +2806,28 @@ window.PAGE_IMAGES = {
       "width": 800
     },
     {
-      "article": "File:Arashmidos Test.png",
-      "credit": "شمهقثظش شائشیه",
-      "description": "Archimedes test",
-      "file": "Arashmidos Test.png",
-      "height": 363,
-      "license": "FAL",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Arashmidos_Test.png",
-      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/9/97/Arashmidos_Test.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/9/97/Arashmidos_Test.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-      "width": 224
+      "article": "File:Eurêka - Archimède.jpg",
+      "credit": "Giammaria Mazzucchelli / Pietro Scalvini / Carlo Orsolini",
+      "description": "Archimedes's excitement at having had the idea for the experiment of Figure 33. A testament to his love of experimental science. Frontispiece of Gian-Maria Mazzuchelli, Notizie istoriche e critiche in",
+      "file": "Eurêka - Archimède.jpg",
+      "height": 508,
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eur%C3%AAka_-_Archim%C3%A8de.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Eur%C3%AAka_-_Archim%C3%A8de.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Eur%C3%AAka_-_Archim%C3%A8de.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 850
+    },
+    {
+      "article": "File:Archimedes water balance.gif",
+      "credit": "Tonyle",
+      "description": "The Archimedes principle may have been used to determine whether the golden crown was less dense than gold. Given that both the crown (left) and the reference weight (right) are of identical volume, t",
+      "file": "Archimedes water balance.gif",
+      "height": 240,
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Archimedes_water_balance.gif",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Archimedes_water_balance.gif?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Archimedes_water_balance.gif?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 180
     },
     {
       "article": "File:MSC HARMONY III (container ship, 2006) in Port Koper (SIKOP, 2024).jpg",
@@ -4363,7 +4399,7 @@ window.PAGE_IMAGES = {
     },
     {
       "article": "File:Rocky Mountain chocolates.jpg",
-      "credit": "Wilfredor",
+      "credit": "Wilfredo Rodríguez",
       "description": "American chocolates from Rocky Mountain Chocolate Factory, sold in Canada.",
       "file": "Rocky Mountain chocolates.jpg",
       "height": 5235,
@@ -8153,7 +8189,7 @@ window.PAGE_IMAGES = {
     },
     {
       "article": "File:Fontaine Trevi - Rome.jpg",
-      "credit": "Wilfredor",
+      "credit": "Wilfredo Rodríguez",
       "description": "The Trevi Fountain (in Italian Fontana di Trevi), Rome, Italy. This 18th-century fountain is located in the Trevi district in Rome, Italy. It was designed by Italian architect Nicola Salvi and complet",
       "file": "Fontaine Trevi - Rome.jpg",
       "height": 6790,
