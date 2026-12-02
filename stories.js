@@ -5838,14 +5838,6 @@ window.STORIES = [
       "Old stories said so, but was it true?",
       "In 1960, explorers found the Vikings’ houses in Canada!"
     ],
-    "story": [
-      "More than a thousand years ago, the Norse people of Scandinavia, often called Vikings, were great sailors. In their long wooden ships they sailed west across the North Atlantic, settling Iceland, and then, around the year 985, a man called Erik the Red led settlers to Greenland.",
-      "Old stories from Iceland, called sagas, written down about two hundred years later, tell what happened next. A sailor blown off course saw a strange, wooded coast further west but didn’t land. Erik’s son, Leif Erikson, decided to go and see. Around the year 1000, he sailed west and found three lands. He called the first Helluland, \"flat-stone land\"; the second Markland, \"forest land\"; and the third Vinland, \"wine land\", because, the saga says, they found wild grapes there.",
-      "The sagas say that other Norse sailors followed and tried to settle in Vinland, bringing cattle and building houses, and that a baby boy named Snorri was born there. But they quarreled with the people who already lived there, whom they called Skrælings, and after a few years they gave up and went home.",
-      "For centuries, many people thought the Vinland stories were just legends. Then, in 1960, a Norwegian explorer, Helge Ingstad, and his wife, archaeologist Anne Stine Ingstad, searched the coasts of North America for a place that matched the sagas. At the northern tip of Newfoundland, in Canada, a local man named George Decker led them to some grassy bumps near the shore that people called \"the old Indian camp.\"",
-      "When the Ingstads dug there, they found the remains of eight Norse buildings, with walls made of blocks of turf, like the houses in Iceland and Greenland. They found iron nails from boats, a bronze cloak pin and a stone spindle whorl for spinning wool, the kind used by Norse women. Scientists later found that some wood there had been cut with metal tools, which the local people didn’t have, in exactly the year 1021.",
-      "L’Anse aux Meadows, as the place is called, is the only Norse settlement ever found in the Americas. It proves that Norse sailors reached North America almost five hundred years before Columbus, though they didn’t stay."
-    ],
     "connectsTo": [
       "columbus-size-of-the-world-1492"
     ],
@@ -5881,6 +5873,14 @@ window.STORIES = [
       [
         "File:L'Anse aux Meadows, entrance to long house.jpg"
       ]
+    ],
+    "grown": [
+      "More than a thousand years ago, the Norse people of Scandinavia, often called Vikings, were some of the best sailors in the world. Their long wooden ships were light and flexible, and could cross open ocean or row up shallow rivers. They sailed west across the stormy North Atlantic and settled Iceland.",
+      "Around the year 985, a man called Erik the Red led a group of settlers from Iceland to Greenland. He gave it its friendly name, people said, so others would want to come. They built farms along its southern fjords, where the summers were just warm enough to keep cows and sheep.",
+      "Old stories from Iceland, called sagas, written down about two hundred years later, tell what happened next. A sailor blown off course saw a strange, wooded coast further west but never landed. Erik’s son, Leif Erikson, decided to go and see. Around the year 1000, he bought that sailor’s ship and sailed west.",
+      "Leif found three lands. He called the first Helluland, \"flat-stone land\"; the second Markland, \"forest land\"; and the third Vinland, \"wine land\", because, the saga says, they found wild grapes there. Other Norse sailors followed and tried to settle, and a baby boy named Snorri was born there. But they quarreled with the people who already lived there, and after a few years they gave up and went home.",
+      "For centuries, many people thought Vinland was just a legend. The sagas were exciting stories, written down long after the events, and nobody had ever found a trace of the Norse in America. Was any of it true?",
+      "In 1960, a Norwegian explorer, Helge Ingstad, and his wife, the archaeologist Anne Stine Ingstad, searched the coasts for a place that matched the sagas. At the northern tip of Newfoundland, in Canada, a local man led them to some grassy bumps by the shore. Underneath were the remains of eight Norse buildings with turf walls, iron boat nails, a bronze cloak pin and a stone for spinning wool. Some of the wood there had been cut with metal tools in exactly the year 1021. L’Anse aux Meadows is the only Norse settlement ever found in the Americas: proof they arrived almost five hundred years before Columbus."
     ]
   },
   {
@@ -5902,16 +5902,6 @@ window.STORIES = [
       "He kept going anyway. In China, he saw people pay with paper money!",
       "After twenty-four years, he came home. Then he crossed the Sahara to Timbuktu!",
       "He told his story, and it became a book. You can still read it today!"
-    ],
-    "story": [
-      "In June 1325, a young man named Ibn Battuta set out from his home city of Tangier, in Morocco, alone on a donkey. He was twenty-one and had studied religious law. Like many Muslims, he wanted to make the pilgrimage to Mecca, in Arabia, more than four thousand kilometers away. He thought he would be gone for a year or two. He didn’t come home for twenty-four years.",
-      "The trip was hard from the start. Crossing North Africa he caught a fever so bad that, he wrote, he tied himself to his saddle with his turban so he wouldn’t fall off. In Alexandria, in Egypt, he visited a holy man who told him: \"I see that you love to travel. You will visit my brothers in India, in Sind, and in China.\" Ibn Battuta had no plans to go anywhere like that. But years later, he wrote, he met all three.",
-      "He reached Mecca in 1326. Instead of going home, he kept going. He had made a promise, he said, never to travel the same road twice. He went to Iraq and Persia, and sailed down the east coast of Africa on trading ships to Mombasa and Kilwa, rich port cities that traded gold and ivory across the ocean. He crossed the grasslands of Central Asia with the court of a Mongol khan, and visited Constantinople.",
-      "In 1334 he reached Delhi, in India. Its sultan, Muhammad bin Tughluq, was famous for giving huge gifts and for punishing people terribly. He made Ibn Battuta a judge and paid him a fortune. Ibn Battuta stayed for eight years, half rich and half afraid.",
-      "Then the sultan chose him to lead a mission to the emperor of China, with a ship full of presents: horses, silk, gold and silver, and two hundred servants. On the way he was captured by bandits, robbed of almost everything, and barely escaped. When the ships finally gathered in the port of Calicut, a storm struck at night while he was still on shore. The big ship with the presents was smashed and sank, and the other ship sailed away with his belongings. He was left on the beach with nothing but a prayer rug and ten gold coins.",
-      "He was afraid to go back to the sultan, so he went on. He spent a year and a half as a judge in the Maldives, islands in the Indian Ocean. He climbed a sacred mountain in Sri Lanka, Adam’s Peak, and sailed on through Southeast Asia. At last he reached China. He was amazed by its great cities, its huge ships, its fine porcelain, and its paper money: people bought things with printed paper instead of gold coins.",
-      "He came home to Morocco in 1349. On the way he passed through cities struck by the Black Death, a terrible plague, and when he arrived he learned that his mother had died of it a few months before. Still he wasn’t finished. He crossed to Spain, and then crossed the Sahara Desert by camel caravan to the empire of Mali, in West Africa, and the city of Timbuktu.",
-      "Finally, the sultan of Morocco asked him to tell his story. A young writer wrote it down as he spoke, in a book called the Rihla, which means \"The Journey\". Ibn Battuta had traveled about 117,000 kilometers, farther than any other known traveler before the age of steam. Historians think some parts of the book may be borrowed from other writers or misremembered, but most of it gives a remarkable picture of the world seven hundred years ago, and it is still read today. The airport and a big port in his home city of Tangier are named after him."
     ],
     "connectsTo": [
       "mansa-musa-pilgrimage-to-mecca-1324",
@@ -5975,6 +5965,20 @@ window.STORIES = [
       [
         "File:Manuscript Leaves from an Arabic Manuscript MET sf21-148-7s3.jpg"
       ]
+    ],
+    "grown": [
+      "In June 1325, a young man named Ibn Battuta set out from his home city of Tangier, in Morocco, alone on a donkey. He was twenty-one and had studied religious law.",
+      "Like many Muslims, he wanted to make the pilgrimage to Mecca, in Arabia, more than four thousand kilometers away. He thought he would be gone for a year or two. He didn’t come home for twenty-four years.",
+      "The trip was hard from the start. Crossing North Africa he caught a fever so bad that, he wrote, he tied himself to his saddle with his turban so he wouldn’t fall off.",
+      "In Alexandria, in Egypt, he visited a holy man who told him: \"I see that you love to travel. You will visit my brothers in India, in Sind, and in China.\" Ibn Battuta had no plans to go anywhere like that. But years later, he wrote, he met all three.",
+      "He reached Mecca in 1326. Instead of going home, he kept going. He had made a promise, he said, never to travel the same road twice.",
+      "He went to Iraq and Persia, and sailed down the east coast of Africa on trading ships to Mombasa and Kilwa, rich port cities that traded gold and ivory across the ocean. He crossed the grasslands of Central Asia with the court of a Mongol khan, and visited Constantinople.",
+      "In 1334 he reached Delhi, in India. Its sultan, Muhammad bin Tughluq, was famous both for giving huge gifts and for punishing people terribly. He made Ibn Battuta a judge and paid him a fortune. Ibn Battuta stayed for eight years, half rich and half afraid.",
+      "Then the sultan chose him to lead a mission to the emperor of China, with a ship full of presents: horses, silk, gold and silver, and two hundred servants. On the way he was captured by bandits, robbed of almost everything, and barely escaped.",
+      "When the ships finally gathered in the port of Calicut, a storm struck at night while he was still on shore. The big ship with the presents was smashed and sank, and the other ship sailed away with his belongings. He was left on the beach with a prayer rug and ten gold coins.",
+      "Afraid to go back to the sultan, he went on. He was a judge in the Maldives, islands in the Indian Ocean, for a year and a half, climbed a sacred mountain in Sri Lanka, and sailed through Southeast Asia. At last he reached China. He was amazed by its great cities, its huge ships, its fine porcelain, and its paper money: people paid with printed paper instead of gold coins.",
+      "He came home to Morocco in 1349, passing through cities struck by the Black Death, a terrible plague. When he arrived he learned that his mother had died of it a few months before. Still he wasn’t finished. He crossed to Spain, and then crossed the Sahara Desert by camel caravan to the empire of Mali, in West Africa, and the city of Timbuktu.",
+      "Finally, the sultan of Morocco asked him to tell his story. A young writer wrote it down as he spoke, in a book called the Rihla, \"The Journey\". He had traveled about 117,000 kilometers, farther than any known traveler before the age of steam. Historians think some parts may be borrowed or misremembered, but it is still read today, and Tangier’s airport is named after him."
     ]
   },
   {
@@ -5990,14 +5994,6 @@ window.STORIES = [
       "They sailed all the way to India, Arabia, and Africa.",
       "They brought back amazing animals, like a giraffe!",
       "People had never seen anything like it!"
-    ],
-    "story": [
-      "Six hundred years ago, China, ruled by the Ming emperors, was one of the richest and most powerful countries on Earth. In 1405, the emperor Yongle sent out a fleet like no other the world had ever seen.",
-      "It was commanded by an admiral named Zheng He. He had been born into a Muslim family in the far southwest of China. As a boy he was captured by the emperor’s army and became a servant of a prince. When that prince became emperor, Zheng He became one of his most trusted officials.",
-      "The first fleet had more than 300 ships and nearly 28,000 sailors, soldiers, doctors, translators and craftsmen. The biggest, called treasure ships, had nine masts and were said to be more than a hundred meters long, several times bigger than any European ship of the time, though historians still argue about how large they really were. There were ships to carry horses, ships to carry water and ships for soldiers.",
-      "Between 1405 and 1433, Zheng He led seven great voyages. The fleet sailed to Southeast Asia, India and Sri Lanka, Arabia, and the east coast of Africa. Its purpose was not to conquer land, but to show the power and wealth of China. Zheng He brought silk, porcelain and gifts, and invited rulers to send presents and messengers to the emperor.",
-      "They came back with spices, jewels, medicines and amazing animals: ostriches, zebras, lions and, in 1414, a giraffe. The people in the capital had never seen one. Some thought it was a qilin, a magical animal from Chinese legends that appeared only in times of a wise ruler, and the emperor was delighted.",
-      "After Yongle died, the new rulers decided the voyages cost too much, and China turned its attention inward. Zheng He died around 1433, probably at sea. Many of the records of the voyages were later lost. Less than a century afterwards, small Portuguese ships arrived in the same waters, and European ships came to rule the oceans instead."
     ],
     "connectsTo": [
       "columbus-size-of-the-world-1492",
@@ -6035,6 +6031,14 @@ window.STORIES = [
       [
         "File:Three giraffes 01.jpg"
       ]
+    ],
+    "grown": [
+      "Six hundred years ago, China, ruled by the Ming emperors, was one of the richest and most powerful countries on Earth. In 1405, the emperor Yongle sent out a fleet like no other the world had ever seen: more than 300 ships and nearly 28,000 sailors, soldiers, doctors, translators and craftsmen.",
+      "It was commanded by an admiral named Zheng He. He was born into a Muslim family in the far southwest of China. As a boy he was captured by the emperor’s army and became a servant of a prince. When that prince became emperor, Zheng He became one of his most trusted officials.",
+      "The biggest ships, called treasure ships, had nine masts and were said to be more than a hundred meters long, several times bigger than any European ship of the time, though historians still argue about how large they really were. There were ships just for horses, ships for drinking water and ships for soldiers.",
+      "Between 1405 and 1433, Zheng He led seven great voyages, to Southeast Asia, India and Sri Lanka, Arabia, and the east coast of Africa. The purpose was not to conquer land, but to show the power and wealth of China. He brought silk, porcelain and gifts, and invited rulers to send presents and messengers to the emperor.",
+      "They came back with spices, jewels, medicines and amazing animals: ostriches, zebras, lions and, in 1414, a giraffe. Some people thought the giraffe was a qilin, a magical animal from Chinese legends that appeared only in the time of a wise ruler, and the emperor was delighted.",
+      "After Yongle died, the new rulers decided the voyages cost too much, and China turned its attention inward. Zheng He died around 1433, probably at sea, and many records of the voyages were later lost. Less than a century afterwards, small Portuguese ships arrived in the same waters, and European ships came to rule the oceans instead."
     ]
   },
   {
@@ -6075,13 +6079,6 @@ window.STORIES = [
         "File:Waldseemuller map 2.jpg"
       ]
     ],
-    "story": [
-      "More than five hundred years ago, a sailor named Christopher Columbus had a big idea. Ships from Europe reached the riches of Asia, its spices and silks, by long and dangerous routes to the east. Columbus wondered: if the Earth is round, why not sail west instead, and come around to Asia from the other side?",
-      "People already knew the Earth was round. Sailors watched ships disappear over the curve of the sea, and you may remember Eratosthenes, who measured the Earth with shadows nearly two thousand years earlier. The real question was how big it was.",
-      "Columbus did his own sums, and he picked the smallest numbers he could find. By his math, Japan was only about three thousand miles west of Spain. The experts advising the king and queen shook their heads. The Earth was much bigger than that, they said, and the ships would run out of food and water long before they reached Asia.",
-      "The experts were right about the size of the Earth. But none of them knew that two whole continents sat in the way.",
-      "In 1492, Columbus sailed west with three small ships. After five weeks at sea, a sailor shouted \"Land!\" Columbus was sure he had reached the edge of Asia. He hadn’t. He had reached islands near a land nobody in Europe knew about: the Americas. He had made a big mistake, and found something far bigger than what he was looking for."
-    ],
     "connectsTo": [
       "eratosthenes-measuring-earth",
       "vikings-in-america-lanse-aux-meadows",
@@ -6096,6 +6093,15 @@ window.STORIES = [
     ],
     "imageArticles": [
       "Voyages of Christopher Columbus"
+    ],
+    "grown": [
+      "More than five hundred years ago, educated people in Europe already knew the Earth was round. Sailors watched ships disappear hull-first over the curve of the sea, and globes like this one, made in 1492, showed a round world.",
+      "The real question was how big it was. Nearly two thousand years earlier, a Greek scholar named Eratosthenes had measured the Earth with shadows, and got close to the right answer. But other writers gave smaller numbers, and nobody was sure.",
+      "A sailor named Christopher Columbus had a big idea. Ships from Europe reached the riches of Asia, its spices and silks, by long, dangerous routes to the east. If the Earth is round, he wondered, why not sail west instead, and come around to Asia from the other side? He did his own sums and picked the smallest numbers he could find.",
+      "By his math, Japan was only about three thousand miles west of Spain. The experts advising the king and queen of Spain shook their heads. The Earth was much bigger than that, they said, and the ships would run out of food and water long before reaching Asia. The experts were right about the size of the Earth. But none of them knew that two whole continents sat in the way.",
+      "In 1492, the king and queen finally agreed to pay for the trip. Columbus sailed west with three small ships, the Santa María, the Niña and the Pinta, and about ninety men.",
+      "Day after day they saw only ocean, and the sailors grew afraid and angry. After five weeks at sea, a sailor shouted \"Land!\" Columbus was sure he had reached the edge of Asia, and called the people he met \"Indians\".",
+      "He hadn’t reached Asia. He had reached islands near two huge continents that nobody in Europe knew about. A few years later, mapmakers named them America. Columbus had made a big mistake, and found something far bigger than what he was looking for, and his voyages changed the lives of the people already living there forever."
     ]
   },
   {
@@ -6117,14 +6123,6 @@ window.STORIES = [
       "Only one ship, the Victoria, made it home, with just eighteen men.",
       "They were the first people ever to sail all the way around the world!",
       "Their logbook said Wednesday, but at home it was Thursday! They had lost a whole day!"
-    ],
-    "story": [
-      "After Columbus reached the Americas, Europeans realized two huge continents stood between them and the riches of Asia. A Portuguese sailor named Ferdinand Magellan believed there must be a passage through them, and that Asia lay just beyond. The King of Spain agreed to pay for the voyage.",
-      "In September 1519, Magellan set out with five ships and about 270 men. They sailed down the coast of South America, searching every bay for a way through, into colder and colder waters. Some of the captains, who didn’t trust him, tried a mutiny, and Magellan crushed it. One ship was wrecked, and another turned around and sailed back to Spain.",
-      "Near the icy southern tip of South America, they finally found a narrow, twisting channel. It took them more than a month to thread through it, with snowy mountains on both sides and fires of the local people glowing on the shore at night. Today it is called the Strait of Magellan. When they came out into a calm, wide ocean, Magellan named it the Pacific, the \"peaceful\" sea.",
-      "Magellan expected to reach Asia in a few days. Instead, the Pacific turned out to be enormous. For more than three months they saw almost no land. Their food rotted. They ate crumbs of biscuit full of worms, sawdust, and the leather from the ships’ ropes, softened in seawater. Many men died of scurvy.",
-      "At last they reached Guam and then the Philippines. There, Magellan took sides in a fight between local rulers, and he was killed in a battle on the island of Mactan, by warriors led by a chief named Lapulapu, who is remembered as a hero in the Philippines today.",
-      "With too few men left, the survivors burned one ship and sailed on with two. Only one, the Victoria, captained by Juan Sebastián Elcano, made it home, sailing west across the Indian Ocean and around Africa. In September 1522, three years after leaving, it limped into Spain with just eighteen exhausted men aboard. They were the first people to sail all the way around the world. When they landed, they found they had lost a day: by their careful logbook it was Wednesday, but on land it was Thursday. Sailing west, following the Sun around the globe, they had seen one sunrise fewer than the people at home."
     ],
     "connectsTo": [
       "james-lind-scurvy-1747",
@@ -6179,6 +6177,20 @@ window.STORIES = [
       [
         "File:Sunrise over the Pacific.jpg"
       ]
+    ],
+    "grown": [
+      "After Columbus reached the Americas, Europeans realized two huge continents stood between them and the riches of Asia. A Portuguese sailor named Ferdinand Magellan believed there must be a passage through them, and that Asia lay just beyond. The King of Spain paid for the voyage, and in September 1519 Magellan set out with five ships and about 270 men.",
+      "They sailed down the coast of South America, searching every bay and river mouth for a way through, into colder and colder waters.",
+      "Some of the captains, who were Spanish and didn’t trust their Portuguese commander, tried a mutiny to take over the ships. Magellan crushed it, and punished the leaders harshly.",
+      "One ship was wrecked on the rocks while scouting the coast. Later another ship turned around in secret and sailed back to Spain, taking much of the food with it.",
+      "Near the icy southern tip of South America, they finally found a narrow, twisting channel. It took them more than a month to thread through it, with snowy mountains on both sides and the fires of the local people glowing on the shore at night. Today it is called the Strait of Magellan.",
+      "When they came out into a calm, wide ocean, Magellan named it the Pacific, the \"peaceful\" sea. He thought Asia was just a few days away.",
+      "Instead, the Pacific turned out to be enormous, far bigger than anyone in Europe imagined. For more than three months they sailed on and saw almost no land.",
+      "Their food rotted. They ate crumbs of biscuit full of worms, sawdust, and the leather wrapped around the ships’ ropes, softened in seawater. Many men died of scurvy, a disease caused by having no fresh fruit or vegetables.",
+      "At last they reached Guam and then the Philippines. There, Magellan took sides in a fight between local rulers, and he was killed in a battle on the island of Mactan, by warriors led by a chief named Lapulapu. Lapulapu is remembered as a hero in the Philippines today.",
+      "With too few men left, the survivors burned one ship and sailed on with two. Only one, the Victoria, captained by Juan Sebastián Elcano, made it home, across the Indian Ocean and around Africa. In September 1522, three years after leaving, it limped into Spain with just eighteen exhausted men.",
+      "They were the first people to sail all the way around the world. It proved that the oceans are all connected, and showed how truly huge the Earth is.",
+      "When they landed, they found they had lost a day: by their careful logbook it was Wednesday, but on land it was Thursday. Sailing west, following the Sun around the globe, they had seen one sunrise fewer than the people at home. Today, there is a line on the map in the Pacific where the date changes, for exactly this reason."
     ]
   },
   {
@@ -6194,14 +6206,6 @@ window.STORIES = [
       "He drew a map of dozens of islands, from memory!",
       "In New Zealand, Tupaia could talk with the Māori people. Their languages were alike!",
       "His people had been finding islands across the ocean for thousands of years."
-    ],
-    "story": [
-      "In the 1700s, astronomers knew the planets’ distances compared to each other, but not how far away they really were. If they could measure the distance from the Earth to the Sun, they would know the size of the whole solar system.",
-      "There was a way. Every hundred years or so, the planet Venus passes exactly between the Earth and the Sun, and looks like a small black dot crossing the Sun’s face. This is called a transit of Venus. If people in different places far apart timed exactly when the dot started and finished crossing, they could use geometry to work out the distance to the Sun. The next transit would be on June 3, 1769, and countries sent astronomers all over the world to watch it.",
-      "Britain sent a ship, the Endeavour, commanded by a skilled sailor and mapmaker named James Cook, to the island of Tahiti in the middle of the Pacific Ocean. On the day of the transit, the sky was clear. But there was a problem: as Venus touched the edge of the Sun, the dot seemed to stretch and blur, like a drop of ink, so the times were hard to measure exactly. Combining measurements from around the world, astronomers worked out a distance of about 150 million kilometers, close to the true answer.",
-      "In Tahiti, Cook met Tupaia, a high priest and expert navigator from the nearby island of Raiatea. Polynesian navigators like him crossed huge distances of open ocean without instruments, guided by the stars, the swells and the birds. Tupaia agreed to sail with Cook. He drew a remarkable map showing about seventy islands spread across thousands of kilometers of the Pacific, from his own knowledge and the knowledge of his people.",
-      "Cook also had secret orders: to search for a great southern continent that many Europeans imagined. He sailed to New Zealand, where Tupaia could talk with the Māori people, whose language was related to his own, and then mapped the east coast of Australia.",
-      "Sadly, Tupaia fell ill and died on the voyage home, in 1770. Cook made two more great voyages, and his maps were used for a century. And on Tahiti, the spot where the astronomers set up their telescopes is still called Point Venus."
     ],
     "connectsTo": [
       "james-lind-scurvy-1747",
@@ -6244,6 +6248,14 @@ window.STORIES = [
       [
         "File:Waka Hourua arriving Māhia, Tuia 250 commemoration 15 Dec 2019.jpg"
       ]
+    ],
+    "grown": [
+      "In the 1700s, astronomers wanted to measure the distance from the Earth to the Sun. Once in a while, the planet Venus passes exactly in front of the Sun, a tiny black dot crossing its face. If people far apart timed it exactly, geometry would give the answer. So in 1768, Britain sent a ship, the Endeavour, commanded by a skilled sailor and mapmaker named James Cook, to the island of Tahiti, in the middle of the Pacific Ocean, to watch.",
+      "On Tahiti, Cook met Tupaia, a high priest and expert navigator from the nearby island of Raiatea. Polynesian navigators like him crossed huge distances of open ocean without instruments, guided by the stars, the ocean swells and the birds.",
+      "On June 3, 1769, the sky was clear, and the astronomers timed Venus crossing the Sun. Then Tupaia agreed to sail on with Cook, and guided the Endeavour to nearby islands that no one else on board knew.",
+      "On the ship, Tupaia drew a remarkable map showing about seventy islands spread across thousands of kilometers of the Pacific, from his own knowledge and the knowledge of his people. Europeans had no map like it.",
+      "Cook also had secret orders: to search for a great southern continent that many Europeans imagined. He sailed to New Zealand, where Tupaia could talk with the Māori people. Their languages were related, because their ancestors had sailed there from the same islands centuries before. Then Cook mapped the east coast of Australia.",
+      "Sadly, Tupaia fell ill and died on the voyage home, in 1770. His people had been finding islands across the Pacific for thousands of years, and today Polynesian sailors still cross the ocean in voyaging canoes, the old way. On Tahiti, the spot where the astronomers set up their telescopes is still called Point Venus."
     ]
   },
   {
@@ -6265,15 +6277,6 @@ window.STORIES = [
       "“Ocean in view! O! the joy!” At last, they saw the Pacific!",
       "Everyone voted on where to spend the winter, even Sacagawea, when women in America couldn’t vote.",
       "They came home with maps, and hundreds of new plants and animals!"
-    ],
-    "story": [
-      "In 1803, the United States bought a huge piece of land from France, the Louisiana Purchase, stretching west from the Mississippi River to the Rocky Mountains. It doubled the size of the country, but most Americans knew almost nothing about it, though many Native nations had lived there for thousands of years. President Thomas Jefferson asked his secretary, Meriwether Lewis, to lead an expedition to explore it, find a water route to the Pacific Ocean, and record the plants, animals and peoples they met.",
-      "Lewis chose his friend William Clark to share command. In May 1804, their group of about forty men, called the Corps of Discovery, set off from near St. Louis up the Missouri River in a big keelboat and canoes, rowing and pulling against the current. With them was York, a man enslaved by Clark, who did the same hard work as everyone else.",
-      "They spent their first winter among the Mandan people, in what is now North Dakota. There they hired a French-Canadian trader, Toussaint Charbonneau, and his young Shoshone wife, Sacagawea, who had been kidnapped from her people as a girl. In February 1805, she gave birth to a baby boy, Jean Baptiste, and she carried him on her back for the rest of the journey. A woman with a baby showed the peoples they met that the group came in peace.",
-      "In the spring they pushed on up the Missouri into lands none of them had seen. Grizzly bears, bigger and fiercer than any bear they knew, charged them several times; once, a wounded grizzly chased six men until they threw away their guns and jumped down a steep bank into the river. Then, in June 1805, they reached the Great Falls of the Missouri: five waterfalls in a row. They had to carry their canoes and all their supplies around them, eighteen miles over rough ground covered in prickly-pear cactus. The whole job took almost a month.",
-      "In the Rocky Mountains, they needed horses to cross. Amazingly, the chief of the Shoshone band they met turned out to be Sacagawea’s own brother, Cameahwait, whom she had not seen for years. He gave them horses. Crossing the snowy Bitterroot Mountains, they nearly starved, until the Nez Perce people fed them and helped them build canoes.",
-      "They paddled down the Columbia River, and in November 1805 Clark wrote in his journal: \"Ocean in view! O! the joy.\" When they had to choose where to spend the winter, everyone voted, including York and Sacagawea, at a time when enslaved people and women couldn’t vote in the United States.",
-      "They returned to St. Louis in September 1806, after more than two years and about eight thousand miles. They brought back maps and descriptions of more than two hundred plants and animals new to science. Their journey also opened the way for American settlers moving west, which would bring great hardship to the Native nations who had helped them."
     ],
     "connectsTo": [
       "search-for-franklin-expedition-erebus-terror"
@@ -6328,6 +6331,20 @@ window.STORIES = [
       [
         "File:Map of Lewis and Clark's Track, Across the Western Portion of North America, published 1814.jpg"
       ]
+    ],
+    "grown": [
+      "In 1803, the United States bought a huge piece of land from France, the Louisiana Purchase, stretching west from the Mississippi River to the Rocky Mountains. It doubled the size of the country, but most Americans knew almost nothing about it, though many Native nations had lived there for thousands of years.",
+      "President Thomas Jefferson asked his secretary, Meriwether Lewis, to lead an expedition to explore it, find a water route to the Pacific Ocean, and record the plants, animals and peoples they met. Lewis chose his friend William Clark to share command.",
+      "In May 1804, their group of about forty men, called the Corps of Discovery, set off from near St. Louis up the Missouri River in a big keelboat and canoes, rowing, poling and pulling against the current. With them was York, a man enslaved by Clark, who did the same hard work as everyone else.",
+      "They spent their first winter among the Mandan people, in what is now North Dakota. There they hired a French-Canadian trader, Toussaint Charbonneau, and his young Shoshone wife, Sacagawea, who had been kidnapped from her people as a girl. In February 1805, she gave birth to a baby boy, Jean Baptiste.",
+      "Sacagawea carried her baby on her back, in a cradleboard, for the rest of the journey. A war party never traveled with a woman and a baby, so wherever they went, the peoples they met could see that the group came in peace.",
+      "In the spring they pushed on into lands none of them had seen. Grizzly bears, bigger and fiercer than any bear they knew, charged them several times. Once, a wounded grizzly chased six men until they threw away their guns and jumped down a steep bank into the river.",
+      "In June 1805, they reached the Great Falls of the Missouri: five waterfalls in a row. They had to carry their canoes and all their supplies around them, eighteen miles over rough ground covered in prickly-pear cactus. The whole job took almost a month.",
+      "In the Rocky Mountains, they needed horses. Amazingly, the chief of the Shoshone band they met turned out to be Sacagawea’s own brother, Cameahwait, whom she had not seen since she was kidnapped years before.",
+      "He gave them horses. Crossing the snowy Bitterroot Mountains, they nearly starved, and had to eat some of their horses, until the Nez Perce people fed them and helped them build new canoes.",
+      "They paddled down the Columbia River, and in November 1805 Clark wrote in his journal: \"Ocean in view! O! the joy.\" They had crossed the continent.",
+      "When they had to choose where to spend the winter, everyone voted, including York and Sacagawea, at a time when enslaved people and women couldn’t vote in the United States. They built a small fort near the coast and stayed until spring.",
+      "They returned to St. Louis in September 1806, after more than two years and about eight thousand miles. They brought back maps and descriptions of more than two hundred plants and animals new to science. Their journey also opened the way for settlers moving west, which brought great hardship to the Native nations who had helped them."
     ]
   },
   {
@@ -6343,14 +6360,6 @@ window.STORIES = [
       "For many years, people searched for them.",
       "Inuit people remembered stories about the ships.",
       "Using their clues, divers finally found the ships under the sea!"
-    ],
-    "story": [
-      "For hundreds of years, sailors searched for the Northwest Passage, a sea route across the top of North America, through the frozen Arctic, from the Atlantic to the Pacific. In May 1845, the British Navy sent its best-equipped expedition yet to find it, led by Sir John Franklin, an experienced explorer.",
-      "He had two strong ships, HMS Erebus and HMS Terror, with iron plates on their bows to push through ice, steam engines taken from railway locomotives, and food in tins for three years. There were 129 men. In July 1845, whalers saw the two ships waiting for the ice to clear in Baffin Bay. Then they sailed into the maze of icy channels and were never seen by Europeans again.",
-      "When years passed with no news, Franklin’s wife, Lady Jane Franklin, pushed the Navy to search, and paid for searches herself. Dozens of ships went looking. In 1854, an explorer named John Rae talked to Inuit people, who told him that many years before they had seen a group of white men walking south, dragging boats, who were starving, and later found their bodies.",
-      "In 1859, searchers found a note in a pile of stones on King William Island. It said the ships had been trapped in the ice for nearly two years, that Franklin had died in June 1847, and that the survivors had left the ships to walk south to find help. None of them survived.",
-      "But where were the ships? For more than 150 years, nobody knew. Inuit people kept the memories in their stories, passed down through generations, of ships in the ice and of a ship that sank near an island. An Inuit historian, Louie Kamookak, spent his life gathering these stories.",
-      "Using those clues, Canadian searchers with sonar found the wreck of Erebus on the seabed in 2014. Two years later, an Inuk man named Sammy Kogvik remembered seeing a ship’s mast sticking out of the ice years before, in a place called Terror Bay. The searchers went there and found HMS Terror, sitting upright and remarkably whole, with its windows still in place. Divers are still exploring both ships today."
     ],
     "connectsTo": [
       "lewis-and-clark-and-sacagawea",
@@ -6384,6 +6393,14 @@ window.STORIES = [
       [
         "File:Ship's bell recovered from the HMS Erebus from Frankin's lost expedition, Nattilik Heritage Centre, Gjoa Haven, September 2019.jpg"
       ]
+    ],
+    "grown": [
+      "For hundreds of years, sailors searched for the Northwest Passage, a sea route across the top of North America, through the frozen Arctic. In May 1845, the British Navy sent its best-equipped expedition yet, led by Sir John Franklin: two strong ships, HMS Erebus and HMS Terror, with iron plates on their bows, steam engines from railway locomotives, food in tins for three years, and 129 men.",
+      "The passage, if they found it, would let ships sail from the Atlantic to the Pacific without going all the way around South America. In July 1845, whalers saw the two ships waiting for the ice to clear in Baffin Bay. Then they sailed into the maze of icy channels.",
+      "They were never seen by Europeans again. In 1859, searchers found a note in a pile of stones. It said the ships had been trapped in the ice for nearly two years, that Franklin had died, and that the survivors had left the ships to walk south for help. None of them survived.",
+      "When years passed with no news, Franklin’s wife, Lady Jane Franklin, pushed the Navy to search, and paid for searches herself. Dozens of ships went looking, and while searching, they mapped much of the Arctic.",
+      "Inuit people remembered what they had seen, and kept the memories in stories passed down through generations: ships in the ice, men walking south, a ship that sank near an island. An Inuit historian, Louie Kamookak, spent his life gathering these stories.",
+      "Using those clues, Canadian searchers with sonar found the wreck of Erebus on the seabed in 2014. Two years later, an Inuk man remembered seeing a ship’s mast sticking out of the ice years before, in a place called Terror Bay. There they found HMS Terror, upright and remarkably whole, with its windows still in place. Divers are still exploring both ships, and have brought up treasures like this bell."
     ]
   },
   {
@@ -6399,14 +6416,6 @@ window.STORIES = [
       "Another reporter raced her, going the other way around the world!",
       "Nellie went by ship and train, and even bought a monkey!",
       "She won, in just 72 days!"
-    ],
-    "story": [
-      "In 1873, the French writer Jules Verne published a famous adventure novel, Around the World in Eighty Days, about an English gentleman who bets he can travel around the whole world in just eighty days, by steamship and train.",
-      "Sixteen years later, a young American newspaper reporter named Nellie Bly decided to try to beat it, for real. Her real name was Elizabeth Cochrane. She was already famous for daring reporting: she had once pretended to be ill to get inside a hospital, so she could write about how badly patients were treated.",
-      "At first her editor at the New York World said a woman couldn’t do it alone; she would need a man to protect her and would bring too much luggage. Bly replied that if they sent a man, she would start the same day for another newspaper and beat him. On November 14, 1889, she set off from New Jersey by steamship, carrying just one small bag, wearing one dress and a sturdy coat.",
-      "She crossed the Atlantic to England, then took a train to France. There, she made a detour to the town of Amiens to visit Jules Verne himself, who wished her good luck. She traveled by train and ship across Italy, through the Suez Canal, to Sri Lanka, Singapore, where she bought a pet monkey, Hong Kong and Japan. Along the way she faced storms and delays.",
-      "What she didn’t know at first was that another magazine had sent a different reporter, Elizabeth Bisland, around the world in the opposite direction, starting the very same day, to race her.",
-      "Bly crossed the Pacific to San Francisco, and the newspaper hired a special train to rush her across America. Crowds cheered at every station. She arrived back in New Jersey on January 25, 1890, after 72 days, 6 hours and 11 minutes, a world record. Bisland arrived four and a half days later. Nellie Bly became one of the most famous women in the world."
     ],
     "connectsTo": [
       "magellan-voyage-1519"
@@ -6439,6 +6448,14 @@ window.STORIES = [
       [
         "File:Round the World Nellie Bly board game box.jpg"
       ]
+    ],
+    "grown": [
+      "In 1873, the French writer Jules Verne published a famous adventure novel, Around the World in Eighty Days, about an English gentleman who bets he can travel around the whole world in just eighty days, by steamship and train. It was an amazing idea at the time.",
+      "Sixteen years later, a young American newspaper reporter named Nellie Bly decided to beat it, for real. She was already famous for daring reporting. Her editor said a woman couldn’t go alone. She replied that if they sent a man instead, she would start the same day for another newspaper, and beat him.",
+      "On November 14, 1889, she set off from New Jersey by steamship, carrying just one small bag, wearing one dress and a sturdy coat. In France, she made a detour to visit Jules Verne himself, who wished her good luck.",
+      "What she didn’t know at first was that another magazine had sent a different reporter, Elizabeth Bisland, around the world in the opposite direction, starting the very same day, to race her.",
+      "She traveled by train and ship across Italy, through the Suez Canal, to Sri Lanka, to Singapore, where she bought a pet monkey, and on to Hong Kong and Japan. Along the way she faced storms and delays, and worried she would lose.",
+      "She crossed the Pacific to San Francisco, and her newspaper hired a special train to rush her across America, with crowds cheering at every station. She arrived home on January 25, 1890, after 72 days, 6 hours and 11 minutes, a world record. Bisland arrived four and a half days later. There was even a board game about her trip."
     ]
   },
   {
@@ -6458,14 +6475,6 @@ window.STORIES = [
       "A month later, the British team arrived, and found the Norwegian flag already there.",
       "The Norwegians got home safely. But storms caught the British team, and none of them survived.",
       "Today, scientists live at the South Pole all year, in a station named after both leaders."
-    ],
-    "story": [
-      "By 1910, explorers had reached almost every corner of the Earth, but nobody had yet stood at the South Pole, in the middle of the frozen continent of Antarctica. Two expeditions set out to be first.",
-      "The British team was led by Robert Falcon Scott, a navy officer who had explored Antarctica before. The Norwegian team was led by Roald Amundsen, an expert polar explorer who had learned from Arctic peoples how to survive the cold: wearing loose fur clothing, traveling on skis, and using sled dogs. Amundsen had told everyone he was going to the North Pole. Only after he set sail did he send Scott a telegram: \"Beg to inform you Fram proceeding Antarctic.\" The race was on.",
-      "The two teams camped on opposite sides of a vast sheet of floating ice, the Ross Ice Shelf. Through the dark winter they prepared. In the spring, they laid out stores of food along their routes. Amundsen planned everything carefully, around his dogs and skis. Scott took motor sledges, which soon broke down, and ponies, which suffered in the cold, and in the end his men pulled their heavy sledges themselves.",
-      "Amundsen and four companions reached the South Pole on December 14, 1911. They put up a small tent with a Norwegian flag, left a letter inside, and headed home. They traveled fast and returned safely to their base in January.",
-      "Scott and four companions reached the Pole more than a month later, on January 17, 1912, exhausted, only to see the Norwegian flag flapping in the wind. \"Great God! This is an awful place,\" Scott wrote in his diary.",
-      "Their journey back was a terrible struggle against cold, hunger and storms. Sadly, none of the five survived. Searchers found Scott’s tent, his diaries and his letters the next spring, only eleven miles from a big store of food. Today, a research station at the South Pole is named after both men, the Amundsen–Scott South Pole Station, and scientists live there all year round."
     ],
     "connectsTo": [
       "nome-serum-run-1925",
@@ -6517,6 +6526,18 @@ window.STORIES = [
       [
         "File:Amundsen–Scott South Pole Station 01.jpg"
       ]
+    ],
+    "grown": [
+      "By 1910, explorers had reached almost every corner of the Earth, but nobody had yet stood at the South Pole, in the middle of the frozen continent of Antarctica. It is a vast, high plateau of ice, the coldest and windiest place on Earth.",
+      "Two expeditions set out to be first. The British team was led by Robert Falcon Scott, a navy officer who had explored Antarctica before. The Norwegian team was led by Roald Amundsen. Amundsen told everyone he was going to the North Pole. Only after he set sail did he send Scott a telegram: \"Beg to inform you Fram proceeding Antarctic.\" The race was on.",
+      "Amundsen was an expert polar explorer. Years before, he had spent two winters in the Arctic with Inuit people, and learned how they survived the cold.",
+      "His team wore loose fur clothing like the Inuit, which kept them warm without making them sweat. They traveled on skis, and their sledges were pulled by dogs. They had been skiing since they were children.",
+      "The two teams camped on opposite sides of a vast sheet of floating ice, the Ross Ice Shelf. Through the dark winter they prepared, and in the spring they laid out stores of food along their routes. Scott planned to use motor sledges, a brand-new invention, and ponies.",
+      "The motor sledges soon broke down in the cold, and the ponies suffered and had to be killed. In the end Scott’s men pulled their heavy sledges themselves, hundreds of kilometers, which was exhausting.",
+      "Amundsen and four companions reached the South Pole on December 14, 1911. They put up a small tent with a Norwegian flag, left a letter inside, and headed home.",
+      "Scott and four companions reached the Pole more than a month later, on January 17, 1912, exhausted, only to see the Norwegian flag flapping in the wind. \"Great God! This is an awful place,\" Scott wrote in his diary.",
+      "Amundsen’s team traveled fast and returned safely in January. Scott’s team’s journey back was a terrible struggle against cold, hunger and storms, and none of the five survived. Searchers found their tent, with Scott’s diaries and letters, the next spring, only eleven miles from a big store of food.",
+      "Today, a research station stands at the South Pole, named after both men: the Amundsen–Scott South Pole Station. Scientists live there all year round, even through the months of darkness, studying the stars, the weather and the ice."
     ]
   },
   {
@@ -6532,14 +6553,6 @@ window.STORIES = [
       "They crossed giant cracks in the ice on ladders.",
       "Two climbers, Edmund Hillary and Tenzing Norgay, kept going.",
       "They were the first to reach the top of the world!"
-    ],
-    "story": [
-      "Mount Everest, in the Himalaya mountains between Nepal and Tibet, is the highest mountain on Earth, 8,849 meters tall. Near the top, the air has only a third as much oxygen as at sea level, the wind can blow at hurricane speed, and the cold can freeze skin in minutes. Climbers call it the \"death zone.\"",
-      "Starting in the 1920s, teams tried to climb it, and failed. In 1924, two British climbers, George Mallory and Andrew Irvine, were last seen high on the mountain, climbing toward the top, before clouds hid them. They never returned, and nobody knows if they reached the summit.",
-      "In 1953, a large British expedition led by John Hunt set out from Nepal, with hundreds of porters carrying supplies and a team of Sherpa climbers, people from the Everest region who were expert mountaineers. Among them was Tenzing Norgay, who had already been on six Everest expeditions. They worked their way up through the Khumbu Icefall, a maze of giant blocks of ice that shift and crack, crossing deep crevasses on aluminum ladders, and set up camps higher and higher.",
-      "The first pair chosen to try for the top, Tom Bourdillon and Charles Evans, got within about a hundred meters, but their oxygen equipment failed and they had to turn back. Then it was the turn of Edmund Hillary, a beekeeper from New Zealand, and Tenzing.",
-      "They spent the night in a tiny tent at about 8,500 meters. In the morning, Hillary’s boots were frozen solid, and he had to thaw them over a stove. They climbed along a narrow, snowy ridge, with steep drops on both sides, and up a rock step, now called the Hillary Step. At about 11:30 in the morning on May 29, 1953, they stood on the top of the world. They shook hands, then hugged. Tenzing left some sweets and biscuits in the snow as an offering, and Hillary took photographs, including a famous one of Tenzing holding up an ice axe with flags.",
-      "They stayed only about fifteen minutes before heading down. The news reached London on the morning of Queen Elizabeth II’s coronation. Hillary spent much of the rest of his life building schools and hospitals for the Sherpa people of Nepal."
     ],
     "connectsTo": [
       "deepest-place-in-the-ocean-trieste-1960",
@@ -6573,6 +6586,14 @@ window.STORIES = [
       [
         "File:Sunset view of Everest.jpg"
       ]
+    ],
+    "grown": [
+      "Mount Everest, in the Himalaya mountains between Nepal and Tibet, is the highest mountain on Earth, 8,849 meters tall. Starting in the 1920s, team after team tried to climb it, and failed.",
+      "Near the top, the air has only a third as much oxygen as at sea level, the wind can blow at hurricane speed, and the cold can freeze skin in minutes. Climbers call it the \"death zone\".",
+      "In 1953, a large British expedition set out from Nepal, with hundreds of porters carrying supplies and a team of Sherpa climbers, people from the Everest region who were expert mountaineers. Among them was Tenzing Norgay, who had already been on six Everest expeditions.",
+      "They worked their way up through the Khumbu Icefall, a maze of giant blocks of ice that shift and crack, crossing deep crevasses on aluminum ladders, and set up camps higher and higher. The first pair to try for the top got within about a hundred meters, but their oxygen equipment failed and they had to turn back.",
+      "Then it was the turn of Edmund Hillary, a beekeeper from New Zealand, and Tenzing. They spent the night in a tiny tent at about 8,500 meters. In the morning, Hillary’s boots were frozen solid. They climbed a narrow, snowy ridge with steep drops on both sides, and up a rock step, now called the Hillary Step.",
+      "At about 11:30 in the morning on May 29, 1953, they stood on the top of the world. They shook hands, then hugged. Tenzing left some sweets in the snow as an offering, and Hillary took photographs. They stayed only fifteen minutes. Hillary spent much of the rest of his life building schools and hospitals for the Sherpa people."
     ]
   },
   {
@@ -6588,14 +6609,6 @@ window.STORIES = [
       "They sank down, down, down, into the dark.",
       "They reached the very bottom!",
       "Even down there, scientists have found tiny creatures."
-    ],
-    "story": [
-      "The deepest place in all the oceans is called Challenger Deep, at the bottom of the Mariana Trench in the Pacific Ocean. It is almost eleven kilometers down. If you put Mount Everest there, its top would still be more than two kilometers underwater. The water pressure at the bottom is more than a thousand times greater than at the surface, like having the weight of an elephant pressing on every postage stamp of your skin.",
-      "To go there, a Swiss scientist named Auguste Piccard and his son Jacques designed a special diving machine called a bathyscaphe, named the Trieste. It worked like an underwater balloon. On top was a big float filled with gasoline, which is lighter than water and doesn’t squash under pressure. Hanging underneath was a small, thick steel ball, just big enough for two people, with a tiny window. To sink, it carried tons of iron pellets; to come back up, it dropped them.",
-      "On January 23, 1960, Jacques Piccard and a U.S. Navy officer, Don Walsh, squeezed into the steel ball and began sinking. The light faded from blue to black. It was cold and damp inside. They went down for almost five hours.",
-      "At about nine thousand meters, there was a loud crack, and the whole craft shook. They checked everything and decided to keep going. Later they found that one of the outer windows, not the one holding back the sea from their cabin, had cracked.",
-      "At last they settled gently onto the soft bottom, about 10,900 meters down, raising a cloud of fine mud. Piccard said he saw a flat fish on the bottom, though scientists still debate what it really was. They stayed only twenty minutes, then dropped their iron weights and rose back to the surface.",
-      "Nobody went back for more than fifty years. In 2012, the filmmaker James Cameron dived there alone in his own submarine, and since 2019 a few more crews have visited. Explorers have found tiny animals living even at the very bottom, in the dark and the cold."
     ],
     "connectsTo": [
       "everest-1953-hillary-and-tenzing",
@@ -6633,6 +6646,14 @@ window.STORIES = [
       [
         "File:Snailfish and cusk eels.jpg"
       ]
+    ],
+    "grown": [
+      "The deepest place in all the oceans is called Challenger Deep, at the bottom of the Mariana Trench in the Pacific Ocean. It is almost eleven kilometers down. If you put Mount Everest there, its top would still be more than two kilometers underwater.",
+      "The water pressure at the bottom is more than a thousand times greater than at the surface, like having the weight of an elephant pressing on every postage stamp of your skin. Sunlight never reaches it; it is completely dark and near freezing.",
+      "To go there, a Swiss scientist, Auguste Piccard, and his son Jacques designed a diving machine called the Trieste. It worked like an underwater balloon: a big float full of gasoline, which is lighter than water and doesn’t squash, with a small, thick steel ball hanging underneath, just big enough for two people. To sink, it carried tons of iron pellets; to come back up, it dropped them.",
+      "On January 23, 1960, Jacques Piccard and a U.S. Navy officer, Don Walsh, squeezed into the steel ball and began sinking. The light faded from blue to black. At about nine thousand meters there was a loud crack, and the whole craft shook. They checked everything and kept going. Later they found an outer window had cracked.",
+      "After almost five hours, they settled gently onto the soft bottom, about 10,900 meters down, raising a cloud of fine mud. They stayed only twenty minutes, then dropped their weights and rose back up. Nobody went back for more than fifty years; since 2012, a few more explorers have visited.",
+      "Explorers have found living things even at the very bottom, in the dark and the cold: tiny shrimp-like creatures, worms, and, a little higher up, pale fish called snailfish that are built to live under that huge pressure."
     ]
   },
   {
@@ -6648,14 +6669,6 @@ window.STORIES = [
       "A master navigator guided it, with no map or compass.",
       "He read the stars, the waves, and the birds.",
       "After 34 days, they reached Tahiti!"
-    ],
-    "story": [
-      "The Pacific Ocean covers almost a third of the Earth. Scattered across it are thousands of small islands, often hundreds or thousands of kilometers apart. Yet by about eight hundred years ago, people had found and settled almost all of them, from Hawaii in the north to New Zealand in the south and Rapa Nui, Easter Island, in the east. They sailed in large double-hulled canoes, carrying families, plants and animals, long before Europeans had compasses or charts of the Pacific.",
-      "How did they do it? Some European scholars in the 1950s argued that Polynesians couldn’t have navigated on purpose, and must have drifted to the islands by accident. Many Pacific islanders were insulted. In Hawaii, a group of people decided to prove it could be done.",
-      "They formed the Polynesian Voyaging Society and built a voyaging canoe in the old style, named Hōkūleʻa, which means \"Star of Gladness\". It was about nineteen meters long, with two hulls joined by a deck and two sails shaped like crab claws. But by then, no one in Hawaii still knew the old art of navigating without instruments. So they asked Mau Piailug, a master navigator from the small island of Satawal in Micronesia, one of the last people who did.",
-      "On May 1, 1976, Hōkūleʻa left Hawaii for Tahiti, about four thousand kilometers away, without a compass, map or any instrument. Mau guided it using the stars, which rise and set at particular points on the horizon. In the daytime he used the Sun, the direction of the ocean swells, which he could feel through the hull, the color of the water and the clouds, and seabirds, which fly out to sea to fish in the morning and back to land at night.",
-      "After 34 days, Hōkūleʻa arrived in Tahiti. About seventeen thousand people, around half the island’s population, came to the beach to welcome it, singing and dancing.",
-      "Mau then taught a young Hawaiian, Nainoa Thompson, who became a master navigator himself and taught many others. The old knowledge is alive again. From 2014 to 2017, Hōkūleʻa sailed all the way around the world, guided by the stars."
     ],
     "connectsTo": [
       "captain-cook-transit-of-venus-and-tupaia"
@@ -6692,6 +6705,14 @@ window.STORIES = [
       [
         "File:Tahiti ISS007 14626.jpg"
       ]
+    ],
+    "grown": [
+      "The Pacific Ocean covers almost a third of the Earth. Scattered across it are thousands of small islands, often hundreds or thousands of kilometers apart.",
+      "Yet by about eight hundred years ago, people had found and settled almost all of them, from Hawaii to New Zealand and Rapa Nui, Easter Island. They sailed in large double-hulled canoes, carrying families, plants and animals. In the 1950s, some scholars argued they must have drifted there by accident. Many Pacific islanders were insulted, and a group in Hawaii decided to prove it could be done on purpose.",
+      "They built a voyaging canoe in the old style, named Hōkūleʻa, \"Star of Gladness\": about nineteen meters long, with two hulls joined by a deck and sails shaped like crab claws.",
+      "By then, no one in Hawaii still knew the old art of navigating without instruments. So they asked Mau Piailug, a master navigator from the small island of Satawal in Micronesia, one of the last people who did. On May 1, 1976, Hōkūleʻa left Hawaii for Tahiti, about four thousand kilometers away, with no compass, map or instrument.",
+      "At night Mau steered by the stars, which rise and set at particular points on the horizon. By day he used the Sun, the ocean swells, which he could feel through the hull, the color of the water and the clouds, and seabirds, which fly out to sea to fish in the morning and back to land at night.",
+      "After 34 days, Hōkūleʻa arrived in Tahiti, and about seventeen thousand people came to the beach to welcome it, singing and dancing. Mau then taught a young Hawaiian, Nainoa Thompson, who taught many others. From 2014 to 2017, Hōkūleʻa sailed all the way around the world, guided by the stars."
     ]
   },
   {
