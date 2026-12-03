@@ -1,10 +1,10 @@
-# Real Stories
+# Stories That Really Happened
 
 **[Open the book →](https://igor0.github.io/real-stories/)**
 
 Some children don't want fairy tales at bedtime. They want to know what *really* happened.
 
-This is a book of almost two hundred true stories from history and science, written for exactly that child and the grown-up beside them. A doctor who solved an outbreak by following the water. A dog team racing medicine across frozen Alaska. A ship that sank in front of a cheering crowd and came back up 333 years later. Three astronauts fixing their air supply with tape and a book cover.
+This is a book of more than two hundred true stories from history and science, written for exactly that child and the grown-up beside them. A doctor who solved an outbreak by following the water. A dog team racing medicine across frozen Alaska. A ship that sank in front of a cheering crowd and came back up 333 years later. Three astronauts fixing their air supply with tape and a book cover.
 
 ## Why true stories?
 

@@ -1,4 +1,4 @@
-// Real Stories: a small book of true stories.
+// Stories That Really Happened: a small book of true stories.
 // Pages: contents (#/), a chapter (#/chapter/<slug>), a story (#/story/<id>).
 (function () {
   'use strict';
@@ -58,7 +58,7 @@
   function show(html, title, wide) {
     app.className = 'page' + (wide ? ' wide' : '');
     app.innerHTML = html;
-    document.title = title ? title + ' · Real Stories' : 'Real Stories';
+    document.title = title ? title + ' · Stories That Really Happened' : 'Stories That Really Happened';
     window.scrollTo(0, 0);
   }
 
@@ -103,8 +103,8 @@
   function renderContents() {
     show(
       '<header class="book-title">' +
-        '<h1>Real Stories</h1>' +
-        '<p class="lede">' + stories.length + ' true stories from history and science.</p>' +
+        '<h1>Stories That Really Happened</h1>' +
+        '<p class="lede">' + stories.length + ' stories of explorers, inventors, scientists and everyday heroes.</p>' +
       '</header>' +
       '<div class="tiles tiles-shelves">' + shelfList.map(shelfTile).join('') + '</div>',
       '', true
