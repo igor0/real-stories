@@ -34,3 +34,7 @@ All chapters are now in the two-part format: pages for your child, and a fuller 
 ## For the curious
 
 It's a plain website with no accounts, tracking or ads. The stories live in `stories.js`, and a small GitHub Action fetches the pictures (`tools/resolve_images.py`).
+
+## Listening version (prototype)
+
+[`listen/`](listen/) is a version a child can use alone on an iPad: every page is read aloud with the words lighting up, tapping a word says it again, "Tell me more" reads the fuller story, and small puzzles come up along the way. It has three stories so far. The puzzles are in `listen/moments.js`. The voice is [Kokoro](https://huggingface.co/hexgrad/Kokoro-82M), a free, open model; `tools/make_audio.py` makes the recordings.
