@@ -257,7 +257,7 @@
       },
       start: function (m, key) {
         var stones, cannons, sea = $('.sea'), busy = 0;
-        sea.style.cssText = 'display:flex;flex:0 1 auto;min-height:0;width:100%;justify-content:center';
+        sea.style.cssText = 'display:flex;flex:none;width:100%;justify-content:center';
         function draw() {
           clearTimeout(busy);
           sea.className = 'sea';

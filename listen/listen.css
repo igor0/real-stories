@@ -81,7 +81,7 @@ svg { display: block; }
 .choice.yes { border-color: var(--hot); background: #fff3c4; }
 .town, .harbor { flex: none; border-radius: 28px; overflow: hidden; }
 .town { width: min(100%, 1080px, max(300px, (100vh - 390px) * 2)); }
-.harbor { width: min(100%, 1080px, max(300px, (100vh - 440px) * 2.12)); }
+.harbor { aspect-ratio: 1000 / 470; width: min(100%, 1080px, max(300px, (100vh - 460px) * 2.12)); }
 .pump { cursor: pointer; outline-offset: 0; }
 .pump.no .halo { fill: #c9c2b5; }
 .pump.yes .halo { fill: var(--hot); }
