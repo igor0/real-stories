@@ -6,8 +6,7 @@
   var L = window.LISTEN, ART = window.ART, COVERS = window.COVERS;
   var app = document.getElementById('app');
   var byId = {};
-  // While the narration is still being recorded, ready.js lists the stories that have it; the others stay hidden.
-  var STORIES = window.STORIES.filter(function (s) { return !window.LISTEN_READY || window.LISTEN_READY.indexOf(s.id) >= 0; });
+  var STORIES = window.STORIES;
   STORIES.forEach(function (s) { byId[s.id] = s; });
 
   var ICON = {
