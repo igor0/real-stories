@@ -132,8 +132,15 @@
     return p ? p.thumbUrl || p.url : '';
   }
   function img(id, page, lazy) { return '<img src="' + esc(picUrl(id, page)) + '" alt="' + esc((picture(id, page) || {}).description) + '"' + (lazy ? ' loading="lazy"' : '') + ' draggable="false" />'; }
+  // Wikimedia sometimes turns a picture down when many are asked for at once, so ask again a little later.
   function guardPictures() {
-    app.querySelectorAll('img').forEach(function (el) { el.addEventListener('error', function () { el.parentNode.classList.add('nopic'); el.remove(); }); });
+    app.querySelectorAll('img').forEach(function (el) {
+      var waits = [1500, 4000, 10000];
+      el.addEventListener('error', function () {
+        if (!waits.length) { el.parentNode.classList.add('nopic'); el.remove(); return; }
+        setTimeout(function () { if (el.isConnected) el.src = el.src; }, waits.shift());
+      });
+    });
   }
 
   function creditsHtml() {
