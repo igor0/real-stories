@@ -6,7 +6,9 @@
   var L = window.LISTEN, ART = window.ART, COVERS = window.COVERS;
   var app = document.getElementById('app');
   var byId = {};
-  window.STORIES.forEach(function (s) { byId[s.id] = s; });
+  // While the narration is still being recorded, ready.js lists the stories that have it; the others stay hidden.
+  var STORIES = window.STORIES.filter(function (s) { return !window.LISTEN_READY || window.LISTEN_READY.indexOf(s.id) >= 0; });
+  STORIES.forEach(function (s) { byId[s.id] = s; });
 
   var ICON = {
     home: '<path d="M4 12L12 4.5 20 12M6.5 10.5V19h11v-8.5"/>', prev: '<path d="M14.5 5l-7 7 7 7"/>', next: '<path d="M9.5 5l7 7-7 7"/>',
@@ -145,8 +147,9 @@
   // ---------- Finding a story: shelves, then chapters, then stories ----------
   function slug(text) { return text.toLowerCase().replace(/&/g, 'and').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, ''); }
   var chapters = {}, shelfOf = {};
-  window.STORIES.forEach(function (s) { (chapters[s.chapter] = chapters[s.chapter] || []).push(s); });
-  window.SHELVES.forEach(function (sh) { sh.chapters.forEach(function (c) { shelfOf[c] = sh; }); });
+  STORIES.forEach(function (s) { (chapters[s.chapter] = chapters[s.chapter] || []).push(s); });
+  var SHELVES = window.SHELVES.map(function (sh) { return { name: sh.name, chapters: sh.chapters.filter(function (c) { return chapters[c]; }) }; }).filter(function (sh) { return sh.chapters.length; });
+  SHELVES.forEach(function (sh) { sh.chapters.forEach(function (c) { shelfOf[c] = sh; }); });
   function theme(shelf) { if (shelf) document.body.setAttribute('data-theme-name', slug(shelf.name)); else document.body.removeAttribute('data-theme-name'); }
 
   // Stories he has finished get a star. Kept on this iPad only.
@@ -179,12 +182,12 @@
   function home() {
     hush();
     theme(null);
-    menu(L.ui.home, 'ui/home', window.SHELVES.map(function (sh) {
+    menu(L.ui.home, 'ui/home', SHELVES.map(function (sh) {
       return pick('shelf', sh.name, COVERS.shelves[sh.name] || [chapters[sh.chapters[0]][0].id, 1], sh.name, ' data-theme-name="' + slug(sh.name) + '"');
     }).join(''), 'four', null);
   }
   function shelf(name) {
-    var sh = window.SHELVES.filter(function (x) { return x.name === name; })[0];
+    var sh = SHELVES.filter(function (x) { return x.name === name; })[0];
     theme(sh);
     menu(name, 'ui/shelf-' + slug(name), sh.chapters.map(function (c) {
       return pick('chapter', c, COVERS.chapters[c] || [chapters[c][0].id, 1], c);
@@ -200,9 +203,10 @@
   // After a story: the ones it links to, and the next one in its chapter.
   function ending() {
     finish(story.id);
-    var here = chapters[story.chapter], ids = (story.connectsTo || []).slice(0, 2), next = here[(here.indexOf(story) + 1) % here.length].id;
-    if (ids.indexOf(next) < 0) ids.push(next);
-    for (var i = 2; ids.length < 3 && i < here.length; i++) { var id = here[(here.indexOf(story) + i) % here.length].id; if (ids.indexOf(id) < 0 && id !== story.id) ids.push(id); }
+    var here = chapters[story.chapter], at = here.indexOf(story), ids = [];
+    function add(id) { if (ids.length < 3 && byId[id] && id !== story.id && ids.indexOf(id) < 0) ids.push(id); }
+    (story.connectsTo || []).filter(function (id) { return byId[id]; }).slice(0, 2).forEach(add);
+    here.slice(at + 1).concat(here.slice(0, at), STORIES).forEach(function (s) { add(s.id); });
     menu('The end! Another story?', 'ui/end', ids.map(function (id) { return storyPick(byId[id]); }).join(''), 'three', function () { chapter(story.chapter); });
     say('ui/end');
   }
