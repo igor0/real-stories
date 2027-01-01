@@ -170,56 +170,73 @@
   function storyPick(s) { return pick('story', s.id, [s.id, coverOf(s.id)], s.title, ' data-theme-name="' + slug(shelfOf[s.chapter].name) + '"'); }
 
   // line: what to say on arriving; back: where the arrow goes (none on the first page).
-  function menu(title, line, picks, cls, back) {
-    app.innerHTML = '<div class="home"><header>' + (back ? '<button type="button" class="round up" aria-label="Back">' + icon('prev') + '</button>' : '') +
+  function menu(title, line, picks, cls, back, foot) {
+    app.innerHTML = '<div class="home"><header>' + (back != null ? '<button type="button" class="round up" aria-label="Back">' + icon('prev') + '</button>' : '') +
       '<button type="button" class="round hello" aria-label="Listen">' + icon('again') + '</button><h1>' + esc(title) + '</h1></header>' +
-      '<div class="shelf ' + cls + '">' + picks + '</div></div>';
+      '<div class="shelf ' + cls + '">' + picks + '</div>' + (foot || '') + '</div>';
     guardPictures();
-    place('');
-    on('.up', back);
+    on('.up', function () { visit(back); });
     on('.hello', function () { say(line); });
     on('.pick', function (el) {
-      var name = el.getAttribute('data-name');
-      ({ shelf: shelf, chapter: chapter, story: open })[el.getAttribute('data-kind')](name);
+      var name = el.getAttribute('data-name'), kind = el.getAttribute('data-kind');
+      visit(kind === 'story' ? name : kind + '/' + slug(name));
     });
   }
-  function place(id) { try { history.replaceState(null, '', id ? '#' + id : location.pathname + location.search); } catch (e) { /* fine */ } }
+
+  // Every screen has an address, so the browser's Back button and swipe go to the screen before:
+  // #shelf/science, #chapter/medicine, #<story-id>, #<story-id>/end. A story's page number is kept with it.
+  function visit(where) {
+    history.pushState(null, '', where ? '#' + where : location.pathname + location.search);
+    show();
+  }
+  function bySlug(names, s) { return names.filter(function (n) { return slug(n) === s; })[0]; }
+  function show() {
+    var where = decodeURIComponent(location.hash.slice(1)), part = where.split('/'), name;
+    hush();
+    if (byId[part[0]]) return part[1] === 'end' ? ending(part[0]) : open(part[0], (history.state || {}).at);
+    if (part[0] === 'shelf' && (name = bySlug(SHELVES.map(function (sh) { return sh.name; }), part[1]))) return shelf(name);
+    if (part[0] === 'chapter' && (name = bySlug(Object.keys(chapters), part[1]))) return chapter(name);
+    home();
+  }
 
   function home() {
-    hush();
     theme(null);
     menu(L.ui.home, 'ui/home', SHELVES.map(function (sh) {
       return pick('shelf', sh.name, COVERS.shelves[sh.name] || [chapters[sh.chapters[0]][0].id, 1], sh.name, ' data-theme-name="' + slug(sh.name) + '"');
-    }).join(''), 'four', null);
+    }).join(''), 'four');
   }
   function shelf(name) {
     var sh = SHELVES.filter(function (x) { return x.name === name; })[0];
     theme(sh);
     menu(name, 'ui/shelf-' + slug(name), sh.chapters.map(function (c) {
       return pick('chapter', c, COVERS.chapters[c] || [chapters[c][0].id, 1], c);
-    }).join(''), 'many' + (sh.chapters.length < 7 ? ' few' : ''), home);
+    }).join(''), 'many' + (sh.chapters.length < 7 ? ' few' : ''), '');
     say('ui/shelf-' + slug(name));
   }
   function chapter(name) {
     theme(shelfOf[name]);
-    menu(name, 'ui/chapter-' + slug(name), chapters[name].map(storyPick).join(''), 'many', function () { shelf(shelfOf[name].name); });
+    menu(name, 'ui/chapter-' + slug(name), chapters[name].map(storyPick).join(''), 'many', 'shelf/' + slug(shelfOf[name].name));
     say('ui/chapter-' + slug(name));
   }
 
   // After a story: the ones it links to, and the next one in its chapter.
-  function ending() {
-    finish(story.id);
+  function ending(id) {
+    story = byId[id];
+    finish(id);
+    theme(shelfOf[story.chapter]);
+    var cover = COVERS.chapters[story.chapter] || [chapters[story.chapter][0].id, 1];
     var here = chapters[story.chapter], at = here.indexOf(story), ids = [];
     function add(id) { if (ids.length < 3 && byId[id] && id !== story.id && ids.indexOf(id) < 0) ids.push(id); }
     (story.connectsTo || []).filter(function (id) { return byId[id]; }).slice(0, 2).forEach(add);
     here.slice(at + 1).concat(here.slice(0, at), STORIES).forEach(function (s) { add(s.id); });
-    menu('The end! Another story?', 'ui/end', ids.map(function (id) { return storyPick(byId[id]); }).join(''), 'three', function () { chapter(story.chapter); });
+    menu('The end! Another story?', 'ui/end', ids.map(function (id) { return storyPick(byId[id]); }).join(''), 'three', null,
+      '<button type="button" class="pick mini" data-kind="chapter" data-name="' + esc(story.chapter) + '">' + icon('prev') + '<span class="photo">' + img(cover[0], cover[1]) + '</span><b>Back to ' + esc(story.chapter) + '</b></button>');
     say('ui/end');
   }
 
   // ---------- A story: its pages, with the moments slotted in ----------
   var story, steps, at;
-  function open(id) {
+  function open(id, from) {
     story = byId[id];
     steps = [{ kind: 'title' }];
     story.kids.forEach(function (_, i) {
@@ -227,13 +244,13 @@
       (L.moments[id] || []).forEach(function (m, j) { if (m.after === i + 1) steps.push({ kind: 'moment', m: m, key: id + '/m' + (j + 1) }); });
     });
     theme(shelfOf[story.chapter]);
-    place(id);
-    go(0);
+    go(Math.min(from || 0, steps.length - 1));
   }
   function go(i) {
-    if (i < 0) return chapter(story.chapter);
-    if (i >= steps.length) return ending();
+    if (i < 0) return visit('chapter/' + slug(story.chapter));
+    if (i >= steps.length) return visit(story.id + '/end');
     at = i;
+    try { history.replaceState({ at: i }, '', '#' + story.id); } catch (e) { /* Safari refuses after very fast tapping; only the page number is lost */ }
     var s = steps[i];
     if (s.kind === 'moment') moment(s); else page(s);
     var after = steps[i + 1];
@@ -253,7 +270,7 @@
   }
   function wire() {
     guardPictures();
-    on('.home-button', function () { hush(); chapter(story.chapter); });
+    on('.home-button', function () { visit('chapter/' + slug(story.chapter)); });
     on('.prev', function () { go(at - 1); });
     on('.next', function () { go(at + 1); });
   }
@@ -381,6 +398,6 @@
   });
   document.addEventListener('visibilitychange', function () { if (document.hidden) { hush(); var a = $('.again'); if (a) a.innerHTML = icon('again') + 'Again'; } });
 
-  var first = decodeURIComponent(location.hash.slice(1));
-  if (byId[first]) open(first); else home();
+  window.addEventListener('popstate', show);
+  show();
 })();

@@ -41,6 +41,10 @@ svg { display: block; }
 .pick img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
 .pick b { padding: .8rem 1.2rem 1rem; font-size: clamp(1.1rem, 2.8vmin, 1.7rem); line-height: 1.2; }
 .four .pick b { font-size: clamp(1.4rem, 4vmin, 2.3rem); }
+.pick.mini { flex: none; flex-direction: row; align-items: center; align-self: center; gap: 1rem; padding: .7rem 1.6rem .7rem .9rem; }
+.pick.mini > svg { flex: none; width: 34px; height: 34px; }
+.pick.mini .photo { flex: none; width: 84px; height: 62px; border-radius: 14px; overflow: hidden; }
+.pick.mini b { padding: 0; }
 .pick .done { position: absolute; top: 12px; right: 12px; width: 46px; height: 46px; border-radius: 50%; display: grid; place-items: center; background: var(--hot); color: var(--on-hot); }
 .pick .done svg { width: 30px; height: 30px; }
 .pick:active, .round:active, .big:active, .choice:active { transform: scale(.96); }
