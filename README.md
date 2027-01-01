@@ -35,6 +35,8 @@ All chapters are now in the two-part format: pages for your child, and a fuller 
 
 It's a plain website with no accounts, tracking or ads. The stories live in `stories.js`, and a small GitHub Action fetches the pictures (`tools/resolve_images.py`).
 
-## Listening version (prototype)
+## Listening version
 
-[`listen/`](listen/) is a version a child can use alone on an iPad: every page is read aloud with the words lighting up, tapping a word says it again, "Tell me more" reads the fuller story, and small puzzles come up along the way. It has three stories so far. The puzzles are in `listen/moments.js`. The voice is [Kokoro](https://huggingface.co/hexgrad/Kokoro-82M), a free, open model; `tools/make_audio.py` makes the recordings.
+[`listen/`](listen/) is a version a child can use alone on an iPad: every page is read aloud with the words lighting up, tapping a word says it again, "Tell me more" reads the fuller story, and small puzzles come up along the way. It covers every story. The puzzles are in `listen/moments.js`, and their pictures in `listen/art/` are mostly [Fluent Emoji](https://github.com/microsoft/fluentui-emoji) (MIT licence). The voice is [Kokoro](https://huggingface.co/hexgrad/Kokoro-82M), a free, open model; `tools/make_audio.py` makes the recordings, one folder per story in `listen/audio/`, and `tools/names.txt` tells it how to say difficult names.
+
+After changing a story or a puzzle, run `tools/make_audio.py` again. It only remakes the lines that changed.
