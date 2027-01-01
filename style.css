@@ -80,6 +80,12 @@ h1 { font-weight: normal; line-height: 1.2; }
 .book-title { text-align: center; padding: 3rem 0 1.75rem; }
 .book-title h1 { font-size: 2.6rem; margin: 0 0 0.5rem; }
 .lede { color: var(--muted); margin: 0; }
+.listen {
+  display: inline-flex; align-items: center; gap: 0.5rem; min-height: 44px; margin-top: 1rem; padding: 0.4rem 1.2rem;
+  border-radius: 999px; background: var(--accent); color: var(--paper); font-family: var(--sans); font-weight: 600; text-decoration: none;
+}
+.story-title .listen { margin: 0 0 1rem; }
+.listen svg { width: 1.5em; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
 
 .chapter-title { margin: 1.25rem 0 1.5rem; }
 .chapter-title h1 { font-size: 2rem; margin: 0; }

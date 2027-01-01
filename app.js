@@ -100,11 +100,17 @@
   }
 
   // ---------- Contents ----------
+  // To the read-aloud version, which a child can use alone.
+  function listenLink(hash, label) {
+    return '<a class="listen" href="listen/' + hash + '"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.5v5h3.5l5 4v-13l-5 4zM15.500 9q2 3 0 6M18.500 6.500q4 5.500 0 11"/></svg>' + label + '</a>';
+  }
+
   function renderContents() {
     show(
       '<header class="book-title">' +
         '<h1>Stories That Really Happened</h1>' +
         '<p class="lede">' + stories.length + ' stories of explorers, inventors, scientists and everyday heroes.</p>' +
+        listenLink('', 'Listen') +
       '</header>' +
       '<div class="tiles tiles-shelves">' + shelfList.map(shelfTile).join('') + '</div>',
       '', true
@@ -202,6 +208,7 @@
       '<header class="story-title">' +
         '<h1>' + esc(s.title) + '</h1>' +
         '<p class="when">' + esc(s.when) + '</p>' +
+        listenLink('#' + encodeURIComponent(s.id), 'Listen to this story') +
       '</header>' +
       '<div class="story-pages" id="storyPages">' + pagesHtml + restHtml + '</div>' +
       endHtml +
